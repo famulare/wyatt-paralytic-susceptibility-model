@@ -1,6 +1,6 @@
 # Wyatt’s Two-Allele Model of Susceptibility to Paralytic Poliomyelitis
 
-[Overview](README.md) · [Bibliography](bibliography.md) · [West Berlin](berlin-cox.md)
+[Overview](README.md) · [Modern human genetics](modern-human-genetics.md) · [West Berlin](berlin-cox.md) · [Cox–Lederle neurovirulence](cox-lederle-neurovirulence.md) · [Bibliography](bibliography.md)
 
 Between 1974 and 2015, H. V. Wyatt developed a single-locus genetic model to explain why paralytic poliomyelitis clustered in particular families while sparing young children relative to older residents during virgin-soil outbreaks. This document reconstructs Wyatt’s argument across the eleven publications in the [bibliography](bibliography.md) and evaluates it within the evidence he assembled, separating published counts and claims from conditional derivations and sensitivity checks implied by his own assumptions. The primary outbreak reports cited by Wyatt have not yet been independently re-abstracted; the goal here is to identify which elements of his case warrant returning to those primary records and which rely on post hoc calibration or unmodeled ascertainment.
 
