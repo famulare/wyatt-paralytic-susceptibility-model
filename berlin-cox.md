@@ -1,74 +1,76 @@
-# Cox–Lederle oral polio vaccine in West Berlin, May 1960
+# Cox–Lederle Oral Polio Vaccine in West Berlin, May 1960
 
 [Overview](README.md) · [Sources and access status](bibliography.md#west-berlin-sources) · [Wyatt’s genetic model](wyatt-model.md)
 
-**Can we recover a vaccine-associated paralytic poliomyelitis (VAPP) rate?** The early campaign accounts support a crude estimate of about **55–61 reports of poliomyelitis per million recipients**. Neither available breakdown establishes how many recipients had documented paralysis attributable to vaccine virus. Those are two separate gaps.
+Published accounts of the May 1960 West Berlin trivalent Cox–Lederle oral poliovirus vaccine (OPV) campaign support crude early reporting rates of 55.2 and 60.7 poliomyelitis reports per million vaccine recipients. Neither aggregate breakdown establishes how many of those recipient reports met a confirmed paralytic case definition or were caused by vaccine virus, so a true vaccine-associated paralytic poliomyelitis (VAPP) rate cannot be recovered from the available summaries alone.
 
-## Two accounts of one campaign
+## Campaign context and primary accounts
 
-In May 1960 West Berlin offered trivalent Cox–Lederle oral vaccine during a period of concern about polio circulation. Kochs reports that approximately 251,000 of 290,000 recipients were aged three months through 20 years. Before the campaign, type 1 poliovirus was recovered from 19 of 339 healthy children. This documents circulation. It does not give the expected number of paralytic cases in vaccinees.
+In May 1960, West Berlin offered trivalent Cox–Lederle OPV amid concern over poliovirus circulation. According to Kochs (1962), approximately 251,000 of the 290,000 recipients were aged three months through 20 years. Prior to the campaign, type 1 poliovirus was isolated from 19 of 339 healthy children, documenting background circulation without establishing the expected number of paralytic cases among vaccinees.
 
-| Quantity | [Kochs (1962), pp. 611–612](https://paperity.org/p/351663958/live-poliovirus-vaccination-in-west-berlin) | [Raettig (1962) as summarised by Wilson (1967)](https://www.informedparent.co.uk/wp-content/uploads/2017/11/1967-The-Hazards-of-Immunization-Sir-Graham-Wilson.pdf#page=38) |
+Two overlapping accounts summarize the early post-campaign reports: [Kochs (1962), pp. 611–612](https://paperity.org/p/351663958/live-poliovirus-vaccination-in-west-berlin), and [Raettig (1962) as summarized by Wilson (1967)](https://www.informedparent.co.uk/wp-content/uploads/2017/11/1967-The-Hazards-of-Immunization-Sir-Graham-Wilson.pdf#page=38). Kochs counts unvaccinated household contacts, whereas Wilson identifies six of the eight unvaccinated early cases as contacts and leaves two without a reported contact link. Because the discrepancies in campaign dates, denominators, and case counts remain unresolved across the two accounts, every calculation below stays within a single source column.
+
+| Quantity | [Kochs (1962), pp. 611–612](https://paperity.org/p/351663958/live-poliovirus-vaccination-in-west-berlin) | [Raettig (1962) via Wilson (1967)](https://www.informedparent.co.uk/wp-content/uploads/2017/11/1967-The-Hazards-of-Immunization-Sir-Graham-Wilson.pdf#page=38) |
 | --- | ---: | ---: |
-| Campaign dates in May | 11–18 | 11–20 |
-| Approximate recipients, N | 290,000 | 280,000 |
-| Early window | 30 days from start | Four weeks following vaccination |
-| Recipient cases, R | 16 | 17 |
-| Unvaccinated contact cases, C | 5 | 6 |
-| Remaining early cases | 0 | 2 |
+| Campaign dates in May 1960 | 11–18 | 11–20 |
+| Approximate recipients, $N$ | 290,000 | 280,000 |
+| Early observation window | 30 days from start | Four weeks following vaccination |
+| Recipient cases, $R$ | 16 | 17 |
+| Unvaccinated contact cases, $C$ | 5 | 6 |
+| Remaining early unvaccinated cases | 0 | 2 |
 | Total early cases | 21 | 25 |
-| Citywide cases after campaign began through year-end, including early cases | 50 | 48 |
+| Citywide cases after campaign began through year-end (including early cases) | 50 | 48 |
 
-Kochs describes unvaccinated household contacts. Wilson identifies six of the eight unvaccinated cases as contacts. The other two lack a reported contact link. The two accounts overlap. Each calculation uses the numerator, window and denominator from a single column. The source differences remain unresolved.
+In the opening excerpt of his 1983 paper ([Wyatt 1983](https://openalex.org/W2012143866)), Wyatt pairs approximately 290,000 recipients with 25 cases in four weeks. Because those 25 cases include unvaccinated individuals in Wilson’s breakdown, dividing 25 by 290,000 conflates total early reports with recipient cases. Similarly, the frequently cited figure of 48 cases covers the full post-campaign interval through the end of 1960 rather than the initial month.
 
-[Wyatt’s 1983 opening](https://openalex.org/W2012143866) combines approximately 290,000 recipients with 25 cases in four weeks. Those 25 include unvaccinated people in Wilson’s account. Dividing 25 by 290,000 would mislabel all early cases as recipient cases. The often quoted 48 cases cover a much longer interval.
+## Reported rates and background-adjustment sensitivity
 
-## Reproducing the rates
+Dividing each early case count by $N$ and scaling per million vaccine recipients avoids assumptions about vaccine stock distribution or unused doses.
 
-Multiply each case count by one million and divide by N. All entries below are reports per million vaccine recipients. Counts of people avoid assumptions about stock distribution or unused doses.
-
-| Measure | Kochs | Raettig via Wilson |
+| Measure (per million vaccine recipients) | Kochs (1962) | Raettig (1962) via Wilson (1967) |
 | --- | ---: | ---: |
-| Recipient reports | 16 / 0.290 = **55.2** | 17 / 0.280 = **60.7** |
-| Contact reports per million recipients | 5 / 0.290 = 17.2 | 6 / 0.280 = 21.4 |
-| Recipient plus contact reports per million recipients | 21 / 0.290 = **72.4** | 23 / 0.280 = **82.1** |
+| Recipient reports ($10^6 R/N$) | 16 / 0.290 = **55.2** | 17 / 0.280 = **60.7** |
+| Contact reports per million recipients ($10^6 C/N$) | 5 / 0.290 = 17.2 | 6 / 0.280 = 21.4 |
+| Recipient plus contact reports ($10^6 (R+C)/N$) | 21 / 0.290 = **72.4** | 23 / 0.280 = **82.1** |
 
-The second row describes campaign burden. A contact attack rate would require an exposed-contact denominator. The third row excludes the two remaining cases in the Wilson account. The spread between reports is a source discrepancy, not a confidence interval.
+Contact reports divided by $N$ measure campaign-associated burden rather than a contact attack rate, which would require an exposed-contact denominator. The combined row excludes the two unlinked unvaccinated cases in Wilson’s summary.
 
-### How far does subtracting background get us?
-
-Wilson reports a crude recipient-to-unvaccinated rate ratio of about 15. Taking it at face value and treating the unvaccinated rate as the counterfactual rate for recipients gives
+Wilson (1967) reports a crude recipient-to-unvaccinated rate ratio of approximately 15. Taking that ratio at face value and treating the unvaccinated rate as the counterfactual background rate for recipients yields an excess-report sensitivity estimate of
 
 $$
-10^6 \frac{17}{280000} \left(1-\frac{1}{15}\right) = 56.7
+10^6 \frac{17}{280000} \left(1 - \frac{1}{15}\right) = 56.7
 $$
 
-**This is a sensitivity calculation for excess reports.** It assumes exchangeable populations, equal surveillance, comparable follow-up and no effect of the campaign in unvaccinated people. The age distribution of vaccination undermines the first assumption. Six of eight unvaccinated cases were contacts, so indirect effects could contaminate the comparison. The quoted ratio is an input from Wilson, not an independently reconstructed age-adjusted comparison.
+reports per million recipients. Interpreting 56.7 as campaign-attributable excess requires exchangeable vaccinated and unvaccinated populations, equal surveillance, comparable follow-up, and no indirect effect of the campaign on unvaccinated residents. Those conditions are not met in the summary data because vaccination was heavily concentrated among people aged 3 months through 20 years and six of the eight unvaccinated early cases were contacts of vaccinees, allowing indirect transmission to contaminate the comparison. Moreover, the rate ratio of 15 is taken directly from Wilson rather than reconstructed from age-adjusted denominators.
 
-Kochs describes four cases before the campaign, an unusually early cluster, then a sharp decline. Among the remaining 29 reports through December he counts two recipients, 12 contacts and 15 noncontacts. The later months differ in duration, season and population immunity. Treating them as an untreated comparison period would introduce further assumptions.
+Kochs also reports four cases prior to the campaign, an early post-campaign cluster, and a sharp subsequent decline: among the remaining 29 citywide reports through December, he counts 2 recipients, 12 contacts, and 15 noncontacts. Because the later months differ in duration, season, and population immunity, they do not provide an untreated baseline without additional assumptions.
 
-### What would the paralytic rate require?
+## Bounds on paralytic and vaccine-attributable rates
 
-Let P be the number of early recipient reports meeting a prespecified paralytic case definition. Let V be the subset attributable to vaccine virus. For these same reported cases and window,
+Let $P$ denote the number of early recipient reports meeting a prespecified paralytic case definition, and let $V$ denote the subset attributable to vaccine virus. Within the same reported cases and observation window,
 
 $$
 r_{\mathrm{paralytic}} = 10^6 P/N, \qquad r_{\mathrm{VAPP}} = 10^6 V/N, \qquad 0 \le V \le P \le R.
 $$
 
-Each adjudicated recipient case contributes 3.45 per million in Kochs or 3.57 in Wilson. If every early recipient report were confirmed as paralytic and vaccine-caused, the respective rates would be 55.2 and 60.7. These are ceilings **within those reports**. Missed cases or a different onset window could change the population estimate. The aggregates supply no defensible positive lower bound for V.
+Each adjudicated recipient case shifts the rate by 3.45 per million in Kochs’s account and 3.57 per million in Wilson’s account. If every early recipient report represented confirmed vaccine-caused paralysis, $r_{\mathrm{VAPP}}$ would reach 55.2 or 60.7 per million, respectively. Those figures act as upper ceilings within the published early reports (subject to change if cases were missed or if onset windows were redefined), whereas the aggregate counts provide no positive lower bound for $V$.
 
-## Competing explanations
+Placing these numbers alongside later oral poliovirus vaccine experience gives context to the West Berlin signal. Typical recipient VAPP rates for Sabin OPV are roughly 0.3 to 1 per million first doses, so the West Berlin early-report ceiling of 55.2 to 60.7 per million is roughly two orders of magnitude higher; even if only a minority of the 16 or 17 early recipient reports represented confirmed vaccine-caused paralysis, the resulting rate would still substantially exceed Sabin benchmarks. Alongside the sharp post-campaign cluster and Wilson’s crude 15-fold recipient-to-unvaccinated rate ratio, that order-of-magnitude gap is consistent with the historical judgment that the Cox–Lederle strain was insufficiently attenuated, which is why it never entered widespread use after the West Berlin campaign.
 
-Kochs questioned direct vaccine causation. Raettig, as quoted by Wilson, proposed that vaccination precipitated disease during concurrent wild-virus infection. Wilson pointed out that rare direct disease could arise in a small susceptible group. Wyatt proposed that temporary host susceptibility, possibly related to thalidomide, could explain disease associated with vaccine-like virus. His opening excerpt does not establish individual drug exposure or causation.
+## Competing causal hypotheses
 
-A temporal association, a campaign-attributable excess and paralytic disease caused by vaccine virus are distinct claims. Recovery of vaccine-like virus after vaccination alone cannot resolve them. The 1914 Berlin children’s home outbreak in Wyatt’s 1978 genotypes paper involved an entirely different population and exposure.
+Contemporary and later authors drew incompatible conclusions from the same aggregate episode. Kochs (1962) questioned direct causation by the vaccine, whereas Raettig (as summarized by Wilson 1967) proposed that vaccination precipitated clinical disease during concurrent wild-virus infection. Wilson (1967) noted that rare direct vaccine-induced disease could also arise within a small susceptible subgroup. Wyatt (1983), extending a hypothesis he had previewed in his 1978 genotypes paper ([wyatt-model.md](wyatt-model.md)), suggested that temporary drug-induced host susceptibility, possibly involving thalidomide, could explain poliomyelitis associated with vaccine-like virus; however, the available 1983 opening excerpt does not establish individual drug exposure or causation.
 
-## Priorities for reanalysis
+Temporal association with vaccination, campaign-attributable excess reports, and paralytic disease caused by vaccine virus are distinct inferences that recovery of vaccine-like virus after vaccination alone cannot resolve. The May 1960 West Berlin OPV campaign is also unrelated to the 1914 Berlin children’s home outbreak of congenital syphilis discussed in Wyatt’s 1978 genotypes paper, which occurred 46 years earlier in a different population and exposure setting.
 
-1. Reconcile the [original reports](bibliography.md#west-berlin-sources) against dates of administration and symptom onset. Define follow-up from each recipient’s actual vaccination date and a separate exposure window for contacts.
-2. Separate nonparalytic illness, acute paralysis, residual deficits at follow-up, deaths and missing outcomes. Record clinical definitions and changes between reporting systems.
-3. Link clinical outcomes to available historical laboratory classifications and competing diagnoses. Keep indeterminate cases visible. Report strict and inclusive estimates separately.
-4. Recover vaccination coverage, prior immunity and background incidence by age and calendar period. Estimate excess paralytic disease separately from adjudicated vaccine-virus disease.
-5. Report recipient risk per vaccinee, contact burden per vaccinee and, only where exposed contacts can be counted, risk per contact.
+## Evidence required for a primary reanalysis
 
-The immediate priority is the clinical breakdown of the 16 or 17 recipient cases. It matters more than the modest difference in campaign size.
+Recovering a defensible VAPP estimate from the 1960 West Berlin campaign would require extracting five elements from the [primary reports](bibliography.md#west-berlin-sources):
+
+1. Individual dates of vaccine administration and symptom onset, reconciling Kochs (1961, 1962) and Raettig (1962) so that recipient follow-up is measured from each person’s vaccination date and contact exposure is defined on a separate window.
+2. Clinical classification separating nonparalytic illness, acute paralysis, residual deficits at follow-up, deaths, and missing outcomes, together with any changes in case definitions across reporting systems.
+3. Linkage of clinical outcomes to historical laboratory classifications and competing diagnoses, retaining indeterminate cases transparently and reporting strict and inclusive VAPP estimates separately.
+4. Age- and calendar-stratified vaccination coverage, prior immunity, and background incidence, allowing excess paralytic disease to be estimated separately from adjudicated vaccine-virus disease.
+5. Distinct reporting of recipient risk per vaccinee, contact burden per vaccinee, and—only where exposed household or close contacts can be enumerated—attack rate per exposed contact.
+
+Because each adjudicated recipient case shifts the estimate by roughly 3.5 per million, establishing the clinical and virological breakdown of the 16 or 17 early recipient cases has far greater leverage on the VAPP rate than resolving the modest difference between 280,000 and 290,000 vaccinees.

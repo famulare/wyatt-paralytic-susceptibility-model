@@ -1,271 +1,198 @@
-# Wyatt’s two-allele model of paralytic polio
+# Wyatt’s Two-Allele Model of Susceptibility to Paralytic Poliomyelitis
 
 [Overview](README.md) · [Bibliography](bibliography.md) · [West Berlin](berlin-cox.md)
 
-A child who meets poliovirus early might acquire immunity before becoming capable of paralysis. The same person, first infected a decade later, might have a much worse outcome. That is the insight connecting forty years of H. V. Wyatt’s writing. His boldest move was to assign the timing of that change to the number of copies of a single allele.
+Between 1974 and 2015, H. V. Wyatt developed a single-locus genetic model to explain why paralytic poliomyelitis clustered in particular families while sparing young children relative to older residents during virgin-soil outbreaks. This document reconstructs Wyatt’s argument across the eleven publications in the [bibliography](bibliography.md) and evaluates it within the evidence he assembled, separating published counts and claims from conditional derivations and sensitivity checks implied by his own assumptions. The primary outbreak reports cited by Wyatt have not yet been independently re-abstracted; the goal here is to identify which elements of his case warrant returning to those primary records and which rely on post hoc calibration or unmodeled ascertainment.
 
-> **Verdict.** Revisit the epidemiology. Keep the single locus as a restrictive hypothesis that can fail. Neither the allele frequency nor the 26% plateau is established.
+## The genetic model and its historical origin
 
-## Three claims with different levels of support
+Wyatt’s central conceptual move in *Medical Hypotheses* (1975, Part I, p. 35 and Table 2) was to separate three states that epidemiological summaries ordinarily merged: immunological non-immunity, inherited genotypic susceptibility, and age-dependent phenotypic expression. In his framework, an individual carrying a genetic susceptibility allele who encountered poliovirus (whether a wild avirulent strain or a vaccine strain) before developing phenotypic susceptibility would acquire lifelong immunity without paralysis. Wyatt referred to this timing as "the race for immunity" (Part II, p. 27) and used it to explain why pre-vaccine Western populations experienced roughly one paralytic case per 1,000 infections rather than the 26% ceiling his model predicted for unimmunized adults (1974, p. 784). Citing serological evidence that poliovirus swept Narssak, Greenland five times without recognized outbreaks, he argued that silent endemic circulation immunized most carriers before age 5, and that the historical transition from "infantile paralysis" to "poliomyelitis" reflected a shift from early-expressing homozygotes to unimmunized heterozygotes as improved sanitation delayed first infection (Part I, pp. 38–39, Table 3).
 
-| Claim | What the evidence supports |
-| --- | --- |
-| Age modifies the clinical outcome | Several outbreaks show a striking rise in reported paralysis with age within a community. The size of that rise per primary infection is uncertain. |
-| Risk runs in families | Twins, repeated attacks in different siblings across epidemics and relatedness in Malta make persistent family differences worth investigating. Shared conditions can also persist. |
-| One allele explains both | The two endpoints helped generate the hypothesis. The pedigree tests often condition on the wrong set of families. The 1978 extension adds a distinct, more vulnerable prediction. |
+The specific genetic structure arose from a contradiction between familial pedigree studies and virgin-soil epidemics (Part I, pp. 36–38, Fig. 1, Table 1). Earlier geneticists—including Addair and Snyder (McDowell County, West Virginia), Aycock, Herndon and Jennings, and Reedy—had inferred a single autosomal recessive gene acting in early childhood. In the West Virginia kindred, all 29 paralytic cases over 50 years occurred in 25 related families, with a childhood attack rate near 18% (all under age 2 in Part I, p. 36; cited as 19% across 27 cases under age 3 in 1974, p. 784). In the 1948–49 Chesterfield Inlet virgin-soil outbreak, however, where maternal antibody was absent, only 2 of 53 children aged 0–4 were paralyzed (3.8%) compared with 55 of 222 individuals aged 5 and older (24.8%), a pattern mirrored across eight virgin-soil outbreaks compiled in Part I Table 1 (p. 40). If Arctic populations were simply genetically enriched isolates comparable to the West Virginia kindred, as Sabin had suggested, their non-immune young children should not have been spared.
 
-This reconstruction evaluates the eleven papers in the [Wyatt bibliography](bibliography.md) on their own terms. The calculations below distinguish what Wyatt reported from new consequences of his assumptions. The primary outbreak reports have yet to be independently abstracted.
+To reconcile both observations, Wyatt replaced simple childhood recessiveness with a single dominant allele $+$ at frequency $p$ (with $q = 1 - p$) whose phenotypic onset depended on gene dosage (Part I, p. 38). Under Hardy–Weinberg equilibrium, random mating, complete infection by a sufficiently virulent strain in previously non-immune hosts, and no special modifying factors, the three genotypes map onto distinct clinical trajectories:
 
-## How 2% became 26%
-
-Wyatt found two age patterns that appeared incompatible until he separated inherited susceptibility, its expression and acquired immunity.
-
-Earlier pedigrees suggested recessive inheritance in young children. In a West Virginia kindred, 29 cases clustered in related families and the childhood rate was about 18%. Yet in the 1948 Chesterfield Inlet epidemic, only 2 of 53 young children were paralysed while 55 of 222 older people were. If the whole community was unusually susceptible, why were so many children spared?
-
-### His solution was age-dependent dominance
-
-Let p be the frequency of the + allele and q = 1 − p. In a randomly mating population at Hardy–Weinberg equilibrium, the three genotype fractions are fixed once p is known. Wyatt assumes a sufficiently virulent infection in a previously nonimmune host, with no unusual modifying factors.
-
-| Genotype | Frequency at p = √0.02 | Proposed course under ordinary conditions |
+| Genotype | Population frequency at $p = \sqrt{0.02}$ | Proposed course under ordinary conditions |
 | --- | --- | --- |
-| ++ | p² = 2.00% | Susceptibility develops early, essentially complete by age 2–3. |
-| +− | 2pq = 24.28% | Later onset, with full expression around age 10. |
-| −− | q² = 73.72% | Protected from paralysis, still able to become infected and immune. |
+| $++$ | $p^2 = 2.00\%$ | Early phenotypic expression, essentially complete by ages 2–3. |
+| $+-$ | $2pq = 24.28\%$ | Delayed phenotypic expression, rising after age 5 to full expression near age 10. |
+| $--$ | $q^2 = 73.72\%$ | Protected from paralysis while remaining infectable and capable of acquiring immunity. |
 
-The ideal early risk is $Y = p^2$. The mature risk is $A = p^2 + 2pq = 2\sqrt{Y} - Y$. If Y = 1.9%, A = 25.67%. Rounding Y to 2% gives 26.28%. This is a real constraint. No second parameter is needed for the mature endpoint once those assumptions are accepted.
+Under these assumptions, the ideal early risk is $Y = p^2$ and the mature risk is $A = p^2 + 2pq = 2\sqrt{Y} - Y$. Setting $Y = 1.9\%$ yields $A = 25.67\%$, and rounding $Y$ to $2\%$ yields $A = 26.28\%$, leaving no second free parameter to tune the mature plateau once Hardy–Weinberg equilibrium and complete penetrance are assumed. As a purely mathematical property of the square-root mapping, $2\sqrt{Y} - Y$ compresses a wide relative range of small early rates into a fairly narrow mature band: any early risk $Y$ between 1.5% and 2.5% maps onto a mature risk $A$ between 23.0% and 29.1%, so agreement with adult attack rates in the mid-20% range does not tightly pin down $p$.
 
-### Which observation came first?
+The publication history shows that this numerical agreement functioned as a hypothesis-generating calibration rather than an independent out-of-sample prediction. In his 1974 *Lancet* hypothesis paper (p. 784), Wyatt worked backward from Chesterfield Inlet’s ~25% over-5 rate by assigning it to heterozygotes alone ($2pq = 0.25$, whose low-frequency root gives $p = 0.1464$ and $p^2 = 2.14\%$, rounded to 2%, 24%, and 74%), and checked the resulting 2% figure against Chesterfield children (2/53), New York City (1.9%, or 2,062 cases in 2–3-year-olds), and Middletown (2.3%). In the same 1974 paper he noted that he had first proposed the analysis at the National Institutes of Health in 1971 and cited the October 1972 Connecticut school outbreak (9/38 = 24%). In 1975 Part I (pp. 35–40), he reversed the direction, starting from the 1916 New York City peak of 1.9% (rounded to 2%) to derive a 26% mature ceiling and comparing it against Chesterfield Inlet’s 25%.
 
-**1974, The Lancet.** Wyatt starts from Chesterfield’s roughly 25% older rate, assigns it to heterozygotes and recovers about 2% homozygotes. Solving 2pq = 0.25 on the low-frequency branch gives p² = 2.14%. He already knows the New York figure. He dates the idea to NIH in 1971.
+Two internal inconsistencies in those papers reinforce that the fit was approximate. First, Part I (p. 38) and the text of Part II (p. 26) compare Chesterfield Inlet’s 25% rate as though it applied to people over age 10, whereas the 1974 paper (p. 784) and Part II Appendix 1 (p. 30) tabulate 55/222 for ages 5 and older, a band that spans much of the proposed heterozygous transition (Part I Fig. 1C plots ages 5–9 already near 23% and ages 10–19 near 32%). Solving $1 - q^2 = 55/222$ directly for all carriers yields $p^2 = 1.76\%$. Second, the 1974 *Lancet* text contains dating slips relative to Parts I and II, printing 1917 for the 1916 New York City epidemic (citing Lavinder, Freeman, and Frost 1918), 1949 for the winter 1948–49 Chesterfield Inlet outbreak (which also appears as 1949 in Part I Table 1), and 1970 for the 1971 Staphorst outbreak.
 
-**1975, Part I.** He now starts from the 1916 New York peak and compares the sum of both susceptible classes to Chesterfield. Part I describes the comparison as over 10. Part II tabulates 5+, which includes much of the proposed transition. If the observed 55/222 represents all carriers, it implies p² = 1.76%.
+## Epidemic denominators and attack-rate calibration
 
-> **Consequence.** The numerical agreement is a compact description of observations already in hand. Reading only the 1975 argument makes it look much more predictive than the publication history allows.
+Wyatt’s model specifies the probability of paralysis given primary infection in a previously non-immune host exposed to a virulent strain, whereas historical epidemic reports generally tabulate cases divided by resident population. For a given age group and outbreak, an observed resident attack rate can be decomposed as
 
-_Sources • The immunity gap (1974), p. 784. Part I, pp. 35–40 and Figs. 1–3. Part II, pp. 23, 30–31. Genotypes (1978), pp. 37–38. We use the 1916 and 1948 outbreak dates in Parts I–II. The 1974 text gives different years._
+$$
+R = s \times i \times r \times d,
+$$
 
-## What does an epidemic denominator mean?
+where $s$ is the non-immune fraction, $i$ is the probability of infection given non-immunity, $r$ is the probability of paralysis given primary infection (incorporating strain virulence and exposure conditions), and $d$ is the probability of detection given paralysis, assuming accurate classification and protection of immune individuals.
 
-Wyatt wants the fraction who would be paralysed if everyone in a group were nonimmune and experienced an adequate exposure. Most records give cases divided by residents.
+Because each factor can vary with age, anchoring the model on the 1916 New York City peak of 1.9% among 2-year-olds depends heavily on assuming near-complete infection and ascertainment. Wyatt reasoned that earlier epidemics in 1911–12 immunized older children while leaving 2-year-olds largely non-immune (Part I, p. 38), but that argument does not establish what proportion of 2-year-olds were infected during 1916. Writing $e = s \times i \times d$ and holding the 1.9% observed rate and complete early phenotypic expression fixed illustrates how sensitive both $p$ and the implied mature plateau are to incomplete exposure:
 
-For one age and outbreak, write the observed attack rate as R = s × i × r × d, where s is the nonimmune fraction, i is the infection probability given nonimmunity, r is the paralysis risk given that infection, and d is detection given paralysis. This shorthand assumes accurate classification and protection of immunes. Virus and exposure characteristics can enter r. Each factor may vary with age.
-
-### The New York assumption does most of the work
-
-Wyatt reasons that earlier epidemics may have immunised older children while leaving two-year-olds largely untouched. That makes them a plausible group to study. It does not establish how many were infected in 1916. Take the 1.9% rate literally, assume the early phenotype is complete and write e = s × i × d.
-
-| Illustrative e | Early risk 1.9% / e | Inferred p | Implied mature risk |
-| --- | --- | --- | --- |
+| Assumed $e = s \times i \times d$ | Implied early risk ($1.9\% / e$) | Inferred allele frequency $p$ | Implied mature risk ($2p - p^2$) |
+| --- | ---: | ---: | ---: |
 | 100% | 1.90% | 13.8% | 25.7% |
 | 80% | 2.38% | 15.4% | 28.4% |
 | 50% | 3.80% | 19.5% | 35.2% |
 
-Sensitivity calculation only. These are alternative assumptions about the same New York observation, not estimates of exposure. The mature column assumes full expression and ideal exposure there.
+These figures are recalculated sensitivity checks on the same New York observation rather than empirical estimates of exposure.
 
-### He knew the problem and tried to correct it
+Wyatt recognized this denominator problem and attempted serological corrections for three outbreaks in Part II Appendix 1 (pp. 30–31). In Middletown, New York (1952, note 19), 8 paralytic type 1 cases gave an unadjusted rate of 0.57% among children aged 1–4; because 21 of 86 sampled children (~1/4) carried type 1 antibody, Wyatt divided by one quarter to obtain 2.3%. In Ketchikan, Alaska (1952, note 22), 5 cases among an estimated 775 children gave 0.65%; dividing by the 32% seropositive (which Wyatt rounded to one third) yielded 2%. In Nebraska (1952, Wehrle et al., note 8), dividing a raw rate of 1.29% by 60% antibody positivity gave 1.8% at age 1 and 2.1% at age 2. Such adjustments recover risk per primary infection only if post-outbreak seropositivity identifies infections acquired during that specific epidemic rather than prior immunity, and if the serological sample is representative and appropriately timed; pre-existing immunity and newly acquired infection push the inferred denominator in opposite directions, and the footnotes do not establish that distinction.
 
-**Middletown, 1952.** Eight cases yield 0.57% of children aged 1–4. With type 1 antibody in 21/86 sampled children, Wyatt divides by about one quarter to get 2.3%. **Ketchikan, 1952.** Five cases in an estimated 775 children give 0.65%. Dividing by the 32% seropositive yields 2.0%.
+Outcome selection introduces a second bias across the epidemic compilation. In Part II (pp. 23–24, Appendix 1), Wyatt prioritized outbreaks believed to have reached nearly all residents, and in institutional series he treated the occurrence of enough illness to warrant publication as evidence that many residents were non-immune. Selecting outbreaks partly on high observed attack rates makes the calibration asymmetric: low rates can readily be attributed to incomplete exposure, whereas high rates either anchor the upper plateau or motivate appeals to local genetic enrichment or modifying factors.
 
-Those adjustments answer the right question if measured seropositivity identifies infections in that epidemic. The footnotes do not establish that identity. Earlier immunity, timing of sampling and representativeness matter. A positive antibody measurement can indicate prior protection or a new infection, with opposite implications for the denominator.
+## Outbreak comparisons and high-rate anomalies
 
-### There is also selection on the outcome
+Within-outbreak age contrasts constrain the model more tightly than cross-outbreak comparisons because residents share the same epidemic strain and reporting system. The table below summarizes Wyatt’s principal outbreak series from Part II (pp. 25–31, Tables 2 and 6, Appendix 1), paired with descriptive binomial Wilson 95% intervals that ignore household clustering and outbreak selection.
 
-Part II favours outbreaks thought to have reached nearly everyone. In institutions, Wyatt explicitly treats enough illness to merit a report as evidence that many were nonimmune. High attack rates thereby help select observations used to estimate the high end of risk. A low rate can be explained by missed exposure, while a high one invites a special population or modifier.
-
-_Sources • Part I, p. 38. Part II, pp. 23–24, Appendix 1 and notes 7, 8, 18, 19 and 22, pp. 30–31. Genotypes, p. 38. Symbols and sensitivity calculations are new. The original articles behind the outbreak summaries have not been reabstracted._
-
-## Which outbreaks put the model at risk?
-
-The strongest comparisons preserve an age contrast within one outbreak. The weakest treat almost any intermediate rate as a successful prediction.
-
-| Population | What Wyatt reports | Interpretation |
+| Outbreak | Published or reconstructed figures | Evidentiary assessment |
 | --- | --- | --- |
-| Chesterfield Inlet, 1948 | 0–4 years, 2/53 = 3.8% · 5+ years, 55/222 = 24.8% | A 6.6-fold contrast. Illustrative 95% intervals are 1.0–12.8% and 19.6–30.9%. The younger group gives little precision. Both informed the model. |
-| Greenland, 1932 and 1953 | 4% vs 25% in 1932 · 2% vs 20% in 1953 | Important geographic recurrence. For 1932 he turns a description of very few infant cases into two of 55 and estimates the age structure. |
-| St Paul Island, 1954 | 2%, 8%, 22% at ages 0–4, 5–9, 10–14 | Best three-band illustration of the proposed shape. The definition includes tentative signs. No specific slope was fixed for the middle band. |
-| Connecticut, 1972 | 9/38 = 23.7%, ages 12–17, unvaccinated team members | Potentially later than the idea. The 95% interval is 13–39%. The subgroup is already known in 1974. In 2000 Wyatt describes it as unvaccinated pupils. |
-| Other institutions | 5/31 older Scouts, 48/489 across three schools, about 25/352 nurses | A wide range, about 7–16%. Differences in immunity, ages and classification make these weak tests of a common plateau. |
+| Chesterfield Inlet, 1948–49 | 0–4 years: 2/53 = 3.8% (95% CI 1.0–12.8%); 5+ years: 55/222 = 24.8% (95% CI 19.6–30.9%). | A 6.6-fold age contrast, though the younger denominator yields wide uncertainty and both rates informed the original model. |
+| Greenland, 1932 and 1953 | 4% (0–4) vs. 25% (5+) in Sukkertoppen (1932); 2% (0–5) vs. 20% (6+) across three villages (1953). | Geographic recurrence of the age gradient, but heavily reconstructed: for 1932, Wyatt converted a qualitative report of very few infant cases into an assumption that 2 of the 55 total cases across all ages were aged 0–4, and for both years he estimated age-group denominators by assuming 36% of residents were under 12 with uniform annual cohorts (Appendix 1, notes 3–4). |
+| St. Paul Island, 1954 | 2% (0–4), 8% (5–9), and 22% (10–14) across 143 cases. | Best three-band illustration of the proposed age gradient, though the case count includes "tentative signs suggestive of poliomyelitis" (Appendix 1, note 2) and the model did not fix a specific slope for ages 5–9. |
+| Connecticut, 1972 | 9/38 = 23.7% (95% CI 13.0–39.2%) among unvaccinated 12–17-year-old football and soccer team members at a Christian Science school. | Postdated Wyatt’s 1971 NIH formulation but was already known before the 1974 paper appeared; in 2000 (p. 782), Wyatt broadened the description of this subgroup to "unimmunised pupils at a school in New England". |
+| Institutional series (Part II Table 2) | 5/31 (16%) Boy Scouts aged 12–18; 46/489 (9.4%) across three schools (Broadstairs 1926: 26/273; Sevenoaks 1929: 7/56; St. Mark’s 1936: 13/160); ~25/352 (~7%) nurses in the 1934 Los Angeles Hospital outbreak. | Intermediate rates (~7–16%) reflect heterogeneous ages, prior immunity, and definitions and provide weak tests of a common 26% plateau. Wyatt mis-summed the three school counts as 48/489 (10%) in Table 2, listed the 1934 nurses outbreak under Gilliam’s 1938 publication year, and noted in footnote f that John R. Paul doubted it was typical poliomyelitis. |
 
-### The inconvenient high rates carry more information
+Unexpectedly high attack rates in young children pressure the model more severely than low rates because incomplete exposure can only attenuate an observed rate downward. In Part II (pp. 25–26, Table 6), Wyatt explicitly noted two early-childhood observations that his model could not explain: 17% paralytic attack rate among 65 infants under age 1 across four Israeli communal settlements in 1950, and 6% among children aged 0–4 in the waterborne 1952 Huskerville, Nebraska outbreak, where 10 of 12 cases occurred in different families.
 
-A low observed rate can always be attenuated by incomplete infection. An unexpectedly high rate is harder to reconcile with a ceiling. Wyatt flags **17% in 65 infants** in four Israeli settlements and **6% at ages 0–4** in Huskerville. In the latter, ten of twelve cases were in different families. He explicitly leaves these observations unresolved.
+In the 1963 Marshall Islands outbreak (Part II, p. 26, Table 6), Wyatt reported 22.5% paralysis at ages 1–4 across three atolls (Rongelap, Ujae, and Ujelang; 213 children aged 0–9, with 12% under age 1 and 16% at ages 5–9) compared with 7.3% at ages 1–4 elsewhere (3,372 children aged 0–9). He attributed the excess to inbreeding or chance matings producing unusually frequent $++$ homozygotes. Holding the allele frequency fixed at $p = 0.141$, however, even complete inbreeding ($F = 1$) caps the expected $++$ frequency at $p^2 + Fpq \le p = 14.1\%$. Although an expectation bound is not a hard ceiling on a finite sample and the 1–4 band includes four-year-olds, reaching 22.5% in expectation through homozygotes alone requires a higher local allele frequency or earlier phenotypic expression among heterozygotes.
 
-On three Marshall Islands atolls he reports 22.5% at ages 1–4, versus 7.3% elsewhere. He proposes unusually frequent ++ children. But holding p = 0.141 fixed, even maximal inbreeding gives an expected ++ frequency of only p² + Fpq ≤ p = 14.1%. Reaching 22.5% in expectation needs some additional change, such as a different local allele frequency or earlier expression in heterozygotes.
+## Household clustering and family ascertainment
 
-> That last calculation concerns the expectation, not a hard limit on a small sample. The age band also includes four-year-olds. It shows what follows if, as Wyatt suggests here, the high rate is attributed entirely to homozygotes.
+In Part II (p. 23), Wyatt aimed to reconcile three classic household patterns under Mendelian transmission: rare families in which every child was paralyzed, the overwhelming predominance of single-case families (such as 8,331 of 8,709 case families in 1916 New York City), and families in which one adult was paralyzed while all children remained unaffected (such as Wickman’s 46-year-old father with nine unaffected children).
 
-_Sources • Part II, pp. 25–31, Tables 2 and 6, Appendix 1 notes 2–4 and 18. The immunity gap, p. 784. Ending polio immunisation, pp. 781–782. Wilson intervals are simple binomial descriptions, ignoring family clustering and selection._
+Starting from random parental matings in Part II Table 1 (p. 27), at $p = \sqrt{0.02}$ approximately 6.91% (rounded by Wyatt to ~7%) of couples can produce a $++$ child and 45.66% (used by Wyatt as 45%) can produce at least one carrier child. Dividing $p^2 = 2\%$ by ~7% yields 29%, and dividing 26% by ~45% yields 58%. Those percentages, however, describe expected outcomes among offspring of genetically eligible couples rather than among families ascertained because a child was paralyzed.
 
-## How selecting families changes the answer
+Once a family enters a dataset because at least one child has polio, ascertainment conditioning inflates the raw proportion of affected children even without any familial effect. Under independent risk $r$ per child, the expected affected fraction in a two-child family conditioned on having at least one case is $r / [1 - (1 - r)^2] = 1 / (2 - r)$, which equals 50.5% at $r = 2\%$; in a three-child family it is 34.0%. Because the index case supplies much of the numerator, raw affected proportions within ascertained case families cannot separate genetic transmission from ascertainment bias unless the analysis conditions on the proband and evaluates secondary outcomes in the remaining siblings (including unaffected siblings).
 
-Wyatt made a serious attempt to derive household patterns from Mendelian transmission. The difficulty is specifying exactly how a family got into the sample.
-
-Part II’s Table 1 starts with random parental matings. Roughly 7% of couples can have a ++ child and 45% can have a child with at least one +. Dividing 2% by 7% and 26% by 45% gives his 29% and 58%. These describe offspring of genetically eligible couples. A family observed because a child was paralysed has passed additional filters.
-
-### A thought experiment with exactly two children
-
-At independent risk r, the expected affected fraction in a two-child family selected for at least one case is r / [1 − (1 − r)²] = 1 / (2 − r). At 2% risk that is already 50.5%. With three children it is 34.0%. Neither calculation uses a family effect. The higher the fraction contributed by the index case, the less the raw percentage can tell us.
-
-| Wyatt’s comparison | What it actually tests |
+| Wyatt’s household comparison (Part II) | Evaluation of ascertainment and test structure |
 | --- | --- |
-| Chesterfield, 57 observed vs 59–60 predicted cases | The 55 older cases helped set the rate. Table 8 also compares 30 expected affected families with a range of 18–29. Six adult-only singletons match at least six observed under an assumed family composition. |
-| Nebraska, 10/41 families with all children affected vs 22.5% expected | Wyatt uses the sizes of observed case families but weights parental types largely as if simply eligible. The chance of ascertainment varies by mating and family size. The reported 54% of children affected uses the same families. |
-| New York, 1916, 4.3% of case families with multiple cases vs 3.95% | Appendix 2 uses observed age rates and British birth spacing. A modeled 13.6% is multiplied by 29%. This is a rough calibration comparing two cases with two or more. |
-| New York, 1950–53, 32% vs 41% by age | Table 3 counts initial cases, including nonparalytic illness. The cleaner subsequent paralysis figures are 8/1,061 versus 18/1,253. The ratio is 1.91, approximate 95% interval 0.83–4.36. |
+| Chesterfield Inlet (Table 8): 57 observed vs. 59–60 predicted cases; 18–29 observed vs. 30 predicted affected families (of 66); at least 6 vs. 6 single-adult, zero-child case families. | The 55 older cases helped set the model rate. The single-adult counts refer to multi-person households (sizes 2, 3, 4, 5, 5, and 5 in Peart’s Table III) with one paralyzed adult and no paralyzed children, matched under an assumed household composition. |
+| Stromsburg, Nebraska, 1909–10 (Tables 3–4, 8): 10/41 (24.4%) case families with all children affected vs. 22.5% expected; 84/156 (54%) children in case families affected. | Wyatt used the observed case-family size distribution but weighted parental mating types roughly by population eligibility rather than by mating- and size-dependent ascertainment probabilities. |
+| New York City, 1916 (Appendix 2): 4.3% multiple-case families (378/8,709) vs. 3.95% modeled. | Wyatt restricted the model to two-child families using British 1900–09 birth spacing and New York age rates to estimate 13.6% of case families with both children in the susceptible window, then multiplied by 29% concordance, yielding a rough calibration comparing two-case model outputs against two-or-more-case observations. |
+| New York State, 1950–53 (Table 3 and p. 25): 32% (767/2,408) affected in younger-case families vs. 41% (1,481/3,651) in older-case families (ages 5–15). | Table 3 counts initial cases, including index cases and nonparalytic illness. The cleaner comparison in the same text—subsequent paralytic cases among household contacts—is 8/1,061 (0.75%) under age 5 vs. 18/1,253 (1.44%) at ages 5–14, a rate ratio of 1.91 (approximate 95% CI 0.83–4.36, unadjusted for household clustering). |
 
-### The useful comparison
+Fitting the marginal 2% and 26% age endpoints also cannot by itself identify a Mendelian locus: two independent, non-inherited binary factors each occurring with probability $p$ generate identical early ($p^2$) and mature ($2p - p^2$) risks if both are required early and either suffices later. The genetic hypothesis is distinguishable only through its conditional transmission predictions across siblings and generations.
 
-Measure the outcome in the other sibling after specifying the index child, ages, exposure and immune history. Include unaffected siblings.
+## Conditional sibling recurrence and twin concordance
 
-> **Why the fit cannot identify a gene.** Two independent, noninherited binary traits with probability p give the same endpoints if both are needed early and either suffices later. The Mendelian claim adds predictions across generations.
+In the limiting case of Wyatt’s model—random mating, $p = \sqrt{0.02}$, two fully exposed non-immune siblings, an early interval in which only $++$ expresses paralysis, and a mature interval in which both $++$ and $+-$ express paralysis—the age of a designated affected index sibling tightly constrains parental genotypes and therefore the other sibling’s recurrence probability. These conditional genetic predictions (newly derived from Wyatt’s assumptions, rather than empirical household risk estimates) are summarized below:
 
-_Sources • Part II, pp. 23–29, Tables 1, 3, 4 and 8, Appendix 2, pp. 31–32. Calculations here assume fixed family size for illustration. The rate-ratio interval uses the log approximation without adjustment for household clustering._
-
-## What the model actually predicts for siblings
-
-In the limiting case Wyatt had in mind, the age of the first affected child changes what we can infer about both parents. That is a much stronger test than the pooled attack rate.
-
-Assume random mating, p = √0.02, and two fully exposed, nonimmune siblings. Define “early” as the interval when only ++ expresses paralysis, and “mature” as the interval when all carriers do. Select a designated affected child, then ask about the other sibling.
-
-| Affected index | Other sibling early | Other sibling mature |
-| --- | --- | --- |
-| Early, therefore ++ | 32.6% | 81.6% |
-| Mature, therefore ++ or +− | 6.2% | 61.7% |
+| Designated affected index sibling | Other sibling early (only $++$) | Other sibling mature ($++$ or $+-$) |
+| --- | ---: | ---: |
+| Early ($++$) | 32.6% | 81.6% |
+| Mature ($++$ or $+-$) | 6.2% | 61.7% |
 | Population baseline | 2.0% | 26.3% |
 
-**Derivation.** With a ++ index, each parent transmitted +. The other parental allele is + with probability p, so the chance of transmitting + again is (1 + p)/2. Square it for an early sibling. For a mature sibling, exclude the chance both parents transmit −, giving 1 − (q/2)². Reverse the mixed-age comparison by Bayes’ rule. For two mature siblings, the chance both are −− is [q(1 + q)/2]², so recurrence is {1 − 2q² + [q(1 + q)/2]²} / (1 − q²).
+When an index child is early-affected ($++$), each parent necessarily transmitted a $+$ allele; each parent’s other allele is $+$ with probability $p$, so each transmits $+$ to a second child with probability $(1 + p)/2$, giving $[(1 + p)/2]^2 = 32.6\%$ for an early sibling and $1 - (q/2)^2 = 81.6\%$ for a mature sibling (excluding the chance that both parents transmit $-$). Reversing the mixed-age comparison by Bayes’ rule gives 6.2%, and for two mature siblings the probability that both are $--$ is $[q(1 + q)/2]^2$, yielding $\{1 - 2q^2 + [q(1 + q)/2]^2\} / (1 - q^2) = 61.7\%$.
 
-> **The particularly sharp prediction.** A paralysed ++ child implies two carrier parents. In a completely exposed and previously nonimmune family, both mature parents should be paralysed. A mature paralysed child requires at least one such parent. Prior immunity can break the clinical prediction. That makes the exposure history essential.
+The parent-child corollary is even sharper: a paralyzed early ($++$) child requires both parents to carry the $+$ allele, so in a fully exposed, previously non-immune family both mature parents should be paralyzed, whereas a mature paralyzed child requires at least one carrier parent. Prior parental immunity breaks this clinical signature, which makes documented exposure history essential for any segregation test.
 
-### The twin near-miss is more interesting than it looks
+Wyatt evaluated twin concordance from Herndon and Jennings (1951) in Part II (pp. 25–26, Table 5). Overall concordance was 36% (5/14) in monozygotic (MZ) twins versus 6% (2/33) in dizygotic (DZ) twins (printed by Wyatt as 100:16; exact 100:17). Because mean onset age differed between groups (4 years in MZ vs. 6 years in DZ), Wyatt restricted the comparison to pairs under age 8—excluding one concordant MZ pair and eight discordant DZ pairs—to obtain 4/13 (30.8%) versus 2/25 (8.0%), a pairwise ratio of 0.26 (two-sided Fisher exact $p = 0.154$), which he compared against his 29% figure.
 
-Wyatt reports 36% concordance in identical twins and 6% in fraternal twins. To reduce an age imbalance he excludes one identical and eight fraternal pairs. Under age eight, 4/13 versus 2/25 pairs are concordant (two-sided Fisher p = 0.154). He compares the ratio, 0.26, to 0.29.
+Evaluating the same under-8 data on a probandwise basis (counting each affected twin as a possible proband under complete ascertainment) gives 8/17 (47.1%) in MZ twins versus 4/27 (14.8%) in DZ twins, a DZ-to-MZ ratio of 0.315 that lies close to the 32.6% early recurrence prediction if incomplete penetrance and exposure losses act comparably across twin types. Even so, the sample contains only six concordant pairs in total, the age-8 cutoff was chosen retrospectively, some heterozygotes may already express risk before age 8, and Wyatt appealed to stochastic timing of phenotypic maturation (Part II, p. 26) to explain why MZ concordance itself was only ~30%. Furthermore, because any recessive model approaches 25% early sibling recurrence as $p \to 0$, small twin samples have little power to distinguish $p = 0.141$ from other recessive allele frequencies.
 
-If affected pairs were completely ascertained, counting each affected twin as a possible proband gives 8/17 versus 4/27. Their ratio, 0.315, is close to the early prediction of 0.326 if expression and exposure losses act comparably. That is a real compatibility check. Only six pairs are concordant, the age cut is retrospective, and some heterozygotes might already express risk.
+## The 1978 minor-illness extension
 
-Even as p approaches zero, early sibling recurrence approaches 25%. This comparison has little power to pick out p = 0.141 from other recessive models. Pairwise and probandwise concordance are different statistics.
+In *Abortive Poliomyelitis or Minor Illness as a Clue to Genetic Susceptibility* (1978, *Med. Microbiol. Immunol.* 166, 29–36), Wyatt introduced a separate, stronger hypothesis that was not entailed by his 1975 model (even Part I Fig. 3’s severity progression did not require every carrier to develop clinical illness upon infection). He proposed that carriers ($++$ or $+-$) whose sensitized lymphocyte clones had not yet reached the paralytic threshold experience minor (abortive) illness upon infection, while $--$ non-carriers remain largely asymptomatic.
 
-_Sources • Part II, pp. 25–26 and Table 5 on p. 28. The recurrence matrix and reinterpretation of twin concordance are new calculations. They are conditional genetic predictions, not estimates of risk in ordinary households._
+Let $G = 1 - q^2$ denote the carrier fraction and $f(a)$ the fraction of carriers expressing paralytic susceptibility at age $a$, conditioning on primary infection with mutually exclusive paralysis $P$ and minor illness $M$ (assuming other clinical grades are assigned consistently or reported separately). Three distinct models produce the same marginal paralysis curve $G f(a)$ while diverging sharply on minor and total clinical illness:
 
-## Does total clinical illness stay constant?
-
-**This is a separate hypothesis introduced in the 1978 minor-illness paper.** The 1975 model describes age-specific susceptibility to paralysis. It leaves the probability of minor illness unspecified. Even the progression through severity thresholds in Part I, Fig. 3, does not require every carrier to have symptoms on infection.
-
-Write $G = 1-q^2$ for the carrier fraction and $f(a)$ for the fraction of carriers expressing paralytic susceptibility at age $a$. Condition on the same primary infection and exposure assumptions throughout. Let $P$ denote paralysis and $M$ a mutually exclusive minor illness. In a simplified two-outcome representation, other clinical grades must first be assigned consistently or reported separately.
-
-| Hypothesis | Paralysis | Minor illness | Total clinical illness |
+| Model | Paralysis ($P$) | Minor illness ($M$) | Total clinical illness ($P + M$) |
 | --- | --- | --- | --- |
-| Core susceptibility model | $G f(a)$ | Unspecified | Unspecified |
-| 1978 extension, exact limit | $G f(a)$ | $G[1-f(a)]$ | $G$ |
-| Alternative with constant paralytic fraction $k$ | $G f(a)$ | $G f(a)(1-k)/k$ | $G f(a)/k$ |
+| Core 1975 susceptibility model | $G f(a)$ | Unspecified | Unspecified |
+| 1978 extension (exact limit) | $G f(a)$ | $G[1 - f(a)]$ | $G$ (constant with age) |
+| Constant paralytic-fraction alternative (fixed ratio $k$) | $G f(a)$ | $G f(a)(1 - k)/k$ | $G f(a)/k$ (rises in parallel with paralysis) |
 
-The extension treats unexpressed carriers as people who develop minor illness and assumes negligible illness among noncarriers. The alternative lets the probability of illness rise with age while keeping its severity distribution roughly fixed. It preserves exactly the same marginal paralysis curve. It cannot also confine all illness to carriers at full penetrance if $k<1$.
+The alternative model allows total clinical illness to increase with age while maintaining a stable severity distribution, preserving the marginal paralysis curve $G f(a)$ though unable to restrict all illness to carriers at full penetrance when $k < 1$.
 
-### St Paul Island, 1954
+St. Paul Island (1954) illustrates the tension between the 1978 extension and the constant-severity alternative (1978, p. 35; Part II Appendix 1, note 2). Wyatt himself flagged St. Paul Island as a poor fit:
 
-| Age | Part II polio series (1975) | Combined illness (1978) | Ratio of published rates |
+| Age group | Part II polio series (1975) | Combined illness (1978) | Ratio of published rates |
 | --- | ---: | ---: | ---: |
 | 0–4 | 2% | 4% | 50% |
-| 5–9 | 8% | Unreported here | — |
+| 5–9 | 8% | Unreported in 1978 | — |
 | 10–14 | 22% | 38% | 58% |
 | 0–14 | — | 25.5% | — |
 
-The adult population was already immune. The comparison ends in adolescence and cannot establish the adult endpoint. Part II, Appendix 1, note 2 includes tentative signs. The ratios above would estimate the fraction paralysed among symptomatic infections only if both reports cover the same denominators, the numerator is truly paralytic and the clinical groups are nested. The original case tables are needed to check those conditions. A severity fraction among cases also does not by itself establish a temporal progression from minor illness to paralysis.
+Because adults on St. Paul Island were already immune, the series stops at age 14 and cannot establish an adult plateau. Across childhood, however, the pooled 25.5% figure conceals a 9.5-fold rise in combined illness (4% to 38%) tracking an 11-fold rise in the polio series (2% to 22%), leaving their ratio near 50–58% (interpretable as the paralytic fraction among symptomatic infections only if both summaries share identical denominators and strictly nested definitions, given that the Part II series included tentative signs). Incomplete infection could depress the 0–4 rate, but it cannot push an expected 26% carrier ceiling up to 38%. This discrepancy challenges the 1978 sum-to-$G$ extension without testing the 1975 core model in isolation.
 
-The combined rate rises 9.5-fold while the polio series rises 11-fold. Their similar slopes suggest examining the transition from infection to clinical illness. Shared age variation in infection probability could also produce parallel population rates. The pooled 25.5% obscures the age gradient that matters for the 1978 extension. Incomplete infection could depress the young rate but cannot alone raise an expected 26% to 38%. Sampling and classification remain open questions. **This discrepancy does not test the original model in isolation.**
+Other tables in the 1978 paper show mixed support and a second ascertainment problem. In the population comparisons, Table 1 (p. 30) lists minor illness *alone*—65/244 (printed as 25%, actually 26.6%) and 182/686 (26.5%)—whereas only Table 2 (p. 30) tests combined illness directly (10/52 = 19% and 48/180 = 27%). Table 5 (p. 34) reports relatively stable age-specific totals across ages 1–4 and 5–9 in five communities (25/60, printed as 38% though actually 41.7%, vs. 35/85 = 41%) and in 60 non-polio families (5/54 = 9.3% vs. 7/90 = 7.8%). In the family analysis, Table 3 (p. 31) calculates that 71% of children in two-child families with at least one carrier are carriers (the exact value is 72.3%; Wyatt’s printed sub-table duplicates one genotype pair and sums to 98%), whereas Table 4 (p. 32) compiles nine studies of families selected for a *polio case*, totaling 908/1,433 (63.4%) children ill (the individual rows sum to 495 paralytic, 378 minor, and 35 unspecified = 908, despite a printed paralytic subtotal of 485). Wyatt acknowledged the 50–100% small-family ascertainment floor (p. 34); in a two-child family with a designated paralytic index case, even an independent 26.3% risk in the second child yields 63.1% ill overall, whereas an early $++$ index with an 81.6% carrier sibling predicts 90.8%, so the heterogeneous pooled studies fit neither limit cleanly.
 
-There is support elsewhere. Wyatt reports similar age-specific totals in several selected family series. His population comparisons mix minor illness alone (65/244 and 182/686) with combined illness (10/52 and 48/180). Only the latter directly test the sum.
+One subset in Table 4 (Horstmann, note b) avoids index-case contamination: removing 28 index cases from 42/54 leaves 14/26 (53.8%) susceptible household contacts ill, including 2 in the paralysis column and 12 with minor illness. Although that secondary proportion is elevated, the households remain case-selected and do not separate shared household exposure from inherited susceptibility.
 
-### The family comparison has a second selection problem
+## Pathogenesis, developmental exceptions, and modifying factors (1976–1979)
 
-Table 3 selects two-child families with at least one carrier, giving about 71% carriers. Table 4 instead collects families with a polio case, reporting 908/1,433 children ill (63.4%). Under independence a designated paralytic index plus one sibling with 26% illness risk already gives 63%. Under Wyatt’s early ++ index assumption the sibling has an 81.6% carrier chance, giving 90.8% ill including the index. The heterogeneous actual families fit neither simple design.
+Between 1976 and 1979, Wyatt extended the genetic model into a mechanistic theory of pathogenesis and added subgroups and physical modifiers to accommodate anomalous outbreaks.
 
-**A better clue.** In Table 4, note b, removing 28 index cases from 42/54 leaves 14/26 susceptible household contacts ill, including two paralytic cases. That warrants attention even without the index. The contacts are selected, and the study does not separate genes from household exposure.
+Part II (p. 26) had already identified the second-attack problem: if susceptibility persists for life, survivors of one paralytic episode should experience elevated risk upon exposure to a heterotypic serotype, yet clinical second attacks appear rare and relatively mild. Strictly, the joint probability of two attacks differs from conditional risk among exposed survivors, and clinical case series lack the exposed-survivor denominator needed to test either quantity directly. Meanwhile, Part I (pp. 38–39, Figs. 2–3) interpreted the mid-childhood dip in case fatality rate (CFR) as dilution: a small $++$ cohort progressing toward fatal disease is outnumbered by a much larger $+-$ cohort just entering milder paralytic susceptibility, before CFR climbs again in adulthood. At age 20, Wyatt illustrated this with assumed group-specific CFRs of 70% ($++$) and 15% ($+-$), yielding a weighted CFR of 19.2% (printed as 20%).
 
-_Sources • Abortive poliomyelitis, pp. 29–35, Tables 1–5, especially p. 35 for St Paul. Part II, Appendix 1, note 2. The 1978 Table 4 row counts sum to 495 paralytic plus 378 minor plus 35 unspecified, consistent with 908 despite the printed subtotal of 485._
+In *Is Poliomyelitis an Auto-Allergic Disease Triggered by Virus?* (1976, *Med. Hypotheses* 2, 262–268), Wyatt proposed a biological mechanism linking age progression to CNS injury: in genetically susceptible hosts, a clone of lymphocytes pre-sensitized to a sequestered motor-neuron self-antigen expands with age—rapidly in $++$ and slowly in $+-$—and must cross a virulence-dependent **CNS-invasion threshold** (Fig. 2, p. 263) before poliovirus can enter the CNS from blood via peripheral nerves, with larger clones crossing a **death threshold**. He supported this hypothesis with Wickman’s histology, CSF lymphocytosis, Bodian and Howe’s neuron-deprived thalamus experiment, Cutter vaccinees’ inverse incubation-versus-severity gradient (median 6.5 days for fatal or four-limb cases lengthening to 15 days for nonparalytic cases, Table 3), and the contrast between Kolmer’s 1935 two-dose monkey-spinal-cord vaccine (5/9 = 56% CFR with short post-second-dose incubations, interpreted as motor-neuron antigen boosting) and Cutter’s 1955 tissue-culture vaccine (60 cases, 8% CFR, Table 2). To resolve the second-attack paradox, he proposed that heavy motor-neuron antigen release during a paralytic first attack induces blocking antibody against the motor-neuron antigen, accounting for heterotypic resistance in monkey reinfection experiments (Bodian, Morgan) and for a ~5% CFR among 43 human second-attack cases following a paralytic first episode (2 deaths, mean age ~19 years, vs. ~16% expected, p. 266). No direct immunological measurements in these papers establish the proposed self-antigen, sensitized lymphocyte clone, or blocking antibody, and survival and reporting of repeat episodes are selective.
 
-## The children born after the epidemic
+In *Genetic Susceptibility to Wild and Vaccine Polio Virus: Genotypes and Their Frequency* (1978, *Med. Microbiol. Immunol.* 166, 37–42, Table 1), Wyatt cataloged genetic subgroups (immunodeficients, Cutter vaccinees, and OPV vaccine-associated cases) alongside threshold-lowering physical modifiers, while explicitly excluding tonsillectomy, the male excess, and pregnancy from the genetic model (p. 41). Two physical-modifier entries illustrate how the framework absorbed exceptions:
 
-Wyatt’s best contribution to the genetic question may be the records he assembled, decades after his initial hypothesis.
+- **Berlin, 1914 (1978, p. 40):** In a Berlin children’s home, 5 of 22 children aged 1–3 (23%) with congenital syphilis treated with repeated Salvarsan and Neosalvarsan injections developed paralysis. Wyatt interpreted 23% as provocation lowering the threshold so that both $++$ and $+-$ genotypes expressed paralysis prematurely—an explanation that accommodates the observation by shifting the threshold post hoc. This 1914 institutional outbreak occurred 46 years before, and is unrelated to, the 1960 West Berlin OPV campaign.
+- **Thalidomide (1978, pp. 37, 39–40):** Table 1 entered thalidomide as conferring full wild and vaccine susceptibility (2% and 24%), citing an in-preparation analysis of Europe in 1956–62 and anticipating Wyatt’s 1983 West Berlin hypothesis.
 
-In 1982–87 Wyatt traced 1,072 Maltese cases from 1909–1964 and baptism-matched controls to great-grandparents using hospital, parish and civil records. He traced over 4,500 births and 16,000 marriages. His sample included 70 sibling pairs.
+In *Poliomyelitis in the Fetus and the Newborn* (1979, *Clin. Pediatr.* 18, 33–38), Wyatt addressed a developmental exception in both directions. Across more than 550 maternal polio pregnancies (Tables 1–2), poliovirus crossed the placenta without causing congenital defects or fetal CNS lesions, which he attributed to the absence of fetal sensitized lymphocytes. Conversely, among mothers ill around delivery (Tables 3–4), reported neonatal paralysis reached 39% (27/67, exact 40.3%) within 0–10 days (mean incubation 5.8 days, 56% CFR) plus 12% (8/67) at 11–28 days—52% combined, rising to 60% (32/54, exact 59.3%) after excluding 13 cesarean births (p. 37). Because those proportions exceed the 26% carrier ceiling, Wyatt invoked direct olfactory and nasal-nerve entry during birth-canal exposure while warning that mothers of unaffected neonates are underreported.
 
-| Pair in the sample | Pairs | Links to other polio cases | Consanguineous parents |
-| --- | --- | --- | --- |
-| Two cases | 27 | 33 | 4 |
-| One case and one control | 21 | 8 | 1 |
-| Two controls | 22 | 16 | 0 |
+Taken together, these extensions reduce the falsifiability of the single-locus claim. A continuous liability with an age-dependent threshold can already match the marginal age curve, so invoking post hoc threshold shifts or alternative entry routes whenever an outbreak exceeds the ceiling leaves the single-allele hypothesis difficult to refute on population rates alone.
 
-Fourteen affected pairs had paralysis in different epidemics. In **13 pairs the younger sibling was born five months to eleven years after the older child’s paralysis**. One family had moved before the later birth. This is hard evidence against a single shared acute exposure as a universal explanation for familial cases. The excess recurrence risk remains unknown.
+## Vaccine-associated cases and later public-health applications (1978–2000)
 
-### What does the control comparison tell us?
+In *Polio Immunization: Benefits and Risks* (1978, *J. Fam. Pract.* 7, 469–474, p. 470) and *Genotypes* (1978, pp. 38–41), Wyatt challenged per-dose vaccine risk measures such as Schonberger’s 0.08 vaccine-associated cases per million doses distributed (across 205 million doses in 1965–72), noting correctly that doses distributed, people vaccinated, non-immune recipients, and infected contacts answer different biological questions. His own reconstruction of US OPV risks, however, introduces denominator mismatches:
 
-Wyatt notes more than twice as many links to other cases, 33 versus 16. There were also more pairs in the first group. The ratio per pair is (33/27)/(16/22) = **1.68**. Pairs with any listed connection number 16/27 versus 12/22. The contrast is partly about how many links accumulate within connected pedigrees. These relatives need not be independent observations.
-
-Parental consanguinity in 4/27 versus 0/22 points in the proposed direction. A simple two-sided Fisher test gives p = 0.117 before accounting for related families, matching or village. Five of nine affected pairs in the 1942–43 epidemic came from small Gozo. Geography affects kinship and can also affect the timing and intensity of infection.
-
-### The denominator to look for
-
-Start with all later-born siblings of a case and of a matched control who were alive, resident and age-eligible at the next epidemic. Ask whether excess disease persists across households and epidemic years, with parish, cohort and sibship size held comparable. Most Maltese cases were under four, so this mainly tests early familial risk. The mature heterozygote phase needs another population.
-
-> Wyatt says the hospital records were later destroyed. He arranged for his notes, cards and printouts to go to the University of Malta’s Melitensis Collection, with ethics permission for access. The paper does not establish that the deposit was completed or that unaffected siblings are enumerated.
-
-_Source • Maltese with genetic susceptibility to poliomyelitis (2015), pp. 29–32, Tables 1–3. Counts are pairs in the traced sample, not denominators for population recurrence. The per-pair ratio and Fisher calculation are descriptive checks._
-
-## Why the model kept acquiring exceptions
-
-An inherited liability that persists for life creates a problem. Why do so few paralysed people appear again after infection with a different serotype?
-
-Part II raises this objection itself. With stable susceptibility, cases should be enriched for people at risk of a second attack. But a joint probability of two attacks is different from the risk of a second attack among survivors of the first. Neither is identified by reports of recurrent cases without the number of survivors exposed to a second type.
-
-### From an age curve to a physiological hypothesis
-
-Part I interprets the dip in case fatality in middle childhood as dilution. A small group of early susceptible children has progressed to severe disease. A larger group is just entering susceptibility and initially has milder disease. The fatality rate rises again as the latter group matures. At age 20 he illustrates this with 70% and 15% fatality in the two groups. The weighted average among cases would be about 19%, but the group-specific inputs are assumed.
-
-In 1976 Wyatt proposes a growing population of lymphocytes sensitised to a motor-neuron antigen. In his account, infection and neuronal injury expose that antigen, and the immune response amplifies damage. Different thresholds produce nonparalytic illness, paralysis and death. A first paralytic attack might also leave blocking antibody that moderates a subsequent attack across types.
-
-He draws on pathology, the timing and severity of cases after the Kolmer and Cutter incidents, human second attacks and animal observations. In his human series he contrasts about 5% fatality on repeat attacks with an age expectation near 16%. Survival of the first episode, diagnosis and the reporting of repeat episodes are all selective. No measurements in these papers establish the proposed immune mediator or its link to the allele.
-
-### Two exceptions illustrate the cost of flexibility
-
-**Fetal and neonatal disease.** Wyatt contrasts evidence of fetal infection without typical lesions with reports suggesting illness in nearly 40% of infants whose mothers were ill at delivery. He flags underreporting of unaffected infants. He invokes developmental differences and a special route at birth. This is a different exposure setting from the childhood calibration.
-
-**Berlin, 1914.** Five of 22 children aged 1–3 with congenital syphilis and repeated injections reportedly developed paralysis. Wyatt interprets 23% as unusually early expression of both carrier classes. This can fit the observation, but it consumes the observation as the reason to move the threshold. This episode predates the West Berlin vaccine campaign by 46 years.
-
-> A continuous liability with an age-dependent threshold can also reproduce the marginal curve. The immune mechanism and the single locus require separate tests.
-
-_Sources • Part I, pp. 38–39, Figs. 2–3. Part II, p. 26. Auto-allergic disease (1976), pp. 262–267. Fetus and newborn, pp. 33–37, Table 4. Genotypes, pp. 37–41. Mechanisms on this page are Wyatt’s historical proposals._
-
-## What Wyatt learned from vaccine cases
-
-One of his best methodological instincts was to ask which people were actually at risk. His own reconstructed denominators show why that is difficult.
-
-In 1978 Wyatt challenges a US figure of 0.08 vaccine cases per million doses distributed. Stock distributed, doses received, people vaccinated, nonimmune recipients and infected contacts answer different questions. A per-dose program measure can be useful even when it is a poor measure of individual biological susceptibility.
-
-| Historical comparison | Wyatt’s arithmetic | Main limitation |
+| Group (US OPV reconstruction) | Wyatt’s published arithmetic | Methodological limitation |
 | --- | --- | --- |
-| Children under five, US, 1966–73 | 16 recipients, 10 contacts and probably seven immunodeficient children. About 70% of 28 million births vaccinated. He reports 1.6 per million. | The numerator mixes recipients and contacts. The denominator estimates vaccinated children. His alternative summary gives 1.3 per million excluding immunodeficiency. |
-| Parents, around age 20–40 | 20 contact cases. He infers roughly two million nonimmune parents from family structure and 90% immunity. He reports 10.2 per million. | The number infected through their children is unknown. Adult contacts are compared with a mixture of directly vaccinated and indirectly exposed children. |
-| Age ratio | 10.2 / 1.6 = 6.4 or 10.2 / 1.3 = 7.8, versus roughly 13 for his wild-virus model. | To recover 13 with the 1.3 rate and 20 adult cases takes about 1.18 million at-risk parents. This is a fitted denominator. |
+| Children under 5 (1966–73 cases applied to 1965–72 births) | 16 recipient, 10 contact, and "probably seven" immunodeficient cases over 70% of 28 million births (19.6 million vaccinated children). Wyatt reported 1.6 per million in *Benefits and Risks* (exact 33/19.6 = 1.68) and 1.3 per million excluding immunodeficiencies (exact 26/19.6 = 1.33) in *Genotypes* (labeled 1965–73). | The numerator combines directly vaccinated recipients and unvaccinated contacts over a vaccinated-child denominator, and the birth cohort period (1965–72) differs slightly from the CDC case period (1966–73). |
+| Parents aged 20–40 (20–39 in *Genotypes*) | 20 contact cases over an assumed 1.96 million non-immune parents (10% non-immune out of 19.6 million, assuming one exposed parent-pair equivalent per first child), yielding 10.2 per million. | The number of non-immune parents actually infected via vaccinated children is unknown, and adult contacts are compared against a mixed recipient-and-contact child rate. |
+| Adult-to-child ratio | 10.2 / 1.6 = 6.4 or 10.2 / 1.3 = 7.8 (Wyatt’s p. 470 text writes "about eight times greater", implicitly using 1.3), compared with ~13 for his wild-virus model. | Recovering a 13-fold ratio from 1.3 per million and 20 adult cases requires shrinking the at-risk parent denominator to 1.18 million—a fitted denominator. |
 
-He suggests that vaccine-associated cases fall in rare subgroups of the people genetically susceptible to wild virus. He allows another locus, immunodeficiency or physical modifiers. In the genotypes paper he explicitly says he cannot calculate risk in immunodeficient vaccinees without an exposure denominator. The oft-repeated 8/154 concerns wild-virus-era disease over a broad age range.
+For immunodeficient children, Wyatt explicitly stated in *Genotypes* (p. 38) that an OPV risk rate cannot be calculated without an exposure denominator because immunodeficiency is often recognized only after paralysis. The frequently cited 5.2% figure (8/154, given as a fraction in 1974 p. 784 and 1975 Part II p. 24 and Appendix 1, and as 5.2% in *Genotypes* p. 38) comes from wild-virus-era disease among hypogammaglobulinemic children born in 1952–62 (printed as 1950–61 on Part II p. 24) across a broad age range. In *Benefits and Risks* (Table 1, p. 472), Wyatt also used his genetic model to project 2,556 cases and 576 deaths in a 100,000-person US town following wild-virus reintroduction, versus 12 cases under a 1-in-1,000 assumption, while concluding candidly (p. 474) that the genetic theory remained unproved and that universal childhood immunization should ensure no adult epidemic ever tested it.
 
-### How the argument travelled
+In his 1989 correspondence on the 1983 El Oued, Algeria outbreak (*Trans. R. Soc. Trop. Med. Hyg.* 83, 143), Wyatt applied Part I’s 10% under-2 CFR benchmark to infer low viral virulence from zero deaths, advocated expressing prevalence per surviving annual births (2.4–4.7 per 1,000) rather than per 100,000 total population, and argued that 93% of cases occurring under age 2 implied ~95% immunity by age 2 from circulating wild virus (so vaccinating under-6s wasted 75% of doses). Age concentration of cases, however, reflects infection pressure, age-specific paralysis risk, and ascertainment jointly rather than immunity alone. In his reply (pp. 143–144), Z. Kadi countered that free medical care ruled out 10-fold underreporting, that modern urban Algiers exhibited the same 3:1 male-to-female ratio, and that the concentration of cases under age 2 reflected cold-chain and OPV potency failure rather than 95% natural immunity.
 
-**Algeria, 1989.** He correctly asks how age, missed cases and vaccine delivery shape surveillance. But 93% of cases under age two cannot establish 95% immunity by two. Infection pressure, age-specific paralysis risk and ascertainment also enter the age distribution. Kadi’s reply discusses immunisation gaps and the interpretation of the local records.
+In *Ending Polio Immunisation: Stars and Gutters* (2000, *Vaccine* 18, 781–784), Wyatt redeployed his historical attack rates—compressing homozygous susceptibility to "from birth" (p. 781) and broadening the 1972 Connecticut team subgroup to "unimmunised pupils" (p. 782)—to warn that cohorts growing up without vaccination or natural infection would face severe consequences upon reintroduction. Alongside that genetic argument, the paper raised several concrete operational concerns that stand independently of his two-allele ceiling: intestinal shedding by serum-immune individuals, laboratory containment risks (including his speculation that the 1916 New York epidemic escaped from Rockefeller Institute MV experiments), Indian surveillance and migrant gaps, OPV type 2 and 3 titer slippage, and injection-provoked symmetric paralysis (52% symmetric by limb and 25% by muscle) complicating WHO’s asymmetric AFP case definition.
 
-**Eradication, 2000 and 2015.** He worries that cohorts growing up without infection or vaccination could face unusually high consequences of reintroduction. His distinction between protection from paralysis and continued intestinal infection, and his warning about missed clinical cases, stand separately from his assumed genetic ceiling.
+## The Malta genealogical study (2015)
 
-_Sources • Benefits and risks, pp. 469–472, especially p. 470. Genotypes, pp. 38–41 (its US summary uses 1965–73). Algeria letter and reply, pp. 143–144. Ending polio immunisation, pp. 781–783. Malta, pp. 31–32. These are historical comparisons._
+Wyatt’s 1982–87 genealogical fieldwork in Malta (*Malta Medical Journal* 27(1), 29–32) provides the most substantial empirical lead in his catalog for persistent familial risk. Working from Infectious Diseases Hospital records on Manoel Island (since destroyed by intruders), parish registers, and civil records, Wyatt traced 1,072 Maltese polio cases from 1909 through 1964 (956 on Malta and 116 on Gozo, predominantly under age 4) together with baptism-matched controls back to great-grandparents, compiling over 4,500 births and 16,000 marriages and identifying 70 sibling pairs (with no twins).
 
-## What would change the verdict?
+Among 27 affected sibling pairs, 14 occurred in different epidemics. In 13 of those 14 pairs, the younger sibling was born between five months and eleven years after the older child’s paralysis—and in one pair the family had moved house before the younger child was born—while in the 14th pair an older sibling escaped the 1942 epidemic and was paralyzed at age 22 (Table 1, pp. 30–31). These separated-epidemic pairs rule out a single shared acute household exposure or transient virulent burst as a universal explanation for sibling recurrence, although the excess recurrence risk relative to unaffected siblings remains unquantified.
 
-The first priority is the family structure at Chesterfield Inlet. It can ask a question the marginal age curve cannot answer.
+Table 2 (p. 31) compares pedigree connections and consanguinity across the 70 traced sibling pairs:
 
-**First, test segregation.** In Peart’s Table III, look for actual parent–child links, ages, unaffected household members and prior exposure. For the two young cases, could both parents meet the model’s requirement? If records are incomplete, keep them unknown. A family-size histogram cannot answer this question.
+| Sibling pair category | Pairs | Pairs connected to any other case or control | Links to other polio cases | Links to controls | Parental consanguinity | Grandparental consanguinity |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Both paralyzed | 27 | 16 | 33 (1.22/pair) | 15 (0.56/pair) | 4 | 7 |
+| One paralyzed, one control | 21 | 10 | 8 (0.38/pair) | 6 (0.29/pair) | 1 | 5 |
+| Both controls | 22 | 12 | 16 (0.73/pair) | 14 (0.64/pair) | 0 | 3 |
 
-**Second, test age compensation.** In Eklund and Larson’s St Paul report recover age-specific infection denominators, clinical grades and minor-illness definitions. Keep tentative cases separate. Compare a fixed carrier pool against a smooth age effect with shared family risk. Reserve whole epidemics for testing, with inclusion based on exposure evidence independent of case frequency.
+Wyatt emphasized that affected pairs had more than twice as many links to other polio cases (33 vs. 16), but there were more case-case pairs than control-control pairs; on a per-pair basis the ratio is $(33/27)/(16/22) = 1.68$, while links to controls are nearly flat (0.56 vs. 0.64). Furthermore, the fraction of pairs connected to *any* other traced case or control is similar (16/27 vs. 12/22), showing that the excess links accumulate inside connected pedigrees whose relatives are not independent observations. Parental consanguinity (4/27 vs. 0/22) points in the hypothesized direction with a descriptive two-sided Fisher exact $p = 0.117$ before accounting for relatedness, matching, or village; Wyatt himself noted (p. 31) that with such small numbers the differences might be due to chance. Geography also confounds kinship: five of nine affected pairs in the 1942–43 epidemic came from small Gozo (where 67% of 116 cases were related as siblings or first or second cousins, compared with 54% of 956 cases on Malta), where island isolation can affect both relatedness and epidemic timing or exposure intensity.
 
-**Third, test persistence.** Malta is the best lead for recurrence across epidemics. A comparison of later-born siblings, unrelated co-residents and relatives living apart would distinguish persistence, co-exposure and degree of relatedness better than another fit to the 2% and 26% endpoints.
+Estimating true recurrence risk from Malta would require enumerating all later-born siblings of cases and matched controls who were alive, resident, and age-eligible during the next epidemic, holding parish, birth cohort, and sibship size comparable. Because nearly all Maltese cases were under age 4, such a denominator would primarily test early childhood familial risk rather than the mature heterozygous phase. Wyatt stated (p. 32) that he had arranged to deposit his notes, cards, and printouts in the University of Malta’s Melitensis Collection subject to ethics committee permission, but the paper does not establish whether the deposit was completed or whether unaffected siblings were enumerated.
 
-See the [bibliography](bibliography.md) for primary-source leads and the [separate West Berlin reconstruction](berlin-cox.md) for the historical Cox–Lederle campaign.
+## Synthesis and priorities for primary-source verification
+
+Evaluating Wyatt’s catalog within his own supplied evidence separates three distinct claims with very different levels of support:
+
+| Claim | Assessment within Wyatt’s supplied evidence |
+| --- | --- |
+| Age increases clinical and paralytic risk | Qualitatively supported across multiple virgin-soil and institutional outbreaks, though the true magnitude per primary infection remains uncertain because exposure and prior immunity denominators are rarely measured directly. |
+| Susceptibility clusters persistently in families | Warrants further empirical work: twins, Malta’s 13 later-born sibling pairs across separate epidemics, and island-wide kinship argue against a purely acute shared-exposure explanation, though excess recurrence risk is unquantified and persistent shared household or geographic factors are not yet separated. |
+| A single two-allele locus sets 2% and 26% endpoints (and 1978 minor-illness compensation) | Not established: the 2% and 26% anchors were fitted in opposite directions from known outbreaks, household comparisons omit ascertainment conditioning, high-rate anomalies and developmental exceptions require post hoc threshold shifts or extra entry routes, and St. Paul Island conflicts with the 1978 constant-illness extension. |
+
+Three primary-source extractions would test the model on questions that marginal age curves cannot answer:
+
+1. **Segregation at Chesterfield Inlet (Peart 1949, Table III):** Abstract parent–child links, ages, unaffected household members, and prior exposure histories to test whether the two young cases had affected parents as required by the $++$ model, keeping incomplete records explicitly unknown rather than substituting a family-size histogram.
+2. **Age-stratified clinical spectrum on St. Paul Island (Eklund and Larson 1956):** Recover age-specific infection denominators, clinical grades, and minor-illness definitions—keeping tentative cases separate—to compare a fixed carrier pool against a smooth age effect with a constant paralytic fraction.
+3. **Longitudinal recurrence in Malta and twin ascertainment (Melitensis Collection; Herndon and Jennings 1951):** If Wyatt’s Malta archive is accessible and enumerates unaffected siblings, compare later-born siblings of cases against matched controls, unrelated co-residents, and relatives living apart to separate persistent familial risk from co-exposure, while checking Herndon and Jennings’s original twin ascertainment rules and onset ages.
+
+Full publication status and primary-source leads are listed in the [bibliography](bibliography.md); the separate reconstruction of the May 1960 West Berlin Cox–Lederle OPV campaign is in [berlin-cox.md](berlin-cox.md).

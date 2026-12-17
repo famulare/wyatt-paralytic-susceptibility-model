@@ -1,23 +1,21 @@
-# Wyatt’s model of susceptibility to paralytic poliomyelitis
+# Wyatt’s Model of Susceptibility to Paralytic Poliomyelitis
 
-Why did young children sometimes escape paralysis during epidemics that severely affected older members of the same community? H. V. Wyatt proposed that people could acquire immunity before developing susceptibility to paralysis. He attributed the timing of susceptibility to the number of copies of a single allele.
+Between 1974 and 2015, H. V. Wyatt proposed a single-locus genetic model of paralytic poliomyelitis that separated immunological non-immunity, inherited genotypic susceptibility, and age-dependent phenotypic expression. Under this framework, individuals carrying a susceptibility allele could acquire lifelong immunity without paralysis if infected before their phenotypic susceptibility developed, whereas individuals first infected at older ages faced a much higher risk of paralysis.
 
-This repository reconstructs the historical argument and asks which observations distinguish it from other explanations of age-dependent risk.
+This repository reconstructs and evaluates Wyatt’s argument first within the evidence he assembled across eleven publications, distinguishing epidemiological patterns that warrant returning to primary records from quantitative claims that depend on post hoc calibration or unmodeled ascertainment. It also examines historical accounts of the May 1960 West Berlin Cox–Lederle oral poliovirus vaccine (OPV) campaign to determine whether a vaccine-associated paralytic poliomyelitis (VAPP) rate can be estimated from published records.
 
-| Document | Question |
+| Document | Scope |
 | --- | --- |
-| [Wyatt’s model and evidence](wyatt-model.md) | How much support do age-specific attack rates, twins and pedigrees give the two-allele model? |
-| [Cox–Lederle in West Berlin](berlin-cox.md) | Which first-month rates can we reproduce, and what would it take to estimate vaccine-associated paralytic poliomyelitis (VAPP)? |
-| [Bibliography and source status](bibliography.md) | Which publications were examined directly, and which primary records still need checking? |
+| [Wyatt’s model and evidence](wyatt-model.md) | Reconstruction and internal evaluation of the 1974–2015 two-allele genetic model, outbreak and household analyses, biological mechanism proposals, and Malta genealogical records. |
+| [Cox–Lederle in West Berlin](berlin-cox.md) | Reproduction of first-month reporting rates from two historical accounts of the 1960 campaign and identification of the clinical and virological gaps blocking a VAPP estimate. |
+| [Bibliography and source status](bibliography.md) | Inventory of the eleven Wyatt publications examined directly, primary outbreak and archival records not yet re-abstracted, and historical sources for West Berlin. |
 
-## Working conclusions
+## Summary of findings
 
-- Wyatt’s 1974 and 1975 papers use the same two epidemic observations in opposite directions. Their numerical agreement helped generate the hypothesis. Family segregation offers a more discriminating test.
-- The 1978 proposal that minor illness and paralysis sum to a constant fraction of infections is an extra assumption. St Paul Island raises a different possibility. Clinical illness and paralysis might rise together across childhood, with a roughly stable paralytic fraction among symptomatic infections.
-- Two accounts of the same 1960 Berlin campaign yield about 55 and 61 early polio reports per million recipients. The number with paralysis attributable to vaccine virus remains unresolved.
+- Wyatt’s 1974 and 1975 papers derived the ~2% early and ~26% mature susceptibility endpoints from the same two outbreaks (1916 New York City and 1948–49 Chesterfield Inlet) in opposite directions, so their numerical agreement functioned as a hypothesis-generating calibration rather than an independent test. Conditional family segregation and the 13 later-born sibling pairs in Wyatt’s Malta genealogical study provide stronger grounds for further primary-source investigation.
+- The 1978 proposal that minor illness and paralysis sum to a constant carrier fraction (~26%) is a separate, stronger assumption than the 1975 susceptibility model. Data from St. Paul Island indicate instead that minor illness and paralysis rose roughly in parallel across childhood, keeping the ratio of published polio to combined-illness rates near 50–58%.
+- Two historical accounts of the May 1960 West Berlin Cox–Lederle campaign yield 55.2 and 60.7 early poliomyelitis reports per million vaccine recipients—roughly two orders of magnitude above typical Sabin OPV recipient VAPP rates (~0.3–1 per million first doses), consistent with the judgment that the Cox–Lederle strain was insufficiently attenuated—though neither aggregate breakdown establishes how many recipient reports met a confirmed paralytic case definition or were attributable to vaccine virus.
 
-## Scope
+## Scope and source policy
 
-This first pass evaluates Wyatt’s argument using his own evidence. The Berlin analysis separately draws on campaign accounts. The notes distinguish published counts, recalculations and hypothetical comparisons. Historical rates depend on case definitions, exposure and prior immunity. No individual risk estimates or current vaccine recommendations are intended.
-
-The repository links to source publications. It contains no journal scans or individual patient records.
+The genetic evaluation examines Wyatt’s argument on the basis of his own published evidence; the underlying primary outbreak reports have not yet been independently re-abstracted. The West Berlin analysis draws separately on published accounts of the 1960 campaign. Throughout the notes, recalculated quantities and sensitivity checks are distinguished from published counts, and historical rates remain conditional on original case definitions, exposure histories, and prior immunity. The tracked repository links to bibliographic records and publisher copies without storing journal scans or individual patient records; local PDFs are kept untracked via `.gitignore`.
