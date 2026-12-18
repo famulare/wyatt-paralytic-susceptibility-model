@@ -12,6 +12,21 @@ This repository reconstructs and evaluates Wyatt’s argument first within the e
 | [Modern human genetics perspective](modern-human-genetics.md) | Reassessment of Wyatt’s age–paralysis epidemiology under polygenic, minimal oligogenic, and rare-variant models, mapping what GWAS and Mendelian randomization across candidate biobank and pediatric cohorts can reveal or distort. |
 | [Bibliography and source status](bibliography.md) | Inventory of the eleven Wyatt publications examined directly, primary outbreak and archival records not yet re-abstracted, and historical sources for West Berlin. |
 
+## Review and proposed studies
+
+The [critical review](review.md) evaluates which claims follow from the family and campaign records. It includes a counterexample to universal early genetic enrichment, a comparison of the twin likelihoods, and the uncertainty in the Berlin–Dade rate ratio. The original analyses retain the arguments under review.
+
+Each proposal below addresses a separate decision. The inheritance models allow for age and prior immunity. The cross-pathogen comparison asks how much of the marginal age curve a general pattern of disease severity could already explain.
+
+| Proposed study | Main decision |
+| --- | --- |
+| [Age patterns across infections](projects/age-benchmark.md) | Can a comparison learned without polio predict the preschool and adolescent contrasts? |
+| [Clinical illness on St. Paul Island](projects/clinical-spectrum.md) | Does age change the frequency of illness, the probability of paralysis given illness, or both? |
+| [Family records at Chesterfield Inlet and in Malta](projects/family-segregation.md) | Which parents and later-born siblings provide a direct test of segregation or recurrence? |
+| [Inheritance across ages](projects/joint-inheritance.md) | Does the relative risk in affected families change with age at infection? |
+| [Human genetic study design](projects/survivor-genetics.md) | Which onset groups and controls are most informative for a particular genetic comparison? |
+| [Berlin and Dade County case linkage](projects/berlin-dade.md) | Can the reports support comparable rates of paralysis and a narrower attribution range? |
+
 ## Summary of findings
 
 - Wyatt’s 1974 and 1975 papers derived the ~2% early and ~26% mature susceptibility endpoints from the same two outbreaks (1916 New York City and 1948–49 Chesterfield Inlet) in opposite directions, so their numerical agreement functioned as a hypothesis-generating calibration rather than an independent test. Conditional family segregation and the 13 later-born sibling pairs in Wyatt’s Malta genealogical study provide stronger grounds for further primary-source investigation.
