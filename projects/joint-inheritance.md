@@ -1,43 +1,40 @@
-# Does age change which inherited risks are expressed?
+# Joint Inheritance Models Across Age at Primary Infection
 
 [Overview](../README.md) · [Review and numerical checks](../review.md) · [Family records](family-segregation.md)
 
-The marginal age curve alone cannot distinguish a change in the expression of inherited susceptibility from a common age effect acting on stable inherited risks. Recurrence in relatives can. The proposal is to compare three inheritance models at the **same marginal risks**, using the relationship between early and mature cases as the main outcome.
+Because a marginal age curve alone cannot distinguish age-dependent expression of inherited susceptibility from a shared age multiplier acting on stable inherited risks, comparing familial recurrence across ages provides the critical discriminator. This proposal evaluates three inheritance frameworks matched to the same marginal risks, using the relationship between early and mature recurrence among relatives as the primary test quantity.
 
-## The observable quantity
+## Target recurrence ratio
 
-For two relatives of a specified relationship, let $K_a$ be the marginal risk at primary infection at age $a$. Let $J_{ab}$ be the probability both relatives develop paralysis when infected at ages $a$ and $b$. Estimate both in a common population with comparable histories. Define
+For two relatives of a specified relationship, let $K_a$ be the marginal risk of paralysis given primary infection at age $a$ and let $J_{ab}$ be the joint probability that both relatives develop paralysis when infected at ages $a$ and $b$ in a common population with comparable immunity histories. Their relative familial risk is
 
 $$
-R_{ab}=\frac{J_{ab}}{K_a K_b}
-      =\frac{\Pr(P_2\mid P_1,a,b)}{K_b}.
+R_{ab} = \frac{J_{ab}}{K_a K_b} = \frac{\Pr(P_2 \mid P_1, a, b)}{K_b}.
 $$
 
-This is the relative risk for the second relative given an affected first relative. Under exchangeable sampling the early-to-mature and mature-to-early recurrence probabilities divide one joint probability by different margins. They supply one mixed-age observation. A table whose two directions imply different joint probabilities needs reconciliation before fitting.
+Under exchangeable sampling, the early-to-mature and mature-to-early conditional recurrence probabilities divide the same joint probability $J_{EM}$ by different margins and therefore represent a single mixed-age observation; any empirical table whose two directions imply inconsistent joint probabilities requires reconciliation before fitting.
 
-## Three inherited explanations
+## Three competing inherited models
 
-**Proportional penetrance.** Let $r_a(g)=u_a v_g$. Assume the joint distribution of inherited states among comparably infected relatives is stable across ages and outcomes are conditionally independent given their states and histories. Then $R_{ab}=E[v_{G_1}v_{G_2}]/E[v_G]^2$. The same value applies to early–early, early–mature and mature–mature pairs of the same relationship. Its magnitude can differ between siblings and identical twins. The ratio $K_E/K_M$ also bounds every early penetrance and hence every early recurrence probability under these assumptions.
+Under **proportional penetrance** ($r_a(g) = u_a v_g$), if the joint genotype distribution among comparably infected relatives is stable across age and outcomes are conditionally independent given genotypes and histories, then $R_{ab} = E[v_{G_1} v_{G_2}] / E[v_G]^2$ remains constant across early–early, early–mature, and mature–mature pairs of the same relationship (while differing between monozygotic twins and siblings), and $K_E / K_M$ strictly bounds every early penetrance and early recurrence probability.
 
-**Wyatt’s deterministic locus.** With $p=\sqrt{0.02}$, early cases are homozygotes and mature cases carry at least one copy. The [segregation calculation](../wyatt-model.md#conditional-sibling-recurrence-and-twin-concordance) gives a large decline in relative familial risk with age.
+Under **Wyatt’s deterministic locus** at $p = \sqrt{0.02}$, early cases are homozygotes and mature cases carry at least one allele, so the [segregation calculation](../wyatt-model.md#conditional-sibling-recurrence-and-twin-concordance) predicts a steep decline in relative familial risk with age:
 
-| Full siblings | Risk in the second sibling given the first is affected | Second sibling’s marginal risk | Relative risk |
+| Full siblings | Risk in the second sibling given the first is affected | Second sibling’s marginal risk | Relative risk ($R_{ab}$) |
 | --- | ---: | ---: | ---: |
 | Early, early | 32.57% | 2.00% | 16.29 |
 | Early, mature | 81.57% | 26.28% | 3.10 |
 | Mature, early | 6.21% | 2.00% | 3.10 |
 | Mature, mature | 61.74% | 26.28% | 2.35 |
 
-**An inherited liability with a changing threshold.** Fit age thresholds to the same margins. For an additive Gaussian model the bivariate upper tail determines $J_{ab}$ once the correlation is known. Fix that correlation from a prespecified same-age stratum, then predict the mixed-age and other same-age cells. Test the [major-locus examples](../modern-human-genetics.md) by averaging the corresponding tails over relatives’ joint genotypes. Give every model the same observation process. The literal Wyatt model also constrains the margins. Report separately what is lost when a fitted margin departs from that constraint.
+Under **inherited liability with an age-shifting threshold**, age thresholds are fitted to the same margins: for an additive Gaussian model, the bivariate upper tail determines $J_{ab}$ once the liability correlation is fixed from one prespecified same-age stratum, allowing out-of-sample prediction of the mixed-age and opposite same-age cells; the [major-locus hybrid models](../modern-human-genetics.md) are evaluated identically by averaging the corresponding Gaussian tails over relatives’ joint genotypes under the same observation process (reporting separately what is lost whenever a fitted margin departs from Wyatt’s rigid $2p - p^2$ constraint).
 
-## The study has to recover the sampling rule
+## Recovering sampling rules and exposure histories
 
-Start with [Herndon and Jennings (1951)](https://pubmed.ncbi.nlm.nih.gov/13171372/) and the [family inventory](family-segregation.md). Recover the age at exposure of both affected and unaffected relatives, the evidence for infection or prior protection, how the family entered the series, and the exclusions leading to the under-8 subset. Age at first paralysis in one twin cannot establish infection of the other. Twins mainly inform same-age dependence. Age-spaced siblings with documented immunity histories supply the mixed-age comparison.
+Work begins with [Herndon and Jennings (1951)](https://pubmed.ncbi.nlm.nih.gov/13171372/) and the [family inventory](family-segregation.md), extracting exposure ages for both affected and unaffected relatives, evidence of infection or prior immunity, the family recruitment rule, and the exact exclusions behind the under-8 subset. Because paralysis onset in one twin does not prove infection in the co-twin, twins primarily inform same-age dependence whereas age-spaced siblings with documented immunity histories supply the mixed-age contrast.
 
-For a fully observed pair the four outcome probabilities are $J_{ab}$, $K_a-J_{ab}$, $K_b-J_{ab}$ and $1-K_a-K_b+J_{ab}$. Condition once on the actual family recruitment rule. Larger pedigrees require a family likelihood or uncertainty estimates accounting for repeated relatives. Keep distinct the information supplied by the marginal sample and the affected-family sample. If infections are only partially observed, integrate over their documented timing and immunity histories and report sensitivity to shared exposure. Do not estimate an unconstrained age effect, unknown exposure, shared residual dependence and several genetic variance components from six concordant pairs.
+For a fully observed pair, the four joint outcome probabilities are $J_{ab}$, $K_a - J_{ab}$, $K_b - J_{ab}$, and $1 - K_a - K_b + J_{ab}$, conditioned once on the documented recruitment rule (with full pedigree likelihoods or cluster-robust variance for larger families). Marginal and affected-family information should remain separated, partially observed infections should be integrated over documented timing and immunity histories with sensitivity checks for shared exposure, and models should not attempt to estimate an unconstrained age effect, unknown exposure, shared residual dependence, and multiple genetic variance components simultaneously from six concordant pairs.
 
-## Decision
+## Decision criteria
 
-First ask whether a constant $R_{ab}$ and the early recurrence bound are compatible with the observations. A robust departure identifies a failure of proportional penetrance or its conditional independence and sampling assumptions. Check documented differences in prior exposure and shared timing before attributing it to age-dependent genetic expression. Then compare predictions for withheld families or a second population. Matching an observed within-age twin ratio is insufficient reason to prefer a hybrid architecture.
-
-If only marginal ages from one population and concordance from another survive, return the prediction table with the missing cells marked. The present data then provide a feasibility result and a reason to seek a joint sample.
+The first test asks whether a constant $R_{ab}$ and the proportional-penetrance early recurrence bound are compatible with the data; a clear departure identifies a failure of proportional penetrance or its conditional-independence and sampling assumptions, which should be checked against documented exposure differences and shared timing before attributing it to age-dependent genetic expression. Competing threshold and hybrid architectures should then be judged on withheld families or an independent population rather than on matching one within-age twin ratio. Where only marginal age curves from one population and twin concordance from another survive, the deliverable is a prediction table with missing cells marked explicitly, establishing a feasibility baseline for seeking a joint sample.
