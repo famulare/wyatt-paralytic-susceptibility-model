@@ -163,11 +163,32 @@ def main() -> int:
 
     print(f"Updated {shard_changes} shard row(s) and {audit_changes} triage audit row(s).")
 
+    # Re-assemble sources/source_registry.csv & sources/acquisition_queue.csv first
+    # so evidence_units.csv recomputes against the updated registry.
+    reg_res = subprocess.run(
+        [sys.executable, "scripts/assemble_and_validate_registry.py", "--verify-determinism"],
+        cwd=REPO_ROOT,
+    )
+    if reg_res.returncode != 0:
+        print("FAILED: assemble_and_validate_registry.py --verify-determinism", file=sys.stderr)
+        return reg_res.returncode
+
+    # Recompute and write sources/evidence_units.csv deterministically
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    if script_dir not in sys.path:
+        sys.path.insert(0, script_dir)
+    import validate_triage_audit as vta  # noqa: E402
+    with open(REGISTRY_PATH, "r", encoding="utf-8", newline="") as f:
+        updated_reg = {r["source_id"]: r for r in csv.DictReader(f)}
+    expected_units = vta.recompute_units(arows, updated_reg)
+    units_path = os.path.join(REPO_ROOT, "sources", "evidence_units.csv")
+    write_csv(units_path, vta.UNITS_COLS, expected_units)
+    print(f"Recomputed sources/evidence_units.csv ({len(expected_units)} rows).")
+
     if args.skip_validators:
         return 0
 
     cmds = [
-        [sys.executable, "scripts/assemble_and_validate_registry.py", "--verify-determinism"],
         [sys.executable, "scripts/validate_triage_audit.py", "--verify-determinism"],
         [sys.executable, "scripts/build_atlas.py", "--build", "--print-summary"],
         [sys.executable, "scripts/build_atlas.py", "--check"],
