@@ -1,10 +1,10 @@
 # Multilingual Bibliography: Age, Serotype, and Exposure History of Paralytic Poliomyelitis
 
-[Overview](README.md) · [Core Wyatt bibliography](bibliography.md) · [Yield and phenotype map](yield-and-phenotype-map.md) · [Search protocol](sources/search_protocol.md) · [Canonical registry](sources/source_registry.csv) · [Triage audit](sources/paper_triage_audit.csv) · [Evidence units](sources/evidence_units.csv) · [Acquisition queue](sources/acquisition_queue.csv) · [Proposed Milestone 2 schema](data/SCHEMA.md)
+[Overview](README.md) · [Project status](STATUS.md) · [OA pilot primary audit](oa-pilot-primary-audit.md) · [Core Wyatt bibliography](bibliography.md) · [Yield and phenotype map](yield-and-phenotype-map.md) · [Search protocol](sources/search_protocol.md) · [Canonical registry](sources/source_registry.csv) · [Triage audit](sources/paper_triage_audit.csv) · [Evidence units](sources/evidence_units.csv) · [Acquisition queue](sources/acquisition_queue.csv) · [Active Milestone 2 schema](data/SCHEMA.md)
 
 This bibliography catalogs **837 unique verified primary and supporting publications** across **twelve language and regional discovery groups** (English, Russian, Chinese, French, German, Dutch, Scandinavian, Spanish, Central and Eastern European, Portuguese, Japanese, and Italian, plus the repository’s visually audited core corpus) covering the age, serotype, and exposure or immunity history distribution of acute paralytic poliomyelitis. It spans wild poliovirus (`WPV1/2/3`), circulating vaccine-derived poliovirus (`cVDPV1/2/3`), vaccine-associated paralytic poliomyelitis (`VAPP`, including recipient, contact, PID/iVDPV, and non-Sabin live-vaccine campaigns), and foundational pre-1949 historical classics (`unknown_pre1949`).
 
-> **Milestone 1 pause point:** Discovery across all 18 streams, cross-language deduplication (37 merges in [`sources/dedup_map.json`](sources/dedup_map.json)), local-holdings cross-checking, and schema validation (`scripts/assemble_and_validate_registry.py --verify-determinism`) are complete. Digitization of age, serotype, serology, and cofactor tables into `data/*.csv` is paused pending review of this catalog, procurement priorities, and the proposed blueprint in [`data/SCHEMA.md`](data/SCHEMA.md).
+> **Milestone 2 update (`M2b` active):** Discovery across all 18 streams, cross-language deduplication (37 merges in [`sources/dedup_map.json`](sources/dedup_map.json)), triage auditing ([`yield-and-phenotype-map.md`](yield-and-phenotype-map.md)), and the 12-paper OA pilot digitization ([`oa-pilot-primary-audit.md`](oa-pilot-primary-audit.md), 395 rows across four validated `data/*.csv` tables) are complete. See [`STATUS.md`](STATUS.md) for parked and queued milestones.
 
 ## Corpus composition
 
@@ -12,13 +12,13 @@ This bibliography catalogs **837 unique verified primary and supporting publicat
 
 | Tier | Total | Held in repo `pdfs/` | Held in local library | Open access online | Needs procurement / ILL | Archival / print likely |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Tier `1A` | 65 | 5 | 18 | 22 | 15 | 5 |
-| Tier `1B` | 311 | 10 | 85 | 101 | 58 | 57 |
+| Tier `1A` | 65 | 10 | 18 | 17 | 15 | 5 |
+| Tier `1B` | 311 | 15 | 83 | 98 | 58 | 57 |
 | Tier `2A` | 86 | 0 | 2 | 29 | 25 | 30 |
-| Tier `2B` | 375 | 5 | 60 | 132 | 116 | 62 |
-| **Total** | **837** | **20** | **165** | **284** | **214** | **154** |
+| Tier `2B` | 375 | 7 | 58 | 132 | 116 | 62 |
+| **Total** | **837** | **32** | **161** | **276** | **214** | **154** |
 
-Of the **837** unique entries, **185** (22.1%) are already held locally—including **23 of 65 Tier `1A` sources** and **20 visually audited full-text PDFs inside this repository’s `pdfs/` directory** (`visual_verified = TRUE`)—and another **284** have open-access online copies. The remaining **368** entries require publisher/ILL procurement or historical library scans. [`sources/acquisition_queue.csv`](sources/acquisition_queue.csv) lists all **817** items not yet inside this repository’s local `pdfs/` directory, sorted by tier and acquisition bucket.
+Of the **837** unique entries, **193** (23.1%) are already held locally—including **28 of 65 Tier `1A` sources** and **32 visually audited full-text PDFs inside this repository’s `pdfs/` directory** (`visual_verified = TRUE`)—and another **276** have open-access online copies. The remaining **368** entries require publisher/ILL procurement or historical library scans. [`sources/acquisition_queue.csv`](sources/acquisition_queue.csv) lists all **805** items not yet inside this repository’s local `pdfs/` directory, sorted by tier and acquisition bucket.
 
 ### Triage matrix by `study_subtype` and tier
 
@@ -78,9 +78,9 @@ Many regional outbreaks and national registries discovered through non-English s
 
 | Viral regime | Count | Share |
 | --- | ---: | ---: |
-| `WPV` (wild poliovirus, Types 1–3 and post-1949 pre-OPV series) | 384 | 45.9% |
+| `WPV` (wild poliovirus, Types 1–3 and post-1949 pre-OPV series) | 382 | 45.6% |
 | `VAPP` (Sabin, non-Sabin OPV, PID/iVDPV, and IPV-switch studies) | 182 | 21.7% |
-| `WPV_and_VAPP` (combined WPV and VAPP surveillance or outbreaks) | 120 | 14.3% |
+| `WPV_and_VAPP` (combined WPV and VAPP surveillance or outbreaks) | 122 | 14.6% |
 | `unknown_pre1949` (pre-serotype historical classics) | 86 | 10.3% |
 | `cVDPV` (circulating vaccine-derived poliovirus, Types 1–3) | 44 | 5.3% |
 | `cVDPV_and_VAPP` (e.g., Poland 1968 USOL-D-bac Type 3 and nOPV2 emergence reports) | 8 | 1.0% |
