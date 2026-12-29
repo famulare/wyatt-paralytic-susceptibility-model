@@ -1,0 +1,1543 @@
+{
+  "$defs": {
+    "row_animal_and_molecular_phenotypes": {
+      "additionalProperties": false,
+      "properties": {
+        "assay_category": {
+          "enum": [
+            "monkey_nv",
+            "tg_mouse_nv",
+            "in_vitro_marker",
+            "sequence_reversion"
+          ],
+          "type": "string"
+        },
+        "assay_id": {
+          "type": "string"
+        },
+        "dose_or_titer_raw": {
+          "type": "string"
+        },
+        "evidence_unit_id": {
+          "type": "string"
+        },
+        "extra": {
+          "type": "object"
+        },
+        "genbank_accession": {
+          "type": "string"
+        },
+        "is_primary_extract": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "key_substitutions": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "marker_summary": {
+          "type": "string"
+        },
+        "n_lesions": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "n_paralyzed": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "n_tested": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string"
+        },
+        "pd50_log10_pfu": {
+          "type": "string"
+        },
+        "route": {
+          "type": "string"
+        },
+        "serotype_stratum": {
+          "enum": [
+            "PV1",
+            "PV2",
+            "PV3",
+            "cVDPV1",
+            "cVDPV2",
+            "cVDPV3",
+            "Sabin1",
+            "Sabin2",
+            "Sabin3",
+            "iVDPV1",
+            "iVDPV2",
+            "iVDPV3",
+            "Cox_PV1",
+            "Cox_PV2",
+            "Cox_PV3",
+            "CHAT_PV1",
+            "Fox_PV3",
+            "USOL_D_bac_PV3",
+            "nOPV2",
+            "mixed_PV",
+            "all_PV_untyped",
+            "unknown_pre1949"
+          ],
+          "type": "string"
+        },
+        "setting_id": {
+          "type": "string"
+        },
+        "species_or_system": {
+          "type": "string"
+        },
+        "strain_or_isolate_id": {
+          "type": "string"
+        },
+        "visual_verified": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "vp1_pct_divergence": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        }
+      },
+      "required": [
+        "assay_id",
+        "setting_id",
+        "evidence_unit_id",
+        "strain_or_isolate_id",
+        "serotype_stratum",
+        "assay_category",
+        "species_or_system",
+        "is_primary_extract",
+        "locator",
+        "visual_verified"
+      ],
+      "type": "object"
+    },
+    "row_case_line_lists": {
+      "additionalProperties": false,
+      "properties": {
+        "age_label_raw": {
+          "type": "string"
+        },
+        "age_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "case_id": {
+          "type": "string"
+        },
+        "case_label_raw": {
+          "type": "string"
+        },
+        "clinical_endpoint": {
+          "enum": [
+            "paralytic_all",
+            "spinal",
+            "bulbar_or_bulbospinal",
+            "cranial_facial",
+            "nonparalytic_meningitis",
+            "tentative_mild_signs",
+            "minor_illness",
+            "combined_clinical",
+            "fatal",
+            "afp_confirmed_polio",
+            "afp_compatible",
+            "afp_declared_all_causes",
+            "residual_paralysis_60d"
+          ],
+          "type": "string"
+        },
+        "evidence_unit_id": {
+          "type": "string"
+        },
+        "extra": {
+          "type": "object"
+        },
+        "is_primary_extract": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "isolated_serotype": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "marker_or_seq_summary": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "onset_interval_days": {
+          "type": "string"
+        },
+        "pid_or_cofactor": {
+          "type": "string"
+        },
+        "residual_outcome": {
+          "type": "string"
+        },
+        "setting_id": {
+          "type": "string"
+        },
+        "sex_stratum": {
+          "enum": [
+            "all",
+            "male",
+            "female",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "vaccine_history": {
+          "type": "string"
+        },
+        "vapp_exposure_class": {
+          "enum": [
+            "recipient",
+            "contact",
+            "pid_immunodeficient",
+            "community_or_unknown",
+            "NA"
+          ],
+          "type": "string"
+        },
+        "visual_verified": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "case_id",
+        "setting_id",
+        "evidence_unit_id",
+        "case_label_raw",
+        "age_label_raw",
+        "clinical_endpoint",
+        "is_primary_extract",
+        "locator",
+        "visual_verified"
+      ],
+      "type": "object"
+    },
+    "row_human_clinical_rates": {
+      "additionalProperties": false,
+      "properties": {
+        "age_label_raw": {
+          "type": "string"
+        },
+        "age_max_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "age_min_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "cases_n": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "clinical_endpoint": {
+          "enum": [
+            "paralytic_all",
+            "spinal",
+            "bulbar_or_bulbospinal",
+            "cranial_facial",
+            "nonparalytic_meningitis",
+            "tentative_mild_signs",
+            "minor_illness",
+            "combined_clinical",
+            "fatal",
+            "afp_confirmed_polio",
+            "afp_compatible",
+            "afp_declared_all_causes",
+            "residual_paralysis_60d"
+          ],
+          "type": "string"
+        },
+        "deaths_n": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "denominator_type": {
+          "enum": [
+            "resident_population",
+            "surveyed_sample",
+            "seroconverted_infections",
+            "estimated_infections",
+            "person_weeks",
+            "clinical_cases_for_cfr",
+            "opv_doses_administered",
+            "opv_first_doses",
+            "live_births_cohort",
+            "pid_patients_screened",
+            "case_only_no_denom",
+            "other"
+          ],
+          "type": "string"
+        },
+        "denominator_value": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "dose_stratum": {
+          "type": "string"
+        },
+        "evidence_unit_id": {
+          "type": "string"
+        },
+        "extra": {
+          "type": "object"
+        },
+        "is_primary_extract": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "obs_id": {
+          "type": "string"
+        },
+        "parent_obs_id": {
+          "type": "string"
+        },
+        "reported_pct": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "reported_rate_per_100k": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "row_granularity": {
+          "enum": [
+            "atomic_stratum",
+            "marginal_total",
+            "nested_subwindow"
+          ],
+          "type": "string"
+        },
+        "serotype_stratum": {
+          "enum": [
+            "PV1",
+            "PV2",
+            "PV3",
+            "cVDPV1",
+            "cVDPV2",
+            "cVDPV3",
+            "Sabin1",
+            "Sabin2",
+            "Sabin3",
+            "iVDPV1",
+            "iVDPV2",
+            "iVDPV3",
+            "Cox_PV1",
+            "Cox_PV2",
+            "Cox_PV3",
+            "CHAT_PV1",
+            "Fox_PV3",
+            "USOL_D_bac_PV3",
+            "nOPV2",
+            "mixed_PV",
+            "all_PV_untyped",
+            "unknown_pre1949"
+          ],
+          "type": "string"
+        },
+        "setting_id": {
+          "type": "string"
+        },
+        "sex_stratum": {
+          "enum": [
+            "all",
+            "male",
+            "female",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "value_provenance": {
+          "enum": [
+            "printed_verbatim",
+            "arithmetic_sum_of_printed",
+            "author_estimated"
+          ],
+          "type": "string"
+        },
+        "vapp_exposure_class": {
+          "enum": [
+            "recipient",
+            "contact",
+            "pid_immunodeficient",
+            "community_or_unknown",
+            "NA"
+          ],
+          "type": "string"
+        },
+        "visual_verified": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "obs_id",
+        "setting_id",
+        "evidence_unit_id",
+        "serotype_stratum",
+        "clinical_endpoint",
+        "age_label_raw",
+        "row_granularity",
+        "denominator_type",
+        "is_primary_extract",
+        "locator",
+        "visual_verified"
+      ],
+      "type": "object"
+    },
+    "row_human_cofactors_and_ve": {
+      "additionalProperties": false,
+      "properties": {
+        "age_max_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "age_min_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "cases_exposed": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "cases_unexposed": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "ci95_hi": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "ci95_lo": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "clinical_endpoint": {
+          "enum": [
+            "paralytic_all",
+            "spinal",
+            "bulbar_or_bulbospinal",
+            "cranial_facial",
+            "nonparalytic_meningitis",
+            "tentative_mild_signs",
+            "minor_illness",
+            "combined_clinical",
+            "fatal",
+            "afp_confirmed_polio",
+            "afp_compatible",
+            "afp_declared_all_causes",
+            "residual_paralysis_60d"
+          ],
+          "type": "string"
+        },
+        "cofactor_domain": {
+          "enum": [
+            "opv_doses",
+            "ipv_doses",
+            "mixed_ipv_opv",
+            "prior_homotypic_ab",
+            "prior_heterotypic_ab",
+            "maternal_ab",
+            "breastfeeding",
+            "tonsillectomy",
+            "im_injection_provocation",
+            "perianal_abscess_provocation",
+            "pregnancy",
+            "physical_exertion",
+            "ses_hygiene",
+            "institutional_crowding",
+            "ethnicity_or_immigrant_origin",
+            "vapp_exposure_class",
+            "opv_dose_order",
+            "onset_interval_days",
+            "primary_immunodeficiency_subtype",
+            "vaccine_strain_regime"
+          ],
+          "type": "string"
+        },
+        "evidence_unit_id": {
+          "type": "string"
+        },
+        "exp_id": {
+          "type": "string"
+        },
+        "extra": {
+          "type": "object"
+        },
+        "is_primary_extract": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "n_exposed_or_controls": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "n_unexposed_or_controls": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string"
+        },
+        "reported_effect_measure": {
+          "type": "string"
+        },
+        "reported_effect_value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "serotype_stratum": {
+          "enum": [
+            "PV1",
+            "PV2",
+            "PV3",
+            "cVDPV1",
+            "cVDPV2",
+            "cVDPV3",
+            "Sabin1",
+            "Sabin2",
+            "Sabin3",
+            "iVDPV1",
+            "iVDPV2",
+            "iVDPV3",
+            "Cox_PV1",
+            "Cox_PV2",
+            "Cox_PV3",
+            "CHAT_PV1",
+            "Fox_PV3",
+            "USOL_D_bac_PV3",
+            "nOPV2",
+            "mixed_PV",
+            "all_PV_untyped",
+            "unknown_pre1949"
+          ],
+          "type": "string"
+        },
+        "setting_id": {
+          "type": "string"
+        },
+        "stratum_label": {
+          "type": "string"
+        },
+        "value_provenance": {
+          "enum": [
+            "printed_verbatim",
+            "arithmetic_sum_of_printed",
+            "author_estimated"
+          ],
+          "type": "string"
+        },
+        "visual_verified": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "exp_id",
+        "setting_id",
+        "evidence_unit_id",
+        "serotype_stratum",
+        "cofactor_domain",
+        "stratum_label",
+        "clinical_endpoint",
+        "is_primary_extract",
+        "locator",
+        "visual_verified"
+      ],
+      "type": "object"
+    },
+    "row_human_serology": {
+      "additionalProperties": false,
+      "properties": {
+        "age_label_raw": {
+          "type": "string"
+        },
+        "age_max_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "age_min_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "assay_method": {
+          "type": "string"
+        },
+        "cutoff_titer": {
+          "type": "string"
+        },
+        "evidence_unit_id": {
+          "type": "string"
+        },
+        "extra": {
+          "type": "object"
+        },
+        "gmt": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "is_primary_extract": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "metric_type": {
+          "enum": [
+            "seropositive_prevalence",
+            "seronegative_prevalence",
+            "triple_positive_prevalence",
+            "triple_negative_prevalence",
+            "seroconversion_rate",
+            "fourfold_rise_rate",
+            "antibody_persistence"
+          ],
+          "type": "string"
+        },
+        "n_event": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "n_tested": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string"
+        },
+        "reported_pct": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "sampling_design_note": {
+          "type": "string"
+        },
+        "sero_id": {
+          "type": "string"
+        },
+        "serotype_tested": {
+          "enum": [
+            "PV1",
+            "PV2",
+            "PV3",
+            "PV1_and_PV2",
+            "triple_positive",
+            "triple_negative",
+            "any_PV"
+          ],
+          "type": "string"
+        },
+        "setting_id": {
+          "type": "string"
+        },
+        "timing_relative_to_outbreak": {
+          "enum": [
+            "pre_outbreak",
+            "acute",
+            "convalescent_post_outbreak",
+            "paired_conversion",
+            "cross_sectional_endemic",
+            "post_sia",
+            "pre_campaign",
+            "post_campaign"
+          ],
+          "type": "string"
+        },
+        "visual_verified": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "sero_id",
+        "setting_id",
+        "evidence_unit_id",
+        "serotype_tested",
+        "metric_type",
+        "timing_relative_to_outbreak",
+        "age_label_raw",
+        "is_primary_extract",
+        "locator",
+        "visual_verified"
+      ],
+      "type": "object"
+    },
+    "row_source_discrepancies": {
+      "additionalProperties": false,
+      "properties": {
+        "disc_id": {
+          "type": "string"
+        },
+        "discrepancy_type": {
+          "enum": [
+            "row_sum_mismatch",
+            "pct_arithmetic_error",
+            "text_vs_table_conflict",
+            "abstract_vs_body_conflict",
+            "cross_paper_revision",
+            "citation_omission",
+            "typographical_error",
+            "wrong_pdf_replaced"
+          ],
+          "type": "string"
+        },
+        "evidence_unit_id": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "printed_value": {
+          "type": "string"
+        },
+        "recomputed_or_alt_value": {
+          "type": "string"
+        },
+        "resolution_status": {
+          "enum": [
+            "documented_source_erratum",
+            "resolved_by_later_paper",
+            "resolved_by_pdf_replacement",
+            "requires_secondary_source",
+            "open_check_needed"
+          ],
+          "type": "string"
+        },
+        "target_row_id": {
+          "type": "string"
+        },
+        "target_table": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "disc_id",
+        "evidence_unit_id",
+        "target_table",
+        "discrepancy_type",
+        "printed_value",
+        "resolution_status",
+        "locator"
+      ],
+      "type": "object"
+    },
+    "row_study_settings": {
+      "additionalProperties": false,
+      "properties": {
+        "ascertainment_note": {
+          "type": "string"
+        },
+        "breastfeeding_note": {
+          "type": "string"
+        },
+        "case_definition_summary": {
+          "type": "string"
+        },
+        "country_iso3": {
+          "pattern": "^[A-Z]{3}$",
+          "type": "string"
+        },
+        "dominant_serotypes": {
+          "type": "string"
+        },
+        "endemicity_class": {
+          "enum": [
+            "virgin_soil",
+            "hyperendemic",
+            "transitional",
+            "controlled_ipv",
+            "controlled_opv",
+            "mixed_ipv_opv",
+            "post_elimination",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "evidence_unit_id": {
+          "type": "string"
+        },
+        "extra": {
+          "type": "object"
+        },
+        "geography": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "maternal_antibody_status": {
+          "enum": [
+            "absent_sero_confirmed",
+            "absent_inferred_no_serology",
+            "present_endemic",
+            "mixed_transitional",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "population_total": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "prior_immunity_context": {
+          "type": "string"
+        },
+        "routine_vaccine_era": {
+          "type": "string"
+        },
+        "serotype_typing_method": {
+          "type": "string"
+        },
+        "setting_id": {
+          "type": "string"
+        },
+        "setting_type": {
+          "enum": [
+            "virgin_soil_isolated",
+            "unvaccinated_pocket",
+            "prospective_paired_cohort",
+            "household_contact_study",
+            "urban_epidemic",
+            "national_surveillance",
+            "post_elimination_importation",
+            "conflict_outbreak",
+            "hospital_series",
+            "historical_pre1949",
+            "vapp_registry",
+            "vapp_campaign",
+            "pid_cohort"
+          ],
+          "type": "string"
+        },
+        "viral_regime": {
+          "enum": [
+            "WPV",
+            "cVDPV",
+            "VAPP",
+            "WPV_and_cVDPV",
+            "WPV_and_VAPP",
+            "cVDPV_and_VAPP",
+            "WPV_cVDPV_and_VAPP",
+            "unknown_pre1949"
+          ],
+          "type": "string"
+        },
+        "visual_verified": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "year_end": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1850,
+              "type": "integer"
+            },
+            {
+              "pattern": "^[0-9]{4}$",
+              "type": "string"
+            }
+          ]
+        },
+        "year_start": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1850,
+              "type": "integer"
+            },
+            {
+              "pattern": "^[0-9]{4}$",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "required": [
+        "setting_id",
+        "evidence_unit_id",
+        "geography",
+        "country_iso3",
+        "year_start",
+        "year_end",
+        "setting_type",
+        "viral_regime",
+        "dominant_serotypes",
+        "locator",
+        "visual_verified"
+      ],
+      "type": "object"
+    },
+    "row_vaccine_formulations": {
+      "additionalProperties": false,
+      "properties": {
+        "dose_volume_ml": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "evidence_unit_id": {
+          "type": "string"
+        },
+        "extra": {
+          "type": "object"
+        },
+        "formulation_id": {
+          "type": "string"
+        },
+        "formulation_type": {
+          "enum": [
+            "liquid_monovalent",
+            "liquid_bivalent",
+            "liquid_trivalent",
+            "gelatin_capsule_monovalent",
+            "inactivated_injectable",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "manufacturer": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "passage_history": {
+          "type": "string"
+        },
+        "pool_or_lot_id": {
+          "type": "string"
+        },
+        "schedule_note": {
+          "type": "string"
+        },
+        "serotype_stratum": {
+          "enum": [
+            "PV1",
+            "PV2",
+            "PV3",
+            "cVDPV1",
+            "cVDPV2",
+            "cVDPV3",
+            "Sabin1",
+            "Sabin2",
+            "Sabin3",
+            "iVDPV1",
+            "iVDPV2",
+            "iVDPV3",
+            "Cox_PV1",
+            "Cox_PV2",
+            "Cox_PV3",
+            "CHAT_PV1",
+            "Fox_PV3",
+            "USOL_D_bac_PV3",
+            "nOPV2",
+            "mixed_PV",
+            "all_PV_untyped",
+            "unknown_pre1949"
+          ],
+          "type": "string"
+        },
+        "setting_id": {
+          "type": "string"
+        },
+        "strain_name": {
+          "type": "string"
+        },
+        "titer_log10_tcid50": {
+          "type": "string"
+        },
+        "visual_verified": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "formulation_id",
+        "setting_id",
+        "evidence_unit_id",
+        "strain_name",
+        "serotype_stratum",
+        "locator",
+        "visual_verified"
+      ],
+      "type": "object"
+    },
+    "row_virological_surveillance_and_shedding": {
+      "additionalProperties": false,
+      "properties": {
+        "age_label_raw": {
+          "type": "string"
+        },
+        "age_max_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "age_min_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "assay_method": {
+          "type": "string"
+        },
+        "evidence_unit_id": {
+          "type": "string"
+        },
+        "extra": {
+          "type": "object"
+        },
+        "is_primary_extract": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "metric_type": {
+          "enum": [
+            "isolation_yield",
+            "carriage_prevalence",
+            "positive_case_isolates",
+            "shedding_duration"
+          ],
+          "type": "string"
+        },
+        "n_positive": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "n_tested": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string"
+        },
+        "reported_pct": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "sampling_design_note": {
+          "type": "string"
+        },
+        "setting_id": {
+          "type": "string"
+        },
+        "shedding_duration_days": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "specimen_type": {
+          "enum": [
+            "serum_neutralization",
+            "serum_cf",
+            "stool_isolation",
+            "throat_swab",
+            "stool_or_throat_clinical",
+            "paired_serum_and_stool",
+            "csf_isolation"
+          ],
+          "type": "string"
+        },
+        "target_agent": {
+          "enum": [
+            "PV1",
+            "PV2",
+            "PV3",
+            "Sabin1",
+            "Sabin2",
+            "Sabin3",
+            "iVDPV2",
+            "any_PV",
+            "all_enterovirus",
+            "non_polio_ev"
+          ],
+          "type": "string"
+        },
+        "timing_relative_to_outbreak": {
+          "enum": [
+            "pre_outbreak",
+            "acute",
+            "convalescent_post_outbreak",
+            "paired_conversion",
+            "cross_sectional_endemic",
+            "post_sia",
+            "pre_campaign",
+            "post_campaign"
+          ],
+          "type": "string"
+        },
+        "viro_id": {
+          "type": "string"
+        },
+        "visual_verified": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "viro_id",
+        "setting_id",
+        "evidence_unit_id",
+        "target_agent",
+        "metric_type",
+        "timing_relative_to_outbreak",
+        "specimen_type",
+        "age_label_raw",
+        "is_primary_extract",
+        "locator",
+        "visual_verified"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://example.org/polio-atlas/extraction.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Auto-generated from schema/atlas_schema.json by scripts/build_atlas.py. Do not edit manually.",
+  "properties": {
+    "animal_and_molecular_phenotypes": {
+      "items": {
+        "$ref": "#/$defs/row_animal_and_molecular_phenotypes"
+      },
+      "type": "array"
+    },
+    "case_line_lists": {
+      "items": {
+        "$ref": "#/$defs/row_case_line_lists"
+      },
+      "type": "array"
+    },
+    "human_clinical_rates": {
+      "items": {
+        "$ref": "#/$defs/row_human_clinical_rates"
+      },
+      "type": "array"
+    },
+    "human_cofactors_and_ve": {
+      "items": {
+        "$ref": "#/$defs/row_human_cofactors_and_ve"
+      },
+      "type": "array"
+    },
+    "human_serology": {
+      "items": {
+        "$ref": "#/$defs/row_human_serology"
+      },
+      "type": "array"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "pdf_page_count": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "pdf_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "2.0"
+    },
+    "secondary_evidence_units": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "description": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "evidence_unit_id": {
+            "pattern": "^[A-Za-z0-9_.-]+$",
+            "type": "string"
+          },
+          "unit_type": {
+            "enum": [
+              "discrete_event",
+              "surveillance_aggregation",
+              "multi_study_synthesis",
+              "case_report"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "evidence_unit_id",
+          "unit_type",
+          "description"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "source_discrepancies": {
+      "items": {
+        "$ref": "#/$defs/row_source_discrepancies"
+      },
+      "type": "array"
+    },
+    "source_id": {
+      "pattern": "^[A-Za-z0-9_.-]+$",
+      "type": "string"
+    },
+    "study_settings": {
+      "items": {
+        "$ref": "#/$defs/row_study_settings"
+      },
+      "type": "array"
+    },
+    "vaccine_formulations": {
+      "items": {
+        "$ref": "#/$defs/row_vaccine_formulations"
+      },
+      "type": "array"
+    },
+    "verification_method": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "virological_surveillance_and_shedding": {
+      "items": {
+        "$ref": "#/$defs/row_virological_surveillance_and_shedding"
+      },
+      "type": "array"
+    },
+    "visual_verified": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "source_id",
+    "pdf_sha256",
+    "pdf_page_count",
+    "visual_verified",
+    "verification_method",
+    "study_settings"
+  ],
+  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.0)",
+  "type": "object"
+}

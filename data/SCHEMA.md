@@ -1,71 +1,62 @@
-# Digitization Schema (Active Milestone 2 Schema)
+# Polio Phenotype Atlas Kernel Schema (v2.0)
 
-[Overview](../README.md) · [Project status](../STATUS.md) · [Multilingual bibliography](../age-serotype-exposure-bibliography.md) · [Yield and phenotype map](../yield-and-phenotype-map.md) · [OA pilot primary audit](../oa-pilot-primary-audit.md) · [Source registry](../sources/source_registry.csv) · [Dataset validator](../scripts/validate_dataset.py)
+[Overview](../README.md) · [Project status](../STATUS.md) · [OA pilot primary audit](../oa-pilot-primary-audit.md) · [Multilingual bibliography](../age-serotype-exposure-bibliography.md) · [Declarative spec](../schema/atlas_schema.json) · [JSON Schema](../schema/extraction.schema.json) · [Compiler](../scripts/build_atlas.py)
 
-> **Status:** Active Milestone 2 schema. The initial 12-paper Track 1/3/4 OA pilot (`M2b`, 137 visually inspected PDF pages) is digitized in `data/shards/*_oa_pilot.csv` and deterministically assembled into the four canonical CSVs below via [`scripts/validate_dataset.py`](../scripts/validate_dataset.py).
+> **Status:** Active v2.0 kernel schema. All **12** visually audited `M2b` papers (`extractions/*.json`) compile deterministically via [`scripts/build_atlas.py`](../scripts/build_atlas.py) into **12 canonical plain-text CSV tables** (`data/*.csv`, **2,601 total rows**) and a gitignored **SQLite database** (`build/polio_atlas.sqlite`, `PRAGMA foreign_keys = ON`, 5 prebuilt views).
 
-This data dictionary adapts the curated-table and validation conventions used in the poliovirus neurovirulence ladder project to the age, serotype, and exposure-history distribution of paralytic poliomyelitis across WPV, cVDPV, VAPP, and pre-1949 historical classics. All extracted rows remain traceable to `sources/source_registry.csv` via `source_id`, carry an exact page/table/figure `locator`, distinguish primary observations from author-derived summaries, and set `visual_verified = TRUE` only after inspection against a rendered primary table or verified XML source.
+## Architecture and Source of Truth
 
-## Core curation guardrails
+1. **Per-paper plain-text source of truth (`extractions/<source_id>.json`):** Every visually audited paper has exactly one JSON record (eliminating free-form Markdown-to-scratch-script transcription hops and YAML type coercion traps). JSON records carry `pdf_sha256`, `pdf_page_count`, `visual_verified`, `verification_method`, optional `secondary_evidence_units`, and arrays for any phenotype tables present in that paper.
+2. **Single declarative spec (`schema/atlas_schema.json`):** Drives Python validation, auto-generated Draft 2020-12 JSON Schema ([`schema/extraction.schema.json`](../schema/extraction.schema.json)), canonical CSV serialization (`LC_ALL=C` sorted by PK), and SQLite DDL/indexes/views.
+3. **Dual compilation targets (plain text + relational SQLite):**
+   - **Tracked in git:** `extractions/*.json`, `schema/*`, and compiled flat CSVs (`data/*.csv`).
+   - **Gitignored local build (`build/polio_atlas.sqlite`):** Rebuilt in under a second by `python3 scripts/build_atlas.py --build` for multi-table SQL joins and release archival.
+4. **Two-rule schema evolution policy:**
+   - **Add an optional column (`"required": false, "default": "NA"`):** Use when richer attributes belong to an existing semantic type. Existing paper JSONs remain valid untouched while undeclared/misspelled keys fail closed. One-off details can sit in each row's `extra` object (compiled to `extra_json`) until recurring across multiple papers.
+   - **Add a new optional sub-table off the spine:** Use when papers introduce a genuinely new semantic modality (for example, `case_line_lists` or `vaccine_formulations`). Papers lacking that modality omit the array at zero overhead.
+5. **Automated integrity and sum reconciliation:** Every run of `--build` or read-only `--check` enforces JSON Schema validity, PK uniqueness, FK integrity across all 12 tables, local PDF `sha256` match when `pdfs/` is present, `visual_verified` parity against `sources/source_registry.csv`, public-repo hygiene, and **within-table sum reconciliation** on `human_clinical_rates` (requiring an explicit `row_sum_mismatch` record in `source_discrepancies` whenever atomic children do not sum to their `parent_obs_id`).
+6. **Local Markdown transcript cache policy (gitignored `pdfs/transcripts/<source_id>.md`):** Full-text Markdown caches serve strictly as fast `rg` navigation indexes, never as a substitute for rendered `page_image` verification of numbers. Historical scans require vision-based transcription with HTML `page N | Fig. K` anchors, verbatim figure captions, and `pdf_sha256` headers rather than embedded OCR or cropped duplicate image files.
 
-1. **Deterministic assembly:** Source shards under `data/shards/` assemble deterministically under `LC_ALL=C` (sorted ascending by primary key) into canonical tables under `data/` with automated schema, enum, foreign-key, range, hygiene, and uniqueness checks.
-2. **Anti-double-counting:** Whenever the same outbreak or cohort appears across multiple reports (for example, Martins da Silva 1959 and Alcocer 1961 for Managua/Nicaragua 1958–60; Plotkin 1960 Part 2 and Plotkin 1961 Part 3 for Léopoldville 1958–60; Przesmycki 1962 Part 1 and Kostrzewski 1962 Part 2 for Poland 1959–60; or Peart 1949 and Adamson et al. 1949 for Chesterfield Inlet), overlapping rows share an `overlap_group_id` and mark `is_primary_extract = TRUE|FALSE`. `is_primary_extract` governs cross-paper and secondary-source deduplication, while within-paper marginal totals and nested sub-windows are distinguished by `age_label_raw`, `dose_stratum`, and `notes`.
-3. **Explicit clinical endpoint separation:** Spinal paralysis, bulbar paralysis, isolated cranial/facial palsy, nonparalytic aseptic meningitis, tentative/mild signs, minor illness, residual paralysis at ≥60 days, acute death, and all-cause AFP notifications are never silently pooled; each row declares `clinical_endpoint` explicitly.
-4. **Denominator honesty:** Resident populations, surveyed samples, estimated infections, person-weeks, administered OPV doses, first OPV doses, live-birth cohorts, PID cohorts screened, and unscreened case-only distributions are typed explicitly via `denominator_type`. Unknown values use `NA`, never zero.
-5. **Visual verification:** Rows transcribed from secondary reviews, abstracts, or OCR without direct page-image inspection keep `visual_verified = FALSE`. Validator enforces parity with `sources/source_registry.csv`.
+## Canonical Tables (12 Tables)
 
-## Canonical tables
+### Core Spine and Many-to-Many Link (4 Tables)
 
-### 1. `data/study_settings.csv`
+| Table | Primary key | Rows (`M2b`) | Role |
+| --- | --- | ---: | --- |
+| [`data/sources.csv`](sources.csv) | `source_id` | 837 | Full bibliographic spine joined with `extraction_status`, `pdf_sha256`, `pdf_page_count`, and `transcript_cached` |
+| [`data/evidence_units.csv`](evidence_units.csv) | `evidence_unit_id` | 465 | Typed evidence units (`discrete_event`, `surveillance_aggregation`, `multi_study_synthesis`, `case_report`): 462 primary triage units plus 3 secondary sub-paper units |
+| [`data/source_evidence_unit_links.csv`](source_evidence_unit_links.csv) | `link_id` | 840 | Many-to-many join linking `sources` and `evidence_units` (`primary_triage_unit` vs. `extracted_setting_unit`) |
+| [`data/study_settings.csv`](study_settings.csv) | `setting_id` | 16 | Distinct outbreak, epidemic wave, cohort, trial, or surveillance settings linked to `source_id` and `evidence_unit_id` |
 
-One row per distinct outbreak, epidemic wave, cohort, VAPP registry era, or surveillance setting (`setting_id`).
+### Optional Phenotype and Modality Tables (8 Tables)
 
-Columns:
-`setting_id,source_id,geography,country_iso3,year_start,year_end,setting_type,viral_regime,dominant_serotypes,serotype_typing_method,prior_immunity_context,maternal_antibody_status,breastfeeding_note,routine_vaccine_era,endemicity_class,population_total,case_definition_summary,ascertainment_note,overlap_group_id,locator,visual_verified,notes`
+| Table | Primary key | Rows (`M2b`) | Scope |
+| --- | --- | ---: | --- |
+| [`data/vaccine_formulations.csv`](vaccine_formulations.csv) | `formulation_id` | 13 | Strain, manufacturer, pool/lot ID, passage history, formulation type, titer (`TCID50`), dose volume, schedule |
+| [`data/human_clinical_rates.csv`](human_clinical_rates.csv) | `obs_id` | 190 | Age × serotype × endpoint × exposure class, with `parent_obs_id`, `row_granularity` (`atomic_stratum`, `marginal_total`, `nested_subwindow`), and `value_provenance` (`printed_verbatim`, `arithmetic_sum_of_printed`, `author_estimated`) |
+| [`data/human_serology.csv`](human_serology.csv) | `sero_id` | 142 | Strictly antibody prevalence, paired seroconversion, 4-fold rise, persistence, and GMT, with explicit `metric_type` and `n_event` |
+| [`data/virological_surveillance_and_shedding.csv`](virological_surveillance_and_shedding.csv) | `viro_id` | 20 | Stool, throat, or clinical-specimen isolation yields, carriage prevalence, positive case isolates, and shedding durations |
+| [`data/human_cofactors_and_ve.csv`](human_cofactors_and_ve.csv) | `exp_id` | 24 | Human 2×2 contrasts, vaccine effectiveness, onset intervals, provocation, PID, and host cofactors |
+| [`data/case_line_lists.csv`](case_line_lists.csv) | `case_id` | 16 | Individual-level cases and twin/family records with onset interval, serotype, marker/sequence summary, and outcome |
+| [`data/animal_and_molecular_phenotypes.csv`](animal_and_molecular_phenotypes.csv) | `assay_id` | 13 | Primate and transgenic-mouse neurovirulence assays (`IC`/`IS`/`IM`/`IP`, `PD50`), in vitro markers, `GenBank`, VP1 divergence, and substitutions |
+| [`data/source_discrepancies.csv`](source_discrepancies.csv) | `disc_id` | 25 | Queryable errata log covering printed vs. recomputed values, row-sum mismatches, text/abstract conflicts, cross-paper revisions, and replaced PDFs |
 
-Controlled vocabularies:
-- `setting_type`: `virgin_soil_isolated` | `unvaccinated_pocket` | `prospective_paired_cohort` | `household_contact_study` | `urban_epidemic` | `national_surveillance` | `post_elimination_importation` | `conflict_outbreak` | `hospital_series` | `historical_pre1949` | `vapp_registry` | `vapp_campaign` | `pid_cohort`
-- `viral_regime`: `WPV` | `cVDPV` | `VAPP` | `WPV_and_cVDPV` | `WPV_and_VAPP` | `cVDPV_and_VAPP` | `WPV_cVDPV_and_VAPP` | `unknown_pre1949`
-- `maternal_antibody_status`: `absent_sero_confirmed` | `absent_inferred_no_serology` | `present_endemic` | `mixed_transitional` | `unknown`
-- `endemicity_class`: `virgin_soil` | `hyperendemic` | `transitional` | `controlled_ipv` | `controlled_opv` | `mixed_ipv_opv` | `post_elimination` | `unknown`
+## SQLite Views (`build/polio_atlas.sqlite`)
 
-### 2. `data/age_serotype_paralysis.csv`
+| View | Purpose | Rows (`M2b`) |
+| --- | --- | ---: |
+| `v_atomic_clinical_rates` | Atomic primary clinical rows joined to setting metadata (excludes marginals and nested sub-windows to prevent double-counting) | 111 |
+| `v_verified_serology` | Visually verified primary antibody serology joined to setting metadata | 140 |
+| `v_virological_surveillance` | Primary isolation yields, carriage, and shedding records joined to setting metadata | 20 |
+| `v_animal_nv_ladder` | Primary monkey/Tg-mouse neurovirulence and sequence-reversion records | 13 |
+| `v_open_discrepancies` | Complete source-level errata and cross-paper revision log | 25 |
 
-Age-stratified clinical counts and denominators, one row per extracted observation (`obs_id`).
+## Commands
 
-Columns:
-`obs_id,setting_id,source_id,serotype_stratum,clinical_endpoint,vapp_exposure_class,age_label_raw,age_min_yr,age_max_yr,sex_stratum,dose_stratum,cases_n,deaths_n,denominator_value,denominator_type,reported_rate_per_100k,reported_pct,is_primary_extract,overlap_group_id,locator,visual_verified,notes`
+```bash
+# Rebuild schema/extraction.schema.json, data/*.csv, and build/polio_atlas.sqlite
+python3 scripts/build_atlas.py --build --print-summary
 
-Controlled vocabularies:
-- `serotype_stratum`: `PV1` | `PV2` | `PV3` | `cVDPV1` | `cVDPV2` | `cVDPV3` | `Sabin1` | `Sabin2` | `Sabin3` | `iVDPV1` | `iVDPV2` | `iVDPV3` | `Cox_PV1` | `Cox_PV2` | `Cox_PV3` | `CHAT_PV1` | `Fox_PV3` | `USOL_D_bac_PV3` | `nOPV2` | `mixed_PV` | `all_PV_untyped` | `unknown_pre1949`
-- `clinical_endpoint`: `paralytic_all` | `spinal` | `bulbar_or_bulbospinal` | `cranial_facial` | `nonparalytic_meningitis` | `tentative_mild_signs` | `minor_illness` | `combined_clinical` | `fatal` | `afp_confirmed_polio` | `afp_compatible` | `afp_declared_all_causes` | `residual_paralysis_60d`
-- `vapp_exposure_class`: `recipient` | `contact` | `pid_immunodeficient` | `community_or_unknown` | `NA`
-- `sex_stratum`: `all` | `male` | `female` | `unknown`
-- `denominator_type`: `resident_population` | `surveyed_sample` | `seroconverted_infections` | `estimated_infections` | `person_weeks` | `clinical_cases_for_cfr` | `opv_doses_administered` | `opv_first_doses` | `live_births_cohort` | `pid_patients_screened` | `case_only_no_denom` | `other`
-
-### 3. `data/serology_denominators.csv`
-
-Age- and serotype-specific neutralizing-antibody or stool/clinical-specimen isolation denominators linked to `setting_id`, enabling joint serology–clinical likelihood modeling (`sero_id`).
-
-Columns:
-`sero_id,setting_id,source_id,serotype_tested,timing_relative_to_outbreak,assay_method,cutoff_titer,age_label_raw,age_min_yr,age_max_yr,n_positive,n_tested,reported_pct,gmt,sampling_design_note,specimen_type,is_primary_extract,overlap_group_id,locator,visual_verified,notes`
-
-Controlled vocabularies:
-- `serotype_tested`: `PV1` | `PV2` | `PV3` | `PV1_and_PV2` | `triple_positive` | `triple_negative` | `any_PV` | `all_enterovirus` | `non_polio_ev`
-- `timing_relative_to_outbreak`: `pre_outbreak` | `acute` | `convalescent_post_outbreak` | `paired_conversion` | `cross_sectional_endemic` | `post_sia` | `pre_campaign` | `post_campaign`
-- `specimen_type`: `serum_neutralization` | `serum_cf` | `stool_isolation` | `throat_swab` | `stool_or_throat_clinical` | `paired_serum_and_stool`
-
-### 4. `data/exposure_and_cofactor_strata.csv`
-
-Structured records for vaccination histories (IPV/OPV dose counts and orders), VAPP onset intervals and exposure classes, primary immunodeficiency subtypes, vaccine strain regimes, animal neurovirulence assays, tonsillectomy, intramuscular injection or perianal-abscess provocation, pregnancy, socioeconomic or nutritional crisis contrasts, and institutional exposure contrasts (`exp_id`).
-
-Columns:
-`exp_id,setting_id,source_id,serotype_stratum,cofactor_domain,stratum_label,age_min_yr,age_max_yr,clinical_endpoint,cases_exposed,n_exposed_or_controls,cases_unexposed,n_unexposed_or_controls,reported_effect_measure,reported_effect_value,ci95_lo,ci95_hi,is_primary_extract,overlap_group_id,locator,visual_verified,notes`
-
-Controlled vocabularies:
-- `cofactor_domain`: `opv_doses` | `ipv_doses` | `mixed_ipv_opv` | `prior_homotypic_ab` | `prior_heterotypic_ab` | `maternal_ab` | `breastfeeding` | `tonsillectomy` | `im_injection_provocation` | `perianal_abscess_provocation` | `pregnancy` | `physical_exertion` | `ses_hygiene` | `institutional_crowding` | `ethnicity_or_immigrant_origin` | `vapp_exposure_class` | `opv_dose_order` | `onset_interval_days` | `primary_immunodeficiency_subtype` | `vaccine_strain_regime` | `animal_neurovirulence_assay`
-
-## Milestone 2 sequence
-
-1. **`M2b` (active):** 12-paper Track 1/3/4 OA pilot digitized into `data/shards/*_oa_pilot.csv` and validated by `scripts/validate_dataset.py`, summarized in [`oa-pilot-primary-audit.md`](../oa-pilot-primary-audit.md).
-2. **`M3` (queued):** Expand `data/shards/` across already-audited repo Tier `1A` benchmarks (`peart_1949_chesterfield`, `eklund_1956_st_paul`, West Berlin 1960 Cox–Lederle trio) and remaining held/OA Tier `1A`/`1B` anchors (Adamson 1949, Chumakov 1961, Hungary mOPV, Nigeria cVDPV2, Netherlands 1978/1992–93, Finland 1984–85).
+# Read-only validation (verifies invariants and exact byte-level CSV/schema parity)
+python3 scripts/build_atlas.py --check --print-summary
+```

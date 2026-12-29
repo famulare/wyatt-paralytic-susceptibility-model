@@ -1,0 +1,802 @@
+#!/usr/bin/env python3
+"""Deterministic compiler and fail-closed validator for the Polio Phenotype Atlas
+kernel (v2.0).
+
+Single source of truth:
+  - schema/atlas_schema.json          (declarative relational spec)
+  - sources/source_registry.csv       (837-paper bibliographic spine)
+  - sources/evidence_units.csv        (462 primary triage evidence units)
+  - extractions/<source_id>.json      (per-paper visually verified records)
+
+Outputs written only under --build:
+  - schema/extraction.schema.json     (JSON Schema Draft 2020-12)
+  - data/<table_name>.csv             (12 canonical flat CSV tables, LC_ALL=C)
+  - build/polio_atlas.sqlite          (gitignored SQLite DB with FKs & views)
+
+Under --check (strictly read-only), asserts all invariants, byte-identical match
+against existing schema/extraction.schema.json and data/*.csv, and exits non-zero
+on any discrepancy.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import glob
+import hashlib
+import io
+import json
+import os
+import re
+import sqlite3
+import sys
+from collections import Counter, defaultdict
+
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCHEMA_PATH = os.path.join(REPO_ROOT, "schema", "atlas_schema.json")
+JSON_SCHEMA_OUT = os.path.join(REPO_ROOT, "schema", "extraction.schema.json")
+REGISTRY_PATH = os.path.join(REPO_ROOT, "sources", "source_registry.csv")
+UNITS_PATH = os.path.join(REPO_ROOT, "sources", "evidence_units.csv")
+AUDIT_PATH = os.path.join(REPO_ROOT, "sources", "paper_triage_audit.csv")
+EXTRACTIONS_DIR = os.path.join(REPO_ROOT, "extractions")
+DATA_DIR = os.path.join(REPO_ROOT, "data")
+DEFAULT_SQLITE = os.path.join(REPO_ROOT, "build", "polio_atlas.sqlite")
+
+FORBIDDEN_SUBSTRINGS = [
+    "/User" + "s/",
+    "Zot" + "ero",
+    "salk-" + "archeology",
+    "utm_" + "source",
+    "`",
+    "!",
+]
+ISO3_RE = re.compile(r"^[A-Z]{3}$")
+SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
+ID_RE = re.compile(r"^[A-Za-z0-9_.-]+$")
+
+EXTRACTION_TOP_KEYS = {
+    "schema_version",
+    "source_id",
+    "pdf_sha256",
+    "pdf_page_count",
+    "visual_verified",
+    "verification_method",
+    "secondary_evidence_units",
+    "study_settings",
+    "vaccine_formulations",
+    "human_clinical_rates",
+    "human_serology",
+    "virological_surveillance_and_shedding",
+    "human_cofactors_and_ve",
+    "case_line_lists",
+    "animal_and_molecular_phenotypes",
+    "source_discrepancies",
+    "notes",
+}
+
+SECONDARY_EU_KEYS = {"evidence_unit_id", "unit_type", "description"}
+
+
+def sha256_file(path: str) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def check_hygiene_text(errors: list[str], label: str, raw: bytes) -> str | None:
+    if raw.startswith(b"\xef\xbb\xbf"):
+        errors.append(f"{label}: UTF-8 BOM detected")
+    if b"\r\n" in raw:
+        errors.append(f"{label}: CRLF line endings detected")
+    try:
+        text = raw.decode("utf-8")
+    except UnicodeDecodeError as exc:
+        errors.append(f"{label}: invalid UTF-8 ({exc})")
+        return None
+    for tok in FORBIDDEN_SUBSTRINGS:
+        if tok in text:
+            errors.append(f"{label}: forbidden substring {tok!r} detected")
+    return text
+
+
+def infer_unit_type(unit_id: str, primary_track: str, n_papers: int) -> str:
+    low = unit_id.lower()
+    if "case" in low or "ivapp" in low or "abscess" in low:
+        return "case_report"
+    if any(k in low for k in ["national", "surv", "registry", "vapp", "enquiry", "global", "multisite", "plads", "regional", "state"]):
+        return "surveillance_aggregation"
+    if n_papers >= 3 or any(k in low for k in ["lit_", "review", "synthesis", "meta"]):
+        return "multi_study_synthesis"
+    if primary_track == "dismissed_after_screen":
+        return "multi_study_synthesis"
+    return "discrete_event"
+
+
+def generate_json_schema(spec: dict) -> bytes:
+    """Build JSON Schema Draft 2020-12 deterministically from atlas_schema.json."""
+    enums = spec["enums"]
+    defs: dict[str, object] = {}
+
+    def col_schema(col: dict) -> dict:
+        ctype = col["type"]
+        if ctype == "enum":
+            return {"type": "string", "enum": enums[col["enum"]]}
+        if ctype == "iso3":
+            return {"type": "string", "pattern": "^[A-Z]{3}$"}
+        if ctype == "int_year":
+            return {"anyOf": [{"type": "integer", "minimum": 1850, "maximum": 2030}, {"type": "string", "pattern": "^[0-9]{4}$"}]}
+        if ctype == "int_nonneg":
+            return {"anyOf": [{"type": "integer", "minimum": 0}, {"const": "NA"}]}
+        if ctype == "num_nonneg":
+            return {"anyOf": [{"type": "number", "minimum": 0}, {"const": "NA"}]}
+        if ctype == "num_pct":
+            return {"anyOf": [{"type": "number", "minimum": 0, "maximum": 100}, {"const": "NA"}]}
+        if ctype == "num_any":
+            return {"anyOf": [{"type": "number"}, {"const": "NA"}]}
+        if ctype == "json_str":
+            return {"type": "object"}
+        return {"type": "string"}
+
+    props: dict[str, object] = {
+        "schema_version": {"const": spec["schema_version"]},
+        "source_id": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+        "pdf_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "pdf_page_count": {"type": "integer", "minimum": 1},
+        "visual_verified": {"type": "boolean"},
+        "verification_method": {"type": "string", "minLength": 1},
+        "notes": {"type": "string"},
+        "secondary_evidence_units": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": ["evidence_unit_id", "unit_type", "description"],
+                "properties": {
+                    "evidence_unit_id": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+                    "unit_type": {"type": "string", "enum": enums["unit_type"]},
+                    "description": {"type": "string", "minLength": 1},
+                },
+            },
+        },
+    }
+
+    for tname, tspec in spec["tables"].items():
+        if "extraction_key" not in tspec:
+            continue
+        tprops: dict[str, object] = {}
+        req: list[str] = []
+        for col in tspec["columns"]:
+            if col.get("injected") or col["name"] == "extra_json":
+                continue
+            tprops[col["name"]] = col_schema(col)
+            if col.get("required"):
+                req.append(col["name"])
+        if any(c["name"] == "extra_json" for c in tspec["columns"]):
+            tprops["extra"] = {"type": "object"}
+        def_name = f"row_{tname}"
+        defs[def_name] = {
+            "type": "object",
+            "additionalProperties": False,
+            "required": req,
+            "properties": tprops,
+        }
+        props[tspec["extraction_key"]] = {
+            "type": "array",
+            "items": {"$ref": f"#/$defs/{def_name}"},
+        }
+
+    schema_obj = {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://example.org/polio-atlas/extraction.schema.json",
+        "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.0)",
+        "description": "Auto-generated from schema/atlas_schema.json by scripts/build_atlas.py. Do not edit manually.",
+        "type": "object",
+        "additionalProperties": False,
+        "required": [
+            "schema_version",
+            "source_id",
+            "pdf_sha256",
+            "pdf_page_count",
+            "visual_verified",
+            "verification_method",
+            "study_settings",
+        ],
+        "properties": props,
+        "$defs": defs,
+    }
+    return (json.dumps(schema_obj, indent=2, sort_keys=True, ensure_ascii=False) + "\n").encode("utf-8")
+
+
+def normalize_cell(val: object, col: dict) -> str:
+    if val is None or val == "":
+        return str(col.get("default", "NA"))
+    if col["type"] == "json_str":
+        if isinstance(val, dict):
+            return json.dumps(val, sort_keys=True, ensure_ascii=False)
+        return str(val)
+    if isinstance(val, bool):
+        return "TRUE" if val else "FALSE"
+    if isinstance(val, float) and val.is_integer():
+        return str(int(val))
+    return str(val).strip()
+
+
+def validate_cell(errors: list[str], ctx: str, col: dict, val_str: str, enums: dict) -> None:
+    name = col["name"]
+    ctype = col["type"]
+    req = bool(col.get("required"))
+    if val_str == "" or (req and val_str == "NA" and ctype != "enum"):
+        errors.append(f"{ctx}.{name}: missing required value")
+        return
+    if val_str == "NA":
+        return
+    if ctype == "enum":
+        allowed = enums[col["enum"]]
+        if val_str not in allowed:
+            errors.append(f"{ctx}.{name}: invalid enum value {val_str!r}")
+    elif ctype == "iso3":
+        if not ISO3_RE.match(val_str):
+            errors.append(f"{ctx}.{name}: invalid ISO-3 code {val_str!r}")
+    elif ctype == "int_year":
+        try:
+            y = int(val_str)
+            if y < 1850 or y > 2030:
+                errors.append(f"{ctx}.{name}: year out of range {y}")
+        except ValueError:
+            errors.append(f"{ctx}.{name}: non-integer year {val_str!r}")
+    elif ctype == "int_nonneg":
+        try:
+            iv = int(val_str)
+            if iv < 0:
+                errors.append(f"{ctx}.{name}: negative integer {iv}")
+        except ValueError:
+            errors.append(f"{ctx}.{name}: non-integer {val_str!r}")
+    elif ctype in {"num_nonneg", "num_pct", "num_any"}:
+        try:
+            fv = float(val_str)
+        except ValueError:
+            errors.append(f"{ctx}.{name}: non-numeric {val_str!r}")
+            return
+        if ctype in {"num_nonneg", "num_pct"} and fv < 0:
+            errors.append(f"{ctx}.{name}: negative number {fv}")
+        if ctype == "num_pct" and fv > 100.0:
+            errors.append(f"{ctx}.{name}: percentage > 100 ({fv})")
+    elif ctype == "json_str":
+        try:
+            obj = json.loads(val_str)
+            if not isinstance(obj, dict):
+                errors.append(f"{ctx}.{name}: expected JSON object")
+        except Exception as exc:
+            errors.append(f"{ctx}.{name}: invalid JSON ({exc})")
+
+
+def parse_float(val: str) -> float | None:
+    if val in {"", "NA"}:
+        return None
+    return float(val)
+
+
+def serialize_csv_bytes(col_names: list[str], rows: list[dict[str, str]]) -> bytes:
+    buf = io.StringIO(newline="")
+    writer = csv.DictWriter(buf, fieldnames=col_names, lineterminator="\n")
+    writer.writeheader()
+    for r in rows:
+        writer.writerow({c: r[c] for c in col_names})
+    return buf.getvalue().encode("utf-8")
+
+
+def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str], dict[str, dict]]:
+    errors: list[str] = []
+    enums = spec["enums"]
+    tspecs = spec["tables"]
+
+    with open(REGISTRY_PATH, "r", encoding="utf-8", newline="") as f:
+        registry_rows = list(csv.DictReader(f))
+    registry = {r["source_id"]: r for r in registry_rows}
+
+    with open(UNITS_PATH, "r", encoding="utf-8", newline="") as f:
+        triage_units = list(csv.DictReader(f))
+
+    with open(AUDIT_PATH, "r", encoding="utf-8", newline="") as f:
+        audit_rows = list(csv.DictReader(f))
+    audit_by_sid = {r["source_id"]: r for r in audit_rows}
+
+    # Load all extraction JSON files
+    ext_paths = sorted(glob.glob(os.path.join(EXTRACTIONS_DIR, "*.json")))
+    ext_by_sid: dict[str, dict] = {}
+    for ep in ext_paths:
+        bn = os.path.basename(ep)
+        raw = open(ep, "rb").read()
+        text = check_hygiene_text(errors, f"extractions/{bn}", raw)
+        if text is None:
+            continue
+        try:
+            doc = json.loads(text)
+        except Exception as exc:
+            errors.append(f"extractions/{bn}: JSON parse error ({exc})")
+            continue
+        if not isinstance(doc, dict):
+            errors.append(f"extractions/{bn}: root must be an object")
+            continue
+        unknown_top = set(doc.keys()) - EXTRACTION_TOP_KEYS
+        if unknown_top:
+            errors.append(f"extractions/{bn}: unknown top-level keys {sorted(unknown_top)}")
+        if doc.get("schema_version") != spec["schema_version"]:
+            errors.append(f"extractions/{bn}: schema_version {doc.get('schema_version')!r} != {spec['schema_version']!r}")
+        sid = doc.get("source_id", "")
+        expected_sid = bn[:-5]
+        if sid != expected_sid:
+            errors.append(f"extractions/{bn}: source_id {sid!r} != filename stem {expected_sid!r}")
+            continue
+        if sid not in registry:
+            errors.append(f"extractions/{bn}: source_id {sid!r} not in source_registry.csv")
+            continue
+        pdf_sha = doc.get("pdf_sha256", "")
+        if not isinstance(pdf_sha, str) or not SHA256_RE.match(pdf_sha):
+            errors.append(f"extractions/{bn}: invalid pdf_sha256 {pdf_sha!r}")
+        pc = doc.get("pdf_page_count")
+        if not isinstance(pc, int) or pc < 1:
+            errors.append(f"extractions/{bn}: invalid pdf_page_count {pc!r}")
+        vvis = doc.get("visual_verified")
+        if not isinstance(vvis, bool):
+            errors.append(f"extractions/{bn}: visual_verified must be boolean")
+        else:
+            reg_vis = registry[sid]["visual_verified"].strip().upper() == "TRUE"
+            if vvis != reg_vis:
+                errors.append(
+                    f"extractions/{bn}: visual_verified={vvis} mismatches source_registry.csv ({reg_vis})"
+                )
+        vm = doc.get("verification_method", "")
+        if not isinstance(vm, str) or not vm.strip():
+            errors.append(f"extractions/{bn}: missing verification_method")
+
+        # Verify local PDF SHA-256 when gitignored pdfs/ file exists on disk
+        rel_pdf = registry[sid].get("local_pdf_relpath", "NA").strip()
+        if rel_pdf and rel_pdf != "NA":
+            abs_pdf = os.path.join(REPO_ROOT, rel_pdf)
+            if os.path.exists(abs_pdf):
+                actual_sha = sha256_file(abs_pdf)
+                if actual_sha != pdf_sha:
+                    errors.append(
+                        f"extractions/{bn}: pdf_sha256 {pdf_sha[:12]} != local file {rel_pdf} ({actual_sha[:12]})"
+                    )
+        ext_by_sid[sid] = doc
+
+    # Build tables dict
+    tables: dict[str, list[dict[str, str]]] = {t: [] for t in tspecs}
+
+    # 1. sources
+    for r in registry_rows:
+        sid = r["source_id"]
+        doc = ext_by_sid.get(sid)
+        t_path = os.path.join(REPO_ROOT, "pdfs", "transcripts", f"{sid}.md")
+        tables["sources"].append({
+            "source_id": sid,
+            "tier": r["tier"],
+            "study_subtype": r["study_subtype"],
+            "publication_language": r["publication_language"],
+            "viral_regime": r["viral_regime"],
+            "authors_year": r["authors_year"],
+            "year": r["year"],
+            "title_original": r["title_original"],
+            "journal_citation": r["journal_citation"],
+            "pmid": r["pmid"] or "NA",
+            "pmcid": r["pmcid"] or "NA",
+            "doi": r["doi"] or "NA",
+            "availability_status": r["availability_status"],
+            "visual_verified": r["visual_verified"],
+            "extraction_status": "extracted_v2" if doc else "not_yet_extracted",
+            "extraction_file": f"extractions/{sid}.json" if doc else "NA",
+            "pdf_sha256": doc["pdf_sha256"] if doc else "NA",
+            "pdf_page_count": str(doc["pdf_page_count"]) if doc else "NA",
+            "transcript_cached": "TRUE" if os.path.exists(t_path) else "FALSE",
+        })
+
+    # 2. evidence_units (primary triage units + secondary_evidence_units from JSON)
+    eu_ids: set[str] = set()
+    for u in triage_units:
+        eid = u["event_id"]
+        eu_ids.add(eid)
+        tables["evidence_units"].append({
+            "evidence_unit_id": eid,
+            "unit_type": infer_unit_type(eid, u["primary_track"], int(u["n_papers"])),
+            "origin": "triage_audit",
+            "n_papers": u["n_papers"],
+            "n_kept_papers": u["n_kept_papers"],
+            "primary_track": u["primary_track"],
+            "viral_regimes": u["viral_regimes"] or "NA",
+            "languages": u["languages"] or "NA",
+            "year_range": u["year_range"] or "NA",
+            "best_evidence_basis_read": u["best_evidence_basis_read"] or "NA",
+            "description": f"Primary triage unit ({u['primary_track']}; {u['n_papers']} paper(s))",
+        })
+
+    sec_eu_sources: dict[str, set[str]] = defaultdict(set)
+    for sid, doc in sorted(ext_by_sid.items()):
+        for item in doc.get("secondary_evidence_units", []) or []:
+            if not isinstance(item, dict):
+                errors.append(f"extractions/{sid}.json: secondary_evidence_units entry must be object")
+                continue
+            unk = set(item.keys()) - SECONDARY_EU_KEYS
+            if unk:
+                errors.append(f"extractions/{sid}.json: unknown keys in secondary_evidence_units: {sorted(unk)}")
+            eid = str(item.get("evidence_unit_id", "")).strip()
+            utype = str(item.get("unit_type", "")).strip()
+            desc = str(item.get("description", "")).strip()
+            if not eid or not ID_RE.match(eid):
+                errors.append(f"extractions/{sid}.json: invalid secondary evidence_unit_id {eid!r}")
+                continue
+            if utype not in enums["unit_type"]:
+                errors.append(f"extractions/{sid}.json: invalid secondary unit_type {utype!r}")
+            if not desc:
+                errors.append(f"extractions/{sid}.json: empty secondary evidence_unit description for {eid}")
+            if eid in eu_ids and eid not in sec_eu_sources:
+                errors.append(f"extractions/{sid}.json: secondary evidence_unit_id {eid!r} collides with triage_audit")
+                continue
+            sec_eu_sources[eid].add(sid)
+            if eid not in eu_ids:
+                eu_ids.add(eid)
+                reg_r = registry[sid]
+                tables["evidence_units"].append({
+                    "evidence_unit_id": eid,
+                    "unit_type": utype,
+                    "origin": "secondary_subpaper_unit",
+                    "n_papers": "1",
+                    "n_kept_papers": "1",
+                    "primary_track": audit_by_sid[sid]["disposition"],
+                    "viral_regimes": reg_r["viral_regime"],
+                    "languages": reg_r["publication_language"],
+                    "year_range": reg_r["year"],
+                    "best_evidence_basis_read": "full_text_visual_pdf" if doc["visual_verified"] else "abstract_verified",
+                    "description": desc,
+                })
+
+    # Update n_papers for any multi-paper secondary evidence unit
+    for eu_row in tables["evidence_units"]:
+        eid = eu_row["evidence_unit_id"]
+        if eid in sec_eu_sources:
+            n_s = str(len(sec_eu_sources[eid]))
+            eu_row["n_papers"] = n_s
+            eu_row["n_kept_papers"] = n_s
+
+    # 3. Extract all modality tables & study_settings from JSON files
+    link_pairs: dict[tuple[str, str], str] = {}
+    for sid, r in audit_by_sid.items():
+        link_pairs[(sid, r["event_id"])] = "primary_triage_unit"
+
+    for sid, doc in sorted(ext_by_sid.items()):
+        for tname, tspec in tspecs.items():
+            ekey = tspec.get("extraction_key")
+            if not ekey:
+                continue
+            raw_list = doc.get(ekey, [])
+            if raw_list is None:
+                raw_list = []
+            if not isinstance(raw_list, list):
+                errors.append(f"extractions/{sid}.json.{ekey}: expected array")
+                continue
+            cols = tspec["columns"]
+            allowed_keys = {c["name"] for c in cols if not c.get("injected") and c["name"] != "extra_json"}
+            has_extra = any(c["name"] == "extra_json" for c in cols)
+            if has_extra:
+                allowed_keys.add("extra")
+
+            for idx, item in enumerate(raw_list):
+                ctx = f"extractions/{sid}.json.{ekey}[{idx}]"
+                if not isinstance(item, dict):
+                    errors.append(f"{ctx}: row must be an object")
+                    continue
+                unk = set(item.keys()) - allowed_keys
+                if unk:
+                    errors.append(f"{ctx}: unknown keys {sorted(unk)}")
+                row_out: dict[str, str] = {}
+                for col in cols:
+                    cname = col["name"]
+                    if col.get("injected") and cname == "source_id":
+                        row_out[cname] = sid
+                    elif cname == "extra_json":
+                        ex = item.get("extra", {})
+                        if not isinstance(ex, dict):
+                            errors.append(f"{ctx}.extra: expected object")
+                            ex = {}
+                        row_out[cname] = json.dumps(ex, sort_keys=True, ensure_ascii=False)
+                    else:
+                        row_out[cname] = normalize_cell(item.get(cname), col)
+                    validate_cell(errors, ctx, col, row_out[cname], enums)
+                # Track many-to-many links for any extracted evidence_unit_id
+                if "evidence_unit_id" in row_out and row_out["evidence_unit_id"] != "NA":
+                    pair = (sid, row_out["evidence_unit_id"])
+                    if pair not in link_pairs:
+                        link_pairs[pair] = "extracted_setting_unit"
+                tables[tname].append(row_out)
+
+    # Populate source_evidence_unit_links
+    for (sid, eid), role in sorted(link_pairs.items()):
+        tables["source_evidence_unit_links"].append({
+            "link_id": f"{sid}__{eid}",
+            "source_id": sid,
+            "evidence_unit_id": eid,
+            "link_role": role,
+        })
+
+    # Sort all tables deterministically by PK (LC_ALL=C ASCII order)
+    for tname, tspec in tspecs.items():
+        pk = tspec["primary_key"]
+        tables[tname].sort(key=lambda r: r[pk])
+
+    # Cross-table validation: PK uniqueness, FK integrity, visual_verified parity, ranges
+    pk_sets: dict[str, set[str]] = {}
+    for tname, tspec in tspecs.items():
+        pk = tspec["primary_key"]
+        pks = [r[pk] for r in tables[tname]]
+        if len(pks) != len(set(pks)):
+            dupes = [k for k, v in Counter(pks).items() if v > 1]
+            errors.append(f"{tname}: duplicate primary key(s): {dupes[:10]}")
+        pk_sets[tname] = set(pks)
+
+    for tname, tspec in tspecs.items():
+        pk = tspec["primary_key"]
+        for r in tables[tname]:
+            ctx = f"{tname}.{r[pk]}"
+            for col in tspec["columns"]:
+                fk = col.get("fk")
+                if fk:
+                    ftable, _fcol = fk
+                    val = r[col["name"]]
+                    if val != "NA" and val not in pk_sets[ftable]:
+                        errors.append(f"{ctx}.{col['name']}: broken FK {val!r} -> {ftable}")
+            if "visual_verified" in r and tname != "sources":
+                sid = r["source_id"]
+                if sid in registry:
+                    reg_vis = registry[sid]["visual_verified"].strip().upper() == "TRUE"
+                    if r["visual_verified"] == "TRUE" and not reg_vis:
+                        errors.append(f"{ctx}: visual_verified=TRUE but source_registry.{sid} is FALSE")
+            if tname == "study_settings":
+                if int(r["year_start"]) > int(r["year_end"]):
+                    errors.append(f"{ctx}: year_start > year_end")
+            elif tname in {"human_clinical_rates", "human_serology", "virological_surveillance_and_shedding", "human_cofactors_and_ve"}:
+                lo, hi = parse_float(r["age_min_yr"]), parse_float(r["age_max_yr"])
+                if lo is not None and hi is not None and lo > hi:
+                    errors.append(f"{ctx}: age_min_yr ({lo}) > age_max_yr ({hi})")
+            if tname == "human_clinical_rates":
+                c_n, d_n = parse_float(r["cases_n"]), parse_float(r["deaths_n"])
+                den = parse_float(r["denominator_value"])
+                if c_n is not None and d_n is not None and d_n > c_n and r["clinical_endpoint"] != "fatal":
+                    errors.append(f"{ctx}: deaths_n ({d_n}) > cases_n ({c_n})")
+                if den is not None and r["denominator_type"] == "case_only_no_denom":
+                    errors.append(f"{ctx}: denominator_value set with case_only_no_denom")
+            elif tname == "human_serology":
+                ne, nt = parse_float(r["n_event"]), parse_float(r["n_tested"])
+                if ne is not None and nt is not None and ne > nt:
+                    errors.append(f"{ctx}: n_event ({ne}) > n_tested ({nt})")
+            elif tname == "virological_surveillance_and_shedding":
+                np_, nt = parse_float(r["n_positive"]), parse_float(r["n_tested"])
+                if np_ is not None and nt is not None and np_ > nt:
+                    errors.append(f"{ctx}: n_positive ({np_}) > n_tested ({nt})")
+            elif tname == "human_cofactors_and_ve":
+                ce, ne = parse_float(r["cases_exposed"]), parse_float(r["n_exposed_or_controls"])
+                cu, nu = parse_float(r["cases_unexposed"]), parse_float(r["n_unexposed_or_controls"])
+                lo95, hi95 = parse_float(r["ci95_lo"]), parse_float(r["ci95_hi"])
+                if ce is not None and ne is not None and ce > ne:
+                    errors.append(f"{ctx}: cases_exposed ({ce}) > n_exposed_or_controls ({ne})")
+                if cu is not None and nu is not None and cu > nu:
+                    errors.append(f"{ctx}: cases_unexposed ({cu}) > n_unexposed_or_controls ({nu})")
+                if lo95 is not None and hi95 is not None and lo95 > hi95:
+                    errors.append(f"{ctx}: ci95_lo ({lo95}) > ci95_hi ({hi95})")
+            elif tname == "animal_and_molecular_phenotypes":
+                np_, nl, nt = parse_float(r["n_paralyzed"]), parse_float(r["n_lesions"]), parse_float(r["n_tested"])
+                if np_ is not None and nt is not None and np_ > nt:
+                    errors.append(f"{ctx}: n_paralyzed ({np_}) > n_tested ({nt})")
+                if nl is not None and nt is not None and nl > nt:
+                    errors.append(f"{ctx}: n_lesions ({nl}) > n_tested ({nt})")
+
+    # Within-table sum reconciliation on human_clinical_rates
+    obs_by_id = {r["obs_id"]: r for r in tables["human_clinical_rates"]}
+    children_by_parent: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for r in tables["human_clinical_rates"]:
+        pid = r["parent_obs_id"]
+        if pid != "NA" and r["row_granularity"] == "atomic_stratum":
+            children_by_parent[pid].append(r)
+
+    acked_mismatches = {
+        d["target_row_id"]
+        for d in tables["source_discrepancies"]
+        if d["discrepancy_type"] == "row_sum_mismatch" and d["target_table"] == "human_clinical_rates"
+    }
+    for pid, kids in sorted(children_by_parent.items()):
+        parent = obs_by_id.get(pid)
+        if not parent:
+            continue
+        p_cases = parse_float(parent["cases_n"])
+        k_vals = [parse_float(k["cases_n"]) for k in kids]
+        if p_cases is not None and all(v is not None for v in k_vals):
+            ksum = sum(v for v in k_vals if v is not None)
+            if abs(ksum - p_cases) > 1e-6 and pid not in acked_mismatches:
+                errors.append(
+                    f"human_clinical_rates.{pid}: atomic child cases_n sum ({ksum}) != parent ({p_cases}) "
+                    "and no row_sum_mismatch entry exists in source_discrepancies"
+                )
+
+    return tables, errors, ext_by_sid
+
+
+def sqlite_type_for(col: dict) -> str:
+    t = col["type"]
+    if t in {"int_year", "int_nonneg"}:
+        return "INTEGER"
+    if t in {"num_nonneg", "num_pct", "num_any"}:
+        return "REAL"
+    return "TEXT"
+
+
+def build_sqlite(spec: dict, tables: dict[str, list[dict[str, str]]], sqlite_path: str) -> None:
+    os.makedirs(os.path.dirname(os.path.abspath(sqlite_path)), exist_ok=True)
+    tmp_path = sqlite_path + ".tmp"
+    if os.path.exists(tmp_path):
+        os.remove(tmp_path)
+    conn = sqlite3.connect(tmp_path)
+    try:
+        conn.execute("PRAGMA foreign_keys = ON;")
+        for tname, tspec in spec["tables"].items():
+            pk = tspec["primary_key"]
+            col_defs = []
+            fk_defs = []
+            for col in tspec["columns"]:
+                cname = col["name"]
+                stype = sqlite_type_for(col)
+                pk_sql = " PRIMARY KEY" if cname == pk else ""
+                col_defs.append(f'"{cname}" {stype}{pk_sql}')
+                if col.get("fk"):
+                    ftable, fcol = col["fk"]
+                    fk_defs.append(f'FOREIGN KEY ("{cname}") REFERENCES "{ftable}"("{fcol}")')
+            ddl = f'CREATE TABLE "{tname}" ({", ".join(col_defs + fk_defs)});'
+            conn.execute(ddl)
+
+        # Insert rows in dependency-safe order (self-FK parents before children)
+        for tname, tspec in spec["tables"].items():
+            cols = [c["name"] for c in tspec["columns"]]
+            placeholders = ", ".join(["?"] * len(cols))
+            quoted_cols = ", ".join(f'"{c}"' for c in cols)
+            sql = f'INSERT INTO "{tname}" ({quoted_cols}) VALUES ({placeholders})'
+            source_rows = tables[tname]
+            if tname == "human_clinical_rates":
+                source_rows = sorted(source_rows, key=lambda r: (0 if r["parent_obs_id"] == "NA" else 1, r["obs_id"]))
+            batch = []
+            for r in source_rows:
+                vals = []
+                for col in tspec["columns"]:
+                    raw_v = r[col["name"]]
+                    if col["type"] in {"int_year", "int_nonneg"}:
+                        vals.append(None if raw_v == "NA" else int(raw_v))
+                    elif col["type"] in {"num_nonneg", "num_pct", "num_any"}:
+                        vals.append(None if raw_v == "NA" else float(raw_v))
+                    elif col.get("fk") and raw_v == "NA":
+                        vals.append(None)
+                    else:
+                        vals.append(raw_v)
+                batch.append(tuple(vals))
+            conn.executemany(sql, batch)
+
+        # Indexes for common Atlas joins
+        for idx_sql in [
+            'CREATE INDEX idx_links_unit ON source_evidence_unit_links(evidence_unit_id);',
+            'CREATE INDEX idx_settings_source ON study_settings(source_id);',
+            'CREATE INDEX idx_settings_unit ON study_settings(evidence_unit_id);',
+            'CREATE INDEX idx_hcr_setting ON human_clinical_rates(setting_id);',
+            'CREATE INDEX idx_hcr_gran ON human_clinical_rates(row_granularity, is_primary_extract);',
+            'CREATE INDEX idx_sero_setting ON human_serology(setting_id);',
+            'CREATE INDEX idx_viro_setting ON virological_surveillance_and_shedding(setting_id);',
+            'CREATE INDEX idx_amp_category ON animal_and_molecular_phenotypes(assay_category);',
+            'CREATE INDEX idx_disc_source ON source_discrepancies(source_id);',
+        ]:
+            conn.execute(idx_sql)
+
+        for vname, vsql in spec.get("sqlite_views", {}).items():
+            conn.execute(f'CREATE VIEW "{vname}" AS {vsql}')
+
+        conn.commit()
+        fk_errors = conn.execute("PRAGMA foreign_key_check;").fetchall()
+        if fk_errors:
+            raise RuntimeError(f"SQLite foreign_key_check failed: {fk_errors[:10]}")
+        integrity = conn.execute("PRAGMA integrity_check;").fetchall()
+        if integrity != [("ok",)]:
+            raise RuntimeError(f"SQLite integrity_check failed: {integrity}")
+    finally:
+        conn.close()
+    os.replace(tmp_path, sqlite_path)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Compile and validate Polio Phenotype Atlas kernel (v2.0).")
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--build", action="store_true", help="Write schema/extraction.schema.json, data/*.csv, and SQLite DB.")
+    mode.add_argument("--check", action="store_true", help="Read-only check verifying invariants and exact CSV/schema parity.")
+    parser.add_argument("--sqlite-path", default=DEFAULT_SQLITE, help="Output SQLite path (for --build).")
+    parser.add_argument("--print-summary", action="store_true", help="Print table counts, SHA-256 prefixes, and SQLite views.")
+    args = parser.parse_args()
+
+    spec = json.load(open(SCHEMA_PATH, "r", encoding="utf-8"))
+    tables, errors, ext_by_sid = compile_all(spec)
+    if errors:
+        print(f"VALIDATION FAILED ({len(errors)} errors):", file=sys.stderr)
+        for e in errors:
+            print(f"  - {e}", file=sys.stderr)
+        return 1
+
+    # Serialize schema & CSVs deterministically (verify double serialization)
+    js_bytes1 = generate_json_schema(spec)
+    js_bytes2 = generate_json_schema(spec)
+    if js_bytes1 != js_bytes2:
+        print("DETERMINISM FAILED: schema/extraction.schema.json", file=sys.stderr)
+        return 1
+
+    csv_blobs: dict[str, bytes] = {}
+    for tname, tspec in spec["tables"].items():
+        cols = [c["name"] for c in tspec["columns"]]
+        b1 = serialize_csv_bytes(cols, tables[tname])
+        b2 = serialize_csv_bytes(cols, tables[tname])
+        if b1 != b2:
+            print(f"DETERMINISM FAILED: data/{tname}.csv", file=sys.stderr)
+            return 1
+        hyg_errs: list[str] = []
+        check_hygiene_text(hyg_errs, f"data/{tname}.csv", b1)
+        if hyg_errs:
+            for e in hyg_errs:
+                print(f"  - {e}", file=sys.stderr)
+            return 1
+        csv_blobs[tname] = b1
+
+    if args.check:
+        mismatches: list[str] = []
+        if not os.path.exists(JSON_SCHEMA_OUT) or open(JSON_SCHEMA_OUT, "rb").read() != js_bytes1:
+            mismatches.append("schema/extraction.schema.json differs from generated bytes")
+        for tname, blob in csv_blobs.items():
+            path = os.path.join(DATA_DIR, f"{tname}.csv")
+            if not os.path.exists(path) or open(path, "rb").read() != blob:
+                mismatches.append(f"data/{tname}.csv missing or differs from compiled bytes")
+        if mismatches:
+            print("CHECK FAILED:", file=sys.stderr)
+            for m in mismatches:
+                print(f"  - {m}", file=sys.stderr)
+            return 1
+    else:
+        os.makedirs(DATA_DIR, exist_ok=True)
+        with open(JSON_SCHEMA_OUT, "wb") as f:
+            f.write(js_bytes1)
+        for tname, blob in csv_blobs.items():
+            with open(os.path.join(DATA_DIR, f"{tname}.csv"), "wb") as f:
+                f.write(blob)
+        build_sqlite(spec, tables, args.sqlite_path)
+
+    total_rows = sum(len(v) for v in tables.values())
+    verb = "BUILD" if args.build else "CHECK"
+    print(
+        f"{verb} PASSED: {len(tables)} tables, {total_rows} total rows, "
+        f"{len(ext_by_sid)} extracted JSON files, 0 errors."
+    )
+
+    if args.print_summary:
+        print("")
+        for tname in spec["tables"]:
+            print(f"  data/{tname}.csv: {len(tables[tname])} rows  sha256:{sha256_bytes(csv_blobs[tname])[:12]}")
+        if args.build:
+            print(f"\n  SQLite built: {os.path.relpath(args.sqlite_path, REPO_ROOT)} ({os.path.getsize(args.sqlite_path):,} bytes)")
+            conn = sqlite3.connect(args.sqlite_path)
+            try:
+                for vname in spec.get("sqlite_views", {}):
+                    cnt = conn.execute(f'SELECT COUNT(*) FROM "{vname}"').fetchone()[0]
+                    print(f"    view {vname}: {cnt} rows")
+            finally:
+                conn.close()
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -6,15 +6,22 @@
 
 This audit documents the Milestone `M2b` full-text visual digitization of **12 open-access and locally held pilot papers** spanning Track 1 intermediate live poliovirus vaccines, Track 3 paired-serology campaigns, and Track 4 mechanistic boundary reports. Every rendered page (**137 PDF pages total**) was inspected directly at high resolution into gitignored `pdfs/oa_pilot/` before entering any structured row or updating `visual_verified = TRUE` in [`sources/source_registry.csv`](sources/source_registry.csv).
 
-The digitized records live in `data/shards/*_oa_pilot.csv` and assemble deterministically via [`scripts/validate_dataset.py`](scripts/validate_dataset.py) into four validated canonical tables:
+The digitized records live as per-paper JSON source files under `extractions/<source_id>.json` (schema: [`schema/atlas_schema.json`](schema/atlas_schema.json)) and compile deterministically via [`scripts/build_atlas.py`](scripts/build_atlas.py) into 12 canonical CSV tables under `data/` (**2,601 total rows**) plus a gitignored SQLite database (`build/polio_atlas.sqlite`, 5 views):
 
-| Canonical table | Rows | Primary rows | `visual_verified` | SHA-256 prefix |
-| --- | ---: | ---: | ---: | --- |
-| [`data/study_settings.csv`](data/study_settings.csv) | 16 | 16 | 16 | `b513ff24a5d5` |
-| [`data/age_serotype_paralysis.csv`](data/age_serotype_paralysis.csv) | 190 | 184 | 190 | `c2c96ad01ad7` |
-| [`data/serology_denominators.csv`](data/serology_denominators.csv) | 154 | 152 | 154 | `754b2fca8745` |
-| [`data/exposure_and_cofactor_strata.csv`](data/exposure_and_cofactor_strata.csv) | 35 | 32 | 35 | `6e4c992df29a` |
-| **Total** | **395** | **384** | **395** |  |
+| Canonical table (`v2.0`) | Rows | SHA-256 prefix | Role |
+| --- | ---: | --- | --- |
+| [`data/sources.csv`](data/sources.csv) | 837 | `48baf10c6d44` | Bibliographic spine + extraction provenance |
+| [`data/evidence_units.csv`](data/evidence_units.csv) | 465 | `7c2a8531b5e7` | 462 primary triage units + 3 secondary sub-paper units |
+| [`data/source_evidence_unit_links.csv`](data/source_evidence_unit_links.csv) | 840 | `b060a705d09f` | Many-to-many link table |
+| [`data/study_settings.csv`](data/study_settings.csv) | 16 | `9f4ea4de7223` | Outbreak, cohort, trial, and surveillance settings |
+| [`data/vaccine_formulations.csv`](data/vaccine_formulations.csv) | 13 | `e7981621cf4a` | Vaccine strains, pools/lots, titers, schedules |
+| [`data/human_clinical_rates.csv`](data/human_clinical_rates.csv) | 190 | `1e4d0fac1965` | Clinical counts/rates with `row_granularity` and `parent_obs_id` |
+| [`data/human_serology.csv`](data/human_serology.csv) | 142 | `1f70651c0549` | Antibody prevalence, conversion, and GMT |
+| [`data/virological_surveillance_and_shedding.csv`](data/virological_surveillance_and_shedding.csv) | 20 | `08c0a8af9176` | Stool/throat isolation yields and carriage |
+| [`data/human_cofactors_and_ve.csv`](data/human_cofactors_and_ve.csv) | 24 | `c6c0c8de6435` | Human 2×2 contrasts, VE, onset intervals, cofactors |
+| [`data/case_line_lists.csv`](data/case_line_lists.csv) | 16 | `783dbb60f39e` | Key individual-level cases |
+| [`data/animal_and_molecular_phenotypes.csv`](data/animal_and_molecular_phenotypes.csv) | 13 | `69e665db5566` | Monkey/Tg-mouse neurovirulence and sequence reversion |
+| [`data/source_discrepancies.csv`](data/source_discrepancies.csv) | 25 | `28c7f93ef1d9` | Verified source errata, conflicts, and replaced PDFs |
 
 Repository-wide verification after `M2b` holds **837** registry entries (**805** remaining in [`sources/acquisition_queue.csv`](sources/acquisition_queue.csv), **32** visually verified PDFs inside local `pdfs/`), **462** evidence units in [`sources/evidence_units.csv`](sources/evidence_units.csv) (**23** units backed by at least one visually verified PDF), and zero validator errors across all three scripts.
 
