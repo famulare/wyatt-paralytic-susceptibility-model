@@ -15,7 +15,7 @@
       "year_start": 2021,
       "year_end": 2021,
       "setting_type": "vapp_campaign",
-      "viral_regime": "VAPP",
+      "viral_regime": "cVDPV",
       "dominant_serotypes": "nOPV2, cVDPV2",
       "serotype_typing_method": "GPLN whole-genome characterization and high-level 9-category risk classification",
       "prior_immunity_context": "Post-Switch cVDPV2 outbreak response SIAs under WHO Emergency Use Listing (authorized Nov 2020; first used Mar 2021)",
@@ -73,42 +73,7 @@
       "notes": "BioFarma acknowledged p.5; initial EUL use phase March-October 2021"
     }
   ],
-  "human_clinical_rates": [
-    {
-      "obs_id": "martin22_nopv2_afp_stool_detections",
-      "setting_id": "glb_nopv2_eul_initial_mar_oct2021",
-      "parent_obs_id": "NA",
-      "serotype_stratum": "nOPV2",
-      "clinical_endpoint": "afp_declared_all_causes",
-      "vapp_exposure_class": "NA",
-      "age_label_raw": "all ages (AFP surveillance)",
-      "age_min_yr": "NA",
-      "age_max_yr": "NA",
-      "sex_stratum": "all",
-      "dose_stratum": "nopv2_eul_111m_doses_mar_oct2021",
-      "row_granularity": "nested_subwindow",
-      "partition_axis": "overlapping_2021_eul_initial_phase",
-      "is_canonical_partition": "FALSE",
-      "value_provenance": "printed_verbatim",
-      "cases_n": 128,
-      "deaths_n": "NA",
-      "denominator_value": 111000000,
-      "denominator_type": "opv_doses_administered",
-      "reported_rate_per_100k": "NA",
-      "reported_pct": "NA",
-      "case_share_pct": "NA",
-      "is_primary_extract": "FALSE",
-      "locator": "p.1,col.2",
-      "extra": {
-        "countries_n": 6,
-        "sia_to_collection_days_range": "0-81",
-        "sia_to_collection_days_mean": 12.5,
-        "sia_to_collection_days_median": 7,
-        "clinical_interpretation": "Incidental/routine AFP stool detections of nOPV2 vaccine virus, NOT confirmed paralytic nOPV2 cases"
-      },
-      "notes": "128 nOPV2 isolates from routine AFP surveillance stools in 6 countries (Mar-Oct 2021); marked non-canonical because window overlaps davlantes_2023 and detections are not confirmed nOPV2 paralysis"
-    }
-  ],
+  "human_clinical_rates": [],
   "human_serology": [],
   "virological_surveillance_and_shedding": [
     {

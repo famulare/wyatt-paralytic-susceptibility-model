@@ -125,7 +125,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.4-5,Table 3 (j.pp.12-13)",
-      "notes": "Printed: 1 case per 3.4 million distributed OPV doses (100.8M / 30 = 3.36M). Zero deaths."
+      "notes": "Printed: 1 case per 3.4 million distributed OPV doses (100.8M / 30 = 3.36M). Zero deaths.",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ru_06_13_vapp_total_births",
@@ -150,7 +151,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 3 (j.p.13)",
-      "notes": "Printed: 2.2 per 1 million newborns (0.22 per 100k)."
+      "notes": "Printed: 2.2 per 1 million newborns (0.22 per 100k).",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ru_06_13_rvapp_births",
@@ -166,7 +168,7 @@
       "dose_stratum": "all_opv_doses",
       "row_granularity": "atomic_stratum",
       "partition_axis": "vapp_exposure_2006_2013",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 15,
       "deaths_n": 0,
@@ -193,7 +195,7 @@
       "dose_stratum": "mostly_unvaccinated_14_of_15",
       "row_granularity": "atomic_stratum",
       "partition_axis": "vapp_exposure_2006_2013",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 15,
       "deaths_n": 0,
@@ -229,7 +231,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.3,5,Tables 1,3 (j.pp.11,13)",
-      "notes": "Table 1 prints 13 rVAPP after dose 1 (86.7% of 15), 1 after dose 2, 1 after dose 3. Text p.13 and Table 3 compute 0.8/1M using 11 (see discrepancy)."
+      "notes": "Table 1 prints 13 rVAPP after dose 1 (86.7% of 15), 1 after dose 2, 1 after dose 3. Text p.13 and Table 3 compute 0.8/1M using 11 (see discrepancy).",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ru_06_13_age_le1y",
@@ -245,7 +248,7 @@
       "dose_stratum": "all_doses",
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_1yr_split",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 19,
       "deaths_n": 0,
@@ -272,7 +275,7 @@
       "dose_stratum": "all_doses",
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_1yr_split",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 11,
       "deaths_n": 0,
@@ -299,7 +302,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "serotype_25_isolates",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 11,
       "deaths_n": 0,
@@ -326,7 +329,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "serotype_25_isolates",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 8,
       "deaths_n": 0,
@@ -353,7 +356,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "serotype_25_isolates",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "arithmetic_sum_of_printed",
       "cases_n": 6,
       "deaths_n": 0,
@@ -572,7 +575,7 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.3,5,Fig.,Table 3 (j.pp.11,13)",
-      "notes": "Figure bars: 2008=2, 2009=4, 2010=5, 2011=1, 2012=1, 2013=0. Rate 1.2/1M newborns."
+      "notes": "2008-2013 cVAPP annual Figure bars (visually re-verified in Wave 1 Carbon QC): 2008 rVAPP=1/cVAPP=2, 2009 0/0, 2010 0/5, 2011 0/0, 2012 0/1, 2013 1/5 (sum cVAPP=13, rVAPP=2)."
     },
     {
       "obs_id": "ru_98_05_vapp_births_ref8",
@@ -710,7 +713,17 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.12)",
-      "extra": {"n_tested": 23, "cvid_n": 9, "cvid_pct": 52.9, "hypogammaglob_n": 7, "hypogammaglob_pct": 41.2, "selective_iga_n": 1, "selective_iga_pct": 5.9, "combined_with_premorbid_n": 12, "combined_with_premorbid_pct": 70.6},
+      "extra": {
+        "n_tested": 23,
+        "cvid_n": 9,
+        "cvid_pct": 52.9,
+        "hypogammaglob_n": 7,
+        "hypogammaglob_pct": 41.2,
+        "selective_iga_n": 1,
+        "selective_iga_pct": 5.9,
+        "combined_with_premorbid_n": 12,
+        "combined_with_premorbid_pct": 70.6
+      },
       "notes": "Of 23 VAPP patients with immune status evaluated, 17 (73.9%) had humoral defects (9 CVID, 7 hypogammaglobulinemia, 1 selective IgA deficiency)."
     },
     {
@@ -734,7 +747,13 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.12)",
-      "extra": {"n_known": 21, "perinatal_cns": 8, "respiratory": 7, "congenital_anomalies": 5, "oral_candidiasis": 3},
+      "extra": {
+        "n_known": 21,
+        "perinatal_cns": 8,
+        "respiratory": 7,
+        "congenital_anomalies": 5,
+        "oral_candidiasis": 3
+      },
       "notes": "14 children had combinations of multiple diagnoses."
     },
     {
@@ -758,7 +777,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.3,5 (j.pp.11,13)",
-      "extra": {"migrant_gypsy_cvapp_n": 2},
+      "extra": {
+        "migrant_gypsy_cvapp_n": 2
+      },
       "notes": "5 of 15 cVAPP lived in orphanages (doma rebenka); 2 belonged to migrant/gypsy populations; 23/30 total VAPP lived in families."
     },
     {
@@ -782,7 +803,11 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (j.p.11)",
-      "extra": {"dose_1": 13, "dose_2": 1, "dose_3": 1},
+      "extra": {
+        "dose_1": 13,
+        "dose_2": 1,
+        "dose_3": 1
+      },
       "notes": "13 of 15 rVAPP occurred after first OPV dose (1 after 2nd, 1 after 3rd)."
     }
   ],
@@ -987,6 +1012,18 @@
       "resolution_status": "documented_source_erratum",
       "locator": "pp.1,4 (j.pp.9,12)",
       "notes": "Denominator for 70.6% is the 17 patients with humoral immunity defects."
+    },
+    {
+      "disc_id": "disc_ru_06_07_cvapp_rounding",
+      "evidence_unit_id": "ru_national_1998_2019_vapp",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "ru_06_07_cvapp_births",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "0.7 per 1M newborns (0.07 per 100k)",
+      "recomputed_or_alt_value": "2 / 3,089,759 = 0.647 per 1M (0.0647 per 100k, rounding to 0.06)",
+      "resolution_status": "documented_source_erratum",
+      "notes": "Confirmed printed value in Table 3 and p.5 text during Wave 1 Carbon QC (W1QC-V2).",
+      "locator": "p.5,Table 3 (j.p.13)"
     }
   ]
 }

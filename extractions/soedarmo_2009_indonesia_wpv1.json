@@ -149,7 +149,7 @@
     {
       "obs_id": "id_wpv1_age_0_11m_fig4",
       "setting_id": "id_national_2005_2006_wpv1_outbreak",
-      "parent_obs_id": "NA",
+      "parent_obs_id": "id_wpv1_total_305",
       "serotype_stratum": "PV1",
       "clinical_endpoint": "afp_confirmed_polio",
       "vapp_exposure_class": "NA",
@@ -160,7 +160,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_fig4_pct",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": "NA",
       "deaths_n": "NA",
@@ -176,7 +176,7 @@
     {
       "obs_id": "id_wpv1_age_12_35m_fig4",
       "setting_id": "id_national_2005_2006_wpv1_outbreak",
-      "parent_obs_id": "NA",
+      "parent_obs_id": "id_wpv1_total_305",
       "serotype_stratum": "PV1",
       "clinical_endpoint": "afp_confirmed_polio",
       "vapp_exposure_class": "NA",
@@ -187,7 +187,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_fig4_pct",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": "NA",
       "deaths_n": "NA",
@@ -203,7 +203,7 @@
     {
       "obs_id": "id_wpv1_age_36_59m_fig4",
       "setting_id": "id_national_2005_2006_wpv1_outbreak",
-      "parent_obs_id": "NA",
+      "parent_obs_id": "id_wpv1_total_305",
       "serotype_stratum": "PV1",
       "clinical_endpoint": "afp_confirmed_polio",
       "vapp_exposure_class": "NA",
@@ -214,7 +214,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_fig4_pct",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": "NA",
       "deaths_n": "NA",
@@ -230,7 +230,7 @@
     {
       "obs_id": "id_wpv1_age_ge60m_fig4",
       "setting_id": "id_national_2005_2006_wpv1_outbreak",
-      "parent_obs_id": "NA",
+      "parent_obs_id": "id_wpv1_total_305",
       "serotype_stratum": "PV1",
       "clinical_endpoint": "afp_confirmed_polio",
       "vapp_exposure_class": "NA",
@@ -241,7 +241,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_fig4_pct",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": "NA",
       "deaths_n": "NA",
@@ -267,8 +267,8 @@
       "sex_stratum": "all",
       "dose_stratum": "NA",
       "row_granularity": "nested_subwindow",
-      "value_provenance": "printed_verbatim",
-      "cases_n": 24,
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 2,
       "deaths_n": 2,
       "denominator_value": 24,
       "denominator_type": "clinical_cases_for_cfr",
@@ -277,12 +277,13 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 2 (j.p.237)",
-      "notes": "Index case 10 Jun 2005 + 23 other AFP cases to end Jun 2005; 2 patients died with diagnosis of bulbar-type polio."
+      "notes": "Table 2 Serang Banten cluster (1 index + 23 other AFP cases = 24 total; 2 patients died with bulbar-type polio). Exact WPV1 confirmation count among the 23 other AFP cases is unstated in Table 2.",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "id_wpv1_sex_male_fig4",
       "setting_id": "id_national_2005_2006_wpv1_outbreak",
-      "parent_obs_id": "NA",
+      "parent_obs_id": "id_wpv1_total_305",
       "serotype_stratum": "PV1",
       "clinical_endpoint": "afp_confirmed_polio",
       "vapp_exposure_class": "NA",
@@ -293,7 +294,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "sex_fig4_pct",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": "NA",
       "deaths_n": "NA",
@@ -309,7 +310,7 @@
     {
       "obs_id": "id_wpv1_sex_female_fig4",
       "setting_id": "id_national_2005_2006_wpv1_outbreak",
-      "parent_obs_id": "NA",
+      "parent_obs_id": "id_wpv1_total_305",
       "serotype_stratum": "PV1",
       "clinical_endpoint": "afp_confirmed_polio",
       "vapp_exposure_class": "NA",
@@ -320,7 +321,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "sex_fig4_pct",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": "NA",
       "deaths_n": "NA",
@@ -356,7 +357,8 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1,5-7,Figs. 3,5 (j.pp.234,238-240)",
-      "notes": "45 cases on Madura island + 1 mainland Probolinggo. First onset 9 Jun 2005 (Bangkalan), last 26 Oct 2005 (Pamekasan). 64% had 0 OPV doses."
+      "notes": "45 cases on Madura island + 1 mainland Probolinggo. First onset 9 Jun 2005 (Bangkalan), last 26 Oct 2005 (Pamekasan). 64% had 0 OPV doses.",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "id_cvdpv1_bangkalan",
@@ -516,7 +518,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.6 (j.p.239)",
-      "notes": "12 of 13 examined children with lab-confirmed cVDPV1 had residual flaccid paralysis/paresis after 60 days (proving neurovirulence)."
+      "notes": "12 of 13 examined children with lab-confirmed cVDPV1 had residual flaccid paralysis/paresis after 60 days (proving neurovirulence).",
+      "is_canonical_partition": "FALSE"
     }
   ],
   "human_serology": [],
@@ -667,7 +670,7 @@
       "species_or_system": "VP1 genetic sequencing (CDC/WHO)",
       "vp1_pct_divergence": "NA",
       "marker_summary": "VP1 divergence range 1.1% to 2.2% (~2 yr replication/circulation); cocirculation of multiple lineages",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.6 (j.p.239)",
       "extra": {
         "vp1_div_min_pct": 1.1,

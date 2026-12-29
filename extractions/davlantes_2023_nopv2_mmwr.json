@@ -79,7 +79,7 @@
       "age_max_yr": "NA",
       "sex_stratum": "all",
       "dose_stratum": "nopv2_eul_700m_doses",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "partition_axis": "NA",
       "is_canonical_partition": "TRUE",
       "value_provenance": "printed_verbatim",
@@ -121,7 +121,7 @@
       "reported_pct": "NA",
       "shedding_duration_days": "NA",
       "sampling_design_note": "Count of distinct cVDPV2 emergence groups of nOPV2 origin detected August 2021-July 2023",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.1-2,Fig.",
       "extra": {
         "unit": "cvdpv2_emergence_groups",

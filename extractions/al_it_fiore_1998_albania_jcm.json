@@ -249,7 +249,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "who_case_classification",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 4,
       "deaths_n": 0,
@@ -276,7 +276,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "who_case_classification",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 1,
       "deaths_n": 0,
@@ -501,7 +501,7 @@
       "age_max_yr": "NA",
       "sex_stratum": "all",
       "dose_stratum": "0_doses",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "cases_n": 24,
       "deaths_n": "NA",
@@ -526,7 +526,7 @@
       "age_max_yr": "NA",
       "sex_stratum": "all",
       "dose_stratum": "0_doses",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "cases_n": 5,
       "deaths_n": "NA",
@@ -1016,7 +1016,18 @@
       "marker_summary": "Ib=4.25, 1o=0.00, Io=0.50, Ia=4.00, Ic=4.00, Id=3.75, In37=0.50, Is10=1.00, Is15=1.25, Is17=0.75",
       "is_primary_extract": "TRUE",
       "locator": "pp.5,7,Table 3 (j.pp.1915,1917)",
-      "extra": {"Ib": 4.25, "1o": 0.0, "Io": 0.5, "Ia": 4.0, "Ic": 4.0, "Id": 3.75, "In37": 0.5, "Is10": 1.0, "Is15": 1.25, "Is17": 0.75},
+      "extra": {
+        "Ib": 4.25,
+        "1o": 0.0,
+        "Io": 0.5,
+        "Ia": 4.0,
+        "Ic": 4.0,
+        "Id": 3.75,
+        "In37": 0.5,
+        "Is10": 1.0,
+        "Is15": 1.25,
+        "Is17": 0.75
+      },
       "notes": "Early epidemic isolate (May 1996); only isolate reactive with MAb Id (3.75) and low on Israel MAbs."
     },
     {
@@ -1029,7 +1040,18 @@
       "marker_summary": "Ib=5.25, 1o=0.00, Io=0.00, Ia=2.75, Ic=1.75, Id=1.75, In37=2.00, Is10=3.00, Is15=4.75, Is17=2.25",
       "is_primary_extract": "TRUE",
       "locator": "p.7,Table 3 (j.p.1917)",
-      "extra": {"Ib": 5.25, "1o": 0.0, "Io": 0.0, "Ia": 2.75, "Ic": 1.75, "Id": 1.75, "In37": 2.0, "Is10": 3.0, "Is15": 4.75, "Is17": 2.25},
+      "extra": {
+        "Ib": 5.25,
+        "1o": 0.0,
+        "Io": 0.0,
+        "Ia": 2.75,
+        "Ic": 1.75,
+        "Id": 1.75,
+        "In37": 2.0,
+        "Is10": 3.0,
+        "Is15": 4.75,
+        "Is17": 2.25
+      },
       "notes": "Representative Albanian epidemic strain."
     },
     {
@@ -1042,7 +1064,18 @@
       "marker_summary": "Ib=6.25, 1o=0.50, Io=0.50, Ia=4.00, Ic=2.75, Id=2.00, In37=2.25, Is10=4.00, Is15=5.00, Is17=2.00",
       "is_primary_extract": "TRUE",
       "locator": "p.7,Table 3 (j.p.1917)",
-      "extra": {"Ib": 6.25, "1o": 0.5, "Io": 0.5, "Ia": 4.0, "Ic": 2.75, "Id": 2.0, "In37": 2.25, "Is10": 4.0, "Is15": 5.0, "Is17": 2.0},
+      "extra": {
+        "Ib": 6.25,
+        "1o": 0.5,
+        "Io": 0.5,
+        "Ia": 4.0,
+        "Ic": 2.75,
+        "Id": 2.0,
+        "In37": 2.25,
+        "Is10": 4.0,
+        "Is15": 5.0,
+        "Is17": 2.0
+      },
       "notes": "Borderline positive NI=2.00 for MAb Id."
     },
     {
@@ -1055,7 +1088,18 @@
       "marker_summary": "Ib=6.50, 1o=0.00, Io=0.50, Ia=2.75, Ic=2.00, Id=0.50, In37=2.00, Is10=1.00, Is15=4.50, Is17=4.25",
       "is_primary_extract": "TRUE",
       "locator": "p.7,Table 3 (j.p.1917)",
-      "extra": {"Ib": 6.5, "1o": 0.0, "Io": 0.5, "Ia": 2.75, "Ic": 2.0, "Id": 0.5, "In37": 2.0, "Is10": 1.0, "Is15": 4.5, "Is17": 4.25},
+      "extra": {
+        "Ib": 6.5,
+        "1o": 0.0,
+        "Io": 0.5,
+        "Ia": 2.75,
+        "Ic": 2.0,
+        "Id": 0.5,
+        "In37": 2.0,
+        "Is10": 1.0,
+        "Is15": 4.5,
+        "Is17": 4.25
+      },
       "notes": "Kosovo/FRY isolate (labeled 1yug96 in Figs. 3-4, 1you96/August in Table 3)."
     },
     {
@@ -1068,7 +1112,18 @@
       "marker_summary": "Ib=4.00, 1o=1.00, Io=0.00, Ia=2.00, Ic=1.00, Id=1.00, In37=1.00, Is10=2.00, Is15=4.00, Is17=1.00",
       "is_primary_extract": "TRUE",
       "locator": "p.7,Table 3 (j.p.1917)",
-      "extra": {"Ib": 4.0, "1o": 1.0, "Io": 0.0, "Ia": 2.0, "Ic": 1.0, "Id": 1.0, "In37": 1.0, "Is10": 2.0, "Is15": 4.0, "Is17": 1.0},
+      "extra": {
+        "Ib": 4.0,
+        "1o": 1.0,
+        "Io": 0.0,
+        "Ia": 2.0,
+        "Ic": 1.0,
+        "Id": 1.0,
+        "In37": 1.0,
+        "Is10": 2.0,
+        "Is15": 4.0,
+        "Is17": 1.0
+      },
       "notes": "Attica, Greece."
     },
     {
@@ -1082,7 +1137,18 @@
       "marker_summary": "Ib=6.50, 1o=0.00, Io=1.25, Ia=0.00, Ic=0.50, Id=0.00, In37=0.25, Is10=4.00, Is15=6.00, Is17=0.00",
       "is_primary_extract": "TRUE",
       "locator": "pp.5,7,Table 3 (j.pp.1915,1917)",
-      "extra": {"Ib": 6.5, "1o": 0.0, "Io": 1.25, "Ia": 0.0, "Ic": 0.5, "Id": 0.0, "In37": 0.25, "Is10": 4.0, "Is15": 6.0, "Is17": 0.0},
+      "extra": {
+        "Ib": 6.5,
+        "1o": 0.0,
+        "Io": 1.25,
+        "Ia": 0.0,
+        "Ic": 0.5,
+        "Id": 0.0,
+        "In37": 0.25,
+        "Is10": 4.0,
+        "Is15": 6.0,
+        "Is17": 0.0
+      },
       "notes": "Attica, Greece."
     },
     {
@@ -1095,7 +1161,18 @@
       "marker_summary": "Ib=3.50, 1o=0.00, Io=1.00, Ia=1.00, Ic=0.50, Id=0.50, In37=0.50, Is10=2.50, Is15=4.50, Is17=0.00",
       "is_primary_extract": "TRUE",
       "locator": "p.7,Table 3 (j.p.1917)",
-      "extra": {"Ib": 3.5, "1o": 0.0, "Io": 1.0, "Ia": 1.0, "Ic": 0.5, "Id": 0.5, "In37": 0.5, "Is10": 2.5, "Is15": 4.5, "Is17": 0.0},
+      "extra": {
+        "Ib": 3.5,
+        "1o": 0.0,
+        "Io": 1.0,
+        "Ia": 1.0,
+        "Ic": 0.5,
+        "Id": 0.5,
+        "In37": 0.5,
+        "Is10": 2.5,
+        "Is15": 4.5,
+        "Is17": 0.0
+      },
       "notes": "Crete, Greece."
     },
     {
@@ -1109,7 +1186,18 @@
       "marker_summary": "Ib=2.00, 1o=0.00, Io=0.00, Ia=0.50, Ic=2.00, Id=0.00, In37=0.00, Is10=2.00, Is15=2.50, Is17=0.00",
       "is_primary_extract": "TRUE",
       "locator": "pp.5,7,Table 3 (j.pp.1915,1917)",
-      "extra": {"Ib": 2.0, "1o": 0.0, "Io": 0.0, "Ia": 0.5, "Ic": 2.0, "Id": 0.0, "In37": 0.0, "Is10": 2.0, "Is15": 2.5, "Is17": 0.0},
+      "extra": {
+        "Ib": 2.0,
+        "1o": 0.0,
+        "Io": 0.0,
+        "Ia": 0.5,
+        "Ic": 2.0,
+        "Id": 0.0,
+        "In37": 0.0,
+        "Is10": 2.0,
+        "Is15": 2.5,
+        "Is17": 0.0
+      },
       "notes": "Thessalonica, Greece."
     },
     {
@@ -1122,7 +1210,18 @@
       "marker_summary": "Ib=1.50, 1o=0.00, Io=0.00, Ia=1.50, Ic=1.00, Id=1.00, In37=0.50, Is10=2.00, Is15=3.00, Is17=1.00",
       "is_primary_extract": "TRUE",
       "locator": "p.7,Table 3 (j.p.1917)",
-      "extra": {"Ib": 1.5, "1o": 0.0, "Io": 0.0, "Ia": 1.5, "Ic": 1.0, "Id": 1.0, "In37": 0.5, "Is10": 2.0, "Is15": 3.0, "Is17": 1.0},
+      "extra": {
+        "Ib": 1.5,
+        "1o": 0.0,
+        "Io": 0.0,
+        "Ia": 1.5,
+        "Ic": 1.0,
+        "Id": 1.0,
+        "In37": 0.5,
+        "Is10": 2.0,
+        "Is15": 3.0,
+        "Is17": 1.0
+      },
       "notes": "Thessalonica, Greece."
     },
     {
@@ -1135,7 +1234,18 @@
       "marker_summary": "Ib=3.25, 1o=5.00, Io=0.00, Ia=1.75, Ic=1.75, Id=1.75, In37=1.50, Is10=0.00, Is15=0.75, Is17=0.50",
       "is_primary_extract": "FALSE",
       "locator": "p.7,Table 3 (j.p.1917)",
-      "extra": {"Ib": 3.25, "1o": 5.0, "Io": 0.0, "Ia": 1.75, "Ic": 1.75, "Id": 1.75, "In37": 1.5, "Is10": 0.0, "Is15": 0.75, "Is17": 0.5},
+      "extra": {
+        "Ib": 3.25,
+        "1o": 5.0,
+        "Io": 0.0,
+        "Ia": 1.75,
+        "Ic": 1.75,
+        "Id": 1.75,
+        "In37": 1.5,
+        "Is10": 0.0,
+        "Is15": 0.75,
+        "Is17": 0.5
+      },
       "notes": "Reference vaccine strain in Table 3."
     },
     {
@@ -1148,7 +1258,18 @@
       "marker_summary": "Ib=4.25, 1o=0.50, Io=3.00, Ia=4.25, Ic=3.00, Id=3.50, In37=3.50, Is10=0.25, Is15=0.00, Is17=0.75",
       "is_primary_extract": "FALSE",
       "locator": "p.7,Table 3 (j.p.1917)",
-      "extra": {"Ib": 4.25, "1o": 0.5, "Io": 3.0, "Ia": 4.25, "Ic": 3.0, "Id": 3.5, "In37": 3.5, "Is10": 0.25, "Is15": 0.0, "Is17": 0.75},
+      "extra": {
+        "Ib": 4.25,
+        "1o": 0.5,
+        "Io": 3.0,
+        "Ia": 4.25,
+        "Ic": 3.0,
+        "Id": 3.5,
+        "In37": 3.5,
+        "Is10": 0.25,
+        "Is15": 0.0,
+        "Is17": 0.75
+      },
       "notes": "Reference wild type 1 strain in Table 3."
     }
   ],

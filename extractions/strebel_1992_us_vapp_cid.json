@@ -961,7 +961,7 @@
       "n_positive": 9,
       "n_tested": 62,
       "reported_pct": 15.0,
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.575,Table 4",
       "notes": "8 cases yielded >1 type: 2 with 1+2+3, 5 with 2+3, 1 with 1+3. Recip 1, HH 0, non-HH 1, comm 1, PID 6."
     },
@@ -976,7 +976,7 @@
       "n_positive": 26,
       "n_tested": 62,
       "reported_pct": 42.0,
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.575,Table 4",
       "notes": "Recip 8 (33%), HH 4 (31%), non-HH 4 (50%), comm 2 (50%), PID 8 (62%)."
     },
@@ -991,7 +991,7 @@
       "n_positive": 37,
       "n_tested": 62,
       "reported_pct": 60.0,
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.575,Table 4",
       "notes": "Recip 22 (92%), HH 10 (77%), non-HH 3 (38%), comm 1 (25%), PID 1 (8%)."
     },
@@ -1006,7 +1006,7 @@
       "n_positive": 2,
       "n_tested": 11,
       "reported_pct": 18.0,
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.573",
       "notes": "Compared with 33 (67%) of stool specimens taken <=14 d post-onset (Fisher exact P < .003; denom ~49 omitted in printed text)."
     },
@@ -1021,7 +1021,7 @@
       "n_positive": 8,
       "n_tested": 9,
       "reported_pct": 89.0,
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.573",
       "notes": "Prolonged shedding vs sporadic (Fisher exact P = .54 vs >14 d PID specimens)."
     },
@@ -1036,7 +1036,7 @@
       "n_positive": 5,
       "n_tested": 6,
       "reported_pct": 83.0,
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.573",
       "notes": "Demonstrates prolonged poliovirus excretion >14 d after paralysis onset in immunodeficient cases (83% vs 18% in sporadic cases)."
     }
@@ -1177,14 +1177,15 @@
       "case_label_raw": "17-year-old with acquired agammaglobulinemia",
       "age_yr": 17,
       "age_label_raw": "17 yr",
-      "sex_stratum": "unknown",
+      "sex_stratum": "male",
       "clinical_endpoint": "residual_paralysis_60d",
       "vapp_exposure_class": "pid_immunodeficient",
       "vaccine_history": "4 doses OPV and 3 doses IPV prior",
       "pid_or_cofactor": "acquired agammaglobulinemia",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.571",
-      "notes": "One of 5 PID patients not among the 9 unexposed-diagnosed infant/child recipients."
+      "notes": "One of 5 PID patients not among the 9 unexposed-diagnosed infant/child recipients. Same 1981 Missouri patient as nkowane_1987_us_vapp_jama:nk87_case_mo_1981_pid (prior doses transposed: 3 OPV+4 IPV in Nkowane vs 4 OPV+3 IPV in Strebel).",
+      "person_cluster_id": "us_vapp_1981_mo_17yr_agamma"
     },
     {
       "case_id": "st92_case_pid_5mo_steroid",
@@ -1230,6 +1231,27 @@
       "is_primary_extract": "TRUE",
       "locator": "p.572",
       "notes": "Community-acquired immunologically abnormal case."
+    },
+    {
+      "case_id": "st92_case_pid_33yr_hypogamma",
+      "setting_id": "us_national_1980_1989_strebel_vapp",
+      "case_label_raw": "33-year-old man with hypogammaglobulinemia (2nd non-routine-recipient PID case)",
+      "person_cluster_id": "NA",
+      "family_or_pair_id": "NA",
+      "age_yr": 33,
+      "age_label_raw": "33 yr",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "pid_immunodeficient",
+      "vaccine_history": "Unknown IPV/OPV doses before age 12",
+      "onset_interval_days": "NA",
+      "isolated_serotype": "NA",
+      "marker_or_seq_summary": "NA",
+      "residual_outcome": "NA",
+      "pid_or_cofactor": "hypogammaglobulinemia",
+      "is_primary_extract": "TRUE",
+      "locator": "p.5 (j.p.571 col 2)",
+      "notes": "Added during Wave 1 Carbon QC (W1QC-V1 S2)."
     }
   ],
   "animal_and_molecular_phenotypes": [],
@@ -1269,6 +1291,18 @@
       "resolution_status": "resolved_by_later_paper",
       "locator": "p.571,Table 1",
       "notes": "Later surveillance confirmations added +13 delayed 1980-1989 VAPP cases after publication."
+    },
+    {
+      "disc_id": "disc_st92_mo_17yr_doses_vs_nk87",
+      "evidence_unit_id": "us_national_1961_1999_vapp",
+      "target_table": "case_line_lists",
+      "target_row_id": "st92_case_pid_17yr_agamma",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "4 OPV + 3 IPV prior (Strebel 1992 p.571)",
+      "recomputed_or_alt_value": "3 OPV + 4 IPV prior (Nkowane 1987)",
+      "resolution_status": "requires_secondary_source",
+      "notes": "Linked via person_cluster_id us_vapp_1981_mo_17yr_agamma during Wave 1 Carbon QC.",
+      "locator": "p.5 (j.p.571) vs Nkowane 1987"
     }
   ]
 }

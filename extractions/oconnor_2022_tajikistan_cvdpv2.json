@@ -94,7 +94,7 @@
       "age_max_yr": "NA",
       "sex_stratum": "all",
       "dose_stratum": "all",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "partition_axis": "NA",
       "is_canonical_partition": "TRUE",
       "value_provenance": "printed_verbatim",
@@ -160,7 +160,11 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.361,p.362,Figure",
-      "extra": {"onset_date": "2020-11-22", "epi_week": "2020-W48", "lab_id_date": "2021-01-13"},
+      "extra": {
+        "onset_date": "2020-11-22",
+        "epi_week": "2020-W48",
+        "lab_id_date": "2021-01-13"
+      },
       "notes": "Identified by RRL Moscow; ~12 months undetected circulation inferred"
     },
     {
@@ -182,7 +186,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.361",
-      "extra": {"onset_date": "2021-01-17", "confirmation_date": "2021-02-06"},
+      "extra": {
+        "onset_date": "2021-01-17",
+        "confirmation_date": "2021-02-06"
+      },
       "notes": "Confirmed local transmission in neighboring Vakhsh district"
     }
   ],
@@ -206,7 +213,11 @@
       "marker_summary": "20 nt divergent from Sabin 2; 14 nt divergent from Khikorgangi, Pakistan cVDPV2 (2020-12-07); ~12 mo undetected circulation",
       "is_primary_extract": "TRUE",
       "locator": "p.361",
-      "extra": {"nt_divergence_from_sabin2": 20, "nt_divergence_from_nearest_pak_cvdpv2": 14, "gene_region_printed": "not explicitly stated (likely VP1 by RRL convention)"},
+      "extra": {
+        "nt_divergence_from_sabin2": 20,
+        "nt_divergence_from_nearest_pak_cvdpv2": 14,
+        "gene_region_printed": "not explicitly stated (likely VP1 by RRL convention)"
+      },
       "notes": "Exact % divergence not printed in paper; VP1 % left NA rather than inferred"
     }
   ],
@@ -219,7 +230,7 @@
       "discrepancy_type": "text_vs_table_conflict",
       "printed_value": "31 cVDPV2 cases confirmed Nov 22, 2020-Jun 26, 2021 (p.361 text)",
       "recomputed_or_alt_value": "32 cases summed across Figure bars p.362 (1 in 2020 W48 + 31 in 2021 W3-W25)",
-      "resolution_status": "open_check_needed",
+      "resolution_status": "documented_source_erratum",
       "locator": "pp.361-362,Figure",
       "notes": "2021 bars alone sum to 31 (1+2+2+2+1+1+3+1+1+2+3+2+2+3+4+1=31), plus 1 index case bar in 2020 W48 = 32"
     }

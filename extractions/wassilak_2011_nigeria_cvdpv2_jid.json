@@ -730,12 +730,16 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 336,
-      "denominator_value": 75025166,
-      "denominator_type": "resident_population",
+      "denominator_value": "NA",
+      "denominator_type": "person_years",
       "reported_rate_per_100k": 0.09,
       "is_primary_extract": "TRUE",
       "locator": "p.5",
-      "notes": "Annualized incidence of cVDPV2+pre-VDPV2 (315+21=336) in northern states Jul 2005 to Jun 2010 (5 yr): 0.09 per 100,000 persons/yr."
+      "notes": "Annualized northern-state rate 0.09/100k/yr (exact growth/survival-adjusted 5-yr person-years unprinted; static 2006 census 75,025,166 gives ~375M person-years and 0.0896/100k/yr).",
+      "extra": {
+        "census_2006_static_pop": 75025166,
+        "outbreak_window_yr": 5.0
+      }
     },
     {
       "obs_id": "ws_inc_zamfara_comb",
@@ -751,7 +755,7 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 39,
-      "denominator_type": "resident_population",
+      "denominator_type": "person_years",
       "reported_rate_per_100k": 0.23,
       "is_primary_extract": "TRUE",
       "locator": "p.5",
@@ -771,7 +775,7 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 95,
-      "denominator_type": "resident_population",
+      "denominator_type": "person_years",
       "reported_rate_per_100k": 0.19,
       "is_primary_extract": "TRUE",
       "locator": "pp.4-5",

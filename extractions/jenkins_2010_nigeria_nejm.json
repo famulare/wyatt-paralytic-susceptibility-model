@@ -103,7 +103,7 @@
       "locator": "pp.3,5,Table 1",
       "extra": {
         "mean_age_yr": 2.57,
-        "se_age_yr": 0.10,
+        "se_age_yr": 0.1,
         "age_missing_n": 35,
         "age_missing_pct": 13,
         "p_age_vs_wpv1": 0.04,
@@ -1035,9 +1035,30 @@
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
       "extra": {
-        "wpv1_limbs_0_to_4_and_miss": {"0": 11, "1": 1197, "2": 996, "3": 68, "4": 44, "missing": 7},
-        "cvdpv2_limbs_0_to_4_and_miss": {"0": 0, "1": 142, "2": 104, "3": 10, "4": 12, "missing": 10},
-        "wpv3_limbs_0_to_4_and_miss": {"0": 9, "1": 567, "2": 423, "3": 35, "4": 23, "missing": 2},
+        "wpv1_limbs_0_to_4_and_miss": {
+          "0": 11,
+          "1": 1197,
+          "2": 996,
+          "3": 68,
+          "4": 44,
+          "missing": 7
+        },
+        "cvdpv2_limbs_0_to_4_and_miss": {
+          "0": 0,
+          "1": 142,
+          "2": 104,
+          "3": 10,
+          "4": 12,
+          "missing": 10
+        },
+        "wpv3_limbs_0_to_4_and_miss": {
+          "0": 9,
+          "1": 567,
+          "2": 423,
+          "3": 35,
+          "4": 23,
+          "missing": 2
+        },
         "p_cvdpv2_vs_wpv1": 0.06,
         "p_cvdpv2_vs_wpv3": 0.17
       },
@@ -1059,9 +1080,27 @@
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
       "extra": {
-        "cvdpv2_yes_no_lost_dead_miss": {"yes": 129, "no": 33, "lost": 1, "dead": 1, "missing": 114},
-        "wpv1_yes_no_lost_dead_miss": {"yes": 541, "no": 98, "lost": 2, "dead": 4, "missing": 1678},
-        "wpv3_yes_no_lost_dead_miss": {"yes": 370, "no": 60, "lost": 3, "dead": 6, "missing": 620},
+        "cvdpv2_yes_no_lost_dead_miss": {
+          "yes": 129,
+          "no": 33,
+          "lost": 1,
+          "dead": 1,
+          "missing": 114
+        },
+        "wpv1_yes_no_lost_dead_miss": {
+          "yes": 541,
+          "no": 98,
+          "lost": 2,
+          "dead": 4,
+          "missing": 1678
+        },
+        "wpv3_yes_no_lost_dead_miss": {
+          "yes": 370,
+          "no": 60,
+          "lost": 3,
+          "dead": 6,
+          "missing": 620
+        },
         "p_cvdpv2_vs_wpv1": 0.12,
         "p_cvdpv2_vs_wpv3": 0.06
       },

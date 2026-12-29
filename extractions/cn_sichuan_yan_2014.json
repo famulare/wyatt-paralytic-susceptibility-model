@@ -177,7 +177,7 @@
       "case_id": "cn_y14_CHN15261",
       "setting_id": "cn_sichuan_aba_2011_2012_cvdpv2",
       "case_label_raw": "CHN15261",
-      "person_cluster_id": "aba_2011_2012_cvdpv2",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "NA",
       "age_yr": 0.7,
       "age_label_raw": "0.7 yr",
@@ -195,7 +195,8 @@
       "extra": {
         "onset_date": "2011-08-20",
         "stool_date": "2011-09-20",
-        "source": "AFP"
+        "source": "AFP",
+        "outbreak_cluster_id": "aba_2011_2012_cvdpv2"
       },
       "notes": "First detected AFP case in Aba County cluster; classified as pre-VDPV2."
     },
@@ -203,7 +204,7 @@
       "case_id": "cn_y14_CHN15284",
       "setting_id": "cn_sichuan_aba_2011_2012_cvdpv2",
       "case_label_raw": "CHN15284",
-      "person_cluster_id": "aba_2011_2012_cvdpv2",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "NA",
       "age_yr": 0.9,
       "age_label_raw": "0.9 yr",
@@ -221,7 +222,8 @@
       "extra": {
         "onset_date": "2011-10-15",
         "stool_date": "2011-10-18",
-        "source": "AFP"
+        "source": "AFP",
+        "outbreak_cluster_id": "aba_2011_2012_cvdpv2"
       },
       "notes": "Second AFP case in cluster."
     },
@@ -229,7 +231,7 @@
       "case_id": "cn_y14_CHN16003",
       "setting_id": "cn_sichuan_aba_2011_2012_cvdpv2",
       "case_label_raw": "CHN16003",
-      "person_cluster_id": "aba_2011_2012_cvdpv2",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "pair_CHN16003_CHN16019c",
       "age_yr": 1.1,
       "age_label_raw": "1.1 yr",
@@ -247,7 +249,8 @@
       "extra": {
         "onset_date": "2012-01-07",
         "stool_date": "2012-01-19",
-        "source": "AFP"
+        "source": "AFP",
+        "outbreak_cluster_id": "aba_2011_2012_cvdpv2"
       },
       "notes": "Third AFP case in cluster; index case for contact CHN16019c."
     },
@@ -255,7 +258,7 @@
       "case_id": "cn_y14_CHN16017",
       "setting_id": "cn_sichuan_aba_2011_2012_cvdpv2",
       "case_label_raw": "CHN16017",
-      "person_cluster_id": "aba_2011_2012_cvdpv2",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "NA",
       "age_yr": 0.8,
       "age_label_raw": "0.8 yr",
@@ -273,7 +276,8 @@
       "extra": {
         "onset_date": "2012-02-06",
         "stool_date": "2012-02-23",
-        "source": "AFP"
+        "source": "AFP",
+        "outbreak_cluster_id": "aba_2011_2012_cvdpv2"
       },
       "notes": "Fourth and most divergent AFP case; retained temperature-sensitive phenotype despite attenuation-site reversion."
     },
@@ -281,7 +285,7 @@
       "case_id": "cn_y14_CHN16019c",
       "setting_id": "cn_sichuan_aba_2011_2012_cvdpv2",
       "case_label_raw": "CHN16019c",
-      "person_cluster_id": "aba_2011_2012_cvdpv2",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "pair_CHN16003_CHN16019c",
       "age_yr": 4.0,
       "age_label_raw": "4.0 yr",
@@ -299,7 +303,8 @@
       "extra": {
         "table1_date_of_onset": "2012-02-08",
         "stool_date": "2012-02-08",
-        "source": "Contact of case CHN16003"
+        "source": "Contact of case CHN16003",
+        "outbreak_cluster_id": "aba_2011_2012_cvdpv2"
       },
       "notes": "Table 1 lists OPV doses as Unknown (conflicts with Wang 2017 p.5 stating 3 doses)."
     }
@@ -480,6 +485,18 @@
       "resolution_status": "documented_source_erratum",
       "locator": "pp.1-3(1012-1014),Table 1",
       "notes": "Downstream citation in cn_cvdpv2_zhao_2021 understates upper bound."
+    },
+    {
+      "disc_id": "disc_cn_y14_vp1_range_wang",
+      "evidence_unit_id": "cn_sichuan_2011_2012_cvdpv2",
+      "target_table": "case_line_lists",
+      "target_row_id": "cn_y14_CHN16017",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "5-11 nt overall / 6-11 nt VDPV2 (Yan 2014 Table 1)",
+      "recomputed_or_alt_value": "5-12 nt overall / 6-12 nt VDPV2 (Wang 2017 pp.4-5)",
+      "resolution_status": "requires_secondary_source",
+      "notes": "Symmetric cross-paper discrepancy entry matching cn_vdpv_wang_2017.",
+      "locator": "p.2,Table 1 vs Wang 2017 pp.4-5"
     }
   ]
 }

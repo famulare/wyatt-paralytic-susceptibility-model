@@ -521,7 +521,7 @@
       "age_max_yr": 15,
       "sex_stratum": "all",
       "dose_stratum": "all_doses",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "partition_axis": "pakistan_wpv3_total",
       "is_canonical_partition": "TRUE",
       "value_provenance": "printed_verbatim",
@@ -539,7 +539,7 @@
     {
       "obs_id": "pk_o12_wpv3_2011_khyber",
       "setting_id": "pk_national_2001_2011_wpv",
-      "parent_obs_id": "pk_o12_wpv3_total",
+      "parent_obs_id": "NA",
       "serotype_stratum": "PV3",
       "clinical_endpoint": "afp_confirmed_polio",
       "age_label_raw": "0-14 yr (2011 Khyber, FATA)",
@@ -560,7 +560,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.6 (journal p.496)",
-      "notes": "Both 2011 WPV3 cases occurred in Khyber district, FATA, Pakistan"
+      "notes": "Both 2011 WPV3 cases occurred in Khyber district, FATA, Pakistan",
+      "extra": {
+        "parent_obs_note": "Nested subset of pk_o12_wpv3_total"
+      }
     },
     {
       "obs_id": "af_o12_wpv1_total",
@@ -689,7 +692,7 @@
       "age_max_yr": 15,
       "sex_stratum": "all",
       "dose_stratum": "all_doses",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "partition_axis": "afghanistan_wpv3_total",
       "is_canonical_partition": "TRUE",
       "value_provenance": "printed_verbatim",

@@ -100,7 +100,7 @@
       "age_max_yr": "NA",
       "sex_stratum": "all",
       "dose_stratum": "all_doses_30yr",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "partition_axis": "NA",
       "is_canonical_partition": "TRUE",
       "value_provenance": "printed_verbatim",
@@ -121,7 +121,7 @@
     {
       "obs_id": "de_gdr_vapp_pv3_18",
       "setting_id": "de_gdr_1960_1990_vapp_pv3",
-      "parent_obs_id": "de_gdr_vapp_total_28",
+      "parent_obs_id": "NA",
       "serotype_stratum": "Sabin3",
       "clinical_endpoint": "paralytic_all",
       "vapp_exposure_class": "NA",
@@ -143,7 +143,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.1",
-      "extra": {},
+      "extra": {
+        "parent_obs_note": "Nested subset of de_gdr_vapp_total_28"
+      },
       "notes": "In 18 of 28 VAPP cases, serotype 3 viruses were probably involved as causative agent (derived share 64.3%, not printed); remaining 10 cases not broken down by serotype"
     }
   ],

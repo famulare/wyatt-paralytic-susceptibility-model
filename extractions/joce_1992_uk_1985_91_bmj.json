@@ -43,13 +43,55 @@
         "excluded_nonparalytic": 13,
         "excluded_nonresident": 4,
         "annual_table_I": {
-          "1985": {"recipient": 1, "contact": 0, "imported": 2, "unknown": 0, "total": 3},
-          "1986": {"recipient": 4, "contact": 1, "imported": 2, "unknown": 1, "total": 8},
-          "1987": {"recipient": 0, "contact": 0, "imported": 0, "unknown": 1, "total": 1},
-          "1988": {"recipient": 1, "contact": 1, "imported": 1, "unknown": 0, "total": 3},
-          "1989": {"recipient": 1, "contact": 1, "imported": 0, "unknown": 0, "total": 2},
-          "1990": {"recipient": 2, "contact": 0, "imported": 0, "unknown": 0, "total": 2},
-          "1991": {"recipient": 0, "contact": 1, "imported": 0, "unknown": 1, "total": 2}
+          "1985": {
+            "recipient": 1,
+            "contact": 0,
+            "imported": 2,
+            "unknown": 0,
+            "total": 3
+          },
+          "1986": {
+            "recipient": 4,
+            "contact": 1,
+            "imported": 2,
+            "unknown": 1,
+            "total": 8
+          },
+          "1987": {
+            "recipient": 0,
+            "contact": 0,
+            "imported": 0,
+            "unknown": 1,
+            "total": 1
+          },
+          "1988": {
+            "recipient": 1,
+            "contact": 1,
+            "imported": 1,
+            "unknown": 0,
+            "total": 3
+          },
+          "1989": {
+            "recipient": 1,
+            "contact": 1,
+            "imported": 0,
+            "unknown": 0,
+            "total": 2
+          },
+          "1990": {
+            "recipient": 2,
+            "contact": 0,
+            "imported": 0,
+            "unknown": 0,
+            "total": 2
+          },
+          "1991": {
+            "recipient": 0,
+            "contact": 1,
+            "imported": 0,
+            "unknown": 1,
+            "total": 2
+          }
         },
         "prior_1970_1984_ref2": {
           "total_cases": 70,
@@ -710,7 +752,7 @@
       "reported_pct": 86.0,
       "shedding_duration_days": "NA",
       "sampling_design_note": "Faecal samples submitted within 2 weeks of onset",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.3",
       "extra": {},
       "notes": "12/14 = 85.7%, printed as 86%"
@@ -810,7 +852,9 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table III",
-      "extra": {"table_iii_footnote": "32 dagger: composite table from >1 laboratory"},
+      "extra": {
+        "table_iii_footnote": "32 dagger: composite table from >1 laboratory"
+      },
       "notes": "Table III does not link case numbers to p.2 narrative ages/outcomes"
     },
     {

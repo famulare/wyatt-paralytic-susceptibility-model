@@ -81,7 +81,7 @@
       "age_max_yr": "NA",
       "sex_stratum": "all",
       "dose_stratum": "0_doses_case",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "partition_axis": "NA",
       "is_canonical_partition": "TRUE",
       "value_provenance": "arithmetic_sum_of_printed",
@@ -325,7 +325,7 @@
       "ci95_lo": "NA",
       "ci95_hi": "NA",
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "FALSE",
+      "is_primary_extract": "TRUE",
       "locator": "pp.3-4",
       "extra": {
         "cov_1_5y_pct": 98.7,
@@ -341,7 +341,7 @@
       "case_id": "cn_gx_hongwei_06",
       "setting_id": "cn_gx_2006_cvdpv1_setting",
       "case_label_raw": "Hongwei-06",
-      "person_cluster_id": "hongwei_2006",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "NA",
       "age_yr": 10.9,
       "age_label_raw": "10.9 yr (text: 10-year-old boy)",
@@ -365,7 +365,8 @@
         "stool_dates": "2006-03-18, 2006-03-19",
         "genbank_accession": "FJ859058",
         "vp1_nt_diff": 13,
-        "vp1_pct_diff": 1.4
+        "vp1_pct_diff": 1.4,
+        "outbreak_cluster_id": "hongwei_2006"
       },
       "notes": "Index and sole AFP case; sensory functions remained intact."
     },
@@ -373,7 +374,7 @@
       "case_id": "cn_gx_hongwei_06_c1",
       "setting_id": "cn_gx_2006_cvdpv1_setting",
       "case_label_raw": "Hongwei-06-c1",
-      "person_cluster_id": "hongwei_2006",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "NA",
       "age_yr": 13.0,
       "age_label_raw": "13.0 yr",
@@ -392,7 +393,8 @@
         "village_county": "Hongwei/Dahua",
         "stool_dates": "2006-05-15",
         "vp1_nt_diff": 18,
-        "vp1_pct_diff": 2.0
+        "vp1_pct_diff": 2.0,
+        "outbreak_cluster_id": "hongwei_2006"
       },
       "notes": "Healthy contact in Hongwei."
     },
@@ -400,7 +402,7 @@
       "case_id": "cn_gx_yongping_06_c1",
       "setting_id": "cn_gx_2006_cvdpv1_setting",
       "case_label_raw": "Yongping-06-c1",
-      "person_cluster_id": "hongwei_2006",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "NA",
       "age_yr": 7.5,
       "age_label_raw": "7.5 yr",
@@ -419,7 +421,8 @@
         "village_county": "Yongping/Duan",
         "stool_dates": "2006-05-16",
         "vp1_nt_diff": 15,
-        "vp1_pct_diff": 1.7
+        "vp1_pct_diff": 1.7,
+        "outbreak_cluster_id": "hongwei_2006"
       },
       "notes": "Healthy contact in neighboring Yongping village (Duan County)."
     },
@@ -427,7 +430,7 @@
       "case_id": "cn_gx_hongwei_06_c2",
       "setting_id": "cn_gx_2006_cvdpv1_setting",
       "case_label_raw": "Hongwei-06-c2",
-      "person_cluster_id": "hongwei_2006",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "NA",
       "age_yr": 7.5,
       "age_label_raw": "7.5 yr",
@@ -446,7 +449,8 @@
         "village_county": "Hongwei/Dahua",
         "stool_dates": "2006-05-16",
         "vp1_nt_diff": 15,
-        "vp1_pct_diff": 1.7
+        "vp1_pct_diff": 1.7,
+        "outbreak_cluster_id": "hongwei_2006"
       },
       "notes": "Healthy contact in Hongwei."
     },
@@ -454,7 +458,7 @@
       "case_id": "cn_gx_hongwei_06_c3",
       "setting_id": "cn_gx_2006_cvdpv1_setting",
       "case_label_raw": "Hongwei-06-c3",
-      "person_cluster_id": "hongwei_2006",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "NA",
       "age_yr": 8.8,
       "age_label_raw": "8.8 yr",
@@ -474,7 +478,8 @@
         "stool_dates": "2006-05-16",
         "vp1_nt_diff": 20,
         "vp1_pct_diff": 2.2,
-        "phylo_branch": "Branch 1"
+        "phylo_branch": "Branch 1",
+        "outbreak_cluster_id": "hongwei_2006"
       },
       "notes": "Healthy close contact (Table 1 footnote g); grouped in Branch 1 in Fig. 3."
     },
@@ -482,7 +487,7 @@
       "case_id": "cn_gx_hongwei_06_c4",
       "setting_id": "cn_gx_2006_cvdpv1_setting",
       "case_label_raw": "Hongwei-06-c4",
-      "person_cluster_id": "hongwei_2006",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "NA",
       "age_yr": 12.0,
       "age_label_raw": "12.0 yr",
@@ -501,7 +506,8 @@
         "village_county": "Hongwei/Dahua",
         "stool_dates": "2006-05-16",
         "vp1_nt_diff": 15,
-        "vp1_pct_diff": 1.7
+        "vp1_pct_diff": 1.7,
+        "outbreak_cluster_id": "hongwei_2006"
       },
       "notes": "Healthy contact in Hongwei."
     },
@@ -509,7 +515,7 @@
       "case_id": "cn_gx_hongwei_06_c5",
       "setting_id": "cn_gx_2006_cvdpv1_setting",
       "case_label_raw": "Hongwei-06-c5",
-      "person_cluster_id": "hongwei_2006",
+      "person_cluster_id": "NA",
       "family_or_pair_id": "NA",
       "age_yr": 4.0,
       "age_label_raw": "4.0 yr",
@@ -529,7 +535,8 @@
         "stool_dates": "2006-05-16",
         "vp1_nt_diff": 20,
         "vp1_pct_diff": 2.2,
-        "phylo_branch": "Branch 1"
+        "phylo_branch": "Branch 1",
+        "outbreak_cluster_id": "hongwei_2006"
       },
       "notes": "Healthy close contact (Table 1 footnote g); grouped in Branch 1 in Fig. 3."
     }

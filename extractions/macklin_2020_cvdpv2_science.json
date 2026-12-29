@@ -83,7 +83,7 @@
       "age_max_yr": 12,
       "sex_stratum": "all",
       "dose_stratum": "all_dose_histories",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "partition_axis": "NA",
       "is_canonical_partition": "TRUE",
       "value_provenance": "printed_verbatim",
@@ -150,7 +150,7 @@
       "reported_pct": 65.5,
       "shedding_duration_days": "NA",
       "sampling_design_note": "Subset of 859 VDPV2 isolates with sequencing data for seeding-date estimation",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.1,col.3;p.3,Fig.2A",
       "extra": {
         "logit_postswitch_seeding_slope": 1.99,
@@ -178,7 +178,7 @@
       "reported_pct": 71.5,
       "shedding_duration_days": "NA",
       "sampling_design_note": "Isolates with >=90% probability of post-Switch seeding linked to same-country mOPV2 campaign",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.1,col.3;p.3,Fig.2B",
       "extra": {
         "linkage_category": "same_country_mopv2"
@@ -201,7 +201,7 @@
       "reported_pct": 24.6,
       "shedding_duration_days": "NA",
       "sampling_design_note": "Isolates with >=90% probability of post-Switch seeding linked to neighboring-country mOPV2 campaign",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.1,col.3;p.3,Fig.2B",
       "extra": {
         "linkage_category": "neighboring_country_mopv2",
@@ -226,7 +226,7 @@
       "reported_pct": "NA",
       "shedding_duration_days": "NA",
       "sampling_design_note": "Count of independent cVDPV2 outbreaks (not individual isolates) between 1 May 2016 and 1 Nov 2019",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.2,cols.1-3;p.3,col.1;p.4,Fig.3",
       "extra": {
         "unit": "independent_cvdpv2_outbreaks",
@@ -251,7 +251,8 @@
           "Ethiopia",
           "Ghana",
           "Kenya",
-          "Togo"
+          "Togo",
+          "Niger"
         ],
         "by_year_of_emergence": {
           "May2016_Apr2017": 6,
@@ -263,7 +264,7 @@
         "longest_outbreak_som_ban_1_months": 22,
         "longest_outbreak_nie_jis_1_months": 21
       },
-      "notes": "41 independent cVDPV2 outbreaks emerged across 11 countries (1 May 2016-1 Nov 2019) with international spread to 8 additional countries"
+      "notes": "41 independent cVDPV2 outbreaks emerged across 11 countries (1 May 2016-1 Nov 2019) with international spread to 9 additional countries (p.2 col.1 omits Niger; p.2 col.3 and Fig. 1 include Niger from NIE-JIG-1)"
     },
     {
       "viro_id": "glb_cvdpv2_outbreaks_mopv2_seeded",
@@ -304,7 +305,7 @@
       "reported_pct": "NA",
       "shedding_duration_days": "NA",
       "sampling_design_note": "Count of independent aVDPV2 events (1 May 2016-1 Nov 2019)",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.2,col.1",
       "extra": {
         "unit": "avdpv2_events"
@@ -456,6 +457,18 @@
       "resolution_status": "documented_source_erratum",
       "locator": "p.2,col.3;p.4,Fig.3",
       "notes": "Minor typographical discrepancy in Nigeria Jigawa emergence group identifier between text and Fig. 3"
+    },
+    {
+      "disc_id": "disc_macklin2020_niger_omission",
+      "evidence_unit_id": "global_postswitch_2016_2019_cvdpv2",
+      "target_table": "virological_surveillance_and_shedding",
+      "target_row_id": "glb_cvdpv2_outbreaks_total",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "p.2 col.1 lists 8 spread recipient countries (omitting Niger)",
+      "recomputed_or_alt_value": "p.2 col.3 and Fig. 1 map list 9 recipient countries including Niger",
+      "resolution_status": "documented_source_erratum",
+      "notes": "Caught during Wave 1 Carbon QC (W1QC-V3 blind sample).",
+      "locator": "p.2 col.1 vs col.3 and Fig. 1"
     }
   ]
 }

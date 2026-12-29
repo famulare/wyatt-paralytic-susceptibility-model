@@ -48,11 +48,51 @@
           "Zambia": 1
         },
         "lqas_summary_table2": {
-          "round_0": {"provided": 54, "total": 61, "pct": 88, "passed": 17, "cusp": 11, "failed": 26, "failed_no_revax": 0},
-          "round_1": {"provided": 151, "total": 168, "pct": 89, "passed": 71, "cusp": 38, "failed": 42, "failed_no_revax": 9},
-          "round_2": {"provided": 146, "total": 152, "pct": 96, "passed": 110, "cusp": 29, "failed": 16, "failed_no_revax": 13},
-          "round_3": {"provided": 13, "total": 26, "pct": 50, "passed": 2, "cusp": 8, "failed": 3, "failed_no_revax": 2},
-          "round_4": {"provided": 3, "total": 4, "pct": 75, "passed": 2, "cusp": 0, "failed": 1, "failed_no_revax": 1}
+          "round_0": {
+            "provided": 54,
+            "total": 61,
+            "pct": 88,
+            "passed": 17,
+            "cusp": 11,
+            "failed": 26,
+            "failed_no_revax": 0
+          },
+          "round_1": {
+            "provided": 151,
+            "total": 168,
+            "pct": 89,
+            "passed": 71,
+            "cusp": 38,
+            "failed": 42,
+            "failed_no_revax": 9
+          },
+          "round_2": {
+            "provided": 146,
+            "total": 152,
+            "pct": 96,
+            "passed": 110,
+            "cusp": 29,
+            "failed": 16,
+            "failed_no_revax": 13
+          },
+          "round_3": {
+            "provided": 13,
+            "total": 26,
+            "pct": 50,
+            "passed": 2,
+            "cusp": 8,
+            "failed": 3,
+            "failed_no_revax": 2
+          },
+          "round_4": {
+            "provided": 3,
+            "total": 4,
+            "pct": 75,
+            "passed": 2,
+            "cusp": 0,
+            "failed": 1,
+            "failed_no_revax": 1
+          }
         }
       },
       "notes": "No individual case age, sex, or immunization-status table published in this paper. 6 yr since last prior polio case. 2014 census: 38 pct of Angola pop in Huambo, Luanda, Lunda Norte. COVID-19 prevented formal OBRA."
@@ -91,7 +131,9 @@
       "case_share_pct": 97.9,
       "is_primary_extract": "TRUE",
       "locator": "p.2",
-      "extra": {"year": 2019},
+      "extra": {
+        "year": 2019
+      },
       "notes": "138 cVDPV2 cases in 2019; case_share_pct computed as 138/141"
     },
     {
@@ -110,7 +152,9 @@
       "case_share_pct": 2.1,
       "is_primary_extract": "TRUE",
       "locator": "p.2",
-      "extra": {"year": 2020},
+      "extra": {
+        "year": 2020
+      },
       "notes": "3 cVDPV2 cases in 2020; last onset 9 February 2020; case_share_pct computed as 3/141"
     },
     {
@@ -128,7 +172,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "extra": {"emergence_group": "ANG-LNO-1", "onset_first": "2019-04-05", "onset_last": "NA", "vp1_nt_change_range": "8-10"},
+      "extra": {
+        "emergence_group": "ANG-LNO-1",
+        "onset_first": "2019-04-05",
+        "onset_last": "NA",
+        "vp1_nt_change_range": "8-10"
+      },
       "notes": "Estimated mean emergence March 2018 (95 pct interval Aug 2017-Aug 2018); text p.3 gives 7 March 2019 for first Lunda Norte case"
     },
     {
@@ -146,7 +195,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "extra": {"emergence_group": "ANG-LNO-2", "onset_first": "2019-06-01", "onset_last": "2019-12-04", "vp1_nt_change_range": "10-20"},
+      "extra": {
+        "emergence_group": "ANG-LNO-2",
+        "onset_first": "2019-06-01",
+        "onset_last": "2019-12-04",
+        "vp1_nt_change_range": "10-20"
+      },
       "notes": "Estimated mean emergence Feb 2018 (95 pct interval Aug 2017-Jul 2018); spread to 6 provinces south of Lunda Norte (5 in Moxico)"
     },
     {
@@ -164,7 +218,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "extra": {"emergence_group": "ANG-LUA-1", "onset_first": "2019-06-07", "onset_last": "2020-02-09", "vp1_nt_change_range": "6-14"},
+      "extra": {
+        "emergence_group": "ANG-LUA-1",
+        "onset_first": "2019-06-07",
+        "onset_last": "2020-02-09",
+        "vp1_nt_change_range": "6-14"
+      },
       "notes": "Estimated mean emergence May 2018 (95 pct interval Dec 2017-Oct 2018); linked to 7 cases in Kwango, DRC"
     },
     {
@@ -182,7 +241,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "extra": {"emergence_group": "ANG-HUI-1", "onset_first": "2019-05-10", "onset_last": "2020-02-09", "vp1_nt_change_range": "6-16"},
+      "extra": {
+        "emergence_group": "ANG-HUI-1",
+        "onset_first": "2019-05-10",
+        "onset_last": "2020-02-09",
+        "vp1_nt_change_range": "6-16"
+      },
       "notes": "Most widespread emergence (11 provinces); est mean emergence Jul 2018 (95 pct interval Feb-Nov 2018); Table 1 total isolates printed 98 vs 80+13+15=108"
     },
     {
@@ -200,7 +264,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "extra": {"emergence_group": "ANG-MOX-1", "onset_first": "2019-09-16", "onset_last": "2019-12-18", "vp1_nt_change_range": "7-15"},
+      "extra": {
+        "emergence_group": "ANG-MOX-1",
+        "onset_first": "2019-09-16",
+        "onset_last": "2019-12-18",
+        "vp1_nt_change_range": "7-15"
+      },
       "notes": "Estimated mean emergence May 2018 (95 pct interval Dec 2017-Oct 2018)"
     },
     {
@@ -248,7 +317,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4",
-      "notes": "Total reported AFP cases Jan 2019-Dec 2020 (PolIS retrieval 28 Jun 2021)"
+      "notes": "Total reported AFP cases Jan 2019-Dec 2020 (PolIS retrieval 28 Jun 2021)",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ao_afp_2019",
@@ -259,14 +329,16 @@
       "age_label_raw": "all ages (AFP 2019)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "afp_year_2019_2020",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 590,
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 61.7,
       "is_primary_extract": "TRUE",
       "locator": "pp.4-5",
-      "extra": {"year": 2019},
+      "extra": {
+        "year": 2019
+      },
       "notes": "590/956 = 61.7 pct printed"
     },
     {
@@ -278,14 +350,16 @@
       "age_label_raw": "all ages (AFP 2020)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "afp_year_2019_2020",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 366,
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 38.3,
       "is_primary_extract": "TRUE",
       "locator": "pp.4-5",
-      "extra": {"year": 2020},
+      "extra": {
+        "year": 2020
+      },
       "notes": "366/956 = 38.3 pct printed"
     },
     {
@@ -321,7 +395,11 @@
       "sampling_design_note": "Jan 2019-Dec 2020 across 9 active ES sites; all positive ES samples collected in 2019 (epi week 31 Jul to epi week 49 Dec)",
       "is_primary_extract": "TRUE",
       "locator": "p.4",
-      "extra": {"total_cvdpv2_es_isolates": 27, "sites_meeting_50pct_npev": 1, "site_meeting_npev_benchmark": "Centro Medico Bethel (Luanda, 2020)"},
+      "extra": {
+        "total_cvdpv2_es_isolates": 27,
+        "sites_meeting_50pct_npev": 1,
+        "site_meeting_npev_benchmark": "Centro Medico Bethel (Luanda, 2020)"
+      },
       "notes": "15/199 = 7.5 pct (printed 8 pct); yielded 27 cVDPV2 isolates (14 ANG-LUA-1, 13 ANG-HUI-1)"
     },
     {
@@ -355,7 +433,13 @@
       "marker_summary": "8-10 VP1 nt differences vs Sabin 2; est emergence Mar 2018 (Aug 2017-Aug 2018); VP1-143 reverted",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,Table 1",
-      "extra": {"afp_cases": 1, "es_samples": 0, "other_human": 1, "total_isolates_printed": 2, "genbank_note": "Study-wide range OK634089-OK634280"},
+      "extra": {
+        "afp_cases": 1,
+        "es_samples": 0,
+        "other_human": 1,
+        "total_isolates_printed": 2,
+        "genbank_note": "Study-wide range OK634089-OK634280"
+      },
       "notes": "Single AFP case plus 1 community sample in Lunda Norte"
     },
     {
@@ -370,7 +454,13 @@
       "marker_summary": "10-20 VP1 nt differences vs Sabin 2; est emergence Feb 2018 (Aug 2017-Jul 2018); VP1-143 reverted",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,Table 1",
-      "extra": {"afp_cases": 14, "es_samples": 0, "other_human": 1, "total_isolates_printed": 15, "genbank_note": "Study-wide range OK634089-OK634280"},
+      "extra": {
+        "afp_cases": 14,
+        "es_samples": 0,
+        "other_human": 1,
+        "total_isolates_printed": 15,
+        "genbank_note": "Study-wide range OK634089-OK634280"
+      },
       "notes": "14 AFP + 0 ES + 1 other human = 15"
     },
     {
@@ -385,7 +475,13 @@
       "marker_summary": "6-14 VP1 nt differences vs Sabin 2; est emergence May 2018 (Dec 2017-Oct 2018); VP1-143 reverted",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,Table 1",
-      "extra": {"afp_cases": 35, "es_samples": 14, "other_human": 3, "total_isolates_printed": 52, "genbank_note": "Study-wide range OK634089-OK634280"},
+      "extra": {
+        "afp_cases": 35,
+        "es_samples": 14,
+        "other_human": 3,
+        "total_isolates_printed": 52,
+        "genbank_note": "Study-wide range OK634089-OK634280"
+      },
       "notes": "35 AFP + 14 ES + 3 other human = 52"
     },
     {
@@ -400,7 +496,14 @@
       "marker_summary": "6-16 VP1 nt differences vs Sabin 2; est emergence Jul 2018 (Feb-Nov 2018); VP1-143 reverted",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,Table 1",
-      "extra": {"afp_cases": 80, "es_samples": 13, "other_human": 15, "total_isolates_printed": 98, "component_sum": 108, "genbank_note": "Study-wide range OK634089-OK634280"},
+      "extra": {
+        "afp_cases": 80,
+        "es_samples": 13,
+        "other_human": 15,
+        "total_isolates_printed": 98,
+        "component_sum": 108,
+        "genbank_note": "Study-wide range OK634089-OK634280"
+      },
       "notes": "Table 1 prints Total=98, whereas 80 AFP + 13 ES + 15 other human = 108"
     },
     {
@@ -415,7 +518,13 @@
       "marker_summary": "7-15 VP1 nt differences vs Sabin 2; est emergence May 2018 (Dec 2017-Oct 2018); VP1-143 reverted",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,Table 1",
-      "extra": {"afp_cases": 12, "es_samples": 0, "other_human": 2, "total_isolates_printed": 14, "genbank_note": "Study-wide range OK634089-OK634280"},
+      "extra": {
+        "afp_cases": 12,
+        "es_samples": 0,
+        "other_human": 2,
+        "total_isolates_printed": 14,
+        "genbank_note": "Study-wide range OK634089-OK634280"
+      },
       "notes": "12 AFP + 0 ES + 2 other human = 14"
     }
   ],
