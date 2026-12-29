@@ -1,6 +1,6 @@
 {
-  "schema_version": "2.1",
-  "title": "Polio Phenotype Atlas Kernel Schema (v2.1)",
+  "schema_version": "2.2",
+  "title": "Polio Phenotype Atlas Kernel Schema (v2.2)",
   "description": "Single declarative schema driving per-paper extraction JSON validation (schema/extraction.schema.json), canonical flat CSV compilation (data/*.csv), and relational SQLite compilation (build/polio_atlas.sqlite). Optional columns default deterministically to NA so older extraction JSON files remain valid when new columns are added; new semantic modalities are added as new optional sub-tables.",
   "enums": {
     "unit_type": [
@@ -75,9 +75,17 @@
       "cVDPV1",
       "cVDPV2",
       "cVDPV3",
+      "cVDPV2_nOPV2_derived",
+      "aVDPV",
+      "aVDPV1",
+      "aVDPV2",
+      "aVDPV3",
+      "VDPV_untyped",
       "Sabin1",
       "Sabin2",
       "Sabin3",
+      "Sabin_bOPV_1_3",
+      "Sabin_tOPV",
       "iVDPV1",
       "iVDPV2",
       "iVDPV3",
@@ -105,7 +113,8 @@
       "afp_confirmed_polio",
       "afp_compatible",
       "afp_declared_all_causes",
-      "residual_paralysis_60d"
+      "residual_paralysis_60d",
+      "unaffected_control"
     ],
     "vapp_exposure_class": [
       "recipient",
@@ -144,6 +153,8 @@
       "estimated_seronegative_recipients",
       "person_years",
       "live_births_cohort",
+      "birth_cohort_or_eligible_pop",
+      "household_contacts_exposed",
       "pid_patients_screened",
       "case_only_no_denom",
       "other"
@@ -183,9 +194,17 @@
       "cVDPV1",
       "cVDPV2",
       "cVDPV3",
+      "cVDPV2_nOPV2_derived",
+      "aVDPV",
+      "aVDPV1",
+      "aVDPV2",
+      "aVDPV3",
+      "VDPV_untyped",
       "Sabin1",
       "Sabin2",
       "Sabin3",
+      "Sabin_bOPV_1_3",
+      "Sabin_tOPV",
       "iVDPV1",
       "iVDPV2",
       "iVDPV3",
@@ -254,7 +273,11 @@
       "vaccine_strain_regime",
       "twin_or_family_relatedness",
       "parental_consanguinity",
-      "hla_or_host_genotype"
+      "hla_or_host_genotype",
+      "mucosal_iga_or_gut_immunity",
+      "co_circulating_enterovirus",
+      "vaccine_waning_time_since_dose",
+      "malnutrition_or_diarrhea"
     ],
     "contrast_design": [
       "cohort_denominator",
@@ -266,7 +289,9 @@
       "liquid_monovalent",
       "liquid_bivalent",
       "liquid_trivalent",
+      "liquid_bivalent_or_trivalent_unspecified",
       "gelatin_capsule_monovalent",
+      "sugar_cube_or_dragee",
       "inactivated_injectable",
       "unknown"
     ],

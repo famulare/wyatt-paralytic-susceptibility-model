@@ -93,9 +93,17 @@
             "cVDPV1",
             "cVDPV2",
             "cVDPV3",
+            "cVDPV2_nOPV2_derived",
+            "aVDPV",
+            "aVDPV1",
+            "aVDPV2",
+            "aVDPV3",
+            "VDPV_untyped",
             "Sabin1",
             "Sabin2",
             "Sabin3",
+            "Sabin_bOPV_1_3",
+            "Sabin_tOPV",
             "iVDPV1",
             "iVDPV2",
             "iVDPV3",
@@ -190,7 +198,8 @@
             "afp_confirmed_polio",
             "afp_compatible",
             "afp_declared_all_causes",
-            "residual_paralysis_60d"
+            "residual_paralysis_60d",
+            "unaffected_control"
           ],
           "type": "string"
         },
@@ -343,7 +352,8 @@
             "afp_confirmed_polio",
             "afp_compatible",
             "afp_declared_all_causes",
-            "residual_paralysis_60d"
+            "residual_paralysis_60d",
+            "unaffected_control"
           ],
           "type": "string"
         },
@@ -373,6 +383,8 @@
             "estimated_seronegative_recipients",
             "person_years",
             "live_births_cohort",
+            "birth_cohort_or_eligible_pop",
+            "household_contacts_exposed",
             "pid_patients_screened",
             "case_only_no_denom",
             "other"
@@ -467,9 +479,17 @@
             "cVDPV1",
             "cVDPV2",
             "cVDPV3",
+            "cVDPV2_nOPV2_derived",
+            "aVDPV",
+            "aVDPV1",
+            "aVDPV2",
+            "aVDPV3",
+            "VDPV_untyped",
             "Sabin1",
             "Sabin2",
             "Sabin3",
+            "Sabin_bOPV_1_3",
+            "Sabin_tOPV",
             "iVDPV1",
             "iVDPV2",
             "iVDPV3",
@@ -618,7 +638,8 @@
             "afp_confirmed_polio",
             "afp_compatible",
             "afp_declared_all_causes",
-            "residual_paralysis_60d"
+            "residual_paralysis_60d",
+            "unaffected_control"
           ],
           "type": "string"
         },
@@ -647,7 +668,11 @@
             "vaccine_strain_regime",
             "twin_or_family_relatedness",
             "parental_consanguinity",
-            "hla_or_host_genotype"
+            "hla_or_host_genotype",
+            "mucosal_iga_or_gut_immunity",
+            "co_circulating_enterovirus",
+            "vaccine_waning_time_since_dose",
+            "malnutrition_or_diarrhea"
           ],
           "type": "string"
         },
@@ -725,9 +750,17 @@
             "cVDPV1",
             "cVDPV2",
             "cVDPV3",
+            "cVDPV2_nOPV2_derived",
+            "aVDPV",
+            "aVDPV1",
+            "aVDPV2",
+            "aVDPV3",
+            "VDPV_untyped",
             "Sabin1",
             "Sabin2",
             "Sabin3",
+            "Sabin_bOPV_1_3",
+            "Sabin_tOPV",
             "iVDPV1",
             "iVDPV2",
             "iVDPV3",
@@ -1196,7 +1229,9 @@
             "liquid_monovalent",
             "liquid_bivalent",
             "liquid_trivalent",
+            "liquid_bivalent_or_trivalent_unspecified",
             "gelatin_capsule_monovalent",
+            "sugar_cube_or_dragee",
             "inactivated_injectable",
             "unknown"
           ],
@@ -1228,9 +1263,17 @@
             "cVDPV1",
             "cVDPV2",
             "cVDPV3",
+            "cVDPV2_nOPV2_derived",
+            "aVDPV",
+            "aVDPV1",
+            "aVDPV2",
+            "aVDPV3",
+            "VDPV_untyped",
             "Sabin1",
             "Sabin2",
             "Sabin3",
+            "Sabin_bOPV_1_3",
+            "Sabin_tOPV",
             "iVDPV1",
             "iVDPV2",
             "iVDPV3",
@@ -1407,9 +1450,17 @@
             "cVDPV1",
             "cVDPV2",
             "cVDPV3",
+            "cVDPV2_nOPV2_derived",
+            "aVDPV",
+            "aVDPV1",
+            "aVDPV2",
+            "aVDPV3",
+            "VDPV_untyped",
             "Sabin1",
             "Sabin2",
             "Sabin3",
+            "Sabin_bOPV_1_3",
+            "Sabin_tOPV",
             "iVDPV1",
             "iVDPV2",
             "iVDPV3",
@@ -1512,7 +1563,7 @@
       "type": "string"
     },
     "schema_version": {
-      "const": "2.1"
+      "const": "2.2"
     },
     "secondary_evidence_units": {
       "items": {
@@ -1591,6 +1642,6 @@
     "verification_method",
     "study_settings"
   ],
-  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.1)",
+  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.2)",
   "type": "object"
 }

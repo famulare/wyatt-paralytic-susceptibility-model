@@ -1,8 +1,8 @@
-# Polio Phenotype Atlas Kernel Schema (v2.1)
+# Polio Phenotype Atlas Kernel Schema (v2.2)
 
 [Overview](../README.md) · [Project status](../STATUS.md) · [Step B (`M3a`) retrofit audit](../m0-retrofit-audit.md) · [OA pilot primary audit](../oa-pilot-primary-audit.md) · [Multilingual bibliography](../age-serotype-exposure-bibliography.md) · [Declarative spec](../schema/atlas_schema.json) · [JSON Schema](../schema/extraction.schema.json) · [Compiler](../scripts/build_atlas.py)
 
-> **Status:** Active v2.1 kernel schema (hardened after independent adversarial review of v2.0). All **32** visually audited papers (`12` `M2b` pilot + `20` `M0` Step B retrofit) in `extractions/*.json` compile deterministically via [`scripts/build_atlas.py`](../scripts/build_atlas.py) into **12 canonical plain-text CSV tables** (`data/*.csv`, **3,592 total rows**) and a gitignored **SQLite database** (`build/polio_atlas.sqlite`, `PRAGMA foreign_keys = ON`, 5 prebuilt views).
+> **Status:** Active v2.2 kernel schema (additive enum expansion for post-switch VDPV/bOPV/control rows, sugar-cube formulations, mucosal/enterovirus/waning/malnutrition cofactors, and birth-cohort/household-contact denominators). All **32** visually audited papers (`12` `M2b` pilot + `20` `M0` Step B retrofit) in `extractions/*.json` compile deterministically via [`scripts/build_atlas.py`](../scripts/build_atlas.py) into **12 canonical plain-text CSV tables** (`data/*.csv`, **3,592 total rows**) and a gitignored **SQLite database** (`build/polio_atlas.sqlite`, `PRAGMA foreign_keys = ON`, 5 prebuilt views).
 
 ## Architecture and Source of Truth
 
@@ -54,6 +54,15 @@
 ## Commands
 
 ```bash
+# Validate a single extraction JSON and local transcript cache
+python3 scripts/check_single_extraction.py extractions/<source_id>.json --require-transcript
+
+# Sync newly verified extractions into sources/shards/ and paper_triage_audit.csv, then validate all
+python3 scripts/sync_verified_extractions.py
+
+# Layer 1 zero-token anomaly and QC red-flag scan
+python3 scripts/audit_wave_anomalies.py
+
 # Rebuild schema/extraction.schema.json, data/*.csv, and build/polio_atlas.sqlite
 python3 scripts/build_atlas.py --build --print-summary
 

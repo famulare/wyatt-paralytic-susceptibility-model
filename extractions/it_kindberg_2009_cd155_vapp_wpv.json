@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.1",
+  "schema_version": "2.2",
   "source_id": "it_kindberg_2009_cd155_vapp_wpv",
   "pdf_sha256": "877bacf0256ce43053cb6a40f5e54a1ff762f5484f4b7526d353fc596f4e3604",
   "pdf_page_count": 4,
@@ -37,7 +37,13 @@
         "controls_mean_age_yr": 31.6,
         "controls_age_range_yr": "0.4-86",
         "controls_born_pre1964": 13,
-        "wild_type_ages_printed": [64, 64, 64, 59, 95]
+        "wild_type_ages_printed": [
+          64,
+          64,
+          64,
+          59,
+          95
+        ]
       },
       "notes": "Patient 9V explicitly confirmed as ITA00-014 from Buttinelli et al. (2003) (female, born 1998, OPV 3rd dose, agammaglobulinemia, cited verbatim p.934 & p.936). Text inverts Saunderson et al. (2004) acute-polio protection hypothesis into risk-factor framing despite non-significant OR=1.667 (95% CI 0.302-9.192, P=0.55)."
     }
@@ -179,7 +185,11 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.935,Table II",
-      "extra": {"case_maf": 0.083, "ctrl_maf": 0.042, "homozygotes_aa": 0},
+      "extra": {
+        "case_maf": 0.083,
+        "ctrl_maf": 0.042,
+        "homozygotes_aa": 0
+      },
       "notes": "Subgroup of it_kb09_cd155_total_vs_it_ctrl."
     },
     {
@@ -203,7 +213,12 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.934-935,Tables I-II",
-      "extra": {"case_maf": 0.056, "ctrl_maf": 0.042, "het_patient": "3V", "homozygotes_aa": 0},
+      "extra": {
+        "case_maf": 0.056,
+        "ctrl_maf": 0.042,
+        "het_patient": "3V",
+        "homozygotes_aa": 0
+      },
       "notes": "Subgroup of it_kb09_cd155_total_vs_it_ctrl. Only heterozygote is patient 3V (1st dose, female, born 1990); immunodeficient patient 9V (agammaglobulinemia) is G/G wild-type."
     },
     {

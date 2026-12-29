@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.1",
+  "schema_version": "2.2",
   "source_id": "van_eden_1983_staphorst_hla",
   "pdf_sha256": "c8631bf286bb5d2de3585428da696c8a58e328ac69242b6fded290199291c069",
   "pdf_page_count": 5,
@@ -320,7 +320,10 @@
       "marker_or_seq_summary": "ac: A1,B8-Bw6,DR3 / A1,B8-Bw6,DR3*",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 0
+      },
       "notes": "0/2 haplotypes shared with healthy sib (bd)."
     },
     {
@@ -330,14 +333,19 @@
       "family_or_pair_id": "nl_staph71_fam01",
       "age_label_raw": "adult/older (mother in Fam 14)",
       "sex_stratum": "female",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "bd: A3,B7-Bw6,DR2 / Aw30,B18-Bw6,DR3",
       "pid_or_cofactor": "healthy_control_sib_also_mother_fam14",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "bd", "status_raw": "Healthy", "note_cross_family": "mother in family no. 14", "shared_with_paired_sib": 0},
-      "notes": "Healthy unaffected control sib (no paralytic or meningitis illness; clinical_endpoint placeholder minor_illness used solely because schema lacks unaffected enum). Footnote dagger: mother in Fam 14."
+      "extra": {
+        "haplotype_code": "bd",
+        "status_raw": "Healthy",
+        "note_cross_family": "mother in family no. 14",
+        "shared_with_paired_sib": 0
+      },
+      "notes": "Healthy unaffected control sib (no paralytic or meningitis illness; clinical_endpoint unaffected_control used solely because schema lacks unaffected enum). Footnote dagger: mother in Fam 14."
     },
     {
       "case_id": "nl_staph71_f02_p",
@@ -351,7 +359,10 @@
       "marker_or_seq_summary": "ad: A3,B37-Bw4,DR4 / A1,B8-Bw6,DR3",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ad", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "ad",
+        "shared_with_paired_sib": 1
+      },
       "notes": "1/2 haplotypes shared with healthy sib (ac)."
     },
     {
@@ -361,13 +372,17 @@
       "family_or_pair_id": "nl_staph71_fam02",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "ac: A3,B37-Bw4,DR4 / A2,B7-Bw6,DR4",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "status_raw": "Healthy", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "ac",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 1
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -382,7 +397,10 @@
       "marker_or_seq_summary": "ac: A3,B7-Bw6,DR2 / A1,B14.2-Bw6,DR7",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 0
+      },
       "notes": "0/2 haplotypes shared with healthy sib (bd); father not typed (deduced)."
     },
     {
@@ -392,13 +410,17 @@
       "family_or_pair_id": "nl_staph71_fam03",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "bd: A28,B8-Bw6,DR3 / A3,B7-Bw6,DR7",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "bd", "status_raw": "Healthy", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "bd",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 0
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -413,7 +435,10 @@
       "marker_or_seq_summary": "ac: A2,B7-Bw6,DR3 / A11,Bw44-Bw4,DR4",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 2},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 2
+      },
       "notes": "2/2 haplotypes shared (HLA-identical) with healthy sib (ac)."
     },
     {
@@ -423,13 +448,17 @@
       "family_or_pair_id": "nl_staph71_fam04",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "ac: A2,B7-Bw6,DR3 / A11,Bw44-Bw4,DR4",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "status_raw": "Healthy", "shared_with_paired_sib": 2},
+      "extra": {
+        "haplotype_code": "ac",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 2
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -444,7 +473,10 @@
       "marker_or_seq_summary": "ac: A2,B27-Bw4,Cw3,DRw9 / A3,Bw39-Bw6,DR5",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 0
+      },
       "notes": "0/2 haplotypes shared with healthy sib (bd); mother not typed (deduced)."
     },
     {
@@ -454,13 +486,17 @@
       "family_or_pair_id": "nl_staph71_fam05",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "bd: A3,B7-Bw6,DR2 / A2,Bw48-Bw4,DR2",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "bd", "status_raw": "Healthy", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "bd",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 0
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -475,7 +511,10 @@
       "marker_or_seq_summary": "ac: Aw23,Bw62-Bw6,Cw3,DRw9 / A1,B8-Bw6,DR4",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 0
+      },
       "notes": "0/2 haplotypes shared with healthy sib (bd)."
     },
     {
@@ -485,13 +524,17 @@
       "family_or_pair_id": "nl_staph71_fam06",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "bd: A3,B7-Bw6,DR2 / Aw24,B7-Bw6,DR2",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "bd", "status_raw": "Healthy", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "bd",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 0
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -506,7 +549,10 @@
       "marker_or_seq_summary": "ac: A3,B7-Bw6,DR2 / A2,Bw62-Bw6,CW3,DRw6",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 1
+      },
       "notes": "1/2 haplotypes shared with healthy sib (ad)."
     },
     {
@@ -516,13 +562,18 @@
       "family_or_pair_id": "nl_staph71_fam07",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "ad: A3,B7-Bw6,DR2 / A2,B44-Bw44,DR7",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ad", "status_raw": "Healthy", "shared_with_paired_sib": 1, "printed_typo": "B44-Bw44 for Bw44-Bw4"},
+      "extra": {
+        "haplotype_code": "ad",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 1,
+        "printed_typo": "B44-Bw44 for Bw44-Bw4"
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder). Printed typo B44-Bw44 on maternal haplotype d."
     },
     {
@@ -537,7 +588,10 @@
       "marker_or_seq_summary": "ac: A29,B44-Bw4,DR7 / A2,Bw62-Bw6,Cw3,DR2",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 0
+      },
       "notes": "0/2 haplotypes shared with healthy sib (bd)."
     },
     {
@@ -547,13 +601,17 @@
       "family_or_pair_id": "nl_staph71_fam08",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "bd: Aw26,Bw35-Bw6,Cw4,DRw6 / A3,B7-Bw6,DR2",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "bd", "status_raw": "Healthy", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "bd",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 0
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -568,7 +626,10 @@
       "marker_or_seq_summary": "ad: A2,Bw52-Bw4,DR1 / A2,Bw62-Bw6,Cw3,DRw6",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ad", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "ad",
+        "shared_with_paired_sib": 1
+      },
       "notes": "1/2 haplotypes shared with healthy sib (ac)."
     },
     {
@@ -578,13 +639,17 @@
       "family_or_pair_id": "nl_staph71_fam09",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "ac: A2,Bw52-Bw4,DR1 / A28,Bw60-Bw6,Cw3,DR4",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "status_raw": "Healthy", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "ac",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 1
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -599,7 +664,10 @@
       "marker_or_seq_summary": "bd: A1,Bw58-Bw4,DR8 / A2,Bw44-Bw4,LB7",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "bd", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "bd",
+        "shared_with_paired_sib": 0
+      },
       "notes": "0/2 haplotypes shared with healthy sib (ac)."
     },
     {
@@ -609,13 +677,17 @@
       "family_or_pair_id": "nl_staph71_fam10",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "ac: Aw31,Bw52-Bw4,LB4,LB58 / A2,Bw62-Bw6,Cw3,DRw6.1",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "status_raw": "Healthy", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "ac",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 0
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -630,7 +702,10 @@
       "marker_or_seq_summary": "ac: A2,B18-Bw6,DR4 / A11,Bw51-Bw4,Cw3,DRw9",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 1
+      },
       "notes": "1/2 haplotypes shared with healthy sib (ad)."
     },
     {
@@ -640,13 +715,17 @@
       "family_or_pair_id": "nl_staph71_fam11",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "ad: A2,B18-Bw6,DR4 / A2,Bw44-Bw4,DR5",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ad", "status_raw": "Healthy", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "ad",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 1
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -661,7 +740,10 @@
       "marker_or_seq_summary": "ac: A26,Bw35-Bw6,Cw4,DRw6.2 / A1,B7-Bw6,DR2",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 2},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 2
+      },
       "notes": "2/2 haplotypes shared (HLA-identical) with healthy sib (ac)."
     },
     {
@@ -671,13 +753,17 @@
       "family_or_pair_id": "nl_staph71_fam12",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "ac: A26,Bw35-Bw6,Cw4,DRw6.2 / A1,B7-Bw6,DR2",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "status_raw": "Healthy", "shared_with_paired_sib": 2},
+      "extra": {
+        "haplotype_code": "ac",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 2
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -692,7 +778,10 @@
       "marker_or_seq_summary": "ac: Aw24,Bw52-Bw4,DR2 / A3,B7-Bw6,DR5",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 0
+      },
       "notes": "0/2 haplotypes shared with healthy sib (bd)."
     },
     {
@@ -702,13 +791,17 @@
       "family_or_pair_id": "nl_staph71_fam13",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "bd: A2,B13-Bw4,Cw6,DRw6 / Aw26,Bw35-Bw6,Cw4,DR8",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "bd", "status_raw": "Healthy", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "bd",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 0
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -723,7 +816,10 @@
       "marker_or_seq_summary": "ac: A2,Bw44-Bw4,Cw5,DR5 / Aw30,B18-Bw6,Cw5,DR3",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 1
+      },
       "notes": "1/2 haplotypes shared with healthy sib (bc). Mother of Fam 14 is healthy control sib in Fam 1."
     },
     {
@@ -733,13 +829,17 @@
       "family_or_pair_id": "nl_staph71_fam14",
       "age_label_raw": "not individually printed",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "bc: A2,B27-Bw4,Cw2,DRw6.2 / Aw30,B18-Bw6,Cw5,DR3",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "bc", "status_raw": "Healthy", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "bc",
+        "status_raw": "Healthy",
+        "shared_with_paired_sib": 1
+      },
       "notes": "Healthy unaffected control sib (non-case placeholder)."
     },
     {
@@ -754,7 +854,10 @@
       "marker_or_seq_summary": "ac: A28,Bw60-Bw6,Cw3,DR4 / A28,Bw51-Bw4,DR4*",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "ac",
+        "shared_with_paired_sib": 0
+      },
       "notes": "0/2 haplotypes shared with meningitis sib (bd)."
     },
     {
@@ -769,7 +872,10 @@
       "marker_or_seq_summary": "bd: A2,Bw62-Bw6,Cw3,DRw6.2 / Aw31,Bw51-Bw4,DR4",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "bd", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "bd",
+        "shared_with_paired_sib": 0
+      },
       "notes": "0/2 haplotypes shared with paralytic sib (ac)."
     },
     {
@@ -784,7 +890,11 @@
       "marker_or_seq_summary": "ac: Aw29,Bw51-Bw4,Cw2,DR5 / A11,Bw44-Bw4,DR1",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "pair_id": "fam16_pair1", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "ac",
+        "pair_id": "fam16_pair1",
+        "shared_with_paired_sib": 0
+      },
       "notes": "Multiplex 4-case sibship (2 paralytic, 2 meningitis); paired with f16a_p (bd) by age distribution (0/2 shared)."
     },
     {
@@ -799,7 +909,11 @@
       "marker_or_seq_summary": "bd: A2,Bw62-Bw6,Cw3,DRw6 / A2,Bw14.2-Bw6,DR7",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "bd", "pair_id": "fam16_pair1", "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "bd",
+        "pair_id": "fam16_pair1",
+        "shared_with_paired_sib": 0
+      },
       "notes": "Multiplex Fam 16; shares 0/2 haplotypes with BOTH its paired meningitis sib (ac) AND the other paralytic sib (ac)."
     },
     {
@@ -814,7 +928,11 @@
       "marker_or_seq_summary": "ad: Aw29,Bw51-Bw4,Cw2,DR5 / A2,Bw14.2-Bw6,DR7",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ad", "pair_id": "fam16_pair2", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "ad",
+        "pair_id": "fam16_pair2",
+        "shared_with_paired_sib": 1
+      },
       "notes": "Multiplex Fam 16; paired with f16b_p (ac) by age distribution (1/2 shared)."
     },
     {
@@ -829,7 +947,11 @@
       "marker_or_seq_summary": "ac: Aw29,Bw51-Bw4,Cw2,DR5 / A11,Bw44-Bw4,DR1",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "ac", "pair_id": "fam16_pair2", "shared_with_paired_sib": 1},
+      "extra": {
+        "haplotype_code": "ac",
+        "pair_id": "fam16_pair2",
+        "shared_with_paired_sib": 1
+      },
       "notes": "Multiplex Fam 16; shares 1/2 with paired meningitis (ad) and 0/2 with other paralytic sib (bd)."
     },
     {
@@ -844,7 +966,11 @@
       "marker_or_seq_summary": "c (maternal only): A2,B7-Bw6,DR1; paternal homozygous A2,Bw44-Bw4,Cw5,DR5",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "c", "father_homozygous": true, "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "c",
+        "father_homozygous": true,
+        "shared_with_paired_sib": 0
+      },
       "notes": "Father homozygous so only maternal haplotype (c vs d) informative in Table 2 (0/1 shared)."
     },
     {
@@ -859,7 +985,11 @@
       "marker_or_seq_summary": "d (maternal only): A1,Bw37-Bw4,DRw10; paternal homozygous A2,Bw44-Bw4,Cw5,DR5",
       "is_primary_extract": "TRUE",
       "locator": "p.424,Table 1",
-      "extra": {"haplotype_code": "d", "father_homozygous": true, "shared_with_paired_sib": 0},
+      "extra": {
+        "haplotype_code": "d",
+        "father_homozygous": true,
+        "shared_with_paired_sib": 0
+      },
       "notes": "Father homozygous so only maternal haplotype (c vs d) informative in Table 2 (0/1 shared)."
     }
   ],

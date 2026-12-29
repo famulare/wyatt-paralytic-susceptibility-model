@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.1",
+  "schema_version": "2.2",
   "source_id": "kinnunen_1986_finland_pv3",
   "pdf_sha256": "e24d481dbf7efe474ab7cd4ec5a2d7da70ff3761525e8da52f7142d8d2d7da4c",
   "pdf_page_count": 2,
@@ -31,7 +31,13 @@
       "extra": {
         "journal_citation": "Tissue Antigens 1986 Sep;28(3):190-191",
         "pmid": "3787615",
-        "loci_tested_counts": {"HLA-A": 8, "HLA-B": 17, "HLA-C": 7, "HLA-DR": 8, "total": 40},
+        "loci_tested_counts": {
+          "HLA-A": 8,
+          "HLA-B": 17,
+          "HLA-C": 7,
+          "HLA-DR": 8,
+          "total": 40
+        },
         "control_n_abc": 900,
         "control_n_dr": 238,
         "mean_age_yr": 23,
@@ -227,7 +233,15 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.191",
-      "extra": {"antigen": "HLA-Cw2", "polio_n": 10, "polio_pct": 30, "control_n": 900, "control_pct": 8, "p_uncorr": "<0.05", "raw_control_count_printed": false},
+      "extra": {
+        "antigen": "HLA-Cw2",
+        "polio_n": 10,
+        "polio_pct": 30,
+        "control_n": 900,
+        "control_pct": 8,
+        "p_uncorr": "<0.05",
+        "raw_control_count_printed": false
+      },
       "notes": "Printed 30% in 10 cases (=3/10) vs 8% in 900 controls (approx 72/900; raw control count not printed). Printed p<0.05 uncorrected, RR=5.2; not significant after Bonferroni for 40 antigens."
     },
     {
@@ -251,7 +265,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.191",
-      "extra": {"antigen": "HLA-B18", "control_n": 900},
+      "extra": {
+        "antigen": "HLA-B18",
+        "control_n": 900
+      },
       "notes": "Text prints B18 (3.9) without raw counts, percentages, or p-value."
     },
     {
@@ -298,7 +315,12 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.191",
-      "extra": {"antigen": "HLA-DR2", "polio_n": 10, "control_n": 238, "printed_p": "p<0.5 (not significant)"},
+      "extra": {
+        "antigen": "HLA-DR2",
+        "polio_n": 10,
+        "control_n": 238,
+        "printed_p": "p<0.5 (not significant)"
+      },
       "notes": "Found in one patient only (1/10); decrease not statistically significant (printed p<0.5, likely typo for p>0.05; RR 0.3)."
     },
     {
@@ -322,7 +344,11 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.191",
-      "extra": {"antigen": "HLA-Bw16", "polio_n": 10, "control_n": 900},
+      "extra": {
+        "antigen": "HLA-Bw16",
+        "polio_n": 10,
+        "control_n": 900
+      },
       "notes": "Tested specifically because Ryder et al. (1979) noted Bw16 increase in 300 polio cases; absent (0/10) in Finland 1984-85."
     },
     {
@@ -372,7 +398,10 @@
       "marker_or_seq_summary": "ac: A3,B7,DR2 / A11,B18,DR4",
       "is_primary_extract": "TRUE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "ac", "pedigree_symbol": "filled_square"},
+      "extra": {
+        "haplotype_code": "ac",
+        "pedigree_symbol": "filled_square"
+      },
       "notes": "HLA-identical to healthy brother s3 (ac)."
     },
     {
@@ -387,7 +416,10 @@
       "marker_or_seq_summary": "bc: A2,B27,- / A11,B18,DR4",
       "is_primary_extract": "TRUE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "bc", "pedigree_symbol": "filled_square"},
+      "extra": {
+        "haplotype_code": "bc",
+        "pedigree_symbol": "filled_square"
+      },
       "notes": "HLA-identical to paralyzed brother s5 (bc); shares 0 haplotypes with paralyzed brother s4 (ad)."
     },
     {
@@ -397,14 +429,18 @@
       "family_or_pair_id": "fi_1960_fam1",
       "age_label_raw": "not printed",
       "sex_stratum": "male",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "ac: A3,B7,DR2 / A11,B18,DR4",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "ac", "status_raw": "Healthy", "pedigree_symbol": "unfilled_square"},
-      "notes": "Healthy unaffected co-resident sib (non-case placeholder minor_illness). HLA-identical to paralyzed brother s1."
+      "extra": {
+        "haplotype_code": "ac",
+        "status_raw": "Healthy",
+        "pedigree_symbol": "unfilled_square"
+      },
+      "notes": "Healthy unaffected co-resident sib (unaffected control sibling). HLA-identical to paralyzed brother s1."
     },
     {
       "case_id": "fi_1960_f1_s4",
@@ -418,7 +454,10 @@
       "marker_or_seq_summary": "ad: A3,B7,DR2 / A2,B40,-",
       "is_primary_extract": "TRUE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "ad", "pedigree_symbol": "filled_circle"},
+      "extra": {
+        "haplotype_code": "ad",
+        "pedigree_symbol": "filled_circle"
+      },
       "notes": "Shares 0 haplotypes with paralyzed siblings s2 and s5 (both bc)."
     },
     {
@@ -433,7 +472,10 @@
       "marker_or_seq_summary": "bc: A2,B27,- / A11,B18,DR4",
       "is_primary_extract": "TRUE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "bc", "pedigree_symbol": "filled_circle"},
+      "extra": {
+        "haplotype_code": "bc",
+        "pedigree_symbol": "filled_circle"
+      },
       "notes": "HLA-identical to paralyzed brother s2 (bc); shares 0 haplotypes with paralyzed sister s4 (ad)."
     },
     {
@@ -448,7 +490,10 @@
       "marker_or_seq_summary": "ac: A9,B12,DR7 / A3,B35,DR1",
       "is_primary_extract": "TRUE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "ac", "pedigree_symbol": "filled_square"},
+      "extra": {
+        "haplotype_code": "ac",
+        "pedigree_symbol": "filled_square"
+      },
       "notes": "HLA-identical to healthy sister s4 (ac); shares 0 haplotypes with paralyzed brother s3 (bd)."
     },
     {
@@ -458,14 +503,18 @@
       "family_or_pair_id": "fi_1960_fam2",
       "age_label_raw": "not printed",
       "sex_stratum": "female",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "ad: A9,B12,DR7 / A2,B15,-",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "ad", "status_raw": "Healthy", "pedigree_symbol": "unfilled_circle"},
-      "notes": "Healthy unaffected co-resident sib (non-case placeholder minor_illness). Note DR locus blank on A2,B15 haplotype (whereas DR1 printed on A2,B15 in brother s3)."
+      "extra": {
+        "haplotype_code": "ad",
+        "status_raw": "Healthy",
+        "pedigree_symbol": "unfilled_circle"
+      },
+      "notes": "Healthy unaffected co-resident sib (unaffected control sibling). Note DR locus blank on A2,B15 haplotype (whereas DR1 printed on A2,B15 in brother s3)."
     },
     {
       "case_id": "fi_1960_f2_s3",
@@ -479,7 +528,10 @@
       "marker_or_seq_summary": "db: A2,B15,DR1 / A28,B35,DR8",
       "is_primary_extract": "TRUE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "bd", "pedigree_symbol": "filled_square"},
+      "extra": {
+        "haplotype_code": "bd",
+        "pedigree_symbol": "filled_square"
+      },
       "notes": "Shares 0 haplotypes with paralyzed brother s1 (ac). Figure 1 prints DR1 on A2,B15 (left haplotype) and DR8 on A28,B35 (right haplotype)."
     },
     {
@@ -489,14 +541,18 @@
       "family_or_pair_id": "fi_1960_fam2",
       "age_label_raw": "not printed",
       "sex_stratum": "female",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "NA",
       "marker_or_seq_summary": "ac: A9,B12,DR7 / A3,B35,DR1",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "ac", "status_raw": "Healthy", "pedigree_symbol": "unfilled_circle"},
-      "notes": "Healthy unaffected co-resident sib (non-case placeholder minor_illness). HLA-identical to paralyzed brother s1 (ac)."
+      "extra": {
+        "haplotype_code": "ac",
+        "status_raw": "Healthy",
+        "pedigree_symbol": "unfilled_circle"
+      },
+      "notes": "Healthy unaffected co-resident sib (unaffected control sibling). HLA-identical to paralyzed brother s1 (ac)."
     }
   ],
   "animal_and_molecular_phenotypes": [],
