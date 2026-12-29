@@ -1,0 +1,216 @@
+{
+  "schema_version": "2.2",
+  "source_id": "davlantes_2023_nopv2_mmwr",
+  "pdf_sha256": "a992db6c76e863bb61418a00dcce79386159e67320c6cb43ed71f63e661dc356",
+  "pdf_page_count": 2,
+  "visual_verified": true,
+  "verification_method": "page_image_high_res_visual_audit",
+  "secondary_evidence_units": [],
+  "study_settings": [
+    {
+      "setting_id": "glb_nopv2_eul_2021_2023",
+      "evidence_unit_id": "global_nopv2_eul_2021_2023",
+      "geography": "Global nOPV2 rollout (~700M doses); cVDPV2 emergences in 6 African countries (Burundi, CAR, DRC, Nigeria, Tanzania, Zambia)",
+      "country_iso3": "MUL",
+      "year_start": 2021,
+      "year_end": 2023,
+      "setting_type": "vapp_campaign",
+      "viral_regime": "cVDPV",
+      "dominant_serotypes": "cVDPV2_nOPV2_derived, nOPV2",
+      "serotype_typing_method": "GPLN AFP and environmental surveillance with VP1 capsid region sequencing",
+      "prior_immunity_context": "Post-Switch cVDPV2 outbreak response SIAs in populations with persistently low poliovirus immunity",
+      "maternal_antibody_status": "unknown",
+      "breastfeeding_note": "NA",
+      "routine_vaccine_era": "post_switch_bopv_plus_ipv_with_nopv2_eul_response",
+      "endemicity_class": "post_elimination",
+      "population_total": "NA",
+      "case_definition_summary": "cVDPV2 emergences linked to nOPV2 vaccine origin (6-16 nucleotide substitutions in VP1 capsid coding region)",
+      "ascertainment_note": "Rollout window March 2021-September 7, 2023 (~700M doses worldwide); 7 emergences detected August 2021-July 2023 (61 paralytic cases, 39 ES samples)",
+      "locator": "pp.1-2,Fig.",
+      "visual_verified": "TRUE",
+      "extra": {
+        "rollout_window": "March 2021 to September 7, 2023",
+        "detection_window": "August 2021 to July 2023",
+        "doses_administered_approx": 700000000,
+        "countries_with_emergences": [
+          "Burundi",
+          "Central African Republic",
+          "Democratic Republic of the Congo",
+          "Nigeria",
+          "Tanzania",
+          "Zambia"
+        ],
+        "vp1_substitutions_range": "6-16",
+        "journal_citation": "MMWR Morb Mortal Wkly Rep. 2023 Sep 22;72(38):1041-1042"
+      },
+      "notes": "Canonical 2021-2023 nOPV2-derived cVDPV2 emergence summary; supersedes overlapping initial-phase 2021 AFP counts for paralytic case totals"
+    }
+  ],
+  "vaccine_formulations": [
+    {
+      "formulation_id": "glb_2021_2023_nopv2_eul",
+      "setting_id": "glb_nopv2_eul_2021_2023",
+      "strain_name": "nOPV2 (novel oral poliovirus vaccine type 2)",
+      "serotype_stratum": "nOPV2",
+      "manufacturer": "NA",
+      "pool_or_lot_id": "NA",
+      "passage_history": "NA",
+      "formulation_type": "liquid_monovalent",
+      "titer_log10_tcid50": "NA",
+      "dose_volume_ml": "NA",
+      "schedule_note": "Approximately 700 million doses administered worldwide in outbreak-response SIAs (March 2021-September 7, 2023)",
+      "locator": "p.1,col.1",
+      "extra": {
+        "doses_administered_approx": 700000000
+      },
+      "notes": "Live attenuated novel type 2 OPV deployed under WHO Emergency Use Listing"
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "davlantes23_nopv2_afp_cases",
+      "setting_id": "glb_nopv2_eul_2021_2023",
+      "parent_obs_id": "NA",
+      "serotype_stratum": "cVDPV2_nOPV2_derived",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "NA",
+      "age_label_raw": "all ages",
+      "age_min_yr": "NA",
+      "age_max_yr": "NA",
+      "sex_stratum": "all",
+      "dose_stratum": "nopv2_eul_700m_doses",
+      "row_granularity": "marginal_total",
+      "partition_axis": "NA",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 61,
+      "deaths_n": "NA",
+      "denominator_value": 700000000,
+      "denominator_type": "opv_doses_administered",
+      "reported_rate_per_100k": "NA",
+      "reported_pct": "NA",
+      "case_share_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "p.1,col.1",
+      "extra": {
+        "emergences_n": 7,
+        "es_samples_n": 39,
+        "detection_window": "August 2021 to July 2023",
+        "doses_window": "March 2021 to September 7, 2023",
+        "countries_n": 6,
+        "approx_denominator_flag": true
+      },
+      "notes": "61 paralytic cases across 7 nOPV2-derived cVDPV2 emergences in 6 African countries (Aug 2021-Jul 2023); denominator ~700M global nOPV2 doses (Mar 2021-Sep 7, 2023)"
+    }
+  ],
+  "human_serology": [],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "davlantes23_nopv2_emergences_total",
+      "setting_id": "glb_nopv2_eul_2021_2023",
+      "target_agent": "cVDPV2_nOPV2_derived",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "post_campaign",
+      "specimen_type": "stool_or_throat_clinical",
+      "assay_method": "GPLN polio surveillance and VP1 capsid region sequencing",
+      "age_label_raw": "emergence groups (AFP and ES)",
+      "age_min_yr": "NA",
+      "age_max_yr": "NA",
+      "n_positive": 7,
+      "n_tested": "NA",
+      "reported_pct": "NA",
+      "shedding_duration_days": "NA",
+      "sampling_design_note": "Count of distinct cVDPV2 emergence groups of nOPV2 origin detected August 2021-July 2023",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.1-2,Fig.",
+      "extra": {
+        "unit": "cvdpv2_emergence_groups",
+        "emergence_groups": [
+          "CAF-KEM-1",
+          "NIE-KBS-1",
+          "RDC-HKA-2",
+          "RDC-KOR-1",
+          "CAF-BNG-3",
+          "RDC-SKV-1",
+          "RDC-TAN-2"
+        ],
+        "subnational_only_n": 4,
+        "within_country_spread_n": 2,
+        "cross_border_spread_n": 1,
+        "possibly_ongoing_july2023_n": 3,
+        "largest_emergence": "RDC-SKV-1",
+        "largest_emergence_first_detected": "2022-09",
+        "largest_emergence_drc_provinces_n": 6,
+        "largest_emergence_neighboring_countries": [
+          "Burundi",
+          "Tanzania",
+          "Zambia"
+        ],
+        "approx_emergences_per_100m_doses": 1.0,
+        "vp1_substitutions_range": "6-16"
+      },
+      "notes": "7 distinct cVDPV2 emergences of nOPV2 origin across 6 African countries (4 subnational only, 2 within-country spread, 1 cross-border spread; RDC-SKV-1 largest)"
+    },
+    {
+      "viro_id": "davlantes23_nopv2_es_samples",
+      "setting_id": "glb_nopv2_eul_2021_2023",
+      "target_agent": "cVDPV2_nOPV2_derived",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "post_campaign",
+      "specimen_type": "environmental_sewage",
+      "assay_method": "GPLN environmental surveillance and VP1 capsid region sequencing",
+      "age_label_raw": "environmental sewage samples",
+      "age_min_yr": "NA",
+      "age_max_yr": "NA",
+      "n_positive": 39,
+      "n_tested": "NA",
+      "reported_pct": "NA",
+      "shedding_duration_days": "NA",
+      "sampling_design_note": "Environmental surveillance (sewage) samples positive for nOPV2-derived cVDPV2, August 2021-July 2023",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.1-2,Fig.",
+      "extra": {
+        "emergence_groups_with_es": [
+          "RDC-HKA-2",
+          "RDC-KOR-1",
+          "CAF-BNG-3",
+          "RDC-SKV-1"
+        ]
+      },
+      "notes": "39 environmental surveillance (sewage) samples linked to 4 of the 7 nOPV2-derived cVDPV2 emergences"
+    }
+  ],
+  "human_cofactors_and_ve": [
+    {
+      "exp_id": "davlantes23_nopv2_vs_mopv2_emergence",
+      "setting_id": "glb_nopv2_eul_2021_2023",
+      "serotype_stratum": "cVDPV2_nOPV2_derived",
+      "cofactor_domain": "vaccine_strain_regime",
+      "stratum_label": "nOPV2 (~1 emergence per 100M doses) vs mOPV2 (~1 emergence per 10M doses, preliminary)",
+      "age_min_yr": "NA",
+      "age_max_yr": "NA",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "cohort_denominator",
+      "cases_exposed": 7,
+      "n_exposed_or_controls": 700000000,
+      "cases_unexposed": "NA",
+      "n_unexposed_or_controls": "NA",
+      "reported_effect_measure": "approx_fold_reduction_emergence_rate",
+      "reported_effect_value": 10,
+      "ci95_lo": "NA",
+      "ci95_hi": "NA",
+      "value_provenance": "author_estimated",
+      "is_primary_extract": "TRUE",
+      "locator": "p.1,col.2",
+      "extra": {
+        "nopv2_emergence_rate_raw": "1 emergence per 100 million doses",
+        "mopv2_emergence_rate_raw": "1 emergence per 10 million doses",
+        "outcome_note": "cases_exposed counts independent cVDPV2 emergence events, not individual AFP cases"
+      },
+      "notes": "Preliminary author estimate: cVDPV2 emergence rate after nOPV2 (~1 per 100M doses) is approximately 10 times lower than after mOPV2 (~1 per 10M doses)"
+    }
+  ],
+  "case_line_lists": [],
+  "animal_and_molecular_phenotypes": [],
+  "source_discrepancies": []
+}
