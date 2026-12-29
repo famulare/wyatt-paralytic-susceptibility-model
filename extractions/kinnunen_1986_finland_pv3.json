@@ -64,9 +64,9 @@
         "n_families": 2,
         "n_paralyzed_sibs": 6,
         "n_healthy_sibs": 3,
-        "haplotype_sharing_paralyzed_vs_healthy": "7/16 shared (43.8%), 9/16 not shared (56.3%); Fam 1: 5/8, Fam 2: 2/8"
+        "haplotype_sharing_paralyzed_vs_healthy": "9/16 shared (56.3%), 7/16 not shared (43.8%); Fam 1: 5/8, Fam 2: 4/8"
       },
-      "notes": "Authors report HLA antigens in the two families showed no correlation with paralytic symptoms and haplotype distribution was as expected. Visual recount from Fig. 1 gives 7/16 shared (9/16 not shared); includes HLA-identical discordant sibpair (Fam 1 s1 and s3, both A3,B7,DR2 / A11,B18,DR4) and zero-sharing concordant paralyzed sibpairs (Fam 1 s4 vs s2 and s5)."
+      "notes": "Authors report HLA antigens in the two families showed no correlation with paralytic symptoms and haplotype distribution was as expected. Visual recount from Fig. 1 (Fam 1: 4 paralyzed [ac male, bc male, ad female, bc female] vs 1 healthy [ac male] = 5/8; Fam 2: 2 paralyzed [ac male, bd male] vs 2 healthy [ad female, ac female] = 4/8) gives 9/16 shared (56.3%) and 7/16 not shared (43.8%); includes HLA-identical discordant sibpairs (Fam 1 s1 and s3, both ac; Fam 2 s1 and s4, both ac) and zero-sharing concordant paralyzed sibpairs (Fam 1 s4 vs s2 and s5; Fam 2 s1 vs s3)."
     }
   ],
   "vaccine_formulations": [],
@@ -330,14 +330,14 @@
       "setting_id": "fi_1960_wpv1_multiplex_hla",
       "serotype_stratum": "PV1",
       "cofactor_domain": "hla_or_host_genotype",
-      "stratum_label": "HLA haplotype sharing: paralyzed vs healthy sibs, 2 multiplex families from 1960 PV1 epidemic (7 shared / 16 haplotypes)",
+      "stratum_label": "HLA haplotype sharing: paralyzed vs healthy sibs, 2 multiplex families from 1960 PV1 epidemic (9 shared / 16 haplotypes)",
       "age_min_yr": "NA",
       "age_max_yr": "NA",
       "clinical_endpoint": "paralytic_all",
       "contrast_design": "matched_or_sibpair",
-      "cases_exposed": 7,
+      "cases_exposed": 9,
       "n_exposed_or_controls": 16,
-      "cases_unexposed": 9,
+      "cases_unexposed": 7,
       "n_unexposed_or_controls": 16,
       "reported_effect_measure": "NA",
       "reported_effect_value": "NA",
@@ -349,14 +349,14 @@
       "extra": {
         "fam1_shared": 5,
         "fam1_total_haplotypes": 8,
-        "fam2_shared": 2,
+        "fam2_shared": 4,
         "fam2_total_haplotypes": 8,
-        "total_shared": 7,
-        "total_not_shared": 9,
-        "pct_shared": 43.75,
-        "pct_not_shared": 56.25
+        "total_shared": 9,
+        "total_not_shared": 7,
+        "pct_shared": 56.25,
+        "pct_not_shared": 43.75
       },
-      "notes": "Recounted from Fig. 1 parental haplotypes: Fam 1 (4 paralyzed [ac,bc,ad,bc] vs 1 healthy [ac]) = 2+1+1+1 = 5/8 shared; Fam 2 (2 paralyzed [ac,ac] vs 2 healthy [ad,bd]) = 1+0+1+0 = 2/8 shared; total = 7/16 shared (43.8%), 9/16 not shared (56.3%). Note Fam 2 healthy child 3 prints DR1 on A2,B15 haplotype (blank DR on child 2 A2,B15); treating DR1 as distinct sharing does not alter A/B parental haplotype identity d vs c."
+      "notes": "Recounted from Fig. 1 parental haplotypes: Fam 1 (4 paralyzed [ac,bc,ad,bc] vs 1 healthy [ac]) = 2+1+1+1 = 5/8 shared; Fam 2 (2 paralyzed [ac,bd] vs 2 healthy [ad,ac]) = 1+2+1+0 = 4/8 shared; total = 9/16 shared (56.3%), 7/16 not shared (43.8%). Note Fam 2 paralyzed child 3 prints DR1 on A2,B15 haplotype (blank DR on healthy child 2 A2,B15); treating DR1 as distinct does not alter A/B parental haplotype identity d vs c."
     }
   ],
   "case_line_lists": [
@@ -409,32 +409,32 @@
     {
       "case_id": "fi_1960_f1_s4",
       "setting_id": "fi_1960_wpv1_multiplex_hla",
-      "case_label_raw": "Fam 1 Child 4 (paralyzed male)",
+      "case_label_raw": "Fam 1 Child 4 (paralyzed female)",
       "family_or_pair_id": "fi_1960_fam1",
       "age_label_raw": "not printed",
-      "sex_stratum": "male",
+      "sex_stratum": "female",
       "clinical_endpoint": "paralytic_all",
       "isolated_serotype": "PV1",
       "marker_or_seq_summary": "ad: A3,B7,DR2 / A2,B40,-",
       "is_primary_extract": "TRUE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "ad", "pedigree_symbol": "filled_square"},
-      "notes": "Shares 0 haplotypes with paralyzed brothers s2 and s5 (both bc)."
+      "extra": {"haplotype_code": "ad", "pedigree_symbol": "filled_circle"},
+      "notes": "Shares 0 haplotypes with paralyzed siblings s2 and s5 (both bc)."
     },
     {
       "case_id": "fi_1960_f1_s5",
       "setting_id": "fi_1960_wpv1_multiplex_hla",
-      "case_label_raw": "Fam 1 Child 5 (paralyzed male)",
+      "case_label_raw": "Fam 1 Child 5 (paralyzed female)",
       "family_or_pair_id": "fi_1960_fam1",
       "age_label_raw": "not printed",
-      "sex_stratum": "male",
+      "sex_stratum": "female",
       "clinical_endpoint": "paralytic_all",
       "isolated_serotype": "PV1",
       "marker_or_seq_summary": "bc: A2,B27,- / A11,B18,DR4",
       "is_primary_extract": "TRUE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "bc", "pedigree_symbol": "filled_square"},
-      "notes": "HLA-identical to paralyzed brother s2 (bc); shares 0 haplotypes with paralyzed brother s4 (ad)."
+      "extra": {"haplotype_code": "bc", "pedigree_symbol": "filled_circle"},
+      "notes": "HLA-identical to paralyzed brother s2 (bc); shares 0 haplotypes with paralyzed sister s4 (ad)."
     },
     {
       "case_id": "fi_1960_f2_s1",
@@ -449,7 +449,7 @@
       "is_primary_extract": "TRUE",
       "locator": "p.191,Fig.1",
       "extra": {"haplotype_code": "ac", "pedigree_symbol": "filled_square"},
-      "notes": "HLA-identical to paralyzed sister s4 (ac)."
+      "notes": "HLA-identical to healthy sister s4 (ac); shares 0 haplotypes with paralyzed brother s3 (bd)."
     },
     {
       "case_id": "fi_1960_f2_s2",
@@ -465,38 +465,38 @@
       "is_primary_extract": "FALSE",
       "locator": "p.191,Fig.1",
       "extra": {"haplotype_code": "ad", "status_raw": "Healthy", "pedigree_symbol": "unfilled_circle"},
-      "notes": "Healthy unaffected co-resident sib (non-case placeholder minor_illness). Note DR locus blank on A2,B15 haplotype (whereas DR1 printed on A2,B15 in sister s3)."
+      "notes": "Healthy unaffected co-resident sib (non-case placeholder minor_illness). Note DR locus blank on A2,B15 haplotype (whereas DR1 printed on A2,B15 in brother s3)."
     },
     {
       "case_id": "fi_1960_f2_s3",
       "setting_id": "fi_1960_wpv1_multiplex_hla",
-      "case_label_raw": "Fam 2 Child 3 (healthy female)",
+      "case_label_raw": "Fam 2 Child 3 (paralyzed male)",
+      "family_or_pair_id": "fi_1960_fam2",
+      "age_label_raw": "not printed",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "db: A2,B15,DR1 / A28,B35,DR8",
+      "is_primary_extract": "TRUE",
+      "locator": "p.191,Fig.1",
+      "extra": {"haplotype_code": "bd", "pedigree_symbol": "filled_square"},
+      "notes": "Shares 0 haplotypes with paralyzed brother s1 (ac). Figure 1 prints DR1 on A2,B15 (left haplotype) and DR8 on A28,B35 (right haplotype)."
+    },
+    {
+      "case_id": "fi_1960_f2_s4",
+      "setting_id": "fi_1960_wpv1_multiplex_hla",
+      "case_label_raw": "Fam 2 Child 4 (healthy female)",
       "family_or_pair_id": "fi_1960_fam2",
       "age_label_raw": "not printed",
       "sex_stratum": "female",
       "clinical_endpoint": "minor_illness",
       "isolated_serotype": "NA",
-      "marker_or_seq_summary": "db: A2,B15,DR1 / A28,B35,DR8",
+      "marker_or_seq_summary": "ac: A9,B12,DR7 / A3,B35,DR1",
       "pid_or_cofactor": "healthy_control_sib",
       "is_primary_extract": "FALSE",
       "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "bd", "status_raw": "Healthy", "pedigree_symbol": "unfilled_circle"},
-      "notes": "Healthy unaffected co-resident sib (non-case placeholder minor_illness). Figure 1 prints DR1 on A2,B15 (left haplotype) and DR8 on A28,B35 (right haplotype)."
-    },
-    {
-      "case_id": "fi_1960_f2_s4",
-      "setting_id": "fi_1960_wpv1_multiplex_hla",
-      "case_label_raw": "Fam 2 Child 4 (paralyzed female)",
-      "family_or_pair_id": "fi_1960_fam2",
-      "age_label_raw": "not printed",
-      "sex_stratum": "female",
-      "clinical_endpoint": "paralytic_all",
-      "isolated_serotype": "PV1",
-      "marker_or_seq_summary": "ac: A9,B12,DR7 / A3,B35,DR1",
-      "is_primary_extract": "TRUE",
-      "locator": "p.191,Fig.1",
-      "extra": {"haplotype_code": "ac", "pedigree_symbol": "filled_circle"},
-      "notes": "HLA-identical to paralyzed brother s1 (ac)."
+      "extra": {"haplotype_code": "ac", "status_raw": "Healthy", "pedigree_symbol": "unfilled_circle"},
+      "notes": "Healthy unaffected co-resident sib (non-case placeholder minor_illness). HLA-identical to paralyzed brother s1 (ac)."
     }
   ],
   "animal_and_molecular_phenotypes": [],
@@ -535,7 +535,7 @@
       "recomputed_or_alt_value": "Either parental haplotype d carries DR1 (omitted in Child 2), or recombination occurred between B15 and DR1",
       "resolution_status": "open_check_needed",
       "locator": "p.191,Fig.1",
-      "notes": "Parents untyped. Under A/B parental haplotype identity, paralyzed-vs-healthy sharing across Fam 1 (5/8) and Fam 2 (2/8) totals 7/16 (43.8%) shared and 9/16 (56.3%) not shared."
+      "notes": "Parents untyped. Under A/B parental haplotype identity, paralyzed-vs-healthy sharing across Fam 1 (5/8) and Fam 2 (4/8) totals 9/16 (56.3%) shared and 7/16 (43.8%) not shared."
     }
   ]
 }
