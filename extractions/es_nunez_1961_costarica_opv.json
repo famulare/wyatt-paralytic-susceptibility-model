@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "source_id": "es_nunez_1961_costarica_opv",
   "pdf_sha256": "4d6982d4975390a85df4478d2ae94fe2bf634bca898d2066570a93a13781af26",
   "pdf_page_count": 11,
@@ -166,11 +166,12 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 100,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.116-117,Cuadro 8-9",
       "visual_verified": "TRUE",
-      "notes": "45 unvacc + 14 vacc (26 metro, 33 provinces)"
+      "notes": "45 unvacc + 14 vacc (26 metro, 33 provinces)",
+      "case_share_pct": 100
     },
     {
       "obs_id": "cr_5960_u_1y",
@@ -558,7 +559,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Monovalent n=726 (243->44 neg)"
+      "notes": "Monovalent n=726 (243->44 neg)",
+      "row_granularity": "atomic_stratum",
+      "subcohort_label": "national_monovalent_seroneg"
     },
     {
       "sero_id": "cr_5960_conv_mono_pv2",
@@ -580,7 +583,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Monovalent n=726 (98->62 neg)"
+      "notes": "Monovalent n=726 (98->62 neg)",
+      "row_granularity": "atomic_stratum",
+      "subcohort_label": "national_monovalent_seroneg"
     },
     {
       "sero_id": "cr_5960_conv_mono_pv3",
@@ -602,7 +607,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Monovalent n=726 (137->12 neg); Table prints 92%, Fig 3 prints 91%"
+      "notes": "Monovalent n=726 (137->12 neg); Table prints 92%, Fig 3 prints 91%",
+      "row_granularity": "atomic_stratum",
+      "subcohort_label": "national_monovalent_seroneg"
     },
     {
       "sero_id": "cr_5960_conv_sj_pv1",
@@ -624,7 +631,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 7",
       "visual_verified": "TRUE",
-      "notes": "San Jose monovalent n=447 (152->30 neg)"
+      "notes": "San Jose monovalent n=447 (152->30 neg)",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "san_jose_subset_cuadro7"
     },
     {
       "sero_id": "cr_5960_conv_sj_pv2",
@@ -646,7 +655,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 7",
       "visual_verified": "TRUE",
-      "notes": "San Jose monovalent n=447 (69->42 neg)"
+      "notes": "San Jose monovalent n=447 (69->42 neg)",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "san_jose_subset_cuadro7"
     },
     {
       "sero_id": "cr_5960_conv_sj_pv3",
@@ -668,7 +679,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 7",
       "visual_verified": "TRUE",
-      "notes": "San Jose monovalent n=447 (89->8 neg)"
+      "notes": "San Jose monovalent n=447 (89->8 neg)",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "san_jose_subset_cuadro7"
     },
     {
       "sero_id": "cr_5960_conv_tn_pv1",
@@ -690,7 +703,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Triple-negatives n=59 (59->18 neg)"
+      "notes": "Triple-negatives n=59 (59->18 neg)",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "triple_negative_subset"
     },
     {
       "sero_id": "cr_5960_conv_tn_pv2",
@@ -712,7 +727,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Triple-negatives n=59 (59->40 neg)"
+      "notes": "Triple-negatives n=59 (59->40 neg)",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "triple_negative_subset"
     },
     {
       "sero_id": "cr_5960_conv_tn_pv3",
@@ -734,7 +751,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Triple-negatives n=59 (59->10 neg)"
+      "notes": "Triple-negatives n=59 (59->10 neg)",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "triple_negative_subset"
     },
     {
       "sero_id": "cr_5960_conv_tri_pv1",
@@ -756,7 +775,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Trivalent n=102 (85->12 neg)"
+      "notes": "Trivalent n=102 (85->12 neg)",
+      "row_granularity": "atomic_stratum",
+      "subcohort_label": "national_trivalent_seroneg"
     },
     {
       "sero_id": "cr_5960_conv_tri_pv2",
@@ -778,7 +799,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Trivalent n=102 (45->23 neg)"
+      "notes": "Trivalent n=102 (45->23 neg)",
+      "row_granularity": "atomic_stratum",
+      "subcohort_label": "national_trivalent_seroneg"
     },
     {
       "sero_id": "cr_5960_conv_tri_pv3",
@@ -800,7 +823,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Trivalent n=102 (28->3 neg)"
+      "notes": "Trivalent n=102 (28->3 neg)",
+      "row_granularity": "atomic_stratum",
+      "subcohort_label": "national_trivalent_seroneg"
     }
   ],
   "virological_surveillance_and_shedding": [],
@@ -827,7 +852,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.117-119,Cuadro 9-10",
       "visual_verified": "TRUE",
-      "notes": "Stool 9 Mar 1960 (19d post-OPV) yielded PV2+PV3+Coxsackie-like; fn error says 9d"
+      "notes": "Stool 9 Mar 1960 (19d post-OPV) yielded PV2+PV3+Coxsackie-like; fn error says 9d",
+      "contrast_design": "case_only_split"
     },
     {
       "exp_id": "cr_5960_metro_ar",
@@ -851,7 +877,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.119",
       "visual_verified": "TRUE",
-      "notes": "14/100k vaccinated vs 128/100k unvaccinated; 13/14 >=7 wk post-OPV; Case 286 at 10d"
+      "notes": "14/100k vaccinated vs 128/100k unvaccinated; 13/14 >=7 wk post-OPV; Case 286 at 10d",
+      "contrast_design": "case_only_split"
     }
   ],
   "case_line_lists": [

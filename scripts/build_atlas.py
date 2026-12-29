@@ -105,16 +105,23 @@ def check_hygiene_text(errors: list[str], label: str, raw: bytes) -> str | None:
     return text
 
 
-def infer_unit_type(unit_id: str, primary_track: str, n_papers: int) -> str:
-    low = unit_id.lower()
-    if "case" in low or "ivapp" in low or "abscess" in low:
+def infer_unit_type(unit_row: dict[str, str], audit_rows_for_unit: list[dict[str, str]]) -> str:
+    low = unit_row["event_id"].lower()
+    kept = [r for r in audit_rows_for_unit if r["disposition"] != "dismissed_after_screen"]
+    kept_roles = {r["provenance_role"] for r in kept}
+    all_roles = {r["provenance_role"] for r in audit_rows_for_unit}
+    if any(k in low for k in ["lit_", "review", "synthesis", "meta"]):
+        return "multi_study_synthesis"
+    if kept and kept_roles == {"secondary_digest_or_review"}:
+        return "multi_study_synthesis"
+    if not kept and all_roles == {"secondary_digest_or_review"}:
+        return "multi_study_synthesis"
+    if any(k in low for k in ["case", "abscess", "morocco_ivdpv", "ar_agamma_sabin2_ivapp"]):
         return "case_report"
+    if any(k in low for k in ["_hla", "_twins", "_genetics", "_cd155", "consanguin"]):
+        return "genetic_or_family_study"
     if any(k in low for k in ["national", "surv", "registry", "vapp", "enquiry", "global", "multisite", "plads", "regional", "state"]):
         return "surveillance_aggregation"
-    if n_papers >= 3 or any(k in low for k in ["lit_", "review", "synthesis", "meta"]):
-        return "multi_study_synthesis"
-    if primary_track == "dismissed_after_screen":
-        return "multi_study_synthesis"
     return "discrete_event"
 
 
@@ -130,7 +137,7 @@ def generate_json_schema(spec: dict) -> bytes:
         if ctype == "iso3":
             return {"type": "string", "pattern": "^[A-Z]{3}$"}
         if ctype == "int_year":
-            return {"anyOf": [{"type": "integer", "minimum": 1850, "maximum": 2030}, {"type": "string", "pattern": "^[0-9]{4}$"}]}
+            return {"type": "integer", "minimum": 1850, "maximum": 2030}
         if ctype == "int_nonneg":
             return {"anyOf": [{"type": "integer", "minimum": 0}, {"const": "NA"}]}
         if ctype == "num_nonneg":
@@ -175,7 +182,7 @@ def generate_json_schema(spec: dict) -> bytes:
             if col.get("injected") or col["name"] == "extra_json":
                 continue
             tprops[col["name"]] = col_schema(col)
-            if col.get("required"):
+            if col.get("required") and not col.get("inherit_from_setting"):
                 req.append(col["name"])
         if any(c["name"] == "extra_json" for c in tspec["columns"]):
             tprops["extra"] = {"type": "object"}
@@ -194,7 +201,7 @@ def generate_json_schema(spec: dict) -> bytes:
     schema_obj = {
         "$schema": "https://json-schema.org/draft/2020-12/schema",
         "$id": "https://example.org/polio-atlas/extraction.schema.json",
-        "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.0)",
+        "title": f"Polio Phenotype Atlas Per-Paper Extraction Record (v{spec['schema_version']})",
         "description": "Auto-generated from schema/atlas_schema.json by scripts/build_atlas.py. Do not edit manually.",
         "type": "object",
         "additionalProperties": False,
@@ -211,6 +218,40 @@ def generate_json_schema(spec: dict) -> bytes:
         "$defs": defs,
     }
     return (json.dumps(schema_obj, indent=2, sort_keys=True, ensure_ascii=False) + "\n").encode("utf-8")
+
+
+def validate_raw_json_value(errors: list[str], ctx: str, col: dict, raw_val: object) -> bool:
+    """Validate raw JSON value types before normalize_cell to maintain strict parity
+    with schema/extraction.schema.json."""
+    name = col["name"]
+    ctype = col["type"]
+    req = bool(col.get("required"))
+    if raw_val is None:
+        errors.append(f"{ctx}.{name}: JSON null is forbidden (omit optional key or use \"NA\")")
+        return False
+    if raw_val == "":
+        errors.append(f"{ctx}.{name}: empty string is forbidden (omit optional key or use \"NA\")")
+        return False
+    if isinstance(raw_val, bool):
+        errors.append(f"{ctx}.{name}: raw JSON boolean is forbidden in row objects (use \"TRUE\" or \"FALSE\")")
+        return False
+    if ctype in {"int_year", "int_nonneg"}:
+        if raw_val == "NA" and not req:
+            return True
+        if not isinstance(raw_val, int):
+            errors.append(f"{ctx}.{name}: expected integer (or \"NA\" if optional), got {type(raw_val).__name__} {raw_val!r}")
+            return False
+    elif ctype in {"num_nonneg", "num_pct", "num_any"}:
+        if raw_val == "NA" and not req:
+            return True
+        if not isinstance(raw_val, (int, float)):
+            errors.append(f"{ctx}.{name}: expected number (or \"NA\" if optional), got {type(raw_val).__name__} {raw_val!r}")
+            return False
+    elif ctype in {"str", "enum", "iso3"}:
+        if not isinstance(raw_val, str):
+            errors.append(f"{ctx}.{name}: expected string, got {type(raw_val).__name__} {raw_val!r}")
+            return False
+    return True
 
 
 def normalize_cell(val: object, col: dict) -> str:
@@ -306,6 +347,11 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
     with open(AUDIT_PATH, "r", encoding="utf-8", newline="") as f:
         audit_rows = list(csv.DictReader(f))
     audit_by_sid = {r["source_id"]: r for r in audit_rows}
+    audit_by_unit: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for r in audit_rows:
+        audit_by_unit[r["event_id"]].append(r)
+
+    pdfs_dir_exists = os.path.isdir(os.path.join(REPO_ROOT, "pdfs"))
 
     # Load all extraction JSON files
     ext_paths = sorted(glob.glob(os.path.join(EXTRACTIONS_DIR, "*.json")))
@@ -356,9 +402,25 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
         if not isinstance(vm, str) or not vm.strip():
             errors.append(f"extractions/{bn}: missing verification_method")
 
-        # Verify local PDF SHA-256 when gitignored pdfs/ file exists on disk
+        if "study_settings" not in doc or not isinstance(doc["study_settings"], list) or len(doc["study_settings"]) == 0:
+            errors.append(f"extractions/{bn}: required non-empty study_settings array is missing")
+
+        # Verify local PDF SHA-256 when gitignored pdfs/ directory exists on disk
         rel_pdf = registry[sid].get("local_pdf_relpath", "NA").strip()
-        if rel_pdf and rel_pdf != "NA":
+        if pdfs_dir_exists and vvis is True:
+            if not rel_pdf or rel_pdf == "NA":
+                errors.append(f"extractions/{bn}: local pdfs/ exists and visual_verified=true, but local_pdf_relpath is NA")
+            else:
+                abs_pdf = os.path.join(REPO_ROOT, rel_pdf)
+                if not os.path.exists(abs_pdf):
+                    errors.append(f"extractions/{bn}: local PDF missing on disk: {rel_pdf}")
+                else:
+                    actual_sha = sha256_file(abs_pdf)
+                    if actual_sha != pdf_sha:
+                        errors.append(
+                            f"extractions/{bn}: pdf_sha256 {pdf_sha[:12]} != local file {rel_pdf} ({actual_sha[:12]})"
+                        )
+        elif rel_pdf and rel_pdf != "NA":
             abs_pdf = os.path.join(REPO_ROOT, rel_pdf)
             if os.path.exists(abs_pdf):
                 actual_sha = sha256_file(abs_pdf)
@@ -375,7 +437,6 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
     for r in registry_rows:
         sid = r["source_id"]
         doc = ext_by_sid.get(sid)
-        t_path = os.path.join(REPO_ROOT, "pdfs", "transcripts", f"{sid}.md")
         tables["sources"].append({
             "source_id": sid,
             "tier": r["tier"],
@@ -395,29 +456,28 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
             "extraction_file": f"extractions/{sid}.json" if doc else "NA",
             "pdf_sha256": doc["pdf_sha256"] if doc else "NA",
             "pdf_page_count": str(doc["pdf_page_count"]) if doc else "NA",
-            "transcript_cached": "TRUE" if os.path.exists(t_path) else "FALSE",
         })
 
-    # 2. evidence_units (primary triage units + secondary_evidence_units from JSON)
+    # 2. evidence_units (primary triage units + merged secondary_evidence_units from JSON)
     eu_ids: set[str] = set()
     for u in triage_units:
         eid = u["event_id"]
         eu_ids.add(eid)
         tables["evidence_units"].append({
             "evidence_unit_id": eid,
-            "unit_type": infer_unit_type(eid, u["primary_track"], int(u["n_papers"])),
+            "unit_type": infer_unit_type(u, audit_by_unit[eid]),
             "origin": "triage_audit",
             "n_papers": u["n_papers"],
             "n_kept_papers": u["n_kept_papers"],
             "primary_track": u["primary_track"],
             "viral_regimes": u["viral_regimes"] or "NA",
             "languages": u["languages"] or "NA",
-            "year_range": u["year_range"] or "NA",
+            "pub_year_range": u["year_range"] or "NA",
             "best_evidence_basis_read": u["best_evidence_basis_read"] or "NA",
-            "description": f"Primary triage unit ({u['primary_track']}; {u['n_papers']} paper(s))",
+            "description": "NA",
         })
 
-    sec_eu_sources: dict[str, set[str]] = defaultdict(set)
+    sec_eu_decls: dict[str, list[tuple[str, str, str]]] = defaultdict(list)
     for sid, doc in sorted(ext_by_sid.items()):
         for item in doc.get("secondary_evidence_units", []) or []:
             if not isinstance(item, dict):
@@ -436,48 +496,55 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                 errors.append(f"extractions/{sid}.json: invalid secondary unit_type {utype!r}")
             if not desc:
                 errors.append(f"extractions/{sid}.json: empty secondary evidence_unit description for {eid}")
-            if eid in eu_ids and eid not in sec_eu_sources:
+            if eid in eu_ids and eid not in sec_eu_decls:
                 errors.append(f"extractions/{sid}.json: secondary evidence_unit_id {eid!r} collides with triage_audit")
                 continue
-            sec_eu_sources[eid].add(sid)
-            if eid not in eu_ids:
-                eu_ids.add(eid)
-                reg_r = registry[sid]
-                tables["evidence_units"].append({
-                    "evidence_unit_id": eid,
-                    "unit_type": utype,
-                    "origin": "secondary_subpaper_unit",
-                    "n_papers": "1",
-                    "n_kept_papers": "1",
-                    "primary_track": audit_by_sid[sid]["disposition"],
-                    "viral_regimes": reg_r["viral_regime"],
-                    "languages": reg_r["publication_language"],
-                    "year_range": reg_r["year"],
-                    "best_evidence_basis_read": "full_text_visual_pdf" if doc["visual_verified"] else "abstract_verified",
-                    "description": desc,
-                })
+            sec_eu_decls[eid].append((sid, utype, desc))
+            eu_ids.add(eid)
 
-    # Update n_papers for any multi-paper secondary evidence unit
-    for eu_row in tables["evidence_units"]:
-        eid = eu_row["evidence_unit_id"]
-        if eid in sec_eu_sources:
-            n_s = str(len(sec_eu_sources[eid]))
-            eu_row["n_papers"] = n_s
-            eu_row["n_kept_papers"] = n_s
+    for eid, decls in sorted(sec_eu_decls.items()):
+        utypes = sorted({d[1] for d in decls})
+        if len(utypes) > 1:
+            errors.append(f"secondary_evidence_units.{eid}: conflicting unit_type values {utypes}")
+        sids = sorted({d[0] for d in decls})
+        regimes = sorted({registry[s]["viral_regime"] for s in sids if registry[s]["viral_regime"]})
+        langs = sorted({registry[s]["publication_language"] for s in sids if registry[s]["publication_language"]})
+        years = sorted(int(registry[s]["year"]) for s in sids if registry[s]["year"].isdigit())
+        yr_str = (str(years[0]) if years[0] == years[-1] else f"{years[0]}-{years[-1]}") if years else "NA"
+        any_vis = any(ext_by_sid[s]["visual_verified"] for s in sids)
+        first_desc = decls[0][2]
+        tables["evidence_units"].append({
+            "evidence_unit_id": eid,
+            "unit_type": utypes[0],
+            "origin": "secondary_subpaper_unit",
+            "n_papers": str(len(sids)),
+            "n_kept_papers": str(len(sids)),
+            "primary_track": audit_by_sid[sids[0]]["disposition"],
+            "viral_regimes": ";".join(regimes) if regimes else "NA",
+            "languages": ";".join(langs) if langs else "NA",
+            "pub_year_range": yr_str,
+            "best_evidence_basis_read": "full_text_visual_pdf" if any_vis else "abstract_verified",
+            "description": first_desc,
+        })
 
-    # 3. Extract all modality tables & study_settings from JSON files
+    # 3. Extract study_settings first, then modality tables (inheriting from study_settings)
     link_pairs: dict[tuple[str, str], str] = {}
     for sid, r in audit_by_sid.items():
         link_pairs[(sid, r["event_id"])] = "primary_triage_unit"
 
+    settings_by_id: dict[str, dict[str, str]] = {}
+    ordered_tables = ["study_settings"] + [t for t in tspecs if t != "study_settings" and tspecs[t].get("extraction_key")]
+
     for sid, doc in sorted(ext_by_sid.items()):
-        for tname, tspec in tspecs.items():
-            ekey = tspec.get("extraction_key")
-            if not ekey:
-                continue
-            raw_list = doc.get(ekey, [])
-            if raw_list is None:
+        for tname in ordered_tables:
+            tspec = tspecs[tname]
+            ekey = tspec["extraction_key"]
+            if ekey not in doc:
+                if tname == "study_settings":
+                    continue
                 raw_list = []
+            else:
+                raw_list = doc[ekey]
             if not isinstance(raw_list, list):
                 errors.append(f"extractions/{sid}.json.{ekey}: expected array")
                 continue
@@ -495,26 +562,65 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                 unk = set(item.keys()) - allowed_keys
                 if unk:
                     errors.append(f"{ctx}: unknown keys {sorted(unk)}")
+                setting_row = None
+                if tname != "study_settings" and "setting_id" in item and isinstance(item["setting_id"], str):
+                    setting_row = settings_by_id.get(item["setting_id"].strip())
                 row_out: dict[str, str] = {}
                 for col in cols:
                     cname = col["name"]
                     if col.get("injected") and cname == "source_id":
                         row_out[cname] = sid
                     elif cname == "extra_json":
-                        ex = item.get("extra", {})
-                        if not isinstance(ex, dict):
-                            errors.append(f"{ctx}.extra: expected object")
+                        if "extra" in item:
+                            ex = item["extra"]
+                            if not isinstance(ex, dict):
+                                errors.append(f"{ctx}.extra: expected object")
+                                ex = {}
+                        else:
                             ex = {}
                         row_out[cname] = json.dumps(ex, sort_keys=True, ensure_ascii=False)
+                    elif col.get("inherit_from_setting"):
+                        if cname in item:
+                            if not validate_raw_json_value(errors, ctx, col, item[cname]):
+                                row_out[cname] = "NA"
+                                continue
+                            val_str = normalize_cell(item[cname], col)
+                            if setting_row is not None and val_str != setting_row[cname]:
+                                errors.append(
+                                    f"{ctx}.{cname}: value {val_str!r} mismatches study_settings[{setting_row['setting_id']}].{cname} ({setting_row[cname]!r})"
+                                )
+                            row_out[cname] = val_str
+                        elif setting_row is not None:
+                            row_out[cname] = setting_row[cname]
+                        else:
+                            row_out[cname] = "NA"
                     else:
-                        row_out[cname] = normalize_cell(item.get(cname), col)
+                        if cname in item:
+                            if not validate_raw_json_value(errors, ctx, col, item[cname]):
+                                row_out[cname] = str(col.get("default", "NA"))
+                                continue
+                            row_out[cname] = normalize_cell(item[cname], col)
+                        else:
+                            row_out[cname] = str(col.get("default", "NA"))
                     validate_cell(errors, ctx, col, row_out[cname], enums)
+                if tname == "study_settings":
+                    settings_by_id[row_out["setting_id"]] = row_out
+                elif "setting_id" in row_out and setting_row is not None and setting_row["source_id"] != sid:
+                    errors.append(
+                        f"{ctx}.setting_id: {row_out['setting_id']!r} belongs to source_id {setting_row['source_id']!r}, not {sid!r}"
+                    )
                 # Track many-to-many links for any extracted evidence_unit_id
                 if "evidence_unit_id" in row_out and row_out["evidence_unit_id"] != "NA":
                     pair = (sid, row_out["evidence_unit_id"])
                     if pair not in link_pairs:
                         link_pairs[pair] = "extracted_setting_unit"
                 tables[tname].append(row_out)
+
+    # Check secondary evidence units have at least one link
+    linked_eus = {eid for (_s, eid) in link_pairs}
+    for eid in sorted(sec_eu_decls):
+        if eid not in linked_eus:
+            errors.append(f"secondary_evidence_units.{eid}: orphan unit referenced by 0 extracted rows")
 
     # Populate source_evidence_unit_links
     for (sid, eid), role in sorted(link_pairs.items()):
@@ -530,8 +636,9 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
         pk = tspec["primary_key"]
         tables[tname].sort(key=lambda r: r[pk])
 
-    # Cross-table validation: PK uniqueness, FK integrity, visual_verified parity, ranges
+    # Cross-table validation: PK uniqueness, FK integrity, soft-FK integrity, visual_verified parity, ranges
     pk_sets: dict[str, set[str]] = {}
+    rows_by_pk: dict[str, dict[str, dict[str, str]]] = {}
     for tname, tspec in tspecs.items():
         pk = tspec["primary_key"]
         pks = [r[pk] for r in tables[tname]]
@@ -539,6 +646,13 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
             dupes = [k for k, v in Counter(pks).items() if v > 1]
             errors.append(f"{tname}: duplicate primary key(s): {dupes[:10]}")
         pk_sets[tname] = set(pks)
+        rows_by_pk[tname] = {r[pk]: r for r in tables[tname]}
+
+    acked_pct_errors = {
+        d["target_row_id"]
+        for d in tables["source_discrepancies"]
+        if d["discrepancy_type"] == "pct_arithmetic_error" and d["target_table"] == "human_clinical_rates"
+    }
 
     for tname, tspec in tspecs.items():
         pk = tspec["primary_key"]
@@ -557,7 +671,20 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                     reg_vis = registry[sid]["visual_verified"].strip().upper() == "TRUE"
                     if r["visual_verified"] == "TRUE" and not reg_vis:
                         errors.append(f"{ctx}: visual_verified=TRUE but source_registry.{sid} is FALSE")
-            if tname == "study_settings":
+            if tname == "source_discrepancies":
+                ttbl = r["target_table"]
+                trow_id = r["target_row_id"]
+                if ttbl not in tspecs:
+                    errors.append(f"{ctx}.target_table: unknown table {ttbl!r}")
+                elif trow_id != "NA":
+                    target_row = rows_by_pk[ttbl].get(trow_id)
+                    if target_row is None:
+                        errors.append(f"{ctx}.target_row_id: {trow_id!r} not found in {ttbl}")
+                    elif "evidence_unit_id" in target_row and r["evidence_unit_id"] != target_row["evidence_unit_id"]:
+                        errors.append(
+                            f"{ctx}.evidence_unit_id: {r['evidence_unit_id']!r} != {ttbl}.{trow_id}.evidence_unit_id ({target_row['evidence_unit_id']!r})"
+                        )
+            elif tname == "study_settings":
                 if int(r["year_start"]) > int(r["year_end"]):
                     errors.append(f"{ctx}: year_start > year_end")
             elif tname in {"human_clinical_rates", "human_serology", "virological_surveillance_and_shedding", "human_cofactors_and_ve"}:
@@ -567,10 +694,20 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
             if tname == "human_clinical_rates":
                 c_n, d_n = parse_float(r["cases_n"]), parse_float(r["deaths_n"])
                 den = parse_float(r["denominator_value"])
+                rpct = parse_float(r["reported_pct"])
                 if c_n is not None and d_n is not None and d_n > c_n and r["clinical_endpoint"] != "fatal":
                     errors.append(f"{ctx}: deaths_n ({d_n}) > cases_n ({c_n})")
                 if den is not None and r["denominator_type"] == "case_only_no_denom":
                     errors.append(f"{ctx}: denominator_value set with case_only_no_denom")
+                if rpct is not None and r["denominator_type"] == "case_only_no_denom":
+                    errors.append(f"{ctx}: reported_pct set with case_only_no_denom (use case_share_pct for case-distribution shares)")
+                elif rpct is not None and c_n is not None and den is not None and den > 0:
+                    calc_pct = 100.0 * c_n / den
+                    if abs(rpct - calc_pct) > 1.5 and r["obs_id"] not in acked_pct_errors:
+                        errors.append(
+                            f"{ctx}: reported_pct ({rpct}) disagrees with 100*cases_n/denominator_value ({calc_pct:.2f}); "
+                            "use case_share_pct for share-of-cases or log pct_arithmetic_error in source_discrepancies"
+                        )
             elif tname == "human_serology":
                 ne, nt = parse_float(r["n_event"]), parse_float(r["n_tested"])
                 if ne is not None and nt is not None and ne > nt:
@@ -583,10 +720,15 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                 ce, ne = parse_float(r["cases_exposed"]), parse_float(r["n_exposed_or_controls"])
                 cu, nu = parse_float(r["cases_unexposed"]), parse_float(r["n_unexposed_or_controls"])
                 lo95, hi95 = parse_float(r["ci95_lo"]), parse_float(r["ci95_hi"])
-                if ce is not None and ne is not None and ce > ne:
-                    errors.append(f"{ctx}: cases_exposed ({ce}) > n_exposed_or_controls ({ne})")
-                if cu is not None and nu is not None and cu > nu:
-                    errors.append(f"{ctx}: cases_unexposed ({cu}) > n_unexposed_or_controls ({nu})")
+                cdesign = r["contrast_design"]
+                if cdesign == "cohort_denominator":
+                    if ce is not None and ne is not None and ce > ne:
+                        errors.append(f"{ctx}: cases_exposed ({ce}) > n_exposed_or_controls ({ne}) under cohort_denominator")
+                    if cu is not None and nu is not None and cu > nu:
+                        errors.append(f"{ctx}: cases_unexposed ({cu}) > n_unexposed_or_controls ({nu}) under cohort_denominator")
+                elif cdesign == "case_only_split":
+                    if ne is not None or nu is not None:
+                        errors.append(f"{ctx}: n_exposed_or_controls / n_unexposed_or_controls must be NA under case_only_split")
                 if lo95 is not None and hi95 is not None and lo95 > hi95:
                     errors.append(f"{ctx}: ci95_lo ({lo95}) > ci95_hi ({hi95})")
             elif tname == "animal_and_molecular_phenotypes":
@@ -596,20 +738,41 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                 if nl is not None and nt is not None and nl > nt:
                     errors.append(f"{ctx}: n_lesions ({nl}) > n_tested ({nt})")
 
-    # Within-table sum reconciliation on human_clinical_rates
+    # Hierarchy checks, cycle detection, and partition-aware sum reconciliation on human_clinical_rates
     obs_by_id = {r["obs_id"]: r for r in tables["human_clinical_rates"]}
-    children_by_parent: dict[str, list[dict[str, str]]] = defaultdict(list)
+    children_by_parent_axis: dict[tuple[str, str], list[dict[str, str]]] = defaultdict(list)
     for r in tables["human_clinical_rates"]:
         pid = r["parent_obs_id"]
-        if pid != "NA" and r["row_granularity"] == "atomic_stratum":
-            children_by_parent[pid].append(r)
+        if pid == "NA":
+            continue
+        if pid == r["obs_id"]:
+            errors.append(f"human_clinical_rates.{r['obs_id']}: self-referential parent_obs_id")
+            continue
+        parent = obs_by_id.get(pid)
+        if not parent:
+            continue
+        if parent["setting_id"] != r["setting_id"]:
+            errors.append(
+                f"human_clinical_rates.{r['obs_id']}: parent {pid} setting_id ({parent['setting_id']}) != child ({r['setting_id']})"
+            )
+        if parent["row_granularity"] == "atomic_stratum":
+            errors.append(
+                f"human_clinical_rates.{r['obs_id']}: parent {pid} cannot have row_granularity=atomic_stratum"
+            )
+        if r["row_granularity"] == "atomic_stratum":
+            children_by_parent_axis[(pid, r["partition_axis"])].append(r)
+
+    try:
+        topo_sort_clinical_rates(tables["human_clinical_rates"])
+    except RuntimeError as exc:
+        errors.append(str(exc))
 
     acked_mismatches = {
         d["target_row_id"]
         for d in tables["source_discrepancies"]
         if d["discrepancy_type"] == "row_sum_mismatch" and d["target_table"] == "human_clinical_rates"
     }
-    for pid, kids in sorted(children_by_parent.items()):
+    for (pid, paxis), kids in sorted(children_by_parent_axis.items()):
         parent = obs_by_id.get(pid)
         if not parent:
             continue
@@ -619,11 +782,47 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
             ksum = sum(v for v in k_vals if v is not None)
             if abs(ksum - p_cases) > 1e-6 and pid not in acked_mismatches:
                 errors.append(
-                    f"human_clinical_rates.{pid}: atomic child cases_n sum ({ksum}) != parent ({p_cases}) "
+                    f"human_clinical_rates.{pid} (partition_axis={paxis}): atomic child cases_n sum ({ksum}) != parent ({p_cases}) "
+                    "and no row_sum_mismatch entry exists in source_discrepancies"
+                )
+        p_deaths = parse_float(parent["deaths_n"])
+        kd_vals = [parse_float(k["deaths_n"]) for k in kids]
+        if p_deaths is not None and all(v is not None for v in kd_vals):
+            kdsum = sum(v for v in kd_vals if v is not None)
+            if abs(kdsum - p_deaths) > 1e-6 and pid not in acked_mismatches:
+                errors.append(
+                    f"human_clinical_rates.{pid} (partition_axis={paxis}): atomic child deaths_n sum ({kdsum}) != parent ({p_deaths}) "
                     "and no row_sum_mismatch entry exists in source_discrepancies"
                 )
 
     return tables, errors, ext_by_sid
+
+
+def topo_sort_clinical_rates(rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    """Return parent-before-child topological ordering of human_clinical_rates.
+    Raises RuntimeError if any cycle exists."""
+    by_id = {r["obs_id"]: r for r in rows}
+    children: dict[str, list[str]] = defaultdict(list)
+    indeg: dict[str, int] = {r["obs_id"]: 0 for r in rows}
+    for r in rows:
+        pid = r["parent_obs_id"]
+        if pid != "NA" and pid in by_id:
+            children[pid].append(r["obs_id"])
+            indeg[r["obs_id"]] += 1
+    ready = sorted(oid for oid, d in indeg.items() if d == 0)
+    ordered: list[dict[str, str]] = []
+    while ready:
+        cur = ready.pop(0)
+        ordered.append(by_id[cur])
+        for nxt in sorted(children[cur]):
+            indeg[nxt] -= 1
+            if indeg[nxt] == 0:
+                ready.append(nxt)
+        ready.sort()
+    if len(ordered) != len(rows):
+        cycled = sorted(oid for oid, d in indeg.items() if d > 0)
+        raise RuntimeError(f"human_clinical_rates: cycle detected in parent_obs_id involving {cycled[:10]}")
+    return ordered
 
 
 def sqlite_type_for(col: dict) -> str:
@@ -666,7 +865,7 @@ def build_sqlite(spec: dict, tables: dict[str, list[dict[str, str]]], sqlite_pat
             sql = f'INSERT INTO "{tname}" ({quoted_cols}) VALUES ({placeholders})'
             source_rows = tables[tname]
             if tname == "human_clinical_rates":
-                source_rows = sorted(source_rows, key=lambda r: (0 if r["parent_obs_id"] == "NA" else 1, r["obs_id"]))
+                source_rows = topo_sort_clinical_rates(source_rows)
             batch = []
             for r in source_rows:
                 vals = []
@@ -676,7 +875,7 @@ def build_sqlite(spec: dict, tables: dict[str, list[dict[str, str]]], sqlite_pat
                         vals.append(None if raw_v == "NA" else int(raw_v))
                     elif col["type"] in {"num_nonneg", "num_pct", "num_any"}:
                         vals.append(None if raw_v == "NA" else float(raw_v))
-                    elif col.get("fk") and raw_v == "NA":
+                    elif (col.get("fk") or not col.get("required")) and raw_v == "NA":
                         vals.append(None)
                     else:
                         vals.append(raw_v)
@@ -689,9 +888,12 @@ def build_sqlite(spec: dict, tables: dict[str, list[dict[str, str]]], sqlite_pat
             'CREATE INDEX idx_settings_source ON study_settings(source_id);',
             'CREATE INDEX idx_settings_unit ON study_settings(evidence_unit_id);',
             'CREATE INDEX idx_hcr_setting ON human_clinical_rates(setting_id);',
-            'CREATE INDEX idx_hcr_gran ON human_clinical_rates(row_granularity, is_primary_extract);',
+            'CREATE INDEX idx_hcr_gran ON human_clinical_rates(row_granularity, is_primary_extract, is_canonical_partition);',
             'CREATE INDEX idx_sero_setting ON human_serology(setting_id);',
+            'CREATE INDEX idx_sero_gran ON human_serology(row_granularity, is_primary_extract);',
             'CREATE INDEX idx_viro_setting ON virological_surveillance_and_shedding(setting_id);',
+            'CREATE INDEX idx_cll_person ON case_line_lists(person_cluster_id);',
+            'CREATE INDEX idx_cll_family ON case_line_lists(family_or_pair_id);',
             'CREATE INDEX idx_amp_category ON animal_and_molecular_phenotypes(assay_category);',
             'CREATE INDEX idx_disc_source ON source_discrepancies(source_id);',
         ]:
@@ -785,6 +987,9 @@ def main() -> int:
         print("")
         for tname in spec["tables"]:
             print(f"  data/{tname}.csv: {len(tables[tname])} rows  sha256:{sha256_bytes(csv_blobs[tname])[:12]}")
+        t_dir = os.path.join(REPO_ROOT, "pdfs", "transcripts")
+        t_cnt = len(glob.glob(os.path.join(t_dir, "*.md"))) if os.path.isdir(t_dir) else 0
+        print(f"\n  Local transcript cache (gitignored pdfs/transcripts/): {t_cnt} file(s)")
         if args.build:
             print(f"\n  SQLite built: {os.path.relpath(args.sqlite_path, REPO_ROOT)} ({os.path.getsize(args.sqlite_path):,} bytes)")
             conn = sqlite3.connect(args.sqlite_path)

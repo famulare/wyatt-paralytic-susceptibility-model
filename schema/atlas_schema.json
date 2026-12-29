@@ -1,13 +1,14 @@
 {
-  "schema_version": "2.0",
-  "title": "Polio Phenotype Atlas Kernel Schema (v2.0)",
+  "schema_version": "2.1",
+  "title": "Polio Phenotype Atlas Kernel Schema (v2.1)",
   "description": "Single declarative schema driving per-paper extraction JSON validation (schema/extraction.schema.json), canonical flat CSV compilation (data/*.csv), and relational SQLite compilation (build/polio_atlas.sqlite). Optional columns default deterministically to NA so older extraction JSON files remain valid when new columns are added; new semantic modalities are added as new optional sub-tables.",
   "enums": {
     "unit_type": [
       "discrete_event",
       "surveillance_aggregation",
       "multi_study_synthesis",
-      "case_report"
+      "case_report",
+      "genetic_or_family_study"
     ],
     "evidence_unit_origin": [
       "triage_audit",
@@ -34,7 +35,11 @@
       "historical_pre1949",
       "vapp_registry",
       "vapp_campaign",
-      "pid_cohort"
+      "pid_cohort",
+      "twin_or_family_study",
+      "genetic_case_control",
+      "controlled_vaccine_trial",
+      "multi_site_review"
     ],
     "viral_regime": [
       "WPV",
@@ -133,7 +138,11 @@
       "person_weeks",
       "clinical_cases_for_cfr",
       "opv_doses_administered",
+      "opv_doses_distributed",
       "opv_first_doses",
+      "opv_recipients_vaccinated",
+      "estimated_seronegative_recipients",
+      "person_years",
       "live_births_cohort",
       "pid_patients_screened",
       "case_only_no_denom",
@@ -146,6 +155,10 @@
       "PV1_and_PV2",
       "triple_positive",
       "triple_negative",
+      "any_antibody_gap_ge1",
+      "single_type_gap",
+      "double_type_gap",
+      "PV1_or_PV3_gap",
       "any_PV"
     ],
     "serology_metric_type": [
@@ -155,16 +168,35 @@
       "triple_negative_prevalence",
       "seroconversion_rate",
       "fourfold_rise_rate",
-      "antibody_persistence"
+      "antibody_persistence",
+      "geometric_mean_titer"
+    ],
+    "sero_row_granularity": [
+      "atomic_stratum",
+      "marginal_total",
+      "nested_subcohort"
     ],
     "virology_target_agent": [
       "PV1",
       "PV2",
       "PV3",
+      "cVDPV1",
+      "cVDPV2",
+      "cVDPV3",
       "Sabin1",
       "Sabin2",
       "Sabin3",
+      "iVDPV1",
       "iVDPV2",
+      "iVDPV3",
+      "Cox_PV1",
+      "Cox_PV2",
+      "Cox_PV3",
+      "CHAT_PV1",
+      "Fox_PV3",
+      "USOL_D_bac_PV3",
+      "nOPV2",
+      "mixed_PV",
       "any_PV",
       "all_enterovirus",
       "non_polio_ev"
@@ -173,7 +205,8 @@
       "isolation_yield",
       "carriage_prevalence",
       "positive_case_isolates",
-      "shedding_duration"
+      "shedding_duration",
+      "viremia_prevalence"
     ],
     "timing_relative_to_outbreak": [
       "pre_outbreak",
@@ -188,11 +221,14 @@
     "specimen_type": [
       "serum_neutralization",
       "serum_cf",
+      "blood_or_serum_viremia",
       "stool_isolation",
       "throat_swab",
       "stool_or_throat_clinical",
       "paired_serum_and_stool",
-      "csf_isolation"
+      "csf_isolation",
+      "cns_tissue_autopsy",
+      "environmental_sewage"
     ],
     "cofactor_domain": [
       "opv_doses",
@@ -209,12 +245,22 @@
       "physical_exertion",
       "ses_hygiene",
       "institutional_crowding",
+      "household_size",
       "ethnicity_or_immigrant_origin",
       "vapp_exposure_class",
       "opv_dose_order",
       "onset_interval_days",
       "primary_immunodeficiency_subtype",
-      "vaccine_strain_regime"
+      "vaccine_strain_regime",
+      "twin_or_family_relatedness",
+      "parental_consanguinity",
+      "hla_or_host_genotype"
+    ],
+    "contrast_design": [
+      "cohort_denominator",
+      "case_control_counts",
+      "case_only_split",
+      "matched_or_sibpair"
     ],
     "formulation_type": [
       "liquid_monovalent",
@@ -274,8 +320,7 @@
         {"name": "extraction_status", "type": "enum", "enum": "extraction_status", "required": true},
         {"name": "extraction_file", "type": "str", "required": false, "default": "NA"},
         {"name": "pdf_sha256", "type": "str", "required": false, "default": "NA"},
-        {"name": "pdf_page_count", "type": "int_nonneg", "required": false, "default": "NA"},
-        {"name": "transcript_cached", "type": "enum", "enum": "bool_str", "required": true}
+        {"name": "pdf_page_count", "type": "int_nonneg", "required": false, "default": "NA"}
       ]
     },
     "evidence_units": {
@@ -290,7 +335,7 @@
         {"name": "primary_track", "type": "str", "required": true},
         {"name": "viral_regimes", "type": "str", "required": false, "default": "NA"},
         {"name": "languages", "type": "str", "required": false, "default": "NA"},
-        {"name": "year_range", "type": "str", "required": false, "default": "NA"},
+        {"name": "pub_year_range", "type": "str", "required": false, "default": "NA"},
         {"name": "best_evidence_basis_read", "type": "str", "required": false, "default": "NA"},
         {"name": "description", "type": "str", "required": false, "default": "NA"}
       ]
@@ -343,7 +388,7 @@
         {"name": "formulation_id", "type": "str", "required": true},
         {"name": "setting_id", "type": "str", "required": true, "fk": ["study_settings", "setting_id"]},
         {"name": "source_id", "type": "str", "required": true, "fk": ["sources", "source_id"], "injected": true},
-        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"]},
+        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"], "inherit_from_setting": true},
         {"name": "strain_name", "type": "str", "required": true},
         {"name": "serotype_stratum", "type": "enum", "enum": "serotype_stratum", "required": true},
         {"name": "manufacturer", "type": "str", "required": false, "default": "NA"},
@@ -354,7 +399,7 @@
         {"name": "dose_volume_ml", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "schedule_note", "type": "str", "required": false, "default": "NA"},
         {"name": "locator", "type": "str", "required": true},
-        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true},
+        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true, "inherit_from_setting": true},
         {"name": "extra_json", "type": "json_str", "required": false, "default": "{}"},
         {"name": "notes", "type": "str", "required": false, "default": "NA"}
       ]
@@ -367,7 +412,7 @@
         {"name": "obs_id", "type": "str", "required": true},
         {"name": "setting_id", "type": "str", "required": true, "fk": ["study_settings", "setting_id"]},
         {"name": "source_id", "type": "str", "required": true, "fk": ["sources", "source_id"], "injected": true},
-        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"]},
+        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"], "inherit_from_setting": true},
         {"name": "parent_obs_id", "type": "str", "required": false, "default": "NA", "fk": ["human_clinical_rates", "obs_id"]},
         {"name": "serotype_stratum", "type": "enum", "enum": "serotype_stratum", "required": true},
         {"name": "clinical_endpoint", "type": "enum", "enum": "clinical_endpoint", "required": true},
@@ -378,16 +423,19 @@
         {"name": "sex_stratum", "type": "enum", "enum": "sex_stratum", "required": false, "default": "all"},
         {"name": "dose_stratum", "type": "str", "required": false, "default": "NA"},
         {"name": "row_granularity", "type": "enum", "enum": "row_granularity", "required": true},
+        {"name": "partition_axis", "type": "str", "required": false, "default": "NA"},
+        {"name": "is_canonical_partition", "type": "enum", "enum": "bool_str", "required": false, "default": "TRUE"},
         {"name": "value_provenance", "type": "enum", "enum": "value_provenance", "required": false, "default": "printed_verbatim"},
-        {"name": "cases_n", "type": "num_nonneg", "required": false, "default": "NA"},
-        {"name": "deaths_n", "type": "num_nonneg", "required": false, "default": "NA"},
+        {"name": "cases_n", "type": "int_nonneg", "required": false, "default": "NA"},
+        {"name": "deaths_n", "type": "int_nonneg", "required": false, "default": "NA"},
         {"name": "denominator_value", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "denominator_type", "type": "enum", "enum": "denominator_type", "required": true},
         {"name": "reported_rate_per_100k", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "reported_pct", "type": "num_pct", "required": false, "default": "NA"},
+        {"name": "case_share_pct", "type": "num_pct", "required": false, "default": "NA"},
         {"name": "is_primary_extract", "type": "enum", "enum": "bool_str", "required": true},
         {"name": "locator", "type": "str", "required": true},
-        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true},
+        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true, "inherit_from_setting": true},
         {"name": "extra_json", "type": "json_str", "required": false, "default": "{}"},
         {"name": "notes", "type": "str", "required": false, "default": "NA"}
       ]
@@ -400,7 +448,7 @@
         {"name": "sero_id", "type": "str", "required": true},
         {"name": "setting_id", "type": "str", "required": true, "fk": ["study_settings", "setting_id"]},
         {"name": "source_id", "type": "str", "required": true, "fk": ["sources", "source_id"], "injected": true},
-        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"]},
+        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"], "inherit_from_setting": true},
         {"name": "serotype_tested", "type": "enum", "enum": "serology_target", "required": true},
         {"name": "metric_type", "type": "enum", "enum": "serology_metric_type", "required": true},
         {"name": "timing_relative_to_outbreak", "type": "enum", "enum": "timing_relative_to_outbreak", "required": true},
@@ -409,14 +457,16 @@
         {"name": "age_label_raw", "type": "str", "required": true},
         {"name": "age_min_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "age_max_yr", "type": "num_nonneg", "required": false, "default": "NA"},
-        {"name": "n_event", "type": "num_nonneg", "required": false, "default": "NA"},
-        {"name": "n_tested", "type": "num_nonneg", "required": false, "default": "NA"},
+        {"name": "row_granularity", "type": "enum", "enum": "sero_row_granularity", "required": false, "default": "atomic_stratum"},
+        {"name": "subcohort_label", "type": "str", "required": false, "default": "NA"},
+        {"name": "n_event", "type": "int_nonneg", "required": false, "default": "NA"},
+        {"name": "n_tested", "type": "int_nonneg", "required": false, "default": "NA"},
         {"name": "reported_pct", "type": "num_pct", "required": false, "default": "NA"},
         {"name": "gmt", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "sampling_design_note", "type": "str", "required": false, "default": "NA"},
         {"name": "is_primary_extract", "type": "enum", "enum": "bool_str", "required": true},
         {"name": "locator", "type": "str", "required": true},
-        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true},
+        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true, "inherit_from_setting": true},
         {"name": "extra_json", "type": "json_str", "required": false, "default": "{}"},
         {"name": "notes", "type": "str", "required": false, "default": "NA"}
       ]
@@ -429,7 +479,7 @@
         {"name": "viro_id", "type": "str", "required": true},
         {"name": "setting_id", "type": "str", "required": true, "fk": ["study_settings", "setting_id"]},
         {"name": "source_id", "type": "str", "required": true, "fk": ["sources", "source_id"], "injected": true},
-        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"]},
+        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"], "inherit_from_setting": true},
         {"name": "target_agent", "type": "enum", "enum": "virology_target_agent", "required": true},
         {"name": "metric_type", "type": "enum", "enum": "virology_metric_type", "required": true},
         {"name": "timing_relative_to_outbreak", "type": "enum", "enum": "timing_relative_to_outbreak", "required": true},
@@ -438,14 +488,14 @@
         {"name": "age_label_raw", "type": "str", "required": true},
         {"name": "age_min_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "age_max_yr", "type": "num_nonneg", "required": false, "default": "NA"},
-        {"name": "n_positive", "type": "num_nonneg", "required": false, "default": "NA"},
-        {"name": "n_tested", "type": "num_nonneg", "required": false, "default": "NA"},
+        {"name": "n_positive", "type": "int_nonneg", "required": false, "default": "NA"},
+        {"name": "n_tested", "type": "int_nonneg", "required": false, "default": "NA"},
         {"name": "reported_pct", "type": "num_pct", "required": false, "default": "NA"},
         {"name": "shedding_duration_days", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "sampling_design_note", "type": "str", "required": false, "default": "NA"},
         {"name": "is_primary_extract", "type": "enum", "enum": "bool_str", "required": true},
         {"name": "locator", "type": "str", "required": true},
-        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true},
+        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true, "inherit_from_setting": true},
         {"name": "extra_json", "type": "json_str", "required": false, "default": "{}"},
         {"name": "notes", "type": "str", "required": false, "default": "NA"}
       ]
@@ -458,13 +508,14 @@
         {"name": "exp_id", "type": "str", "required": true},
         {"name": "setting_id", "type": "str", "required": true, "fk": ["study_settings", "setting_id"]},
         {"name": "source_id", "type": "str", "required": true, "fk": ["sources", "source_id"], "injected": true},
-        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"]},
+        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"], "inherit_from_setting": true},
         {"name": "serotype_stratum", "type": "enum", "enum": "serotype_stratum", "required": true},
         {"name": "cofactor_domain", "type": "enum", "enum": "cofactor_domain", "required": true},
         {"name": "stratum_label", "type": "str", "required": true},
         {"name": "age_min_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "age_max_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "clinical_endpoint", "type": "enum", "enum": "clinical_endpoint", "required": true},
+        {"name": "contrast_design", "type": "enum", "enum": "contrast_design", "required": false, "default": "cohort_denominator"},
         {"name": "cases_exposed", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "n_exposed_or_controls", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "cases_unexposed", "type": "num_nonneg", "required": false, "default": "NA"},
@@ -476,7 +527,7 @@
         {"name": "value_provenance", "type": "enum", "enum": "value_provenance", "required": false, "default": "printed_verbatim"},
         {"name": "is_primary_extract", "type": "enum", "enum": "bool_str", "required": true},
         {"name": "locator", "type": "str", "required": true},
-        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true},
+        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true, "inherit_from_setting": true},
         {"name": "extra_json", "type": "json_str", "required": false, "default": "{}"},
         {"name": "notes", "type": "str", "required": false, "default": "NA"}
       ]
@@ -489,8 +540,10 @@
         {"name": "case_id", "type": "str", "required": true},
         {"name": "setting_id", "type": "str", "required": true, "fk": ["study_settings", "setting_id"]},
         {"name": "source_id", "type": "str", "required": true, "fk": ["sources", "source_id"], "injected": true},
-        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"]},
+        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"], "inherit_from_setting": true},
         {"name": "case_label_raw", "type": "str", "required": true},
+        {"name": "person_cluster_id", "type": "str", "required": false, "default": "NA"},
+        {"name": "family_or_pair_id", "type": "str", "required": false, "default": "NA"},
         {"name": "age_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "age_label_raw", "type": "str", "required": true},
         {"name": "sex_stratum", "type": "enum", "enum": "sex_stratum", "required": false, "default": "unknown"},
@@ -504,7 +557,7 @@
         {"name": "pid_or_cofactor", "type": "str", "required": false, "default": "NA"},
         {"name": "is_primary_extract", "type": "enum", "enum": "bool_str", "required": true},
         {"name": "locator", "type": "str", "required": true},
-        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true},
+        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true, "inherit_from_setting": true},
         {"name": "extra_json", "type": "json_str", "required": false, "default": "{}"},
         {"name": "notes", "type": "str", "required": false, "default": "NA"}
       ]
@@ -517,16 +570,16 @@
         {"name": "assay_id", "type": "str", "required": true},
         {"name": "setting_id", "type": "str", "required": true, "fk": ["study_settings", "setting_id"]},
         {"name": "source_id", "type": "str", "required": true, "fk": ["sources", "source_id"], "injected": true},
-        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"]},
+        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"], "inherit_from_setting": true},
         {"name": "strain_or_isolate_id", "type": "str", "required": true},
         {"name": "serotype_stratum", "type": "enum", "enum": "serotype_stratum", "required": true},
         {"name": "assay_category", "type": "enum", "enum": "assay_category", "required": true},
         {"name": "species_or_system", "type": "str", "required": true},
         {"name": "route", "type": "str", "required": false, "default": "NA"},
         {"name": "dose_or_titer_raw", "type": "str", "required": false, "default": "NA"},
-        {"name": "n_paralyzed", "type": "num_nonneg", "required": false, "default": "NA"},
-        {"name": "n_lesions", "type": "num_nonneg", "required": false, "default": "NA"},
-        {"name": "n_tested", "type": "num_nonneg", "required": false, "default": "NA"},
+        {"name": "n_paralyzed", "type": "int_nonneg", "required": false, "default": "NA"},
+        {"name": "n_lesions", "type": "int_nonneg", "required": false, "default": "NA"},
+        {"name": "n_tested", "type": "int_nonneg", "required": false, "default": "NA"},
         {"name": "pd50_log10_pfu", "type": "str", "required": false, "default": "NA"},
         {"name": "genbank_accession", "type": "str", "required": false, "default": "NA"},
         {"name": "vp1_pct_divergence", "type": "num_pct", "required": false, "default": "NA"},
@@ -534,7 +587,7 @@
         {"name": "marker_summary", "type": "str", "required": false, "default": "NA"},
         {"name": "is_primary_extract", "type": "enum", "enum": "bool_str", "required": true},
         {"name": "locator", "type": "str", "required": true},
-        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true},
+        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true, "inherit_from_setting": true},
         {"name": "extra_json", "type": "json_str", "required": false, "default": "{}"},
         {"name": "notes", "type": "str", "required": false, "default": "NA"}
       ]
@@ -559,8 +612,8 @@
     }
   },
   "sqlite_views": {
-    "v_atomic_clinical_rates": "SELECT h.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime, s.endemicity_class FROM human_clinical_rates h JOIN study_settings s ON h.setting_id = s.setting_id WHERE h.row_granularity = 'atomic_stratum' AND h.is_primary_extract = 'TRUE';",
-    "v_verified_serology": "SELECT hs.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime FROM human_serology hs JOIN study_settings s ON hs.setting_id = s.setting_id WHERE hs.visual_verified = 'TRUE' AND hs.is_primary_extract = 'TRUE';",
+    "v_atomic_clinical_rates": "SELECT h.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime, s.endemicity_class FROM human_clinical_rates h JOIN study_settings s ON h.setting_id = s.setting_id WHERE h.row_granularity = 'atomic_stratum' AND h.is_primary_extract = 'TRUE' AND h.is_canonical_partition = 'TRUE';",
+    "v_verified_serology": "SELECT hs.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime FROM human_serology hs JOIN study_settings s ON hs.setting_id = s.setting_id WHERE hs.visual_verified = 'TRUE' AND hs.is_primary_extract = 'TRUE' AND hs.row_granularity = 'atomic_stratum';",
     "v_virological_surveillance": "SELECT v.*, s.geography, s.country_iso3, s.year_start, s.year_end FROM virological_surveillance_and_shedding v JOIN study_settings s ON v.setting_id = s.setting_id WHERE v.is_primary_extract = 'TRUE';",
     "v_animal_nv_ladder": "SELECT a.assay_id, a.source_id, a.evidence_unit_id, a.strain_or_isolate_id, a.serotype_stratum, a.assay_category, a.species_or_system, a.route, a.dose_or_titer_raw, a.n_paralyzed, a.n_lesions, a.n_tested, a.pd50_log10_pfu, a.genbank_accession, a.vp1_pct_divergence, a.key_substitutions, a.marker_summary, a.locator FROM animal_and_molecular_phenotypes a WHERE a.is_primary_extract = 'TRUE';",
     "v_open_discrepancies": "SELECT d.disc_id, d.source_id, d.evidence_unit_id, d.target_table, d.target_row_id, d.discrepancy_type, d.printed_value, d.recomputed_or_alt_value, d.resolution_status, d.locator, d.notes FROM source_discrepancies d ORDER BY d.source_id, d.disc_id;"

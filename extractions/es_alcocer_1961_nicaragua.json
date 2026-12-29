@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "source_id": "es_alcocer_1961_nicaragua",
   "pdf_sha256": "8deaf89f76b2c2ac831408fe5a82df87000b3996a9c428c3f6b8cd81cd711975",
   "pdf_page_count": 12,
@@ -71,11 +71,12 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 100,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.206,addendum",
       "visual_verified": "TRUE",
-      "notes": "Thru 14 Aug 1960: 32 vacc (22 Managua, 16 confirmed PV1) + 240 unvacc"
+      "notes": "Thru 14 Aug 1960: 32 vacc (22 Managua, 16 confirmed PV1) + 240 unvacc",
+      "case_share_pct": 100
     },
     {
       "obs_id": "ni_5960_nic_tot",
@@ -97,11 +98,12 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 100,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.196-197,Cuadro 2-3",
       "visual_verified": "TRUE",
-      "notes": "CFR 1.8%; 103 Managua + 122 other depts (Cuadro 4 Managua sum=113)"
+      "notes": "CFR 1.8%; 103 Managua + 122 other depts (Cuadro 4 Managua sum=113)",
+      "case_share_pct": 100
     },
     {
       "obs_id": "ni_5960_nic_u_10p",
@@ -493,7 +495,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.205-206",
       "visual_verified": "TRUE",
-      "notes": "Revised <10y pop 88,983; expected 28 in residual vacc neg at 1/100 PV1-neg"
+      "notes": "Revised <10y pop 88,983; expected 28 in residual vacc neg at 1/100 PV1-neg",
+      "contrast_design": "cohort_denominator"
     },
     {
       "exp_id": "ni_5960_onset_10_30d",
@@ -517,7 +520,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.200,203-204,Cuadro 6-8",
       "visual_verified": "TRUE",
-      "notes": "PV3 stool 7 Jan 1960; serum PV1 128/PV2 128/PV3 32; near-complete recovery"
+      "notes": "PV3 stool 7 Jan 1960; serum PV1 128/PV2 128/PV3 32; near-complete recovery",
+      "contrast_design": "case_only_split"
     },
     {
       "exp_id": "ni_5960_onset_1_9d",
@@ -541,7 +545,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.199-200,203,Cuadro 6,7",
       "visual_verified": "TRUE",
-      "notes": "Text p.199 says 3, Cuadro 6 prints 4; Case 9 (9d) yielded PV1"
+      "notes": "Text p.199 says 3, Cuadro 6 prints 4; Case 9 (9d) yielded PV1",
+      "contrast_design": "case_only_split"
     }
   ],
   "case_line_lists": [

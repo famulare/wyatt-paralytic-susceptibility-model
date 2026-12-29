@@ -47,7 +47,7 @@
           "anyOf": [
             {
               "minimum": 0,
-              "type": "number"
+              "type": "integer"
             },
             {
               "const": "NA"
@@ -58,7 +58,7 @@
           "anyOf": [
             {
               "minimum": 0,
-              "type": "number"
+              "type": "integer"
             },
             {
               "const": "NA"
@@ -69,7 +69,7 @@
           "anyOf": [
             {
               "minimum": 0,
-              "type": "number"
+              "type": "integer"
             },
             {
               "const": "NA"
@@ -144,14 +144,12 @@
       "required": [
         "assay_id",
         "setting_id",
-        "evidence_unit_id",
         "strain_or_isolate_id",
         "serotype_stratum",
         "assay_category",
         "species_or_system",
         "is_primary_extract",
-        "locator",
-        "visual_verified"
+        "locator"
       ],
       "type": "object"
     },
@@ -202,6 +200,9 @@
         "extra": {
           "type": "object"
         },
+        "family_or_pair_id": {
+          "type": "string"
+        },
         "is_primary_extract": {
           "enum": [
             "TRUE",
@@ -222,6 +223,9 @@
           "type": "string"
         },
         "onset_interval_days": {
+          "type": "string"
+        },
+        "person_cluster_id": {
           "type": "string"
         },
         "pid_or_cofactor": {
@@ -266,13 +270,11 @@
       "required": [
         "case_id",
         "setting_id",
-        "evidence_unit_id",
         "case_label_raw",
         "age_label_raw",
         "clinical_endpoint",
         "is_primary_extract",
-        "locator",
-        "visual_verified"
+        "locator"
       ],
       "type": "object"
     },
@@ -304,11 +306,23 @@
             }
           ]
         },
+        "case_share_pct": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
         "cases_n": {
           "anyOf": [
             {
               "minimum": 0,
-              "type": "number"
+              "type": "integer"
             },
             {
               "const": "NA"
@@ -337,7 +351,7 @@
           "anyOf": [
             {
               "minimum": 0,
-              "type": "number"
+              "type": "integer"
             },
             {
               "const": "NA"
@@ -353,7 +367,11 @@
             "person_weeks",
             "clinical_cases_for_cfr",
             "opv_doses_administered",
+            "opv_doses_distributed",
             "opv_first_doses",
+            "opv_recipients_vaccinated",
+            "estimated_seronegative_recipients",
+            "person_years",
             "live_births_cohort",
             "pid_patients_screened",
             "case_only_no_denom",
@@ -381,6 +399,13 @@
         "extra": {
           "type": "object"
         },
+        "is_canonical_partition": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
         "is_primary_extract": {
           "enum": [
             "TRUE",
@@ -398,6 +423,9 @@
           "type": "string"
         },
         "parent_obs_id": {
+          "type": "string"
+        },
+        "partition_axis": {
           "type": "string"
         },
         "reported_pct": {
@@ -499,15 +527,13 @@
       "required": [
         "obs_id",
         "setting_id",
-        "evidence_unit_id",
         "serotype_stratum",
         "clinical_endpoint",
         "age_label_raw",
         "row_granularity",
         "denominator_type",
         "is_primary_extract",
-        "locator",
-        "visual_verified"
+        "locator"
       ],
       "type": "object"
     },
@@ -612,12 +638,25 @@
             "physical_exertion",
             "ses_hygiene",
             "institutional_crowding",
+            "household_size",
             "ethnicity_or_immigrant_origin",
             "vapp_exposure_class",
             "opv_dose_order",
             "onset_interval_days",
             "primary_immunodeficiency_subtype",
-            "vaccine_strain_regime"
+            "vaccine_strain_regime",
+            "twin_or_family_relatedness",
+            "parental_consanguinity",
+            "hla_or_host_genotype"
+          ],
+          "type": "string"
+        },
+        "contrast_design": {
+          "enum": [
+            "cohort_denominator",
+            "case_control_counts",
+            "case_only_split",
+            "matched_or_sibpair"
           ],
           "type": "string"
         },
@@ -730,14 +769,12 @@
       "required": [
         "exp_id",
         "setting_id",
-        "evidence_unit_id",
         "serotype_stratum",
         "cofactor_domain",
         "stratum_label",
         "clinical_endpoint",
         "is_primary_extract",
-        "locator",
-        "visual_verified"
+        "locator"
       ],
       "type": "object"
     },
@@ -810,7 +847,8 @@
             "triple_negative_prevalence",
             "seroconversion_rate",
             "fourfold_rise_rate",
-            "antibody_persistence"
+            "antibody_persistence",
+            "geometric_mean_titer"
           ],
           "type": "string"
         },
@@ -818,7 +856,7 @@
           "anyOf": [
             {
               "minimum": 0,
-              "type": "number"
+              "type": "integer"
             },
             {
               "const": "NA"
@@ -829,7 +867,7 @@
           "anyOf": [
             {
               "minimum": 0,
-              "type": "number"
+              "type": "integer"
             },
             {
               "const": "NA"
@@ -851,6 +889,14 @@
             }
           ]
         },
+        "row_granularity": {
+          "enum": [
+            "atomic_stratum",
+            "marginal_total",
+            "nested_subcohort"
+          ],
+          "type": "string"
+        },
         "sampling_design_note": {
           "type": "string"
         },
@@ -865,11 +911,18 @@
             "PV1_and_PV2",
             "triple_positive",
             "triple_negative",
+            "any_antibody_gap_ge1",
+            "single_type_gap",
+            "double_type_gap",
+            "PV1_or_PV3_gap",
             "any_PV"
           ],
           "type": "string"
         },
         "setting_id": {
+          "type": "string"
+        },
+        "subcohort_label": {
           "type": "string"
         },
         "timing_relative_to_outbreak": {
@@ -896,14 +949,12 @@
       "required": [
         "sero_id",
         "setting_id",
-        "evidence_unit_id",
         "serotype_tested",
         "metric_type",
         "timing_relative_to_outbreak",
         "age_label_raw",
         "is_primary_extract",
-        "locator",
-        "visual_verified"
+        "locator"
       ],
       "type": "object"
     },
@@ -1063,7 +1114,11 @@
             "historical_pre1949",
             "vapp_registry",
             "vapp_campaign",
-            "pid_cohort"
+            "pid_cohort",
+            "twin_or_family_study",
+            "genetic_case_control",
+            "controlled_vaccine_trial",
+            "multi_site_review"
           ],
           "type": "string"
         },
@@ -1088,30 +1143,14 @@
           "type": "string"
         },
         "year_end": {
-          "anyOf": [
-            {
-              "maximum": 2030,
-              "minimum": 1850,
-              "type": "integer"
-            },
-            {
-              "pattern": "^[0-9]{4}$",
-              "type": "string"
-            }
-          ]
+          "maximum": 2030,
+          "minimum": 1850,
+          "type": "integer"
         },
         "year_start": {
-          "anyOf": [
-            {
-              "maximum": 2030,
-              "minimum": 1850,
-              "type": "integer"
-            },
-            {
-              "pattern": "^[0-9]{4}$",
-              "type": "string"
-            }
-          ]
+          "maximum": 2030,
+          "minimum": 1850,
+          "type": "integer"
         }
       },
       "required": [
@@ -1228,11 +1267,9 @@
       "required": [
         "formulation_id",
         "setting_id",
-        "evidence_unit_id",
         "strain_name",
         "serotype_stratum",
-        "locator",
-        "visual_verified"
+        "locator"
       ],
       "type": "object"
     },
@@ -1288,7 +1325,8 @@
             "isolation_yield",
             "carriage_prevalence",
             "positive_case_isolates",
-            "shedding_duration"
+            "shedding_duration",
+            "viremia_prevalence"
           ],
           "type": "string"
         },
@@ -1296,7 +1334,7 @@
           "anyOf": [
             {
               "minimum": 0,
-              "type": "number"
+              "type": "integer"
             },
             {
               "const": "NA"
@@ -1307,7 +1345,7 @@
           "anyOf": [
             {
               "minimum": 0,
-              "type": "number"
+              "type": "integer"
             },
             {
               "const": "NA"
@@ -1350,11 +1388,14 @@
           "enum": [
             "serum_neutralization",
             "serum_cf",
+            "blood_or_serum_viremia",
             "stool_isolation",
             "throat_swab",
             "stool_or_throat_clinical",
             "paired_serum_and_stool",
-            "csf_isolation"
+            "csf_isolation",
+            "cns_tissue_autopsy",
+            "environmental_sewage"
           ],
           "type": "string"
         },
@@ -1363,10 +1404,23 @@
             "PV1",
             "PV2",
             "PV3",
+            "cVDPV1",
+            "cVDPV2",
+            "cVDPV3",
             "Sabin1",
             "Sabin2",
             "Sabin3",
+            "iVDPV1",
             "iVDPV2",
+            "iVDPV3",
+            "Cox_PV1",
+            "Cox_PV2",
+            "Cox_PV3",
+            "CHAT_PV1",
+            "Fox_PV3",
+            "USOL_D_bac_PV3",
+            "nOPV2",
+            "mixed_PV",
             "any_PV",
             "all_enterovirus",
             "non_polio_ev"
@@ -1400,15 +1454,13 @@
       "required": [
         "viro_id",
         "setting_id",
-        "evidence_unit_id",
         "target_agent",
         "metric_type",
         "timing_relative_to_outbreak",
         "specimen_type",
         "age_label_raw",
         "is_primary_extract",
-        "locator",
-        "visual_verified"
+        "locator"
       ],
       "type": "object"
     }
@@ -1460,7 +1512,7 @@
       "type": "string"
     },
     "schema_version": {
-      "const": "2.0"
+      "const": "2.1"
     },
     "secondary_evidence_units": {
       "items": {
@@ -1479,7 +1531,8 @@
               "discrete_event",
               "surveillance_aggregation",
               "multi_study_synthesis",
-              "case_report"
+              "case_report",
+              "genetic_or_family_study"
             ],
             "type": "string"
           }
@@ -1538,6 +1591,6 @@
     "verification_method",
     "study_settings"
   ],
-  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.0)",
+  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.1)",
   "type": "object"
 }

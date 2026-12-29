@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "source_id": "es_abad_gomez_1959_andes",
   "pdf_sha256": "145bb7a3a820a19e253cc422cb91a5e6e84b2042a5f53ce151b16cb961656ab0",
   "pdf_page_count": 14,
@@ -663,7 +663,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Exact counts printed in total row"
+      "notes": "Exact counts printed in total row",
+      "row_granularity": "marginal_total",
+      "subcohort_label": "all_ages_total"
     },
     {
       "sero_id": "co_andes_pre_tp_10p",
@@ -861,7 +863,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Exact counts printed in total row"
+      "notes": "Exact counts printed in total row",
+      "row_granularity": "marginal_total",
+      "subcohort_label": "all_ages_total"
     }
   ],
   "virological_surveillance_and_shedding": [],
@@ -888,7 +892,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.189-190,198",
       "visual_verified": "TRUE",
-      "notes": "Lower PV2 take (72% vs 91% PV1, 87% PV3) attributed to PV1 interference"
+      "notes": "Lower PV2 take (72% vs 91% PV1, 87% PV3) attributed to PV1 interference",
+      "contrast_design": "cohort_denominator"
     }
   ],
   "case_line_lists": [],

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "source_id": "es_trallero_2013_lab",
   "pdf_sha256": "faa095525e0a0286c0e41640ec21e718cab13e9511d8a05ee0b6b92ec8e3833e",
   "pdf_page_count": 9,
@@ -278,7 +278,8 @@
       "is_primary_extract": "FALSE",
       "locator": "pp.476-477",
       "visual_verified": "TRUE",
-      "notes": "16 PV2 (2005) + 3 PV2 (2006) isolates; <99% VP1; 2 Sabin-1 non-structural recomb sites; 216d contact in Ref 17 Avellon 2008"
+      "notes": "16 PV2 (2005) + 3 PV2 (2006) isolates; <99% VP1; 2 Sabin-1 non-structural recomb sites; 216d contact in Ref 17 Avellon 2008",
+      "contrast_design": "case_only_split"
     }
   ],
   "case_line_lists": [
@@ -308,7 +309,7 @@
   "source_discrepancies": [
     {
       "disc_id": "disc_es_216d_ref17",
-      "evidence_unit_id": "es_national_1980_2012_vapp",
+      "evidence_unit_id": "es_2005_morocco_ivdpv2",
       "target_table": "case_line_lists",
       "target_row_id": "es_2005_idx_morocco",
       "discrepancy_type": "citation_omission",
@@ -332,7 +333,7 @@
     },
     {
       "disc_id": "disc_es_age_conflict",
-      "evidence_unit_id": "es_national_1980_2012_vapp",
+      "evidence_unit_id": "es_2005_morocco_ivdpv2",
       "target_table": "case_line_lists",
       "target_row_id": "es_2005_idx_morocco",
       "discrepancy_type": "text_vs_table_conflict",

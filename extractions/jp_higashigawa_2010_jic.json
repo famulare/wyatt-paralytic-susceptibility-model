@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "source_id": "jp_higashigawa_2010_jic",
   "pdf_sha256": "1c0db42018fd12abf6f5a081bb43aba836695b8497ffe086b88476853ec8148e",
   "pdf_page_count": 4,
@@ -182,7 +182,9 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.356-357,Table 1",
       "visual_verified": "TRUE",
-      "notes": "Onset d26 post-OPV1 (fever d19-23); right leg flaccid paralysis; Table 1 year 2008 (not 2009)"
+      "notes": "Onset d26 post-OPV1 (fever d19-23); right leg flaccid paralysis; Table 1 year 2008 (not 2009)",
+      "partition_axis": "acute_case",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "jp_mie_2008_res",
@@ -208,7 +210,9 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.356-357,Fig 1b-d",
       "visual_verified": "TRUE",
-      "notes": "Mild atrophy and moderate motor impairment R thigh/leg persisted at 18m"
+      "notes": "Mild atrophy and moderate motor impairment R thigh/leg persisted at 18m",
+      "partition_axis": "followup_outcome",
+      "is_canonical_partition": "FALSE"
     }
   ],
   "human_serology": [],
@@ -236,7 +240,8 @@
       "is_primary_extract": "FALSE",
       "locator": "p.358,Table 1 fn a",
       "visual_verified": "TRUE",
-      "notes": "1 of 9 prior Japan VAPP lit cases (1 of 4 virologically confirmed)"
+      "notes": "1 of 9 prior Japan VAPP lit cases (1 of 4 virologically confirmed)",
+      "contrast_design": "case_only_split"
     },
     {
       "exp_id": "jp_mie_2008_abscess",
@@ -260,7 +265,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.357,Table 1 fn b",
       "visual_verified": "TRUE",
-      "notes": "No IM injections in prior 30d; exact days pre-OPV of incisions unstated; omitted from abstract"
+      "notes": "No IM injections in prior 30d; exact days pre-OPV of incisions unstated; omitted from abstract",
+      "contrast_design": "case_only_split"
     },
     {
       "exp_id": "jp_mie_2008_onset",
@@ -284,7 +290,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.356-357",
       "visual_verified": "TRUE",
-      "notes": "VP1 BLAST >99% Sabin 3"
+      "notes": "VP1 BLAST >99% Sabin 3",
+      "contrast_design": "case_only_split"
     }
   ],
   "case_line_lists": [

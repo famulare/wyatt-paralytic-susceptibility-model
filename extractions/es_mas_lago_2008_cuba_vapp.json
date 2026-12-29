@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "source_id": "es_mas_lago_2008_cuba_vapp",
   "pdf_sha256": "5bd4826665901d898ee872098f974a0481604520305e336be19a3dc43c924d0e",
   "pdf_page_count": 14,
@@ -83,7 +83,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.14,Table 4",
       "visual_verified": "TRUE",
-      "notes": "1 in 1,029,549 (1987-2006 dose 1)"
+      "notes": "1 in 1,029,549 (1987-2006 dose 1)",
+      "partition_axis": "age_1987_2006_subset",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "cu_vapp_age_4_7m",
@@ -109,7 +111,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.14,Table 4",
       "visual_verified": "TRUE",
-      "notes": "1 in 132,812 peak risk (1987-2006 dose 1)"
+      "notes": "1 in 132,812 peak risk (1987-2006 dose 1)",
+      "partition_axis": "age_1987_2006_subset",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "cu_vapp_age_8_11m",
@@ -135,7 +139,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.14,Table 4",
       "visual_verified": "TRUE",
-      "notes": "1 in 212,581 (1987-2006 dose 1)"
+      "notes": "1 in 212,581 (1987-2006 dose 1)",
+      "partition_axis": "age_1987_2006_subset",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "cu_vapp_all_2d",
@@ -339,11 +345,14 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 5.0,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.5,7",
       "visual_verified": "TRUE",
-      "notes": "Serotype breakdown of 20 VAPP cases (PV2 vs PV3 p<0.05)"
+      "notes": "Serotype breakdown of 20 VAPP cases (PV2 vs PV3 p<0.05)",
+      "case_share_pct": 5.0,
+      "partition_axis": "serotype_1963_2006",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "cu_vapp_sero_s2",
@@ -365,11 +374,14 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 70.0,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.5,7",
       "visual_verified": "TRUE",
-      "notes": "Serotype breakdown of 20 VAPP cases (PV2 vs PV3 p<0.05)"
+      "notes": "Serotype breakdown of 20 VAPP cases (PV2 vs PV3 p<0.05)",
+      "case_share_pct": 70.0,
+      "partition_axis": "serotype_1963_2006",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "cu_vapp_sero_s23",
@@ -391,11 +403,14 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 5.0,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.5,7",
       "visual_verified": "TRUE",
-      "notes": "Sabin2+Sabin3 mixed"
+      "notes": "Sabin2+Sabin3 mixed",
+      "case_share_pct": 5.0,
+      "partition_axis": "serotype_1963_2006",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "cu_vapp_sero_s3",
@@ -417,11 +432,14 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 20.0,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.5,7",
       "visual_verified": "TRUE",
-      "notes": "Serotype breakdown of 20 VAPP cases (PV2 vs PV3 p<0.05)"
+      "notes": "Serotype breakdown of 20 VAPP cases (PV2 vs PV3 p<0.05)",
+      "case_share_pct": 20.0,
+      "partition_axis": "serotype_1963_2006",
+      "is_canonical_partition": "TRUE"
     }
   ],
   "human_serology": [
@@ -516,7 +534,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.6-7,Table 3",
       "visual_verified": "TRUE",
-      "notes": "95% after dose 1; dose-2 denom derived 14,837,710-7,217,866"
+      "notes": "95% after dose 1; dose-2 denom derived 14,837,710-7,217,866",
+      "contrast_design": "cohort_denominator"
     },
     {
       "exp_id": "cu_surge_1992",
@@ -540,7 +559,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.6-8,Table 3",
       "visual_verified": "TRUE",
-      "notes": "10 Mar-9 Apr 1992 (19-25d post-tOPV); 1993-2006 reverted to 1/483,365"
+      "notes": "10 Mar-9 Apr 1992 (19-25d post-tOPV); 1993-2006 reverted to 1/483,365",
+      "contrast_design": "cohort_denominator"
     },
     {
       "exp_id": "cu_surge_89_92",
@@ -564,7 +584,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.6-8,Table 3",
       "visual_verified": "TRUE",
-      "notes": "p<0.001; antioxidant/selenium deficiency + CA9 hypothesis; text 10 vs Table 3 11 sporadic dose-1"
+      "notes": "p<0.001; antioxidant/selenium deficiency + CA9 hypothesis; text 10 vs Table 3 11 sporadic dose-1",
+      "contrast_design": "cohort_denominator"
     }
   ],
   "case_line_lists": [],

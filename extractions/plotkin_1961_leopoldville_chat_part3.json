@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "source_id": "plotkin_1961_leopoldville_chat_part3",
   "pdf_sha256": "ad0e7e98acd6af65e55c22f9c330efae2990810309081b6386b5e168f34dae30",
   "pdf_page_count": 8,
@@ -108,11 +108,12 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 25,
+      "reported_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
-      "notes": "Overlaps Part 2; clarifies 0 cases <6m and all 25 in 6-11m"
+      "notes": "Overlaps Part 2; clarifies 0 cases <6m and all 25 in 6-11m",
+      "case_share_pct": 25
     },
     {
       "obs_id": "leo_p3_p2_1y",
@@ -134,11 +135,12 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 49,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
-      "notes": "New 12-mo period (non-overlapping with Part 2)"
+      "notes": "New 12-mo period (non-overlapping with Part 2)",
+      "case_share_pct": 49
     },
     {
       "obs_id": "leo_p3_p2_2y",
@@ -160,11 +162,12 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 21,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
-      "notes": "New 12-mo period (non-overlapping with Part 2)"
+      "notes": "New 12-mo period (non-overlapping with Part 2)",
+      "case_share_pct": 21
     },
     {
       "obs_id": "leo_p3_p2_3y",
@@ -186,11 +189,12 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 5,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
-      "notes": "New 12-mo period (non-overlapping with Part 2)"
+      "notes": "New 12-mo period (non-overlapping with Part 2)",
+      "case_share_pct": 5
     },
     {
       "obs_id": "leo_p3_p2_4p",
@@ -212,11 +216,12 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 3,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
-      "notes": "New 12-mo period (non-overlapping with Part 2)"
+      "notes": "New 12-mo period (non-overlapping with Part 2)",
+      "case_share_pct": 3
     },
     {
       "obs_id": "leo_p3_p2_6_11m",
@@ -238,11 +243,12 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 18,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
-      "notes": "New 12-mo period (non-overlapping with Part 2)"
+      "notes": "New 12-mo period (non-overlapping with Part 2)",
+      "case_share_pct": 18
     },
     {
       "obs_id": "leo_p3_p2_lt6m",
@@ -264,11 +270,12 @@
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 4,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
-      "notes": "New 12-mo period (non-overlapping with Part 2)"
+      "notes": "New 12-mo period (non-overlapping with Part 2)",
+      "case_share_pct": 4
     },
     {
       "obs_id": "leo_p3_p2_tot",
@@ -290,11 +297,12 @@
       "denominator_value": 353500,
       "denominator_type": "resident_population",
       "reported_rate_per_100k": 21.5,
-      "reported_pct": 100,
+      "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.786,792,Table 2-3",
       "visual_verified": "TRUE",
-      "notes": "29 vacc + 47 unvacc; PV3-dominant Jun 1959-Feb 1960"
+      "notes": "29 vacc + 47 unvacc; PV3-dominant Jun 1959-Feb 1960",
+      "case_share_pct": 100
     },
     {
       "obs_id": "leo_p3_rural_525",
@@ -525,7 +533,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.788-789,Tables 8-9",
       "visual_verified": "TRUE",
-      "notes": "Expected 7.8; includes Case 201 (15d, NT) missing from Part 2 Table 14 and Case 46-59 (29d, PV3)"
+      "notes": "Expected 7.8; includes Case 201 (15d, NT) missing from Part 2 Table 14 and Case 46-59 (29d, PV3)",
+      "contrast_design": "cohort_denominator"
     },
     {
       "exp_id": "leo_p3_ve_21m",
@@ -549,7 +558,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.790-791,Tables 12-13",
       "visual_verified": "TRUE",
-      "notes": "Unweighted avg 2.6 vs 7.7 per 10^5 p-w (pooled 80.5%); Gard 36 vs 69.55 exp chi2=17.86 p<0.01"
+      "notes": "Unweighted avg 2.6 vs 7.7 per 10^5 p-w (pooled 80.5%); Gard 36 vs 69.55 exp chi2=17.86 p<0.01",
+      "contrast_design": "cohort_denominator"
     }
   ],
   "case_line_lists": [

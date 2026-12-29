@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "source_id": "it_buttinelli_2003_ivapp_sabin2",
   "pdf_sha256": "aabab04724f8b96669a978577e7869b3458c5b625279f06a98d8bc79887b0e65",
   "pdf_page_count": 7,
@@ -57,7 +57,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.1216",
       "visual_verified": "TRUE",
-      "notes": "DOB 9 Aug 1998; ~9m post-OPV3 (abstract says 2y / 1y); tentative autosomal recessive agammaglobulinemia, NOT XLA"
+      "notes": "DOB 9 Aug 1998; ~9m post-OPV3 (abstract says 2y / 1y); tentative autosomal recessive agammaglobulinemia, NOT XLA",
+      "partition_axis": "acute_case",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "it_ita00_014_res",
@@ -83,7 +85,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.1216",
       "visual_verified": "TRUE",
-      "notes": "Residual paralysis lower right limb; stool negative 1 yr post-IVIG/pleconaril"
+      "notes": "Residual paralysis lower right limb; stool negative 1 yr post-IVIG/pleconaril",
+      "partition_axis": "followup_60d_outcome",
+      "is_canonical_partition": "FALSE"
     }
   ],
   "human_serology": [
@@ -134,7 +138,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.1216",
       "visual_verified": "TRUE",
-      "notes": "Absent B cells, normal T cells; 0.88% VP1 incl t2909c (I143T) and a481g (AY177685)"
+      "notes": "Absent B cells, normal T cells; 0.88% VP1 incl t2909c (I143T) and a481g (AY177685)",
+      "contrast_design": "case_only_split"
     }
   ],
   "case_line_lists": [
@@ -157,7 +162,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.1216-1219",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "person_cluster_id": "it_ita00_014"
     }
   ],
   "animal_and_molecular_phenotypes": [

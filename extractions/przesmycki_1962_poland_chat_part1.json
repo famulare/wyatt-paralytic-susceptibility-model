@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "source_id": "przesmycki_1962_poland_chat_part1",
   "pdf_sha256": "087ffd58e570cac3fe59d5cdf624ff73f3df653b503137ec1855bf8990989bae",
   "pdf_page_count": 11,
@@ -116,7 +116,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.739,Table 6",
       "visual_verified": "TRUE",
-      "notes": "4-lab pooled homotypic conversion"
+      "notes": "4-lab pooled homotypic conversion",
+      "row_granularity": "atomic_stratum",
+      "subcohort_label": "4lab_all_seroneg_table6"
     },
     {
       "sero_id": "pl_p1_t6_pv2",
@@ -138,7 +140,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.739,Table 6",
       "visual_verified": "TRUE",
-      "notes": "Unadministered PV2 (cross-reaction/Salk priming)"
+      "notes": "Unadministered PV2 (cross-reaction/Salk priming)",
+      "row_granularity": "atomic_stratum",
+      "subcohort_label": "4lab_all_seroneg_table6"
     },
     {
       "sero_id": "pl_p1_t6_pv3",
@@ -160,7 +164,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.739,Table 6",
       "visual_verified": "TRUE",
-      "notes": "4-lab pooled homotypic conversion"
+      "notes": "4-lab pooled homotypic conversion",
+      "row_granularity": "atomic_stratum",
+      "subcohort_label": "4lab_all_seroneg_table6"
     },
     {
       "sero_id": "pl_p1_t7_pv1",
@@ -182,7 +188,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.739,Table 7",
       "visual_verified": "TRUE",
-      "notes": "Triple-negative subset n=125"
+      "notes": "Triple-negative subset n=125",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "triple_neg_subset_table7"
     },
     {
       "sero_id": "pl_p1_t7_pv2",
@@ -204,7 +212,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.739,Table 7",
       "visual_verified": "TRUE",
-      "notes": "Unadministered PV2 (cross-reaction/Salk priming)"
+      "notes": "Unadministered PV2 (cross-reaction/Salk priming)",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "triple_neg_subset_table7"
     },
     {
       "sero_id": "pl_p1_t7_pv3",
@@ -226,7 +236,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.739,Table 7",
       "visual_verified": "TRUE",
-      "notes": "Triple-negative subset n=125"
+      "notes": "Triple-negative subset n=125",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "triple_neg_subset_table7"
     },
     {
       "sero_id": "pl_p1_t8_1_3_p1",
@@ -248,7 +260,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.740,Table 8",
       "visual_verified": "TRUE",
-      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly"
+      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "2lab_age_subset_table8"
     },
     {
       "sero_id": "pl_p1_t8_1_3_p2",
@@ -270,7 +284,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.740,Table 8",
       "visual_verified": "TRUE",
-      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly"
+      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "2lab_age_subset_table8"
     },
     {
       "sero_id": "pl_p1_t8_1_3_p3",
@@ -292,7 +308,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.740,Table 8",
       "visual_verified": "TRUE",
-      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly"
+      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "2lab_age_subset_table8"
     },
     {
       "sero_id": "pl_p1_t8_4_7_p1",
@@ -314,7 +332,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.740,Table 8",
       "visual_verified": "TRUE",
-      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly"
+      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "2lab_age_subset_table8"
     },
     {
       "sero_id": "pl_p1_t8_4_7_p2",
@@ -336,7 +356,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.740,Table 8",
       "visual_verified": "TRUE",
-      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly"
+      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "2lab_age_subset_table8"
     },
     {
       "sero_id": "pl_p1_t8_4_7_p3",
@@ -358,7 +380,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.740,Table 8",
       "visual_verified": "TRUE",
-      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly"
+      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "2lab_age_subset_table8"
     },
     {
       "sero_id": "pl_p1_t8_8_14_p1",
@@ -380,7 +404,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.740,Table 8",
       "visual_verified": "TRUE",
-      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly"
+      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "2lab_age_subset_table8"
     },
     {
       "sero_id": "pl_p1_t8_8_14_p2",
@@ -402,7 +428,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.740,Table 8",
       "visual_verified": "TRUE",
-      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly"
+      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "2lab_age_subset_table8"
     },
     {
       "sero_id": "pl_p1_t8_8_14_p3",
@@ -424,7 +452,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.740,Table 8",
       "visual_verified": "TRUE",
-      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly"
+      "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "2lab_age_subset_table8"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -432,7 +462,7 @@
       "viro_id": "pl_p1_t5_warsaw_post_t1",
       "setting_id": "pl_1959_60_chat_fox_sero",
       "evidence_unit_id": "pl_national_1959_1961_chat_fox",
-      "target_agent": "PV1",
+      "target_agent": "CHAT_PV1",
       "metric_type": "carriage_prevalence",
       "timing_relative_to_outbreak": "post_campaign",
       "specimen_type": "stool_isolation",
@@ -454,7 +484,7 @@
       "viro_id": "pl_p1_t5_warsaw_post_t3",
       "setting_id": "pl_1959_60_chat_fox_sero",
       "evidence_unit_id": "pl_national_1959_1961_chat_fox",
-      "target_agent": "PV3",
+      "target_agent": "Fox_PV3",
       "metric_type": "carriage_prevalence",
       "timing_relative_to_outbreak": "post_campaign",
       "specimen_type": "stool_isolation",
@@ -476,7 +506,7 @@
       "viro_id": "pl_p1_t5_lublin_post_t1",
       "setting_id": "pl_1959_60_chat_fox_sero",
       "evidence_unit_id": "pl_national_1959_1961_chat_fox",
-      "target_agent": "PV1",
+      "target_agent": "CHAT_PV1",
       "metric_type": "carriage_prevalence",
       "timing_relative_to_outbreak": "post_campaign",
       "specimen_type": "stool_isolation",
@@ -498,7 +528,7 @@
       "viro_id": "pl_p1_t5_lublin_post_t3",
       "setting_id": "pl_1959_60_chat_fox_sero",
       "evidence_unit_id": "pl_national_1959_1961_chat_fox",
-      "target_agent": "PV3",
+      "target_agent": "Fox_PV3",
       "metric_type": "carriage_prevalence",
       "timing_relative_to_outbreak": "post_campaign",
       "specimen_type": "stool_isolation",
@@ -520,7 +550,7 @@
       "viro_id": "pl_p1_t5_gdansk_post_t1",
       "setting_id": "pl_1959_60_chat_fox_sero",
       "evidence_unit_id": "pl_national_1959_1961_chat_fox",
-      "target_agent": "PV1",
+      "target_agent": "CHAT_PV1",
       "metric_type": "carriage_prevalence",
       "timing_relative_to_outbreak": "post_campaign",
       "specimen_type": "stool_isolation",
@@ -542,7 +572,7 @@
       "viro_id": "pl_p1_t5_gdansk_post_t3",
       "setting_id": "pl_1959_60_chat_fox_sero",
       "evidence_unit_id": "pl_national_1959_1961_chat_fox",
-      "target_agent": "PV3",
+      "target_agent": "Fox_PV3",
       "metric_type": "carriage_prevalence",
       "timing_relative_to_outbreak": "post_campaign",
       "specimen_type": "stool_isolation",
@@ -564,7 +594,7 @@
       "viro_id": "pl_p1_t5_krakow_post_t1",
       "setting_id": "pl_1959_60_chat_fox_sero",
       "evidence_unit_id": "pl_national_1959_1961_chat_fox",
-      "target_agent": "PV1",
+      "target_agent": "CHAT_PV1",
       "metric_type": "carriage_prevalence",
       "timing_relative_to_outbreak": "post_campaign",
       "specimen_type": "stool_isolation",
@@ -586,7 +616,7 @@
       "viro_id": "pl_p1_t5_krakow_post_t3",
       "setting_id": "pl_1959_60_chat_fox_sero",
       "evidence_unit_id": "pl_national_1959_1961_chat_fox",
-      "target_agent": "PV3",
+      "target_agent": "Fox_PV3",
       "metric_type": "carriage_prevalence",
       "timing_relative_to_outbreak": "post_campaign",
       "specimen_type": "stool_isolation",
