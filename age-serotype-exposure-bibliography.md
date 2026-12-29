@@ -1,6 +1,6 @@
 # Multilingual Bibliography: Age, Serotype, and Exposure History of Paralytic Poliomyelitis
 
-[Overview](README.md) · [Core Wyatt bibliography](bibliography.md) · [Search protocol](sources/search_protocol.md) · [Canonical registry](sources/source_registry.csv) · [Acquisition queue](sources/acquisition_queue.csv) · [Proposed Milestone 2 schema](data/SCHEMA.md)
+[Overview](README.md) · [Core Wyatt bibliography](bibliography.md) · [Yield and phenotype map](yield-and-phenotype-map.md) · [Search protocol](sources/search_protocol.md) · [Canonical registry](sources/source_registry.csv) · [Triage audit](sources/paper_triage_audit.csv) · [Evidence units](sources/evidence_units.csv) · [Acquisition queue](sources/acquisition_queue.csv) · [Proposed Milestone 2 schema](data/SCHEMA.md)
 
 This bibliography catalogs **837 unique verified primary and supporting publications** across **twelve language and regional discovery groups** (English, Russian, Chinese, French, German, Dutch, Scandinavian, Spanish, Central and Eastern European, Portuguese, Japanese, and Italian, plus the repository’s visually audited core corpus) covering the age, serotype, and exposure or immunity history distribution of acute paralytic poliomyelitis. It spans wild poliovirus (`WPV1/2/3`), circulating vaccine-derived poliovirus (`cVDPV1/2/3`), vaccine-associated paralytic poliomyelitis (`VAPP`, including recipient, contact, PID/iVDPV, and non-Sabin live-vaccine campaigns), and foundational pre-1949 historical classics (`unknown_pre1949`).
 
