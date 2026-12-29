@@ -1,0 +1,282 @@
+{
+  "description": "Deterministic cross-language deduplication map merging exact duplicate publications returned by more than one language or VAPP discovery scout across Waves 1, 2, and 3 (37 merges). Language editions (e.g., Wickman 1907 German vs. 1913 English) and distinct publications (e.g., Freyche et al. 1955 Bull WHO vs. Freyche & Nielsen 1955 WHO Monograph No. 26; Oliveira & Struchiner 2000 Rev Panam vs. IJE) are intentionally kept separate and cross-linked via related_source_id.",
+  "merges": [
+    {
+      "canonical_id": "khetsuriani_2013_tajikistan_serosurvey",
+      "duplicate_ids": ["khetsuriani_2013_tajikistan_serosurvey"],
+      "duplicate_streams": ["ru"],
+      "preferred_tier": "1A",
+      "note": "Same Vaccine 2013;31(42):4911-4916 article (PMID 23891502) returned by en (Tier 1A) and ru (Tier 2B) scouts; retains Tier 1A paired with Tajikistan 2010 WPV1 outbreak."
+    },
+    {
+      "canonical_id": "kim_farley_1984_taiwan_lancet",
+      "duplicate_ids": ["tw_kimfarley_1984"],
+      "duplicate_streams": ["zh"],
+      "preferred_tier": "1B",
+      "note": "Same Lancet 1984;2(8415):1322-1324 article (PMID 6150332) returned by en and zh scouts."
+    },
+    {
+      "canonical_id": "luo_2013_xinjiang_nejm",
+      "duplicate_ids": ["cn_xinjiang_luo_2013"],
+      "duplicate_streams": ["zh"],
+      "preferred_tier": "1A",
+      "note": "Same NEJM 2013;369(21):1981-1990 article (PMID 24256377) returned by en (Tier 1B) and zh (Tier 1A) scouts; retains Tier 1A when paired with pre-SIA serosurvey Wang et al. 2014 (PLoS One)."
+    },
+    {
+      "canonical_id": "yakovenko_2014_tajikistan_eurosurveill",
+      "duplicate_ids": ["yakovenko_2014_tajikistan_wpv1"],
+      "duplicate_streams": ["ru"],
+      "preferred_tier": "1A",
+      "note": "Same Eurosurveillance 2014;19(7):20706 article (PMID 24576474) returned by en (Tier 1B) and ru (Tier 1A) scouts; retains Tier 1A because it integrates 327 linked sera with the 2010 outbreak."
+    },
+    {
+      "canonical_id": "sabin_1947_armed_forces_jama",
+      "duplicate_ids": ["cn_sabin_1947"],
+      "duplicate_streams": ["zh"],
+      "preferred_tier": "2A",
+      "note": "Same JAMA 1947;134(9):749-756 article (PMID 20242791) returned by en and zh scouts."
+    },
+    {
+      "canonical_id": "who_1982_enquiry_10yr",
+      "duplicate_ids": ["who_1982_apsp_opv_enquiry", "who1976_1982_vapp_enquiry", "WHO_1982_CEE_APSP_10yr", "jp_who_1982_bullwho"],
+      "duplicate_streams": ["ru_vapp", "scandi", "cee", "ja"],
+      "preferred_tier": "1B",
+      "preferred_regime": "WPV_and_VAPP",
+      "preferred_subtype": "vapp_registry_or_surveillance",
+      "note": "Same Bull World Health Organ 1982;60(2):231-242 article (PMID 6980734, PMC2535960) returned by en_vapp, ru_vapp, scandi, cee, and ja scouts."
+    },
+    {
+      "canonical_id": "assaad_1976_who_enquiry_5yr",
+      "duplicate_ids": ["WHO_1976_CEE_APSP_5yr", "jp_who_1976_bullwho"],
+      "duplicate_streams": ["cee", "ja"],
+      "preferred_tier": "1B",
+      "preferred_regime": "WPV_and_VAPP",
+      "preferred_subtype": "vapp_registry_or_surveillance",
+      "preferred_citation": "Bull World Health Organ. 1976;53(4):319–331",
+      "note": "Same Bull World Health Organ 1976;53(4):319-331 5-year WHO enquiry (PMID 1086727, PMC2366532) returned by en_vapp, cee, and ja scouts."
+    },
+    {
+      "canonical_id": "andrus_1995_latin_america_bullwho",
+      "duplicate_ids": ["es_andrus_1995_latam_vapp", "LA_ANDRUS_1995"],
+      "duplicate_streams": ["es", "pt"],
+      "preferred_tier": "1B",
+      "note": "Same Bull World Health Organ 1995;73(1):33-40 article (PMID 7704923, PMC2486585) returned by en_vapp, es, and pt scouts."
+    },
+    {
+      "canonical_id": "przesmycki_1962_poland_chat_part1",
+      "duplicate_ids": ["Przesmycki_1962_PL_Koprowski_Pt1"],
+      "duplicate_streams": ["cee"],
+      "preferred_tier": "1A",
+      "note": "Same Bull World Health Organ 1962;26(6):733-743 article (PMID 14489069, PMC2555746) returned by en_vapp and cee scouts."
+    },
+    {
+      "canonical_id": "kostrzewski_1962_poland_chat_part2",
+      "duplicate_ids": ["Kostrzewski_1962_PL_Koprowski_Pt2"],
+      "duplicate_streams": ["cee"],
+      "preferred_tier": "1B",
+      "note": "Same Bull World Health Organ 1962;26(6):745-758 article (PMID 20604115, PMC2555750) returned by en_vapp and cee scouts."
+    },
+    {
+      "canonical_id": "estivariz_2011_hungary_mopv_bopv",
+      "duplicate_ids": ["Estivariz_2011_HU_mOPV_bOPV_VAPP"],
+      "duplicate_streams": ["cee"],
+      "preferred_tier": "1A",
+      "note": "Same Am J Epidemiol 2011;174(3):316-325 article (PMID 21685412, DOI 10.1093/aje/kwr070) returned by en_vapp and cee scouts."
+    },
+    {
+      "canonical_id": "domok_1984_hungary_mopv_rid",
+      "duplicate_ids": ["Domok_1984_HU_mOPV_VAPP"],
+      "duplicate_streams": ["cee"],
+      "preferred_tier": "1B",
+      "note": "Same Rev Infect Dis 1984;6(Suppl 2):S413-S418 article (PMID 6740083) returned by en_vapp and cee scouts."
+    },
+    {
+      "canonical_id": "melnick_1972_poland_1968_usol",
+      "duplicate_ids": ["Melnick_1972_PL_1968_WHO_collab"],
+      "duplicate_streams": ["cee"],
+      "preferred_tier": "1B",
+      "preferred_regime": "cVDPV_and_VAPP",
+      "note": "Same Bull World Health Organ 1972;47(3):287-294 article (PMID 4346582, PMC2480733) returned by en_vapp and cee scouts."
+    },
+    {
+      "canonical_id": "orstavik_1971_norway_opv",
+      "duplicate_ids": ["orstavik1971_norway_vapp"],
+      "duplicate_streams": ["scandi"],
+      "preferred_tier": "1B",
+      "note": "Same Bull World Health Organ 1971;45(6):733-739 article (PMID 4336552, PMC2427997) returned by en_vapp and scandi scouts."
+    },
+    {
+      "canonical_id": "hovi_1986_finland_lancet",
+      "duplicate_ids": ["hovi1986_finland_1984_lancet"],
+      "duplicate_streams": ["scandi"],
+      "preferred_tier": "1A",
+      "note": "Same Lancet 1986;1(8495):1427-1432 article (PMID 2872526) returned by en and scandi scouts."
+    },
+    {
+      "canonical_id": "freyche_1955_polio_1953_bullwho",
+      "duplicate_ids": ["freyche1955_who_1953_global"],
+      "duplicate_streams": ["scandi"],
+      "preferred_tier": "2B",
+      "note": "Same Bull World Health Organ 1955;12(4):595-649 article (PMID 14379002, PMC2542300) returned by en and scandi scouts."
+    },
+    {
+      "canonical_id": "de_oliveira_2000_brazil_ije",
+      "duplicate_ids": ["BR_OLIVEIRA_2000B"],
+      "duplicate_streams": ["pt"],
+      "preferred_tier": "1B",
+      "note": "Same Int J Epidemiol 2000;29(4):757-763 article (PMID 10922356) returned by en_vapp and pt scouts."
+    },
+    {
+      "canonical_id": "cdc_2000_cape_verde_mmwr",
+      "duplicate_ids": ["CV_CDC_2000"],
+      "duplicate_streams": ["pt"],
+      "preferred_tier": "1B",
+      "note": "Same MMWR 2000;49(47):1070 report (PMID 11186613) returned by en and pt scouts."
+    },
+    {
+      "canonical_id": "bigouette_2023_mmwr_cvdpv2",
+      "duplicate_ids": ["AF_BIGOUETTE_2023"],
+      "duplicate_streams": ["pt"],
+      "preferred_tier": "1B",
+      "note": "Same MMWR 2023;72(14):366-371 report (PMID 37022974, PMC10078846) returned by ru and pt scouts."
+    },
+    {
+      "canonical_id": "namageyo_funa_2024_global_cvdpv_mmwr",
+      "duplicate_ids": ["AF_NAMAGEYO_2024"],
+      "duplicate_streams": ["pt"],
+      "preferred_tier": "1B",
+      "note": "Same MMWR 2024;73(41):909-916 report (PMID 39418214, PMC11486351) returned by en and pt scouts."
+    },
+    {
+      "canonical_id": "samoilovich_2003_belarus_cejph",
+      "duplicate_ids": ["samoilovich_2003_belarus_vapp_cejph"],
+      "duplicate_streams": ["ru_vapp"],
+      "preferred_tier": "1B",
+      "note": "Same Cent Eur J Public Health 2003;11(4):213-218 article (PMID 14768785) returned by en_vapp and ru_vapp scouts."
+    },
+    {
+      "canonical_id": "ivanova_2018_russia_vapp_ijid",
+      "duplicate_ids": ["ivanova_2018_russia_vapp_ijid"],
+      "duplicate_streams": ["ru_vapp"],
+      "preferred_tier": "1B",
+      "note": "Same Int J Infect Dis 2018;76:64-69 article (PMID 30201507, DOI 10.1016/j.ijid.2018.08.017) returned by en_vapp and ru_vapp scouts."
+    },
+    {
+      "canonical_id": "li_2014_pid_7country_jid",
+      "duplicate_ids": ["li_ivanova_2014_pid_7country_jid"],
+      "duplicate_streams": ["ru_vapp"],
+      "preferred_tier": "2B",
+      "note": "Same J Infect Dis 2014;210(Suppl 1):S368-S372 article (PMID 25316857) returned by en_vapp and ru_vapp scouts."
+    },
+    {
+      "canonical_id": "platt_2014_global_vapp_jid",
+      "duplicate_ids": ["platt_2014_global_vapp_jid"],
+      "duplicate_streams": ["ru_vapp"],
+      "preferred_tier": "2B",
+      "note": "Same J Infect Dis 2014;210(Suppl 1):S380-S389 article (PMID 25316859) returned by en_vapp and ru_vapp scouts."
+    },
+    {
+      "canonical_id": "cn_vapp_wu_2018",
+      "duplicate_ids": ["wang_2018_china_vapp_vaccine"],
+      "duplicate_streams": ["en_vapp"],
+      "preferred_tier": "1B",
+      "note": "Same Vaccine 2018;36(9):1209-1213 article (PMID 29395524, DOI 10.1016/j.vaccine.2018.01.019); canonical zh_vapp row retains PubMed-verified first author Wu W et al."
+    },
+    {
+      "canonical_id": "wen_2020_china_8plads_ccdcw",
+      "duplicate_ids": ["cn_vapp_wen_2020_8plad"],
+      "duplicate_streams": ["zh_vapp"],
+      "preferred_tier": "1B",
+      "note": "Same China CDC Wkly 2020;2(50):955-961 article (PMID 34594814, PMC8422190) returned by en_vapp and zh_vapp scouts."
+    },
+    {
+      "canonical_id": "driesel_1995_east_germany_eje",
+      "duplicate_ids": ["driesel_1995_east_germany_30yr_vapp"],
+      "duplicate_streams": ["de_vapp"],
+      "preferred_tier": "1B",
+      "note": "Same Eur J Epidemiol 1995;11(6):647-654 article (PMID 8861848, DOI 10.1007/BF01720298) returned by en_vapp and de_vapp scouts."
+    },
+    {
+      "canonical_id": "neumann_haefelin_1974_frg_1973",
+      "duplicate_ids": ["neumann_haefelin_1974_frg_1973_wpv_vapp"],
+      "duplicate_streams": ["de_vapp"],
+      "preferred_tier": "1B",
+      "preferred_regime": "WPV_and_VAPP",
+      "preferred_subtype": "vapp_registry_or_surveillance",
+      "note": "Same Dtsch Med Wochenschr 1974;99(51):2597-2602 article (PMID 4373221) returned by de and de_vapp scouts."
+    },
+    {
+      "canonical_id": "poehn_1978_frg_1968_77",
+      "duplicate_ids": ["poehn_1978_frg_1968_77_wpv_vapp"],
+      "duplicate_streams": ["de_vapp"],
+      "preferred_tier": "1B",
+      "preferred_regime": "WPV_and_VAPP",
+      "preferred_subtype": "vapp_registry_or_surveillance",
+      "note": "Same Bundesgesundheitsblatt 1978;21:121-128 article returned by de and de_vapp scouts."
+    },
+    {
+      "canonical_id": "weise_1984_frg_1978_82",
+      "duplicate_ids": ["weise_1984_frg_1978_82_wpv_vapp"],
+      "duplicate_streams": ["de_vapp"],
+      "preferred_tier": "1B",
+      "preferred_regime": "WPV_and_VAPP",
+      "preferred_subtype": "vapp_registry_or_surveillance",
+      "note": "Same Münch Med Wochenschr 1984;126(10):269-274 article returned by de and de_vapp scouts."
+    },
+    {
+      "canonical_id": "celers_1986_france_beh",
+      "duplicate_ids": ["celers_1986_france_beh_wpv_vapp"],
+      "duplicate_streams": ["fr_vapp"],
+      "preferred_tier": "1B",
+      "preferred_regime": "WPV_and_VAPP",
+      "preferred_subtype": "vapp_registry_or_surveillance",
+      "note": "Same BEH 1986;(27):105-106 report returned by fr and fr_vapp scouts."
+    },
+    {
+      "canonical_id": "roure_1989_france_beh",
+      "duplicate_ids": ["roure_1989_france_beh_vapp"],
+      "duplicate_streams": ["fr_vapp"],
+      "preferred_tier": "1B",
+      "preferred_regime": "WPV_and_VAPP",
+      "preferred_subtype": "vapp_registry_or_surveillance",
+      "note": "Same BEH 1989;(6):21-22 report returned by fr and fr_vapp scouts."
+    },
+    {
+      "canonical_id": "onishchenko_2008_monograph",
+      "duplicate_ids": ["onishchenko_2008_russia_polio_vapp_book"],
+      "duplicate_streams": ["ru_vapp"],
+      "preferred_tier": "2B",
+      "preferred_regime": "WPV_and_VAPP",
+      "preferred_subtype": "vapp_case_series_or_review",
+      "note": "Same 2008 St. Petersburg monograph (304 pp.) returned by ru and ru_vapp scouts."
+    },
+    {
+      "canonical_id": "hao_2008_japan_vapp_jjid",
+      "duplicate_ids": ["jp_hao_2008_jjid"],
+      "duplicate_streams": ["ja"],
+      "preferred_tier": "1B",
+      "note": "Same Jpn J Infect Dis 2008;61(2):100-103 article (PMID 18362395) returned by en_vapp and ja scouts."
+    },
+    {
+      "canonical_id": "paul_1947_japan_ajh",
+      "duplicate_ids": ["jp_paul_1947_amjhyg"],
+      "duplicate_streams": ["ja"],
+      "preferred_tier": "2A",
+      "note": "Same Am J Hyg 1947;45(2):206-218 article returned by en and ja scouts."
+    },
+    {
+      "canonical_id": "it_fiore_1999_afp_vapp_96_97",
+      "duplicate_ids": ["fiore_1999_italy_afp_eje"],
+      "duplicate_streams": ["en_vapp"],
+      "preferred_tier": "1B",
+      "note": "Same Eur J Epidemiol 1999;15(8):757-763 article (PMID 10555620, DOI 10.1023/a:1007697421114) returned by en_vapp and it scouts."
+    },
+    {
+      "canonical_id": "prevots_1998_albania_cid",
+      "duplicate_ids": ["al_it_prevots_1998_albania_wpv1"],
+      "duplicate_streams": ["it"],
+      "preferred_tier": "1B",
+      "note": "Same Clin Infect Dis 1998;26(2):419-425 article (PMID 9502465, DOI 10.1086/516312) returned by en and it scouts."
+    }
+  ]
+}

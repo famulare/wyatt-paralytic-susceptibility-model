@@ -1,6 +1,8 @@
 # Bibliography and Source Status
 
-[Overview](README.md) · [Genetic model](wyatt-model.md) · [Modern human genetics](modern-human-genetics.md) · [West Berlin](berlin-cox.md) · [Cox–Lederle neurovirulence](cox-lederle-neurovirulence.md)
+[Overview](README.md) · [Genetic model](wyatt-model.md) · [Modern human genetics](modern-human-genetics.md) · [Multilingual age–serotype–exposure bibliography](age-serotype-exposure-bibliography.md) · [West Berlin](berlin-cox.md) · [Cox–Lederle neurovirulence](cox-lederle-neurovirulence.md)
+
+For the expanded twelve-language (English, Russian, Chinese, French, German, Dutch, Scandinavian, Spanish, Central and Eastern European, Portuguese, Japanese, and Italian) WPV, cVDPV, VAPP, and pre-1949 catalog beyond Wyatt’s original corpus—837 unique verified entries indexed with acquisition status and validated by `scripts/assemble_and_validate_registry.py`—see [age-serotype-exposure-bibliography.md](age-serotype-exposure-bibliography.md), [`sources/source_registry.csv`](sources/source_registry.csv), and [`sources/acquisition_queue.csv`](sources/acquisition_queue.csv).
 
 ## Wyatt publications examined in full
 
