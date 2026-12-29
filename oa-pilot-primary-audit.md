@@ -16,7 +16,7 @@ The digitized records live in `data/shards/*_oa_pilot.csv` and assemble determin
 | [`data/exposure_and_cofactor_strata.csv`](data/exposure_and_cofactor_strata.csv) | 35 | 32 | 35 | `6e4c992df29a` |
 | **Total** | **395** | **384** | **395** |  |
 
-Repository-wide verification after `M2b` holds **837** registry entries (**805** remaining in [`sources/acquisition_queue.csv`](sources/acquisition_queue.csv), **32** visually verified PDFs inside local `pdfs/`), **462** units of evidence in [`sources/evidence_units.csv`](sources/evidence_units.csv) (**23** units backed by at least one visually verified PDF), and zero validator errors across all three scripts.
+Repository-wide verification after `M2b` holds **837** registry entries (**805** remaining in [`sources/acquisition_queue.csv`](sources/acquisition_queue.csv), **32** visually verified PDFs inside local `pdfs/`), **462** evidence units in [`sources/evidence_units.csv`](sources/evidence_units.csv) (**23** units backed by at least one visually verified PDF), and zero validator errors across all three scripts.
 
 ## Latin American Cox–Lederle Four-Pack
 

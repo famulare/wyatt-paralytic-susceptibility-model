@@ -1,6 +1,6 @@
 # Yield and Phenotype Map of the 837-Paper Poliovirus Corpus
 
-[Overview](README.md) · [Project status](STATUS.md) · [OA pilot primary audit](oa-pilot-primary-audit.md) · [Multilingual bibliography](age-serotype-exposure-bibliography.md) · [Canonical registry](sources/source_registry.csv) · [Paper-level triage audit](sources/paper_triage_audit.csv) · [Collapsed units of evidence](sources/evidence_units.csv) · [Triage validator](scripts/validate_triage_audit.py)
+[Overview](README.md) · [Project status](STATUS.md) · [OA pilot primary audit](oa-pilot-primary-audit.md) · [Multilingual bibliography](age-serotype-exposure-bibliography.md) · [Canonical registry](sources/source_registry.csv) · [Paper-level triage audit](sources/paper_triage_audit.csv) · [Collapsed evidence units](sources/evidence_units.csv) · [Triage validator](scripts/validate_triage_audit.py)
 
 ## Purpose and Scope
 
@@ -8,14 +8,14 @@ This document defines the analytical middle layer between the 837-entry multilin
 
 The audit runs two separate layers without premature exclusions:
 
-1. **Unit-of-evidence and provenance graph (Layer 1).** Every paper is mapped to a **unit of evidence** (column `event_id` in [`sources/evidence_units.csv`](sources/evidence_units.csv), encompassing both discrete epidemiological events such as outbreaks, field trials, and case clusters and broader aggregations such as long-running national surveillance registries or synthesis scopes) and assigned a `provenance_role` distinguishing standalone, definitive, complementary, early/preliminary, subwindow/subregional, case-report, and secondary sources.
+1. **Evidence-unit and provenance graph (Layer 1).** Every paper is mapped to an **evidence unit** (column `event_id` in [`sources/evidence_units.csv`](sources/evidence_units.csv), encompassing both discrete epidemiological events such as outbreaks, field trials, and case clusters and broader aggregations such as long-running national surveillance registries or synthesis scopes) and assigned a `provenance_role` distinguishing standalone, definitive, complementary, early/preliminary, subwindow/subregional, case-report, and secondary sources.
 2. **Dual-axis phenotype, PAR identifiability, and mechanistic audit (Layer 2).** Every paper—including early reports, subwindows, secondary digests, and small case series—is scored on quantitative paralytic attack rate (PAR) identifiability, multi-label phenotype routing, early-detail retention, mechanistic boundary signals, and an honest reading-basis flag (`evidence_basis_read`).
 
 The validator [`scripts/validate_triage_audit.py`](scripts/validate_triage_audit.py) verifies 1:1 `source_id` coverage, controlled vocabularies, byte-level determinism, exact reconciliation of [`sources/evidence_units.csv`](sources/evidence_units.csv), honest `visual_verified` parity, and zero blind dismissals (`sha256` digests post-`M2b`: `paper_triage_audit.csv` `a79f70892914c396c9ac15278ece7a723f05380a8be45b94169f4886516159d2`; `evidence_units.csv` `150f579c81d4ef7eb2a90a49b42011daa4869714d5515ba6ddd9a1dbfbfe334c`).
 
 ## Corpus Compression and Reading-Basis Honesty
 
-Collapsing the **837** raw entries by `event_id` yields **462 distinct units of evidence**: **158 multi-paper units** and **304 single-paper units** (**414 kept units** and **48 dismissed-only units**).
+Collapsing the **837** raw entries by `event_id` yields **462 distinct evidence units**: **158 multi-paper units** and **304 single-paper units** (**414 kept units** and **48 dismissed-only units**).
 
 ### Disposition by Paper and by Evidence Unit
 
@@ -32,7 +32,7 @@ Collapsing the **837** raw entries by `event_id` yields **462 distinct units of 
 
 ### Honest Reading-Basis Accounting
 
-Following the `M2b` OA pilot ([`oa-pilot-primary-audit.md`](oa-pilot-primary-audit.md)), **32** visually audited PDFs reside in this repository's local `pdfs/` directory (`visual_verified = TRUE`, covering **23** units of evidence). The remaining **805** entries were assessed from online abstracts, search snippets, or structured registry metadata, and every row records that exact basis.
+Following the `M2b` OA pilot ([`oa-pilot-primary-audit.md`](oa-pilot-primary-audit.md)), **32** visually audited PDFs reside in this repository's local `pdfs/` directory (`visual_verified = TRUE`, covering **23** evidence units). The remaining **805** entries were assessed from online abstracts, search snippets, or structured registry metadata, and every row records that exact basis.
 
 | `evidence_basis_read` | Papers | Share of 837 | Best basis across units | Share of 462 |
 | --- | ---: | ---: | ---: | ---: |

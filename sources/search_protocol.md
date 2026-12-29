@@ -1,6 +1,6 @@
 # Multilingual Search and Curation Protocol
 
-[Overview](../README.md) · [Multilingual bibliography](../age-serotype-exposure-bibliography.md) · [Proposed Milestone 2 schema](../data/SCHEMA.md) · [Core bibliography](../bibliography.md)
+[Overview](../README.md) · [Project status](../STATUS.md) · [Multilingual bibliography](../age-serotype-exposure-bibliography.md) · [Active Milestone 2 schema](../data/SCHEMA.md) · [Core bibliography](../bibliography.md)
 
 This protocol documents the twelve-language discovery, VAPP follow-up, deduplication, tiering, and validation rules governing [`source_registry.csv`](source_registry.csv) and [`acquisition_queue.csv`](acquisition_queue.csv).
 
@@ -39,7 +39,7 @@ Every row records both `discovery_streams` (which scout retrieved it) and `publi
 | `pt` | Brazil (1909–2023: WPV, 1986 NE WPV3 resurgence, 1989–2023 VAPP & PID/iVDPV, serosurveys), Portugal (1950–2016), Angola (1951, 1999 WPV3/1, 2005–11, 2019–20 cVDPV2), Cape Verde (2000 adult WPV1), Mozambique (1980s, 2022–24 WPV1/cVDPV1/2), Guinea-Bissau (2021–22 cVDPV2) | SciELO Brasil / Saúde Pública, LILACS/BVS, PubMed/PMC, PAHO IRIS, WHO *WER*, CDC *MMWR*, Fiocruz/ARCA, INSA RepositoriUM, *Acta Médica Portuguesa*, IHMT-UNL (*Anais IMT*) |
 | `ja` | Japan (1938–1949, 1950s serology, 1960–61 Hokkaido/national WPV1 epidemic, emergency 1961 OPV, 1962–2012 VAPP & 1975–77 PV1 cohort dip, PID/iVDPV, 2012 sIPV/cIPV switch) | J-STAGE, PubMed/PMC, NIID/JIHS (*IASR*, NESVPD, 2010 Fact Sheet), MHLW, CiNii Research, NDL Digital Collections, KURENAI, Igaku-Shoin, Medical Online, WHO IRIS |
 | `it` | Italy (1939–1968, 1958 epidemic, 1964 OPV, 1981–2016 AFP/VAPP & IPV switches, PID/iVDPV, serosurveys), joint Italian–Albanian studies (1980–95 VAPP, 1996 adult WPV1 epidemic, 2014–16 XLA iVDPV3) | PubMed/PMC, ISS (*Rapporti ISTISAN*, *Ann Ist Super Sanità*, EpiCentro/BEN), *Annali di Igiene*, *Annali della Sanità Pubblica*, Minerva Medica, *Eurosurveillance*, NILDE/SBN archives |
-| `repo_core` | 19 curated repository entries covering 15 visually audited primary PDFs (plus 5 more matched directly from scout streams = **20 total `visual_verified = TRUE` PDFs**) and 4 high-value companion articles | Repository primary audit records and bibliographic databases |
+| `repo_core` | 19 curated repository entries covering 15 visually audited primary PDFs (plus 5 matched from scout streams at Milestone 1 and 12 acquired/audited in `M2b` = **32 total `visual_verified = TRUE` PDFs**) and 4 high-value companion articles | Repository primary audit records and bibliographic databases |
 
 ## Tiering and `study_subtype` rubric
 
