@@ -1,0 +1,168 @@
+{
+  "schema_version": "2.3",
+  "source_id": "al_it_marturano_2002_albania_74",
+  "pdf_sha256": "acd018a4670c49ac11d10fa384bc6b2cfd80bd1333395e44a8057d34f40accbc",
+  "pdf_page_count": 2,
+  "visual_verified": true,
+  "verification_method": "page_image_high_res_visual_audit",
+  "secondary_evidence_units": [],
+  "study_settings": [
+    {
+      "setting_id": "al_national_1996_wpv1_marturano",
+      "evidence_unit_id": "al_national_1996_wpv1",
+      "geography": "Albania national (1996 WPV1 outbreak isolates)",
+      "country_iso3": "ALB",
+      "year_start": 1996,
+      "year_end": 1996,
+      "setting_type": "post_elimination_importation",
+      "viral_regime": "WPV_and_VAPP",
+      "dominant_serotypes": "PV1",
+      "serotype_typing_method": "Full 5UTR and 3D coding sequencing (n=74); full VP1 (n=10); complete P1/P2/P3 and nearly full 5UTR (n=3)",
+      "prior_immunity_context": "Outbreak started soon after Apr-May 1996 NIDs; ~700,000 tOPV doses distributed May-Nov 1996 before and during outbreak",
+      "maternal_antibody_status": "mixed_transitional",
+      "breastfeeding_note": "NA",
+      "routine_vaccine_era": "opv_since_1980_plus_1996_nids_and_mass_campaign",
+      "endemicity_class": "post_elimination",
+      "population_total": "NA",
+      "case_definition_summary": "Molecular follow-up Letter to the Editor on all 74 WPV1 patient isolates from Albania 1996 outbreak (canonical clinical data in al_it_fiore_1998_albania_jcm)",
+      "ascertainment_note": "74 WPV1 isolates compared to 1995 Pakistan WPV1 strains (provided by CDC) and environmental strain Lana C",
+      "locator": "pp.1-2,Fig. 1 (j.pp.316-317)",
+      "visual_verified": "TRUE",
+      "extra": {
+        "reconciliation_note": "Overlapping Albania 1996 WPV1 count (n=74) marked is_canonical_partition=FALSE and is_primary_extract=FALSE in favor of al_it_fiore_1998_albania_jcm (al_national_1996_wpv1_outbreak). Unique 5UTR/3D/P1-P3 sequencing and 0/74 recombinant result retained primary.",
+        "topv_doses_may_nov_1996": "almost 700,000",
+        "genbank_accessions": "AY056620-AY056693, AY056697, AY056699-AY056703, AY056707-AY056777",
+        "bucket4_figures": [
+          "Fig. 1 (p.1/j.p.316): 5UTR dendrogram of 4 Albanian strains, Lana C, 5 Pakistan strains, Sabin 1, Mahoney (phylogenetic tree, scale 0.05)"
+        ]
+      },
+      "notes": "Follow-up Letter to the Editor (J Clin Microbiol 2002;40(1):316-317) to Fiore 1998 JCM and Divizia 1999 AEM."
+    }
+  ],
+  "vaccine_formulations": [],
+  "human_clinical_rates": [
+    {
+      "obs_id": "al96m_wpv1_74_overlap",
+      "setting_id": "al_national_1996_wpv1_marturano",
+      "parent_obs_id": "NA",
+      "serotype_stratum": "PV1",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "vapp_exposure_class": "NA",
+      "age_label_raw": "all confirmed WPV1 (1996 overlap)",
+      "sex_stratum": "all",
+      "row_granularity": "marginal_total",
+      "partition_axis": "NA",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 74,
+      "denominator_value": "NA",
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 (j.p.316)",
+      "notes": "Non-canonical overlap with al_it_fiore_1998_albania_jcm (al96_wpv1_confirmed, n=74)."
+    }
+  ],
+  "human_serology": [],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "al96m_recomb_0_of_74",
+      "setting_id": "al_national_1996_wpv1_marturano",
+      "target_agent": "PV1",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "assay_method": "5UTR, 3D polymerase, and representative P1/P2/P3 sequencing",
+      "age_label_raw": "all 74 WPV1 patient isolates",
+      "n_positive": 0,
+      "n_tested": 74,
+      "reported_pct": 0.0,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.1-2 (j.pp.316-317)",
+      "notes": "0 of 74 paralytic patient WPV1 isolates showed wild-vaccine recombination despite almost 700,000 tOPV doses distributed May-Nov 1996."
+    }
+  ],
+  "human_cofactors_and_ve": [],
+  "case_line_lists": [],
+  "animal_and_molecular_phenotypes": [
+    {
+      "assay_id": "al96m_5utr_74_vs_pak95",
+      "setting_id": "al_national_1996_wpv1_marturano",
+      "strain_or_isolate_id": "Albanian_WPV1_74_plus_LanaC",
+      "serotype_stratum": "PV1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR coding-adjacent region (n=74 human + environmental Lana C)",
+      "genbank_accession": "AY056620-AY056693, AY056697, AY056699-AY056703, AY056707-AY056777",
+      "marker_summary": "97-100% homology among Albanian isolates, Lana C, and 1995 Pakistan WPV1 strains; 90% homology to PV3 URSS/87 and PV1 Hong Kong/81 also shared by Pakistan 1995 strains",
+      "is_primary_extract": "TRUE",
+      "locator": "p.1,Fig. 1 (j.p.316)",
+      "notes": "Confirms direct importation from Pakistan and refutes Divizia 1999 hypothesis of two distinct pre-outbreak wild serotypes."
+    },
+    {
+      "assay_id": "al96m_3d_74_vs_pak95",
+      "setting_id": "al_national_1996_wpv1_marturano",
+      "strain_or_isolate_id": "Albanian_WPV1_74_isolates",
+      "serotype_stratum": "PV1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "3D polymerase coding region (n=74)",
+      "genbank_accession": "AY056620-AY056693, AY056697, AY056699-AY056703, AY056707-AY056777",
+      "marker_summary": "85-87% homology between Albanian 1996 and Pakistan 1995 WPV1 strains in 3D polymerase; no recombinant donor identified in GenBank",
+      "is_primary_extract": "TRUE",
+      "locator": "p.1 (j.p.316)",
+      "notes": "No 3D sequences available for environmental isolates."
+    },
+    {
+      "assay_id": "al96m_p1p2p3_3_reps",
+      "setting_id": "al_national_1996_wpv1_marturano",
+      "strain_or_isolate_id": "3788_3914_4019_ALB96",
+      "serotype_stratum": "PV1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Complete P1, P2, P3 and nearly complete 5UTR (n=3 representative strains)",
+      "genbank_accession": "AY056620-AY056693, AY056697, AY056699-AY056703, AY056707-AY056777",
+      "marker_summary": "97-100% intra-outbreak homology across P1, P2, P3, and 5UTR for 3788 (May, Durres), 3914 (Aug, Bulqize), and 4019 (Oct, Diber)",
+      "is_primary_extract": "TRUE",
+      "locator": "p.1 (j.p.316)",
+      "notes": "No reference 2C, 3A, 3B, 3C sequences available in public databases for comparison."
+    },
+    {
+      "assay_id": "al96m_vp1_2a_fiore_recite",
+      "setting_id": "al_national_1996_wpv1_marturano",
+      "strain_or_isolate_id": "Albanian_WPV1_74_isolates",
+      "serotype_stratum": "PV1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "VP1-2A junction and partial VP1 (re-cited from Fiore 1998 JCM)",
+      "vp1_pct_divergence": 5.0,
+      "marker_summary": "95% homology in VP1-2A to 1995 Pakistan WPV1; 99-100% intra-outbreak VP1 (nt 2531-2830) homology",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 (j.p.316)",
+      "notes": "Duplicate background citation of al_it_fiore_1998_albania_jcm."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "al96m_disc_citation_env_recomb",
+      "evidence_unit_id": "al_national_1996_wpv1",
+      "target_table": "virological_surveillance_and_shedding",
+      "target_row_id": "al96m_recomb_0_of_74",
+      "discrepancy_type": "citation_omission",
+      "printed_value": "p.2 cites Ref 3 (Fiore 1998 JCM) for pre-outbreak environmental Sabin2/WPV1 recombinant",
+      "recomputed_or_alt_value": "Ref 2 (Divizia 1999 AEM) reports environmental recombinant characterization from Albania",
+      "resolution_status": "open_check_needed",
+      "locator": "p.2 (j.p.317)",
+      "notes": "Likely ref-number swap between Ref 2 and Ref 3; verify against al_it_divizia_1999_albania_genomic."
+    },
+    {
+      "disc_id": "al96m_disc_interruption_15y",
+      "evidence_unit_id": "al_national_1996_wpv1",
+      "target_table": "study_settings",
+      "target_row_id": "al_national_1996_wpv1_marturano",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "p.1 states outbreak occurred 15 yr after apparent interruption of indigenous WPV (citing Fiore 1998)",
+      "recomputed_or_alt_value": "Fiore 1998 cites last large outbreak 1978 (18 yr prior); Prevots 1998 cites last indigenous case 1985 (11 yr prior)",
+      "resolution_status": "open_check_needed",
+      "locator": "p.1 (j.p.316)",
+      "notes": "Also p.1 states outbreak lasted May-Nov (WPV1 cases), whereas Fiore/Prevots cover Apr-Nov (including Apr VAPP case)."
+    }
+  ]
+}

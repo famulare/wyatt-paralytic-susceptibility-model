@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.3",
+  "source_id": "BR_FRIEDRICH_1997",
+  "pdf_sha256": "27d83eca21fba9d1be0e3c50d84595af173f5aed844c243439374d8d1afe3493",
+  "pdf_page_count": 9,
+  "visual_verified": true,
+  "verification_method": "page_image_high_res_visual_audit",
+  "secondary_evidence_units": [],
+  "study_settings": [
+    {
+      "setting_id": "br_national_1989_1996_friedrich_review",
+      "evidence_unit_id": "br_national_1989_2023_vapp",
+      "geography": "Brazil national (FIOCRUZ molecular surveillance synthesis)",
+      "country_iso3": "BRA",
+      "year_start": 1989,
+      "year_end": 1996,
+      "setting_type": "vapp_registry",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "Sabin1, Sabin2, Sabin3",
+      "serotype_typing_method": "Equine hyperimmune antisera, molecular hybridization, PCR, and partial genome sequencing (cited from primary FIOCRUZ papers; no procedural protocols recorded)",
+      "prior_immunity_context": "Last WPV-isolated poliomyelitis case in Brazil occurred March 1989 (last indigenous WPV in the Americas Aug 1991, Peru); mass OPV campaigns eliminated WPV circulation while rare Sabin-derived paralytic events persisted",
+      "maternal_antibody_status": "unknown",
+      "routine_vaccine_era": "topv_routine_plus_biannual_nids",
+      "endemicity_class": "post_elimination",
+      "case_definition_summary": "Narrative review summarizing Brazilian surveillance isolates from VAPP, Guillain-Barre syndrome (GBS), transverse myelitis (TM), peripheral facial paralysis (FP, included in surveillance until 1992), and healthy contacts of VAPP cases",
+      "ascertainment_note": "Qualitative Concepts and Comments review article (zero numeric tables, zero figures, zero case counts, zero denominators, zero individual case line lists). Primary epidemiological totals remain in de_oliveira_2000_brazil_ije.",
+      "locator": "pp.695-699 (PDF pp.1-5)",
+      "visual_verified": "TRUE",
+      "extra": {
+        "article_type": "narrative_review_concepts_and_comments",
+        "journal_citation": "Braz J Med Biol Res 1997;30(6):695-703",
+        "received_date": "1997-01-17",
+        "accepted_date": "1997-04-22",
+        "last_wpv_brazil": "1989-03",
+        "last_wpv_americas": "1991-08 (Peru)",
+        "fp_surveillance_ended_year": 1992,
+        "fp_wpv_isolated_years": "1987-1989",
+        "n_references": 110,
+        "overlap_note": "Qualitative molecular-epidemiology synthesis overlapping the 1989-1995 surveillance window of de_oliveira_2000_brazil_ije; introduces zero numeric totals and zero named individual cases (cannot assign person_cluster_id without case identifiers).",
+        "key_syndromes_reviewed": [
+          "VAPP",
+          "Guillain-Barre syndrome (GBS)",
+          "transverse myelitis (TM)",
+          "peripheral facial paralysis (FP)"
+        ],
+        "key_molecular_findings_qualitative": "Most Brazilian VAPP, GBS, TM, and FP Sabin-derived isolates carried neurovirulence-associated mutations; both vaccine/vaccine and vaccine/non-vaccine recombinants observed among VAPP isolates; matched healthy contacts shared identical serotype, nucleotide sequences, and mutations with VAPP cases; some VAPP isolates retained attenuating determinants in the sequenced region.",
+        "gbs_tm_fp_temporal_note": "In most GBS, TM, and FP cases with Sabin-derived isolates, last OPV dose occurred months or years before onset, suggesting transmission or persistent infection.",
+        "digitizable_figures": []
+      },
+      "notes": "Narrative review summarizing FIOCRUZ primary papers (refs 77, 84-87, 92-94, 96). No quantitative tables, denominators, case counts, or individual line lists are printed; therefore human_clinical_rates, case_line_lists, human_serology, and virological_surveillance_and_shedding are empty rather than fabricating counts. Canonical Brazil 1989-1995 VAPP totals stay in de_oliveira_2000_brazil_ije."
+    }
+  ],
+  "vaccine_formulations": [],
+  "human_clinical_rates": [],
+  "human_serology": [],
+  "virological_surveillance_and_shedding": [],
+  "human_cofactors_and_ve": [],
+  "case_line_lists": [],
+  "animal_and_molecular_phenotypes": [
+    {
+      "assay_id": "br_fr97_synth_vapp_and_contacts",
+      "setting_id": "br_national_1989_1996_friedrich_review",
+      "strain_or_isolate_id": "Brazil VAPP and matched healthy-contact Sabin-derived isolates (types 1-3; pooled synthesis, n not printed)",
+      "serotype_stratum": "Sabin_tOPV",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Partial genome sequencing, PCR, and molecular hybridization (secondary synthesis of refs 77, 84-87)",
+      "marker_summary": "Qualitative summary only: Sabin origin confirmed; most VAPP isolates carried mutations linked to increased neurovirulence (some kept key attenuating determinants in partially sequenced regions); vaccine/vaccine and vaccine/non-vaccine recombinants detected; matched healthy contacts carried identical serotype, sequences, and mutations",
+      "is_primary_extract": "FALSE",
+      "locator": "p.697 (PDF p.3)",
+      "extra": {
+        "secondary_synthesis": true,
+        "refs_cited": "77, 84-87"
+      },
+      "notes": "Secondary narrative synthesis with no isolate-level IDs, counts, or specific nucleotide substitutions printed."
+    },
+    {
+      "assay_id": "br_fr97_synth_gbs_tm_fp",
+      "setting_id": "br_national_1989_1996_friedrich_review",
+      "strain_or_isolate_id": "Brazil GBS, TM, and FP Sabin-derived fecal isolates (pooled synthesis, n not printed)",
+      "serotype_stratum": "Sabin_tOPV",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Partial genome sequencing, PCR, and molecular hybridization (secondary synthesis of refs 77, 85, 92-94, 96)",
+      "marker_summary": "Qualitative summary only: Sabin-derived polioviruses with neurovirulence-associated mutations isolated from fecal samples of GBS, TM, and peripheral FP cases; most had last OPV dose months or years before onset",
+      "is_primary_extract": "FALSE",
+      "locator": "pp.697-698 (PDF pp.3-4)",
+      "extra": {
+        "secondary_synthesis": true,
+        "refs_cited": "77, 85, 92-94, 96"
+      },
+      "notes": "Secondary narrative synthesis; authors frame temporal association as suggesting Sabin-derived strains may rarely trigger GBS, TM, or FP. Primary counts/sequences live in the cited FIOCRUZ articles."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "disc_br_fr97_8yr_vs_7yr",
+      "evidence_unit_id": "br_national_1989_2023_vapp",
+      "target_table": "study_settings",
+      "target_row_id": "br_national_1989_1996_friedrich_review",
+      "discrepancy_type": "abstract_vs_body_conflict",
+      "printed_value": "Abstract p.695: during the last eight years (no WPV detected)",
+      "recomputed_or_alt_value": "Discussion p.698: during the last 7 years (1989-1996)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "pp.695,698 (PDF pp.1,4)",
+      "notes": "Minor drafting window difference between 1989-1996 (7 yr) and 1989-1997 (8 yr; accepted April 1997)."
+    },
+    {
+      "disc_id": "disc_br_fr97_keyword_typo",
+      "evidence_unit_id": "br_national_1989_2023_vapp",
+      "target_table": "study_settings",
+      "target_row_id": "br_national_1989_1996_friedrich_review",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Keywords p.695: Tranverse myelitis",
+      "recomputed_or_alt_value": "Transverse myelitis",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.695 (PDF p.1)",
+      "notes": "Missing s in printed keyword."
+    }
+  ]
+}

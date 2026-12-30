@@ -1,0 +1,1010 @@
+{
+  "schema_version": "2.3",
+  "source_id": "Kapusinszky_2010_HU_mOPV3_VAPP",
+  "pdf_sha256": "73ae48025eb5407cd8ba1b8fa6ff8bbbab8f4526f6deb8e0e9a73d5599fe5dcf",
+  "pdf_page_count": 7,
+  "visual_verified": true,
+  "verification_method": "page_image_high_res_visual_audit",
+  "secondary_evidence_units": [],
+  "study_settings": [
+    {
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "evidence_unit_id": "hu_national_1961_1991_mopv_vapp",
+      "geography": "Hungary national (15 archived VAPP patients across 12 counties: Vas, Baranya, Veszprem, Szabolcs-Szatmar, Fejer, Borsod, Bacs-Kiskun, Somogy, Hajdu-Bihar, Gyor-Sopron, Tolna, Pest)",
+      "country_iso3": "HUN",
+      "year_start": 1960,
+      "year_end": 1990,
+      "setting_type": "vapp_campaign",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "Sabin1, Sabin2, Sabin3",
+      "serotype_typing_method": "Original 1960s serodifferentiation and rct40/d/Al(OH)3 markers; reanalyzed by group-, serotype-, Sabin-, and recombination-specific RT-PCR plus 5UTR and complete VP1 sequencing (no procedural sequences recorded)",
+      "prior_immunity_context": "Annual monovalent OPV campaigns in sequence Sabin 1, Sabin 3, Sabin 2 at 6-wk intervals from Dec 1959 to 1992 targeting ages 2-38 mo; exceptions were Gyor-Sopron tOPV (100,000 children 3 mo-15 yr) and 1961 weighted mOPV1-bOPV1+3-tOPV schedule",
+      "maternal_antibody_status": "mixed_transitional",
+      "routine_vaccine_era": "annual_mopv_campaign_era",
+      "endemicity_class": "controlled_opv",
+      "case_definition_summary": "VAPP cases with AFP reported during Hungary mOPV era (1960-1990); 18 archived PV3 isolates from 15 VAPP patients (1960, 1961, 1962, 1967) recovered for molecular characterization",
+      "ascertainment_note": "90 total VAPP cases cited for 1960-1990 (36 in 1960, 54 in 1961-1990), of which 68 had poliovirus isolated (52 Sabin 3 = 76.5%). Archived 18 PV3 isolates from 15 patients (8 in 1960, 3 in 1961, 3 in 1962, 1 in 1967) overlap partially with estivariz_2011 (1961 and 1967 cases included there; 1960 and 1962 lacked sufficient clinical/epi records in Estivariz 2011).",
+      "locator": "pp.211-215 (PDF pp.1-5),Tables 1-2",
+      "visual_verified": "TRUE",
+      "extra": {
+        "doi": "10.1111/j.1574-695X.2009.00621.x",
+        "journal_citation": "FEMS Immunol Med Microbiol 2010;58:211-217",
+        "genbank_accession_ranges": "EU918372-EU918382 and EU918384-EU918390 (18 isolates; EU918383 omitted)",
+        "reference_genome": "P3/Leon 12 a1b (X00925)",
+        "overlap_note": "All 1960-1990 national VAPP counts marked is_canonical_partition FALSE; canonical 1961-1981 Hungary VAPP totals remain in estivariz_2011_hungary_mopv_bopv. Table 1/2 isolate-level molecular phenotypes are primary unique contributions.",
+        "epi_only_note": "Primer sequences and cell-culture passage protocols intentionally omitted.",
+        "digitizable_figures": []
+      },
+      "notes": "Primary molecular characterization companion to estivariz_2011_hungary_mopv_bopv and domok_1984_hungary_mopv_rid. Note 12 distinct counties appear in Table 1 across 15 patients (Vas, Baranya, Veszprem, Szabolcs-Szatmar, Fejer, Borsod, Bacs-Kiskun, Somogy, Hajdu-Bihar, Gyor-Sopron, Tolna, Pest)."
+    },
+    {
+      "setting_id": "hu_national_1992_2006_eipv_topv",
+      "evidence_unit_id": "hu_national_1961_1991_mopv_vapp",
+      "geography": "Hungary national (1992-2006 eIPV-primed tOPV schedule)",
+      "country_iso3": "HUN",
+      "year_start": 1992,
+      "year_end": 2006,
+      "setting_type": "national_surveillance",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "Sabin_tOPV",
+      "prior_immunity_context": "From 1992, infants aged 3 mo received 1 dose of trivalent eIPV followed by 5 doses of tOPV (99% immunization coverage); switched to IPV-only in 2006",
+      "maternal_antibody_status": "mixed_transitional",
+      "routine_vaccine_era": "sequential_eipv_topv_1992_2006",
+      "endemicity_class": "mixed_ipv_opv",
+      "case_definition_summary": "Continuous national AFP surveillance for VAPP prevention under 1 eIPV + 5 tOPV schedule",
+      "ascertainment_note": "Zero VAPP cases among 1.4 million primovaccinees (1992-2006), citing Baranyai 1994 and national AFP surveillance",
+      "locator": "pp.211,215 (PDF pp.1,5)",
+      "visual_verified": "TRUE",
+      "extra": {
+        "coverage_pct": 99,
+        "primovaccinees_n": 1400000,
+        "ipv_only_start_year": 2006,
+        "digitizable_figures": []
+      },
+      "notes": "Non-overlapping post-mOPV era outcome window (1992-2006); establishes zero VAPP under sequential eIPV+tOPV."
+    }
+  ],
+  "vaccine_formulations": [
+    {
+      "formulation_id": "kap10_mopv_seq_132",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_name": "Sabin mOPV1, mOPV3, mOPV2 (6-wk sequence 1-3-2)",
+      "serotype_stratum": "mixed_PV",
+      "formulation_type": "liquid_monovalent",
+      "schedule_note": "Annual mass campaigns Dec 1959-1992 for ages 2-38 mo; 6 wk between monovalent doses",
+      "locator": "p.212 (PDF p.2)"
+    },
+    {
+      "formulation_id": "kap10_eipv_topv_1992",
+      "setting_id": "hu_national_1992_2006_eipv_topv",
+      "strain_name": "1 dose trivalent eIPV followed by 5 doses tOPV",
+      "serotype_stratum": "Sabin_tOPV",
+      "formulation_type": "inactivated_injectable",
+      "schedule_note": "1st dose eIPV at 3 mo then 5 tOPV doses (1992-2006; 99% coverage); IPV-only since 2006",
+      "locator": "pp.212,215 (PDF pp.2,5)"
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "kap10_1960_1990_tot",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "NA",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "children (1960-1990 reported VAPP total)",
+      "sex_stratum": "all",
+      "row_granularity": "marginal_total",
+      "partition_axis": "kap10_1960_1990_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 90,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "FALSE",
+      "locator": "pp.211,213 (PDF pp.1,3)",
+      "notes": "Non-canonical background total: 36 (1960) + 54 (1961-1990) = 90. Of 68 virologically positive cases, 52 (76.5%) were Sabin 3. Canonical 1961-1981 totals live in estivariz_2011_hungary_mopv_bopv."
+    },
+    {
+      "obs_id": "kap10_1960_tot",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "kap10_1960_1990_tot",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "children (1960 VAPP)",
+      "sex_stratum": "all",
+      "row_granularity": "marginal_total",
+      "partition_axis": "kap10_1960_by_type",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 36,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p.213 (PDF p.3)",
+      "notes": "Non-canonical: 5 PV1 + 1 PV2 + 8 PV3 + 19 negative + 3 not tested = 36 (compare Domok 1984 citing 38 cases in 1960)."
+    },
+    {
+      "obs_id": "kap10_1960_pv1",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "kap10_1960_tot",
+      "serotype_stratum": "Sabin1",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "children (1960, 2 rec + 3 cont)",
+      "sex_stratum": "all",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "kap10_1960_by_type",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 5,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p.213 (PDF p.3)",
+      "extra": {
+        "recipient_n": 2,
+        "contact_n": 3
+      },
+      "notes": "Non-canonical 1960 breakdown."
+    },
+    {
+      "obs_id": "kap10_1960_pv2",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "kap10_1960_tot",
+      "serotype_stratum": "Sabin2",
+      "clinical_endpoint": "afp_compatible",
+      "vapp_exposure_class": "recipient",
+      "age_label_raw": "children (1960, 1 rec)",
+      "sex_stratum": "all",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "kap10_1960_by_type",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 1,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p.213 (PDF p.3)",
+      "notes": "Non-canonical 1960 breakdown."
+    },
+    {
+      "obs_id": "kap10_1960_pv3",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "kap10_1960_tot",
+      "serotype_stratum": "Sabin3",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "children (1960, 5 rec + 3 cont)",
+      "sex_stratum": "all",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "kap10_1960_by_type",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 8,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p.213 (PDF p.3)",
+      "extra": {
+        "recipient_n": 5,
+        "contact_n": 3
+      },
+      "notes": "Non-canonical 1960 breakdown."
+    },
+    {
+      "obs_id": "kap10_1960_neg",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "kap10_1960_tot",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "children (1960, negative for poliovirus)",
+      "sex_stratum": "all",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "kap10_1960_by_type",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 19,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p.213 (PDF p.3)",
+      "notes": "Non-canonical 1960 breakdown: specimens negative for poliovirus."
+    },
+    {
+      "obs_id": "kap10_1960_untested",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "kap10_1960_tot",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "children (1960, specimens not tested)",
+      "sex_stratum": "all",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "kap10_1960_by_type",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 3,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p.213 (PDF p.3)",
+      "notes": "Non-canonical 1960 breakdown: specimens not tested."
+    },
+    {
+      "obs_id": "kap10_1961_1990_tot",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "kap10_1960_1990_tot",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "children (1961-1990 VAPP)",
+      "sex_stratum": "all",
+      "row_granularity": "marginal_total",
+      "partition_axis": "kap10_1961_1990_by_type",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 54,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "FALSE",
+      "locator": "p.213 (PDF p.3)",
+      "notes": "Non-canonical overlap with estivariz_2011 (46 VAPP 1961-1981) and domok_1984 (47 VAPP 1961-1982). Sum: 3 PV1 + 7 PV2 + 44 PV3 = 54."
+    },
+    {
+      "obs_id": "kap10_1961_1990_pv1",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "kap10_1961_1990_tot",
+      "serotype_stratum": "Sabin1",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "children (1961-1990)",
+      "sex_stratum": "all",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "kap10_1961_1990_by_type",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 3,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "FALSE",
+      "locator": "p.213 (PDF p.3)",
+      "notes": "Non-canonical overlap; matches Domok 1984 (3 mOPV1), vs Estivariz 2011 (2 mOPV1)."
+    },
+    {
+      "obs_id": "kap10_1961_1990_pv2",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "kap10_1961_1990_tot",
+      "serotype_stratum": "Sabin2",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "children (1961-1990)",
+      "sex_stratum": "all",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "kap10_1961_1990_by_type",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 7,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "FALSE",
+      "locator": "p.213 (PDF p.3)",
+      "notes": "Non-canonical overlap; matches Domok 1984 (7 mOPV2), vs Estivariz 2011 (6 mOPV2)."
+    },
+    {
+      "obs_id": "kap10_1961_1990_pv3",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "parent_obs_id": "kap10_1961_1990_tot",
+      "serotype_stratum": "Sabin3",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "children (1961-1990)",
+      "sex_stratum": "all",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "kap10_1961_1990_by_type",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 44,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "FALSE",
+      "locator": "p.213 (PDF p.3)",
+      "notes": "Non-canonical overlap; exceeds Domok 1984 (35 mOPV3) and Estivariz 2011 (32 mOPV3) by 9 and 12 respectively."
+    },
+    {
+      "obs_id": "kap10_1992_2006_eipv_topv_zero",
+      "setting_id": "hu_national_1992_2006_eipv_topv",
+      "parent_obs_id": "NA",
+      "serotype_stratum": "Sabin_tOPV",
+      "clinical_endpoint": "residual_paralysis_60d",
+      "vapp_exposure_class": "recipient",
+      "age_label_raw": "primovaccinees (1992-2006, 1 eIPV at 3 mo + 5 tOPV)",
+      "age_min_yr": 0.25,
+      "sex_stratum": "all",
+      "dose_stratum": "1_eIPV_plus_5_tOPV_1992_2006",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "kap10_1992_2006_eipv_topv",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_value": 1400000,
+      "denominator_type": "opv_recipients_vaccinated",
+      "reported_rate_per_100k": 0.0,
+      "is_primary_extract": "TRUE",
+      "locator": "pp.211,215 (PDF pp.1,5)",
+      "notes": "Non-overlapping post-mOPV era (1992-2006). Zero VAPP cases among 1.4M primovaccinees under 1 eIPV + 5 tOPV schedule (99% coverage)."
+    }
+  ],
+  "human_serology": [],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "kap10_viro_u472c_18",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "target_agent": "Sabin3",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "assay_method": "Diagnostic RT-PCR and partial 5UTR plus complete VP1 sequencing",
+      "age_label_raw": "5 mo-4.5 yr (15 VAPP patients, 1960-1967)",
+      "age_min_yr": 0.42,
+      "age_max_yr": 4.5,
+      "n_positive": 18,
+      "n_tested": 18,
+      "reported_pct": 100.0,
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "printed_verbatim",
+      "sampling_design_note": "All 18 archived PV3 isolates from 15 VAPP patients (8 in 1960, 3 in 1961, 3 in 1962, 1 in 1967) carried Sabin 3-derived 5UTR U472C reversion; overlaps estivariz_2011 e11_viro_archived_pv3.",
+      "is_primary_extract": "FALSE",
+      "locator": "pp.211,213-214 (PDF pp.1,3-4),Tables 1-2",
+      "notes": "Marked non-primary nested_subcohort to avoid double-counting e11_viro_archived_pv3 in estivariz_2011."
+    }
+  ],
+  "human_cofactors_and_ve": [],
+  "case_line_lists": [
+    {
+      "case_id": "kap10_pt01",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 1 (HUN/1960-1)",
+      "person_cluster_id": "hu_kapus_p01",
+      "age_yr": 4.5,
+      "age_label_raw": "4.5 yr",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "recipient",
+      "vaccine_history": "mOPV1(+), mOPV2(-), mOPV3(+)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "PV3-VL, T+; U472C; VP1 0 nt sub",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Vas",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1960
+      }
+    },
+    {
+      "case_id": "kap10_pt02",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 2 (HUN/1960-2)",
+      "person_cluster_id": "hu_kapus_p02",
+      "age_yr": 4.0,
+      "age_label_raw": "4 yr",
+      "sex_stratum": "female",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "recipient",
+      "vaccine_history": "mOPV1(+), mOPV2(-), mOPV3(+)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "PV3-VL, T-; U472C; VP1 3 nt sub (T141A, A2897G, R286S)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Baranya",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1960
+      }
+    },
+    {
+      "case_id": "kap10_pt03",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 3 (HUN/1960-3)",
+      "person_cluster_id": "hu_kapus_p03",
+      "age_yr": 1.0,
+      "age_label_raw": "1 yr",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "recipient",
+      "vaccine_history": "mOPV1(-), mOPV2(-), mOPV3(+)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "PV3-VL, rct40 ND; U472C; VP1 2 nt sub (U2554C, K166M)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Veszprem",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1960
+      }
+    },
+    {
+      "case_id": "kap10_pt04",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 4 (HUN/1960-4A, 4B)",
+      "person_cluster_id": "hu_kapus_p04",
+      "age_yr": 0.92,
+      "age_label_raw": "11 mo",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "recipient",
+      "vaccine_history": "mOPV1(+), mOPV2(-), mOPV3(+)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "2 isolates both PV3-VL, T+, U472C; 4A VP1 1 nt (A54T), 4B VP1 2 nt (A54T, U3226C)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Szabolcs-Szatmar",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1960,
+        "n_isolates": 2
+      }
+    },
+    {
+      "case_id": "kap10_pt05",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 5 (HUN/1960-5)",
+      "person_cluster_id": "hu_kapus_p05",
+      "age_yr": 0.5,
+      "age_label_raw": "6 mo",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "contact",
+      "vaccine_history": "mOPV1(-), mOPV2(-), mOPV3(-)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "PV3-VL, T+; U472C; VP1 0 nt sub",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Fejer",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1960
+      }
+    },
+    {
+      "case_id": "kap10_pt06",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 6 (HUN/1960-6)",
+      "person_cluster_id": "hu_kapus_p06",
+      "age_yr": 0.75,
+      "age_label_raw": "9 mo",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "contact",
+      "vaccine_history": "mOPV1(+), mOPV2(-), mOPV3(-)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "PV3-VL, rct40 ND; U472C; VP1 0 nt sub",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Borsod",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1960
+      }
+    },
+    {
+      "case_id": "kap10_pt07",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 7 (HUN/1960-7A, 7B)",
+      "person_cluster_id": "hu_kapus_p07",
+      "age_yr": 0.67,
+      "age_label_raw": "8 mo",
+      "sex_stratum": "female",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "contact",
+      "vaccine_history": "mOPV1(+), mOPV2(-), mOPV3(-)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "2 isolates both PV3-VL, T+, U472C; 7A VP1 2 nt (A54V, C3244T), 7B VP1 1 nt (A54V)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Veszprem",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1960,
+        "n_isolates": 2
+      }
+    },
+    {
+      "case_id": "kap10_pt08",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 8 (HUN/1960-8)",
+      "person_cluster_id": "hu_kapus_p08",
+      "age_yr": 3.0,
+      "age_label_raw": "3 yr",
+      "sex_stratum": "female",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "recipient",
+      "vaccine_history": "mOPV1(+), mOPV2(-), mOPV3(+)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "PV3-VL, rct40 ND; U472C; VP1 5 nt sub (A54T, C2644, C2764T, G2824A, C3277T)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Baranya",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1960
+      }
+    },
+    {
+      "case_id": "kap10_pt09",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 9 (HUN/1961-1)",
+      "person_cluster_id": "hu_kapus_p09",
+      "age_yr": 0.75,
+      "age_label_raw": "9 mo",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "recipient",
+      "vaccine_history": "mOPV1(+), mOPV2(-), mOPV3(+)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "PV3-VL, T+; U472C; VP1 1 nt sub (S293P)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Bacs-Kiskun",
+        "diagnosis_raw": "Limb paresis",
+        "year": 1961
+      }
+    },
+    {
+      "case_id": "kap10_pt10",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 10 (HUN/1961-2)",
+      "person_cluster_id": "hu_kapus_p10",
+      "age_yr": 0.5,
+      "age_label_raw": "6 mo",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "recipient",
+      "vaccine_history": "mOPV1(+) ~6 wk prior to mOPV3(+); mOPV2(-)",
+      "onset_interval_days": "42 (mOPV1 to mOPV3 approx.)",
+      "isolated_serotype": "Sabin3 (3D Sabin1 recombinant)",
+      "marker_or_seq_summary": "PV3-VL, T+; U472C; VP1 0 nt sub; Sabin 3/Sabin 1 3D recombinant",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214-215 (PDF pp.2,4-5),Tables 1-2",
+      "extra": {
+        "county": "Somogy",
+        "diagnosis_raw": "Flaccid paralysis",
+        "year": 1961,
+        "recombinant_3d": "Sabin 3 / Sabin 1"
+      }
+    },
+    {
+      "case_id": "kap10_pt11",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 11 (HUN/1961-3A, 3B)",
+      "person_cluster_id": "hu_kapus_p11",
+      "age_yr": 0.92,
+      "age_label_raw": "11 mo",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "recipient",
+      "vaccine_history": "mOPV1(+), mOPV2(-), mOPV3(+)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "2 isolates both PV3-VL, T+, U472C; 3A VP1 2 nt, 3B VP1 7 nt (0.7% printed; max divergence in series)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Hajdu-Bihar",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1961,
+        "n_isolates": 2
+      }
+    },
+    {
+      "case_id": "kap10_pt12",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 12 (HUN/1962-1)",
+      "person_cluster_id": "hu_kapus_p12",
+      "age_yr": 0.92,
+      "age_label_raw": "11 mo",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "community_or_unknown",
+      "vaccine_history": "ND",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "1960s markers ND; U472C; VP1 0 nt sub",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Gyor-Sopron",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1962
+      }
+    },
+    {
+      "case_id": "kap10_pt13",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 13 (HUN/1962-2)",
+      "person_cluster_id": "hu_kapus_p13",
+      "age_yr": 0.58,
+      "age_label_raw": "7 mo",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "community_or_unknown",
+      "vaccine_history": "ND",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "1960s markers ND; U472C; VP1 0 nt sub",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Fejer",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1962
+      }
+    },
+    {
+      "case_id": "kap10_pt14",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 14 (HUN/1962-3)",
+      "person_cluster_id": "hu_kapus_p14",
+      "age_yr": 1.0,
+      "age_label_raw": "1 yr",
+      "sex_stratum": "female",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "community_or_unknown",
+      "vaccine_history": "ND",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "1960s markers ND; U472C; VP1 0 nt sub",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Tolna",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1962
+      }
+    },
+    {
+      "case_id": "kap10_pt15",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "case_label_raw": "Patient 15 (HUN/1967)",
+      "person_cluster_id": "hu_kapus_p15",
+      "age_yr": 0.42,
+      "age_label_raw": "5 mo",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "contact",
+      "vaccine_history": "mOPV1(-), mOPV2(-), mOPV3(-)",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "PV3-VL, T+/-; U472C; VP1 2 nt sub (A54V, U3130C)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "county": "Pest",
+        "diagnosis_raw": "Poliomyelitis",
+        "year": 1967
+      }
+    }
+  ],
+  "animal_and_molecular_phenotypes": [
+    {
+      "assay_id": "kap10_mol_1960_1",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1960-1",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "vp1_pct_divergence": 0.0,
+      "key_substitutions": "5UTR U472C",
+      "marker_summary": "PV3-VL, rct40+; VP1 0 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 0,
+        "genbank_pooled_range": "EU918372-EU918382, EU918384-EU918390"
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1960_2",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1960-2",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "key_substitutions": "5UTR U472C; VP1 C2863U (T141A), A2897G, G3334C (R286S)",
+      "marker_summary": "PV3-VL, rct40-; VP1 3 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 3
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1960_3",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1960-3",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing",
+      "key_substitutions": "5UTR U472C; VP1 U2554C, A2973U (K166M)",
+      "marker_summary": "PV3-VL, rct40 ND; VP1 2 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 2
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1960_4a",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1960-4A",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "key_substitutions": "5UTR U472C; VP1 G2636A (A54T)",
+      "marker_summary": "PV3-VL, rct40+; VP1 1 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 1
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1960_4b",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1960-4B",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "key_substitutions": "5UTR U472C; VP1 G2636A (A54T), U3226C",
+      "marker_summary": "PV3-VL, rct40+; VP1 2 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 2
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1960_5",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1960-5",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "vp1_pct_divergence": 0.0,
+      "key_substitutions": "5UTR U472C",
+      "marker_summary": "PV3-VL, rct40+; VP1 0 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 0
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1960_6",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1960-6",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing",
+      "vp1_pct_divergence": 0.0,
+      "key_substitutions": "5UTR U472C",
+      "marker_summary": "PV3-VL, rct40 ND; VP1 0 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 0
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1960_7a",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1960-7A",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "key_substitutions": "5UTR U472C; VP1 C2637U (A54V), C3244T",
+      "marker_summary": "PV3-VL, rct40+; VP1 2 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 2
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1960_7b",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1960-7B",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "key_substitutions": "5UTR U472C; VP1 C2637U (A54V)",
+      "marker_summary": "PV3-VL, rct40+; VP1 1 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 1
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1960_8",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1960-8",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing",
+      "key_substitutions": "5UTR U472C; VP1 G2636A (A54T), C2644, C2764T, G2824A, C3277T",
+      "marker_summary": "PV3-VL, rct40 ND; VP1 5 nt sub (C2644 mutant base omitted in print); non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 5
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1961_1",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1961-1",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "key_substitutions": "5UTR U472C; VP1 U3353C (S293P)",
+      "marker_summary": "PV3-VL, rct40+; VP1 1 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 1
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1961_2",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1961-2",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; multiplex RT-PCR recombination assay; original rct40 marker",
+      "vp1_pct_divergence": 0.0,
+      "key_substitutions": "5UTR U472C; 3D Sabin 3/Sabin 1 recombinant",
+      "marker_summary": "PV3-VL, rct40+; VP1 0 nt sub; only recombinant in series (3D matches Sabin 1, patient received mOPV1 ~6 wk before mOPV3)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214-215 (PDF pp.2,4-5),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 0,
+        "recombinant_3d": "Sabin 3 / Sabin 1"
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1961_3a",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1961-3A",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "key_substitutions": "5UTR U472C; VP1 U2783G, A3265G",
+      "marker_summary": "PV3-VL, rct40+; VP1 2 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 2
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1961_3b",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1961-3B",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "vp1_pct_divergence": 0.7,
+      "key_substitutions": "5UTR U472C; VP1 G2636A (A54T), G2796A, A3111G (R107H), U3130C, U3211C, A3229G, T3355A",
+      "marker_summary": "PV3-VL, rct40+; VP1 7 nt sub (printed 0.7% divergence, highest in series; <1% VDPV cutoff); non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 7
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1962_1",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1962-1",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing",
+      "vp1_pct_divergence": 0.0,
+      "key_substitutions": "5UTR U472C",
+      "marker_summary": "1960s markers ND; VP1 0 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 0
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1962_2",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1962-2",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing",
+      "vp1_pct_divergence": 0.0,
+      "key_substitutions": "5UTR U472C",
+      "marker_summary": "1960s markers ND; VP1 0 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 0
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1962_3",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1962-3",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing",
+      "vp1_pct_divergence": 0.0,
+      "key_substitutions": "5UTR U472C",
+      "marker_summary": "1960s markers ND; VP1 0 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 0
+      }
+    },
+    {
+      "assay_id": "kap10_mol_1967",
+      "setting_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "strain_or_isolate_id": "HUN/1967",
+      "serotype_stratum": "Sabin3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "5UTR and complete VP1 sequencing; original rct40 marker",
+      "key_substitutions": "5UTR U472C; VP1 C2637U (A54V), U3130C",
+      "marker_summary": "PV3-VL, rct40+/-; VP1 2 nt sub; non-recombinant 3D",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.212,214 (PDF pp.2,4),Tables 1-2",
+      "extra": {
+        "n_vp1_nt_sub": 2
+      }
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "disc_kap10_rct40_count",
+      "evidence_unit_id": "hu_national_1961_1991_mopv_vapp",
+      "target_table": "animal_and_molecular_phenotypes",
+      "target_row_id": "kap10_mol_1960_1",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Text p.213: among 8 isolates tested for rct40, 6 were T+, 1 T-, and 1 T+/-",
+      "recomputed_or_alt_value": "Table 1 prints 12 isolates (from 9 patients) with rct40 results: 10 T+ (7 patients), 1 T- (Pt 2), 1 T+/- (Pt 15)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "pp.212-213 (PDF pp.2-3),Table 1",
+      "notes": "Patients 4, 7, and 11 each contributed 2 T+ isolates; even counting patients gives 9 tested (7 T+, 1 T-, 1 T+/-), not 8."
+    },
+    {
+      "disc_id": "disc_kap10_nonsyn_count",
+      "evidence_unit_id": "hu_national_1961_1991_mopv_vapp",
+      "target_table": "animal_and_molecular_phenotypes",
+      "target_row_id": "kap10_mol_1960_2",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Text pp.213-214: 8 different kinds of nonsynonymous substitutions (A54T/V in 7 isolates, plus 6 other kinds in 6 isolates)",
+      "recomputed_or_alt_value": "Table 2 lists 7 distinct amino-acid changes (A54T, A54V, T141A, R286S, K166M, S293P, R107H); 5 non-A54 changes occur in 4 isolates (1960-2, 1960-3, 1961-1, 1961-3B)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "pp.213-214 (PDF pp.3-4),Table 2",
+      "notes": "Also C2644 in HUN/1960-8 omits the mutant nucleotide letter in Table 2."
+    },
+    {
+      "disc_id": "disc_kap10_vs_est11_vapp_totals",
+      "evidence_unit_id": "hu_national_1961_1991_mopv_vapp",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "kap10_1961_1990_tot",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "Kapusinszky 2010: 54 VAPP in 1961-1990 (3 PV1, 7 PV2, 44 PV3); 36 VAPP in 1960",
+      "recomputed_or_alt_value": "Estivariz 2011 (canonical 1961-1981): 46 VAPP (mOPV1=2, mOPV2=6, mOPV3=32, bOPV=5, tOPV=1); Domok 1984: 47 VAPP in 1961-1982 and 38 cases in 1960",
+      "resolution_status": "resolved_by_later_paper",
+      "locator": "p.213 (PDF p.3)",
+      "notes": "Estivariz 2011 is the canonical re-analysis of Hungary 1961-1981 archived clinical/epi records."
+    },
+    {
+      "disc_id": "disc_kap10_gyor_sopron_date",
+      "evidence_unit_id": "hu_national_1961_1991_mopv_vapp",
+      "target_table": "study_settings",
+      "target_row_id": "hu_national_1960_1990_kapusinszky_mopv3",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "Kapusinszky 2010 p.212: Gyor-Sopron tOPV campaign May-June 1960 (100,000 children 3 mo-15 yr)",
+      "recomputed_or_alt_value": "Domok 1961 BMJ pp.1410-1411: Gyor-Sopron 2 tOPV rounds Nov 3-5 and Dec 17-19, 1959",
+      "resolution_status": "open_check_needed",
+      "locator": "p.212 (PDF p.2)",
+      "notes": "Date discrepancy vs contemporary BMJ 1961 report; likely refers to a different or misdated pilot period."
+    },
+    {
+      "disc_id": "disc_kap10_c2637t_notation",
+      "evidence_unit_id": "hu_national_1961_1991_mopv_vapp",
+      "target_table": "animal_and_molecular_phenotypes",
+      "target_row_id": "kap10_mol_1960_7a",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Discussion p.214: C2637T (DNA notation)",
+      "recomputed_or_alt_value": "Table 2 p.214: C2637U (RNA notation)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.214 (PDF p.4),Table 2",
+      "notes": "Equivalent nucleotide substitution (A54V) in DNA vs RNA notation."
+    }
+  ]
+}

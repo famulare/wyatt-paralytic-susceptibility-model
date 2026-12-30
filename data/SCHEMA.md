@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Project status](../STATUS.md) · [Step B (`M3a`) retrofit audit](../m0-retrofit-audit.md) · [OA pilot primary audit](../oa-pilot-primary-audit.md) · [Multilingual bibliography](../age-serotype-exposure-bibliography.md) · [Declarative spec](../schema/atlas_schema.json) · [JSON Schema](../schema/extraction.schema.json) · [Compiler](../scripts/build_atlas.py)
 
-> **Status:** Active v2.3 kernel schema (additive upgrade adding `cofactor_outcome_endpoint` with `fecal_or_pharyngeal_shedding`, `subclinical_infection_or_seroconversion`, and `viremia`; `longitudinal_followup` timing; `digitized_from_figure_exact` and `digitized_from_figure_approx` provenance values; optional `value_provenance` on serology and virology; and optional `row_granularity` on `virological_surveillance_and_shedding` filtered in `v_virological_surveillance`). All **119** visually audited papers (`12` `M2b` pilot + `20` `M0` Step B retrofit + `39` Wave 1 Track 1 + `27` Wave 2 Track 3 + `21` Wave 3 Track 2 age/greenfield papers) in `extractions/*.json` compile deterministically via [`scripts/build_atlas.py`](../scripts/build_atlas.py) into **12 canonical plain-text CSV tables** (`data/*.csv`, **10,142 total rows**) and a gitignored **SQLite database** (`build/polio_atlas.sqlite`, `PRAGMA foreign_keys = ON`, 5 prebuilt views).
+> **Status:** Active v2.3 kernel schema (additive upgrade adding `cofactor_outcome_endpoint` with `fecal_or_pharyngeal_shedding`, `subclinical_infection_or_seroconversion`, and `viremia`; `longitudinal_followup` timing; `digitized_from_figure_exact` and `digitized_from_figure_approx` provenance values; optional `value_provenance` on serology and virology; and optional `row_granularity` on `virological_surveillance_and_shedding` filtered in `v_virological_surveillance`). All **141** visually audited papers (`12` `M2b` pilot + `20` `M0` Step B retrofit + `39` Wave 1 Track 1 + `27` Wave 2 Track 3 + `21` Wave 3 Track 2 + `22` Wave 4 Batch A Track 4 papers) in `extractions/*.json` compile deterministically via [`scripts/build_atlas.py`](../scripts/build_atlas.py) into **12 canonical plain-text CSV tables** (`data/*.csv`, **11,189 total rows**) and a gitignored **SQLite database** (`build/polio_atlas.sqlite`, `PRAGMA foreign_keys = ON`, 5 prebuilt views).
 
 ## Architecture and Source of Truth
 
@@ -46,35 +46,35 @@ Pre-policy extractions completed before Wave 4 (`M0`, `M2b`, and Waves 1–3) wi
 
 ### Core Spine and Many-to-Many Link (4 Tables)
 
-| Table | Primary key | Rows (`119` papers) | Role |
+| Table | Primary key | Rows (`141` papers) | Role |
 | --- | --- | ---: | --- |
 | [`data/sources.csv`](sources.csv) | `source_id` | 837 | Full bibliographic spine joined with `extraction_status`, `extraction_file`, `pdf_sha256`, and `pdf_page_count` |
-| [`data/evidence_units.csv`](evidence_units.csv) | `evidence_unit_id` | 471 | Typed evidence units (`discrete_event`, `surveillance_aggregation`, `multi_study_synthesis`, `case_report`, `genetic_or_family_study`): 462 primary triage units plus 9 secondary sub-paper units; `pub_year_range` tracks publication years |
-| [`data/source_evidence_unit_links.csv`](source_evidence_unit_links.csv) | `link_id` | 850 | Many-to-many join linking `sources` and `evidence_units` (`primary_triage_unit` vs. `extracted_setting_unit`) |
-| [`data/study_settings.csv`](study_settings.csv) | `setting_id` | 189 | Distinct outbreak, epidemic wave, cohort, trial, family study, or surveillance settings linked to `source_id` and `evidence_unit_id` |
+| [`data/evidence_units.csv`](evidence_units.csv) | `evidence_unit_id` | 472 | Typed evidence units (`discrete_event`, `surveillance_aggregation`, `multi_study_synthesis`, `case_report`, `genetic_or_family_study`): 462 primary triage units plus 10 secondary sub-paper units; `pub_year_range` tracks publication years |
+| [`data/source_evidence_unit_links.csv`](source_evidence_unit_links.csv) | `link_id` | 851 | Many-to-many join linking `sources` and `evidence_units` (`primary_triage_unit` vs. `extracted_setting_unit`) |
+| [`data/study_settings.csv`](study_settings.csv) | `setting_id` | 220 | Distinct outbreak, epidemic wave, cohort, trial, family study, or surveillance settings linked to `source_id` and `evidence_unit_id` |
 
 ### Optional Phenotype and Modality Tables (8 Tables)
 
-| Table | Primary key | Rows (`119` papers) | Scope |
+| Table | Primary key | Rows (`141` papers) | Scope |
 | --- | --- | ---: | --- |
-| [`data/vaccine_formulations.csv`](vaccine_formulations.csv) | `formulation_id` | 185 | Strain, manufacturer, pool/lot ID, passage history, formulation type, titer (`TCID50`), dose volume, schedule |
-| [`data/human_clinical_rates.csv`](human_clinical_rates.csv) | `obs_id` | 2512 | Age x serotype x endpoint x exposure class, with `parent_obs_id`, `row_granularity`, `partition_axis`, `is_canonical_partition`, `value_provenance`, `reported_pct` (strictly `100 * cases_n / denominator_value`), and `case_share_pct` (share of total cases) |
-| [`data/human_serology.csv`](human_serology.csv) | `sero_id` | 2114 | Strictly antibody prevalence, antibody-gap distributions, paired seroconversion, 4-fold rise, persistence, and GMT, with `row_granularity` (`atomic_stratum`, `marginal_total`, `nested_subcohort`), `subcohort_label`, and `value_provenance` |
-| [`data/virological_surveillance_and_shedding.csv`](virological_surveillance_and_shedding.csv) | `viro_id` | 1118 | Stool, throat, blood/viremia, CSF, CNS autopsy, or sewage isolation yields, carriage prevalence, positive case isolates, viremia prevalence, and shedding durations across WPV, Sabin, Cox, CHAT, Fox, VDPV, and nOPV2 targets, with `row_granularity` and `value_provenance` |
-| [`data/human_cofactors_and_ve.csv`](human_cofactors_and_ve.csv) | `exp_id` | 491 | Human 2x2 contrasts, vaccine effectiveness, onset intervals, provocation, PID, twins/family relatedness, consanguinity, household size, and HLA/host genotype with `cofactor_outcome_endpoint` (clinical plus shedding/subclinical/viremia) and explicit `contrast_design` (`cohort_denominator`, `case_control_counts`, `case_only_split`, `matched_or_sibpair`) |
-| [`data/case_line_lists.csv`](case_line_lists.csv) | `case_id` | 481 | Individual-level cases and twin/family records with cross-paper `person_cluster_id`, `family_or_pair_id`, onset interval, serotype, marker/sequence summary, and outcome |
-| [`data/animal_and_molecular_phenotypes.csv`](animal_and_molecular_phenotypes.csv) | `assay_id` | 431 | Primate and transgenic-mouse neurovirulence assays (`IC`/`IS`/`IM`/`IP`, `PD50`), in vitro markers, `GenBank`, VP1 divergence, and substitutions |
-| [`data/source_discrepancies.csv`](source_discrepancies.csv) | `disc_id` | 463 | Queryable errata log covering printed vs. recomputed values, row-sum mismatches, text/abstract conflicts, cross-paper revisions, and replaced PDFs |
+| [`data/vaccine_formulations.csv`](vaccine_formulations.csv) | `formulation_id` | 203 | Strain, manufacturer, pool/lot ID, passage history, formulation type, titer (`TCID50`), dose volume, schedule |
+| [`data/human_clinical_rates.csv`](human_clinical_rates.csv) | `obs_id` | 2839 | Age x serotype x endpoint x exposure class, with `parent_obs_id`, `row_granularity`, `partition_axis`, `is_canonical_partition`, `value_provenance`, `reported_pct` (strictly `100 * cases_n / denominator_value`), and `case_share_pct` (share of total cases) |
+| [`data/human_serology.csv`](human_serology.csv) | `sero_id` | 2213 | Strictly antibody prevalence, antibody-gap distributions, paired seroconversion, 4-fold rise, persistence, and GMT, with `row_granularity` (`atomic_stratum`, `marginal_total`, `nested_subcohort`), `subcohort_label`, and `value_provenance` |
+| [`data/virological_surveillance_and_shedding.csv`](virological_surveillance_and_shedding.csv) | `viro_id` | 1248 | Stool, throat, blood/viremia, CSF, CNS autopsy, or sewage isolation yields, carriage prevalence, positive case isolates, viremia prevalence, and shedding durations across WPV, Sabin, Cox, CHAT, Fox, VDPV, and nOPV2 targets, with `row_granularity` and `value_provenance` |
+| [`data/human_cofactors_and_ve.csv`](human_cofactors_and_ve.csv) | `exp_id` | 729 | Human 2x2 contrasts, vaccine effectiveness, onset intervals, provocation, PID, twins/family relatedness, consanguinity, household size, and HLA/host genotype with `cofactor_outcome_endpoint` (clinical plus shedding/subclinical/viremia) and explicit `contrast_design` (`cohort_denominator`, `case_control_counts`, `case_only_split`, `matched_or_sibpair`) |
+| [`data/case_line_lists.csv`](case_line_lists.csv) | `case_id` | 561 | Individual-level cases and twin/family records with cross-paper `person_cluster_id`, `family_or_pair_id`, onset interval, serotype, marker/sequence summary, and outcome |
+| [`data/animal_and_molecular_phenotypes.csv`](animal_and_molecular_phenotypes.csv) | `assay_id` | 475 | Primate and transgenic-mouse neurovirulence assays (`IC`/`IS`/`IM`/`IP`, `PD50`), in vitro markers, `GenBank`, VP1 divergence, and substitutions |
+| [`data/source_discrepancies.csv`](source_discrepancies.csv) | `disc_id` | 541 | Queryable errata log covering printed vs. recomputed values, row-sum mismatches, text/abstract conflicts, cross-paper revisions, and replaced PDFs |
 
 ## SQLite Views (`build/polio_atlas.sqlite`)
 
-| View | Purpose | Rows (`119` papers) |
+| View | Purpose | Rows (`141` papers) |
 | --- | --- | ---: |
-| `v_atomic_clinical_rates` | Canonical atomic primary clinical rows (`row_granularity = 'atomic_stratum'`, `is_primary_extract = 'TRUE'`, `is_canonical_partition = 'TRUE'`) joined to setting metadata | 703 |
-| `v_verified_serology` | Visually verified atomic primary antibody serology (`row_granularity = 'atomic_stratum'`) joined to setting metadata | 923 |
-| `v_virological_surveillance` | Primary atomic isolation yields, carriage, and shedding records (`is_primary_extract = 'TRUE'`, `row_granularity = 'atomic_stratum'`) joined to setting metadata | 631 |
-| `v_animal_nv_ladder` | Primary monkey/Tg-mouse neurovirulence and sequence-reversion records | 398 |
-| `v_open_discrepancies` | Complete source-level errata and cross-paper revision log | 463 |
+| `v_atomic_clinical_rates` | Canonical atomic primary clinical rows (`row_granularity = 'atomic_stratum'`, `is_primary_extract = 'TRUE'`, `is_canonical_partition = 'TRUE'`) joined to setting metadata | 765 |
+| `v_verified_serology` | Visually verified atomic primary antibody serology (`row_granularity = 'atomic_stratum'`) joined to setting metadata | 992 |
+| `v_virological_surveillance` | Primary atomic isolation yields, carriage, and shedding records (`is_primary_extract = 'TRUE'`, `row_granularity = 'atomic_stratum'`) joined to setting metadata | 702 |
+| `v_animal_nv_ladder` | Primary monkey/Tg-mouse neurovirulence and sequence-reversion records | 439 |
+| `v_open_discrepancies` | Complete source-level errata and cross-paper revision log | 541 |
 
 ## Commands
 
