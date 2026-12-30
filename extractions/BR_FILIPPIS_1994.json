@@ -297,7 +297,7 @@
       "reported_pct": "NA",
       "shedding_duration_days": "NA",
       "sampling_design_note": "Pre-ultracentrifugation non-polio (NP) viral isolations (259 among 1,503 two-sample + 7 among 123 one-sample). Authors note non-polio isolates include other enteric viruses.",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.514-515 (PDF pp.2-3)",
@@ -319,7 +319,7 @@
       "reported_pct": 30.0,
       "shedding_duration_days": "NA",
       "sampling_design_note": "Share of 196 vaccine poliovirus isolations typed as Sabin 1 (exact 30.61%).",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515 (PDF p.3)",
@@ -341,7 +341,7 @@
       "reported_pct": 24.0,
       "shedding_duration_days": "NA",
       "sampling_design_note": "Share of 196 vaccine poliovirus isolations typed as Sabin 2 (exact 23.98%).",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515 (PDF p.3)",
@@ -363,7 +363,7 @@
       "reported_pct": 45.0,
       "shedding_duration_days": "NA",
       "sampling_design_note": "Share of 196 vaccine poliovirus isolations typed as Sabin 3 (exact 45.41%). Most frequent serotype in 1990-1993.",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515 (PDF p.3)",
@@ -389,7 +389,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 0, "days_post_onset_max": 6 },
+      "extra": {
+        "days_post_onset_min": 0,
+        "days_post_onset_max": 6
+      },
       "notes": "Exact 61/1048 = 5.82%, printed 6%."
     },
     {
@@ -412,7 +415,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 7, "days_post_onset_max": 13 },
+      "extra": {
+        "days_post_onset_min": 7,
+        "days_post_onset_max": 13
+      },
       "notes": "Peak excretion interval in Table I."
     },
     {
@@ -435,7 +441,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 14, "days_post_onset_max": 20 },
+      "extra": {
+        "days_post_onset_min": 14,
+        "days_post_onset_max": 20
+      },
       "notes": "Exact 23/444 = 5.18%."
     },
     {
@@ -458,7 +467,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 21, "days_post_onset_max": 27 },
+      "extra": {
+        "days_post_onset_min": 21,
+        "days_post_onset_max": 27
+      },
       "notes": "Exact 10/249 = 4.02%."
     },
     {
@@ -481,7 +493,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 28, "days_post_onset_max": 34 },
+      "extra": {
+        "days_post_onset_min": 28,
+        "days_post_onset_max": 34
+      },
       "notes": "Exact 4/129 = 3.10%."
     },
     {
@@ -504,7 +519,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 35, "days_post_onset_max": 41 },
+      "extra": {
+        "days_post_onset_min": 35,
+        "days_post_onset_max": 41
+      },
       "notes": "Zero PV isolations in 50 samples."
     },
     {
@@ -527,7 +545,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 0, "days_post_onset_max": 6 },
+      "extra": {
+        "days_post_onset_min": 0,
+        "days_post_onset_max": 6
+      },
       "notes": "Exact 170/1048 = 16.22%, printed 16%."
     },
     {
@@ -550,7 +571,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 7, "days_post_onset_max": 13 },
+      "extra": {
+        "days_post_onset_min": 7,
+        "days_post_onset_max": 13
+      },
       "notes": "Exact 152/1036 = 14.67%."
     },
     {
@@ -573,7 +597,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 14, "days_post_onset_max": 20 },
+      "extra": {
+        "days_post_onset_min": 14,
+        "days_post_onset_max": 20
+      },
       "notes": "Exact 56/444 = 12.61%."
     },
     {
@@ -596,7 +623,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 21, "days_post_onset_max": 27 },
+      "extra": {
+        "days_post_onset_min": 21,
+        "days_post_onset_max": 27
+      },
       "notes": "Exact 24/249 = 9.64%."
     },
     {
@@ -619,7 +649,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 28, "days_post_onset_max": 34 },
+      "extra": {
+        "days_post_onset_min": 28,
+        "days_post_onset_max": 34
+      },
       "notes": "Exact 14/129 = 10.85%."
     },
     {
@@ -642,7 +675,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.515,Table I (PDF p.3)",
-      "extra": { "days_post_onset_min": 35, "days_post_onset_max": 41 },
+      "extra": {
+        "days_post_onset_min": 35,
+        "days_post_onset_max": 41
+      },
       "notes": "Exact 2/50 = 4.00%."
     },
     {
@@ -665,7 +701,12 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.515-516,Figs.2-3 (PDF pp.3-4)",
-      "extra": { "f1_and_f2": 61, "f1_only": 73, "f2_only": 59, "total_virus_pos": 452 },
+      "extra": {
+        "f1_and_f2": 61,
+        "f1_only": 73,
+        "f2_only": 59,
+        "total_virus_pos": 452
+      },
       "notes": "Second sample captured 59/193 (30.6%) of PV-positive cases that F1 alone would miss."
     },
     {
@@ -688,7 +729,11 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.515-516,Figs.2-3 (PDF pp.3-4)",
-      "extra": { "f1_and_f2": 165, "f1_only": 57, "f2_only": 37 },
+      "extra": {
+        "f1_and_f2": 165,
+        "f1_only": 57,
+        "f2_only": 37
+      },
       "notes": "Nested operational breakdown by sample count."
     },
     {
@@ -711,7 +756,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.515-516,Fig.4 (PDF pp.3-4)",
-      "extra": { "total_virus_pos": 10, "np_pos": 7 },
+      "extra": {
+        "total_virus_pos": 10,
+        "np_pos": 7
+      },
       "notes": "Demonstrates much lower isolation yield with single stool collection (8% vs 30% overall positivity)."
     }
   ],

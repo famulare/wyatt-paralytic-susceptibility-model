@@ -845,9 +845,9 @@
       "age_min_yr": 0,
       "age_max_yr": 4,
       "clinical_endpoint": "paralytic_all",
-      "contrast_design": "case_only_split",
-      "cases_exposed": 610,
-      "cases_unexposed": 2471,
+      "contrast_design": "cohort_denominator",
+      "cases_exposed": "NA",
+      "cases_unexposed": "NA",
       "reported_effect_measure": "pct_paralytic_among_vac_cases",
       "reported_effect_value": 46.7,
       "value_provenance": "printed_verbatim",
@@ -859,7 +859,9 @@
         "total_cases": 3081,
         "total_pct_paralytic": 68.5
       },
-      "notes": "cases_exposed and cases_unexposed are total polio cases (par + nonpar) in each vaccination group; same 10,286 cases as Table 6."
+      "notes": "cases_exposed and cases_unexposed are total polio cases (par + nonpar) in each vaccination group; same 10,286 cases as Table 6.",
+      "n_exposed_or_controls": 610,
+      "n_unexposed_or_controls": 2471
     },
     {
       "exp_id": "us56_t5_5_9",
@@ -870,9 +872,9 @@
       "age_min_yr": 5,
       "age_max_yr": 9,
       "clinical_endpoint": "paralytic_all",
-      "contrast_design": "case_only_split",
-      "cases_exposed": 1026,
-      "cases_unexposed": 1144,
+      "contrast_design": "cohort_denominator",
+      "cases_exposed": "NA",
+      "cases_unexposed": "NA",
       "reported_effect_measure": "pct_paralytic_among_vac_cases",
       "reported_effect_value": 27.2,
       "value_provenance": "printed_verbatim",
@@ -884,7 +886,9 @@
         "total_cases": 2170,
         "total_pct_paralytic": 39.7
       },
-      "notes": "Total polio cases (par + nonpar) by vaccination history."
+      "notes": "Total polio cases (par + nonpar) by vaccination history.",
+      "n_exposed_or_controls": 1026,
+      "n_unexposed_or_controls": 1144
     },
     {
       "exp_id": "us56_t5_10_14",
@@ -895,9 +899,9 @@
       "age_min_yr": 10,
       "age_max_yr": 14,
       "clinical_endpoint": "paralytic_all",
-      "contrast_design": "case_only_split",
-      "cases_exposed": 461,
-      "cases_unexposed": 939,
+      "contrast_design": "cohort_denominator",
+      "cases_exposed": "NA",
+      "cases_unexposed": "NA",
       "reported_effect_measure": "pct_paralytic_among_vac_cases",
       "reported_effect_value": 30.8,
       "value_provenance": "printed_verbatim",
@@ -909,7 +913,9 @@
         "total_cases": 1400,
         "total_pct_paralytic": 43.1
       },
-      "notes": "Total polio cases (par + nonpar) by vaccination history."
+      "notes": "Total polio cases (par + nonpar) by vaccination history.",
+      "n_exposed_or_controls": 461,
+      "n_unexposed_or_controls": 939
     },
     {
       "exp_id": "us56_t5_15_19",
@@ -920,9 +926,9 @@
       "age_min_yr": 15,
       "age_max_yr": 19,
       "clinical_endpoint": "paralytic_all",
-      "contrast_design": "case_only_split",
-      "cases_exposed": 103,
-      "cases_unexposed": 783,
+      "contrast_design": "cohort_denominator",
+      "cases_exposed": "NA",
+      "cases_unexposed": "NA",
       "reported_effect_measure": "pct_paralytic_among_vac_cases",
       "reported_effect_value": 31.1,
       "value_provenance": "printed_verbatim",
@@ -934,7 +940,9 @@
         "total_cases": 886,
         "total_pct_paralytic": 44.1
       },
-      "notes": "Total polio cases (par + nonpar) by vaccination history."
+      "notes": "Total polio cases (par + nonpar) by vaccination history.",
+      "n_exposed_or_controls": 103,
+      "n_unexposed_or_controls": 783
     },
     {
       "exp_id": "us56_t5_0_19",
@@ -945,13 +953,13 @@
       "age_min_yr": 0,
       "age_max_yr": 19,
       "clinical_endpoint": "paralytic_all",
-      "contrast_design": "case_only_split",
-      "cases_exposed": 2200,
-      "cases_unexposed": 5337,
+      "contrast_design": "cohort_denominator",
+      "cases_exposed": "NA",
+      "cases_unexposed": "NA",
       "reported_effect_measure": "pct_paralytic_among_vac_cases",
       "reported_effect_value": 33.5,
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.7 (j.p.387), Table 5",
       "extra": {
         "vac_pct_paralytic": 33.5,
@@ -959,7 +967,9 @@
         "total_cases": 7537,
         "total_pct_paralytic": 52.6
       },
-      "notes": "Subtotal across 0-19 yr."
+      "notes": "Subtotal across 0-19 yr.",
+      "n_exposed_or_controls": 2200,
+      "n_unexposed_or_controls": 5337
     },
     {
       "exp_id": "us56_t5_20p",
@@ -969,9 +979,9 @@
       "stratum_label": "20+ yr (>=1 IPV dose vs unvaccinated, pct paralytic)",
       "age_min_yr": 20,
       "clinical_endpoint": "paralytic_all",
-      "contrast_design": "case_only_split",
-      "cases_exposed": 152,
-      "cases_unexposed": 2597,
+      "contrast_design": "cohort_denominator",
+      "cases_exposed": "NA",
+      "cases_unexposed": "NA",
       "reported_effect_measure": "pct_paralytic_among_vac_cases",
       "reported_effect_value": 33.6,
       "value_provenance": "printed_verbatim",
@@ -983,7 +993,9 @@
         "total_cases": 2749,
         "total_pct_paralytic": 51.9
       },
-      "notes": "Total polio cases (par + nonpar) by vaccination history."
+      "notes": "Total polio cases (par + nonpar) by vaccination history.",
+      "n_exposed_or_controls": 152,
+      "n_unexposed_or_controls": 2597
     },
     {
       "exp_id": "us56_t5_total",
@@ -992,13 +1004,13 @@
       "cofactor_domain": "ipv_doses",
       "stratum_label": "all ages (>=1 IPV dose vs unvaccinated, pct paralytic)",
       "clinical_endpoint": "paralytic_all",
-      "contrast_design": "case_only_split",
-      "cases_exposed": 2352,
-      "cases_unexposed": 7934,
+      "contrast_design": "cohort_denominator",
+      "cases_exposed": "NA",
+      "cases_unexposed": "NA",
       "reported_effect_measure": "pct_paralytic_among_cases",
       "reported_effect_value": 33.5,
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.7 (j.p.387), Table 5",
       "extra": {
         "vac_pct_paralytic": 33.5,
@@ -1006,7 +1018,9 @@
         "total_cases": 10286,
         "total_pct_paralytic": 52.4
       },
-      "notes": "Overall total across 45 reporting jurisdictions."
+      "notes": "Overall total across 45 reporting jurisdictions.",
+      "n_exposed_or_controls": 2352,
+      "n_unexposed_or_controls": 7934
     },
     {
       "exp_id": "us56_nfip_fig6_0d",

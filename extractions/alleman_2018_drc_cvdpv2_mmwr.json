@@ -192,7 +192,7 @@
       "dose_stratum": "all",
       "row_granularity": "marginal_total",
       "partition_axis": "NA",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 25,
       "deaths_n": "NA",
@@ -741,7 +741,7 @@
       "case_id": "cd_2017_case_maniema_1",
       "setting_id": "cd_2017_vdpv_outbreaks_events",
       "case_label_raw": "Maniema cVDPV2 case 1 (Kindu)",
-      "person_cluster_id": "maniema_cvdpv2_2017",
+      "person_cluster_id": "cd_2017_maniema_kindu_case1",
       "family_or_pair_id": "NA",
       "age_yr": "NA",
       "age_label_raw": "not stated",
@@ -759,7 +759,8 @@
       "extra": {
         "onset_date": "2017-03-26",
         "province": "Maniema",
-        "health_zone": "Kindu"
+        "health_zone": "Kindu",
+        "outbreak_cluster_id": "maniema_cvdpv2_2017"
       },
       "notes": "First case of 2-case Maniema cVDPV2 outbreak."
     },
@@ -767,7 +768,7 @@
       "case_id": "cd_2017_case_maniema_2",
       "setting_id": "cd_2017_vdpv_outbreaks_events",
       "case_label_raw": "Maniema cVDPV2 case 2 (Kunda)",
-      "person_cluster_id": "maniema_cvdpv2_2017",
+      "person_cluster_id": "cd_2017_maniema_kunda_case2",
       "family_or_pair_id": "NA",
       "age_yr": "NA",
       "age_label_raw": "child (age not stated)",
@@ -785,7 +786,8 @@
       "extra": {
         "onset_date": "2017-04-18",
         "province": "Maniema",
-        "health_zone": "Kunda"
+        "health_zone": "Kunda",
+        "outbreak_cluster_id": "maniema_cvdpv2_2017"
       },
       "notes": "Second case of 2-case Maniema cVDPV2 outbreak."
     },

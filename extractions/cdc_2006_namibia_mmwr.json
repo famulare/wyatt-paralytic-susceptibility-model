@@ -456,7 +456,7 @@
       "reported_effect_measure": "fishers_exact_p",
       "reported_effect_value": 0.007,
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.1",
       "notes": "Early Fisher exact test comparing WPV confirmed vs nonpolio AFP (raw counts not printed here; see banda_2014_namibia_jid.json Table 1 for 6/10 vs 20/108, OR 6.6, p=0.003)."
     }
@@ -471,7 +471,7 @@
       "sex_stratum": "male",
       "clinical_endpoint": "afp_confirmed_polio",
       "isolated_serotype": "PV1",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.1",
       "extra": {
         "onset_date": "2006-05-06",
@@ -479,7 +479,8 @@
         "lab_confirmation_date": "2006-06-05",
         "region": "Hardap (~400 km SE of Windhoek)"
       },
-      "notes": "Unique early dates: onset May 6, hospital admission May 8, NICD WPV1 isolation reported Jun 5, 2006."
+      "notes": "Unique early dates: onset May 6, hospital admission May 8, NICD WPV1 isolation reported Jun 5, 2006.",
+      "person_cluster_id": "na_2006_hardap_index_39m"
     }
   ],
   "animal_and_molecular_phenotypes": [],

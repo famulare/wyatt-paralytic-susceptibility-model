@@ -120,7 +120,7 @@
       "age_max_yr": 5,
       "n_positive": 2,
       "n_tested": 160,
-      "reported_pct": 1.25,
+      "reported_pct": "NA",
       "sampling_design_note": "Initial healthy children stool investigation around index AFP case; 2 positives lived 4 km from case (Contact 1: 27 nt, Contact 2: 33 nt)",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table 1 (j.pp.173-174)",
@@ -138,11 +138,31 @@
       "age_max_yr": 5,
       "n_positive": 1,
       "n_tested": 300,
-      "reported_pct": 0.33,
+      "reported_pct": "NA",
       "sampling_design_note": "Aug 13-21, 2019; 6 sites (3 bordering counties + 3 bordering townships), 50 samples/site (10 per year cohort 1-5 yr); 1 positive lived 5.5 km from index case (27 nt)",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table 1 (j.pp.173-174)",
       "notes": "Denominator 300 unique to Zhou 2020 (1/300 = 0.33%; percent computed, not printed verbatim)."
+    },
+    {
+      "viro_id": "cn_z20_viro_afp_case",
+      "setting_id": "cn_sichuan_2019_cvdpv2_zhou",
+      "target_agent": "cVDPV2",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "age_label_raw": "4 yr (index AFP case)",
+      "age_min_yr": 4,
+      "age_max_yr": 4,
+      "n_positive": 1,
+      "n_tested": 1,
+      "reported_pct": "NA",
+      "sampling_design_note": "Sole Leibo County AFP index case (Table 1; corresponds to CHN23016 in Zhao 2021); 2 consecutive cVDPV2+ stools (28 nt) followed by NPEV/negative stools.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.2,Table 1 (j.p.173)",
+      "notes": "Atomic AFP-only isolate row paired with healthy-children carriage rows (cn_z20_viro_healthy_160, cn_z20_viro_healthy_300) and Zhao 2021 sewage isolate."
     }
   ],
   "human_cofactors_and_ve": [
@@ -154,16 +174,19 @@
       "stratum_label": "village_0_doses_1_5yr",
       "age_min_yr": 1,
       "age_max_yr": 5,
-      "clinical_endpoint": "afp_confirmed_polio",
+      "clinical_endpoint": "unaffected_control",
       "contrast_design": "cohort_denominator",
-      "cases_exposed": 47,
+      "cases_exposed": "NA",
       "n_exposed_or_controls": 88,
       "reported_effect_measure": "coverage_pct",
       "reported_effect_value": 53.4,
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.174)",
-      "notes": "47/88 = 53.4% unvaccinated in index village only (Zhao 2021 incorrectly gives n=252)."
+      "notes": "47/88 = 53.4% unvaccinated in index village only (Zhao 2021 incorrectly gives n=252).",
+      "extra": {
+        "n_children_in_dose_stratum": 47
+      }
     },
     {
       "exp_id": "cn_z20_cov_village_1d",
@@ -173,16 +196,19 @@
       "stratum_label": "village_1_dose_1_5yr",
       "age_min_yr": 1,
       "age_max_yr": 5,
-      "clinical_endpoint": "afp_confirmed_polio",
+      "clinical_endpoint": "unaffected_control",
       "contrast_design": "cohort_denominator",
-      "cases_exposed": 31,
+      "cases_exposed": "NA",
       "n_exposed_or_controls": 88,
       "reported_effect_measure": "coverage_pct",
       "reported_effect_value": 35.2,
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.174)",
-      "notes": "31/88 = 35.2%."
+      "notes": "31/88 = 35.2%.",
+      "extra": {
+        "n_children_in_dose_stratum": 31
+      }
     },
     {
       "exp_id": "cn_z20_cov_village_2d",
@@ -192,16 +218,19 @@
       "stratum_label": "village_2_doses_1_5yr",
       "age_min_yr": 1,
       "age_max_yr": 5,
-      "clinical_endpoint": "afp_confirmed_polio",
+      "clinical_endpoint": "unaffected_control",
       "contrast_design": "cohort_denominator",
-      "cases_exposed": 6,
+      "cases_exposed": "NA",
       "n_exposed_or_controls": 88,
       "reported_effect_measure": "coverage_pct",
       "reported_effect_value": 6.8,
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.174)",
-      "notes": "6/88 = 6.8%."
+      "notes": "6/88 = 6.8%.",
+      "extra": {
+        "n_children_in_dose_stratum": 6
+      }
     },
     {
       "exp_id": "cn_z20_cov_village_3d",
@@ -211,16 +240,19 @@
       "stratum_label": "village_3_doses_1_5yr",
       "age_min_yr": 1,
       "age_max_yr": 5,
-      "clinical_endpoint": "afp_confirmed_polio",
+      "clinical_endpoint": "unaffected_control",
       "contrast_design": "cohort_denominator",
-      "cases_exposed": 3,
+      "cases_exposed": "NA",
       "n_exposed_or_controls": 88,
       "reported_effect_measure": "coverage_pct",
       "reported_effect_value": 3.4,
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.174)",
-      "notes": "3/88 = 3.4%."
+      "notes": "3/88 = 3.4%.",
+      "extra": {
+        "n_children_in_dose_stratum": 3
+      }
     },
     {
       "exp_id": "cn_z20_cov_village_4d",
@@ -230,16 +262,19 @@
       "stratum_label": "village_4_doses_1_5yr",
       "age_min_yr": 1,
       "age_max_yr": 5,
-      "clinical_endpoint": "afp_confirmed_polio",
+      "clinical_endpoint": "unaffected_control",
       "contrast_design": "cohort_denominator",
-      "cases_exposed": 1,
+      "cases_exposed": "NA",
       "n_exposed_or_controls": 88,
       "reported_effect_measure": "coverage_pct",
       "reported_effect_value": 1.1,
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.174)",
-      "notes": "1/88 = 1.1%; sum 47+31+6+3+1 = 88."
+      "notes": "1/88 = 1.1%; sum 47+31+6+3+1 = 88.",
+      "extra": {
+        "n_children_in_dose_stratum": 1
+      }
     },
     {
       "exp_id": "cn_z20_cov_townships_ge3d",
@@ -249,16 +284,19 @@
       "stratum_label": "4_surrounding_townships_ge3_doses_lt6yr",
       "age_min_yr": 0,
       "age_max_yr": 6,
-      "clinical_endpoint": "afp_confirmed_polio",
+      "clinical_endpoint": "unaffected_control",
       "contrast_design": "cohort_denominator",
-      "cases_exposed": 106,
+      "cases_exposed": "NA",
       "n_exposed_or_controls": 164,
       "reported_effect_measure": "coverage_pct",
       "reported_effect_value": 65.0,
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.174)",
-      "notes": "Printed 65.0% (106/164); exact ratio 106/164 = 64.63% (diff 0.37 pp, logged in source_discrepancies)."
+      "notes": "Printed 65.0% (106/164); exact ratio 106/164 = 64.63% (diff 0.37 pp, logged in source_discrepancies).",
+      "extra": {
+        "n_children_in_dose_stratum": 106
+      }
     }
   ],
   "case_line_lists": [
@@ -281,7 +319,8 @@
         "paralysis_pattern": "both legs and left arm, 7d after initial symptoms",
         "serial_stools": "2019-05-07(table)/05-17(text): PV2(28nt); 05-18: PV2(28nt); 06-17: NPEV; 06-22: Neg; 06-30: NPEV; 07-07: NPEV"
       },
-      "notes": "Corresponds to CHN23016 in Zhao 2021."
+      "notes": "Corresponds to CHN23016 in Zhao 2021.",
+      "person_cluster_id": "cn_sc2019_CHN23016"
     },
     {
       "case_id": "cn_z20_contact_1",
@@ -299,7 +338,9 @@
       "extra": {
         "serial_stools": "2019-06-14: PV2(27nt); 06-27: NPEV; 07-07: NPEV; 07-15: Neg; 07-24: Neg"
       },
-      "notes": "Corresponds to CHN23018 in Zhao 2021."
+      "notes": "Corresponds to CHN23018 in Zhao 2021.",
+      "person_cluster_id": "cn_sc2019_CHN23018",
+      "family_or_pair_id": "pair_CHN23018_CHN23019"
     },
     {
       "case_id": "cn_z20_contact_2",
@@ -317,7 +358,9 @@
       "extra": {
         "serial_stools": "2019-06-27: PV2(33nt); 07-07: NPEV; 07-15: Neg; 07-24: Neg"
       },
-      "notes": "Corresponds to CHN23019 in Zhao 2021."
+      "notes": "Corresponds to CHN23019 in Zhao 2021.",
+      "person_cluster_id": "cn_sc2019_CHN23019",
+      "family_or_pair_id": "pair_CHN23018_CHN23019"
     },
     {
       "case_id": "cn_z20_healthy_child",
@@ -335,7 +378,8 @@
       "extra": {
         "serial_stools": "2019-08-18: PV2(27nt); 09-18: Neg; 09-25: Neg; 10-09: Neg; 10-18: Neg"
       },
-      "notes": "Corresponds to CHN23029H in Zhao 2021."
+      "notes": "Corresponds to CHN23029H in Zhao 2021.",
+      "person_cluster_id": "cn_sc2019_CHN23029H"
     }
   ],
   "animal_and_molecular_phenotypes": [],
@@ -405,12 +449,12 @@
       "evidence_unit_id": "cn_sichuan_2019_cvdpv2",
       "target_table": "study_settings",
       "target_row_id": "cn_sichuan_2019_cvdpv2_zhou",
-      "discrepancy_type": "row_sum_mismatch",
+      "discrepancy_type": "text_vs_table_conflict",
       "printed_value": "780,000 children vaccinated in non-selective sIPV SIAs",
       "recomputed_or_alt_value": "Liangshan alone gave 457,719 (R1) + 488,803 (R2) = 946,522 doses across 2 rounds",
       "resolution_status": "open_check_needed",
       "locator": "p.3 (j.p.174)",
-      "notes": "Printed 780,000 likely refers to unique children (or a subset) rather than total sIPV doses administered across 2 rounds plus surrounding prefectures."
+      "notes": "Printed 780,000 refers to the 6 surrounding prefectures (non-selective Dec 2019 sIPV SIA) or unique children rather than Liangshan Prefecture 2-round doses (457,719 + 488,803 = 946,522)."
     }
   ]
 }
