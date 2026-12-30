@@ -36,15 +36,51 @@
         "vaccinated_coverage_pct_7_12y": 98,
         "local_swelling_pct_printed": "0.1-0.2%",
         "table1_animal_potency_gmn_titers": {
-          "pool_4_monkeys": {"PV1": 9, "PV2": 18, "PV3": 33},
-          "pool_4_guinea_pigs_A": {"PV1": 4, "PV2": 4, "PV3": 8},
-          "pool_5_monkeys": {"PV1": 10, "PV2": 7, "PV3": 12},
-          "pool_5_guinea_pigs_A": {"PV1": 4, "PV2": 4, "PV3": 3},
-          "pool_6_monkeys": {"PV1": 24, "PV2": 55, "PV3": 13},
-          "pool_6_guinea_pigs_A": {"PV1": 6, "PV2": 11, "PV3": 3},
-          "pool_6_guinea_pigs_B_6mo_4C": {"PV1": 85, "PV2": 105, "PV3": 25},
-          "ref_vaccine_A_pittsburgh_gp_A": {"PV1": 3, "PV2": 5, "PV3": 4},
-          "ref_vaccine_A_pittsburgh_gp_B": {"PV1": 52, "PV2": 100, "PV3": 32}
+          "pool_4_monkeys": {
+            "PV1": 9,
+            "PV2": 18,
+            "PV3": 33
+          },
+          "pool_4_guinea_pigs_A": {
+            "PV1": 4,
+            "PV2": 4,
+            "PV3": 8
+          },
+          "pool_5_monkeys": {
+            "PV1": 10,
+            "PV2": 7,
+            "PV3": 12
+          },
+          "pool_5_guinea_pigs_A": {
+            "PV1": 4,
+            "PV2": 4,
+            "PV3": 3
+          },
+          "pool_6_monkeys": {
+            "PV1": 24,
+            "PV2": 55,
+            "PV3": 13
+          },
+          "pool_6_guinea_pigs_A": {
+            "PV1": 6,
+            "PV2": 11,
+            "PV3": 3
+          },
+          "pool_6_guinea_pigs_B_6mo_4C": {
+            "PV1": 85,
+            "PV2": 105,
+            "PV3": 25
+          },
+          "ref_vaccine_A_pittsburgh_gp_A": {
+            "PV1": 3,
+            "PV2": 5,
+            "PV3": 4
+          },
+          "ref_vaccine_A_pittsburgh_gp_B": {
+            "PV1": 52,
+            "PV2": 100,
+            "PV3": 32
+          }
         },
         "digitizable_figures": [
           {
@@ -534,7 +570,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.231 (PDF p.6),Fig 4",
       "extra": {
-        "post_titer_dist": {"<2": 8, "2-6": 4}
+        "post_titer_dist": {
+          "<2": 8,
+          "2-6": 4
+        }
       },
       "notes": "Printed verbatim on p.231: 'Of 12 without antibodies to any of the 3 types, only 4 developed Type 1 antibodies'."
     },
@@ -560,7 +599,11 @@
       "is_primary_extract": "TRUE",
       "locator": "p.231 (PDF p.6),Fig 4",
       "extra": {
-        "post_titer_dist": {"<2": 1, "32-64": 4, "128-256": 5}
+        "post_titer_dist": {
+          "<2": 1,
+          "32-64": 4,
+          "128-256": 5
+        }
       },
       "notes": "Reconciles identically with printed combined subtotal (0/+/0 + 0/+/+ = 9+11 / 10+12 = 20/22)."
     },
@@ -586,7 +629,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.231 (PDF p.6),Fig 4",
       "extra": {
-        "post_titer_dist": {"<2": 9, "2-6": 5}
+        "post_titer_dist": {
+          "<2": 9,
+          "2-6": 5
+        }
       },
       "notes": "Reconciles identically with printed combined subtotal (0/0/0 + 0/0/+ = 4+5 / 12+14 = 9/26)."
     },
@@ -612,7 +658,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.231 (PDF p.6),Fig 4",
       "extra": {
-        "post_titer_dist": {"<2": 1, "8-23": 1, "32-64": 4, "128-256": 6}
+        "post_titer_dist": {
+          "<2": 1,
+          "8-23": 1,
+          "32-64": 4,
+          "128-256": 6
+        }
       },
       "notes": "Reconciles identically with printed combined subtotal (0/+/0 + 0/+/+ = 9+11 / 10+12 = 20/22)."
     },
@@ -710,7 +761,11 @@
       "is_primary_extract": "TRUE",
       "locator": "p.231 (PDF p.6)",
       "extra": {
-        "serotype_breakdown": {"PV1": 2, "PV2": 1, "PV3": 1}
+        "serotype_breakdown": {
+          "PV1": 2,
+          "PV2": 1,
+          "PV3": 1
+        }
       },
       "notes": "2 PV1, 1 PV2, 1 PV3 isolated; remaining 3 patients did not excrete poliovirus."
     },
@@ -779,6 +834,18 @@
       "resolution_status": "documented_source_erratum",
       "locator": "p.233 (PDF p.8)",
       "notes": "Typesetting placeholder; Danish typesetting also uses obelus symbol (division sign) as minus sign for -12 C and dilution exponent notation."
+    },
+    {
+      "disc_id": "dk55_disc_p231_vs_fig4_prevax_counts",
+      "evidence_unit_id": "dk_national_1955_1994_ipv_opv",
+      "target_table": "human_serology",
+      "target_row_id": "dk55_post2_pv2_neg",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "p. 231 col 1 para 1: 27 PV2-neg (26/27) and 23 PV3-neg (23/23) among 48 PV1-neg",
+      "recomputed_or_alt_value": "Fig. 4 & para 2 partition: 12+14=26 PV2-neg and 12+10=22 PV3-neg",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 231 (PDF p. 6), col 1 vs Fig. 4",
+      "notes": "1-child difference each (likely preliminary undiluted typing vs serial 2-fold <1:2 cutoff)."
     }
   ]
 }

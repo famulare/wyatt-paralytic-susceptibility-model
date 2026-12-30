@@ -33,16 +33,40 @@
         "original_trial_enrolled_n": 1395,
         "analyzed_n": 728,
         "opv_formulation_labels_table1": {
-          "10_1_3": {"diarrhea": 11, "no_diarrhea": 164},
-          "10_1_6": {"diarrhea": 9, "no_diarrhea": 166},
-          "10_0.5_6": {"diarrhea": 15, "no_diarrhea": 168},
-          "20_1_6": {"diarrhea": 8, "no_diarrhea": 187}
+          "10_1_3": {
+            "diarrhea": 11,
+            "no_diarrhea": 164
+          },
+          "10_1_6": {
+            "diarrhea": 9,
+            "no_diarrhea": 166
+          },
+          "10_0.5_6": {
+            "diarrhea": 15,
+            "no_diarrhea": 168
+          },
+          "20_1_6": {
+            "diarrhea": 8,
+            "no_diarrhea": 187
+          }
         },
         "diarrhea_episodes_summary_n728": {
-          "0_episodes": {"n": 588, "pct": 81},
-          "1_episode": {"n": 126, "pct": 17},
-          "2_episodes": {"n": 14, "pct": 2},
-          "3_episodes": {"n": 0, "pct": 0},
+          "0_episodes": {
+            "n": 588,
+            "pct": 81
+          },
+          "1_episode": {
+            "n": 126,
+            "pct": 17
+          },
+          "2_episodes": {
+            "n": 14,
+            "pct": 2
+          },
+          "3_episodes": {
+            "n": 0,
+            "pct": 0
+          },
           "at_opv2_n": 43,
           "at_opv3_n": 46,
           "at_opv4_n": 65,
@@ -50,9 +74,18 @@
           "mean_stools_per_episode_approx": 5
         },
         "discordance_recent_vs_at_receipt": {
-          "opv2": {"n": 38, "pct": 5},
-          "opv3": {"n": 57, "pct": 8},
-          "opv4": {"n": 67, "pct": 9}
+          "opv2": {
+            "n": 38,
+            "pct": 5
+          },
+          "opv3": {
+            "n": 57,
+            "pct": 8
+          },
+          "opv4": {
+            "n": 67,
+            "pct": 9
+          }
         },
         "attributable_risk_after_4_doses_pct_printed": {
           "PV1": 19,
@@ -60,8 +93,16 @@
           "PV3": 30
         },
         "long_term_pv3_after_opv2_failure_pS262": {
-          "diarrhea_at_opv2_sc_by_opv4": {"n": 9, "denom": 32, "pct_printed": 28},
-          "no_diarrhea_at_opv2_sc_by_opv4": {"n": 175, "denom": 412, "pct_printed": 42}
+          "diarrhea_at_opv2_sc_by_opv4": {
+            "n": 9,
+            "denom": 32,
+            "pct_printed": 28
+          },
+          "no_diarrhea_at_opv2_sc_by_opv4": {
+            "n": 175,
+            "denom": 412,
+            "pct_printed": 42
+          }
         },
         "secondary_rotavirus_ref38_pS258": "Abstract [38] cited in intro: ~20% of infants with diarrhea had rotavirus IgA by ~18 wk; 6% PV3 SC after 4 OPV doses vs 38% without IgA.",
         "registry_year_note": "Linked to br_northeast_1986_1988_wpv3 in source_registry.csv, but PDF p.S258 specifies newborn enrollment occurred in 1989 (follow-up into 1990).",
@@ -966,7 +1007,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only"
+      },
       "notes": "Logistic regression model (Abstract/Methods call these adjusted ORs; Table 3 header prints Relative risk)."
     },
     {
@@ -986,7 +1030,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "breast feeding"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "breast feeding"
+      },
       "notes": "Logistic regression model (Abstract/Methods call these adjusted ORs; Table 3 header prints Relative risk)."
     },
     {
@@ -1006,7 +1053,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "season, maternal Ab PV3, mass campaigns"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "season, maternal Ab PV3, mass campaigns"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1026,7 +1076,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1046,7 +1099,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "breast feeding, season"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "breast feeding, season"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1066,7 +1122,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1086,7 +1145,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "breast feeding, season, maternal Ab PV3"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "breast feeding, maternal Ab PV3"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1106,7 +1168,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1126,7 +1191,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "season, maternal Ab PV3"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "season, maternal Ab PV3"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1146,7 +1214,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1166,7 +1237,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "breast feeding, season"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "breast feeding, season"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1186,7 +1260,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1206,7 +1283,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only; 1 and 2 dose diarrhea combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only; 1 and 2 dose diarrhea combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1226,7 +1306,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "season, 1 and 2 dose diarrhea combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "season, 1 and 2 dose diarrhea combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1246,7 +1329,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only; 1 and 2 dose diarrhea combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only; 1 and 2 dose diarrhea combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1266,7 +1352,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "breast feeding, maternal Ab PV3, mass campaigns, combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "breast feeding, maternal Ab PV3, combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1286,7 +1375,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "maternal Ab PV3, mass campaigns, combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "maternal Ab PV3, mass campaigns, combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1306,7 +1398,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "breast feeding, season, combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "breast feeding, season, combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1326,7 +1421,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "vaccine formulation, household OPV infant exposure"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "vaccine formulation, household OPV infant exposure"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1346,7 +1444,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "season"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "season"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1366,7 +1467,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "vaccine formulation, household OPV infant exposure"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "vaccine formulation, household OPV infant exposure"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1386,7 +1490,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "vaccine formulation"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "vaccine formulation"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1406,7 +1513,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "household OPV infant exposure"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "household OPV infant exposure"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1426,7 +1536,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "season, vaccine formulation"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "season, vaccine formulation"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1446,7 +1559,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "season, household OPV infant exposure"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "season, household OPV infant exposure"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1466,7 +1582,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "vaccine formulation"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "vaccine formulation"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1486,7 +1605,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "vaccine formulation, household OPV infant exposure"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "vaccine formulation, household OPV infant exposure"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1506,7 +1628,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "mass campaigns"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "mass campaigns"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1526,7 +1651,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "season, mass campaigns"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "season, mass campaigns"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1546,7 +1674,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "season, mass campaigns, household OPV infant exposure"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "season, mass campaigns, household OPV infant exposure"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1566,7 +1697,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only; 1 and 2 dose diarrhea combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only; 1 and 2 dose diarrhea combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1586,7 +1720,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "season, combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "season, combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1606,7 +1743,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only; combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only; combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1626,7 +1766,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "season, mass campaigns, combined, household OPV infant exposure"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "season, mass campaigns, combined, household OPV infant exposure"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1646,7 +1789,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "diarrhea only; combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "diarrhea only; combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     },
     {
@@ -1666,7 +1812,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S261,Table 3 (PDF p.4)",
-      "extra": {"table3_printed_header": "Relative risk", "covariates": "mass campaigns, combined"},
+      "extra": {
+        "table3_printed_header": "Relative risk",
+        "covariates": "mass campaigns, combined"
+      },
       "notes": "Logistic regression model (adjusted OR; Table 3 header prints Relative risk)."
     }
   ],

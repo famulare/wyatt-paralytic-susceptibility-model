@@ -33,7 +33,7 @@
         "received_date": "2003-09-29",
         "final_form_date": "2004-01-10",
         "accepted_date": "2004-02-05",
-        "overlap_note": "Same 30 VAPP cases (1989-1995) as canonical de_oliveira_2000_brazil_ije and BR_OLIVEIRA_2000A (explicitly noted p.417). Aggregate AFP/VAPP totals (4,081 AFP, 30 VAPP) are non-canonical/non-primary. Unique contributions retained primary: 30-case individual line list (Table 2), 62 compatible count, 917 AFP 1989 count, finer Table 1 age bins, Fig 1 exact annual VAPP counts, Fig 2 regional % breakdown, CSF/EMG diagnostics, and Table 3 severity OR.",
+        "overlap_note": "BR_FRIEDRICH_1995 lists 4 persistent 1990-1991 Sabin-3 VAPP cases falling inside the 20-case 1990-1995 subset of Table 2, but deterministic person_cluster_id linkage is unresolvable because Table 2 omits year, state, sex, initials, and dose number.",
         "age_summary_printed_months": {
           "all_n": 30,
           "all_min": 2,
@@ -96,10 +96,22 @@
           "emg_compatible_polio": 22
         },
         "table3_virus_severity": {
-          "P1": {"less_severe_monoplegia": 1, "more_severe_gt1_limb": 1},
-          "P2": {"less_severe_monoplegia": 6, "more_severe_gt1_limb": 3},
-          "P3": {"less_severe_monoplegia": 3, "more_severe_gt1_limb": 5},
-          "Px_mixed": {"less_severe_monoplegia": 6, "more_severe_gt1_limb": 5}
+          "P1": {
+            "less_severe_monoplegia": 1,
+            "more_severe_gt1_limb": 1
+          },
+          "P2": {
+            "less_severe_monoplegia": 6,
+            "more_severe_gt1_limb": 3
+          },
+          "P3": {
+            "less_severe_monoplegia": 3,
+            "more_severe_gt1_limb": 5
+          },
+          "Px_mixed": {
+            "less_severe_monoplegia": 6,
+            "more_severe_gt1_limb": 5
+          }
         },
         "digitizable_figures": [],
         "bucket1_figures": [
@@ -735,7 +747,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1989", "communicant_virus": "P2"},
+      "extra": {
+        "cohort_period": "1989",
+        "communicant_virus": "P2"
+      },
       "notes": "Table 2 row 1 (a-suffix denotes 1989 subset)."
     },
     {
@@ -757,7 +772,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "P3"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "P3"
+      },
       "notes": "Table 2 row 2."
     },
     {
@@ -779,7 +797,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "P3"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "P3"
+      },
       "notes": "Table 2 row 3."
     },
     {
@@ -801,7 +822,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "P2"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "P2"
+      },
       "notes": "Table 2 row 4."
     },
     {
@@ -823,7 +847,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "P3"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "P3"
+      },
       "notes": "Table 2 row 5."
     },
     {
@@ -845,7 +872,10 @@
       "pid_or_cofactor": "fever: Before and prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 6."
     },
     {
@@ -867,7 +897,12 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "stool1_virus": "P2", "stool2_virus": "P1,P2,P3", "communicant_virus": "P2"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "stool1_virus": "P2",
+        "stool2_virus": "P1,P2,P3",
+        "communicant_virus": "P2"
+      },
       "notes": "Table 2 row 7."
     },
     {
@@ -889,7 +924,12 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "stool1_virus": "P3", "stool2_virus": "P1,P2,P3", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "stool1_virus": "P3",
+        "stool2_virus": "P1,P2,P3",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 8."
     },
     {
@@ -911,7 +951,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 9."
     },
     {
@@ -933,7 +976,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 10."
     },
     {
@@ -955,7 +1001,11 @@
       "pid_or_cofactor": "fever: Prodrome; IM: Same day OPV",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "im_injection_raw": "Same day OPV", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "im_injection_raw": "Same day OPV",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 11."
     },
     {
@@ -977,7 +1027,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 12."
     },
     {
@@ -999,7 +1052,10 @@
       "pid_or_cofactor": "fever: Varicella-Zoster (timing undocumented)",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 13; footnote # notes fever associated with varicella infection with undocumented exact timing."
     },
     {
@@ -1021,7 +1077,11 @@
       "pid_or_cofactor": "fever: Prodrome; IM: Gentamicine",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "im_injection_raw": "Gentamicine", "communicant_virus": "P2"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "im_injection_raw": "Gentamicine",
+        "communicant_virus": "P2"
+      },
       "notes": "Table 2 row 14."
     },
     {
@@ -1043,7 +1103,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 15."
     },
     {
@@ -1065,7 +1128,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 16."
     },
     {
@@ -1087,7 +1153,11 @@
       "pid_or_cofactor": "fever: Prodrome; IM: Peniciline",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "im_injection_raw": "Peniciline", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "im_injection_raw": "Peniciline",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 17."
     },
     {
@@ -1109,7 +1179,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "communicant_virus": "No polio"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "communicant_virus": "No polio"
+      },
       "notes": "Table 2 row 18."
     },
     {
@@ -1131,7 +1204,12 @@
       "pid_or_cofactor": "fever: Prodrome; IM: Measle vaccine",
       "is_primary_extract": "TRUE",
       "locator": "pp.417-418,Table 2 (PDF pp.4-5)",
-      "extra": {"cohort_period": "1990-1995", "im_injection_raw": "Measle vaccine", "csf_only_isolation": true, "communicant_virus": "P3"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "im_injection_raw": "Measle vaccine",
+        "csf_only_isolation": true,
+        "communicant_virus": "P3"
+      },
       "notes": "Table 2 row 19; footnote states virus not isolated in stool, only in CSF (and P3 in a communicant)."
     },
     {
@@ -1153,7 +1231,11 @@
       "pid_or_cofactor": "fever: Prodrome; IM: TDW",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "im_injection_raw": "TDW", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "im_injection_raw": "TDW",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 20; TDW = tetanus, diphtheria, whooping-cough."
     },
     {
@@ -1175,7 +1257,13 @@
       "pid_or_cofactor": "fever: Prodrome; IM: TDW",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1990-1995", "im_injection_raw": "TDW", "stool1_virus": "P2,P3", "stool2_virus": "P2", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1990-1995",
+        "im_injection_raw": "TDW",
+        "stool1_virus": "P2,P3",
+        "stool2_virus": "P2",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 21."
     },
     {
@@ -1197,7 +1285,10 @@
       "pid_or_cofactor": "fever: Paralysis",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1989", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1989",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 22 (a-suffix denotes 1989 subset)."
     },
     {
@@ -1219,7 +1310,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1989", "communicant_virus": "P2"},
+      "extra": {
+        "cohort_period": "1989",
+        "communicant_virus": "P2"
+      },
       "notes": "Table 2 row 23 (a-suffix denotes 1989 subset)."
     },
     {
@@ -1241,7 +1335,10 @@
       "pid_or_cofactor": "fever: Paralysis",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1989", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1989",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 24 (a-suffix denotes 1989 subset)."
     },
     {
@@ -1263,7 +1360,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1989", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1989",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 25 (a-suffix denotes 1989 subset)."
     },
     {
@@ -1285,7 +1385,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1989", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1989",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 26 (a-suffix denotes 1989 subset)."
     },
     {
@@ -1307,7 +1410,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1989", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1989",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 27 (a-suffix denotes 1989 subset)."
     },
     {
@@ -1329,7 +1435,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1989", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1989",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 28 (a-suffix denotes 1989 subset)."
     },
     {
@@ -1351,7 +1460,11 @@
       "pid_or_cofactor": "fever: Prodrome; IM: First day prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1989", "im_injection_raw": "First day prodrome", "communicant_virus": "NA"},
+      "extra": {
+        "cohort_period": "1989",
+        "im_injection_raw": "First day prodrome",
+        "communicant_virus": "NA"
+      },
       "notes": "Table 2 row 29 (a-suffix denotes 1989 subset)."
     },
     {
@@ -1373,7 +1486,10 @@
       "pid_or_cofactor": "fever: Prodrome",
       "is_primary_extract": "TRUE",
       "locator": "p.418,Table 2 (PDF p.5)",
-      "extra": {"cohort_period": "1989", "communicant_virus": "P2"},
+      "extra": {
+        "cohort_period": "1989",
+        "communicant_virus": "P2"
+      },
       "notes": "Table 2 row 30 (a-suffix denotes 1989 subset)."
     }
   ],

@@ -419,15 +419,16 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 117,
-      "denominator_value": 125000,
-      "denominator_type": "resident_population",
+      "denominator_value": 875000,
+      "denominator_type": "person_years",
       "reported_rate_per_100k": 13.4,
       "reported_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "Table 1, p. 674 (PDF p. 3)",
       "extra": {
         "primary_source_id": "paul_1955_french_morocco",
-        "rate_basis": "mean annual rate per 100,000 over 7 yr (1947-1953)"
+        "rate_basis": "mean annual rate per 100,000 over 7 yr (1947-1953)",
+        "resident_population_printed": 125000
       },
       "notes": "Secondary summary of Paul & Horstmann 1955 (Ref 6). Cases are 7-yr cumulative; rate is mean annual per 100,000."
     },
@@ -442,15 +443,16 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 25,
-      "denominator_value": 530000,
-      "denominator_type": "resident_population",
+      "denominator_value": 3710000,
+      "denominator_type": "person_years",
       "reported_rate_per_100k": 0.7,
       "reported_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "Table 1, p. 674 (PDF p. 3)",
       "extra": {
         "primary_source_id": "paul_1955_french_morocco",
-        "rate_basis": "mean annual rate per 100,000 over 7 yr (1947-1953)"
+        "rate_basis": "mean annual rate per 100,000 over 7 yr (1947-1953)",
+        "resident_population_printed": 530000
       },
       "notes": "Secondary summary of Paul & Horstmann 1955 (Ref 6). Cases are 7-yr cumulative; rate is mean annual per 100,000."
     },
@@ -2979,6 +2981,54 @@
       "resolution_status": "documented_source_erratum",
       "locator": "Table 8 p. 681 & Ref. 40 p. 691 (PDF pp. 10, 20)",
       "notes": "Author surname misspelled Pentinnen in both Table 8 and Ref 40."
+    },
+    {
+      "disc_id": "nm79_disc_t1_cas_eu_py",
+      "evidence_unit_id": "global_us_epidemiology_review_1979",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "nm79_t1_cas_european_1947_53",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "117 cases, pop 125,000, avg annual rate 13.4/100k",
+      "recomputed_or_alt_value": "7-yr person-years 875,000 -> 13.37/100k",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 674 (PDF p. 3), Table 1",
+      "notes": "Cases are 7-yr cumulative (1947-53); printed rate is mean annual per 100k."
+    },
+    {
+      "disc_id": "nm79_disc_t1_cas_ma_py",
+      "evidence_unit_id": "global_us_epidemiology_review_1979",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "nm79_t1_cas_moroccan_1947_53",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "25 cases, pop 530,000, avg annual rate 0.7/100k",
+      "recomputed_or_alt_value": "7-yr person-years 3,710,000 -> 0.674/100k",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 674 (PDF p. 3), Table 1",
+      "notes": "Cases are 7-yr cumulative (1947-53); printed rate is mean annual per 100k."
+    },
+    {
+      "disc_id": "nm79_disc_t3_20_24_round",
+      "evidence_unit_id": "global_us_epidemiology_review_1979",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "nm79_t3_nyc16_20_24",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "6 per 100k (31 / 556,000)",
+      "recomputed_or_alt_value": "5.58 per 100k (integer-rounded in Table 3)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 675 (PDF p. 4), Table 3",
+      "notes": "NYC 1916 rates rounded to integers in Table 3."
+    },
+    {
+      "disc_id": "nm79_disc_t3_25p_round",
+      "evidence_unit_id": "global_us_epidemiology_review_1979",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "nm79_t3_nyc16_25p",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "3 per 100k (83 / 2,538,000)",
+      "recomputed_or_alt_value": "3.27 per 100k (integer-rounded in Table 3)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 675 (PDF p. 4), Table 3",
+      "notes": "NYC 1916 rates rounded to integers in Table 3."
     }
   ]
 }

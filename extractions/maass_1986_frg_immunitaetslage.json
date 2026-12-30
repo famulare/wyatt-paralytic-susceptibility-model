@@ -48,7 +48,7 @@
             "figure_id": "Abb. 1",
             "page": "p. 1676 (PDF p. 7)",
             "kind": "empirical_grouped_bar_chart",
-            "what_is_plotted": "Percentage of probands with trivalent antibodies (PV1+2+3, conventional neutralization) across 4 age groups (0-6, 7-14, 15-20, 21-30 yr) for DVV surveys in 1969 (n=5968), 1972 (n=2758), 1978 (n=3595), and 1983 (n=4039)",
+            "what_is_plotted": "Clustered bars of % antibody to PV1+2+3 (y-axis 0-80, ticks every 10) across DVV surveys: 1969 (0-6, 7-14 yr only, n=5968), 1972 (0-6, 7-14 yr only, n=2758), 1978 (0-6, 7-14, 21-30 yr only, skipping 15-20 yr, n=3595), and 1983 (all 4 groups 0-6, 7-14, 15-20, 21-30 yr, n=4039, already tabulated in Tab. 3 conv. means). Legend fills: open white=0-6, dense cross-hatch=7-14, diagonal hatch=15-20, sparse cross-hatch/dot=21-30.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           }
@@ -8942,9 +8942,9 @@
         "institute": "Zentrum fuer Hygiene, Universitaet Freiburg",
         "test_protocol": "extended_18_20h",
         "ci95_lo_pct": 92,
-        "ci95_hi_pct": 99
+        "ci95_hi_pct": 98
       },
-      "notes": "95% CI 92-99% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 92-98% (printed verbatim; exact Clopper-Pearson for 108/111 is 92.3-99.4%; integer count n_event not printed)."
     },
     {
       "sero_id": "de_m86_t2c_a_mean_0_6",

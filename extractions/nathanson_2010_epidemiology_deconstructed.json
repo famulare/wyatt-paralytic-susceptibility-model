@@ -434,15 +434,16 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 117,
-      "denominator_value": 125000,
-      "denominator_type": "resident_population",
+      "denominator_value": 875000,
+      "denominator_type": "person_years",
       "reported_rate_per_100k": 13.4,
       "reported_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "Table 2, p. 4 (PDF p. 4)",
       "extra": {
         "primary_source_id": "paul_1955_french_morocco",
-        "rate_basis": "mean annual rate per 100,000 over 7 yr"
+        "rate_basis": "mean annual rate per 100,000 over 7 yr",
+        "resident_population_printed": 125000
       },
       "notes": "Duplicate secondary copy of Nathanson & Martin 1979 Table 1."
     },
@@ -457,15 +458,16 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 25,
-      "denominator_value": 530000,
-      "denominator_type": "resident_population",
+      "denominator_value": 3710000,
+      "denominator_type": "person_years",
       "reported_rate_per_100k": 0.7,
       "reported_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "Table 2, p. 4 (PDF p. 4)",
       "extra": {
         "primary_source_id": "paul_1955_french_morocco",
-        "rate_basis": "mean annual rate per 100,000 over 7 yr"
+        "rate_basis": "mean annual rate per 100,000 over 7 yr",
+        "resident_population_printed": 530000
       },
       "notes": "Duplicate secondary copy of Nathanson & Martin 1979 Table 1."
     },
@@ -2196,6 +2198,30 @@
       "resolution_status": "documented_source_erratum",
       "locator": "Table 2, p. 4 (PDF p. 4)",
       "notes": "Equivalent for integer years; minor presentation update."
+    },
+    {
+      "disc_id": "nk10_disc_t2_cas_eu_py",
+      "evidence_unit_id": "global_epidemiology_review_2010",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "nk10_t2_cas_european_1947_53",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "117 cases, pop 125,000, avg annual rate 13.4/100k",
+      "recomputed_or_alt_value": "7-yr person-years 875,000 -> 13.37/100k",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 4 (PDF p. 4), Table 2",
+      "notes": "Secondary copy of Nathanson & Martin 1979 Table 1."
+    },
+    {
+      "disc_id": "nk10_disc_t2_cas_ma_py",
+      "evidence_unit_id": "global_epidemiology_review_2010",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "nk10_t2_cas_moroccan_1947_53",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "25 cases, pop 530,000, avg annual rate 0.7/100k",
+      "recomputed_or_alt_value": "7-yr person-years 3,710,000 -> 0.674/100k",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 4 (PDF p. 4), Table 2",
+      "notes": "Secondary copy of Nathanson & Martin 1979 Table 1."
     }
   ]
 }

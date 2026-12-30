@@ -34,29 +34,135 @@
         "pdf_extra_page_note": "PDF p.1 (j.p.224) is an unrelated Hoechst do Brasil prize regulation (Premio Prof. Jose Rodrigues da Silva). Article spans PDF pp.2-5 (j.pp.225-228).",
         "overlap_note": "Same br_rio_1968_1969_opv_trial cohort as BR_SCHATZMAYR_1969. Seroconversion rates, baseline triple-neg/pos counts, and vaccine formulation are owned by BR_SCHATZMAYR_1969 (not duplicated here). BR_SCHATZMAYR_1970 uniquely owns the 6 quantitative GMT/titer distribution rows (Tabela I) and baseline non-polio enterovirus antibody prevalence (Tabela II).",
         "tabela1_titer_distributions": {
-          "titers": ["<1/8", "1/8", "1/16", "1/32", "1/64", "1/128", "1/256", "1/512", "1/1024"],
-          "PV1_2nd_bleed": [17, 2, 11, 10, 4, 2, 0, 0, 0],
-          "PV1_3rd_bleed": [9, 2, 5, 3, 4, 5, 0, 0, 0],
-          "PV2_2nd_bleed": [1, 3, 28, 13, 6, 1, 0, 0, 0],
-          "PV2_3rd_bleed": [1, 1, 7, 7, 6, 2, 4, 1, 0],
-          "PV3_2nd_bleed": [29, 7, 15, 10, 6, 1, 0, 0, 0],
-          "PV3_3rd_bleed": [19, 4, 3, 5, 3, 2, 1, 0, 1]
+          "titers": [
+            "<1/8",
+            "1/8",
+            "1/16",
+            "1/32",
+            "1/64",
+            "1/128",
+            "1/256",
+            "1/512",
+            "1/1024"
+          ],
+          "PV1_2nd_bleed": [
+            17,
+            2,
+            11,
+            10,
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "PV1_3rd_bleed": [
+            9,
+            2,
+            5,
+            3,
+            4,
+            5,
+            0,
+            0,
+            0
+          ],
+          "PV2_2nd_bleed": [
+            1,
+            3,
+            28,
+            13,
+            6,
+            1,
+            0,
+            0,
+            0
+          ],
+          "PV2_3rd_bleed": [
+            1,
+            1,
+            7,
+            7,
+            6,
+            2,
+            4,
+            1,
+            0
+          ],
+          "PV3_2nd_bleed": [
+            29,
+            7,
+            15,
+            10,
+            6,
+            1,
+            0,
+            0,
+            0
+          ],
+          "PV3_3rd_bleed": [
+            19,
+            4,
+            3,
+            5,
+            3,
+            2,
+            1,
+            0,
+            1
+          ]
         },
         "tabela2_npev_baseline_seroprevalence_pct": {
           "denominator_n_printed": null,
           "note": "Pre-vaccination 1st-collection sera tested; denominator n not printed. Every pair sums to 100.0%. No child lacked antibody to all 12 tested NPEVs.",
-          "ECHO_1": { "le_1_8_pct": 84.3, "gt_1_8_pct": 15.7 },
-          "ECHO_9": { "le_1_8_pct": 79.8, "gt_1_8_pct": 20.2 },
-          "ECHO_11": { "le_1_8_pct": 65.8, "gt_1_8_pct": 34.2 },
-          "ECHO_16": { "le_1_8_pct": 78.2, "gt_1_8_pct": 21.8 },
-          "ECHO_19": { "le_1_8_pct": 64.5, "gt_1_8_pct": 35.5 },
-          "ECHO_30": { "le_1_8_pct": 94.7, "gt_1_8_pct": 5.3 },
-          "Coxsackie_B1": { "le_1_8_pct": 88.2, "gt_1_8_pct": 11.8 },
-          "Coxsackie_B2": { "le_1_8_pct": 75.5, "gt_1_8_pct": 24.5 },
-          "Coxsackie_B3": { "le_1_8_pct": 93.2, "gt_1_8_pct": 6.8 },
-          "Coxsackie_B4": { "le_1_8_pct": 83.6, "gt_1_8_pct": 16.4 },
-          "Coxsackie_B5": { "le_1_8_pct": 89.0, "gt_1_8_pct": 11.0 },
-          "Coxsackie_B6": { "le_1_8_pct": 98.8, "gt_1_8_pct": 1.2 }
+          "ECHO_1": {
+            "le_1_8_pct": 84.3,
+            "gt_1_8_pct": 15.7
+          },
+          "ECHO_9": {
+            "le_1_8_pct": 79.8,
+            "gt_1_8_pct": 20.2
+          },
+          "ECHO_11": {
+            "le_1_8_pct": 65.8,
+            "gt_1_8_pct": 34.2
+          },
+          "ECHO_16": {
+            "le_1_8_pct": 78.2,
+            "gt_1_8_pct": 21.8
+          },
+          "ECHO_19": {
+            "le_1_8_pct": 64.5,
+            "gt_1_8_pct": 35.5
+          },
+          "ECHO_30": {
+            "le_1_8_pct": 94.7,
+            "gt_1_8_pct": 5.3
+          },
+          "Coxsackie_B1": {
+            "le_1_8_pct": 88.2,
+            "gt_1_8_pct": 11.8
+          },
+          "Coxsackie_B2": {
+            "le_1_8_pct": 75.5,
+            "gt_1_8_pct": 24.5
+          },
+          "Coxsackie_B3": {
+            "le_1_8_pct": 93.2,
+            "gt_1_8_pct": 6.8
+          },
+          "Coxsackie_B4": {
+            "le_1_8_pct": 83.6,
+            "gt_1_8_pct": 16.4
+          },
+          "Coxsackie_B5": {
+            "le_1_8_pct": 89.0,
+            "gt_1_8_pct": 11.0
+          },
+          "Coxsackie_B6": {
+            "le_1_8_pct": 98.8,
+            "gt_1_8_pct": 1.2
+          }
         },
         "digitizable_figures": []
       },
@@ -83,11 +189,20 @@
       "gmt": 30,
       "subcohort_label": "2nd collection (post-2 doses tOPV, baseline <1:8, titer >1:8)",
       "sampling_design_note": "Footnote (2): GMT includes only sera with titer >1:8 (n=27). Full column: 17 (<1/8), 2 (1/8), 27 (>1/8); total 46 of 52 baseline neg.",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.226,Tabela I (PDF p.3)",
-      "extra": { "dose_count": 2, "n_lt_1_8": 17, "n_eq_1_8": 2, "n_ge_1_8": 29, "n_gt_1_8": 27, "n_column_total": 46, "recomputed_gmt_gt_1_8": 29.63, "recomputed_gmt_ge_1_8": 27.07 },
+      "extra": {
+        "dose_count": 2,
+        "n_lt_1_8": 17,
+        "n_eq_1_8": 2,
+        "n_ge_1_8": 29,
+        "n_gt_1_8": 27,
+        "n_column_total": 46,
+        "recomputed_gmt_gt_1_8": 29.63,
+        "recomputed_gmt_ge_1_8": 27.07
+      },
       "notes": "Unique quantitative GMT (not in BR_SCHATZMAYR_1969). Matches recomputed >1:8 GMT (29.63 -> 30)."
     },
     {
@@ -111,7 +226,16 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.226,Tabela I (PDF p.3)",
-      "extra": { "dose_count": 3, "n_lt_1_8": 9, "n_eq_1_8": 2, "n_ge_1_8": 19, "n_gt_1_8": 17, "n_column_total": 28, "recomputed_gmt_gt_1_8": 46.19, "recomputed_gmt_ge_1_8": 38.40 },
+      "extra": {
+        "dose_count": 3,
+        "n_lt_1_8": 9,
+        "n_eq_1_8": 2,
+        "n_ge_1_8": 19,
+        "n_gt_1_8": 17,
+        "n_column_total": 28,
+        "recomputed_gmt_gt_1_8": 46.19,
+        "recomputed_gmt_ge_1_8": 38.4
+      },
       "notes": "Unique quantitative GMT (not in BR_SCHATZMAYR_1969). Matches recomputed >1:8 GMT (46.19 -> 46)."
     },
     {
@@ -131,11 +255,20 @@
       "gmt": 24,
       "subcohort_label": "2nd collection (post-2 doses tOPV, baseline <1:8, titer >1:8)",
       "sampling_design_note": "Footnote (2): GMT includes only sera with titer >1:8 (n=48). Full column: 1 (<1/8), 3 (1/8), 48 (>1/8); total 52 of 66 baseline neg.",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.226,Tabela I (PDF p.3)",
-      "extra": { "dose_count": 2, "n_lt_1_8": 1, "n_eq_1_8": 3, "n_ge_1_8": 51, "n_gt_1_8": 48, "n_column_total": 52, "recomputed_gmt_gt_1_8": 23.97, "recomputed_gmt_ge_1_8": 22.47 },
+      "extra": {
+        "dose_count": 2,
+        "n_lt_1_8": 1,
+        "n_eq_1_8": 3,
+        "n_ge_1_8": 51,
+        "n_gt_1_8": 48,
+        "n_column_total": 52,
+        "recomputed_gmt_gt_1_8": 23.97,
+        "recomputed_gmt_ge_1_8": 22.47
+      },
       "notes": "Unique quantitative GMT (not in BR_SCHATZMAYR_1969). Matches recomputed >1:8 GMT (23.97 -> 24)."
     },
     {
@@ -159,7 +292,16 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.226,Tabela I (PDF p.3)",
-      "extra": { "dose_count": 3, "n_lt_1_8": 1, "n_eq_1_8": 1, "n_ge_1_8": 28, "n_gt_1_8": 27, "n_column_total": 29, "recomputed_gmt_gt_1_8": 52.12, "recomputed_gmt_ge_1_8": 48.74 },
+      "extra": {
+        "dose_count": 3,
+        "n_lt_1_8": 1,
+        "n_eq_1_8": 1,
+        "n_ge_1_8": 28,
+        "n_gt_1_8": 27,
+        "n_column_total": 29,
+        "recomputed_gmt_gt_1_8": 52.12,
+        "recomputed_gmt_ge_1_8": 48.74
+      },
       "notes": "See disc_br_s70_t1_pv2_3d_gmt_58_vs_52 (printed 58 vs recomputed 52.12)."
     },
     {
@@ -179,11 +321,20 @@
       "gmt": 27,
       "subcohort_label": "2nd collection (post-2 doses tOPV, baseline <1:8, titer >1:8)",
       "sampling_design_note": "Footnote (2): GMT includes only sera with titer >1:8 (n=32). Full column: 29 (<1/8), 7 (1/8), 32 (>1/8); total 68 of 77 baseline neg.",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.226,Tabela I (PDF p.3)",
-      "extra": { "dose_count": 2, "n_lt_1_8": 29, "n_eq_1_8": 7, "n_ge_1_8": 39, "n_gt_1_8": 32, "n_column_total": 68, "recomputed_gmt_gt_1_8": 27.50, "recomputed_gmt_ge_1_8": 22.03 },
+      "extra": {
+        "dose_count": 2,
+        "n_lt_1_8": 29,
+        "n_eq_1_8": 7,
+        "n_ge_1_8": 39,
+        "n_gt_1_8": 32,
+        "n_column_total": 68,
+        "recomputed_gmt_gt_1_8": 27.5,
+        "recomputed_gmt_ge_1_8": 22.03
+      },
       "notes": "Unique quantitative GMT (not in BR_SCHATZMAYR_1969). Matches recomputed >1:8 GMT (27.50 -> 27)."
     },
     {
@@ -207,7 +358,16 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.226,Tabela I (PDF p.3)",
-      "extra": { "dose_count": 3, "n_lt_1_8": 19, "n_eq_1_8": 4, "n_ge_1_8": 19, "n_gt_1_8": 15, "n_column_total": 38, "recomputed_gmt_gt_1_8": 55.72, "recomputed_gmt_ge_1_8": 37.03 },
+      "extra": {
+        "dose_count": 3,
+        "n_lt_1_8": 19,
+        "n_eq_1_8": 4,
+        "n_ge_1_8": 19,
+        "n_gt_1_8": 15,
+        "n_column_total": 38,
+        "recomputed_gmt_gt_1_8": 55.72,
+        "recomputed_gmt_ge_1_8": 37.03
+      },
       "notes": "Unique quantitative GMT (not in BR_SCHATZMAYR_1969). Matches recomputed >1:8 GMT (55.72 -> 56)."
     }
   ],

@@ -36,8 +36,17 @@
         "published_online": "2018-06-21",
         "sampling_year": 2009,
         "pdf_note": "PDF p.1 is Taylor & Francis cover sheet; journal pp.2248-2253 correspond to PDF pp.2-7.",
-        "sex_counts": {"female": 161, "male": 167, "total": 328},
-        "age_summary": {"min_yr": 0, "max_yr": 88, "mean_yr": 38, "median_yr": 35},
+        "sex_counts": {
+          "female": 161,
+          "male": 167,
+          "total": 328
+        },
+        "age_summary": {
+          "min_yr": 0,
+          "max_yr": 88,
+          "mean_yr": 38,
+          "median_yr": 35
+        },
         "n_event_basis": "Table 1 prints percentages and n_tested only; every printed percentage maps uniquely to an exact integer numerator (max rounding error 0.049%), and all 5 pediatric sub-rows sum exactly to the printed 0-14 row across all 5 columns (PV1=67, PV2=68, PV3=51, triple+=47, triple-=17).",
         "inferred_schedules_table2": {
           "lt1_yr": "born 2009: IPV, none or <3 doses",
@@ -50,8 +59,18 @@
           "gt65_yr": "born <=1943: pre-vaccine era"
         },
         "cited_background_studies": {
-          "patti_2008_florence_2005_2006": {"age": "0-14 yr", "pv1_pct": 93.2, "pv2_pct": 94.3, "pv3_pct": 90.9, "ref": "Ann Ig Med Prev 2008;20(3):15-22"},
-          "santopadre_1963_tuscany": {"triple_pos_1_5_yr_pct": 50, "triple_pos_21_22_yr_pct": 76, "ref": "Riv Ital Ig 1963;23:283-295"}
+          "patti_2008_florence_2005_2006": {
+            "age": "0-14 yr",
+            "pv1_pct": 93.2,
+            "pv2_pct": 94.3,
+            "pv3_pct": 90.9,
+            "ref": "Ann Ig Med Prev 2008;20(3):15-22"
+          },
+          "santopadre_1963_tuscany": {
+            "triple_pos_1_5_yr_pct": 50,
+            "triple_pos_21_22_yr_pct": 76,
+            "ref": "Riv Ital Ig 1963;23:283-295"
+          }
         },
         "overlap_note": "Tafuri et al. 2023 meta-analysis included this study but erroneously summed the 0-14 subtotal row (n=90) on top of all 8 atomic rows (n=328), reporting n=418 and inflating seronegatives from [81, 101, 177] to [104, 123, 216].",
         "digitizable_figures": [],
@@ -1071,10 +1090,15 @@
       "age_max_yr": 1,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 9,
+      "n_tested": 4,
       "gmt": 29.8,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 9
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv1_1_4",
@@ -1089,10 +1113,15 @@
       "age_max_yr": 4,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 21,
+      "n_tested": 18,
       "gmt": 35.6,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 21
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv1_5_7",
@@ -1107,10 +1136,15 @@
       "age_max_yr": 7,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 17,
+      "n_tested": 10,
       "gmt": 40.8,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 17
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv1_8_10",
@@ -1125,10 +1159,15 @@
       "age_max_yr": 10,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 20,
+      "n_tested": 16,
       "gmt": 44.3,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 20
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv1_11_14",
@@ -1143,10 +1182,15 @@
       "age_max_yr": 14,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 23,
+      "n_tested": 19,
       "gmt": 32.5,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 23
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv1_0_14",
@@ -1160,12 +1204,16 @@
       "age_min_yr": 0,
       "age_max_yr": 14,
       "row_granularity": "marginal_total",
-      "subcohort_label": "pediatric subtotal",
+      "subcohort_label": "protective >=1:8 subset",
       "value_provenance": "printed_verbatim",
-      "n_tested": 90,
+      "n_tested": 67,
       "gmt": 36.2,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 90
+      },
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv1_15_43",
@@ -1180,10 +1228,15 @@
       "age_max_yr": 43,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 99,
+      "n_tested": 78,
       "gmt": 28.1,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 99
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv1_44_65",
@@ -1198,10 +1251,15 @@
       "age_max_yr": 65,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 71,
+      "n_tested": 57,
       "gmt": 34.5,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 71
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv1_gt65",
@@ -1216,10 +1274,15 @@
       "age_max_yr": 88,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 68,
+      "n_tested": 45,
       "gmt": 47.2,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 68
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv2_lt1",
@@ -1234,10 +1297,15 @@
       "age_max_yr": 1,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 9,
+      "n_tested": 2,
       "gmt": 192.0,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 9
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv2_1_4",
@@ -1252,10 +1320,15 @@
       "age_max_yr": 4,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 21,
+      "n_tested": 19,
       "gmt": 81.2,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 21
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv2_5_7",
@@ -1270,10 +1343,15 @@
       "age_max_yr": 7,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 17,
+      "n_tested": 9,
       "gmt": 189.2,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 17
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv2_8_10",
@@ -1291,7 +1369,12 @@
       "n_tested": 20,
       "gmt": 70.6,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 20
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv2_11_14",
@@ -1306,10 +1389,15 @@
       "age_max_yr": 14,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 23,
+      "n_tested": 18,
       "gmt": 39.7,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 23
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv2_0_14",
@@ -1323,12 +1411,16 @@
       "age_min_yr": 0,
       "age_max_yr": 14,
       "row_granularity": "marginal_total",
-      "subcohort_label": "pediatric subtotal",
+      "subcohort_label": "protective >=1:8 subset",
       "value_provenance": "printed_verbatim",
-      "n_tested": 90,
+      "n_tested": 68,
       "gmt": 72.1,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 90
+      },
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv2_15_43",
@@ -1343,10 +1435,15 @@
       "age_max_yr": 43,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 99,
+      "n_tested": 63,
       "gmt": 28.1,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 99
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv2_44_65",
@@ -1361,10 +1458,15 @@
       "age_max_yr": 65,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 71,
+      "n_tested": 54,
       "gmt": 45.1,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 71
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv2_gt65",
@@ -1379,10 +1481,15 @@
       "age_max_yr": 88,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 68,
+      "n_tested": 42,
       "gmt": 42.7,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 68
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv3_lt1",
@@ -1397,10 +1504,15 @@
       "age_max_yr": 1,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 9,
+      "n_tested": 2,
       "gmt": 256.0,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 9
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv3_1_4",
@@ -1415,10 +1527,15 @@
       "age_max_yr": 4,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 21,
+      "n_tested": 16,
       "gmt": 111.5,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 21
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv3_5_7",
@@ -1433,10 +1550,15 @@
       "age_max_yr": 7,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 17,
+      "n_tested": 9,
       "gmt": 155.3,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 17
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv3_8_10",
@@ -1451,10 +1573,15 @@
       "age_max_yr": 10,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 20,
+      "n_tested": 15,
       "gmt": 34.0,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 20
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv3_11_14",
@@ -1469,10 +1596,15 @@
       "age_max_yr": 14,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 23,
+      "n_tested": 9,
       "gmt": 19.6,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 23
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv3_0_14",
@@ -1486,12 +1618,16 @@
       "age_min_yr": 0,
       "age_max_yr": 14,
       "row_granularity": "marginal_total",
-      "subcohort_label": "pediatric subtotal",
+      "subcohort_label": "protective >=1:8 subset",
       "value_provenance": "printed_verbatim",
-      "n_tested": 90,
+      "n_tested": 51,
       "gmt": 63.3,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 90
+      },
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv3_15_43",
@@ -1506,10 +1642,15 @@
       "age_max_yr": 43,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 99,
+      "n_tested": 38,
       "gmt": 21.6,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 99
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv3_44_65",
@@ -1524,10 +1665,15 @@
       "age_max_yr": 65,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 71,
+      "n_tested": 32,
       "gmt": 29.3,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 71
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     },
     {
       "sero_id": "it_gia18_gmt_pv3_gt65",
@@ -1542,10 +1688,15 @@
       "age_max_yr": 88,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "n_tested": 68,
+      "n_tested": 30,
       "gmt": 36.7,
       "is_primary_extract": "TRUE",
-      "locator": "p.2250 Table 1 (PDF p.4)"
+      "locator": "p.2250 Table 1 (PDF p.4)",
+      "extra": {
+        "n_screened_stratum": 68
+      },
+      "subcohort_label": "protective >=1:8 subset",
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
     }
   ],
   "virological_surveillance_and_shedding": [],
