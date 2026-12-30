@@ -34,9 +34,13 @@
         "overlap_note": "Sub-cohort of 4 officially classified VAPP cases falls inside the 1989-1995 canonical totals in de_oliveira_2000_brazil_ije; clinical rate rows kept non-canonical while individual patient line list and nt 472 reversion data are retained primary. BR_FRIEDRICH_1997 summarizes this series qualitatively with zero named cases.",
         "last_wpv_statement_p199": "No WPV2 paralytic cases in last 9 years; no WPV1/WPV3 paralytic cases in last 4 years",
         "bio_safety_framing": "Non-procedural epidemiological and canonical attenuation-site summary only; raw 5-NCR sequence alignment (Fig. 1) and passage/sequencing protocols omitted.",
-        "digitizable_figures": [],
         "bucket4_figures": [
-          "Fig. 1 (p.3/j.p.197): partial 5-NCR alignment (nt 469-545 approx) of 8 isolates vs Sabin 3 (excluded per non-procedural framing; canonical nt 472 and pairing site nt 537 summarized in table)"
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 197 (PDF p. 3)",
+            "reason": "Bucket 4: partial 5-NCR nucleotide sequence alignment (approx nt 469-545) of 8 isolates vs Sabin 3; canonical nt 472 and nt 537 findings are already summarized in Table 1 / extraction JSON. Reclassified from legacy existing_fig_entries bucket4_figures string.",
+            "note": ""
+          }
         ]
       },
       "notes": "Provides individual patient initials, ages, dose numbers, dates, states, clinical syndromes, and Sabin 3 nt 472 status for 8 Brazilian isolates from 1990-1992."
@@ -355,7 +359,10 @@
       "marker_summary": "Reverted at nt 472 (U->C); nt 537 unchanged; official VAPP (persistent paralysis), RS/90",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-4,Table 1,Fig. 1 (j.pp.196-198)",
-      "extra": { "nt472_status": "reverted_C", "syndrome": "VAPP_persistent" },
+      "extra": {
+        "nt472_status": "reverted_C",
+        "syndrome": "VAPP_persistent"
+      },
       "notes": "Zero other substitutions in sequenced 5-NCR window."
     },
     {
@@ -369,7 +376,10 @@
       "marker_summary": "Reverted at nt 472 (U->C); nt 537 unchanged; official VAPP (persistent paralysis), AM/90",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-4,Table 1,Fig. 1 (j.pp.196-198)",
-      "extra": { "nt472_status": "reverted_C", "syndrome": "VAPP_persistent" },
+      "extra": {
+        "nt472_status": "reverted_C",
+        "syndrome": "VAPP_persistent"
+      },
       "notes": "Zero other substitutions in sequenced 5-NCR window."
     },
     {
@@ -383,7 +393,10 @@
       "marker_summary": "Reverted at nt 472 (U->C); nt 537 unchanged; official VAPP (persistent paralysis), AL/90",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-4,Table 1,Fig. 1 (j.pp.196-198)",
-      "extra": { "nt472_status": "reverted_C", "syndrome": "VAPP_persistent" },
+      "extra": {
+        "nt472_status": "reverted_C",
+        "syndrome": "VAPP_persistent"
+      },
       "notes": "Zero other substitutions in sequenced 5-NCR window."
     },
     {
@@ -397,7 +410,10 @@
       "marker_summary": "Reverted at nt 472 (U->C); nt 537 unchanged; official VAPP (persistent paralysis), RJ/91",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-4,Table 1,Fig. 1 (j.pp.196-198)",
-      "extra": { "nt472_status": "reverted_C", "syndrome": "VAPP_persistent" },
+      "extra": {
+        "nt472_status": "reverted_C",
+        "syndrome": "VAPP_persistent"
+      },
       "notes": "Zero other substitutions in sequenced 5-NCR window."
     },
     {
@@ -411,7 +427,10 @@
       "marker_summary": "Reverted at nt 472 (U->C); nt 537 unchanged; GBS (transient paralysis), ES/91",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-4,Table 1,Fig. 1 (j.pp.196-198)",
-      "extra": { "nt472_status": "reverted_C", "syndrome": "GBS" },
+      "extra": {
+        "nt472_status": "reverted_C",
+        "syndrome": "GBS"
+      },
       "notes": "Zero other substitutions in sequenced 5-NCR window."
     },
     {
@@ -425,7 +444,10 @@
       "marker_summary": "Retained attenuating nt 472-U even 136 days post-single dose; nt 537 unchanged; transverse myelitis (transient paralysis), MA/92",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-4,Table 1,Fig. 1 (j.pp.196-198)",
-      "extra": { "nt472_status": "retained_U", "syndrome": "transverse_myelitis" },
+      "extra": {
+        "nt472_status": "retained_U",
+        "syndrome": "transverse_myelitis"
+      },
       "notes": "Notable exception to strong gut selection against nt 472-U."
     },
     {
@@ -439,7 +461,10 @@
       "marker_summary": "Reverted at nt 472 (U->C); nt 537 unchanged; transient facial paralysis, BA/90",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-4,Table 1,Fig. 1 (j.pp.196-198)",
-      "extra": { "nt472_status": "reverted_C", "syndrome": "facial_paralysis" },
+      "extra": {
+        "nt472_status": "reverted_C",
+        "syndrome": "facial_paralysis"
+      },
       "notes": "Zero other substitutions in sequenced 5-NCR window."
     },
     {
@@ -453,7 +478,10 @@
       "marker_summary": "Reverted at nt 472 (U->C); nt 537 unchanged; healthy vaccinee, PR/91",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-4,Table 1,Fig. 1 (j.pp.196-198)",
-      "extra": { "nt472_status": "reverted_C", "syndrome": "healthy_vaccinee" },
+      "extra": {
+        "nt472_status": "reverted_C",
+        "syndrome": "healthy_vaccinee"
+      },
       "notes": "Healthy vaccinee control showing rapid reversion by day 9 post-dose 4."
     }
   ],

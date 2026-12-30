@@ -52,7 +52,25 @@
           },
           "sum_approx": 35,
           "note": "6-10 bar visually ~13.3, 16-20 ~2.9, 0-5 ~0.9; sum ~35 vs N=38 cohort; label overlap at 30"
-        }
+        },
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 99 (PDF p. 2)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Age distribution histogram of Italian XLA patients at stool collection (bins 0-5, 6-10, 11-15, 16-20, 21-25, 26-30, 30-35 yr; y-axis 0-14). Note visual bar sum approx 35 vs N=38 cohort described in text.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 100 (PDF p. 3)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "3D grouped bar chart of neutralizing polio antibody titers (<8, 8-16, >16) against Types 1, 2, 3 in 37 XLA patients (y-axis 0-30). PV2 (0/10/27) and PV3 (1/18/18) plus PV1 <8 (12) are printed in text; only PV1 split between 8-16 (~19) and >16 (~6) requires 3D-perspective calibration.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Negative excretion screening (0/38) in long-term IVIG-treated Italian XLA cohort with historical tOPV exposure; serology reflects passive IVIG trough titers, not active seroconversion."
     }

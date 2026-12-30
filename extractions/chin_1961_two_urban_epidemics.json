@@ -35,7 +35,28 @@
         "negro_rate_per_100k": 320.4,
         "sewage_note": "Serial raw sewage sampling showed significantly lower PV isolation frequency in upper-SES vs lower-SES areas (ref 15, manuscript in prep).",
         "digitizable_figures": [
-          "Figure 1 (p. 554): weekly epidemic curve (135 cases, paralytic vs nonparalytic, 1-unit ticks; peaks wk end Jun 24=19, Aug 26=9; 3 Mar cases)"
+          {
+            "figure_id": "Fig. 1 (Des Moines panel)",
+            "page": "p. 554 (PDF p. 2)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Weekly stacked epidemic curve of 135 poliomyelitis cases in Des Moines, Iowa, 1959 (Mar-Dec) by week of onset and paralytic (black) vs nonparalytic (white) status, 1-unit y-axis ticks. Replaces legacy plain-string existing_fig_entries entry.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 555 (PDF p. 3)",
+            "reason": "Bucket 4: qualitative census-tract spot map of Des Moines cases (1952, 1954, 1959) plus economic area classification map.",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 556 (PDF p. 4)",
+            "reason": "Bucket 4: qualitative census-tract spot map of Kansas City cases (1946, 1952, 1959) plus economic area classification map.",
+            "note": ""
+          }
         ]
       },
       "notes": "NOTE: source_registry.csv mentions PV1 and PV3, but Chin & Marine 1961 explicitly shows BOTH Des Moines 1959 and Kansas City 1959 were predominantly PV1 (DM: 0 PV2/PV3 isolates, 87% of 92 enterovirus infections PV1; 3 PV3 CF rises)."
@@ -110,7 +131,14 @@
         "negro_cases_total": 146,
         "negro_rate_per_100k": 123.5,
         "digitizable_figures": [
-          "Figure 1 (p. 554): weekly epidemic curve (210 cases, paralytic vs nonparalytic, 1-unit ticks; peak wk end Jul 15=27)"
+          {
+            "figure_id": "Fig. 1 (Kansas City panel)",
+            "page": "p. 554 (PDF p. 2)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Weekly stacked epidemic curve of 210 poliomyelitis cases in Kansas City, Missouri, 1959 (Mar-Dec) by week of onset and paralytic (black) vs nonparalytic (white) status, 1-unit y-axis ticks. Replaces legacy plain-string existing_fig_entries entry.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
         ]
       },
       "notes": "Predominantly PV1 (94% of 124 enterovirus-confirmed infections; 0 PV2/PV3 isolates; 1 concomitant PV2 CF rise)."

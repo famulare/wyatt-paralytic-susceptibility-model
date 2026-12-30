@@ -47,7 +47,15 @@
             "0_inj": 9
           }
         },
-        "p225_conflicting_1960_count": 33
+        "p225_conflicting_1960_count": 33,
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1 (p. 228, PDF p. 4): map of Israel districts and subdistricts 1-7 matching Table 4",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
+        ]
       },
       "notes": "Table 1 prints 39 cases in 1960 (text p.225 prints 33; logged in source_discrepancies)."
     },
@@ -235,7 +243,14 @@
           "all_distinct_from_sabin1": true
         },
         "digitizable_figures": [
-          "Fig. 2 (p.234 / PDF p.10): 1961 monthly cases vs 1952-56 5-year monthly average curve (1961 exact in Table 2; 1952-56 curve unlabeled)"
+          {
+            "figure_id": "fig_2",
+            "page": "p. 234 (PDF p. 10)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Monthly poliomyelitis cases in Israel, 1961 (solid line; exact values already in Table 2) compared with the 5-year monthly average 1952-1956 (dashed line, unlabeled peak near 108 in July). Only the 1952-1956 baseline monthly curve requires digitization.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
         ]
       },
       "notes": "Actual PDF authors are Yofe J, Goldblum N, Eylan E, Melnick JL (1962), Am J Hyg 76:225-238 (discrepancy vs source_registry.csv logged)."

@@ -55,10 +55,22 @@
           "unreported_liangshan": 1
         },
         "sipv_sias_2019_2021": {
-          "liangshan_r1_2019_07_02_to_14": {"vaccinated": 476815, "coverage_pct": 97.4},
-          "liangshan_r2_2019_08_08_to_18": {"vaccinated": 488803, "coverage_pct": 98.8},
-          "surrounding_6_pref_r1_selective_2019_06_to_10": {"vaccinated": 34518, "coverage_pct": 97.1},
-          "surrounding_6_pref_r2_nonselective_2019_12_to_2020_07": {"vaccinated": 409280, "coverage_pct": 98.6},
+          "liangshan_r1_2019_07_02_to_14": {
+            "vaccinated": 476815,
+            "coverage_pct": 97.4
+          },
+          "liangshan_r2_2019_08_08_to_18": {
+            "vaccinated": 488803,
+            "coverage_pct": 98.8
+          },
+          "surrounding_6_pref_r1_selective_2019_06_to_10": {
+            "vaccinated": 34518,
+            "coverage_pct": 97.1
+          },
+          "surrounding_6_pref_r2_nonselective_2019_12_to_2020_07": {
+            "vaccinated": 409280,
+            "coverage_pct": 98.6
+          },
           "total_2019_2020_doses_exact": 1409416,
           "sichuan_final_selective_2021_01_to_05": {
             "records_assessed": 3337609,
@@ -68,9 +80,18 @@
           }
         },
         "post_sia_afp_monitoring": {
-          "jul_dec_2019_per_100k": {"sichuan": 2.47, "liangshan": 2.23},
-          "jan_jun_2020_per_100k": {"sichuan": 1.38, "liangshan": 1.13},
-          "jul_2019_jun_2020_per_100k": {"sichuan": 1.92, "liangshan": 1.67},
+          "jul_dec_2019_per_100k": {
+            "sichuan": 2.47,
+            "liangshan": 2.23
+          },
+          "jan_jun_2020_per_100k": {
+            "sichuan": 1.38,
+            "liangshan": 1.13
+          },
+          "jul_2019_jun_2020_per_100k": {
+            "sichuan": 1.92,
+            "liangshan": 1.67
+          },
           "unqualified_stool_afp_2019": 17,
           "unqualified_stool_afp_jan_apr_2020": 2,
           "unqualified_stool_non_polio": 18,
@@ -85,10 +106,19 @@
           "level2_response_ended": "2020-09-06",
           "ihr_ec_removed_china_cvdpv": "2020-10"
         },
-        "digitizable_figures": [],
         "bucket4_figures": [
-          "Fig 1 (p.4): geographic maps A-D of VDPV2 isolates, AFP reporting prefectures, stool counties, and townships",
-          "Fig 2 (p.5): qualitative Gantt timeline of investigation and response activities"
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 4 (PDF p. 4)",
+            "reason": "Geographic maps A-D of VDPV2 isolates, AFP reporting prefectures, stool counties, and townships (Bucket 4 map; replaces legacy plain string).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 5 (PDF p. 5)",
+            "reason": "Qualitative Gantt timeline of investigation and response activities (Bucket 4 schematic; replaces legacy plain string).",
+            "note": ""
+          }
         ]
       },
       "notes": "population_total=5,300,000 is Liangshan Prefecture population (53% Yi minority). Comprehensive follow-up through May 2021 documenting interruption of 2019 Sichuan cVDPV2 using Sabin-strain IPV (sIPV) only."
@@ -217,7 +247,10 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (PDF p.6)",
-      "extra": {"contacts_and_hospital_n": 132, "nearby_community_n": 28},
+      "extra": {
+        "contacts_and_hospital_n": 132,
+        "nearby_community_n": 28
+      },
       "notes": "Overlaps cn_z20_viro_healthy_160 in cn_sichuan_zhou_2020.json; kept non-primary while retaining unique 132+28 sub-breakdown in extra."
     },
     {
@@ -393,7 +426,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (PDF p.6)",
-      "extra": {"n_children_in_dose_stratum": 47},
+      "extra": {
+        "n_children_in_dose_stratum": 47
+      },
       "notes": "Overlaps cn_z20_cov_village_0d in cn_sichuan_zhou_2020.json; kept non-primary."
     },
     {
@@ -413,7 +448,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (PDF p.6)",
-      "extra": {"n_children_in_dose_stratum": 31},
+      "extra": {
+        "n_children_in_dose_stratum": 31
+      },
       "notes": "Overlaps cn_z20_cov_village_1d; kept non-primary."
     },
     {
@@ -433,7 +470,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (PDF p.6)",
-      "extra": {"n_children_in_dose_stratum": 6},
+      "extra": {
+        "n_children_in_dose_stratum": 6
+      },
       "notes": "Overlaps cn_z20_cov_village_2d (prints 6.8%); exact 6/88=6.82%, logged as rounding typo."
     },
     {
@@ -453,7 +492,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (PDF p.6)",
-      "extra": {"n_children_in_dose_stratum": 3},
+      "extra": {
+        "n_children_in_dose_stratum": 3
+      },
       "notes": "Overlaps cn_z20_cov_village_3d; kept non-primary."
     },
     {
@@ -473,7 +514,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (PDF p.6)",
-      "extra": {"n_children_in_dose_stratum": 1},
+      "extra": {
+        "n_children_in_dose_stratum": 1
+      },
       "notes": "Overlaps cn_z20_cov_village_4d; kept non-primary."
     },
     {
@@ -493,7 +536,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (PDF p.6)",
-      "extra": {"n_children_in_dose_stratum": 106},
+      "extra": {
+        "n_children_in_dose_stratum": 106
+      },
       "notes": "Overlaps cn_z20_cov_townships_ge3d; exact 106/164=64.63%."
     },
     {
@@ -513,7 +558,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.6 (PDF p.6)",
-      "extra": {"n_children_in_dose_stratum": 17},
+      "extra": {
+        "n_children_in_dose_stratum": 17
+      },
       "notes": "Unique to Yang 2023: 17/39 (43.59%) eligible children received 4th dose."
     },
     {
@@ -573,7 +620,10 @@
       "residual_outcome": "Hospitalized for encephalitis Apr 2019 with acute paralysis",
       "is_primary_extract": "FALSE",
       "locator": "pp.2-4,6 (PDF pp.2-4,6)",
-      "extra": {"lab_positive_date": "2019-06-10 to 2019-06-11", "reported_date_intro": "2019-06-16"},
+      "extra": {
+        "lab_positive_date": "2019-06-10 to 2019-06-11",
+        "reported_date_intro": "2019-06-16"
+      },
       "notes": "Exact match to cn_z21_CHN23016 in cn_cvdpv2_zhao_2021.json (primary) and cn_z20_afp_case in cn_sichuan_zhou_2020.json."
     },
     {
@@ -638,7 +688,11 @@
       "pid_or_cofactor": "Myelitis",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table (PDF p.6)",
-      "extra": {"birth_year": 2005, "paralysis_date": "2018-06-28", "remarks": "NA"},
+      "extra": {
+        "birth_year": 2005,
+        "paralysis_date": "2018-06-28",
+        "remarks": "NA"
+      },
       "notes": "Unique Table on p.6: unreported non-polio AFP identified in Jun 2019 hospital record search."
     },
     {
@@ -655,7 +709,11 @@
       "pid_or_cofactor": "Synovitis",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table (PDF p.6)",
-      "extra": {"birth_year": 2016, "paralysis_date": "2017-09-18", "remarks": "AFP excluded"},
+      "extra": {
+        "birth_year": 2016,
+        "paralysis_date": "2017-09-18",
+        "remarks": "AFP excluded"
+      },
       "notes": "Unique Table on p.6."
     },
     {
@@ -672,7 +730,11 @@
       "pid_or_cofactor": "Myositis",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table (PDF p.6)",
-      "extra": {"birth_year": 2017, "paralysis_date": "2019-02-01", "remarks": "NA"},
+      "extra": {
+        "birth_year": 2017,
+        "paralysis_date": "2019-02-01",
+        "remarks": "NA"
+      },
       "notes": "Unique Table on p.6."
     },
     {
@@ -689,7 +751,11 @@
       "pid_or_cofactor": "Periodic paralysis",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table (PDF p.6)",
-      "extra": {"birth_year": 2004, "paralysis_date": "2016-04-27", "remarks": "NA"},
+      "extra": {
+        "birth_year": 2004,
+        "paralysis_date": "2016-04-27",
+        "remarks": "NA"
+      },
       "notes": "Unique Table on p.6; paralysis date Apr 27, 2016 is 4 d before stated lookback start May 1, 2016."
     },
     {
@@ -706,7 +772,11 @@
       "pid_or_cofactor": "Cerebral palsy",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table (PDF p.6)",
-      "extra": {"birth_year": 2016, "paralysis_date": "2017-08-07", "remarks": "AFP excluded"},
+      "extra": {
+        "birth_year": 2016,
+        "paralysis_date": "2017-08-07",
+        "remarks": "AFP excluded"
+      },
       "notes": "Unique Table on p.6."
     },
     {
@@ -723,7 +793,11 @@
       "pid_or_cofactor": "Inherited metabolic disease",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table (PDF p.6)",
-      "extra": {"birth_year": 2013, "paralysis_date": "2018-05-28", "remarks": "AFP excluded"},
+      "extra": {
+        "birth_year": 2013,
+        "paralysis_date": "2018-05-28",
+        "remarks": "AFP excluded"
+      },
       "notes": "Unique Table on p.6."
     },
     {
@@ -740,7 +814,11 @@
       "pid_or_cofactor": "Synovitis",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table (PDF p.6)",
-      "extra": {"birth_year": 2014, "paralysis_date": "2016-09-18", "remarks": "AFP excluded"},
+      "extra": {
+        "birth_year": 2014,
+        "paralysis_date": "2016-09-18",
+        "remarks": "AFP excluded"
+      },
       "notes": "Unique Table on p.6."
     },
     {
@@ -757,7 +835,11 @@
       "pid_or_cofactor": "Inherited metabolic disease",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table (PDF p.6)",
-      "extra": {"birth_year": 2017, "paralysis_date": "2018-06-05", "remarks": "AFP excluded"},
+      "extra": {
+        "birth_year": 2017,
+        "paralysis_date": "2018-06-05",
+        "remarks": "AFP excluded"
+      },
       "notes": "Unique Table on p.6."
     },
     {
@@ -774,7 +856,11 @@
       "pid_or_cofactor": "Acute myelitis",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table (PDF p.6)",
-      "extra": {"birth_year": 2003, "paralysis_date": "2017-11-08", "remarks": "NA"},
+      "extra": {
+        "birth_year": 2003,
+        "paralysis_date": "2017-11-08",
+        "remarks": "NA"
+      },
       "notes": "Unique Table on p.6."
     },
     {
@@ -791,7 +877,11 @@
       "pid_or_cofactor": "Guillain-Barre syndrome",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table (PDF p.6)",
-      "extra": {"birth_year": 2012, "paralysis_date": "2016-09-08", "remarks": "NA"},
+      "extra": {
+        "birth_year": 2012,
+        "paralysis_date": "2016-09-08",
+        "remarks": "NA"
+      },
       "notes": "Unique Table on p.6."
     }
   ],

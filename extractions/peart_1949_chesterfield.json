@@ -36,7 +36,33 @@
         "chesterfield_white_minor": 5,
         "diagram_1_daily_onset_sum": 57,
         "diagram_2_sex_note": "Visual male excess overall for whole area (p.416); no sex-stratified counts printed",
-        "avg_temp_jan_mar_1949_f": -27
+        "avg_temp_jan_mar_1949_f": -27,
+        "digitizable_figures": [
+          {
+            "figure_id": "Diagram 1",
+            "page": "p. 408 (PDF p. 5)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Rotated 90 degrees CCW daily epidemic curve bar chart of paralytic cases by date of onset, District of Chesterfield Inlet, Feb 14-Mar 7, 1949 (22 daily bins, y-axis 0-10, total 57 cases). Not in extraction JSON.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Diagram 2",
+            "page": "p. 410 (PDF p. 7)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Paired vertical bar chart of percentage distribution of paralytic cases by age group (13 bands, 0-4 to 60-) and sex (male solid, female hatched) for whole area. No sex-stratified counts appear in any table; note normalization anomaly flagged in transcript (combined visual sum approx 150%).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Unnumbered map",
+            "page": "p. 414 (PDF p. 11)",
+            "reason": "Bucket 4: geographic outline map of Hudson Bay / Chesterfield Inlet region showing outbreak localities.",
+            "note": ""
+          }
+        ]
       },
       "notes": "Two linked outbreaks: Jul-Dec 1948 Eskimo Point/Padlei and Feb 14-Mar 7 1949 Chesterfield Inlet; mean temp Jan-Mar -27F (Table I)"
     }

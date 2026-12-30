@@ -41,7 +41,33 @@
         "challenge_4_28d_topv": 8499,
         "challenge_4_28d_mopv1": 17031,
         "challenge_4_28d_mopv3": 1809,
-        "possible_vapp_excluded": 665
+        "possible_vapp_excluded": 665,
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 796 (PDF p. 3)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Three-panel grouped bar chart (A tOPV, B mOPV1, C mOPV3) of fraction of AFP children excreting vaccine PV type 1, 2, or 3 (%) with 95% CIs by days since challenge (1-7, 8-14, 15-21, 22-28 d); sample sizes printed above groups; bar percentages not tabulated.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 797 (PDF p. 4)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Grouped bar chart of fraction excreting vaccine PV type 1, 2, or 3 (%) 4-28 d post-challenge (any OPV type) with 95% CIs across 11 six-month age groups (0-5 mo to >=60 mo); group n printed above bars; bar percentages not tabulated.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 799 (PDF p. 6)",
+            "reason": "Bucket 4 / redundant logistic regression relative-odds bar/CI plot (>=5 vs 0 prior doses, UP/Bihar vs Rest of India); all estimates and 95% CIs printed verbatim in Table 2.",
+            "note": ""
+          }
+        ]
       }
     }
   ],

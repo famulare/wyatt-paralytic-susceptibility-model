@@ -242,26 +242,18 @@
         ],
         "digitizable_figures": [
           {
-            "figure_id": "fig1_who_eur_polio_cases_1980_1995",
-            "page": "2",
-            "kind": "stacked_bar_chart",
-            "what_is_plotted": "Reported poliomyelitis cases by area (NIS, Turkey, Rest of WHO EUR), annually 1980-1995 (Y-axis 0-700)",
+            "figure_id": "fig_1",
+            "page": "p. S77 (PDF p. 2)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Stacked bar chart of reported poliomyelitis cases by area (NIS, Turkey, Rest of WHO EUR), annually 1980-1995 (y-axis 0-700). Only 1990-1995 total counts appear in text.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           },
           {
-            "figure_id": "fig2_nis_polio_cases_by_country_1991_1995",
-            "page": "3",
-            "kind": "3d_grouped_bar_chart",
-            "what_is_plotted": "Reported poliomyelitis cases across 12 NIS countries (Armenia, Azerbaijan, Georgia, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan, Belarus, Moldova, Russia, Ukraine) by year 1991-1995 (3D perspective with partial occlusion)",
-            "has_table_equivalent": false,
-            "needs_pixel_calibration": true
-          },
-          {
-            "figure_id": "fig3_uzbekistan_monthly_polio_1994_1995",
-            "page": "3",
-            "kind": "bar_chart",
-            "what_is_plotted": "Reported poliomyelitis cases by month in Uzbekistan, Jan 1994-Dec 1995, with NID arrows (Oct-Nov 1994 and Apr-May 1995; Y-axis 0-50)",
+            "figure_id": "fig_2",
+            "page": "p. S78 (PDF p. 3)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "3D grouped bar chart of reported poliomyelitis cases across 12 NIS countries (Armenia, Azerbaijan, Georgia, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan, Belarus, Moldova, Russia, Ukraine) by year 1991-1995 (y-axis 0-200; 3D perspective with partial occlusion of shorter bars).",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           }
@@ -271,6 +263,14 @@
           "WHO EUR 1992-1993 totals overlap oostvogel_1994_netherlands_lancet (71 WPV3 cases, nl_biblebelt_1992_1993_wpv3).",
           "WHO EUR 1993-1994 totals overlap sutter_1997_samarkand_wpv3 (74 WPV3 cases, uz_samarkand_1993_1994_wpv3).",
           "WHO EUR 1995 total (205) and Russia 1995 breakdown (154 = Chechnya 146 + Ingushetya 4 + other 4) overlap triage unit ru_chechnya_1995_wpv1 (ivanova_2001_chechnya_wpv1 pending extraction)."
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 4 (p. S79, PDF p. 4): map of countries conducting synchronized NIDs in WHO EUR and EMR, 1995",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
         ]
       },
       "notes": "Regional synthesis by WHO EUR lead (Oblapenko) and CDC (Sutter). Only 1990 and 1991 WHO EUR totals are marked is_canonical_partition=TRUE (no overlapping extracted outbreak units); 1992-1995 totals and all sub-regional/age/country subsets are marked FALSE."
@@ -333,7 +333,17 @@
           "1995-04-10 to 1995-04-12 (R1 95%)",
           "1995-05-15 to 1995-05-20 (R2 97%)"
         ],
-        "overlaps_evidence_unit": "uz_samarkand_1993_1994_wpv3"
+        "overlaps_evidence_unit": "uz_samarkand_1993_1994_wpv3",
+        "digitizable_figures": [
+          {
+            "figure_id": "fig_3",
+            "page": "p. S78 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Bar chart of monthly reported poliomyelitis cases in Uzbekistan, Jan 1994-Dec 1995 (y-axis 0-50), with NID arrows (Oct-Nov 1994 and Apr-May 1995). No monthly table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "All rows marked is_canonical_partition=FALSE (subsets of WHO EUR annual totals and overlaps sutter_1997_samarkand_wpv3)."
     }

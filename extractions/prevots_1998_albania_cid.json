@@ -35,8 +35,30 @@
           "round2_nov10_17_0_50y": 88
         },
         "digitizable_figures": [
-          "Fig. 2 (j.p.422): weekly non-fatal and fatal paralytic polio counts epi wks 14-52 1996 (integer ticks 0-16)",
-          "Fig. 4 (j.p.422): age-specific incidence per 100,000 bars (exact values for <1, 1-10, 19-25, 37-51 in text; 11-14/15-18/26-36 given as 5.7-6.1 range)"
+          {
+            "figure_id": "fig_2",
+            "page": "p. 422 (PDF p. 5)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Weekly non-fatal (open) and fatal (solid) paralytic poliomyelitis cases in Albania, epi weeks 14-52 of 1996 (y-axis integer ticks 0-16; total 138 = 122 non-fatal + 16 fatal), with NID and mass-vaccination arrows. No weekly table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_4",
+            "page": "p. 422 (PDF p. 5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Bar chart of age-specific paralytic polio incidence per 100,000 (<1, 1-4, 5-10, 11-14, 15-18, 19-25, 26-36, 37-51 yr), Albania 1996, with cold-chain/schedule brackets. Exact text values cover <1, 1-10 combined, 19-25, and 37-51; individual heights for 1-4, 5-10, 11-14, 15-18, and 26-36 are not tabulated.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 3 (p. 422, PDF p. 5): district choropleth map of 1996 paralytic poliomyelitis incidence per 100,000",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
         ]
       },
       "notes": "PDF p.1 is JSTOR cover sheet; journal pp.419-425 are PDF pp.2-8. Companion paper to al_it_fiore_1998_albania_jcm (JCM Jul 1998)."
@@ -62,7 +84,19 @@
       "ascertainment_note": "1977-1978 outbreak: 78 cases (cf. Fiore 1998: 71); last indigenous 1985; 5 VAPP cases 1986-1995 (cf. Fiore 1998: 11 VAPP 1980-1995)",
       "locator": "pp.2-4,Table 1,Fig. 1 (j.pp.419-421)",
       "visual_verified": "TRUE",
-      "notes": "Historical vaccine policy and cold-chain context for Table 1."
+      "notes": "Historical vaccine policy and cold-chain context for Table 1.",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "fig_1",
+            "page": "p. 421 (PDF p. 4)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Dual-axis chart of annual reported paralytic poliomyelitis cases (bars, left axis 0-80) and OPV coverage % (lines, right axis 0-100%: MOPV dotted, TOPV solid), Albania 1960-1995. No annual table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
+      }
     }
   ],
   "vaccine_formulations": [

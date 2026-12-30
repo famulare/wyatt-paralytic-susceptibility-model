@@ -28,7 +28,35 @@
       "ascertainment_note": "126 sera + 148 stools + 70 throat swabs from normal vaccinees; 24 stools + 35 sera from 22 CNS cases; latent simian virus screening negative",
       "locator": "pp.1999-2008,Tables 1-12,Abb.1-4",
       "visual_verified": "TRUE",
-      "notes": "Overlapping aggregate clinical counts marked is_canonical_partition=FALSE. Case line list cross-linked to Hamburg (Lennartz & Valenciano 1961) and Raettig 1962 via shared person_cluster_id."
+      "notes": "Overlapping aggregate clinical counts marked is_canonical_partition=FALSE. Case line list cross-linked to Hamburg (Lennartz & Valenciano 1961) and Raettig 1962 via shared person_cluster_id.",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "Abb. 1",
+            "page": "p. 2000 (PDF p. 2)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Paired pre- (day -1, filled dot) and post-vaccination (day 56, open circle) neutralizing antibody titers in 28 children (6 mo-7 yr) without prior Salk IPV across 3 stacked panels (Typ I, Typ II, Typ III).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Abb. 3",
+            "page": "p. 2001 (PDF p. 3)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Paired pre- (day -1, filled dot) and post-vaccination (day 56, open circle) neutralizing antibody titers in 14 persons (10-20 yr) without prior Salk IPV across 3 stacked panels (Typ I, Typ II, Typ III).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Abb. 4",
+            "page": "p. 2001 (PDF p. 3)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Stacked bar chart of mean titer-step increments (Titerstufen, 0-9) post-vaccination for PV1, PV2, PV3 comparing Group A (baseline seronegative) vs Group B (baseline antibody carriers).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
+      }
     }
   ],
   "vaccine_formulations": [

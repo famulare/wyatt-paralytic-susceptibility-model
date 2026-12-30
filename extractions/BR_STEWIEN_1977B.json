@@ -35,15 +35,46 @@
         "approved_date": "1977-03-28",
         "catalytic_model_params": {
           "formula": "y = a + (1-a) * (1 - exp(-r * t))",
-          "pv1": { "a": 0.51, "r": 0.085, "infections_per_1000_yr": 85, "sum_A": 6.738, "t_bar": 5.355, "sum_tA": 36.084, "sum_prime_A_pct": 67.38, "t_bar_prime": 53.55 },
-          "pv2": { "a": 0.59, "r": 0.07, "infections_per_1000_yr": 70, "sum_A": 6.917, "t_bar": 5.234, "sum_tA": 36.206, "sum_prime_A_pct": 69.17, "t_bar_prime": 52.344 },
+          "pv1": {
+            "a": 0.51,
+            "r": 0.085,
+            "infections_per_1000_yr": 85,
+            "sum_A": 6.738,
+            "t_bar": 5.355,
+            "sum_tA": 36.084,
+            "sum_prime_A_pct": 67.38,
+            "t_bar_prime": 53.55
+          },
+          "pv2": {
+            "a": 0.59,
+            "r": 0.07,
+            "infections_per_1000_yr": 70,
+            "sum_A": 6.917,
+            "t_bar": 5.234,
+            "sum_tA": 36.206,
+            "sum_prime_A_pct": 69.17,
+            "t_bar_prime": 52.344
+          },
           "pv3_status": "omitted (did not follow catalytic growth curve)"
         },
         "overlap_note": "Re-analysis of July 1973 Hospital Menino Jesus serosurvey from BR_BARBOSA_1975 (adds unique exact PV1/PV2 4-bin counts) and repeats BR_BARBOSA_1975 Tabela 3 (N=114 labeled 1973, adding age-specific morbidity rates per 100k; all clinical rows kept non-canonical and non-primary).",
-        "digitizable_figures": [],
-        "bucket4_figures": [
-          "Fig. 1 (p.342/PDF p.5): PV1 immune proportion histogram (exact counts in Tabela 1) overlaid with catalytic model curve y = 0.51 + 0.49*(1 - exp(-0.085*t))",
-          "Fig. 2 (p.342/PDF p.5): PV2 immune proportion histogram (exact counts in Tabela 1) overlaid with catalytic model curve y = 0.59 + 0.41*(1 - exp(-0.070*t))"
+        "digitizable_figures": [
+          {
+            "figure_id": "fig_1",
+            "page": "p. 342 (PDF p. 5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "PV1 immune proportion histogram (ages 0-10 yr) with dashed sub-bars inside age 0-1 yr and overlaid catalytic model curve y = 0.51 + 0.49*(1 - exp(-0.085*t)); ignore overlaid regression/model curve. Four main solid age bins (0-1, 1-3, 3-6, 6-10 yr) duplicate Tabela 1 verbatim; only the dashed 0-1 yr sub-bars are not printed in Tabela 1.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_2",
+            "page": "p. 342 (PDF p. 5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "PV2 immune proportion histogram (ages 0-10 yr) with dashed sub-bars inside age 0-1 yr and overlaid catalytic model curve y = 0.59 + 0.41*(1 - exp(-0.070*t)); ignore overlaid regression/model curve. Four main solid age bins (0-1, 1-3, 3-6, 6-10 yr) duplicate Tabela 1 verbatim; only the dashed 0-1 yr sub-bars are not printed in Tabela 1.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
         ]
       },
       "notes": "Fits Muench/Thraenhart catalytic curves to July 1973 Sao Paulo serosurvey. All 8 Tabela 1 PV1/PV2 serology rows are retained primary because exact n_event/n_tested are absent in BR_BARBOSA_1975."
@@ -92,7 +123,10 @@
       "reported_rate_per_100k": 31.6,
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 48, "cum_pct": 42.1 },
+      "extra": {
+        "cum_cases": 48,
+        "cum_pct": 42.1
+      },
       "notes": "Unique printed morbidity rate per 100k (population denominator unprinted); non-canonical due to 1972-vs-1973 conflict."
     },
     {
@@ -113,7 +147,10 @@
       "reported_rate_per_100k": 27.5,
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 86, "cum_pct": 75.4 },
+      "extra": {
+        "cum_cases": 86,
+        "cum_pct": 75.4
+      },
       "notes": "Non-canonical overlap and 1972-vs-1973 conflict."
     },
     {
@@ -134,7 +171,10 @@
       "reported_rate_per_100k": 9.3,
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 100, "cum_pct": 87.7 },
+      "extra": {
+        "cum_cases": 100,
+        "cum_pct": 87.7
+      },
       "notes": "Non-canonical overlap and 1972-vs-1973 conflict."
     },
     {
@@ -155,7 +195,10 @@
       "reported_rate_per_100k": 3.2,
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 105, "cum_pct": 92.1 },
+      "extra": {
+        "cum_cases": 105,
+        "cum_pct": 92.1
+      },
       "notes": "Non-canonical overlap and 1972-vs-1973 conflict."
     },
     {
@@ -176,7 +219,10 @@
       "reported_rate_per_100k": 1.9,
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 108, "cum_pct": 94.7 },
+      "extra": {
+        "cum_cases": 108,
+        "cum_pct": 94.7
+      },
       "notes": "Non-canonical overlap and 1972-vs-1973 conflict."
     },
     {
@@ -197,7 +243,10 @@
       "reported_rate_per_100k": 1.2,
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 110, "cum_pct": 96.5 },
+      "extra": {
+        "cum_cases": 110,
+        "cum_pct": 96.5
+      },
       "notes": "Non-canonical overlap and 1972-vs-1973 conflict."
     },
     {
@@ -218,7 +267,10 @@
       "reported_rate_per_100k": 1.3,
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 112, "cum_pct": 98.2 },
+      "extra": {
+        "cum_cases": 112,
+        "cum_pct": 98.2
+      },
       "notes": "Non-canonical overlap and 1972-vs-1973 conflict."
     },
     {
@@ -239,7 +291,10 @@
       "reported_rate_per_100k": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 112, "cum_pct": 98.2 },
+      "extra": {
+        "cum_cases": 112,
+        "cum_pct": 98.2
+      },
       "notes": "Printed dash (zero cases)."
     },
     {
@@ -260,7 +315,10 @@
       "reported_rate_per_100k": 0.7,
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 113, "cum_pct": 99.1 },
+      "extra": {
+        "cum_cases": 113,
+        "cum_pct": 99.1
+      },
       "notes": "Non-canonical overlap and 1972-vs-1973 conflict."
     },
     {
@@ -281,7 +339,10 @@
       "reported_rate_per_100k": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 113, "cum_pct": 99.1 },
+      "extra": {
+        "cum_cases": 113,
+        "cum_pct": 99.1
+      },
       "notes": "Printed dash (zero cases)."
     },
     {
@@ -302,7 +363,10 @@
       "reported_rate_per_100k": 0.7,
       "is_primary_extract": "FALSE",
       "locator": "p.342,Tabela 2 (PDF p.5)",
-      "extra": { "cum_cases": 114, "cum_pct": 100.0 },
+      "extra": {
+        "cum_cases": 114,
+        "cum_pct": 100.0
+      },
       "notes": "Non-canonical overlap and 1972-vs-1973 conflict."
     }
   ],
@@ -327,7 +391,11 @@
       "sampling_design_note": "Re-tabulation of July 1973 Hospital Menino Jesus serosurvey (BR_BARBOSA_1975); exact PV1 counts absent in B75.",
       "is_primary_extract": "TRUE",
       "locator": "p.341,Tabela 1 (PDF p.4)",
-      "extra": { "w": 1, "t_mid": 0.5, "catalytic_pred": 0.5304 },
+      "extra": {
+        "w": 1,
+        "t_mid": 0.5,
+        "catalytic_pred": 0.5304
+      },
       "notes": "Exact 76/187 = 40.64%."
     },
     {
@@ -350,7 +418,11 @@
       "sampling_design_note": "Re-tabulation of July 1973 Hospital Menino Jesus serosurvey (BR_BARBOSA_1975); exact PV1 counts absent in B75.",
       "is_primary_extract": "TRUE",
       "locator": "p.341,Tabela 1 (PDF p.4)",
-      "extra": { "w": 2, "t_mid": 2.0, "catalytic_pred": 0.5866 },
+      "extra": {
+        "w": 2,
+        "t_mid": 2.0,
+        "catalytic_pred": 0.5866
+      },
       "notes": "Exact 106/168 = 63.10%."
     },
     {
@@ -373,7 +445,11 @@
       "sampling_design_note": "Re-tabulation of July 1973 Hospital Menino Jesus serosurvey (BR_BARBOSA_1975); exact PV1 counts absent in B75.",
       "is_primary_extract": "TRUE",
       "locator": "p.341,Tabela 1 (PDF p.4)",
-      "extra": { "w": 3, "t_mid": 4.5, "catalytic_pred": 0.6657 },
+      "extra": {
+        "w": 3,
+        "t_mid": 4.5,
+        "catalytic_pred": 0.6657
+      },
       "notes": "Exact 94/137 = 68.61%."
     },
     {
@@ -396,7 +472,11 @@
       "sampling_design_note": "Re-tabulation of July 1973 Hospital Menino Jesus serosurvey (BR_BARBOSA_1975); exact PV1 counts absent in B75.",
       "is_primary_extract": "TRUE",
       "locator": "p.341,Tabela 1 (PDF p.4)",
-      "extra": { "w": 4, "t_mid": 8.0, "catalytic_pred": 0.7518 },
+      "extra": {
+        "w": 4,
+        "t_mid": 8.0,
+        "catalytic_pred": 0.7518
+      },
       "notes": "Exact 116/154 = 75.32%."
     },
     {
@@ -419,7 +499,11 @@
       "sampling_design_note": "Re-tabulation of July 1973 Hospital Menino Jesus serosurvey (BR_BARBOSA_1975); exact PV2 counts absent in B75.",
       "is_primary_extract": "TRUE",
       "locator": "p.341,Tabela 1 (PDF p.4)",
-      "extra": { "w": 1, "t_mid": 0.5, "catalytic_pred": 0.6041 },
+      "extra": {
+        "w": 1,
+        "t_mid": 0.5,
+        "catalytic_pred": 0.6041
+      },
       "notes": "Exact 91/187 = 48.66%."
     },
     {
@@ -442,7 +526,11 @@
       "sampling_design_note": "Re-tabulation of July 1973 Hospital Menino Jesus serosurvey (BR_BARBOSA_1975); exact PV2 counts absent in B75.",
       "is_primary_extract": "TRUE",
       "locator": "p.341,Tabela 1 (PDF p.4)",
-      "extra": { "w": 2, "t_mid": 2.0, "catalytic_pred": 0.6436 },
+      "extra": {
+        "w": 2,
+        "t_mid": 2.0,
+        "catalytic_pred": 0.6436
+      },
       "notes": "Exact 115/168 = 68.45%."
     },
     {
@@ -465,7 +553,11 @@
       "sampling_design_note": "Re-tabulation of July 1973 Hospital Menino Jesus serosurvey (BR_BARBOSA_1975); exact PV2 counts absent in B75.",
       "is_primary_extract": "TRUE",
       "locator": "p.341,Tabela 1 (PDF p.4)",
-      "extra": { "w": 3, "t_mid": 4.5, "catalytic_pred": 0.7008 },
+      "extra": {
+        "w": 3,
+        "t_mid": 4.5,
+        "catalytic_pred": 0.7008
+      },
       "notes": "Exact 95/137 = 69.34%."
     },
     {
@@ -488,7 +580,12 @@
       "sampling_design_note": "Re-tabulation of July 1973 Hospital Menino Jesus serosurvey (BR_BARBOSA_1975); exact PV2 counts absent in B75.",
       "is_primary_extract": "TRUE",
       "locator": "p.341,Tabela 1 (PDF p.4)",
-      "extra": { "w": 4, "t_mid": 8.0, "catalytic_pred_printed": 0.7648, "catalytic_pred_recomputed": 0.7658 },
+      "extra": {
+        "w": 4,
+        "t_mid": 8.0,
+        "catalytic_pred_printed": 0.7648,
+        "catalytic_pred_recomputed": 0.7658
+      },
       "notes": "Exact 115/154 = 74.68%."
     }
   ],

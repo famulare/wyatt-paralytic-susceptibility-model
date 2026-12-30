@@ -32,7 +32,33 @@
         "secretory_iga_treatment": "150 mg/day from 1979-07-05 to 1979-07-11 (personal communication, Chiba et al.)",
         "vp_mobility_trend": "Over 3.5 yr, electrophoretic mobility of VP1 increased while VP2 and VP3 decreased gradually; no abrupt shift between 18-G and 18-V",
         "scope_note": "Per epi-only non-procedural policy, individual oligonucleotide spot maps (Figs. 1-4, Table 4) and lab RNA/PAGE protocols are omitted; only aggregate shared-spot counts out of 39 reference spots and McBride NK endpoints are retained",
-        "figure_audit": "Figs. 1-4 (2D RNase T1 fingerprint gels/diagrams) and Fig. 5 (SDS-PAGE fluorograph) are Bucket 4 non-digitizable molecular gels"
+        "figure_audit": "Figs. 1-4 (2D RNase T1 fingerprint gels/diagrams) and Fig. 5 (SDS-PAGE fluorograph) are Bucket 4 non-digitizable molecular gels",
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 48 (PDF p. 3)",
+            "reason": "2D RNase T1 oligonucleotide fingerprint gel and reference spot diagram of Sabin 2 (gel image, Bucket 4).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 48 (PDF p. 3)",
+            "reason": "2D oligonucleotide fingerprints of wild PV2 comparators 58-Y-8 and 61-E-1 (gel image, Bucket 4).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 50 (PDF p. 5)",
+            "reason": "2D oligonucleotide fingerprints of serial agammaglobulinemia isolates 18-BA, 18-A, 18-G, 18-V (gel image, Bucket 4).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 5",
+            "page": "p. 51 (PDF p. 6)",
+            "reason": "SDS-PAGE fluorograph of structural proteins VP1-VP4 (gel image, Bucket 4).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Third paper on shared patient jp_sapporo_1974_kw_agamma; supplies oral secretory IgA intervention detail and anti-18-V antigenic shift. Clinical case count omitted from human_clinical_rates to avoid double-counting Abo 1979."
     },
@@ -58,7 +84,15 @@
       "locator": "pp.47-48,Table 1 (PDF pp.2-3)",
       "visual_verified": "TRUE",
       "extra": {
-        "historical_wild_comparators": "58-Y-8 (Yamaguchi, 1958) and 61-E-1 (Ebara Hospital, Tokyo, 1961); visually distinct fingerprint patterns from Sabin 2"
+        "historical_wild_comparators": "58-Y-8 (Yamaguchi, 1958) and 61-E-1 (Ebara Hospital, Tokyo, 1961); visually distinct fingerprint patterns from Sabin 2",
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 49 (PDF p. 4)",
+            "reason": "2D oligonucleotide fingerprints of recent vaccine-like strains 12, 20, 26, 27 (gel image, Bucket 4).",
+            "note": ""
+          }
+        ]
       },
       "notes": "National comparator setting linked to jp_national_1971_2012_vapp; no case line list overlap with jp_shimojo_1984_revinfdis.json (which has 0 case_line_lists)."
     }

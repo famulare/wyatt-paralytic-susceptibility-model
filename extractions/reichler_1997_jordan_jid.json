@@ -55,7 +55,57 @@
         "fig5_jv_lt5_attack_rate_approx_per_100k": 78,
         "cold_chain_sites_checked": 11,
         "cold_chain_abnormalities": 0,
-        "campaigns": "JV #1 Jan 29-Feb 6 1992 (~95%); Nationwide #1 Feb 24-Mar 2 (>95%, 4 cases in 3 wk after); Nationwide #2 Apr 6-13 (>95%, 0 cases through mid-1996)"
+        "campaigns": "JV #1 Jan 29-Feb 6 1992 (~95%); Nationwide #1 Feb 24-Mar 2 (>95%, 4 cases in 3 wk after); Nationwide #2 Apr 6-13 (>95%, 0 cases through mid-1996)",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. S65 (PDF p. 5)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Weekly stacked epidemic curve of N=37 paralytic poliomyelitis cases in Jordan (Oct 1991-Apr 1992) by geographic region (in JV n=18, near JV n=9, outside JV n=10), with arrows marking 4 mass vaccination campaigns. Not in extraction JSON.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. S66 (PDF p. 6)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Six-panel stacked neutralizing antibody titer histograms to PV1 (<8 to >1024, black >=3 OPV, white <3 OPV) during 1991-1992 outbreak: cases (n=17), Pakistani (n=62), Bedouin (n=18), JV towns with cases (n=217), JV towns without cases (n=211), outside JV (n=203). Extraction JSON holds only aggregate seropositivity/GMT.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. S67 (PDF p. 7)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Ten-panel neutralizing antibody titer histograms to PV1 (<8 to >1024) among controls during outbreak (A, Feb 1992) vs born and sampled post-outbreak (B, Dec 1993-Jan 1994) in 5 towns (Almashara, Abu Obeideh, Amman, Zarka, Safi). Not in extraction JSON.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 5",
+            "page": "p. S68 (PDF p. 8)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Dual-axis regional comparison across 9 regions (Ma'an to Jordan Valley): lines = PV3 seroprevalence % after 3 doses (dotted) and 5 doses (solid) (left y-axis 0-100%; partially read into extraction JSON); bars = paralytic attack rate per 100,000 children <5 yr (right y-axis 0-120; NOT in extraction JSON).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 6",
+            "page": "p. S69 (PDF p. 9)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Cumulative coverage (%) with >=3 doses of OPV (OPV3) by month of age (0-12 mo) among Jordan Valley controls in general population (Jordanian), Bedouin, Pakistani, and Gypsy subpopulations. Text prints only 6-mo and 12-mo endpoints.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. S64 (PDF p. 4)",
+            "reason": "Bucket 4: geographic map of Jordan showing 8 governorates and study sites.",
+            "note": ""
+          }
+        ]
       },
       "notes": "Single primary standalone paper for jo_jordan_valley_1991_1992_wpv1. Printed total serology sample 987 conflicts with enumerated sum 793+198+199=1,190."
     }

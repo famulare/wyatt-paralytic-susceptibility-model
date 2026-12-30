@@ -33,7 +33,22 @@
         "luanda_baseline_pop": 2300000,
         "luanda_displaced_dec1998": 800000,
         "digitizable_figures": [
-          "Fig. 2 (j.p.341): daily reported AFP cases, Luanda and Benguela, Jan-Jun 1999 (continuous daily curve; not digitized under Option A)"
+          {
+            "figure_id": "ao_valente_2000_fig2",
+            "page": "p. 341 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Daily reported AFP cases (y-axis 0 to 40) by reported date of onset of paralysis (01-Jan to 25-Jun 1999) for Luanda and Benguela Provinces, with arrows marking onset of first WPV3 (3 March), emergency vaccination campaigns (Luanda, Benguela), and first of 3 NID rounds. Replaces legacy plain-string entry.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "ao_valente_2000_fig1",
+            "page": "p. 340 (PDF p. 2)",
+            "reason": "Spot/location map of outbreak cases (Bucket 4); exact case counts printed on map (1093 total; 40 WPV3, 8 WPV1, 2 mixed) are duplicated in text.",
+            "note": ""
+          }
         ]
       },
       "notes": "National pop 13.6M (6.4M <15 yr, 48%); Luanda ~2.3M baseline + 800k displaced Dec 1998. Emergency campaigns: Luanda 17-18 Apr 1999 (634,368 vaccinated vs 526,036 target 0-4y), Benguela 1-2 May 1999 (298,902 vs 255,503 target <5y), 3 NID rounds Jun-Aug 1999."
@@ -59,7 +74,17 @@
       "ascertainment_note": "Historical Table 1 counts and Table 2 NID coverage 1996-1998",
       "locator": "pp.2-3,6,Table 1,Table 2 (j.pp.340-341,344)",
       "visual_verified": "TRUE",
-      "notes": "Table 1 baseline prior to 1999 outbreak; see source_discrepancies for 1998 WPV1 isolate count conflict (Table 1=3 vs text=14)."
+      "notes": "Table 1 baseline prior to 1999 outbreak; see source_discrepancies for 1998 WPV1 isolate count conflict (Table 1=3 vs text=14).",
+      "extra": {
+        "bucket4_figures": [
+          {
+            "figure_id": "ao_valente_2000_fig3",
+            "page": "p. 341 (PDF p. 3)",
+            "reason": "Four-panel choropleth maps of districts not reached during Angola NIDs, 1996-1999 (Bucket 4).",
+            "note": ""
+          }
+        ]
+      }
     }
   ],
   "vaccine_formulations": [],

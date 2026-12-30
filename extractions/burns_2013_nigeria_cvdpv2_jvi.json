@@ -50,7 +50,71 @@
           "2010_2011": 25,
           "2010_2011_lineage_2005_8": 23
         },
-        "pvrtg21_mouse_summary": "6 VDPV2 isolates (PD50 2.0-5.9) vs Sabin 2 (>=7.5) and MEF-1 (2.5); 5/6 from AFP patients with 60d residual paralysis"
+        "pvrtg21_mouse_summary": "6 VDPV2 isolates (PD50 2.0-5.9) vs Sabin 2 (>=7.5) and MEF-1 (2.5); 5/6 from AFP patients with 60d residual paralysis",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 4911 (PDF p. 6)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Two-panel empirical histogram of VP1 nucleotide substitution differences from Sabin 2 (0-60 nt) among AFP Sabin 2-related PV2 isolates, Nigeria 2005-2011: A Northern states (n=612, y-axis 0-90+) and B Southern states (n=83, y-axis 0-40+); black bars denote VDPV2 (>=6 nt).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 6",
+            "page": "p. 4916 (PDF p. 11)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Cumulative monthly seasonality bar chart of VDPV2-containing specimens in Nigeria, 2004-2011 (x-axis J-D, y-axis 0-60 isolates).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 9",
+            "page": "p. 4917 (PDF p. 12)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Empirical scatter plot of VP1 vs P1/capsid nucleotide substitutions per site (0-0.07 on both axes) across 2005-2011 Nigerian VDPV2 isolates; ignore overlaid regression/model curve (printed slope=0.93, R^2=0.90).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 4910 (PDF p. 5)",
+            "reason": "Spot and population-density map of Nigeria showing emergence locations and years for the 23 VDPV2 emergences (Bucket 4 map).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 4912 (PDF p. 7)",
+            "reason": "Maximum clade credibility phylogenetic subtree of P1/capsid sequences for 62 representative isolates (Bucket 4 phylogenetic tree).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 4913 (PDF p. 8)",
+            "reason": "Emergence timeline diagram anchored to BEAST-modeled initiating tOPV dates with uncalibrated tiny vertical isolate ticks and no numeric y-axis (Bucket 4 hybrid model/schematic timeline).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 5",
+            "page": "p. 4916 (PDF p. 11)",
+            "reason": "Maximum likelihood base-substitution transition/transversion schematic diagram (A/G/C/U) (Bucket 4 molecular diagram).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 7",
+            "page": "p. 4917 (PDF p. 12)",
+            "reason": "Stacked bar chart of estimated observed lineages surviving Dec-Jan bottlenecks derived from Bayesian phylogenetic trees (Bucket 4 model-derived estimate).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 8",
+            "page": "p. 4917 (PDF p. 12)",
+            "reason": "Bayesian skyline plot of effective virus population size (Ne) with 95% HPD shading (Bucket 4 model-derived curve).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Epidemiological summary extraction; overlaps wassilak_2011_nigeria_cvdpv2_jid (2005-2009) so aggregate/partition totals marked is_canonical_partition=FALSE pending merge review"
     },

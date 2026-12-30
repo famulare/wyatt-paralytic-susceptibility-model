@@ -68,9 +68,13 @@
           "pv2_neg_pct": 9,
           "pv3_neg_pct": 26
         },
-        "digitizable_figures": [],
         "bucket4_figures": [
-          "Fig. 1 (p.3/PDF p.3): participant recruitment flowchart with exact counts (1,100 -> 930 -> 406 -> 333)."
+          {
+            "figure_id": "Fig. 1 (p. 3, PDF p. 3): participant recruitment flowchart with exact counts (1100 -> 930 -> 406 -> 333)",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
         ]
       },
       "notes": "Key forensic catch: English/Portuguese Abstracts contain major PV2 and PV3 seropositivity errors caused by subtracting the UPPER 95% CI of the seronegative percentage from 100%. Primary serotype rows use the exact counts from Results p.3 (seronegative 24/333, 33/333, 104/333). Atomic partition for triple_positive uses the 2 age strata (189+144=333); professional category, overall totals, complementary any_antibody_gap_ge1 rows, Abstract comparators, and the 14-person booster subcohort are marginal_total or nested_subcohort to prevent double-counting."
@@ -99,7 +103,11 @@
       "sampling_design_note": "Results p.3 exact count of HCWs susceptible (<1:8) to PV1. Printed 7.5% [4.8-10.4] vs exact 24/333 = 7.21% (logged in source_discrepancies).",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (PDF p.3)",
-      "extra": {"ci95_lo_pct": 4.8, "ci95_hi_pct": 10.4, "exact_pct": 7.21},
+      "extra": {
+        "ci95_lo_pct": 4.8,
+        "ci95_hi_pct": 10.4,
+        "exact_pct": 7.21
+      },
       "notes": "Atomic stratum (no finer age/role breakdown for PV1). Note printed 7.5% typo vs 7.2% (24/333)."
     },
     {
@@ -122,7 +130,9 @@
       "sampling_design_note": "Abstract/Resumo complement of PV1 seronegative row (matches 100 - 7.2% = 92.8%, implied 309/333).",
       "is_primary_extract": "FALSE",
       "locator": "p.1 (PDF p.1)",
-      "extra": {"implied_n_event": 309},
+      "extra": {
+        "implied_n_event": 309
+      },
       "notes": "Demoted to nested_subcohort and non-primary to prevent double-counting complement of br_m21_pv1_neg."
     },
     {
@@ -145,7 +155,11 @@
       "sampling_design_note": "Results p.3 exact count of HCWs susceptible (<1:8) to PV2 (9.9% [7.0-13.5]).",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (PDF p.3)",
-      "extra": {"ci95_lo_pct": 7.0, "ci95_hi_pct": 13.5, "exact_pct": 9.91},
+      "extra": {
+        "ci95_lo_pct": 7.0,
+        "ci95_hi_pct": 13.5,
+        "exact_pct": 9.91
+      },
       "notes": "Atomic stratum (no finer age/role breakdown for PV2). True PV2 seropositivity is 300/333 = 90.1%, not Abstract 86.5%."
     },
     {
@@ -168,7 +182,10 @@
       "sampling_design_note": "Abstract/Resumo printed value equals 100% - 13.5% (upper 95% CI limit of 9.9% [7.0-13.5]), not 300/333 = 90.1%.",
       "is_primary_extract": "FALSE",
       "locator": "p.1 (PDF p.1)",
-      "extra": {"correct_complement_pct": 90.09, "correct_n_event": 300},
+      "extra": {
+        "correct_complement_pct": 90.09,
+        "correct_n_event": 300
+      },
       "notes": "Logged as abstract_vs_body_conflict; demoted to nested_subcohort and non-primary."
     },
     {
@@ -191,7 +208,11 @@
       "sampling_design_note": "Results p.3 exact count of HCWs susceptible (<1:8) to PV3 (31.2% [26.4-36.7]).",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (PDF p.3)",
-      "extra": {"ci95_lo_pct": 26.4, "ci95_hi_pct": 36.7, "exact_pct": 31.23},
+      "extra": {
+        "ci95_lo_pct": 26.4,
+        "ci95_hi_pct": 36.7,
+        "exact_pct": 31.23
+      },
       "notes": "Atomic stratum (no finer age/role breakdown for PV3). True PV3 seropositivity is 229/333 = 68.8%, not Abstract 63.3%."
     },
     {
@@ -214,7 +235,11 @@
       "sampling_design_note": "English Abstract printed value equals 100% - 36.7% (upper 95% CI limit of 31.2% [26.4-36.7]); Portuguese Resumo prints 63.57%; true 229/333 = 68.8%.",
       "is_primary_extract": "FALSE",
       "locator": "p.1 (PDF p.1)",
-      "extra": {"resumo_printed_pct": 63.57, "correct_complement_pct": 68.77, "correct_n_event": 229},
+      "extra": {
+        "resumo_printed_pct": 63.57,
+        "correct_complement_pct": 68.77,
+        "correct_n_event": 229
+      },
       "notes": "Logged as abstract_vs_body_conflict; demoted to nested_subcohort and non-primary."
     },
     {
@@ -237,7 +262,10 @@
       "sampling_design_note": "Results p.3 and Table 1 total: 209/333 (62.8% [95% CI 57.5-67.8]) immune to all three serotypes.",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table 1 (PDF pp.3-4)",
-      "extra": {"ci95_lo_pct": 57.5, "ci95_hi_pct": 67.8},
+      "extra": {
+        "ci95_lo_pct": 57.5,
+        "ci95_hi_pct": 67.8
+      },
       "notes": "Exact 209/333 = 62.76%."
     },
     {
@@ -260,7 +288,9 @@
       "sampling_design_note": "Table 1 age stratum (Mantel-Haenszel P=0.743 vs >=36 yr). Table 1 prints % susceptible, not % immune.",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (PDF p.3)",
-      "extra": {"mantel_haenszel_p": 0.743},
+      "extra": {
+        "mantel_haenszel_p": 0.743
+      },
       "notes": "Exact 120/189 = 63.49%; reported_pct left NA because Table 1 prints only % susceptible."
     },
     {
@@ -305,7 +335,9 @@
       "sampling_design_note": "Table 1 professional category stratum (Mantel-Haenszel P=0.874 vs Physician). Nested over same n=333 as age_binary.",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (PDF p.3)",
-      "extra": {"mantel_haenszel_p": 0.874},
+      "extra": {
+        "mantel_haenszel_p": 0.874
+      },
       "notes": "Exact 109/175 = 62.29%; demoted to nested_subcohort to prevent double-counting."
     },
     {
@@ -350,7 +382,10 @@
       "sampling_design_note": "Table 1 exact complement of triple_positive: 124/333 (37.2% [32.2-42.5]) susceptible to >=1 serotype; Abstract rounds to 37%.",
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3,Table 1 (PDF pp.1,3)",
-      "extra": {"ci95_lo_pct": 32.2, "ci95_hi_pct": 42.5},
+      "extra": {
+        "ci95_lo_pct": 32.2,
+        "ci95_hi_pct": 42.5
+      },
       "notes": "Exact 124/333 = 37.24%."
     },
     {
@@ -373,7 +408,10 @@
       "sampling_design_note": "Table 1 complement of triple_positive in <36 yr (36.5% [29.2-43.6]).",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (PDF p.3)",
-      "extra": {"ci95_lo_pct": 29.2, "ci95_hi_pct": 43.6},
+      "extra": {
+        "ci95_lo_pct": 29.2,
+        "ci95_hi_pct": 43.6
+      },
       "notes": "Demoted to nested_subcohort because exact complement of br_m21_triple_pos_age_lt36."
     },
     {
@@ -396,7 +434,10 @@
       "sampling_design_note": "Table 1 complement of triple_positive in >=36 yr (38.2% [30.5-46.3]).",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (PDF p.3)",
-      "extra": {"ci95_lo_pct": 30.5, "ci95_hi_pct": 46.3},
+      "extra": {
+        "ci95_lo_pct": 30.5,
+        "ci95_hi_pct": 46.3
+      },
       "notes": "Demoted to nested_subcohort because exact complement of br_m21_triple_pos_age_ge36."
     },
     {
@@ -419,7 +460,10 @@
       "sampling_design_note": "Table 1 complement of triple_positive among nursing personnel (37.7% [30.8-45.1]).",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (PDF p.3)",
-      "extra": {"ci95_lo_pct": 30.8, "ci95_hi_pct": 45.1},
+      "extra": {
+        "ci95_lo_pct": 30.8,
+        "ci95_hi_pct": 45.1
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting."
     },
     {
@@ -442,7 +486,10 @@
       "sampling_design_note": "Table 1 complement of triple_positive among physicians (36.7% [29.5-44.4]).",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (PDF p.3)",
-      "extra": {"ci95_lo_pct": 29.5, "ci95_hi_pct": 44.4},
+      "extra": {
+        "ci95_lo_pct": 29.5,
+        "ci95_hi_pct": 44.4
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting."
     },
     {
@@ -465,7 +512,9 @@
       "sampling_design_note": "Abstract, Resumo, and Results p.3 state 5.1% had titers <1:8 for all three serotypes (no integer count printed; implied 17/333 = 5.11%).",
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3 (PDF pp.1,3)",
-      "extra": {"implied_n_event": 17},
+      "extra": {
+        "implied_n_event": 17
+      },
       "notes": "Atomic stratum because no finer siblings exist for triple_negative."
     },
     {

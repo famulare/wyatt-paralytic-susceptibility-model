@@ -182,22 +182,19 @@
         "digitizable_figures": [
           {
             "figure_id": "Figure 2A-C",
-            "page": "PDF pp. 4-5",
-            "kind": "empirical_line_plot_3_panels",
-            "what_is_plotted": "Percentage with high protective neutralizing titer (1:64 to >1:256) against PV1 (panel A, p.4), PV2 (panel B, p.5), and PV3 (panel C, p.5) across 3 age classes (18-19, 20-21, >21 yr) for OPV vs IPV; no table equivalent and no per-age-class denominator printed",
+            "page": "pp. 4-5 (PDF pp. 4-5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Three-panel line chart of percentage with high protective neutralizing titer (1:64 to >1:256) against PV1 (panel A, PDF p. 4), PV2 (panel B, PDF p. 5), and PV3 (panel C, PDF p. 5) across 3 age classes (18-19, 20-21, >21 yr) comparing 4-dose OPV (blue circle) vs 4-dose IPV (orange diamond); y-axis 0-100%, ticks every 10%.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           }
         ],
         "bucket4_figures": [
-          "Figure 1 (PDF p.4): bar chart of % neutralizing antibody seropositivity for PV1/PV2/PV3 by OPV vs IPV; exact printed values (99.7, 100.0, 98.4, 98.9, 92.1, 97.6) match Table 1 counts",
           {
             "figure_id": "Figure 3A-C",
-            "page": "PDF p. 6",
-            "kind": "kaplan_meier_survival_curves_3_panels",
-            "what_is_plotted": "Kaplan-Meier protective antibody survival (PAS, years since last vaccine dose, 0-31 yr) comparing 4-dose OPV vs 4-dose IPV for PV1 (log-rank p=0.594), PV2 (log-rank p=0.974), and PV3 (log-rank p=0.059); no numbers-at-risk or step table printed",
-            "has_table_equivalent": false,
-            "needs_pixel_calibration": true
+            "page": "p. 6 (PDF p. 6)",
+            "reason": "Kaplan-Meier derived protective antibody survival curves (0-31 yr since last dose, no numbers-at-risk table, very few seronegativity events in PV1/PV2); reclassified to Bucket 4 per extraction JSON and transcript M6 QC spec.",
+            "note": ""
           }
         ]
       },

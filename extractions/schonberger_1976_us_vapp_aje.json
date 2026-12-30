@@ -37,7 +37,33 @@
         "contact_states_plus_dc_n": 20,
         "recipient_median_onset_days": 14,
         "contact_median_onset_days": 26,
-        "acopv_1964_adult_recommendation_change": "Late 1964 curtailed routine vaccination over school age (about 18 yr); MOPV order changed from 1,3,2 to 2,1,3"
+        "acopv_1964_adult_recommendation_change": "Late 1964 curtailed routine vaccination over school age (about 18 yr); MOPV order changed from 1,3,2 to 2,1,3",
+        "digitizable_figures": [
+          {
+            "figure_id": "fig_1",
+            "page": "p. 205 (PDF p. 4)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Two stacked unit-block histograms of recipient VAPP cases by 3-day interval from vaccination to onset (0-30 d), US 1961-1964 (n=62 plotted, excludes 1 agammaglobulinemic case) and 1965-1972 (n=16), shaded by vaccine type (MOPV-1, MOPV-2, MOPV-3, TOPV). No table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_2",
+            "page": "p. 206 (PDF p. 5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Two stacked unit-block histograms of contact VAPP cases by 5-day interval from recipient vaccination to onset (0-60 d), US 1961-1964 (n=3) and 1965-1972 (n=39), shaded by vaccine type (MOPV-1, MOPV-2, MOPV-3, TOPV, Unknown). Table 3 gives only coarse 4-20, 21-40, 41-60 d bins.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_3",
+            "page": "p. 207 (PDF p. 6)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Bar chart of contact VAPP cases by calendar month of onset (J-D, pooled 1965-1972, n=39; y-axis integer ticks 0-7). No monthly table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       }
     }
   ],

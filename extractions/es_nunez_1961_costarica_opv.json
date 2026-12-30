@@ -28,7 +28,35 @@
       "ascertainment_note": "17 Mar 1959-17 Apr 1960 surveillance; case reviews thru mid-May 1960",
       "locator": "pp.109-119",
       "visual_verified": "TRUE",
-      "notes": "Population_total is <11 yr target; Lederle supplied mono (122,552) + tri (149,079) = 271,631 (already including 2,225 newborns per Cuadro 2 footnote)"
+      "notes": "Population_total is <11 yr target; Lederle supplied mono (122,552) + tri (149,079) = 271,631 (already including 2,225 newborns per Cuadro 2 footnote)",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 112 (PDF p. 4)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Pre-vaccination percent seronegative by age (<1, 1, 2, 3, 4, 5-10 yr; n=794) for Type 1, Type 2, Type 3 (duplicate Cuadro 3) and triple-negative curve (dotted line, no percentage table equivalent; Cuadro 5 gives raw counts on n=664 subset).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 113 (PDF p. 5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Grouped bar chart of seroconversion percent for PV1, PV2, PV3 across 5 cohorts with exact integer labels printed atop every bar (MONOVAL. SUBURB 85/31/91 absent from tables; other cohorts overlap Cuadro 6 with minor rounding diffs).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": false
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 111 (PDF p. 3)",
+            "reason": "Choropleth map of Costa Rica provinces showing percent <11 yr vaccinated (values duplicated in Cuadro 2; Bucket 4 map).",
+            "note": ""
+          }
+        ]
+      }
     }
   ],
   "vaccine_formulations": [

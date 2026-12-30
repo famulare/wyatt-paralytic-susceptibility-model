@@ -44,7 +44,39 @@
       "visual_verified": "TRUE",
       "extra": {
         "journal_citation": "Prog Med Virol 1984;29:124-140 (Karger, Basel)",
-        "book_volume_frontmatter": "PDF pp.1-2 (Progress in Medical Virology Vol. 29, Ed. J.L. Melnick, 1984)"
+        "book_volume_frontmatter": "PDF pp.1-2 (Progress in Medical Virology Vol. 29, Ed. J.L. Melnick, 1984)",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 125 (PDF p. 4)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Dual-scale secular incidence curve of notified polio (paralytic and nonparalytic) per 100,000 in the Netherlands, 1950-1979 (main y-axis 0-22; zoomed inset 1962-1979 y-axis 0-0.18). Key peak counts and selected rates printed, but not all annual rates.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 128 (PDF p. 7)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Mirrored bar chart of 1978 Dutch polio patients (top, total 110) and affected places (bottom, total 62) by average vaccination acceptance rate for 1971-1975 birth cohorts (40-49, 50-59, 60-69, 70-79, 80-89, 90-94, >=95%, TOTAL); every bar has an exact printed integer label.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": false
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 126 (PDF p. 5)",
+            "reason": "Map of poliomyelitis outbreaks in the Netherlands, 1961-1971 (Bucket 4 map).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 127 (PDF p. 6)",
+            "reason": "Map of the April-October 1978 poliomyelitis epidemic in the Netherlands (Bucket 4 map; compare NL_Bijkerk1979_NTvG_1978Outbreak).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Canonical primary source for 1978 Netherlands neutralizing serology (Tables V-VI, Fig. 5) and Amsterdam 1978 stool survey; clinical/stool overlaps with Bijkerk 1979 marked non-canonical/non-primary."
     },

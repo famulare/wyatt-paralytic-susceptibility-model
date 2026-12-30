@@ -28,7 +28,47 @@
       "ascertainment_note": "305 WPV1 cases (303 in 2005, 2 in 2006); onset 13 Mar 2005 to 20 Feb 2006 (Aceh Tenggara, NAD); last pos contact 13 Apr 2006. 2006 NP-AFP rate 2.45/100k <15y, 79.4% adequate specimens.",
       "locator": "pp.1,3-5,8-9,Figs. 3-4,6 (j.pp.234,236-238,241-242)",
       "visual_verified": "TRUE",
-      "notes": "Imported Nigeria -> Chad -> Sudan -> Saudi Arabia -> Indonesia lineage. mOPV1 used in selected highest-risk provinces during 3rd NID round (30 Nov 2005)."
+      "notes": "Imported Nigeria -> Chad -> Sudan -> Saudi Arabia -> Indonesia lineage. mOPV1 used in selected highest-risk provinces during 3rd NID round (30 Nov 2005).",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 236 (PDF p. 3)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Annual bar chart of polio cases in Indonesia, 1984-2006 (y-axis 0-1000, ticks every 200; NID arrows at 1995-1997 and 2002; callout 2 Polio Cases in 2006; 1984-1995 bar heights unlabeled).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 6",
+            "page": "p. 241 (PDF p. 8)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Weekly stacked epidemic curve of wild polio cases (total WPV1=305) by week of onset in Indonesia, Mar 2005-Sep 2006 (y-axis 0-50, ticks every 10), with mop-up, NID, and sNID arrows.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 238 (PDF p. 5)",
+            "reason": "Map of WPV importation in Sukabumi District, West Java, March-April 2005 (Bucket 4 map).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 238 (PDF p. 5)",
+            "reason": "Spot map of WPV and VDPV cases across Indonesia, 2005-2006 (Bucket 4 map; summary counts extracted from text box).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 5",
+            "page": "p. 239 (PDF p. 6)",
+            "reason": "Map of cVDPV1 cases in East Java/Madura, 2005 (Bucket 4 map; embedded district table already transcribed in transcript).",
+            "note": ""
+          }
+        ]
+      }
     },
     {
       "setting_id": "id_madura_2005_cvdpv1_soedarmo",

@@ -32,7 +32,33 @@
         "doi": "10.7883/yoken1952.48.61",
         "journal_citation": "Jpn J Med Sci Biol 1995;48(1):61-70",
         "background_fecal_survey_1981_1992": "avg 2,000 specimens/yr; 0.05-0.15%/yr isolation; >80 strains mostly vaccine-like",
-        "genomic_lineage": "closest to 1992 North Vietnam isolates NV92-5 and NV92-6 (36-39 nt diff vs 76-79 nt diff vs other strains/Sabin 3)"
+        "genomic_lineage": "closest to 1992 North Vietnam isolates NV92-5 and NV92-6 (36-39 nt diff vs 76-79 nt diff vs other strains/Sabin 3)",
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 64 (PDF p. 4)",
+            "reason": "Bucket 4: agarose gel photograph of VP1 474 nt PCR-RFLP.",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 65 (PDF p. 5)",
+            "reason": "Bucket 4: agarose gel photograph of 3D 431 nt PCR-RFLP.",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 66 (PDF p. 6)",
+            "reason": "Bucket 4: nucleotide sequence alignment of VP1 nt 2476-2777.",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 67 (PDF p. 7)",
+            "reason": "Bucket 4: UPGMA phylogenetic dendrogram.",
+            "note": ""
+          }
+        ]
       },
       "notes": "Documents the last wild poliovirus isolated in Japan (1993 imported WPV3, non-paralytic URI case). Shows 93-Shiga is more neurovirulent than Saukett in Tg21 mice (PD50 4.6 vs 6.2 log10 TCID50)."
     }
@@ -230,8 +256,14 @@
       "extra": {
         "mab_92_546": "<20",
         "mab_92_548": ">2560",
-        "sabin3_control": {"92/546": ">2560", "92/548": ">2560"},
-        "saukett_control": {"92/546": "<20", "92/548": ">2560"}
+        "sabin3_control": {
+          "92/546": ">2560",
+          "92/548": ">2560"
+        },
+        "saukett_control": {
+          "92/546": "<20",
+          "92/548": ">2560"
+        }
       },
       "notes": "Table I classifies 93-Shiga and Saukett as Non-Sabin-like and Sabin 3 as Sabin."
     }

@@ -109,19 +109,19 @@
         "digitizable_figures": [
           {
             "figure_id": "Figure 3 (panels A, B, C)",
-            "page": "PDF p. 6",
-            "kind": "empirical_scatter_or_coordinate_plot",
-            "what_is_plotted": "Kaplan-Meier step curves of proportion still excreting (0.0 to 1.0) vs length of excretion (0 to 28.6 yr): A all n=101 with 95% CI dotted lines; B by PID group (Antibody n=31, CVID n=21, SCID n=27, Other n=13); C by 2016 World Bank income group (High n=29, Upper-mid n=47, Lower-mid n=24, Low n=1). Note caption swaps B and C vs rendered legends and text p.4.",
+            "page": "p. 6 (PDF p. 6)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Kaplan-Meier step curves of proportion still excreting (0.0 to 1.0, ticks every 0.2) vs length of excretion (0 to 28.6 yr, ticks every 5): A all n=101 with dotted 95% CI; B by PID group (Antibody n=31, CVID n=21, SCID n=27, Other n=13); C by 2016 World Bank income group (High n=29, Upper-mid n=47, Lower-mid n=24, Low n=1). Note printed caption swaps B and C relative to rendered legends and text p. 4.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
-          },
+          }
+        ],
+        "bucket4_figures": [
           {
             "figure_id": "Figure 2",
-            "page": "PDF p. 4",
-            "kind": "empirical_scatter_or_coordinate_plot",
-            "what_is_plotted": "World map with integer case counts and serotype-colored pies for 101 iVDPV cases (PV1 n=15, PV2 n=68, PV3 n=13, PV1+2 n=2, PV2+3 n=3). Several MENA/European dots overlap visually without country labels.",
-            "has_table_equivalent": false,
-            "needs_pixel_calibration": true
+            "page": "p. 4 (PDF p. 4)",
+            "reason": "World geo-bubble map with serotype pie symbols and overlapping unlabelled MENA/European markers (Bucket 4 spot/bubble map; reclassified from existing_fig_entries; 11 unambiguous country counts already noted in extraction JSON extra.figure2_unambiguous_country_counts).",
+            "note": ""
           }
         ]
       },

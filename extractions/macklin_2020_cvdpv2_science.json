@@ -42,7 +42,31 @@
         "vp1_mutation_rate_per_site_yr": 0.0114,
         "approx_days_per_nt_change": 35,
         "journal_citation": "Science 368(6489):401-405 (24 April 2020); DOI 10.1126/science.aba1238",
-        "pdf_page_layout": "pp.1-5 article, p.6 Science cover summary"
+        "pdf_page_layout": "pp.1-5 article, p.6 Science cover summary",
+        "digitizable_figures": [
+          {
+            "figure_id": "fig_2",
+            "page": "p. 403 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Two stacked bar histograms of global VDPV2 isolate frequency by detection date (1 May 2016-1 Nov 2019, y-axis 0-80). Panel A total bar heights give empirical isolate counts over time; ignore model-based color stratification for probability seeded after the Switch (Panel B subsets to prob >0.9 by campaign linkage).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1 (p. 402, PDF p. 2): global geographic map of VDPV2 isolates by detection period",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3 (p. 404, PDF p. 4): modeled seeding-date timeline with 95% CI horizontal bars and heavily overplotted detection circles for 41 cVDPV2 outbreaks",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
+        ]
       },
       "notes": "Retrospective global analysis of post-Switch VDPV2 emergence and mOPV2 seeding; 41 cVDPV2 outbreaks and 62 aVDPV2 events; Fig. 3 plots all 41 emergence groups"
     }

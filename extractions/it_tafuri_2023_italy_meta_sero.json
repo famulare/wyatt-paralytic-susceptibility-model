@@ -57,22 +57,59 @@
           ]
         },
         "reported_crude_sums_table1": {
-          "PV1": {"n_neg_sum": 255, "n_tested_sum": 3310},
-          "PV2": {"n_neg_sum": 199, "n_tested_sum": 2817},
-          "PV3": {"n_neg_sum": 549, "n_tested_sum": 3310}
+          "PV1": {
+            "n_neg_sum": 255,
+            "n_tested_sum": 3310
+          },
+          "PV2": {
+            "n_neg_sum": 199,
+            "n_tested_sum": 2817
+          },
+          "PV3": {
+            "n_neg_sum": 549,
+            "n_tested_sum": 3310
+          }
         },
         "corrected_unique_sums_note": {
-          "PV1": {"n_neg_sum": 232, "n_tested_sum": 3220},
-          "PV2": {"n_neg_sum": 177, "n_tested_sum": 2697},
-          "PV3": {"n_neg_sum": 510, "n_tested_sum": 3220},
+          "PV1": {
+            "n_neg_sum": 232,
+            "n_tested_sum": 3220
+          },
+          "PV2": {
+            "n_neg_sum": 177,
+            "n_tested_sum": 2697
+          },
+          "PV3": {
+            "n_neg_sum": 510,
+            "n_tested_sum": 3220
+          },
           "basis": "Subtracts Giammanco 2018 double-counted 0-14 subtotal (n=90, neg 23/22/39) and corrects Larocca 2022 PV2 denominator from 123 to 93."
         },
-        "digitizable_figures": [],
         "bucket4_figures": [
-          "Figure 1 (PDF p.2 / p.4058): PRISMA flow diagram",
-          "Figure 2 (PDF p.4 / p.4060): forest plot PV1 seronegativity (exact ES and 95% CI printed on plot)",
-          "Figure 3 (PDF p.4 / p.4060): forest plot PV2 seronegativity (exact ES and 95% CI printed on plot)",
-          "Figure 4 (PDF p.5 / p.4061): forest plot PV3 seronegativity (exact ES and 95% CI printed on plot)"
+          {
+            "figure_id": "Fig. 1 (p. 4058, PDF p. 2): PRISMA flow diagram",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2 (p. 4060, PDF p. 4): forest plot of PV1 seronegativity (exact ES and 95% CI printed)",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3 (p. 4060, PDF p. 4): forest plot of PV2 seronegativity (exact ES and 95% CI printed)",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 4 (p. 4061, PDF p. 5): forest plot of PV3 seronegativity (exact ES and 95% CI printed)",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
         ]
       },
       "notes": "population_total=3310 is the printed pooled PV1/PV3 denominator in Results p.4060-4061. ALL rows marked is_primary_extract=FALSE (meta-analysis)."
@@ -99,7 +136,14 @@
       "reported_pct": 6.4,
       "is_primary_extract": "FALSE",
       "locator": "p.4057 Abstract, p.4060 Results & Fig.2 (PDF pp.1,4)",
-      "extra": {"es_fig2": 6.389, "ci95_lo": 0.516, "ci95_hi": 16.942, "i2_pct": 98.585, "het_p": "<0.0001", "crude_neg_sum": 255},
+      "extra": {
+        "es_fig2": 6.389,
+        "ci95_lo": 0.516,
+        "ci95_hi": 16.942,
+        "i2_pct": 98.585,
+        "het_p": "<0.0001",
+        "crude_neg_sum": 255
+      },
       "notes": "Secondary pooled meta-analysis estimate (includes double-counted Giammanco n=90). Excluded from v_verified_serology."
     },
     {
@@ -120,7 +164,14 @@
       "reported_pct": 5.3,
       "is_primary_extract": "FALSE",
       "locator": "p.4057 Abstract, p.4060 Results & Fig.3 (PDF pp.1,4)",
-      "extra": {"es_fig3": 5.335, "ci95_lo": 0.428, "ci95_hi": 14.180, "i2_pct": 98.048, "het_p": "<0.0001", "crude_neg_sum": 199},
+      "extra": {
+        "es_fig3": 5.335,
+        "ci95_lo": 0.428,
+        "ci95_hi": 14.18,
+        "i2_pct": 98.048,
+        "het_p": "<0.0001",
+        "crude_neg_sum": 199
+      },
       "notes": "Secondary pooled meta-analysis estimate (includes Giammanco double-count and Larocca 1/123 denominator error)."
     },
     {
@@ -141,7 +192,14 @@
       "reported_pct": 13.0,
       "is_primary_extract": "FALSE",
       "locator": "p.4057 Abstract, p.4061 Results & Fig.4 (PDF pp.1,5)",
-      "extra": {"es_fig4": 13.00, "ci95_lo": 4.02, "ci95_hi": 25.73, "i2_pct": 98.52, "het_p": "<0.0001", "crude_neg_sum": 549},
+      "extra": {
+        "es_fig4": 13.0,
+        "ci95_lo": 4.02,
+        "ci95_hi": 25.73,
+        "i2_pct": 98.52,
+        "het_p": "<0.0001",
+        "crude_neg_sum": 549
+      },
       "notes": "Secondary pooled meta-analysis estimate (includes double-counted Giammanco n=90)."
     },
     {
@@ -159,7 +217,12 @@
       "reported_pct": 6.3,
       "is_primary_extract": "FALSE",
       "locator": "p.4061 Results text (PDF p.5)",
-      "extra": {"ci95_lo": 0.6, "ci95_hi": 16.2, "i2_pct": 98.4, "het_p": "<0.0001"},
+      "extra": {
+        "ci95_lo": 0.6,
+        "ci95_hi": 16.2,
+        "i2_pct": 98.4,
+        "het_p": "<0.0001"
+      },
       "notes": "Sub-analysis denominator not printed."
     },
     {
@@ -177,7 +240,12 @@
       "reported_pct": 5.3,
       "is_primary_extract": "FALSE",
       "locator": "p.4061 Results text (PDF p.5)",
-      "extra": {"ci95_lo": 0.8, "ci95_hi": 12.9, "i2_pct": 97.3, "het_p": "<0.0001"},
+      "extra": {
+        "ci95_lo": 0.8,
+        "ci95_hi": 12.9,
+        "i2_pct": 97.3,
+        "het_p": "<0.0001"
+      },
       "notes": "Sub-analysis denominator not printed."
     },
     {
@@ -195,7 +263,12 @@
       "reported_pct": 12.9,
       "is_primary_extract": "FALSE",
       "locator": "p.4061 Results text (PDF p.5)",
-      "extra": {"ci95_lo": 4.8, "ci95_hi": 24.0, "i2_pct": 98.0, "het_p": "<0.0001"},
+      "extra": {
+        "ci95_lo": 4.8,
+        "ci95_hi": 24.0,
+        "i2_pct": 98.0,
+        "het_p": "<0.0001"
+      },
       "notes": "Sub-analysis denominator not printed."
     },
     {
@@ -214,7 +287,11 @@
       "reported_pct": 0.0,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.2 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 0.000, "ci95_hi": 3.029, "overlaps_source_id": "it_larocca_2022_ipv_opv_sero"},
+      "extra": {
+        "ci95_lo": 0.0,
+        "ci95_hi": 3.029,
+        "overlaps_source_id": "it_larocca_2022_ipv_opv_sero"
+      },
       "notes": "Secondary quote from Larocca 2022 (primary extracted separately)."
     },
     {
@@ -233,7 +310,12 @@
       "reported_pct": 0.813,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.3 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 0.144, "ci95_hi": 4.462, "overlaps_source_id": "it_larocca_2022_ipv_opv_sero", "primary_true_n_tested": 93},
+      "extra": {
+        "ci95_lo": 0.144,
+        "ci95_hi": 4.462,
+        "overlaps_source_id": "it_larocca_2022_ipv_opv_sero",
+        "primary_true_n_tested": 93
+      },
       "notes": "ERRATUM: primary Larocca 2022 Table 1 reports 1/93 (1.08%), not 1/123 (0.813%)."
     },
     {
@@ -252,7 +334,11 @@
       "reported_pct": 2.44,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4061 Fig.4 (PDF pp.3,5)",
-      "extra": {"ci95_lo": 0.83, "ci95_hi": 6.93, "overlaps_source_id": "it_larocca_2022_ipv_opv_sero"},
+      "extra": {
+        "ci95_lo": 0.83,
+        "ci95_hi": 6.93,
+        "overlaps_source_id": "it_larocca_2022_ipv_opv_sero"
+      },
       "notes": "Secondary quote from Larocca 2022."
     },
     {
@@ -271,7 +357,11 @@
       "reported_pct": 0.497,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.2 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 0.241, "ci95_hi": 1.023, "primary_source_id_unextracted": "it_bianchi_2021_persistence_sero"},
+      "extra": {
+        "ci95_lo": 0.241,
+        "ci95_hi": 1.023,
+        "primary_source_id_unextracted": "it_bianchi_2021_persistence_sero"
+      },
       "notes": "Secondary quote of Bianchi 2021 (full Bari OPV pool from which Larocca 2022 drew 369 matched controls)."
     },
     {
@@ -290,7 +380,11 @@
       "reported_pct": 1.551,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.3 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 0.942, "ci95_hi": 2.544, "primary_source_id_unextracted": "it_bianchi_2021_persistence_sero"},
+      "extra": {
+        "ci95_lo": 0.942,
+        "ci95_hi": 2.544,
+        "primary_source_id_unextracted": "it_bianchi_2021_persistence_sero"
+      },
       "notes": "Secondary quote of Bianchi 2021 (PV2 subset n=967)."
     },
     {
@@ -309,7 +403,11 @@
       "reported_pct": 7.17,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4061 Fig.4 (PDF pp.3,5)",
-      "extra": {"ci95_lo": 5.94, "ci95_hi": 8.64, "primary_source_id_unextracted": "it_bianchi_2021_persistence_sero"},
+      "extra": {
+        "ci95_lo": 5.94,
+        "ci95_hi": 8.64,
+        "primary_source_id_unextracted": "it_bianchi_2021_persistence_sero"
+      },
       "notes": "Secondary quote of Bianchi 2021."
     },
     {
@@ -330,7 +428,11 @@
       "reported_pct": 0.0,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.2 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 0.000, "ci95_hi": 6.879, "text_p4062_n_conflict": 31},
+      "extra": {
+        "ci95_lo": 0.0,
+        "ci95_hi": 6.879,
+        "text_p4062_n_conflict": 31
+      },
       "notes": "Secondary quote; text p.4062 says 31 vaccinated military personnel vs Table 1 n=52."
     },
     {
@@ -351,7 +453,11 @@
       "reported_pct": 7.69,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4061 Fig.4 (PDF pp.3,5)",
-      "extra": {"ci95_lo": 3.03, "ci95_hi": 18.17, "text_p4062_n_conflict": 31},
+      "extra": {
+        "ci95_lo": 3.03,
+        "ci95_hi": 18.17,
+        "text_p4062_n_conflict": 31
+      },
       "notes": "Secondary quote; PV2 not evaluated in Ferlito 2021."
     },
     {
@@ -372,7 +478,10 @@
       "reported_pct": 5.882,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.2 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 1.046, "ci95_hi": 26.982},
+      "extra": {
+        "ci95_lo": 1.046,
+        "ci95_hi": 26.982
+      },
       "notes": "Secondary quote of Garonzi 2020 (intermediate NOS quality)."
     },
     {
@@ -393,7 +502,10 @@
       "reported_pct": 0.0,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.3 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 0.000, "ci95_hi": 18.432},
+      "extra": {
+        "ci95_lo": 0.0,
+        "ci95_hi": 18.432
+      },
       "notes": "Secondary quote of Garonzi 2020."
     },
     {
@@ -414,7 +526,10 @@
       "reported_pct": 0.0,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4061 Fig.4 (PDF pp.3,5)",
-      "extra": {"ci95_lo": 0.00, "ci95_hi": 18.43},
+      "extra": {
+        "ci95_lo": 0.0,
+        "ci95_hi": 18.43
+      },
       "notes": "Secondary quote of Garonzi 2020."
     },
     {
@@ -435,7 +550,10 @@
       "reported_pct": 7.083,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.2 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 5.696, "ci95_hi": 8.776},
+      "extra": {
+        "ci95_lo": 5.696,
+        "ci95_hi": 8.776
+      },
       "notes": "Secondary quote of Lupi 2019 (unknown vaccination status)."
     },
     {
@@ -456,7 +574,10 @@
       "reported_pct": 3.821,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.3 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 2.829, "ci95_hi": 5.143},
+      "extra": {
+        "ci95_lo": 2.829,
+        "ci95_hi": 5.143
+      },
       "notes": "Secondary quote of Lupi 2019."
     },
     {
@@ -477,7 +598,10 @@
       "reported_pct": 16.59,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4061 Fig.4 (PDF pp.3,5)",
-      "extra": {"ci95_lo": 14.48, "ci95_hi": 18.93},
+      "extra": {
+        "ci95_lo": 14.48,
+        "ci95_hi": 18.93
+      },
       "notes": "Secondary quote of Lupi 2019."
     },
     {
@@ -498,7 +622,13 @@
       "reported_pct": 24.88,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.2 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 20.977, "ci95_hi": 29.241, "overlaps_source_id": "it_giammanco_2018_florence_sero", "primary_true_n_event": 81, "primary_true_n_tested": 328},
+      "extra": {
+        "ci95_lo": 20.977,
+        "ci95_hi": 29.241,
+        "overlaps_source_id": "it_giammanco_2018_florence_sero",
+        "primary_true_n_event": 81,
+        "primary_true_n_tested": 328
+      },
       "notes": "MAJOR ERRATUM: double-counts 0-14 subtotal (23/90) on top of true total (81/328) = 104/418."
     },
     {
@@ -519,7 +649,13 @@
       "reported_pct": 29.426,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.3 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 25.260, "ci95_hi": 33.966, "overlaps_source_id": "it_giammanco_2018_florence_sero", "primary_true_n_event": 101, "primary_true_n_tested": 328},
+      "extra": {
+        "ci95_lo": 25.26,
+        "ci95_hi": 33.966,
+        "overlaps_source_id": "it_giammanco_2018_florence_sero",
+        "primary_true_n_event": 101,
+        "primary_true_n_tested": 328
+      },
       "notes": "MAJOR ERRATUM: double-counts 0-14 subtotal (22/90) on top of true total (101/328) = 123/418."
     },
     {
@@ -540,7 +676,13 @@
       "reported_pct": 51.67,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4061 Fig.4 (PDF pp.3,5)",
-      "extra": {"ci95_lo": 46.89, "ci95_hi": 56.43, "overlaps_source_id": "it_giammanco_2018_florence_sero", "primary_true_n_event": 177, "primary_true_n_tested": 328},
+      "extra": {
+        "ci95_lo": 46.89,
+        "ci95_hi": 56.43,
+        "overlaps_source_id": "it_giammanco_2018_florence_sero",
+        "primary_true_n_event": 177,
+        "primary_true_n_tested": 328
+      },
       "notes": "MAJOR ERRATUM: double-counts 0-14 subtotal (39/90) on top of true total (177/328) = 216/418."
     },
     {
@@ -559,7 +701,10 @@
       "reported_pct": 30.594,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.2 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 24.869, "ci95_hi": 36.988},
+      "extra": {
+        "ci95_lo": 24.869,
+        "ci95_hi": 36.988
+      },
       "notes": "Secondary quote of Baldo 2012."
     },
     {
@@ -578,7 +723,10 @@
       "reported_pct": 8.676,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4060 Fig.3 (PDF pp.3-4)",
-      "extra": {"ci95_lo": 5.624, "ci95_hi": 13.152},
+      "extra": {
+        "ci95_lo": 5.624,
+        "ci95_hi": 13.152
+      },
       "notes": "Secondary quote of Baldo 2012."
     },
     {
@@ -597,7 +745,10 @@
       "reported_pct": 21.46,
       "is_primary_extract": "FALSE",
       "locator": "p.4059 Table 1, p.4061 Fig.4 (PDF pp.3,5)",
-      "extra": {"ci95_lo": 16.54, "ci95_hi": 27.37},
+      "extra": {
+        "ci95_lo": 16.54,
+        "ci95_hi": 27.37
+      },
       "notes": "Secondary quote of Baldo 2012."
     }
   ],

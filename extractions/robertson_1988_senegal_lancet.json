@@ -70,10 +70,18 @@
         },
         "digitizable_figures": [
           {
-            "figure_id": "Fig_2",
-            "page": "PDF p. 2",
-            "kind": "empirical_scatter_or_coordinate_plot",
-            "what_is_plotted": "Monthly histogram of 89 confirmed paralytic polio cases in Kolda region, Apr 1986 to Feb 1987 (y-axis 0-30, ticks every 5)",
+            "figure_id": "Fig. 2",
+            "page": "p. 898 (PDF p. 2)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Monthly histogram of 89 confirmed paralytic polio cases in Kolda region, Apr 1986 to Feb 1987 (y-axis 0-30, ticks every 5).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 898 (PDF p. 2)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Age distribution bar chart (onset age <1 through 7 yr; y-axis 0-30, ticks every 5) of 89 confirmed Kolda cases; no numeric bar labels; currently only digitized_from_figure_approx in extraction JSON (anchored to printed <2=50 and <5=85), so needs pixel calibration to verify exact integer heights.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           }
@@ -107,10 +115,10 @@
         "plotted_in_fig1_n": 645,
         "digitizable_figures": [
           {
-            "figure_id": "Fig_1",
-            "page": "PDF p. 1",
-            "kind": "empirical_scatter_or_coordinate_plot",
-            "what_is_plotted": "Monthly histogram of reported paralytic polio cases in Senegal, Feb 1986 to May 1987 (645 of 676 cases with known onset month; y-axis 0-250, ticks every 50)",
+            "figure_id": "Fig. 1",
+            "page": "p. 897 (PDF p. 1)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Monthly histogram of reported paralytic polio cases in Senegal, Feb 1986 to May 1987 (645 of 676 cases with known onset month; y-axis 0-250, ticks every 50).",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           }

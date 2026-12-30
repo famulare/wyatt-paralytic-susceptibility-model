@@ -52,7 +52,47 @@
         "ri_dtp3_nics_2006_national_pct": 54,
         "ri_dtp3_nics_2006_north_avg_pct": 38.3,
         "ri_dtp3_nics_2006_south_avg_pct": 71.5,
-        "ri_dtp3_who_unicef_2009_pct": 42
+        "ri_dtp3_who_unicef_2009_pct": 42,
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 902 (PDF p. 5)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Monthly stacked unit-cell epidemic curve of AFP cases with cVDPV2 (colored by lineage 1-7 and undefined), pre-VDPV2 (diamond fill), and WPV1/WPV3 coinfections (colored rim) by month of onset, Jan 2005-Jun 2010 (y-axis 0-40), with northern SIA formulation bars (tOPV, mOPV1, mOPV3, bOPV).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 906 (PDF p. 9)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Grouped bar chart of annual combined cVDPV2+pre-VDPV2 incidence per 100,000 by birth cohort (2000-2010) and year of onset (2005-2010; y-axis 0-3 per 100,000). Table insert inside figure only prints cumulative tOPV SIAs, not incidence bars.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 5",
+            "page": "p. 907 (PDF p. 10)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Six-panel state-level empirical scatter plot of cumulative cVDPV2+pre-VDPV2 incidence per 100,000 (y-axis 0-0.25) vs estimated OPV/DTP immunization coverage (0-100%; NP-AFP 2005, NICS 2006, DHS 2008); ignore overlaid regression/model curve (LOESS polynomial lines).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 899 (PDF p. 2)",
+            "reason": "Map of Nigeria showing 6 geopolitical zones and LandScan population density (Bucket 4 map).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 905 (PDF p. 8)",
+            "reason": "Six state-level choropleth/spot maps of DHS 2008 DTP3 coverage overlaid with cVDPV2, pre-VDPV2, and WPV coinfection dots for 2005-2010 (Bucket 4 maps).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Canonical non-overlapping annual 2005 to 2010 series held at is_canonical_partition=TRUE pending Burns 2013 extraction."
     }

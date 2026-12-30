@@ -46,7 +46,15 @@
         "yaoshang_migrant_adults_est": 1000,
         "yaoshang_birth_rate_per_1000": 17.2,
         "households_searched_near_yaoshang": 1257,
-        "aug_2004_sia_coverage_pct_gt": 90
+        "aug_2004_sia_coverage_pct_gt": 90,
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2 (p. 548, PDF p. 4): map of Guizhou Province, Qianxinan Prefecture, and Zhenfeng County showing Jiaoyang and Yaoshang villages",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
+        ]
       },
       "notes": "Resident pop sum of Jiaoyang (807) + Yaoshang (2,453) = 3,260 (excludes ~1,000 predominantly adult migrant coal miners in Yaoshang). Two villages are 40 km apart. Response SIA Aug 2004 targeted all <5 yr in Guizhou with >=2 doses OPV."
     },
@@ -84,7 +92,17 @@
         "total_vdpv_strains_incl_outbreak": 10,
         "annual_birth_cohort_million": 16,
         "cost_ipv_usd_per_dose": "2.00-3.00",
-        "cost_opv_usd_per_dose": 0.03
+        "cost_opv_usd_per_dose": 0.03,
+        "digitizable_figures": [
+          {
+            "figure_id": "fig_1",
+            "page": "p. 546 (PDF p. 2)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Bar chart of annual reported poliomyelitis cases in China, plotted x-axis 1954-2004 (caption states 1953-2000; y-axis 0-50,000), with inset for 1993-2004 (y-axis 0-700) annotating 1995-1996 imported cases, 1998 imported case, and 2004 VDPV1 cases. No annual table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Table 2 excludes the 2004 Guizhou outbreak strain (Table 1). Counting Table 1 + Table 2: 10 VDPV strains (5 type 2, 3 type 1, 2 type 3); 8/10 (80%) in southern provinces; 9/10 (90%) spontaneously disappeared. Secondary citations p.6 report Shanghai/Shandong VAPP 0.5-0.8/10^6 doses and 3.0-7.3/10^6 first doses (refs 15-16)."
     }

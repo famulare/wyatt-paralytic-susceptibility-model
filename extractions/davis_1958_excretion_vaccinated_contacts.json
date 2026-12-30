@@ -101,10 +101,18 @@
         },
         "digitizable_figures": [
           {
+            "figure_id": "davis_1958_fig1",
+            "page": "p. 37 (PDF p. 6)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Stacked bar chart of fecal specimens positive (striped) vs negative (white) for poliovirus (y-axis 0 to 40+) by interval after exposure (0-7, 8-14, 15-28, 29-40 days) and vaccination status (vaccinated vs not vaccinated). Only marginal totals appear in Tables I-II.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
             "figure_id": "davis_1958_fig2",
-            "page": "PDF p. 6",
+            "page": "p. 37 (PDF p. 6)",
             "kind": "empirical_scatter_or_coordinate_plot",
-            "what_is_plotted": "Fecal poliovirus titer (negative log10 of highest stool dilution with detectable virus, 0 to >5.0, including <1 category) by day after exposure (days 1 to 40; day 1 = index case onset) and vaccination status (open circles = vaccinated, filled circles = not vaccinated).",
+            "what_is_plotted": "Individual fecal poliovirus titer scatter plot (negative log10 of highest stool dilution with detectable virus, 0, <1, 1.0 to 5.0+) by day after exposure (days 1 to 40; day 1 = index case onset) and vaccination status (open circles = vaccinated, filled circles = not vaccinated).",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           }

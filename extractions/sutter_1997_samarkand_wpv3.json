@@ -53,7 +53,14 @@
           "1994-11-11"
         ],
         "digitizable_figures": [
-          "Fig.2 (p.S83): unlabeled 3-mo/1-yr bars of age-specific attack rate/100,000 (0-59 mo); only printed values <3 mo=0, 9-11 mo=65, 12-14 mo=60 extracted to human_clinical_rates; qualitative heights 3-5m ~30, 6-8m ~40, 15-17m ~35, 18-20m ~35, 21-23m ~20, 24-35m ~10, 36-47m ~7-8, 48-59m ~2-3."
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. S83 (PDF p. 3)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Age-specific attack rate per 100,000 bar chart (0-59 mo: 3-mo bins through 23 mo, then 1-yr bins 24-35, 36-47, 48-59 mo); unlabeled bars except text-printed <3 mo=0, 9-11 mo=65, 12-14 mo=60; replaces legacy plain-string entry.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
         ],
         "doi": "10.1093/infdis/175.Supplement_1.S82"
       },

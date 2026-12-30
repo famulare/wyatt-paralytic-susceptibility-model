@@ -39,9 +39,7 @@
         "ethics_approval": "Adolfo Lutz Institute Ref. 12/05",
         "funding": "None",
         "stats_software": "Epi Info version 3.4.3 (CDC); total 95% CIs computed via mid-p method",
-        "cross_paper_note": "Adult >15 yr stratum (n=170: PV1 84.7%, PV2 88.8%, PV3 51.8% positive -> 15.3%, 11.2%, 48.2% negative) is cited in BR_MORAES_2021 Chart 1 as 15%, 11%, 48% seronegative. Text p.626 accurately cites BR_KIFFER_2002 (94.6%, 98.8%, 91.9%).",
-        "digitizable_figures": [],
-        "bucket4_figures": []
+        "cross_paper_note": "Adult >15 yr stratum (n=170: PV1 84.7%, PV2 88.8%, PV3 51.8% positive -> 15.3%, 11.2%, 48.2% negative) is cited in BR_MORAES_2021 Chart 1 as 15%, 11%, 48% seronegative. Text p.626 accurately cites BR_KIFFER_2002 (94.6%, 98.8%, 91.9%)."
       },
       "notes": "Clean 3-page Short Communication with 1 exact table (20 serology rows: 5 targets x 3 age strata + 5 totals) and 0 figures. Highlights pronounced PV3 immunity gap declining from 71.1% (0-5 yr) to 51.8% (>15 yr)."
     }
@@ -135,7 +133,11 @@
       "sampling_design_note": "Table 1 total; 95% CI calculated using mid-p method.",
       "is_primary_extract": "TRUE",
       "locator": "pp.625-626,Table 1 (PDF pp.1-2)",
-      "extra": {"ci95_lo_pct": 84.5, "ci95_hi_pct": 91.0, "ci_method": "mid-p"},
+      "extra": {
+        "ci95_lo_pct": 84.5,
+        "ci95_hi_pct": 91.0,
+        "ci_method": "mid-p"
+      },
       "notes": "Exact 362/411 = 88.08%."
     },
     {
@@ -224,7 +226,11 @@
       "sampling_design_note": "Table 1 total; 95% CI calculated using mid-p method.",
       "is_primary_extract": "TRUE",
       "locator": "pp.625-626,Table 1 (PDF pp.1-2)",
-      "extra": {"ci95_lo_pct": 85.4, "ci95_hi_pct": 91.7, "ci_method": "mid-p"},
+      "extra": {
+        "ci95_lo_pct": 85.4,
+        "ci95_hi_pct": 91.7,
+        "ci_method": "mid-p"
+      },
       "notes": "Exact 365/411 = 88.81%."
     },
     {
@@ -247,7 +253,9 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005). Table 1 footnote b marks Polio 3 row P<0.05.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "extra": {"table_footnote_p": "<0.05"},
+      "extra": {
+        "table_footnote_p": "<0.05"
+      },
       "notes": "Exact 101/142 = 71.13%."
     },
     {
@@ -270,7 +278,9 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005). Text p.626 reports significant PV3 gap vs PV1/PV2 in 6-15 yr.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "extra": {"table_footnote_p": "<0.05"},
+      "extra": {
+        "table_footnote_p": "<0.05"
+      },
       "notes": "Exact 64/99 = 64.65%."
     },
     {
@@ -293,7 +303,9 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005). Text p.626 reports significant PV3 gap vs PV1/PV2 in >15 yr.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "extra": {"table_footnote_p": "<0.05"},
+      "extra": {
+        "table_footnote_p": "<0.05"
+      },
       "notes": "Exact 88/170 = 51.76%."
     },
     {
@@ -316,7 +328,12 @@
       "sampling_design_note": "Table 1 total; 95% CI calculated using mid-p method; footnote b P<0.05.",
       "is_primary_extract": "TRUE",
       "locator": "pp.625-626,Table 1 (PDF pp.1-2)",
-      "extra": {"ci95_lo_pct": 56.6, "ci95_hi_pct": 66.3, "ci_method": "mid-p", "table_footnote_p": "<0.05"},
+      "extra": {
+        "ci95_lo_pct": 56.6,
+        "ci95_hi_pct": 66.3,
+        "ci_method": "mid-p",
+        "table_footnote_p": "<0.05"
+      },
       "notes": "Exact 253/411 = 61.56%."
     },
     {
@@ -339,7 +356,9 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005). Table 1 footnote b marks Polio 1, 2 and 3 row P<0.05.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "extra": {"table_footnote_p": "<0.05"},
+      "extra": {
+        "table_footnote_p": "<0.05"
+      },
       "notes": "Exact 96/142 = 67.61%."
     },
     {
@@ -362,7 +381,9 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005).",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "extra": {"table_footnote_p": "<0.05"},
+      "extra": {
+        "table_footnote_p": "<0.05"
+      },
       "notes": "Exact 63/99 = 63.64%."
     },
     {
@@ -385,7 +406,9 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005).",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "extra": {"table_footnote_p": "<0.05"},
+      "extra": {
+        "table_footnote_p": "<0.05"
+      },
       "notes": "Exact 78/170 = 45.88%."
     },
     {
@@ -408,7 +431,12 @@
       "sampling_design_note": "Table 1 total; 95% CI calculated using mid-p method; footnote b P<0.05.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "extra": {"ci95_lo_pct": 52.8, "ci95_hi_pct": 62.4, "ci_method": "mid-p", "table_footnote_p": "<0.05"},
+      "extra": {
+        "ci95_lo_pct": 52.8,
+        "ci95_hi_pct": 62.4,
+        "ci_method": "mid-p",
+        "table_footnote_p": "<0.05"
+      },
       "notes": "Exact 237/411 = 57.66%."
     },
     {
@@ -497,7 +525,11 @@
       "sampling_design_note": "Table 1 total row Absence; 95% CI calculated using mid-p method.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "extra": {"ci95_lo_pct": 3.1, "ci95_hi_pct": 7.3, "ci_method": "mid-p"},
+      "extra": {
+        "ci95_lo_pct": 3.1,
+        "ci95_hi_pct": 7.3,
+        "ci_method": "mid-p"
+      },
       "notes": "Exact 20/411 = 4.87%."
     }
   ],

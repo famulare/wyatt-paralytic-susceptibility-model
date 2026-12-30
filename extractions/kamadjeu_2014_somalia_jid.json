@@ -32,8 +32,30 @@
         "population_lt15_yr": 4400000,
         "idps_2013": 1200000,
         "digitizable_figures": [
-          "Fig. 1 (j.p.S183): weekly stacked bar chart Somalia and Banadir epi weeks 1-52 2013 (unlabeled bars; not digitized under Option A)",
-          "Fig. 2 monthly inset (j.p.S184): monthly WPV incidence by district accessibility Apr-Dec 2013 (unlabeled bars; not digitized under Option A)"
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. S183 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Two-panel weekly stacked bar chart (Somalia top, Banadir region bottom), epi weeks 1-52 of 2013: WPV, Discarded, Compatible, cVDPV; y-axis 0-45; replaces legacy plain-string entry.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 2 monthly inset",
+            "page": "p. S184 (PDF p. 4)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Monthly stacked bar chart of WPV incidence by district accessibility status, Apr-Dec 2013; y-axis 0-80; no printed bar counts; replaces legacy plain-string entry.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2 map",
+            "page": "p. S184 (PDF p. 4)",
+            "reason": "Bucket 4 Somalia choropleth/dot map of WPV cases and district accessibility.",
+            "note": ""
+          }
         ]
       },
       "notes": "8 SIAs conducted (1 tOPV, 7 bOPV; 3M-8.5M target across age groups); IM finger-marking coverage 72%-82% in 16-49 districts."

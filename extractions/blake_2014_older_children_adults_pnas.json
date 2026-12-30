@@ -235,7 +235,63 @@
         },
         "doi": "10.1073/pnas.1323688111",
         "pmcid": "PMC4115498",
-        "pmid": "25002465"
+        "pmid": "25002465",
+        "digitizable_figures": [
+          {
+            "figure_id": "blake_2014_fig1b",
+            "page": "main p. 2 (PDF p. 2)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Stacked bar chart of proportion of weekly reported poliomyelitis cases by age group (0-5, 6-14, >=15 yr) across weeks of onset (28/01/2010 to 17/06/2010), Tajikistan 2010 WPV1 outbreak.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "blake_2014_fig1c",
+            "page": "main p. 2 (PDF p. 2)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Three-panel (0-5, 6-14, >=15 yr) weekly reported poliomyelitis cases by week of onset (Jan-Sep 2010, y-axis 0 to 80) in Tajikistan, with outbreak-response and mOPV campaign arrows; ignore overlaid regression/model curve (ignore simulated median lines and blue/orange IQR ribbons).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "blake_2014_fig1a",
+            "page": "main p. 2 (PDF p. 2)",
+            "reason": "District spot/choropleth map of Tajikistan 2010 cases by age group and population size (Bucket 4 map).",
+            "note": ""
+          },
+          {
+            "figure_id": "blake_2014_fig1d",
+            "page": "main p. 2 (PDF p. 2)",
+            "reason": "Simulated/model-predicted cases prevented by response start date and age targeting (Bucket 4 model output).",
+            "note": ""
+          },
+          {
+            "figure_id": "blake_2014_fig_s1",
+            "page": "SI p. 3 (PDF p. 9)",
+            "reason": "Profile log-likelihood curve for relative infectiousness of re-infected individuals, Tajikistan (Bucket 4 model curve).",
+            "note": ""
+          },
+          {
+            "figure_id": "blake_2014_fig_s2",
+            "page": "SI p. 3 (PDF p. 9)",
+            "reason": "Simulated SEIR transmission trajectories (S, E, I, R, daily incidence) for Tajikistan and Republic of Congo (Bucket 4 model output).",
+            "note": ""
+          },
+          {
+            "figure_id": "blake_2014_fig_s3",
+            "page": "SI p. 4 (PDF p. 10)",
+            "reason": "Simulated/model-predicted Tajikistan cases prevented comparing implemented vs first campaign only (Bucket 4 model output).",
+            "note": ""
+          },
+          {
+            "figure_id": "blake_2014_fig_s4",
+            "page": "SI p. 5 (PDF p. 11)",
+            "reason": "Nine-panel profile log-likelihood curves for Tajikistan model parameters (Bucket 4 model curve).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Transmission-modeling re-analysis of Tajikistan 2010 WPV1 outbreak. Older children/adults had R=0.46 (<1) despite 72% share of susceptibles."
     },
@@ -458,7 +514,39 @@
         },
         "doi": "10.1073/pnas.1323688111",
         "pmcid": "PMC4115498",
-        "pmid": "25002465"
+        "pmid": "25002465",
+        "digitizable_figures": [
+          {
+            "figure_id": "blake_2014_fig2b",
+            "page": "main p. 3 (PDF p. 3)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Stacked bar chart of proportion of weekly reported poliomyelitis cases by age group (0-5, 6-14, >=15 yr) across weeks of onset (18/09/2010 to 22/01/2011), Republic of Congo 2010-2011 WPV1 outbreak.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "blake_2014_fig2c",
+            "page": "main p. 3 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Three-panel (0-5, 6-14, >=15 yr) weekly reported poliomyelitis cases by week of onset (Sep 2010-May 2011, y-axis 0 to 80) in Republic of Congo, with outbreak-suspected, mOPV, and bOPV campaign arrows; ignore overlaid regression/model curve (ignore simulated median line and blue IQR ribbon).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "blake_2014_fig2a",
+            "page": "main p. 3 (PDF p. 3)",
+            "reason": "District spot/choropleth map of Republic of Congo 2010-2011 cases by age group and population size (Bucket 4 map).",
+            "note": ""
+          },
+          {
+            "figure_id": "blake_2014_fig_s5",
+            "page": "SI p. 6 (PDF p. 12)",
+            "reason": "Eleven-panel profile log-likelihood curves for Republic of Congo model parameters (Bucket 4 model curve).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Transmission-modeling re-analysis of ROC 2010-2011 WPV1 outbreak. Older children/adults had R=1.85 (>1), likely reflecting poorer sanitation/fecal-oral transmission."
     }

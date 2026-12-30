@@ -47,7 +47,31 @@
         "up_0_23mo_modeled_protection_q4_2006_pct": "76-82",
         "roi_excl_bihar_0_23mo_protection_q4_2004_pct": 81,
         "doses_for_78pct_immunity_mopv1": 5,
-        "doses_for_78pct_immunity_topv": 14
+        "doses_for_78pct_immunity_topv": 14,
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1A",
+            "page": "p. 1359 (PDF p. 4)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Panel A only (stacked bar chart): empirical mean number of tOPV, mOPV3, and mOPV1 doses received by children in Uttar Pradesh by 3-month age group (0 to 57 mo) in Q4 2004 vs Q4 2006, estimated from non-polio AFP data (y-axis 0-25). Exclude Panel B (modeled proportion unprotected).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1B",
+            "page": "p. 1359 (PDF p. 4)",
+            "reason": "Bucket 4: model-calculated proportion of children unprotected against WPV1 (%) by 3-month age group in Q4 2004 vs Q4 2006, derived from estimated coverage and Table 2 per-dose VE.",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 1360 (PDF p. 5)",
+            "reason": "Bucket 4: modeled curve with 95% CI bands of predicted proportion protected against WPV1 by number of doses (0-15) of mOPV1 vs tOPV, derived from Table 2 VE estimates.",
+            "note": ""
+          }
+        ]
       },
       "notes": "Canonical WPV1 source for 1997-2006 overlapping grassly_2006_india_science (1997-2005); age_yr_wpv1_all set as canonical atomic partition"
     }

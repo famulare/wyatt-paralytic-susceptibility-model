@@ -126,33 +126,40 @@
             "PV3": 300000
           }
         },
-        "digitizable_figures": {
-          "fig1_p213": {
-            "type": "map",
-            "description": "Map of South America/Brazil with inset of Guanabara State, Rio de Janeiro City, and adjacent Rio de Janeiro State (0-50 km scale).",
-            "extracted": false
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 215 (PDF p. 9)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Rotated 90 degrees CCW line chart of annual share (%) of hospitalized paralytic polio cases by origin: Guanabara State (solid) vs Adjacent Areas of Rio de Janeiro State (dashed), 1961-1970 (y-axis 0-100%, ticks at 25, 50, 75, 100). Replaces legacy existing_fig_entries dict fig3_p215.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
           },
-          "fig2_p214": {
-            "type": "line_chart_pct_by_year",
-            "description": "Annual age share (%) among paralytic cases (1961-1970): <1 yr, 1-2 yr, >=3 yr. Matches Table 1 known-age shares within ~1 pp in all years except 1962 (see BS72_DISC_01). Not digitized separately because Table 1 gives exact counts.",
-            "extracted": false
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 216 (PDF p. 10)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Two-panel monthly paralytic polio cases by onset, 1961-1971 (through Sep 1971): top panel Guanabara State (y-axis 0-90), bottom panel Adjacent Areas of Rio de Janeiro State (y-axis 0-80). Replaces legacy existing_fig_entries dict fig4_p216.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
           },
-          "fig3_p215": {
-            "type": "line_chart_pct_by_year_rotated",
-            "description": "Paralytic cases (%) by origin (Guanabara State vs Adjacent Areas of Rio de Janeiro State), 1961-1970 (page printed rotated 90 deg CCW). Continuous/unlabelled line chart; Option A transcript/notes description only. Approximate visual readings (Guanabara% / Adjacent%): 1961 ~48/52, 1962 ~59/41, 1963 ~61/39, 1964 ~49/51, 1965 ~61/39, 1966 ~45/55, 1967 ~40/60, 1968 ~40/60, 1969 ~29/71, 1970 ~35/65.",
-            "extracted": false
-          },
-          "fig4_p216": {
-            "type": "line_chart_monthly_cases",
-            "description": "Monthly paralytic cases by onset, 1961-1971 (Guanabara State top panel, 0-90; Adjacent Areas bottom panel, 0-80). No definite seasonal pattern. Continuous small-scale series; Option A transcript/notes description only. Notable visual peaks: Guanabara ~36 (1961 Aug), ~75 (1962 Nov), ~50 (1964 Aug), ~85 (1965 Sep), ~44 (1968 Mar), ~47 (1970 Nov), ~33 (1971 Mar); Adjacent Areas ~45 (1961 Jul), ~50 (1962 Dec), ~52 (1964 Sep), ~52 (1966 Jan), ~40 (1968 Apr), ~80 (1970 Dec).",
-            "extracted": false
-          },
-          "fig5_p217": {
-            "type": "dual_axis_line_chart_by_year",
-            "description": "Guanabara State dose/child (<5 yr) ratio (solid, left axis 0-1.6) vs <5 yr morbidity rate per 10,000 (dashed, right axis 0-10.0), 1961-1970. Underlying <5 yr population is unprinted; Option A transcript/notes description only. Approximate visual dose/child and morbidity/10k: 1961 ~1.24 / ~6.1, 1962 ~1.00 / ~6.4, 1963 ~0.51 / ~3.7, 1964 ~0.51 / ~5.4, 1965 ~0.41 / ~10.1, 1966 ~0.60 / ~2.7, 1967 ~0.57 / ~1.0, 1968 ~1.60 / ~2.6, 1969 ~0.57 / ~0.7, 1970 ~0.93 / ~4.4. Text p.218 explicitly prints dose/child 1.2 (1961), 1.0 (1962), 1.6 (1968).",
-            "extracted": false
+          {
+            "figure_id": "Fig. 5",
+            "page": "p. 217 (PDF p. 11)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Dual-axis annual line chart for Guanabara State, 1961-1970: solid = OPV dose/child (<5 yr) ratio (left y-axis 0-1.6); dashed = paralytic morbidity rate per 10,000 children <5 yr (right y-axis 0-10.0). Underlying <5 yr population denominator is not printed. Replaces legacy existing_fig_entries dict fig5_p217.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
           }
-        }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 213 (PDF p. 7)",
+            "reason": "Bucket 4: geographic map of South America/Brazil with inset of Guanabara State, Rio de Janeiro City, and adjacent Rio de Janeiro State. Reclassified from legacy existing_fig_entries dict fig1_p213.",
+            "note": ""
+          }
+        ]
       },
       "notes": "Primary definitive 10-year (1961-1970, virology to 1971) Hospital Estadual Jesus referral series for evidence unit br_rio_1961_1972_wpv. Table 3 OPV doses (Guanabara State only) preserved in extra.table3_opv_doses_guanabara_1961_1970."
     }

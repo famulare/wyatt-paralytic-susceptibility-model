@@ -84,12 +84,28 @@
         },
         "digitizable_figures": [
           {
+            "figure_id": "Fig. 1",
+            "page": "p. 227 (PDF p. 2)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Monthly incidence (number of paralytic cases per month) of poliomyelitis in Denmark, 1938-1955 (y-axis 0-800, ticks every 200). Not in any table or extraction JSON (transcript mislabeled this Bucket 4).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
             "figure_id": "Fig. 3",
             "page": "p. 230 (PDF p. 5)",
             "kind": "empirical_scatter_or_coordinate_plot",
-            "what_is_plotted": "Paired pre- vs post-2-dose intradermal IPV neutralizing antibody titers (Type I, II, III) in 48 ~8-yr-old Danish children lacking PV1 Ab before vaccination",
+            "what_is_plotted": "Three-panel paired pre- vs post-2-dose intradermal IPV neutralizing antibody titer dot scatter (Type I, II, III) in 48 ~8-yr-old Danish children lacking PV1 antibody before vaccination (isolated <2 to all 3 types column on left, main axes <2 to >=2048, 1:1 diagonal reference line).",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 228 (PDF p. 3)",
+            "reason": "Bucket 4: laboratory formalin inactivation rate curves for Types 1-3 at 36-37 C.",
+            "note": ""
           }
         ]
       },

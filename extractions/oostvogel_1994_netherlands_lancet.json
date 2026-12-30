@@ -40,7 +40,47 @@
           "10_14": 10,
           "15_19": 14,
           "ge20": 46
-        }
+        },
+        "digitizable_figures": [
+          {
+            "figure_id": "oostvogel_1994_fig1",
+            "page": "p. 666 (PDF p. 2)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Grouped bar epidemic curve of weekly numbers of reported poliomyelitis cases (y-axis 0 to 18) over weeks 1 to 27 of outbreak comparing 1978 PV1 outbreak (open bars, wk 1 = wk 15 of year) and 1992-93 PV3 outbreak (filled bars, wk 1 = wk 38 of year), with markers for sewage, school, and population surveys.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "oostvogel_1994_fig3",
+            "page": "p. 667 (PDF p. 3)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Grouped bar chart of percentage of poliomyelitis cases by age group (<1, 1-4, 5-9, 10-14, 15-19, >=20 yr; y-axis 0 to 60%) across Netherlands outbreaks in 1956, 1971, 1978, and 1992-93. Note visual anomaly: 1992-93 bars appear slightly inconsistent with Fig. 2 exact integer counts at <1 and 1-4 yr.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "oostvogel_1994_fig5",
+            "page": "p. 667 (PDF p. 3)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Paired PV3 neutralizing antibody scatter/dot-plot (log2 scale 0 to 14 on both axes) comparing vaccine virus (PV3/Saukett/USA50, y-axis) vs epidemic virus (PV3/16260/NET92, x-axis) in sera from 214 routine-IPV-vaccinated 9-year-old children.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "oostvogel_1994_fig4",
+            "page": "p. 667 (PDF p. 3)",
+            "reason": "Two geographic maps of Netherlands showing 1992-93 case locations and 1961-71 local outbreaks / 1978 affected area (Bucket 4 map).",
+            "note": ""
+          },
+          {
+            "figure_id": "oostvogel_1994_fig6",
+            "page": "p. 668 (PDF p. 4)",
+            "reason": "VP1/2A junction sequence dendrogram comparing 1992-93 Netherlands WPV3, 1993 Canada strain, and reference strains (Bucket 4 phylogenetic tree).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Canonical clinical, school, diagnostic-lab, and sewage report for nl_biblebelt_1992_1993_wpv3. Population stool survey summary is marked non-primary and deferred to conyn_van_spaendonck_1996_netherlands."
     }

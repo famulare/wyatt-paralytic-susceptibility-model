@@ -35,7 +35,33 @@
         "total_paralytic_cases": 138,
         "total_vapp_cases": 105,
         "last_indigenous_wpv_year": 1979,
-        "overlap_with_strebel_1992_years": "1980-1984"
+        "overlap_with_strebel_1992_years": "1980-1984",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 1336 (PDF p. 2)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Stacked bar chart of US VAPP cases (1973-1984) by age group (<1, 1-4, 5-9, 10-19, 20-29, 30-39, 40+ yr) and category (Recipient, Immune Deficient, Contact, Other; y-axis 0-50, ticks every 10). Note prior visual read summed to 107 vs 105 in Table 5.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 1337 (PDF p. 3)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Histogram of recipient VAPP cases (n=35) by 3-day interval between OPV vaccination and paralysis onset (0-3 through 33-36 d; y-axis 0-8 with 1-unit tick marks, no printed bar labels).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 1338 (PDF p. 4)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Stacked histogram of contact VAPP cases (n=50: 36 household white, 14 nonhousehold black) by 5-day interval between recipient vaccination and contact onset (0-5 through 55-60 d; y-axis 0-10 with 1-unit tick marks, no printed bar labels).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       }
     }
   ],

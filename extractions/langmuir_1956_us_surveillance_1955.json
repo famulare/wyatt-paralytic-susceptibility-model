@@ -36,36 +36,44 @@
         "pop_under_20_m_approx": "60-65",
         "digitizable_figures": [
           {
-            "figure_id": "Fig. 1",
-            "page": "2",
-            "kind": "empirical_time_series",
-            "what_is_plotted": "Annual reported poliomyelitis incidence rates per 100,000 in the United States, 1910-1956 (y 0-50)",
+            "figure_id": "fig_1",
+            "page": "p. 382 (PDF p. 2)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Annual reported poliomyelitis incidence rates per 100,000 in the United States, 1910-1956 (y-axis 0-50). No annual table equivalent.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           },
           {
-            "figure_id": "Fig. 2",
-            "page": "3",
-            "kind": "empirical_epidemic_curve",
-            "what_is_plotted": "Weekly reported poliomyelitis cases in the US comparing 1956 with 1951-1955 (top panel, y 0-4500) and 1946-1950 (bottom panel, y 0-3500)",
+            "figure_id": "fig_2",
+            "page": "p. 383 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Weekly reported US poliomyelitis cases (weeks 1-52) comparing 1956 with 1951-1955 (top panel, y 0-4500) and 1946-1950 (bottom panel, y 0-3500). No weekly table equivalent.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           },
           {
-            "figure_id": "Fig. 4",
-            "page": "6",
-            "kind": "empirical_age_curve",
-            "what_is_plotted": "Single-year-of-age poliomyelitis incidence rates per 100,000 (ages 0-50, y 0-18) for paralytic (5,728 cases) and nonparalytic (5,265 cases) polio in 45 US jurisdictions, 1956",
+            "figure_id": "fig_4",
+            "page": "p. 386 (PDF p. 6)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Single-year-of-age poliomyelitis incidence rates per 100,000 (ages 0-50, y 0-18) for paralytic (5,728 cases) and nonparalytic (5,265 cases) polio in 45 US jurisdictions, 1956. No single-year age table equivalent.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           },
           {
-            "figure_id": "Fig. 7",
-            "page": "11",
-            "kind": "empirical_bar_chart",
-            "what_is_plotted": "Quarterly cumulative and specified-quarter domestic distribution of IPV (0-100M doses) and cleared vaccine on hand at end of quarter (0-30M doses), Q2 1955 through Q4 1956",
+            "figure_id": "fig_7",
+            "page": "p. 391 (PDF p. 11)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Quarterly cumulative and specified-quarter domestic IPV distribution (0-100M doses) and cleared vaccine on hand at end of quarter (0-30M doses), Q2 1955 through Q4 1956. Only annual totals appear in text.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 3 (p. 384, PDF p. 4): US state map showing 1956 incidence rate and 1951-1955 median rate printed on each state",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
           }
         ]
       },

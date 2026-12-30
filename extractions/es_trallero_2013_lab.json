@@ -34,7 +34,47 @@
       "ascertainment_note": "WHO-accredited 9 regional labs + NPL; 70,046 samples, 5,922 EV, 224 LRPEP PV",
       "locator": "pp.475-477,Tables 1,3,Fig 4",
       "visual_verified": "TRUE",
-      "notes": "Last domestic VAPP 1995-2001 (counts unstated); zero WPV; 14 additional non-LRPEP PV in 1998-2005"
+      "notes": "Last domestic VAPP 1995-2001 (counts unstated); zero WPV; 14 additional non-LRPEP PV in 1998-2005",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 472 (PDF p. 2)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Dual-axis historical time series for Spain: solid curve = annual polio cases 1931-2003 (left y-axis 0-2500, gap approx 1936-1940); dashed curve = immunization coverage % 1963-2003 (right y-axis 0-100%).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 476 (PDF p. 6)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Horizontal bar chart of declared all-cause AFP cases (<15 yr) in Spain by year 1998-2012, with exact integer labels printed on every bar (sum 570; 0 WPV). Extraction JSON holds only period sums (348 and 222), not annual counts.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": false
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 473 (PDF p. 3)",
+            "reason": "Bucket 4: geographic spot maps of Spain poliovirus isolates (1982, 1983, 1984), reproduced from Bernal et al. 1987.",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 474 (PDF p. 4)",
+            "reason": "Bucket 4: organizational flowchart of WHO/EURO Polio Labnet, CNM/LNP, CNE, and regional AFP labs.",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 5",
+            "page": "p. 477 (PDF p. 7)",
+            "reason": "Bucket 4 / redundant summary pie chart of N=241 PV serotypes (1998-2012: PV1 49%, PV2 34%, PV3 10%, mixtures 7%); exact RLPEP counts (227/241) are in Tabla 3.",
+            "note": ""
+          }
+        ]
+      }
     },
     {
       "setting_id": "es_spain_2005_morocco_ivdpv2",

@@ -46,7 +46,33 @@
         "spearman_immunity_incidence_rho": -0.11,
         "spearman_immunity_incidence_p": "<0.0001",
         "routine_card_availability_pct": 25,
-        "unprotected_2011_balochistan_fata_safg_lt3yr_pct": 40
+        "unprotected_2011_balochistan_fata_safg_lt3yr_pct": 40,
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 493 (PDF p. 3)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Four-panel weekly incidence of WPV1 (A Pakistan, B Afghanistan) and WPV3 (C Pakistan, D Afghanistan) 2001-2011 (colored dots), plus annual non-polio AFP rate per 100k <15 yr (grey line) and SIA arrows; ignore overlaid regression/model curve (colored cubic splines).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 495 (PDF p. 5)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Seven-panel annual 2006-2011 >3 OPV dose coverage among children 0-2 yr from non-polio AFP cases (empirical black points with 95% CIs); ignore overlaid regression/model curve (modeled red vaccine-induced WPV1 immunity points derived from regression VE).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 494 (PDF p. 4)",
+            "reason": "Geographic maps A-C of population density, average annual WPV1 incidence 2001-10, and 2011 WPV1 incidence (Bucket 4 maps).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Pooled setting for 46,977 AFP total, pooled WPV1/WPV3 marginals, vaccine formulations, and pooled VE estimates; regional atomic counts sit under pk_national_2001_2011_wpv and af_national_2001_2011_wpv"
     },

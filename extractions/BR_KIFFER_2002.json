@@ -48,7 +48,7 @@
         "multivariate_logistic_models": {
           "pv1_table1b": {
             "age_est": 1.155,
-            "age_se": 0.390,
+            "age_se": 0.39,
             "age_chi2": 8.785,
             "age_p": 0.003,
             "sex_est": -0.892,
@@ -58,22 +58,59 @@
             "region_chi2": 1.351,
             "region_p": 0.853,
             "region_levels": {
-              "North": {"est": 0.071, "se": 0.309, "chi2": 0.054, "p": 0.817},
-              "East": {"est": 0.248, "se": 0.246, "chi2": 1.015, "p": 0.314},
-              "South": {"est": 0.053, "se": 0.271, "chi2": 0.038, "p": 0.845},
-              "Downtown": {"est": -0.105, "se": 0.494, "chi2": 0.045, "p": 0.833},
-              "West": {"est": -0.267, "se": 0.369, "chi2": 0.525, "p": 0.469}
+              "North": {
+                "est": 0.071,
+                "se": 0.309,
+                "chi2": 0.054,
+                "p": 0.817
+              },
+              "East": {
+                "est": 0.248,
+                "se": 0.246,
+                "chi2": 1.015,
+                "p": 0.314
+              },
+              "South": {
+                "est": 0.053,
+                "se": 0.271,
+                "chi2": 0.038,
+                "p": 0.845
+              },
+              "Downtown": {
+                "est": -0.105,
+                "se": 0.494,
+                "chi2": 0.045,
+                "p": 0.833
+              },
+              "West": {
+                "est": -0.267,
+                "se": 0.369,
+                "chi2": 0.525,
+                "p": 0.469
+              }
             }
           },
           "pv1_table1c_or": {
-            "age_lt18_vs_ge18": {"or": 3.173, "ci95": [1.479, 6.810]},
-            "sex_female_vs_male": {"or": 2.439, "ci95": [1.370, 4.348]}
+            "age_lt18_vs_ge18": {
+              "or": 3.173,
+              "ci95": [
+                1.479,
+                6.81
+              ]
+            },
+            "sex_female_vs_male": {
+              "or": 2.439,
+              "ci95": [
+                1.37,
+                4.348
+              ]
+            }
           },
           "pv2_note": "Multivariate model deemed inadequate by authors because overall PV2 seroprevalence was 98.8%.",
           "pv3_table3b": {
-            "age_est": 0.270,
+            "age_est": 0.27,
             "age_se": 0.257,
-            "age_chi2": 1.100,
+            "age_chi2": 1.1,
             "age_p": 0.294,
             "sex_est": -0.388,
             "sex_se": 0.232,
@@ -82,21 +119,88 @@
             "region_chi2": 17.202,
             "region_p": 0.002,
             "region_levels": {
-              "North": {"est": -0.451, "se": 0.284, "chi2": 2.527, "p": 0.112},
-              "East": {"est": 0.651, "se": 0.237, "chi2": 7.551, "p": 0.006},
-              "South": {"est": 0.447, "se": 0.190, "chi2": 5.554, "p": 0.018},
-              "Downtown": {"est": 0.614, "se": 0.309, "chi2": 3.942, "p": 0.047},
-              "West": {"est": 0.042, "se": 0.260, "chi2": 0.026, "p": 0.872}
+              "North": {
+                "est": -0.451,
+                "se": 0.284,
+                "chi2": 2.527,
+                "p": 0.112
+              },
+              "East": {
+                "est": 0.651,
+                "se": 0.237,
+                "chi2": 7.551,
+                "p": 0.006
+              },
+              "South": {
+                "est": 0.447,
+                "se": 0.19,
+                "chi2": 5.554,
+                "p": 0.018
+              },
+              "Downtown": {
+                "est": 0.614,
+                "se": 0.309,
+                "chi2": 3.942,
+                "p": 0.047
+              },
+              "West": {
+                "est": 0.042,
+                "se": 0.26,
+                "chi2": 0.026,
+                "p": 0.872
+              }
             }
           },
           "pv3_table3c_or": {
-            "age": {"or": 1.310, "ci95": [0.791, 2.169]},
-            "sex": {"or": 0.678, "ci95": [0.431, 1.068]},
-            "East_vs_South": {"or": 3.000, "ci95": [1.627, 5.533]},
-            "East_vs_Downtown": {"or": 3.544, "ci95": [1.484, 8.459]},
-            "South_vs_Downtown": {"or": 1.181, "ci95": [0.535, 2.608]},
-            "North_vs_South": {"or": 2.456, "ci95": [1.185, 5.090]},
-            "North_vs_Downtown": {"or": 2.900, "ci95": [1.116, 7.539]}
+            "age": {
+              "or": 1.31,
+              "ci95": [
+                0.791,
+                2.169
+              ]
+            },
+            "sex": {
+              "or": 0.678,
+              "ci95": [
+                0.431,
+                1.068
+              ]
+            },
+            "East_vs_South": {
+              "or": 3.0,
+              "ci95": [
+                1.627,
+                5.533
+              ]
+            },
+            "East_vs_Downtown": {
+              "or": 3.544,
+              "ci95": [
+                1.484,
+                8.459
+              ]
+            },
+            "South_vs_Downtown": {
+              "or": 1.181,
+              "ci95": [
+                0.535,
+                2.608
+              ]
+            },
+            "North_vs_South": {
+              "or": 2.456,
+              "ci95": [
+                1.185,
+                5.09
+              ]
+            },
+            "North_vs_Downtown": {
+              "or": 2.9,
+              "ci95": [
+                1.116,
+                7.539
+              ]
+            }
           }
         },
         "color_race_note": "Univariate analysis found high immunity across all racial groups with no significant differences; not stratified or tabulated.",
@@ -110,14 +214,11 @@
           {
             "figure_id": "Fig. 2",
             "page": "p. 235 (PDF p. 4)",
-            "kind": "multi_series_line_chart",
-            "what_is_plotted": "Estimated seropositivity (%) to PV1 (solid diamond), PV2 (grey square), and PV3 (dashed open triangle) across 9 age groups (2-4, 5-9, 10-14, 15-17, 18-29, 30-39, 40-49, 50-59, >=60 yr) in Sao Paulo city; y-axis 0.0 to 100.0 (ticks every 10%); no numeric labels and not printed in any table.",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Multi-series line chart of estimated seropositivity (%) to PV1 (solid diamond), PV2 (grey square), and PV3 (dashed open triangle) across 9 age groups (2-4, 5-9, 10-14, 15-17, 18-29, 30-39, 40-49, 50-59, >=60 yr) in Sao Paulo city; y-axis 0-100%; no numeric labels or table equivalent.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           }
-        ],
-        "bucket4_figures": [
-          "Fig. 1 (p.235/PDF p.4): bar chart of overall estimated prevalence for anti-polio 1 (94.6%), anti-polio 2 (98.8%), and anti-polio 3 (91.9%); exact percentages printed verbatim in Abstract, text p.234, and bar labels."
         ]
       },
       "notes": "Representative household serosurvey of Sao Paulo city (1996 fieldwork; published 2002). Atomic partition per serotype uses the binary age split (<18, >=18) summing to n=1,040 (PV1), 1,039 (PV2), and 1,038 (PV3); overall totals are marginal_total and sex/region/sub-age rows are nested_subcohort to prevent double-counting in v_verified_serology. Note Table 1a-3a print proportions p without integer positive counts, so n_event is NA except where printed verbatim (triple-negative 2/1,037)."
@@ -146,7 +247,10 @@
       "sampling_design_note": "Population-based two-stage household survey (Datafolha). Overall PV1 % printed in Abstract, text p.234, and Fig. 1; denominator 1,040 from Table 1a sums (19 fewer than 1,059 enrolled).",
       "is_primary_extract": "TRUE",
       "locator": "pp.232,234-236,Fig.1,Table 1a (PDF pp.1,3-5)",
-      "extra": {"implied_n_event": 984, "enrolled_n": 1059},
+      "extra": {
+        "implied_n_event": 984,
+        "enrolled_n": 1059
+      },
       "notes": "Weighted sum of Table 1a strata gives 984/1,040 = 94.62%."
     },
     {
@@ -169,7 +273,14 @@
       "sampling_design_note": "Table 1a univariate age stratum (univariate P=0.002 vs >=18 yr).",
       "is_primary_extract": "TRUE",
       "locator": "p.236,Table 1a (PDF p.5)",
-      "extra": {"printed_proportion": 0.977, "printed_sd": 0.151, "ci95_lo_pct": 96.1, "ci95_hi_pct": 99.3, "univariate_p": 0.002, "implied_n_event": 335},
+      "extra": {
+        "printed_proportion": 0.977,
+        "printed_sd": 0.151,
+        "ci95_lo_pct": 96.1,
+        "ci95_hi_pct": 99.3,
+        "univariate_p": 0.002,
+        "implied_n_event": 335
+      },
       "notes": "Table prints proportion p=0.977 without integer numerator. Conflicts with text p.238 3-group figure 0.981 (0.966-0.996)."
     },
     {
@@ -192,7 +303,13 @@
       "sampling_design_note": "Table 1a univariate age stratum (printed symbol-font typo 318 for >=18).",
       "is_primary_extract": "TRUE",
       "locator": "p.236,Table 1a (PDF p.5)",
-      "extra": {"printed_proportion": 0.931, "printed_sd": 0.253, "ci95_lo_pct": 91.2, "ci95_hi_pct": 95.0, "implied_n_event": 649},
+      "extra": {
+        "printed_proportion": 0.931,
+        "printed_sd": 0.253,
+        "ci95_lo_pct": 91.2,
+        "ci95_hi_pct": 95.0,
+        "implied_n_event": 649
+      },
       "notes": "Table prints proportion p=0.931 without integer numerator."
     },
     {
@@ -215,7 +332,14 @@
       "sampling_design_note": "Table 1a sex stratum (univariate P=0.002; nested over same n=1,040 as age_binary).",
       "is_primary_extract": "TRUE",
       "locator": "p.236,Table 1a (PDF p.5)",
-      "extra": {"printed_proportion": 0.923, "printed_sd": 0.266, "ci95_lo_pct": 90.0, "ci95_hi_pct": 94.7, "univariate_p": 0.002, "implied_n_event": 458},
+      "extra": {
+        "printed_proportion": 0.923,
+        "printed_sd": 0.266,
+        "ci95_lo_pct": 90.0,
+        "ci95_hi_pct": 94.7,
+        "univariate_p": 0.002,
+        "implied_n_event": 458
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,040."
     },
     {
@@ -238,7 +362,13 @@
       "sampling_design_note": "Table 1a sex stratum (nested over same n=1,040 as age_binary).",
       "is_primary_extract": "TRUE",
       "locator": "p.236,Table 1a (PDF p.5)",
-      "extra": {"printed_proportion": 0.967, "printed_sd": 0.179, "ci95_lo_pct": 95.2, "ci95_hi_pct": 98.2, "implied_n_event": 526},
+      "extra": {
+        "printed_proportion": 0.967,
+        "printed_sd": 0.179,
+        "ci95_lo_pct": 95.2,
+        "ci95_hi_pct": 98.2,
+        "implied_n_event": 526
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,040."
     },
     {
@@ -261,7 +391,14 @@
       "sampling_design_note": "Table 1a region stratum (overall region univariate P=0.898; nested over n=1,040).",
       "is_primary_extract": "TRUE",
       "locator": "p.236,Table 1a (PDF p.5)",
-      "extra": {"printed_proportion": 0.945, "printed_sd": 0.229, "ci95_lo_pct": 91.1, "ci95_hi_pct": 97.8, "region_univariate_p": 0.898, "implied_n_event": 171},
+      "extra": {
+        "printed_proportion": 0.945,
+        "printed_sd": 0.229,
+        "ci95_lo_pct": 91.1,
+        "ci95_hi_pct": 97.8,
+        "region_univariate_p": 0.898,
+        "implied_n_event": 171
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,040."
     },
     {
@@ -284,7 +421,13 @@
       "sampling_design_note": "Table 1a region stratum (nested over n=1,040).",
       "is_primary_extract": "TRUE",
       "locator": "p.236,Table 1a (PDF p.5)",
-      "extra": {"printed_proportion": 0.938, "printed_sd": 0.241, "ci95_lo_pct": 91.3, "ci95_hi_pct": 96.3, "implied_n_event": 333},
+      "extra": {
+        "printed_proportion": 0.938,
+        "printed_sd": 0.241,
+        "ci95_lo_pct": 91.3,
+        "ci95_hi_pct": 96.3,
+        "implied_n_event": 333
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,040."
     },
     {
@@ -307,7 +450,13 @@
       "sampling_design_note": "Table 1a region stratum (nested over n=1,040).",
       "is_primary_extract": "TRUE",
       "locator": "p.236,Table 1a (PDF p.5)",
-      "extra": {"printed_proportion": 0.949, "printed_sd": 0.220, "ci95_lo_pct": 92.3, "ci95_hi_pct": 97.4, "implied_n_event": 278},
+      "extra": {
+        "printed_proportion": 0.949,
+        "printed_sd": 0.22,
+        "ci95_lo_pct": 92.3,
+        "ci95_hi_pct": 97.4,
+        "implied_n_event": 278
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,040."
     },
     {
@@ -330,7 +479,13 @@
       "sampling_design_note": "Table 1a region stratum (nested over n=1,040).",
       "is_primary_extract": "TRUE",
       "locator": "p.236,Table 1a (PDF p.5)",
-      "extra": {"printed_proportion": 0.952, "printed_sd": 0.216, "ci95_lo_pct": 89.7, "ci95_hi_pct": 100.0, "implied_n_event": 59},
+      "extra": {
+        "printed_proportion": 0.952,
+        "printed_sd": 0.216,
+        "ci95_lo_pct": 89.7,
+        "ci95_hi_pct": 100.0,
+        "implied_n_event": 59
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,040."
     },
     {
@@ -353,7 +508,13 @@
       "sampling_design_note": "Table 1a region stratum (nested over n=1,040).",
       "is_primary_extract": "TRUE",
       "locator": "p.236,Table 1a (PDF p.5)",
-      "extra": {"printed_proportion": 0.960, "printed_sd": 0.197, "ci95_lo_pct": 92.8, "ci95_hi_pct": 99.2, "implied_n_event": 143},
+      "extra": {
+        "printed_proportion": 0.96,
+        "printed_sd": 0.197,
+        "ci95_lo_pct": 92.8,
+        "ci95_hi_pct": 99.2,
+        "implied_n_event": 143
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,040."
     },
     {
@@ -398,7 +559,12 @@
       "sampling_design_note": "Text p.238 3-group age comparison (<18, 18-49, >=50; P<0.0001). Denominator not printed for this split.",
       "is_primary_extract": "TRUE",
       "locator": "p.238 (PDF p.7)",
-      "extra": {"printed_proportion": 0.981, "ci95_lo_pct": 96.6, "ci95_hi_pct": 99.6, "group_p": "<0.0001"},
+      "extra": {
+        "printed_proportion": 0.981,
+        "ci95_lo_pct": 96.6,
+        "ci95_hi_pct": 99.6,
+        "group_p": "<0.0001"
+      },
       "notes": "Disagrees slightly with Table 1a <18 yr (0.977, 95% CI 0.961-0.993, N=343); logged in source_discrepancies."
     },
     {
@@ -421,7 +587,12 @@
       "sampling_design_note": "Text p.238 3-group age comparison (<18, 18-49, >=50; P<0.0001). Denominator not printed for this split (enrolled quota 250+184+123=557).",
       "is_primary_extract": "TRUE",
       "locator": "pp.238,240 (PDF pp.7,9)",
-      "extra": {"printed_proportion": 0.919, "ci95_lo_pct": 89.6, "ci95_hi_pct": 94.2, "group_p": "<0.0001"},
+      "extra": {
+        "printed_proportion": 0.919,
+        "ci95_lo_pct": 89.6,
+        "ci95_hi_pct": 94.2,
+        "group_p": "<0.0001"
+      },
       "notes": "Lower PV1 seroprevalence noted among adults 18-49 yr vs <18 and >=50 yr."
     },
     {
@@ -444,7 +615,12 @@
       "sampling_design_note": "Text p.238 3-group age comparison (<18, 18-49, >=50; P<0.0001). Denominator not printed for this split (enrolled quota 81+90=171).",
       "is_primary_extract": "TRUE",
       "locator": "p.238 (PDF p.7)",
-      "extra": {"printed_proportion": 0.971, "ci95_lo_pct": 94.6, "ci95_hi_pct": 99.6, "group_p": "<0.0001"},
+      "extra": {
+        "printed_proportion": 0.971,
+        "ci95_lo_pct": 94.6,
+        "ci95_hi_pct": 99.6,
+        "group_p": "<0.0001"
+      },
       "notes": "Higher PV1 seroprevalence among older adults >=50 yr vs 18-49 yr."
     },
     {
@@ -467,7 +643,10 @@
       "sampling_design_note": "Overall PV2 % printed in Abstract, text pp.234/239, and Fig. 1; denominator 1,039 from Table 2a sums (20 fewer than 1,059 enrolled).",
       "is_primary_extract": "TRUE",
       "locator": "pp.232,234-235,237,239,Fig.1,Table 2a (PDF pp.1,3-4,6,8)",
-      "extra": {"implied_n_event": 1026, "enrolled_n": 1059},
+      "extra": {
+        "implied_n_event": 1026,
+        "enrolled_n": 1059
+      },
       "notes": "Weighted sum of Table 2a strata gives 1,026/1,039 = 98.75% (rounds to 98.8%)."
     },
     {
@@ -490,7 +669,13 @@
       "sampling_design_note": "Table 2a univariate age stratum (univariate P=0.011 vs >=18 yr; p=1.000 implies 343/343).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 2a (PDF p.6)",
-      "extra": {"printed_proportion": 1.000, "printed_sd": 0.000, "ci95_lo_pct": 100.0, "ci95_hi_pct": 100.0, "univariate_p": 0.011},
+      "extra": {
+        "printed_proportion": 1.0,
+        "printed_sd": 0.0,
+        "ci95_lo_pct": 100.0,
+        "ci95_hi_pct": 100.0,
+        "univariate_p": 0.011
+      },
       "notes": "All 343 tested under age 18 were PV2 seropositive."
     },
     {
@@ -513,7 +698,13 @@
       "sampling_design_note": "Table 2a univariate age stratum.",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 2a (PDF p.6)",
-      "extra": {"printed_proportion": 0.981, "printed_sd": 0.136, "ci95_lo_pct": 97.1, "ci95_hi_pct": 99.1, "implied_n_event": 683},
+      "extra": {
+        "printed_proportion": 0.981,
+        "printed_sd": 0.136,
+        "ci95_lo_pct": 97.1,
+        "ci95_hi_pct": 99.1,
+        "implied_n_event": 683
+      },
       "notes": "Table prints proportion p=0.981 without integer numerator."
     },
     {
@@ -536,7 +727,14 @@
       "sampling_design_note": "Table 2a sex stratum (univariate P=0.317; nested over n=1,039).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 2a (PDF p.6)",
-      "extra": {"printed_proportion": 0.984, "printed_sd": 0.126, "ci95_lo_pct": 97.3, "ci95_hi_pct": 99.5, "univariate_p": 0.317, "implied_n_event": 488},
+      "extra": {
+        "printed_proportion": 0.984,
+        "printed_sd": 0.126,
+        "ci95_lo_pct": 97.3,
+        "ci95_hi_pct": 99.5,
+        "univariate_p": 0.317,
+        "implied_n_event": 488
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,039."
     },
     {
@@ -559,7 +757,13 @@
       "sampling_design_note": "Table 2a sex stratum (nested over n=1,039).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 2a (PDF p.6)",
-      "extra": {"printed_proportion": 0.991, "printed_sd": 0.0956, "ci95_lo_pct": 98.3, "ci95_hi_pct": 99.9, "implied_n_event": 538},
+      "extra": {
+        "printed_proportion": 0.991,
+        "printed_sd": 0.0956,
+        "ci95_lo_pct": 98.3,
+        "ci95_hi_pct": 99.9,
+        "implied_n_event": 538
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,039."
     },
     {
@@ -582,7 +786,14 @@
       "sampling_design_note": "Table 2a region stratum (overall region univariate P=0.029; nested over n=1,039).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 2a (PDF p.6)",
-      "extra": {"printed_proportion": 0.967, "printed_sd": 0.180, "ci95_lo_pct": 94.0, "ci95_hi_pct": 99.3, "region_univariate_p": 0.029, "implied_n_event": 174},
+      "extra": {
+        "printed_proportion": 0.967,
+        "printed_sd": 0.18,
+        "ci95_lo_pct": 94.0,
+        "ci95_hi_pct": 99.3,
+        "region_univariate_p": 0.029,
+        "implied_n_event": 174
+      },
       "notes": "Lowest PV2 seroprevalence among regions; demoted to nested_subcohort."
     },
     {
@@ -605,7 +816,13 @@
       "sampling_design_note": "Table 2a region stratum (nested over n=1,039).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 2a (PDF p.6)",
-      "extra": {"printed_proportion": 0.994, "printed_sd": 0.07495, "ci95_lo_pct": 98.6, "ci95_hi_pct": 100.0, "implied_n_event": 353},
+      "extra": {
+        "printed_proportion": 0.994,
+        "printed_sd": 0.07495,
+        "ci95_lo_pct": 98.6,
+        "ci95_hi_pct": 100.0,
+        "implied_n_event": 353
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,039."
     },
     {
@@ -628,7 +845,13 @@
       "sampling_design_note": "Table 2a region stratum (nested over n=1,039).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 2a (PDF p.6)",
-      "extra": {"printed_proportion": 0.993, "printed_sd": 0.08248, "ci95_lo_pct": 98.4, "ci95_hi_pct": 100.0, "implied_n_event": 291},
+      "extra": {
+        "printed_proportion": 0.993,
+        "printed_sd": 0.08248,
+        "ci95_lo_pct": 98.4,
+        "ci95_hi_pct": 100.0,
+        "implied_n_event": 291
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,039."
     },
     {
@@ -651,7 +874,13 @@
       "sampling_design_note": "Table 2a region stratum (nested over n=1,039).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 2a (PDF p.6)",
-      "extra": {"printed_proportion": 0.968, "printed_sd": 0.178, "ci95_lo_pct": 92.2, "ci95_hi_pct": 100.0, "implied_n_event": 60},
+      "extra": {
+        "printed_proportion": 0.968,
+        "printed_sd": 0.178,
+        "ci95_lo_pct": 92.2,
+        "ci95_hi_pct": 100.0,
+        "implied_n_event": 60
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,039."
     },
     {
@@ -674,7 +903,13 @@
       "sampling_design_note": "Table 2a region stratum (nested over n=1,039).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 2a (PDF p.6)",
-      "extra": {"printed_proportion": 0.993, "printed_sd": 0.08192, "ci95_lo_pct": 98.0, "ci95_hi_pct": 100.0, "implied_n_event": 148},
+      "extra": {
+        "printed_proportion": 0.993,
+        "printed_sd": 0.08192,
+        "ci95_lo_pct": 98.0,
+        "ci95_hi_pct": 100.0,
+        "implied_n_event": 148
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,039."
     },
     {
@@ -719,7 +954,10 @@
       "sampling_design_note": "Overall PV3 % printed in Abstract, text p.234, and Fig. 1; denominator 1,038 from Table 3a sums (21 fewer than 1,059 enrolled).",
       "is_primary_extract": "TRUE",
       "locator": "pp.232,234-235,237,Fig.1,Table 3a (PDF pp.1,3-4,6)",
-      "extra": {"implied_n_event": 954, "enrolled_n": 1059},
+      "extra": {
+        "implied_n_event": 954,
+        "enrolled_n": 1059
+      },
       "notes": "Weighted sum of Table 3a strata gives 954/1,038 = 91.91%."
     },
     {
@@ -742,7 +980,14 @@
       "sampling_design_note": "Table 3a univariate age stratum (univariate P=0.266 vs >=18 yr).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 3a (PDF p.6)",
-      "extra": {"printed_proportion": 0.933, "printed_sd": 0.251, "ci95_lo_pct": 90.6, "ci95_hi_pct": 95.9, "univariate_p": 0.266, "implied_n_event": 318},
+      "extra": {
+        "printed_proportion": 0.933,
+        "printed_sd": 0.251,
+        "ci95_lo_pct": 90.6,
+        "ci95_hi_pct": 95.9,
+        "univariate_p": 0.266,
+        "implied_n_event": 318
+      },
       "notes": "Table prints proportion p=0.933 without integer numerator."
     },
     {
@@ -765,7 +1010,13 @@
       "sampling_design_note": "Table 3a univariate age stratum.",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 3a (PDF p.6)",
-      "extra": {"printed_proportion": 0.913, "printed_sd": 0.283, "ci95_lo_pct": 89.2, "ci95_hi_pct": 93.6, "implied_n_event": 636},
+      "extra": {
+        "printed_proportion": 0.913,
+        "printed_sd": 0.283,
+        "ci95_lo_pct": 89.2,
+        "ci95_hi_pct": 93.6,
+        "implied_n_event": 636
+      },
       "notes": "Table prints proportion p=0.913 without integer numerator."
     },
     {
@@ -788,7 +1039,14 @@
       "sampling_design_note": "Table 3a sex stratum (univariate P=0.114; nested over n=1,038).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 3a (PDF p.6)",
-      "extra": {"printed_proportion": 0.905, "printed_sd": 0.293, "ci95_lo_pct": 87.9, "ci95_hi_pct": 93.1, "univariate_p": 0.114, "implied_n_event": 448},
+      "extra": {
+        "printed_proportion": 0.905,
+        "printed_sd": 0.293,
+        "ci95_lo_pct": 87.9,
+        "ci95_hi_pct": 93.1,
+        "univariate_p": 0.114,
+        "implied_n_event": 448
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,038."
     },
     {
@@ -811,7 +1069,13 @@
       "sampling_design_note": "Table 3a sex stratum (nested over n=1,038).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 3a (PDF p.6)",
-      "extra": {"printed_proportion": 0.932, "printed_sd": 0.252, "ci95_lo_pct": 91.1, "ci95_hi_pct": 95.3, "implied_n_event": 506},
+      "extra": {
+        "printed_proportion": 0.932,
+        "printed_sd": 0.252,
+        "ci95_lo_pct": 91.1,
+        "ci95_hi_pct": 95.3,
+        "implied_n_event": 506
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,038."
     },
     {
@@ -834,7 +1098,14 @@
       "sampling_design_note": "Table 3a region stratum (overall region univariate P=0.001; nested over n=1,038).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 3a (PDF p.6)",
-      "extra": {"printed_proportion": 0.945, "printed_sd": 0.229, "ci95_lo_pct": 91.1, "ci95_hi_pct": 97.8, "region_univariate_p": 0.001, "implied_n_event": 171},
+      "extra": {
+        "printed_proportion": 0.945,
+        "printed_sd": 0.229,
+        "ci95_lo_pct": 91.1,
+        "ci95_hi_pct": 97.8,
+        "region_univariate_p": 0.001,
+        "implied_n_event": 171
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,038."
     },
     {
@@ -857,7 +1128,13 @@
       "sampling_design_note": "Table 3a region stratum (nested over n=1,038).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 3a (PDF p.6)",
-      "extra": {"printed_proportion": 0.955, "printed_sd": 0.208, "ci95_lo_pct": 93.3, "ci95_hi_pct": 97.6, "implied_n_event": 338},
+      "extra": {
+        "printed_proportion": 0.955,
+        "printed_sd": 0.208,
+        "ci95_lo_pct": 93.3,
+        "ci95_hi_pct": 97.6,
+        "implied_n_event": 338
+      },
       "notes": "Highest regional PV3 seroprevalence; demoted to nested_subcohort."
     },
     {
@@ -880,7 +1157,13 @@
       "sampling_design_note": "Table 3a region stratum (nested over n=1,038).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 3a (PDF p.6)",
-      "extra": {"printed_proportion": 0.878, "printed_sd": 0.329, "ci95_lo_pct": 83.9, "ci95_hi_pct": 91.5, "implied_n_event": 256},
+      "extra": {
+        "printed_proportion": 0.878,
+        "printed_sd": 0.329,
+        "ci95_lo_pct": 83.9,
+        "ci95_hi_pct": 91.5,
+        "implied_n_event": 256
+      },
       "notes": "Printed p=0.878 has minor rounding discrepancy vs 256/292=0.8767 (SD 0.3288 and lower CI 0.839 match 256/292); demoted to nested_subcohort."
     },
     {
@@ -903,7 +1186,13 @@
       "sampling_design_note": "Table 3a region stratum (nested over n=1,038).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 3a (PDF p.6)",
-      "extra": {"printed_proportion": 0.855, "printed_sd": 0.355, "ci95_lo_pct": 76.5, "ci95_hi_pct": 94.5, "implied_n_event": 53},
+      "extra": {
+        "printed_proportion": 0.855,
+        "printed_sd": 0.355,
+        "ci95_lo_pct": 76.5,
+        "ci95_hi_pct": 94.5,
+        "implied_n_event": 53
+      },
       "notes": "Lowest regional PV3 seroprevalence point estimate (text p.239 calls South lowest, omitting Downtown); demoted to nested_subcohort."
     },
     {
@@ -926,7 +1215,13 @@
       "sampling_design_note": "Table 3a region stratum (nested over n=1,038).",
       "is_primary_extract": "TRUE",
       "locator": "p.237,Table 3a (PDF p.6)",
-      "extra": {"printed_proportion": 0.913, "printed_sd": 0.283, "ci95_lo_pct": 86.7, "ci95_hi_pct": 95.9, "implied_n_event": 136},
+      "extra": {
+        "printed_proportion": 0.913,
+        "printed_sd": 0.283,
+        "ci95_lo_pct": 86.7,
+        "ci95_hi_pct": 95.9,
+        "implied_n_event": 136
+      },
       "notes": "Demoted to nested_subcohort to prevent double-counting n=1,038."
     },
     {

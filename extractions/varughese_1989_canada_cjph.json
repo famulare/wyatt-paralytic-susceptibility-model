@@ -48,7 +48,41 @@
           "British Columbia": 2,
           "Newfoundland": 1
         },
-        "vapp_recipients_by_province_year": "BC 1968, BC 1977, Alberta 1979, Saskatchewan 1988"
+        "vapp_recipients_by_province_year": "BC 1968, BC 1977, Alberta 1979, Saskatchewan 1988",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 364 (PDF p. 2)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Annual reported paralytic poliomyelitis rate per 100,000 population in Canada, 1949-1988 (y-axis 0-30, IPV 1955 and OPV 1962 arrows), with inset line plot of annual case counts 1965-1988 (y-axis 0-12).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 365 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Annual stacked bar chart of reported paralytic polio cases in Canada, 1965-1988, classified as Wild Virus (solid), Contact VAPP (C boxes), and Recipient VAPP (R boxes). Note visual count 10 C vs Table III 12 C.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 368 (PDF p. 6)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Horizontal stacked percentage bar chart of poliovirus vaccine utilization (Sabin OPV vs Salk IPV) by Canadian province, 1986.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 368 (PDF p. 6)",
+            "reason": "Qualitative horizontal policy timeline of provincial vaccine schedules (OPV, IPV, OPV+IPV), 1955-1986 (Bucket 4 schematic).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Last assumed endemic WPV case in 1977; school-age vaccine coverage >90% in all provinces/territories"
     }

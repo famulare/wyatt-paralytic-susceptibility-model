@@ -44,7 +44,33 @@
           "saukett_ge4_approx_pct": 71,
           "finland84_ge4_approx_pct": 40
         },
-        "note_population_total": "Implied ~5.0M from 4.8M representing ~96% of Finnish population (p.1429)."
+        "note_population_total": "Implied ~5.0M from 4.8M representing ~96% of Finnish population (p.1429).",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 1431 (PDF p. 5)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Paired individual neutralization titer scatter plots (Saukett vs P3/Finland/23127/84): Panel A pre-outbreak 1983 sera (<18 yr); Panel B post-2-dose comparative vaccine trial with three high-antigen IPV preparations.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 1431 (PDF p. 5)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Paired individual neutralization titer scatter plots (Saukett vs P3/Finland/23127/84) after 1985 nationwide campaign in four age groups: (A) 0-15 yr, (B) 15-40 yr, (C) 40-60 yr, (D) >60 yr.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 1428 (PDF p. 2)",
+            "reason": "Spot map of Finland showing PV3 patients, healthy excretors, and sewage specimens in 1984-85 (Bucket 4 map).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Canonical definitive epidemiological, clinical, virological, and serological report for fi_national_1984_1985_wpv3. Distinct setting_id from kinnunen_1986_finland_pv3 (HLA study)."
     }

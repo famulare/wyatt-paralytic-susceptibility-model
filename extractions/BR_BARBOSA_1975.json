@@ -35,7 +35,17 @@
         "t2_1955_1966_sum": 4442,
         "t2_1967_1973_sum": 784,
         "t2_1955_1973_sum": 5226,
-        "fig3_doses_summary": "Peak 1967-1969 (~17-22 x 10^5/yr); drop 1970 (~11.5 x 10^5); rise 1971 (~18 x 10^5); drop 1972-1973 (~10 x 10^5); ~80% of doses given to 0-5 yr during 1967-1973."
+        "fig3_doses_summary": "Peak 1967-1969 (~17-22 x 10^5/yr); drop 1970 (~11.5 x 10^5); rise 1971 (~18 x 10^5); drop 1972-1973 (~10 x 10^5); ~80% of doses given to 0-5 yr during 1967-1973.",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 146 (PDF p. 10)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Dual-axis annual time series, Sao Paulo Municipality, 1955-1973: morbidity rate per 100,000 (solid line, already in Tabela 2) and Sabin tOPV doses administered x10^5 (dashed line, 1962-1973, NOT in any table); digitize the vaccine-dose curve only.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Complements BR_BARBOSA_1980 with unique pre-1967 annual series (1955-1966) while deferring 1967-1977 canonical partition to BR_BARBOSA_1980."
     },
@@ -114,7 +124,25 @@
           "PV2": 73,
           "PV3": 62
         },
-        "cited_comparison_studies": "Melnick et al. 1969 (Houston 1963/1968), Moura 1970 (Santo Andre 1961), Bastos et al. 1973 (Espirito Santo)."
+        "cited_comparison_studies": "Melnick et al. 1969 (Houston 1963/1968), Moura 1970 (Santo Andre 1961), Bastos et al. 1973 (Espirito Santo).",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 142 (PDF p. 6)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Stacked area chart of % triple-susceptible, double-susceptible, and mono-susceptible to poliovirus across 8 age groups (0-3 mo, 3-9 mo, 9-12 mo, 1-2 yr, 2-3 yr, 3-6 yr, 6-10 yr, 10-12 yr), Hospital Menino Jesus, Sao Paulo, July 1973; y-axis 0-100%; only 3 triple-negative and 3 any-gap values quoted in text.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 144 (PDF p. 8)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Three-panel line chart (PV1, PV2, PV3) of % seropositive at 1:10 dilution (solid line) and 1:5 dilution for 0-3 mo (dashed line) across 9 age groups (0-3 mo to 10-12 yr), Sao Paulo, July 1973; y-axis 0-100%; only 3 infant nadirs stated in text.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Primary unique serological denominator for the 1960-1980 Sao Paulo Municipality evidence unit."
     }

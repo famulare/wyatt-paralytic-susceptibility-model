@@ -35,8 +35,18 @@
         "recombination_stats_rdp4": "Sabin 3 (5'UTR-2C nt 4115-4880) / Sabin 1 (2C-3'UTR nt 4918-5110), crossover ~nt 4880; RDP p=2.422e-172, GENECONV p=7.340e-171, BootScan p=5.898e-173",
         "patient_outcome": "Died 7 mo after last stool (2019-01-07), approx Aug 2019 (~22 mo old)",
         "bucket4_figures": [
-          "Fig. 1 (p.3): SimPlot whole-genome similarity plot (molecular sequence figure, not digitized)",
-          "Fig. 2 (p.3): Neighbor-joining phylogenetic trees for whole genome and P1/capsid (not digitized)"
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 3 (PDF p. 3)",
+            "reason": "SimPlot whole-genome similarity plot comparing isolates against Sabin 1/2/3 and reference enteroviruses (Bucket 4 molecular plot; replaces legacy plain string entry).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 3 (PDF p. 3)",
+            "reason": "Neighbor-joining phylogenetic trees for whole genome and P1/capsid region (Bucket 4 phylogenetic trees; replaces legacy plain string entry).",
+            "note": ""
+          }
         ]
       },
       "notes": "First reported Sabin 3/Sabin 1 recombinant iVDPV in China post-2016 tOPV-to-bOPV switch. Epi-only summary; zero raw nt sequences or NGS/MDA protocols."
@@ -189,10 +199,43 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.2,4-6,Tables 1-2",
       "extra": {
-        "p1_nt_diffs_series": {"301-1": 19, "301-2": 21, "301-3": 32, "301-4": 32, "301-5": 36},
-        "vp1_nt_diffs_ngs_table2": {"301-1": 11, "301-2": 11, "301-3": 16, "301-4": 15, "301-5": 17},
-        "vp1_nt_diffs_sanger_text": {"301-1": 10, "301-5": 20},
-        "table1_nt_pct_id_301_5": {"5UTR": 98.6, "P1": 98.6, "VP4": 99.0, "VP2": 99.5, "VP3": 98.2, "VP1": 98.1, "P2": 96.9, "2A": 97.8, "2B": 96.6, "2C": 96.6, "P3": 86.5, "3A": 86.2, "3B": 86.4, "3C": 89.4, "3D": 85.5, "3UTR": 94.3, "entire": 94.5},
+        "p1_nt_diffs_series": {
+          "301-1": 19,
+          "301-2": 21,
+          "301-3": 32,
+          "301-4": 32,
+          "301-5": 36
+        },
+        "vp1_nt_diffs_ngs_table2": {
+          "301-1": 11,
+          "301-2": 11,
+          "301-3": 16,
+          "301-4": 15,
+          "301-5": 17
+        },
+        "vp1_nt_diffs_sanger_text": {
+          "301-1": 10,
+          "301-5": 20
+        },
+        "table1_nt_pct_id_301_5": {
+          "5UTR": 98.6,
+          "P1": 98.6,
+          "VP4": 99.0,
+          "VP2": 99.5,
+          "VP3": 98.2,
+          "VP1": 98.1,
+          "P2": 96.9,
+          "2A": 97.8,
+          "2B": 96.6,
+          "2C": 96.6,
+          "P3": 86.5,
+          "3A": 86.2,
+          "3B": 86.4,
+          "3C": 89.4,
+          "3D": 85.5,
+          "3UTR": 94.3,
+          "entire": 94.5
+        },
         "p1_est_evolution_rate_pct_per_yr": 1.4
       },
       "notes": "Summary positions/AA only; raw sequence alignments and bench protocols excluded per epi-only framing."

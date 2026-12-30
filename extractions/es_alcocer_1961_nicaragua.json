@@ -28,7 +28,43 @@
       "ascertainment_note": "Enhanced surveillance; revised Managua <10y pop to 88,983; 27 vacc cases (11/20 tested typed)",
       "locator": "pp.195-206",
       "visual_verified": "TRUE",
-      "notes": "Liquid trivalent Cox-Lederle ~10^6.1 TCID50/type from Mar 1959; acute 9d PV1 and 13d PV3 cases under review"
+      "notes": "Liquid trivalent Cox-Lederle ~10^6.1 TCID50/type from Mar 1959; acute 9d PV1 and 13d PV3 cases under review",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 197 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Stacked unit-box weekly epidemic chart across 13 departments (4 Jan 1959 to 14 May 1960) distinguishing unvaccinated (hatched) vs vaccinated (stippled) paralytic cases; no printed bar counts or table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 199 (PDF p. 5)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Weekly epidemic bar chart (weeks 47-52 of 1959 and 1-19 of 1960; 22 Nov 1959 to 14 May 1960) comparing Dept. of Managua (hatched) vs entire country (open); y-axis 0-24; no printed bar counts.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 200 (PDF p. 6)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Monthly line chart (Jan 1959 to May 1960) of paralytic polio cases for Dept. of Managua (solid) and entire country (dashed); Dec 1959-May 1960 parallel Cuadro 2, but Jan-Nov 1959 monthly points are pooled in Cuadro 2 and only plotted here.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 198 (PDF p. 4)",
+            "reason": "Bucket 4 department case-count map (22 Nov 1959 to 14 May 1960).",
+            "note": ""
+          }
+        ]
+      }
     }
   ],
   "vaccine_formulations": [

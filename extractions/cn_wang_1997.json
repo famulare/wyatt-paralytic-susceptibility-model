@@ -34,7 +34,36 @@
         "second_nid_dates": "5-6 Dec 1994 and 5-6 Jan 1995 (~77M/round)",
         "mopping_up_1994": "Sep-Oct 1994, 15.3M children 0-47 mo (2 rounds), 31M doses across 7 provinces",
         "canonical_role_in_eu": "canonical_for_1989_1995_national_totals_and_1993_province_wpv_and_265_best_estimate",
-        "digitizable_figures": "Fig. 4 monthly stool collection % (continuous line, not digitized per Option A)"
+        "digitizable_figures": [
+          {
+            "figure_id": "cn_wang_1997_fig4",
+            "page": "p. S110 (PDF p. 6)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Monthly line chart of percentage of AFP cases with stool specimens collected (y-axis 0 to 100%) in China, Jan 1993 to Sep 1995, two series: at least 1 stool, and 2 stools within 0-14 days of paralysis onset. Replaces legacy plain-string entry.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "cn_wang_1997_fig2",
+            "page": "p. S107 (PDF p. 3)",
+            "reason": "Geographic map of 1993 WPV-isolated AFP cases and Sep-Oct 1994 mopping-up counties (Bucket 4 map).",
+            "note": ""
+          },
+          {
+            "figure_id": "cn_wang_1997_fig3",
+            "page": "p. S109 (PDF p. 5)",
+            "reason": "Choropleth maps of 1994 AFP rates and 1994-1995 % AFP with >=1 stool collected by province (Bucket 4 map).",
+            "note": ""
+          },
+          {
+            "figure_id": "cn_wang_1997_fig5",
+            "page": "p. S111 (PDF p. 7)",
+            "reason": "County map of Yunnan Province AFP cases with stool specimens collected, Jan-Sep 1995 (Bucket 4 map).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Canonical source under cn_national_1989_1995_wpv for national annual 1989-1995 polio/WPV headline totals (Fig. 1), 1993 WPV AFP counts by province (Table 1, n=71), and 1993 best-estimate true polio cases (Table 2, n=265)."
     },

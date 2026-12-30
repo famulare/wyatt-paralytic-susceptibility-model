@@ -28,7 +28,35 @@
       "ascertainment_note": "MoH/PAHO AFP surveillance: 3,636 AFP <15 yr + 20 AFP >=15 yr = 3,656 total AFP; 30 VAPP. Table 1 analyzes 3,343 (313 missing fever).",
       "locator": "pp.1-3,Table 1 (j.pp.757-759)",
       "visual_verified": "TRUE",
-      "notes": "population_total=22,669,368 is the estimated infant (<1 yr) population 1989-1995 (IBGE/DATASUS 1996, Ref 13)."
+      "notes": "population_total=22,669,368 is the estimated infant (<1 yr) population 1989-1995 (IBGE/DATASUS 1996, Ref 13).",
+      "extra": {
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 760 (PDF p. 4)",
+            "reason": "Fitted logistic regression predicted-probability quartile boxplots by observed VAPP status (model output, Bucket 4).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 761 (PDF p. 5)",
+            "reason": "Fitted GAM partial-effect smooth lo(AGE) from logistic model (model output/spline, Bucket 4).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 761 (PDF p. 5)",
+            "reason": "Fitted logistic regression predicted-probability quartile boxplots including dose, fever, and age (model output, Bucket 4).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 762 (PDF p. 6)",
+            "reason": "Fitted logistic regression predicted-probability quartile boxplots including dose, fever, and GI symptoms (model output, Bucket 4).",
+            "note": ""
+          }
+        ]
+      }
     }
   ],
   "vaccine_formulations": [],

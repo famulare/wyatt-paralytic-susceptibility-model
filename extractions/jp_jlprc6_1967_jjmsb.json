@@ -64,7 +64,16 @@
         "observation_window_days": 16,
         "bg_1960_cases": 290,
         "bg_1960_rate_per_100k": 7.2,
-        "digitizable_figures": "Fig. 2 weekly case histogram wks 1-50; Fig. 4 log-scale weekly morbidity (not digitized per Option A)"
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 305 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Weekly polio case histogram in Fukuoka Prefecture, 1961 (weeks 1-50, y-axis 0-26, ticks at 1) with Commission Sabin1 (Jul 4-22) and National Sabin (Jul 24-Sep 15) campaign brackets.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Fukuoka Prefecture arm of July 1961 emergency Sabin mOPV1 mass vaccination."
     },
@@ -95,7 +104,24 @@
         "observation_window_days": 16,
         "bg_1960_cases": 113,
         "bg_1960_rate_per_100k": 6.6,
-        "digitizable_figures": "Fig. 3 10-day histogram; Fig. 5 log-scale 10-day morbidity (not digitized per Option A)"
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 306 (PDF p. 4)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "10-day interval polio case histogram in Kumamoto Prefecture, Jan-Nov 1961 (y-axis 0-25, ticks at 1) with Commission Sabin1 (Jul 10-26) and National Sabin (Jul 24-Sep 6) campaign brackets.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 5",
+            "page": "p. 311 (PDF p. 9)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Log-scale 10-day polio morbidity per 100,000 children <=6 yr (Jun-Sep 1961; y-axis 0.8-20.0) comparing Kumamoto study areas vs remaining areas.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Kumamoto Prefecture arm of July 1961 emergency Sabin mOPV1 mass vaccination."
     },
@@ -124,7 +150,17 @@
         "summary_printed_vaccinated_n": 292316,
         "table4_printed_vaccinated_n": 292306,
         "reactogenicity_survey_vacc_n": 1687,
-        "reactogenicity_survey_unvacc_n": 1298
+        "reactogenicity_survey_unvacc_n": 1298,
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 310 (PDF p. 8)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Log-scale weekly polio morbidity per 100,000 children <6 yr (weeks 22-48, 1961; y-axis 0.1-10.0) comparing Fukuoka, Kumamoto, and other Kyushu prefectures.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Pooled Table 4 setting for 3-prefecture totals and Fukuoka+Kumamoto pooled days-post-vaccination / Salk-history strata."
     }

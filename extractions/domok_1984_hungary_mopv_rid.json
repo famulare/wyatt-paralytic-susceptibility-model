@@ -39,7 +39,33 @@
         "coverage_pct_ge": 97,
         "pct_total_pop_opv_vaccinated_end_1982": 53,
         "age_cohort_end_1982": "7 mo to 36 yr",
-        "pre_opv_1955_59_pct_lt25mo": 43
+        "pre_opv_1955_59_pct_lt25mo": 43,
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. S414 (PDF p. 2)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Dual-scale annual poliomyelitis incidence per 100,000 in Hungary, 1950-1982: left panel 1950-1960 (y-axis 0-23+ per 100,000), right zoomed panel 1961-1982 (y-axis 0-0.10 per 100,000), with open/filled triangles marking IPV and OPV campaigns.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. S416 (PDF p. 4)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Seasonality of poliomyelitis in Hungary by month (J-D): Panel A mean monthly cases 1950-1959 (y-axis 0-200+); Panel B cumulative monthly cases 1961-1982 stacked by incriminated poliovirus type (type 1, 2, 3, unknown; y-axis 0-15, unit cells with Nov 1976-1981 year labels) and winter vs autumn vaccination period bars.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. S415 (PDF p. 3)",
+            "reason": "Lexis-style diagram of age groups and cumulative OPV courses covered in Hungary, 1959-1982 (Bucket 4 vaccination schedule diagram).",
+            "note": ""
+          }
+        ]
       }
     }
   ],

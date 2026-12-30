@@ -163,10 +163,24 @@
             "grand_total": 5998332
           }
         },
-        "digitizable_figures": {
-          "Fig. 1 (p.70, PDF p.3)": "Dual-axis continuous line chart: (a) solid line = annual paralytic polio morbidity per 100k, 1933-1967 (exact values already printed in Tabela 1); (b) dotted line = infant mortality per 1,000 live births, 1941-1967 (right y-axis 0-200, ticks at 75.0 and 100.0; peaks ~135-140 in 1942, falls to ~75 by 1957, ~60-65 in 1961-1962, ~70 in 1966). Continuous curve with no printed point values — NOT digitized under Option A.",
-          "Fig. 2 (p.73, PDF p.6)": "Semiannual step-plot of paralytic polio morbidity per 100k, 1960-1967 (text p.73 erroneously says '1954 a 1967'), with vertical arrows marking the 11 mass campaign dates and exact printed dose totals (matching Tabela 4). Bar heights lack printed numeric labels — NOT digitized under Option A; exact monthly counts for 1966-1967 are in Tabela 5 (S1/S2: 160/63 in 1966; 16/16 in 1967). Visually approximate bar levels: 1960 ~7.5/14.0; 1961 ~7.7/5.0; 1962 ~3.2/1.3; 1963 ~5.1/7.0; 1964 ~6.7/1.0; 1965 ~2.1/5.5; 1966 ~3.4/1.3; 1967 ~0.3/0.3 per 100k."
-        }
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 70 (PDF p. 3)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Dual-axis continuous line chart: solid curve = annual paralytic polio morbidity per 100,000 inhabitants 1933-1967 (already printed in Tabela 1); dotted curve = infant mortality per 1,000 live births 1941-1967 (right y-axis 0-200, ticks at 75.0 and 100.0; not in any table). Replaces legacy plain-string existing_fig_entries entry.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 73 (PDF p. 6)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Semiannual step-plot of paralytic polio morbidity per 100,000 inhabitants, 1960-1967 (text erroneously prints 1954 a 1967), with vertical arrows marking 11 mass campaign dates and exact dose totals (matching Tabela 4). Semiannual rates for 1960-1965 lack any table equivalent. Replaces legacy plain-string existing_fig_entries entry.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "No serology or viral typing data. Core unique contributions relative to BR_BARBOSA_1975/1980: (1) 1933-1954 annual baseline, (2) 1954-1959 official vs private-physician age distributions, (3) 1962-1967 mass+routine Sabin dose ledger (Tabela 4), and (4) 1966-1967 monthly case seasonality (Tabela 5)."
     }

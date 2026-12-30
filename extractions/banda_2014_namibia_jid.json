@@ -31,7 +31,14 @@
       "extra": {
         "actual_paper_citation": "Yusuf N, de Wee R, Foster N, et al. J Infect Dis. 2014;210(Suppl 1):S353-S360. DOI:10.1093/infdis/jiu069",
         "digitizable_figures": [
-          "Fig. 1 (j.p.S356): monthly stacked bar chart of WPV1, polio-compatible, and discarded AFP cases in 2006 (unlabeled bar heights; not digitized under Option A)"
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. S356 (PDF p. 4)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Monthly stacked bar chart of laboratory-confirmed WPV1 (19), polio-compatible (26), and discarded non-polio AFP (277) cases by month of onset, Namibia, Jan-Dec 2006; y-axis 0-180; replaces legacy plain-string entry. Note metadata: actual first author is Yusuf et al. 2014.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
         ],
         "table1_male_sex_contrast": {
           "cases_male_of_total": "16/18",
@@ -41,7 +48,21 @@
           "ci95_hi": 41.0,
           "p_value": 0.001,
           "locator": "p.5,Table 1 (j.p.S357)"
-        }
+        },
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. S356 (PDF p. 4)",
+            "reason": "Bucket 4 case location map (counts also printed in text).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. S357 (PDF p. 5)",
+            "reason": "Bucket 4 phylogenetic dendrogram (VP1, 906 nt).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Paper author is Yusuf N et al. (2014) S353-S360, matching DOI 10.1093/infdis/jiu069; registry metadata erroneously lists Banda R et al. S258-S264 (flagged in source_discrepancies). Genetically linked to 2005 Angola WPV1 (ANG-BEN-LOB-05-003), originally imported from India (~2 yr cryptic circulation)."
     },

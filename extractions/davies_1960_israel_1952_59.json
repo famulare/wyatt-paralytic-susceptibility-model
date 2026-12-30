@@ -37,8 +37,30 @@
         "bedouin_pop_south_approx": 14000,
         "non_jewish_pop_1953_1958": "183,000 to 220,000",
         "digitizable_figures": [
-          "Fig. 1 (p.53 / PDF p.1): log-scale annual attack rates per 10,000, Israel 1940-59 (Jews only); 1940-49 pre-epidemic points not tabulated",
-          "Fig. 2 (p.54 / PDF p.2): proportional monthly poliomyelitis rates and max/min temperatures, Israel 1953-57"
+          {
+            "figure_id": "fig_1",
+            "page": "p. 53 (PDF p. 1)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Log-scale annual poliomyelitis attack rates per 10,000, Israel 1940-1959 (Jews only; y-axis ticks 0.5, 1, 5, 10, 20). Pre-epidemic 1940-1949 points are not in Table 1.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_2",
+            "page": "p. 54 (PDF p. 2)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Proportional monthly poliomyelitis rates (bars, left axis 0-200) and mean maximum/minimum temperatures in deg C (lines, right axis 0-40), Israel 1953-1957 pooled seasonal profile. No table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 4 (p. 61, PDF p. 9): regional choropleth map of 1958 attack rates per 10,000",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
         ]
       },
       "notes": "Table 1 prints rates per 10,000 (converted x10 to reported_rate_per_100k). Table 2 Total rates for 1951 and 1954-56 match Table 1 Jews-only rates (see source_discrepancies)."
@@ -115,10 +137,38 @@
         },
         "provocation_assessment_p68": "Complete absence of provoking effect from Salk/DTP at 5 mo, IM iron-dextran in malnourished Ashkelon infants, or penicillin injections (qualitative, no table printed).",
         "digitizable_figures": [
-          "Fig. 3 (p.60 / PDF p.8): 1958 monthly paralytic cases histogram (unlabeled bar heights)",
-          "Fig. 5 (p.63 / PDF p.11): 1958 age-specific attack rates per 10,000 (Jews only) with deaths shaded",
-          "Fig. 6 (p.63 / PDF p.11): 0-6 mo 1958 attack rates vs loss of maternal type 1 antibodies (Jews only)",
-          "Fig. 8 (p.67 / PDF p.15): May-Aug 1958 population & cases in 1957 cohort by vaccination dose"
+          {
+            "figure_id": "fig_3",
+            "page": "p. 60 (PDF p. 8)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Histogram of total paralytic poliomyelitis cases in Israel in 1958 by month of onset (I-XII; y-axis 0-200). Unlabeled bar heights; Table 10 only gives rates per 10,000 for grouped Jan-Apr and Sep-Dec.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_5",
+            "page": "p. 63 (PDF p. 11)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Age-specific poliomyelitis attack rates per 10,000 in Israel, 1958 (Jews only), with deaths shaded black; splits infant bar into 0-6 mo and 6-11 mo (6-11 mo bar extends above 50). Table 2 reports total population and combined <1 yr only.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_6",
+            "page": "p. 63 (PDF p. 11)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Dual-axis plot for ages 0-6 mo (1958, Jews only): percentage of infants with maternal type 1 antibodies (x markers, left axis 0-100%) vs age-specific attack rate per 10,000 (dots, inverted right axis 0-100); ignore overlaid regression/model curve lines.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_8",
+            "page": "p. 67 (PDF p. 15)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Dual-axis plot for May-August 1958 in the 1957 birth cohort showing changing population by vaccination status (lines, left axis x1000: 0-1, 2, 3 injections) and monthly cases (bars, right axis 0-80: unvaccinated hatched, 2 injections open). No table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
         ]
       },
       "notes": "Includes 1957 (57 cases), 1958 (573 final paralytic cases; 575 pre-rejection in Table 11), and 1959 (36 cases, 2 deaths). All rates in paper printed per 10,000 and converted x10 to reported_rate_per_100k."

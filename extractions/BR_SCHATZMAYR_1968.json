@@ -37,24 +37,33 @@
         "swabs_contaminated_excluded": 13,
         "swabs_other_states_excluded": 3,
         "swabs_computed": 188,
-        "swabs_1967_gb_rj": { "gb": 56, "rj": 60, "total": 116 },
-        "swabs_1968_jan_mar_gb_rj": { "gb": 38, "rj_corrected": 34, "rj_text_printed_typo": 24, "total": 72 },
+        "swabs_1967_gb_rj": {
+          "gb": 56,
+          "rj": 60,
+          "total": 116
+        },
+        "swabs_1968_jan_mar_gb_rj": {
+          "gb": 38,
+          "rj_corrected": 34,
+          "rj_text_printed_typo": 24,
+          "total": 72
+        },
         "swab_capture_pct_high_volume": 42,
         "overlap_note": "Overlaps BR_SCHATZMAYR_1972 (1961-1971 definitive series: 1967 n=116 tested / 35 pos, 1968 full-year n=192 tested / 104 pos). Pooled virology and clinical age totals kept non-canonical/non-primary. Unique additions preserved primary: Tabela 1 OPV dose x serotype cross-tab and Tabela 2 GB vs RJ age split.",
         "digitizable_figures": [
           {
             "figure_id": "Grafico 1",
-            "page": "PDF p. 3",
-            "kind": "empirical_time_series_dual_line",
-            "what_is_plotted": "Monthly rectal swabs received (solid line) and poliovirus isolates (dashed line), Jan 1967 to Mar 1968 (15 months, y-axis 0-40, ticks at 10); shows Nov 1967 sampling gap and Jan 1968 peak (~37 swabs, ~22 isolates)",
+            "page": "p. 231 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Monthly rectal swabs received (solid line) and poliovirus isolates (dashed line), Jan 1967 to Mar 1968 (15 months, y-axis 0-40, ticks at 10), showing Nov 1967 sampling gap and Jan 1968 peak.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           },
           {
             "figure_id": "Grafico 2",
-            "page": "PDF p. 4",
-            "kind": "empirical_grouped_bar_chart",
-            "what_is_plotted": "Age-stratified swabs received (open bars; exact counts in Tabela 2) and poliovirus type 1, 2, 3 isolates (patterned/solid narrow bars; untabulated) across 8 age groups (<6 m, >6 m, 1, 2, 3, 4, 5, +5 yr; y-axis 0-70)",
+            "page": "p. 232 (PDF p. 4)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Age-stratified swabs received (open bars, exact totals in Tabela 2) and untabulated poliovirus type 1, 2, 3 isolates (patterned narrow bars) across 8 age groups (<6 m, >6 m, 1, 2, 3, 4, 5, +5 yr; y-axis 0-70).",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           }
@@ -109,7 +118,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Guanabara" },
+      "extra": {
+        "origin_state": "Guanabara"
+      },
       "notes": "Unique GB vs RJ x age split (not in BR_SCHATZMAYR_1972); non-canonical overlap."
     },
     {
@@ -129,7 +140,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Rio de Janeiro State" },
+      "extra": {
+        "origin_state": "Rio de Janeiro State"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -149,7 +162,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Guanabara" },
+      "extra": {
+        "origin_state": "Guanabara"
+      },
       "notes": "Printed label >6 m. (6-11 mo, between <6 m. and 1 ano)."
     },
     {
@@ -169,7 +184,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Rio de Janeiro State" },
+      "extra": {
+        "origin_state": "Rio de Janeiro State"
+      },
       "notes": "Printed label >6 m. (6-11 mo, between <6 m. and 1 ano)."
     },
     {
@@ -189,7 +206,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Guanabara" },
+      "extra": {
+        "origin_state": "Guanabara"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -209,7 +228,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Rio de Janeiro State" },
+      "extra": {
+        "origin_state": "Rio de Janeiro State"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -229,7 +250,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Guanabara" },
+      "extra": {
+        "origin_state": "Guanabara"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -249,7 +272,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Rio de Janeiro State" },
+      "extra": {
+        "origin_state": "Rio de Janeiro State"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -269,7 +294,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Guanabara" },
+      "extra": {
+        "origin_state": "Guanabara"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -289,7 +316,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Rio de Janeiro State" },
+      "extra": {
+        "origin_state": "Rio de Janeiro State"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -309,7 +338,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Guanabara" },
+      "extra": {
+        "origin_state": "Guanabara"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -329,7 +360,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Rio de Janeiro State" },
+      "extra": {
+        "origin_state": "Rio de Janeiro State"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -349,7 +382,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Guanabara" },
+      "extra": {
+        "origin_state": "Guanabara"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -369,7 +404,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Rio de Janeiro State" },
+      "extra": {
+        "origin_state": "Rio de Janeiro State"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -389,7 +426,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Guanabara" },
+      "extra": {
+        "origin_state": "Guanabara"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     },
     {
@@ -409,7 +448,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 2 (PDF p.6)",
-      "extra": { "origin_state": "Rio de Janeiro State" },
+      "extra": {
+        "origin_state": "Rio de Janeiro State"
+      },
       "notes": "Unique GB vs RJ x age split; non-canonical overlap."
     }
   ],
@@ -523,7 +564,13 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 1 (PDF p.6)",
-      "extra": { "opv_doses": 0, "pv1": 53, "pv2": 19, "pv3": 1, "neg": 93 },
+      "extra": {
+        "opv_doses": 0,
+        "pv1": 53,
+        "pv2": 19,
+        "pv3": 1,
+        "neg": 93
+      },
       "notes": "Nested by dose status to prevent double-counting in v_virological_surveillance."
     },
     {
@@ -546,7 +593,13 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 1 (PDF p.6)",
-      "extra": { "opv_doses": 1, "pv1": 2, "pv2": 1, "pv3": 0, "neg": 8 },
+      "extra": {
+        "opv_doses": 1,
+        "pv1": 2,
+        "pv2": 1,
+        "pv3": 0,
+        "neg": 8
+      },
       "notes": "Nested by dose status."
     },
     {
@@ -569,7 +622,13 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 1 (PDF p.6)",
-      "extra": { "opv_doses": 2, "pv1": 1, "pv2": 0, "pv3": 0, "neg": 1 },
+      "extra": {
+        "opv_doses": 2,
+        "pv1": 1,
+        "pv2": 0,
+        "pv3": 0,
+        "neg": 1
+      },
       "notes": "Nested by dose status."
     },
     {
@@ -592,7 +651,13 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "p.234,Tabela 1 (PDF p.6)",
-      "extra": { "opv_doses": 3, "pv1": 2, "pv2": 0, "pv3": 0, "neg": 7 },
+      "extra": {
+        "opv_doses": 3,
+        "pv1": 2,
+        "pv2": 0,
+        "pv3": 0,
+        "neg": 7
+      },
       "notes": "Nested by dose status."
     }
   ],

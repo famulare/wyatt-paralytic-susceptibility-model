@@ -46,8 +46,22 @@
         "post_campaign_survey_6areas_2plus_opv_pct_range": "91-99",
         "post_campaign_unvax_receiving_ge1_dose_pct": 59,
         "digitizable_figures": [
-          "Fig 1 (p. 1322): 3-day onset bar chart of cases and deaths May-Oct 1982 (unlabeled bars; peak mid-Aug)",
-          "Fig 2 (p. 1323): County attack rate choropleth map in 4 coarse bins"
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 1322 (PDF p. 1)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "3-day onset bar chart of paralytic poliomyelitis cases (white) and deaths (black), Taiwan, May 29-Oct 26, 1982 (y-axis 0-80; unlabeled bars peaking mid-August).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 1323 (PDF p. 2)",
+            "reason": "County attack-rate choropleth map in 4 coarse bins (Bucket 4 map; reclassified from legacy digitizable_figures string list).",
+            "note": ""
+          }
         ]
       },
       "notes": "National 1982 Taiwan WPV1 outbreak. Bottom right of p. 1324 is an unrelated article (Moser, Fox, Jones) and is excluded."

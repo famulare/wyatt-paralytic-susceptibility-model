@@ -41,7 +41,25 @@
         "last_vapp_year": 1999,
         "completeness_1994_pct": 81,
         "completeness_1996_pct": 85,
-        "pid_births_per_yr_est": 390
+        "pid_births_per_yr_est": 390,
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 1698 (PDF p. 3)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Main panel: annual reported total paralytic poliomyelitis cases (line) and VAPP cases (bars), United States 1961-2003 (y-axis 0-110). Inset panel: log-scale total paralytic poliomyelitis cases 1953-2003 (y-axis 1-10,000+). No table equivalent for 1953-1989 or annual 1990-2003 series.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 1699 (PDF p. 4)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Dual-axis chart, United States 1990-2003: bars = annual VAPP cases (left y-axis 0-10; 1990-2003 integers 8, 9, 6, 4, 8, 7, 4, 7, 3, 3, 0, 0, 0, 0); blue line = OPV doses distributed in millions (right y-axis 0-25). OPV doses annual series is not in any table.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       }
     }
   ],

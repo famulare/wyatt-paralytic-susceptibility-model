@@ -28,7 +28,47 @@
       "ascertainment_note": "145 AFP cases Apr-Nov 1996; 99 stools + 26 rectal swabs (125 pts), 20 no sample; venous blood 120 (Methods) vs 124 (Results)",
       "locator": "pp.2-4,Table 1 (j.pp.1912-1914)",
       "visual_verified": "TRUE",
-      "notes": "PDF p.1 is ASM cover sheet; journal pp.1912-1918 are PDF pp.2-8. 1996 NIDs Apr-May (>97% of ~350,000 <6y) preceded outbreak; mass campaigns Oct-Nov targeted 0-50y."
+      "notes": "PDF p.1 is ASM cover sheet; journal pp.1912-1918 are PDF pp.2-8. 1996 NIDs Apr-May (>97% of ~350,000 <6y) preceded outbreak; mass campaigns Oct-Nov targeted 0-50y.",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1a",
+            "page": "p. 1914 (PDF p. 4)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Monthly stacked bar chart of confirmed polio cases (open) and compatible cases (hatched = sample available, solid = no sample) by month of paralysis onset, Albania Apr-Nov 1996 (y-axis 0-60), with NID and mass-campaign arrows.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 1b",
+            "page": "p. 1914 (PDF p. 4)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Age-distribution stacked bar chart of confirmed polio cases (open) and compatible cases (hatched = sample available, solid = no sample) across 10 bins (<6m, 5, 10, 15, 20, 25, 30, 35, 40, >40 yr), Albania 1996 (y-axis 0-30).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 1915 (PDF p. 5)",
+            "reason": "VP1 nucleotide sequence comparison diagram (nt 2531-2830) marking HaeIII restriction sites (Bucket 4 molecular sequence figure).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3",
+            "page": "p. 1916 (PDF p. 6)",
+            "reason": "VP1-2A junction nucleotide sequence alignment across Albania, Yugoslavia, Greece, and reference strains (Bucket 4 sequence alignment).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 1916 (PDF p. 6)",
+            "reason": "PHYLIP distance dendrogram of VP1-2A sequences (Bucket 4 phylogenetic tree).",
+            "note": ""
+          }
+        ]
+      }
     },
     {
       "setting_id": "al_national_1978_1995_baseline",

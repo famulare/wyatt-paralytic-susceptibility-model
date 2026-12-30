@@ -28,7 +28,19 @@
       "ascertainment_note": "2,976 AFP cases 2006-2013 (WHO POLIS); 30 VAPP (15 rVAPP: 12 strict + 1 compat + 2 unk etiol; 15 cVAPP: 14 strict + 1 compat); 100.8M OPV doses distributed",
       "locator": "pp.1-5,Tables 1,3 (j.pp.9-13)",
       "visual_verified": "TRUE",
-      "notes": "population_total=13,948,876 live births (2006-2013, Rosstat www.gsk.ru). 2010 WPV1 importation from Tajikistan/Uzbekistan excluded from VAPP. Zero deaths among all 30 VAPP."
+      "notes": "population_total=13,948,876 live births (2006-2013, Rosstat www.gsk.ru). 2010 WPV1 importation from Tajikistan/Uzbekistan excluded from VAPP. Zero deaths among all 30 VAPP.",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "ivanova_2016_fig_annual_vapp",
+            "page": "p. 11 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Unnumbered stacked bar chart of annual VAPP cases in the Russian Federation, 2006-2013 (y-axis 0 to 12; hatched = recipient rVAPP, white = contact cVAPP). Integer labels are not printed on bars, though heights align with integer gridlines (total 15 rVAPP + 15 cVAPP = 30); human_clinical_rates currently holds only period totals.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
+      }
     },
     {
       "setting_id": "ru_national_2006_2007_transition",

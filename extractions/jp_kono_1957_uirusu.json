@@ -27,7 +27,15 @@
       "locator": "pp. 224-226 (PDF pp. 2-4), Table 1",
       "visual_verified": "TRUE",
       "extra": {
-        "text_1954_1955_note": "p. 226 text says 8 polioviruses isolated in 1954-1955 (2 PV1, 4 PV2, 2 PV3) plus 1 untypable (total 9 CPE agents)"
+        "text_1954_1955_note": "p. 226 text says 8 polioviruses isolated in 1954-1955 (2 PV1, 4 PV2, 2 PV3) plus 1 untypable (total 9 CPE agents)",
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 227 (PDF p. 5)",
+            "reason": "Cross-study literature comparison of Type II age-seropositivity (Cairo, Tokyo from Table 2, Munich, Winston-Salem) (Bucket 4 secondary/redundant comparison).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Primary Japanese Tier 1A virological typing report covering 1954-1956. Companion English paper listed as jp_kono_1958_amjhyg in registry."
     },
@@ -60,17 +68,17 @@
         "digitizable_figures": [
           {
             "figure_id": "Fig. 3",
-            "page": "6",
-            "kind": "dual_axis_line_chart",
-            "what_is_plotted": "1955 Tokyo age distribution of paralytic polio cases (inverted outer left y-axis 0 at top to 40 at bottom, % of cases) overlaid against >=1-type neutralizing antibody prevalence (undiluted and 1:10, inner y-axis 0-100%)",
+            "page": "p. 228 (PDF p. 6)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Dual y-axis plot for Tokyo 1955 across 11 age bins (Pl. cord through 30y-): paralytic polio case share (dash-dot curve, inverted outer left y-axis 0 at top to 50 at bottom, % of cases, no table equivalent) overlaid against >=1-type neutralizing antibody prevalence (undiluted and 1:10, inner y-axis 0-100%; table equivalent in Table 3).",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           },
           {
             "figure_id": "Fig. 5",
-            "page": "7",
-            "kind": "multi_series_log_line_chart",
-            "what_is_plotted": "Pooled-serum 50% neutralizing antibody titers (log2 y-axis <1 to 64) against PV1 (Brunhilde), PV2 (YSK), and PV3 (Leon) across 11 Tokyo age groups (N=236 pooled sera)",
+            "page": "p. 229 (PDF p. 7)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Pooled-serum 50% neutralizing antibody titers (log2 y-axis <1 to 64) against PV1 (Brunhilde), PV2 (YSK), and PV3 (Leon) across 11 Tokyo age groups (distinct serum pool N=236; printed n per bin below x-axis).",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
           }

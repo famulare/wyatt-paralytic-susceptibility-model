@@ -35,10 +35,19 @@
         "genbank_accession": "KU763188",
         "overlap_note": "Distinct 2015 single-case molecular report in br_national_1989_2023_vapp; does not overlap the 1989-1995 national VAPP totals in de_oliveira_2000_brazil_ije or 1990-1992 cases in BR_FRIEDRICH_1995.",
         "bio_safety_framing": "Non-procedural epidemiological and phenotypic summary only; primer sequences, raw genome alignments, and wet-lab protocols omitted.",
-        "digitizable_figures": [],
         "bucket4_figures": [
-          "Fig. 1a (p.2/j.p.1546): schematic genome map of recombinant isolate 45507 showing single crossover junction at 3-end of VP1",
-          "Fig. 1b (p.2/j.p.1546): comparative nucleotide alignment of published S3/S2 capsid recombinants (excluded per non-procedural framing)"
+          {
+            "figure_id": "Fig. 1a (p. 1546, PDF p. 2): schematic genome map of recombinant isolate 45507 showing single S3/S2 crossover at 3-end of VP1",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 1b (p. 1546, PDF p. 2): comparative nucleotide alignment of published S3/S2 capsid recombinants",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
         ]
       },
       "notes": "Single-case virological characterization of Sabin 3/Sabin 2 intertypic VP1 capsid recombinant 45507 (BRA45507/2015) from an 8-month-old boy with AFP in Sao Paulo state, January 2015."
@@ -159,7 +168,14 @@
         "crossover_nt_sabin3": "3251-3258",
         "sabin2_vp1_tail_nt": 118,
         "sabin2_tail_identity_pct": 100.0,
-        "nag3a_replaced_vp1_aa": [279, 286, 287, 288, 290, 293],
+        "nag3a_replaced_vp1_aa": [
+          279,
+          286,
+          287,
+          288,
+          290,
+          293
+        ],
         "total_nt_substitutions": 22,
         "type3_nt_substitutions": 16,
         "type2_nt_substitutions": 6,
@@ -181,9 +197,21 @@
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 2 (j.p.1548)",
       "extra": {
-        "titer_36_5c_8_24_48h": [7.8, 7.7, 6.9],
-        "titer_40c_8_24_48h": [3.7, 4.8, 4.5],
-        "delta_rct_8_24_48h": [4.1, 2.9, 2.4],
+        "titer_36_5c_8_24_48h": [
+          7.8,
+          7.7,
+          6.9
+        ],
+        "titer_40c_8_24_48h": [
+          3.7,
+          4.8,
+          4.5
+        ],
+        "delta_rct_8_24_48h": [
+          4.1,
+          2.9,
+          2.4
+        ],
         "phenotype": "ts"
       },
       "notes": "Representative experiment (triplicates yielded similar results). Arithmetic verified: 7.8-3.7=4.1, 7.7-4.8=2.9, 6.9-4.5=2.4. Lower dRCT at 24-48 h than Sabin 2/3 suggests slightly weakened ts."
@@ -199,9 +227,21 @@
       "is_primary_extract": "FALSE",
       "locator": "pp.3-4,Table 2 (j.pp.1547-1548)",
       "extra": {
-        "titer_36_5c_8_24_48h": [7.9, 7.8, 7.7],
-        "titer_40c_8_24_48h": [3.6, 3.8, 3.7],
-        "delta_rct_8_24_48h": [4.3, 4.0, 4.0],
+        "titer_36_5c_8_24_48h": [
+          7.9,
+          7.8,
+          7.7
+        ],
+        "titer_40c_8_24_48h": [
+          3.6,
+          3.8,
+          3.7
+        ],
+        "delta_rct_8_24_48h": [
+          4.3,
+          4.0,
+          4.0
+        ],
         "phenotype": "ts"
       },
       "notes": "Reference control strain for Table 2."
@@ -217,9 +257,21 @@
       "is_primary_extract": "FALSE",
       "locator": "pp.3-4,Table 2 (j.pp.1547-1548)",
       "extra": {
-        "titer_36_5c_8_24_48h": [7.4, 7.1, 6.9],
-        "titer_40c_8_24_48h": [2.7, 3.5, 3.0],
-        "delta_rct_8_24_48h": [4.7, 3.6, 3.9],
+        "titer_36_5c_8_24_48h": [
+          7.4,
+          7.1,
+          6.9
+        ],
+        "titer_40c_8_24_48h": [
+          2.7,
+          3.5,
+          3.0
+        ],
+        "delta_rct_8_24_48h": [
+          4.7,
+          3.6,
+          3.9
+        ],
         "phenotype": "ts"
       },
       "notes": "Reference control strain for Table 2."

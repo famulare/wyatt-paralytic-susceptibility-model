@@ -43,6 +43,48 @@
           "Cites sutter_1994_pid_vapp_infmed (Ref 77)",
           "Cites strebel_1992_us_vapp_cid (Ref 75)",
           "Cited by li_2014_pid_7country_jid (Ref 10)"
+        ],
+        "digitizable_figures": [
+          {
+            "figure_id": "fig_4",
+            "page": "p. 12629 (PDF p. 7)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Scatter plot of synonymous substitutions (Ks, y-axis 0-0.1) in the P1/capsid region for the 9 sequential type 1 iVDPV isolates vs days after last OPV dose (x-axis -600 to 1000); ignore overlaid regression/model curve and 95% confidence band curves.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1 (p. 12624, PDF p. 2): patient OPV and specimen collection timeline schematic (exact specimen dates given in text)",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2 (p. 12626, PDF p. 4): maximum-likelihood phylogenetic trees (P1, P2, P3, complete ORF)",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 3 (p. 12628, PDF p. 6): schematic genome diagram illustrating recombination discontinuities",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 5 (p. 12629, PDF p. 7): molecular-clock dated phylogenetic tree",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 6 (p. 12630, PDF p. 8): amino acid alignment summary across NAg sites",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
         ]
       },
       "notes": "Figures 2-6 are phylogenetic trees, recombination diagrams, molecular-clock regression (Bucket 4), and alignment graphics; none digitized. Table 1 PVR-Tg21 PD50 and EOP phenotypic summaries extracted in animal_and_molecular_phenotypes."
@@ -109,7 +151,14 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "p.2-3 (j.pp.12624-12625), Fig 1",
-      "extra": {"observed_post_onset_days": 337, "days_opv5_to_onset": 567, "total_opv5_to_last_pos_days": 904, "est_total_months": "30-35", "negative_after_days": "688 and 752", "e7_coinfection_days": "18-639"},
+      "extra": {
+        "observed_post_onset_days": 337,
+        "days_opv5_to_onset": 567,
+        "total_opv5_to_last_pos_days": 904,
+        "est_total_months": "30-35",
+        "negative_after_days": "688 and 752",
+        "e7_coinfection_days": "18-639"
+      },
       "notes": "9/18 post-onset clinical specimens (days 5, 17, 18, 52, 54, 179, 224, 261, 337) positive for iVDPV1; 9/18 (days 476, 479, 513, 535, 538, 629, 639, 688, 752) PV-negative. Comprises 4 throat swabs (days 5, 479, 535, 629) and 14 stool specimens."
     }
   ],

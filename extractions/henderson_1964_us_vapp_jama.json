@@ -38,7 +38,47 @@
         "dist_t3_k_thru_may64": 98838,
         "epidemic_t1_k_deducted": 9686,
         "wastage_pct_assumed": 10,
-        "compatible_deaths": 2
+        "compatible_deaths": 2,
+        "digitizable_figures": [
+          {
+            "figure_id": "fig_1",
+            "page": "p. 42 (PDF p. 2)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Annual US poliomyelitis incidence rates per 100,000, 1935-1963: total (solid line) and paralytic (dashed line; pre-1951 assumed 50% of total). No annual table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_2",
+            "page": "p. 42 (PDF p. 2)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Paralytic poliomyelitis cases per 4-week period reported to CDC Poliomyelitis Surveillance Unit, 1961-1964 (1961-1963 by onset, 1964 by report; y-axis 0-200). No table equivalent.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_5",
+            "page": "p. 45 (PDF p. 5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Two stacked unit-square histograms of paralytic polio occurring within 30 days of OPV by 3-day onset interval (0-30 d; Epidemic areas n=36, Nonepidemic compatible n=57), shaded by vaccine type (I, II, III, Trivalent). No table equivalent; constrain low-contrast subtype shading in nonepidemic panel against Table 4 marginals.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 3 (p. 42, PDF p. 2): US map of 1962 paralytic poliomyelitis outbreaks and states >=0.5/100k",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 4 (p. 42, PDF p. 2): US map of 1963 paralytic poliomyelitis outbreaks and states >=0.5/100k",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
+        ]
       }
     }
   ],

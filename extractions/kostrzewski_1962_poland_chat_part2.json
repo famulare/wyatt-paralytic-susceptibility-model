@@ -28,7 +28,27 @@
       "ascertainment_note": "High clinical reporting; incomplete virology (18/40 post-vacc; 61/126 late-1960 paralytic)",
       "locator": "pp.745-757,Tables 1-15",
       "visual_verified": "TRUE",
-      "notes": "Population_total is 6m-14y target; PV3 marker serum unavailable so post-W-Fox excess could not be strain-attributed"
+      "notes": "Population_total is 6m-14y target; PV3 marker serum unavailable so post-W-Fox excess could not be strain-attributed",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 745 (PDF p. 1)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Two-panel semi-log time series of Poland polio incidence (solid) and mortality (dashed) per 100,000, 1927-1938 and 1946-1960 (war gap 1939-1945 blank; y-axis log scale 0.01 to 20). Pre-1951 values are not in Table 1.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 752 (PDF p. 8)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Semi-log sub-annual (quarterly/seasonal) morbidity curve per 100,000 in Poland, 1950-1960 (y-axis log scale 0.1 to 40). Sub-annual data for 1950-1956 are not in Table 6.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
+      }
     }
   ],
   "vaccine_formulations": [],

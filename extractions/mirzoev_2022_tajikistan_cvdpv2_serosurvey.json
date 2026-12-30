@@ -133,7 +133,39 @@
           1,
           1
         ],
-        "outbreak_closed_last_env_date": "2021-08-13"
+        "outbreak_closed_last_env_date": "2021-08-13",
+        "digitizable_figures": [
+          {
+            "figure_id": "mirzoev_2022_fig1a",
+            "page": "p. e1809 (PDF p. 3)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Two-panel period bar epidemic curve of cVDPV2 detections in Tajikistan (Dec 2020-Sep 2021): acute flaccid paralysis isolates (n=36, y-axis 0 to 5) and Dushanbe environmental surveillance samples (n=17, y-axis 0 to 1), with vertical lines marking national and subnational nOPV2 vaccination campaigns.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "mirzoev_2022_fig4",
+            "page": "p. e1811 (PDF p. 5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Reverse cumulative distribution curves (RCDC) of PV2 neutralizing antibody titers (log2 scale, x-axis 2.50 to 10.50; proportion above titer, y-axis 0 to 1.00) at Visit 1 (pre-nOPV2), Visit 2 (1 mo post-dose 1), and Visit 3 (1 mo post-dose 2).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "mirzoev_2022_fig1b",
+            "page": "p. e1809 (PDF p. 3)",
+            "reason": "Spot/choropleth map of Tajikistan showing cVDPV2 AFP cases, Dushanbe ES site, and 7 shaded study districts (Bucket 4 map).",
+            "note": ""
+          },
+          {
+            "figure_id": "mirzoev_2022_fig2",
+            "page": "p. e1810 (PDF p. 4)",
+            "reason": "Participant enrollment and analysis flowchart (248 invited, 228 analyzed; Bucket 4 flowchart).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Distinct prospective 2021 DBS serosurvey (n=228) evaluating nOPV2 SIAs during active cVDPV2 circulation; non-overlapping with Tsvirkun 2023 (2020 serum survey). Clinical outbreak count (36 AFP cases) overlaps O'Connor 2022 canonical record and is flagged non-canonical."
     }

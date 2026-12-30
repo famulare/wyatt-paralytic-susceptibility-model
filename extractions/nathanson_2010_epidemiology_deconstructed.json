@@ -69,12 +69,60 @@
         },
         "digitizable_figures": [
           {
-            "figure_id": "Fig. 10",
-            "page": "p. 10 (PDF p. 10)",
-            "kind": "empirical_scatter_or_coordinate_plot",
-            "what_is_plotted": "Annual WPV1 paralytic attack rate per million vs percentage of children under 5 years receiving >=3 OPV doses in Nigeria (37 states x 7 years = 259 state-years, 2001-2007), secondary from Jenkins et al. 2008 (Ref 77)",
+            "figure_id": "Fig. 1",
+            "page": "p. 3 (PDF p. 3)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Eight-panel annual bar chart of reported paralytic polio cases (thousands), 1880-1916 (Austria, Germany, England, Norway+Sweden, Canada, Cuba, Brazil, United States); secondary from Lavinder et al. 1918.",
             "has_table_equivalent": false,
             "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 6 (PDF p. 6)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Monthly seasonal % of annual total for reported poliovirus in New England 1942-1951 (bars) vs US rotavirus isolations 1991-1997 (dashed line); secondary from Serfling & Sherman and Torok et al.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 5",
+            "page": "p. 7 (PDF p. 7)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Two-panel dual-axis monthly seasonality chart of polio incidence (% of annual total, bars) and relative humidity (%, dashed line) in New England 1942-1951 and Hawaii 1938-1952; secondary from Serfling & Sherman, Enright, and NOAA.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 6",
+            "page": "p. 8 (PDF p. 8)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Two-panel US time series, 1951-1982 (axis starts 1950): upper panel annual reported polio cases (log scale, thousands); lower panel number of US states reporting indigenous WPV cases; secondary from CDC.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 7",
+            "page": "p. 8 (PDF p. 8)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Dual-axis annual time series for Latin America and the Caribbean, 1969-1995: confirmed paralytic polio cases (solid line, thousands) and % of children aged 12 mo given >=3 OPV doses (dashed line); secondary from de Quadros et al. 1997.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 8",
+            "page": "p. 9 (PDF p. 9)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Global annual virologically confirmed paralytic polio cases, 1980-2009 (bars, thousands) with zoomed inset for 2000-2009; secondary from WHO 2010.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 9",
+            "page": "p. 9 (PDF p. 9)",
+            "reason": "Bucket 4 world map of 2009 WPV transmission categories.",
+            "note": ""
           }
         ]
       },
@@ -273,7 +321,17 @@
       "locator": "Table 8, p. 11 (PDF p. 11)",
       "visual_verified": "TRUE",
       "extra": {
-        "primary_ref": "Ref 77: Jenkins HE, Aylward RB, Gasasira A, et al. N Engl J Med 2008;359(16):1666-1674"
+        "primary_ref": "Ref 77: Jenkins HE, Aylward RB, Gasasira A, et al. N Engl J Med 2008;359(16):1666-1674",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 10",
+            "page": "p. 10 (PDF p. 10)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Empirical dose-response curve: annual WPV1 paralytic attack rate per million vs % of children <5 yr receiving >=3 OPV doses in Nigeria (37 states x 7 yr = 259 state-years collated into plotted points with instance counts printed), 2001-2007; secondary from Jenkins et al. 2008 (Ref 77).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Table 8 secondary extract; marked is_primary_extract=FALSE."
     },
@@ -333,7 +391,17 @@
       "locator": "Fig. 11 & text, p. 13 (PDF p. 13)",
       "visual_verified": "TRUE",
       "extra": {
-        "primary_ref": "Ref 108: Huang QS et al. Lancet 2005;366:394-396"
+        "primary_ref": "Ref 108: Huang QS et al. Lancet 2005;366:394-396",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 11",
+            "page": "p. 13 (PDF p. 13)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Weekly environmental sewage positivity (%) for polioviruses in New Zealand before and after OPV-to-IPV switch (Feb 1, 2002), Nov 2001-Apr 2003; secondary from Huang et al. 2005.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Secondary environmental surveillance benchmark."
     }

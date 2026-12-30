@@ -168,7 +168,86 @@
           "Fig_12_p688": "Bucket 2 secondary line plot: fecal OPV excretion >10^4 TCD50/g after challenge (Henry et al. 1966); approximate values digitized into virological_surveillance_and_shedding as non-primary.",
           "Fig_13_p689": "Bucket 2 secondary bar chart: Finland (pop 5M) and Netherlands (pop 12M) annual cases 1950-1972, IPV 1957 arrow; Netherlands 1958-1972 avg labeled 22 cases."
         },
-        "digitizable_figures": []
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 673 (PDF p. 2)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Reported poliomyelitis cases in the United States, 1885-1916 (bar chart, y-axis 0-5000 with clipped peaks labeled 1910=7000 and 1916=29000).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 2",
+            "page": "p. 673 (PDF p. 2)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Two-panel comparison (Cairo vs Miami, 1953) of PV2 neutralizing antibody prevalence (solid) and cumulated case share % (dashed) by age (0-38 yr).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 4 (upper panel)",
+            "page": "p. 676 (PDF p. 5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Stacked percentage bar chart of Massachusetts poliomyelitis age distribution (0-4, 5-9, 10+ yr) by 5-yr periods, 1912-1952.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 4 (lower panel)",
+            "page": "p. 676 (PDF p. 5)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Bar chart of US average annual poliomyelitis attack rate per 100,000 by 5-yr periods, 1915-1954.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 6",
+            "page": "p. 679 (PDF p. 8)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Annual reported poliomyelitis incidence per 100,000, Chicago and suburban Cook County, Illinois, 1911-1956 (y-axis 0-30).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 8",
+            "page": "p. 683 (PDF p. 12)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Bottom panel: monthly seasonal distribution (% of annual total) of poliomyelitis in New England vs West South Central US, cumulated 1942-1951 (top two panels show Boston and Houston temperature and RH climate covariates).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 9",
+            "page": "p. 684 (PDF p. 13)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Middle panel: Hawaii cumulated monthly % distribution (n=514 paralytic cases, 1938-1952). Bottom panel: Puerto Rico monthly case counts for 3 epidemics (1942, 1954-55, 1960). Top two panels show Honolulu/San Juan temperature and RH.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 13",
+            "page": "p. 689 (PDF p. 18)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Two-panel annual reported poliomyelitis cases bar chart, 1950-1972: Finland (top, y-axis 0-1000) and The Netherlands (bottom, y-axis 0-2000; 1958-1972 average 22 cases/yr annotated), both marking 1957 IPV launch.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 7",
+            "page": "p. 682 (PDF p. 11)",
+            "reason": "Bucket 4: computer simulation model output (Yorke et al. 1979 seasonal model: simulated cases, susceptibles, and transmission rate T).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 10",
+            "page": "p. 684 (PDF p. 13)",
+            "reason": "Bucket 4: laboratory physical survival curves of aerosolized Mahoney PV1 at 20 C across relative humidities (Hemmes et al. 1962), not human epidemiological data.",
+            "note": ""
+          }
+        ]
       },
       "notes": "Master secondary synthesis setting (country_iso3=GLB). Also hosts Table 8 cross-study case:infection ratio compendium (16 cited studies)."
     },
@@ -205,7 +284,17 @@
             "2-9": 2,
             "10-39": "blank"
           }
-        }
+        },
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 5",
+            "page": "p. 678 (PDF p. 7)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Age-specific proportion (%) with neutralizing antibody against PV1 at 1:10 dilution, Casablanca 1953 (0-12 mo and 2-32+ yr).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Table 1 secondary extract; see paul_1955_french_morocco for primary source."
     },
@@ -256,7 +345,25 @@
       "visual_verified": "TRUE",
       "extra": {
         "primary_source_id": "lavinder_1918_nyc_1916_phb91",
-        "primary_ref": "Ref 4: Lavinder CH, Freeman AW, Frost WH. USPHS Hyg Lab Bull No 91, 1918"
+        "primary_ref": "Ref 4: Lavinder CH, Freeman AW, Frost WH. USPHS Hyg Lab Bull No 91, 1918",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 3 (upper panel)",
+            "page": "p. 676 (PDF p. 5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Stacked percentage bar chart of New York City poliomyelitis age distribution (0-4, 5-9, 10+ yr) for 1916, 1931, 1944, and 1949.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "Fig. 3 (lower panel)",
+            "page": "p. 676 (PDF p. 5)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Bar chart of New York City decadal average annual poliomyelitis incidence per 100,000, 1910-1954 (1910-1919, 1920-1929, 1930-1939, 1940-1949, 1950-1954).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Table 3 secondary extract."
     },
@@ -378,7 +485,17 @@
           "schonberger_1976_us_vapp_aje"
         ],
         "immunodeficient_share_pct": 10,
-        "avg_annual_cases_1965_1978": 7
+        "avg_annual_cases_1965_1978": 7,
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 11",
+            "page": "p. 685 (PDF p. 14)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Four-panel annual bar chart of US paralytic poliomyelitis cases by epidemiologic category (epidemic, imported, endemic no vaccine association, vaccine-associated), 1969-1978.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Table 10 secondary extract. Contains 10-fold decimal-point typo in 1961-1964 recipient rate per million doses (0.021 printed vs 0.213 recomputed)."
     },
@@ -402,7 +519,17 @@
       "locator": "Fig. 12, p. 688 (PDF p. 17)",
       "visual_verified": "TRUE",
       "extra": {
-        "primary_ref": "Ref 67: Henry JL, Jaikaran ES, Davies JR, et al. J Hyg 64:105-120, 1966"
+        "primary_ref": "Ref 67: Henry JL, Jaikaran ES, Davies JR, et al. J Hyg 64:105-120, 1966",
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 12",
+            "page": "p. 688 (PDF p. 17)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Line chart of percentage excreting >10^4 TCD50 per g feces at days 5, 10, 15, and 20 after OPV challenge feeding in 4 groups: control, IPV primary, IPV boosted, and IPV plus OPV.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
       },
       "notes": "Bucket 2 empirical summary graph; no table equivalent in this review."
     }

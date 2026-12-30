@@ -37,14 +37,37 @@
         "usol_lot": "2/66.01.12 (Institute Sieroterapico Milanese, Milan, Italy)",
         "overlap_note": "Links directly to 8 isolates already extracted in melnick_1972_poland_1968_usol via shared person_cluster_id (trial_usol_1, case_11_52, case_7_61, case_8_01, case_4_22, case_1_6, case_5_91, case_20_92). Adds 4 new control isolates (3 Hungary, 1 Romania) plus full-genome homology, evolutionary rate, and antigenic site summaries. Secondary epidemic totals kept non-canonical.",
         "evolutionary_rate_syn_3rd_base_pct_per_yr": 2.7,
-        "poland_post_campaign_tail_1968": { "oct": 5, "nov": 2, "dec": 1 },
+        "poland_post_campaign_tail_1968": {
+          "oct": 5,
+          "nov": 2,
+          "dec": 1
+        },
         "bio_safety_framing": "Non-procedural epidemiological and aggregate molecular-evolution summary only; primer/RACE/PCR/sequencing/culture protocols and full epitope alignments omitted.",
-        "digitizable_figures": [],
         "bucket4_figures": [
-          "Fig. 1 (p.3/j.p.44): UPGMA phylogenetic tree of 45 PV3 VP1-2A sequences (120 nt)",
-          "Fig. 2A (p.5/j.p.46): predicted 5-NCR secondary structure showing nt 264 basepair strengthening",
-          "Fig. 2B (p.5/j.p.46): 3D Sabin 3 protomer ribbon diagram highlighting epidemic substitutions",
-          "Fig. 2C (p.5/j.p.46): VP1 synonymous codon mutation matrix defining two cocirculating lineages (summarized structurally in JSON/transcript)"
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 44 (PDF p. 3)",
+            "reason": "UPGMA phylogenetic tree of 45 PV3 VP1-2A sequences (120 nt) (Bucket 4 phylogenetic tree; replaces legacy plain string entry).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2A",
+            "page": "p. 46 (PDF p. 5)",
+            "reason": "Predicted 5-NCR RNA secondary structure schematic highlighting nt 264 basepair strengthening (Bucket 4 molecular diagram; replaces legacy plain string entry).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2B",
+            "page": "p. 46 (PDF p. 5)",
+            "reason": "3D Sabin 3 protomer ribbon diagram highlighting epidemic capsid substitutions (Bucket 4 molecular structure diagram; replaces legacy plain string entry).",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 2C",
+            "page": "p. 46 (PDF p. 5)",
+            "reason": "VP1 synonymous codon mutation matrix defining two cocirculating lineages (Bucket 4 molecular sequence matrix; replaces legacy plain string entry).",
+            "note": ""
+          }
         ]
       },
       "notes": "Resolves the open question left by melnick_1972_poland_1968_usol by proving the 1968 Poland PV3 epidemic derived from the USOL-D bac vaccine strain (lot 2/66.01.12) with zero recombination."
@@ -226,7 +249,12 @@
       "marker_or_seq_summary": "Full genome; 0.32% syn 3rd-base change; VP1-294 V->E, VP2-191 A->V, VP2-166 V->A, VP3-80 D->N, 3C-19 I->T; 5-NCR nt 668; no nt 264 change",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-4,7 (j.pp.43-45,48)",
-      "extra": { "country": "POL", "collection_days_post_vacc_printed": 66, "collection_days_post_vacc_exact": 64, "syn_3rd_base_pct": 0.32 },
+      "extra": {
+        "country": "POL",
+        "collection_days_post_vacc_printed": 66,
+        "collection_days_post_vacc_exact": 64,
+        "syn_3rd_base_pct": 0.32
+      },
       "notes": "Links to melnick_1972_poland_1968_usol (pl_ll_10_715)."
     },
     {
@@ -243,7 +271,12 @@
       "marker_or_seq_summary": "Full genome; Lineage 1 (VP1 nt 2785,2821,3127); 1.13% syn 3rd-base change; nt 264 U->C, VP1-7 T->A, VP1-258 I->V, VP1-294 V->E, VP2-191 A->V, 2A-123 I->V, 2B-21 I->V, 3C-19 I->T, 3D-133 K->R",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-5,7,Figs. 1-2 (j.pp.43-46,48)",
-      "extra": { "country": "POL", "collection_date": "1968-03-25", "lineage": "Lineage_1", "syn_3rd_base_pct": 1.13 },
+      "extra": {
+        "country": "POL",
+        "collection_date": "1968-03-25",
+        "lineage": "Lineage_1",
+        "syn_3rd_base_pct": 1.13
+      },
       "notes": "Links to melnick_1972_poland_1968_usol (pl_ll_11_52)."
     },
     {
@@ -260,7 +293,11 @@
       "marker_or_seq_summary": "Lineage 2 (VP1 nt 2751,3127,3193,3297); nt 264 U->C, VP1-7/258/294, VP2-191, VP1-219 A->T (Site 2a); 5-NCR nt 620,629",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,7,Fig. 2C (j.pp.44-46,48)",
-      "extra": { "country": "POL", "collection_date": "1968-04-20", "lineage": "Lineage_2" },
+      "extra": {
+        "country": "POL",
+        "collection_date": "1968-04-20",
+        "lineage": "Lineage_2"
+      },
       "notes": "Links to melnick_1972_poland_1968_usol (pl_ll_7_61)."
     },
     {
@@ -277,7 +314,11 @@
       "marker_or_seq_summary": "Lineage 2; nt 264 U->C, VP1-7/258/294, VP2-191, VP1-219 A->T (Site 2a), VP1-98 R->K (Site 1); 5-NCR nt 620,625,629",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,7,Fig. 2C (j.pp.44-46,48)",
-      "extra": { "country": "POL", "collection_date": "1968-06-24", "lineage": "Lineage_2" },
+      "extra": {
+        "country": "POL",
+        "collection_date": "1968-06-24",
+        "lineage": "Lineage_2"
+      },
       "notes": "Links to melnick_1972_poland_1968_usol (pl_ll_8_01)."
     },
     {
@@ -294,7 +335,11 @@
       "marker_or_seq_summary": "Lineage 1; nt 264 U->C, VP1-7/258/294, VP2-191, VP1-219 A->V (Site 2a); 5-NCR nt 659,690",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,7,Fig. 2C (j.pp.44-46,48)",
-      "extra": { "country": "POL", "collection_date": "1968-06-17", "lineage": "Lineage_1" },
+      "extra": {
+        "country": "POL",
+        "collection_date": "1968-06-17",
+        "lineage": "Lineage_1"
+      },
       "notes": "Links to melnick_1972_poland_1968_usol (pl_ll_4_22)."
     },
     {
@@ -312,7 +357,12 @@
       "residual_outcome": "died",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-5,7,Fig. 2C (j.pp.43-46,48)",
-      "extra": { "country": "POL", "collection_date": "1968-06-21", "lineage": "Lineage_2", "syn_3rd_base_pct": 1.59 },
+      "extra": {
+        "country": "POL",
+        "collection_date": "1968-06-21",
+        "lineage": "Lineage_2",
+        "syn_3rd_base_pct": 1.59
+      },
       "notes": "Links to melnick_1972_poland_1968_usol (pl_ll_1_6)."
     },
     {
@@ -329,7 +379,11 @@
       "marker_or_seq_summary": "Lineage 1; nt 264 U->C, VP1-7/258/294, VP2-191; 5-NCR nt 690,744",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,7,Fig. 2C (j.pp.44-46,48)",
-      "extra": { "country": "POL", "collection_date": "1968-06-19", "lineage": "Lineage_1" },
+      "extra": {
+        "country": "POL",
+        "collection_date": "1968-06-19",
+        "lineage": "Lineage_1"
+      },
       "notes": "Links to melnick_1972_poland_1968_usol (pl_ll_5_91)."
     },
     {
@@ -346,7 +400,11 @@
       "marker_or_seq_summary": "Lineage 1; nt 264 U->C, VP1-7/258/294, VP2-191; 5-NCR nt 643; most VP1-2A changes (3 nt)",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,7,Figs. 1,2C (j.pp.44-46,48)",
-      "extra": { "country": "POL", "collection_date": "1968-06-25", "lineage": "Lineage_1" },
+      "extra": {
+        "country": "POL",
+        "collection_date": "1968-06-25",
+        "lineage": "Lineage_1"
+      },
       "notes": "Links to melnick_1972_poland_1968_usol (pl_ll_20_92)."
     },
     {
@@ -364,7 +422,10 @@
       "marker_or_seq_summary": "VP1-294 V->E, VP2-191 A->V; 5-NCR nt 489 U->C (U-G to C-G); no nt 264 change",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,6-7 (j.pp.44-45,47-48)",
-      "extra": { "country": "HUN", "collection_days_post_vacc": 17 },
+      "extra": {
+        "country": "HUN",
+        "collection_days_post_vacc": 17
+      },
       "notes": "Earliest USOL-D bac healthy vaccinee isolate analyzed; confirms VP1-294 and VP2-191 arise rapidly."
     },
     {
@@ -382,7 +443,10 @@
       "marker_or_seq_summary": "VP1-294 V->E, VP2-191 A->V, VP2-165 A->T (Site 2b), VP3-80 D->N (Site 4); no nt 264 change",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,7 (j.pp.44-45,48)",
-      "extra": { "country": "HUN", "collection_days_post_vacc": 49 },
+      "extra": {
+        "country": "HUN",
+        "collection_days_post_vacc": 49
+      },
       "notes": "Distinct from Hungarian isolate IDs in melnick_1972_poland_1968_usol (5531/67 H, 5586/67 H)."
     },
     {
@@ -400,7 +464,10 @@
       "marker_or_seq_summary": "VP1-294 V->E, VP2-191 A->V, VP3-80 D->V (Site 4); 5-NCR nt 599; no nt 264 change",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,7 (j.pp.44-45,48)",
-      "extra": { "country": "HUN", "collection_days_post_vacc": 77 },
+      "extra": {
+        "country": "HUN",
+        "collection_days_post_vacc": 77
+      },
       "notes": "Distinct from Hungarian isolate IDs in melnick_1972_poland_1968_usol."
     },
     {
@@ -418,7 +485,10 @@
       "marker_or_seq_summary": "VP1-294 V->E, VP2-191 A->V, VP3-80 D->N (Site 4); 5-NCR nt 118,234,385; no nt 264 change",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,7 (j.pp.44-45,48)",
-      "extra": { "country": "ROU", "collection_days_post_vacc": 52 },
+      "extra": {
+        "country": "ROU",
+        "collection_days_post_vacc": 52
+      },
       "notes": "Only healthy contact isolate sequenced in this study."
     }
   ],
@@ -440,18 +510,53 @@
         "genome_nt_orf": 6618,
         "genome_nt_3ncr": 71,
         "table1_nt_pct": {
-          "Sabin1": { "5NCR": 83.9, "Capsid": 70.5, "NS": 81.6, "3NCR": 97.0 },
-          "Sabin2": { "5NCR": 81.8, "Capsid": 71.8, "NS": 81.5, "3NCR": 95.4 },
-          "Sabin3": { "5NCR": 80.1, "Capsid": 79.5, "NS": 81.6, "3NCR": 98.5 },
-          "23127FIN84": { "5NCR": 82.8, "Capsid": 84.6, "NS": 82.7, "3NCR": 98.5 }
+          "Sabin1": {
+            "5NCR": 83.9,
+            "Capsid": 70.5,
+            "NS": 81.6,
+            "3NCR": 97.0
+          },
+          "Sabin2": {
+            "5NCR": 81.8,
+            "Capsid": 71.8,
+            "NS": 81.5,
+            "3NCR": 95.4
+          },
+          "Sabin3": {
+            "5NCR": 80.1,
+            "Capsid": 79.5,
+            "NS": 81.6,
+            "3NCR": 98.5
+          },
+          "23127FIN84": {
+            "5NCR": 82.8,
+            "Capsid": 84.6,
+            "NS": 82.7,
+            "3NCR": 98.5
+          }
         },
         "table1_aa_pct": {
-          "Sabin1": { "Capsid": 82.1, "NS": 96.3 },
-          "Sabin2": { "Capsid": 82.8, "NS": 96.2 },
-          "Sabin3": { "Capsid": 95.2, "NS": 96.2 },
-          "23127FIN84": { "Capsid": 97.6, "NS": 95.9 }
+          "Sabin1": {
+            "Capsid": 82.1,
+            "NS": 96.3
+          },
+          "Sabin2": {
+            "Capsid": 82.8,
+            "NS": 96.2
+          },
+          "Sabin3": {
+            "Capsid": 95.2,
+            "NS": 96.2
+          },
+          "23127FIN84": {
+            "Capsid": 97.6,
+            "NS": 95.9
+          }
         },
-        "vp1_2a_closest_wild_pct": { "Peru_1986_7840": 85.0, "Bolivia_1986_7377": 84.17 }
+        "vp1_2a_closest_wild_pct": {
+          "Peru_1986_7840": 85.0,
+          "Bolivia_1986_7377": 84.17
+        }
       },
       "notes": "vp1_pct_divergence=15.0 reflects closest unrelated VP1-2A reference (Peru 1986, 85.00% homology). Antigenic Sites 2a-4 differ markedly from Sabin 3 and Saukett IPV, resembling FIN84."
     },
@@ -467,11 +572,24 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.3-6,Fig. 2C (j.pp.44-47)",
       "extra": {
-        "syn_3rd_base_pct": { "10_715": 0.32, "11_52": 1.13, "1_6": 1.59 },
+        "syn_3rd_base_pct": {
+          "10_715": 0.32,
+          "11_52": 1.13,
+          "1_6": 1.59
+        },
         "evolution_rate_pct_per_yr": 2.7,
         "recombination_detected": false,
-        "lineage_1": ["11/52", "4/22", "5/91", "20/92"],
-        "lineage_2": ["7/61", "8/01", "1/6"],
+        "lineage_1": [
+          "11/52",
+          "4/22",
+          "5/91",
+          "20/92"
+        ],
+        "lineage_2": [
+          "7/61",
+          "8/01",
+          "1/6"
+        ],
         "animal_nv_performed": false
       },
       "notes": "Confirms single-source USOL-D bac origin for all 7 analyzed epidemic isolates. No monkey or Tg mouse NV assays performed in this article."

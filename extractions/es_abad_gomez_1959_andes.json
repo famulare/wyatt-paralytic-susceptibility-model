@@ -28,7 +28,33 @@
       "ascertainment_note": "House-to-house in town, 19 rural posts, biweekly checks, MD surveillance thru 17 Jul 1959",
       "locator": "pp.187-190,193-195,199",
       "visual_verified": "TRUE",
-      "notes": "Confirmed Cox-Lederle SM/MEF1/Fox gelatin capsules (not Sabin); 0 vaccinee/contact cases; 17 non-polio deaths excluded"
+      "notes": "Confirmed Cox-Lederle SM/MEF1/Fox gelatin capsules (not Sabin); 0 vaccinee/contact cases; 17 non-polio deaths excluded",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 197 (PDF p. 11)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Line chart of percentage of baseline-seronegative children who developed type-specific antibodies (PV1 solid, PV2 dashed, PV3 dotted) after sequential oral Cox-Lederle vaccination, by single year of life (<1, 1, 2, 3, 4, 5, 6 yr), Andes, Colombia, 1958. No table equivalent for age-stratified baseline-negative seroconversion.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Unnumbered map",
+            "page": "p. 194 (PDF p. 8)",
+            "reason": "Bucket 4: geographic map of Municipality of Andes (Antioquia, Colombia) with numbered case pins 1-19.",
+            "note": ""
+          },
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 195 (PDF p. 9)",
+            "reason": "Redundant summary bar chart with exact counts printed on stacked bars (<1:4, 1:4-1:16, 1:32-1:512 pre/post in vaccinees and contacts), all transcribed in transcript alongside Cuadros 2 and 3. Note: post-vaccination titer-band counts are only in Fig. 1 and transcript (not in Cuadros 2-3), so flag for optional table backfill rather than pixel digitization.",
+            "note": ""
+          }
+        ]
+      }
     }
   ],
   "vaccine_formulations": [

@@ -28,7 +28,19 @@
       "ascertainment_note": "596 AFP (173 in 1963-89; 423 in 1990-2006); 949 virus-isolation specimens + 156 sera",
       "locator": "pp.3-7,Tables 1-4",
       "visual_verified": "TRUE",
-      "notes": "7,418,855 <1y vaccinated (14,837,710 doses); 1989-92 economic crisis/epidemic neuropathy surge (7.2x; 1992 11.8x)"
+      "notes": "7,418,855 <1y vaccinated (14,837,710 doses); 1989-92 economic crisis/epidemic neuropathy surge (7.2x; 1992 11.8x)",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "es_mas_lago_2008_fig_annual_vapp",
+            "page": "p. 13 (PDF p. 13)",
+            "kind": "epidemic_curve",
+            "what_is_plotted": "Unnumbered bar chart of annual VAPP cases in Cuba, 1963-2006 (20 total: 12 sporadic filled black bars, 8 cluster open white bars in 1989-1992). Note source y-axis label anomaly: ticks skip 1.5 and print 0, 0.5, 1, 2, 2.5, 3, 3.5 so gridlines 2, 4, 6 represent true integer counts 1, 2, 3; also verify slight Excel x-axis label alignment offset.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
+      }
     }
   ],
   "vaccine_formulations": [],

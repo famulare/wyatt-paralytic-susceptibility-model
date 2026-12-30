@@ -47,7 +47,49 @@
           "mean": 22.8,
           "median": 16
         },
-        "journal_citation": "MMWR Morb Mortal Wkly Rep. 2022 Jun 17;71(24):786-790"
+        "journal_citation": "MMWR Morb Mortal Wkly Rep. 2022 Jun 17;71(24):786-790",
+        "digitizable_figures": [
+          {
+            "figure_id": "martin_2022_fig2a",
+            "page": "p. 789 (PDF p. 4)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Empirical scatter plot of total nucleotide mutations (y-axis 0 to 30) in nOPV2 consensus sequences by days after SIA (x-axis 0 to 100 d), comparing AFP surveillance isolates (filled blue circles) vs environmental surveillance isolates (open circles), March-October 2021.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "martin_2022_fig2b",
+            "page": "p. 789 (PDF p. 4)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Empirical scatter plot of VP1 mutation count (y-axis 0 to 6) in nOPV2 consensus sequences by days after SIA (x-axis 0 to 100 d), comparing AFP surveillance isolates (filled blue circles) vs environmental surveillance isolates (open circles), March-October 2021.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "martin_2022_fig2c",
+            "page": "p. 789 (PDF p. 4)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Empirical scatter plot of count of attenuation-reducing mutations (y-axis 0 to 6) in nOPV2 consensus sequences by days after SIA (x-axis 0 to 100 d), comparing AFP surveillance isolates (filled blue circles) vs environmental surveillance isolates (open circles), March-October 2021.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "martin_2022_fig2d",
+            "page": "p. 789 (PDF p. 4)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Grouped bar chart of percentage of nOPV2 isolates (y-axis 0 to 100%) carrying 12 specific attenuation-reducing/antigenic/reversion mutations comparing AFP vs environmental surveillance. Caution: source legend appears swapped relative to text pp. 2 and 4 and panels A-C (filled blue bars labeled AFP are higher than open bars labeled ES).",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "martin_2022_fig1",
+            "page": "p. 787 (PDF p. 2)",
+            "reason": "Nine-category genetic risk classification flowchart for nOPV2 isolates (Bucket 4 flowchart).",
+            "note": ""
+          }
+        ]
       },
       "notes": "Initial-use surveillance phase (Mar-Oct 2021) overlaps davlantes_2023 rollout window (Mar 2021-Sep 2023); AFP detection count kept non-canonical to prevent double-counting"
     }

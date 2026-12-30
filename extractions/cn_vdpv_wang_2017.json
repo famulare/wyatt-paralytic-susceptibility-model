@@ -43,7 +43,33 @@
         "age_range_raw": "2 mo to 13 yr",
         "age_median_iqr_yr": "1.4 +/- 3.3",
         "non_polio_afp_pec_diagnoses": "hypokalemia n=4, Guillain-Barre syndrome n=3, transverse myelitis n=3, transient limb paralysis n=2, HFMD n=2, CNS dysfunction n=1",
-        "sewage_vdpv2_2012_note": "1 environmental type 2 VDPV (7 nt VP1) in Dec 2012 citing Tao 2013 Ref 25"
+        "sewage_vdpv2_2012_note": "1 environmental type 2 VDPV (7 nt VP1) in Dec 2012 citing Tao 2013 Ref 25",
+        "digitizable_figures": [
+          {
+            "figure_id": "fig_1",
+            "page": "p. 4 (PDF p. 4)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Stacked bar chart of annual number of VDPV-positive children in China, 2001-2013, by group (VDPV case, non-polio AFP case, healthy population; y-axis 0-9 integer ticks, zero years omitted). No annual table equivalent in extraction.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          },
+          {
+            "figure_id": "fig_2",
+            "page": "p. 4 (PDF p. 4)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "Stacked bar chart of annual number of VDPV-positive children in China, 2001-2013, by serotype (Type 1, Type 2, Type 3, Type 2+3; y-axis 0-9 integer ticks, zero years omitted). No annual table equivalent in extraction.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 3 (p. 5, PDF p. 5): provincial map of China showing VDPV isolates by serotype",
+            "page": "NA",
+            "reason": "bucket4_excluded",
+            "note": ""
+          }
+        ]
       },
       "notes": "Three cVDPV outbreaks: Guizhou 2004 (T1), Guangxi 2006 (T1), Sichuan 2011-2012 (T2). One imported T1 VDPV case from Myanmar detected in Yunnan 2012."
     }

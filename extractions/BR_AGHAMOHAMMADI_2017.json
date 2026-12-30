@@ -39,36 +39,241 @@
         "table1_printed_culture_sum": 587,
         "table1_omitted_enrolled_n": 45,
         "table1_sites": [
-          {"country": "India", "city": "Chandigarh", "site_no": 30, "enrolled": 23, "culture": 23, "schedule": "5 OPV (birth-6w-10w-14w-16m)", "pid_screening": "No"},
-          {"country": "Tunisia", "city": "Tunis", "site_no": 12, "enrolled": 40, "culture": 40, "schedule": "1 IPV (6m), 7 OPV (2m-3m-6m-18m-6y-12y-18y)", "pid_screening": "No"},
-          {"country": "China", "city": "Shanghai", "site_no": 23, "enrolled": 52, "culture": 51, "schedule": "4 OPV (2m-3m-4m-4y)", "pid_screening": "No"},
-          {"country": "China", "city": "Hong Kong", "site_no": 21, "enrolled": 11, "culture": 11, "schedule": "6 OPV before 2007 (birth-3m-5m-18m-6y-11y)", "pid_screening": "No"},
-          {"country": "Colombia", "city": "Medellin", "site_no": 24, "enrolled": 25, "culture": 25, "schedule": "5 OPV (2m-4m-6m-18m-5y)", "pid_screening": "No"},
-          {"country": "Iran", "city": "Tehran", "site_no": 14, "enrolled": 102, "culture": 102, "schedule": "6 OPV (birth-2m-4m-6m-18m-6y)", "pid_screening": "No"},
-          {"country": "Mexico", "city": "Mexico City", "site_no": 25, "enrolled": 20, "culture": 20, "schedule": "2 OPV (>6m-<5y)", "pid_screening": "No"},
-          {"country": "Poland", "city": "Warsaw", "site_no": 17, "enrolled": 29, "culture": 29, "schedule": "3 IPV (3m-5m-16m), 1 OPV (6y)", "pid_screening": "No"},
-          {"country": "Russia", "city": "Moscow", "site_no": 18, "enrolled": 35, "culture": 35, "schedule": "2 IPV (3m-4.5m), 4 OPV (6m-18m-20m-14y)", "pid_screening": "No"},
-          {"country": "Russia", "city": "Moscow", "site_no": 28, "enrolled": 20, "culture": 20, "schedule": "2 IPV (3m-4.5m), 4 OPV (6m-18m-20m-14y)", "pid_screening": "No"},
-          {"country": "Russia", "city": "Yekaterinburg", "site_no": 19, "enrolled": 28, "culture": 28, "schedule": "2 IPV (3m-4.5m), 4 OPV (6m-18m-20m-14y)", "pid_screening": "No"},
-          {"country": "Turkey", "city": "Ankara", "site_no": 27, "enrolled": 30, "culture": 29, "schedule": "2 IPV (2m-4m), 2 OPV (6m-18m)", "pid_screening": "No"},
-          {"country": "Turkey", "city": "Ankara", "site_no": 26, "enrolled": 43, "culture": 43, "schedule": "2 IPV (2m-4m), 2 OPV (6m-18m)", "pid_screening": "No"},
-          {"country": "Turkey", "city": "Izmir", "site_no": 11, "enrolled": 75, "culture": 75, "schedule": "2 IPV (2m-4m), 2 OPV (6m-18m)", "pid_screening": "No"},
-          {"country": "Turkey", "city": "Istanbul", "site_no": 20, "enrolled": 24, "culture": 24, "schedule": "2 IPV (2m-4m), 2 OPV (6m-18m)", "pid_screening": "No"},
-          {"country": "Israel", "city": "Tel Hashomer", "site_no": 29, "enrolled": 24, "culture": 24, "schedule": "2 OPV (6m-18m)", "pid_screening": "No"},
-          {"country": "Japan", "city": "Tokyo", "site_no": 13, "enrolled": 9, "culture": 8, "schedule": "2 OPV before 2012 (3m-18m)", "pid_screening": "No"}
+          {
+            "country": "India",
+            "city": "Chandigarh",
+            "site_no": 30,
+            "enrolled": 23,
+            "culture": 23,
+            "schedule": "5 OPV (birth-6w-10w-14w-16m)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Tunisia",
+            "city": "Tunis",
+            "site_no": 12,
+            "enrolled": 40,
+            "culture": 40,
+            "schedule": "1 IPV (6m), 7 OPV (2m-3m-6m-18m-6y-12y-18y)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "China",
+            "city": "Shanghai",
+            "site_no": 23,
+            "enrolled": 52,
+            "culture": 51,
+            "schedule": "4 OPV (2m-3m-4m-4y)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "China",
+            "city": "Hong Kong",
+            "site_no": 21,
+            "enrolled": 11,
+            "culture": 11,
+            "schedule": "6 OPV before 2007 (birth-3m-5m-18m-6y-11y)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Colombia",
+            "city": "Medellin",
+            "site_no": 24,
+            "enrolled": 25,
+            "culture": 25,
+            "schedule": "5 OPV (2m-4m-6m-18m-5y)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Iran",
+            "city": "Tehran",
+            "site_no": 14,
+            "enrolled": 102,
+            "culture": 102,
+            "schedule": "6 OPV (birth-2m-4m-6m-18m-6y)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Mexico",
+            "city": "Mexico City",
+            "site_no": 25,
+            "enrolled": 20,
+            "culture": 20,
+            "schedule": "2 OPV (>6m-<5y)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Poland",
+            "city": "Warsaw",
+            "site_no": 17,
+            "enrolled": 29,
+            "culture": 29,
+            "schedule": "3 IPV (3m-5m-16m), 1 OPV (6y)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Russia",
+            "city": "Moscow",
+            "site_no": 18,
+            "enrolled": 35,
+            "culture": 35,
+            "schedule": "2 IPV (3m-4.5m), 4 OPV (6m-18m-20m-14y)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Russia",
+            "city": "Moscow",
+            "site_no": 28,
+            "enrolled": 20,
+            "culture": 20,
+            "schedule": "2 IPV (3m-4.5m), 4 OPV (6m-18m-20m-14y)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Russia",
+            "city": "Yekaterinburg",
+            "site_no": 19,
+            "enrolled": 28,
+            "culture": 28,
+            "schedule": "2 IPV (3m-4.5m), 4 OPV (6m-18m-20m-14y)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Turkey",
+            "city": "Ankara",
+            "site_no": 27,
+            "enrolled": 30,
+            "culture": 29,
+            "schedule": "2 IPV (2m-4m), 2 OPV (6m-18m)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Turkey",
+            "city": "Ankara",
+            "site_no": 26,
+            "enrolled": 43,
+            "culture": 43,
+            "schedule": "2 IPV (2m-4m), 2 OPV (6m-18m)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Turkey",
+            "city": "Izmir",
+            "site_no": 11,
+            "enrolled": 75,
+            "culture": 75,
+            "schedule": "2 IPV (2m-4m), 2 OPV (6m-18m)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Turkey",
+            "city": "Istanbul",
+            "site_no": 20,
+            "enrolled": 24,
+            "culture": 24,
+            "schedule": "2 IPV (2m-4m), 2 OPV (6m-18m)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Israel",
+            "city": "Tel Hashomer",
+            "site_no": 29,
+            "enrolled": 24,
+            "culture": 24,
+            "schedule": "2 OPV (6m-18m)",
+            "pid_screening": "No"
+          },
+          {
+            "country": "Japan",
+            "city": "Tokyo",
+            "site_no": 13,
+            "enrolled": 9,
+            "culture": 8,
+            "schedule": "2 OPV before 2012 (3m-18m)",
+            "pid_screening": "No"
+          }
         ],
         "table2_demographics": {
-          "all": {"n": 635, "male": 444, "female": 191, "age_mean_printed": 12.7, "age_sd_printed": 8.2, "age_first_opv_mean_printed": 0.6, "age_last_opv_mean_printed": 2.3, "opv_yes": 584, "opv_no": 51, "paralytic_history": 14},
-          "cvid": {"n": 320, "male": 179, "female": 141, "age_mean": 21.1, "age_sd": 15.7, "age_first_opv_mean": 0.5, "age_first_opv_sd": 1.6, "age_last_opv_mean": 4.3, "age_last_opv_sd": 4.9, "opv_yes": 303, "opv_no": 17, "paralytic_history": 4},
-          "agammaglobulinemia": {"n": 250, "male": 237, "female": 13, "age_mean": 18.0, "age_sd": 8.5, "age_first_opv_mean": 0.4, "age_first_opv_sd": 1.2, "age_last_opv_mean": 3.0, "age_last_opv_sd": 3.6, "opv_yes": 233, "opv_no": 17, "paralytic_history": 10},
-          "scid": {"n": 54, "male": 24, "female": 30, "age_mean": 3.8, "age_sd": 4.9, "age_first_opv_mean": 1.0, "age_first_opv_sd": 2.6, "age_last_opv_mean": 2.2, "age_last_opv_sd": 3.4, "opv_yes": 37, "opv_no": 17, "paralytic_history": 0},
-          "mhc_ii": {"n": 11, "male": 4, "female": 7, "age_mean": 7.9, "age_sd": 7.8, "age_first_opv_mean": 0.6, "age_first_opv_sd": 0.9, "age_last_opv_mean": "NA", "opv_yes": 11, "opv_no": 0, "paralytic_history": 0}
+          "all": {
+            "n": 635,
+            "male": 444,
+            "female": 191,
+            "age_mean_printed": 12.7,
+            "age_sd_printed": 8.2,
+            "age_first_opv_mean_printed": 0.6,
+            "age_last_opv_mean_printed": 2.3,
+            "opv_yes": 584,
+            "opv_no": 51,
+            "paralytic_history": 14
+          },
+          "cvid": {
+            "n": 320,
+            "male": 179,
+            "female": 141,
+            "age_mean": 21.1,
+            "age_sd": 15.7,
+            "age_first_opv_mean": 0.5,
+            "age_first_opv_sd": 1.6,
+            "age_last_opv_mean": 4.3,
+            "age_last_opv_sd": 4.9,
+            "opv_yes": 303,
+            "opv_no": 17,
+            "paralytic_history": 4
+          },
+          "agammaglobulinemia": {
+            "n": 250,
+            "male": 237,
+            "female": 13,
+            "age_mean": 18.0,
+            "age_sd": 8.5,
+            "age_first_opv_mean": 0.4,
+            "age_first_opv_sd": 1.2,
+            "age_last_opv_mean": 3.0,
+            "age_last_opv_sd": 3.6,
+            "opv_yes": 233,
+            "opv_no": 17,
+            "paralytic_history": 10
+          },
+          "scid": {
+            "n": 54,
+            "male": 24,
+            "female": 30,
+            "age_mean": 3.8,
+            "age_sd": 4.9,
+            "age_first_opv_mean": 1.0,
+            "age_first_opv_sd": 2.6,
+            "age_last_opv_mean": 2.2,
+            "age_last_opv_sd": 3.4,
+            "opv_yes": 37,
+            "opv_no": 17,
+            "paralytic_history": 0
+          },
+          "mhc_ii": {
+            "n": 11,
+            "male": 4,
+            "female": 7,
+            "age_mean": 7.9,
+            "age_sd": 7.8,
+            "age_first_opv_mean": 0.6,
+            "age_first_opv_sd": 0.9,
+            "age_last_opv_mean": "NA",
+            "opv_yes": 11,
+            "opv_no": 0,
+            "paralytic_history": 0
+          }
         },
         "overlap_links": [
           "Patient 12-007 (Tunisia MHC II) explicitly linked to Ref 17 (Driss et al. J Clin Microbiol 2014)",
           "Temporal and country overlap (Iran, Tunisia, Turkey 2014-2015) with WHO iVDPV registry (macklin_2017_who_ivdpv_registry, 1962-2016)"
         ],
-        "digitizable_figures": []
+        "bucket4_figures": [
+          {
+            "figure_id": "Fig. 1",
+            "page": "p. 6 (PDF p. 6)",
+            "reason": "Redundant concentric ring chart summarizing enterovirus proportions by PID subgroup (No EV, PV, iVDPV, NPEV); underlying counts are in Tables 3 and 4 with a documented 3-way CVID discrepancy.",
+            "note": ""
+          }
+        ]
       },
       "notes": "Figure 1 (p.6) is a redundant ring chart summarizing enterovirus proportions by PID subgroup (Bucket 4) with discrepancies vs Table 4 and text p.5 recorded in source_discrepancies. None of the 14 patients with prior paralytic disease excreted poliovirus at study sampling; none of the 5 iVDPV excreters had AFP."
     }
@@ -233,7 +438,13 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.2, p.4, Table 3",
-      "extra": {"median_age_printed_yr": 6.5, "median_age_from_table3_yr": 6.0, "range_age_text": "3 mo to 22 yr", "npev_coinfection_n": 0, "prior_paralysis_among_excreters_n": 0},
+      "extra": {
+        "median_age_printed_yr": 6.5,
+        "median_age_from_table3_yr": 6.0,
+        "range_age_text": "3 mo to 22 yr",
+        "npev_coinfection_n": 0,
+        "prior_paralysis_among_excreters_n": 0
+      },
       "notes": "Text p.4 rounds 13/635 (2.05%) to 2%; most excreted <2 months after identification."
     },
     {
@@ -256,7 +467,14 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.2, p.5, Table 3",
-      "extra": {"median_vp1_nt_changes": 10, "range_vp1_nt_changes": "6-15", "median_time_from_first_opv_mo": 10, "range_time_from_first_opv": "3 mo to 11 yr", "afp_among_ivdpv_n": 0, "chronic_diarrhea_noted": true},
+      "extra": {
+        "median_vp1_nt_changes": 10,
+        "range_vp1_nt_changes": "6-15",
+        "median_time_from_first_opv_mo": 10,
+        "range_time_from_first_opv": "3 mo to 11 yr",
+        "afp_among_ivdpv_n": 0,
+        "chronic_diarrhea_noted": true
+      },
       "notes": "5/635 (0.79%, printed 0.8%); 4 iVDPV2 (80%) and 1 iVDPV3 (20%). Note 14-116 had 6 nt (0.6%) at threshold."
     },
     {
@@ -565,7 +783,17 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.2, p.5, p.7, Table 4",
-      "extra": {"male_n": 23, "male_denom": 444, "male_pct_text": 5.1, "female_n": 7, "female_denom": 191, "female_pct_text": 3.6, "echovirus_pct_text": 41, "coxsackie_pct_text": 24, "note_pct_denom": "12/29=41.4% and 7/29=24.1% excluding 27-021 (no second sample)"},
+      "extra": {
+        "male_n": 23,
+        "male_denom": 444,
+        "male_pct_text": 5.1,
+        "female_n": 7,
+        "female_denom": 191,
+        "female_pct_text": 3.6,
+        "echovirus_pct_text": 41,
+        "coxsackie_pct_text": 24,
+        "note_pct_denom": "12/29=41.4% and 7/29=24.1% excluding 27-021 (no second sample)"
+      },
       "notes": "Zero coinfection with poliovirus."
     },
     {
@@ -723,7 +951,15 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5",
-      "extra": {"p_value": "<0.001", "recomputed_rr": 10.23, "exposed_pct_text": 10.7, "unexposed_pct_text": 1.0, "combined_mean_age_yr_text": "3.3 (3.0)", "ab_mean_age_yr_text": "9.2 (7.3)", "age_diff_p": 0.044},
+      "extra": {
+        "p_value": "<0.001",
+        "recomputed_rr": 10.23,
+        "exposed_pct_text": 10.7,
+        "unexposed_pct_text": 1.0,
+        "combined_mean_age_yr_text": "3.3 (3.0)",
+        "ab_mean_age_yr_text": "9.2 (7.3)",
+        "age_diff_p": 0.044
+      },
       "notes": "Text prints 10-fold increased risk of excreting poliovirus (10.7% vs 1.0%, p<0.001); all 5 iVDPVs occurred in combined immunodeficiency (5/65 vs 0/570)."
     },
     {
@@ -747,7 +983,12 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "p.5, Table 4",
-      "extra": {"male_pct_printed": 5.1, "female_pct_printed": 3.6, "outcome_agent": "non_polio_ev", "note": "Non-significant difference reported on p.5; counts from Table 4 and Table 2"},
+      "extra": {
+        "male_pct_printed": 5.1,
+        "female_pct_printed": 3.6,
+        "outcome_agent": "non_polio_ev",
+        "note": "Non-significant difference reported on p.5; counts from Table 4 and Table 2"
+      },
       "notes": "No difference in NPEV prevalence by gender (5.1% males vs 3.6% females)."
     },
     {
@@ -771,7 +1012,12 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "p.5, Table 4",
-      "extra": {"p_value": 0.012, "outcome_agent": "non_polio_ev", "exposed_pct": 27.27, "unexposed_pct": 4.33},
+      "extra": {
+        "p_value": 0.012,
+        "outcome_agent": "non_polio_ev",
+        "exposed_pct": 27.27,
+        "unexposed_pct": 4.33
+      },
       "notes": "Higher prevalence of NPEV in MHC II deficient patients vs other PIDs (p=0.012)."
     }
   ],
@@ -814,7 +1060,11 @@
       "pid_or_cofactor": "MHC class II deficiency; Tunisia; prior intermittent VDPV/NPEV episodes (Ref 17)",
       "is_primary_extract": "TRUE",
       "locator": "p.5-6, Table 3",
-      "extra": {"vp1_pct_divergence": 0.9, "excretion_months_table3": 5, "ref_link": "Driss et al. 2014 JCM (Ref 17)"},
+      "extra": {
+        "vp1_pct_divergence": 0.9,
+        "excretion_months_table3": 5,
+        "ref_link": "Driss et al. 2014 JCM (Ref 17)"
+      },
       "notes": "Explicitly linked to Ref 17 Driss et al. 2014 (sibling/community reinfection episodes). Non-paralytic."
     },
     {
@@ -875,7 +1125,12 @@
       "pid_or_cofactor": "MHC class II deficiency (CIITA gene variant); Iran",
       "is_primary_extract": "TRUE",
       "locator": "p.5-6, Table 3",
-      "extra": {"vp1_pct_divergence": 1.2, "excretion_months_table3": 10, "excretion_months_text_p6": 5, "pid_gene": "CIITA"},
+      "extra": {
+        "vp1_pct_divergence": 1.2,
+        "excretion_months_table3": 10,
+        "excretion_months_text_p6": 5,
+        "pid_gene": "CIITA"
+      },
       "notes": "Discrepancy between Table 3 (10 mo) and text p.6 (5 mo) logged in source_discrepancies. Non-paralytic."
     },
     {
@@ -896,7 +1151,10 @@
       "pid_or_cofactor": "SCID (ADA gene variant); Iran",
       "is_primary_extract": "TRUE",
       "locator": "p.5-6, Table 3",
-      "extra": {"vp1_pct_divergence": 0.6, "pid_gene": "ADA"},
+      "extra": {
+        "vp1_pct_divergence": 0.6,
+        "pid_gene": "ADA"
+      },
       "notes": "Classified as iVDPV by authors despite 0.6% sitting at the >0.6% threshold. Non-paralytic."
     },
     {
@@ -917,7 +1175,10 @@
       "pid_or_cofactor": "SCID (RAG1 gene variant); Iran",
       "is_primary_extract": "TRUE",
       "locator": "p.5-6, Table 3",
-      "extra": {"vp1_pct_divergence": 1.0, "pid_gene": "RAG1"},
+      "extra": {
+        "vp1_pct_divergence": 1.0,
+        "pid_gene": "RAG1"
+      },
       "notes": "Non-paralytic excreter."
     },
     {
@@ -998,7 +1259,10 @@
       "pid_or_cofactor": "SCID (RAG1 gene variant); Izmir, Turkey",
       "is_primary_extract": "TRUE",
       "locator": "p.5-6, Table 3",
-      "extra": {"vp1_nt_changes": 15, "pid_gene": "RAG1"},
+      "extra": {
+        "vp1_nt_changes": 15,
+        "pid_gene": "RAG1"
+      },
       "notes": "Highest VP1 divergence in study; only iVDPV3. Non-paralytic."
     },
     {
