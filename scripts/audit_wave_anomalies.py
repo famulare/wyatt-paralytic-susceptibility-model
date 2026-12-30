@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Layer 1 zero-token anomaly and QC red-flag detector for Polio Phenotype Atlas
-(v2.3).
+(v2.4).
 
 Inspects build/polio_atlas.sqlite, extractions/*.json, and local
 pdfs/transcripts/*.md to produce a compact Red-Flag Queue for independent
@@ -175,6 +175,7 @@ def main() -> int:
             "human_cofactors_and_ve",
             "case_line_lists",
             "animal_and_molecular_phenotypes",
+            "digitized_figure_points",
         ]
         for r in conn.execute("""
             SELECT source_id, pdf_page_count FROM sources
@@ -336,6 +337,21 @@ def main() -> int:
             if scope and r["source_id"] not in scope:
                 continue
             flags["m_non_case_endpoint_in_atomic_view"].append(dict(r))
+
+        # (n) Unverified or view-dropped digitized_figure_points
+        for r in conn.execute("""
+            SELECT fig_pt_id, source_id, figure_id, panel_id, series_label, point_order,
+                   overlay_verified, visual_verified, is_primary_extract
+            FROM digitized_figure_points
+            WHERE overlay_verified != 'TRUE'
+               OR visual_verified != 'TRUE'
+               OR (is_primary_extract = 'TRUE'
+                   AND fig_pt_id NOT IN (SELECT fig_pt_id FROM v_digitized_figures))
+            ORDER BY source_id, fig_pt_id
+        """):
+            if scope and r["source_id"] not in scope:
+                continue
+            flags["n_unverified_figure_points"].append(dict(r))
 
     finally:
         conn.close()

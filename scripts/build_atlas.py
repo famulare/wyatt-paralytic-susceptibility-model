@@ -70,6 +70,7 @@ EXTRACTION_TOP_KEYS = {
     "human_cofactors_and_ve",
     "case_line_lists",
     "animal_and_molecular_phenotypes",
+    "digitized_figure_points",
     "source_discrepancies",
     "notes",
 }
@@ -737,6 +738,28 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                     errors.append(f"{ctx}: n_paralyzed ({np_}) > n_tested ({nt})")
                 if nl is not None and nt is not None and nl > nt:
                     errors.append(f"{ctx}: n_lesions ({nl}) > n_tested ({nt})")
+            elif tname == "digitized_figure_points":
+                yv = parse_float(r["y_value"])
+                yl = parse_float(r["y_lower"])
+                yu = parse_float(r["y_upper"])
+                if yl is not None and yv is not None and yl > yv:
+                    errors.append(f"{ctx}: y_lower ({yl}) > y_value ({yv})")
+                if yu is not None and yv is not None and yv > yu:
+                    errors.append(f"{ctx}: y_value ({yv}) > y_upper ({yu})")
+                if yl is not None and yu is not None and yl > yu:
+                    errors.append(f"{ctx}: y_lower ({yl}) > y_upper ({yu})")
+                if r["value_provenance"] not in {"digitized_from_figure_exact", "digitized_from_figure_approx"}:
+                    errors.append(
+                        f"{ctx}: invalid value_provenance {r['value_provenance']!r} for digitized_figure_points "
+                        "(must be digitized_from_figure_exact or digitized_from_figure_approx)"
+                    )
+                if r["x_scale"] != "categorical_ordered" and parse_float(r["x_value"]) is None:
+                    errors.append(
+                        f"{ctx}: x_value must be numeric when x_scale={r['x_scale']!r}"
+                    )
+                for fld in ("extra_json", "notes", "locator"):
+                    if "pdfs/figure_qc" in r[fld]:
+                        errors.append(f"{ctx}.{fld}: forbidden local path pdfs/figure_qc detected")
 
     # Hierarchy checks, cycle detection, and partition-aware sum reconciliation on human_clinical_rates
     obs_by_id = {r["obs_id"]: r for r in tables["human_clinical_rates"]}
@@ -895,6 +918,8 @@ def build_sqlite(spec: dict, tables: dict[str, list[dict[str, str]]], sqlite_pat
             'CREATE INDEX idx_cll_person ON case_line_lists(person_cluster_id);',
             'CREATE INDEX idx_cll_family ON case_line_lists(family_or_pair_id);',
             'CREATE INDEX idx_amp_category ON animal_and_molecular_phenotypes(assay_category);',
+            'CREATE INDEX idx_dfp_setting ON digitized_figure_points(setting_id);',
+            'CREATE INDEX idx_dfp_fig ON digitized_figure_points(source_id, figure_id, panel_id, series_label, point_order);',
             'CREATE INDEX idx_disc_source ON source_discrepancies(source_id);',
         ]:
             conn.execute(idx_sql)

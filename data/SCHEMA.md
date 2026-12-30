@@ -1,8 +1,8 @@
-# Polio Phenotype Atlas Kernel Schema (v2.3)
+# Polio Phenotype Atlas Kernel Schema (v2.4)
 
 [Overview](../README.md) · [Project status](../STATUS.md) · [Step B (`M3a`) retrofit audit](../m0-retrofit-audit.md) · [OA pilot primary audit](../oa-pilot-primary-audit.md) · [Multilingual bibliography](../age-serotype-exposure-bibliography.md) · [Declarative spec](../schema/atlas_schema.json) · [JSON Schema](../schema/extraction.schema.json) · [Compiler](../scripts/build_atlas.py)
 
-> **Status:** Active v2.3 kernel schema (additive upgrade adding `cofactor_outcome_endpoint` with `fecal_or_pharyngeal_shedding`, `subclinical_infection_or_seroconversion`, and `viremia`; `longitudinal_followup` timing; `digitized_from_figure_exact` and `digitized_from_figure_approx` provenance values; optional `value_provenance` on serology and virology; and optional `row_granularity` on `virological_surveillance_and_shedding` filtered in `v_virological_surveillance`). All **224** visually audited papers (`225` `extractions/*.json`, incl. reverted `Slonim_1994_CZ_history_Pt2` wrong-PDF record: `12` `M2b` pilot + `20` `M0` Step B retrofit + `39` Wave 1 Track 1 + `2` recovered Wave 1 Track 1A + `27` Wave 2 Track 3 + `21` Wave 3 Track 2 + `49` Wave 4 Track 4 + `22` Wave 5 `M2d` early-detail + `33` Wave 6 Track 5) compile deterministically via [`scripts/build_atlas.py`](../scripts/build_atlas.py) into **12 canonical plain-text CSV tables** (`data/*.csv`, **15,095 total rows**) and a gitignored **SQLite database** (`build/polio_atlas.sqlite`, `PRAGMA foreign_keys = ON`, 5 prebuilt views), paired with **225/225** local epi-only Markdown transcripts (`pdfs/transcripts/`).
+> **Status:** Active v2.4 kernel schema (additive upgrade adding the 13th canonical table `digitized_figure_points` and 6th SQLite view `v_digitized_figures`, plus 4 enums — `axis_scale`, `figure_class`, `figure_target`, and `calibration_method` — backed by the native macOS Swift renderer/overlay tool `scripts/render_figure_overlay.swift` and pure-stdlib calibration helper `scripts/figure_digitize_helper.py`). All **224** visually audited papers (`225` `extractions/*.json`, incl. reverted `Slonim_1994_CZ_history_Pt2` wrong-PDF record: `12` `M2b` pilot + `20` `M0` Step B retrofit + `39` Wave 1 Track 1 + `2` recovered Wave 1 Track 1A + `27` Wave 2 Track 3 + `21` Wave 3 Track 2 + `49` Wave 4 Track 4 + `22` Wave 5 `M2d` early-detail + `33` Wave 6 Track 5) compile deterministically via [`scripts/build_atlas.py`](../scripts/build_atlas.py) into **13 canonical plain-text CSV tables** (`data/*.csv`, **15,095 total rows**) and a gitignored **SQLite database** (`build/polio_atlas.sqlite`, `PRAGMA foreign_keys = ON`, 6 prebuilt views), paired with **225/225** local epi-only Markdown transcripts (`pdfs/transcripts/`).
 
 ## Architecture and Source of Truth
 
@@ -20,7 +20,7 @@
 
 ## Empirical-vs-Model Figure-Digitization Policy
 
-The Atlas separates empirical observations and crude empirical data summaries from model outputs, fitted curves, and redundant plots of already-tabulated data. No schema version bump beyond `v2.3` is required: `value_provenance` distinguishes exact versus approximate figure reads, and `study_settings[].extra.digitizable_figures` queues high-precision coordinate plots for dedicated follow-up (`M6`).
+The Atlas separates empirical observations and crude empirical data summaries from model outputs, fitted curves, and redundant plots of already-tabulated data. Under **`v2.4`**, primary empirical figures (both Class 1 phenotypes and Class 2 epidemic curves / secular time series) are stored in the 13th canonical table `digitized_figure_points` after calibrated pixel-overlay verification: `value_provenance` distinguishes exact versus approximate figure reads, `overlay_verified = "TRUE"` requires visual confirmation that back-projected serialized coordinates align within `<=1-2 px` on the raw raster, and `study_settings[].extra.digitizable_figures` tracks the `M6` queue. Local raster/overlay artifacts live strictly in gitignored `pdfs/figure_qc/` and must never be referenced from tracked JSONs.
 
 | Bucket | Examples | Action during wave extraction | Provenance / metadata |
 | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ Each Bucket 3 entry recorded in `study_settings[].extra.digitizable_figures` mus
 
 Pre-policy extractions completed before Wave 4 (`M0`, `M2b`, and Waves 1–3) will undergo a retroactive sweep under milestone `M6` to capture any unextracted Bucket 2 empirical summary graphs, flag any unrecorded Bucket 3 coordinate plots, and confirm zero Bucket 4 model curves were entered into modality tables.
 
-## Canonical Tables (12 Tables)
+## Canonical Tables (13 Tables)
 
 ### Core Spine and Many-to-Many Link (4 Tables)
 
@@ -53,7 +53,7 @@ Pre-policy extractions completed before Wave 4 (`M0`, `M2b`, and Waves 1–3) wi
 | [`data/source_evidence_unit_links.csv`](source_evidence_unit_links.csv) | `link_id` | 855 | Many-to-many join linking `sources` and `evidence_units` (`primary_triage_unit` vs. `extracted_setting_unit`) |
 | [`data/study_settings.csv`](study_settings.csv) | `setting_id` | 357 | Distinct outbreak, epidemic wave, cohort, trial, family study, or surveillance settings linked to `source_id` and `evidence_unit_id` |
 
-### Optional Phenotype and Modality Tables (8 Tables)
+### Optional Phenotype and Modality Tables (9 Tables)
 
 | Table | Primary key | Rows (`225` JSONs) | Scope |
 | --- | --- | ---: | --- |
@@ -64,6 +64,7 @@ Pre-policy extractions completed before Wave 4 (`M0`, `M2b`, and Waves 1–3) wi
 | [`data/human_cofactors_and_ve.csv`](human_cofactors_and_ve.csv) | `exp_id` | 901 | Human 2x2 contrasts, vaccine effectiveness, onset intervals, provocation, PID, twins/family relatedness, consanguinity, household size, and HLA/host genotype with `cofactor_outcome_endpoint` (clinical plus shedding/subclinical/viremia) and explicit `contrast_design` (`cohort_denominator`, `case_control_counts`, `case_only_split`, `matched_or_sibpair`) |
 | [`data/case_line_lists.csv`](case_line_lists.csv) | `case_id` | 762 | Individual-level cases and twin/family records with cross-paper `person_cluster_id`, `family_or_pair_id`, onset interval, serotype, marker/sequence summary, and outcome |
 | [`data/animal_and_molecular_phenotypes.csv`](animal_and_molecular_phenotypes.csv) | `assay_id` | 608 | Primate and transgenic-mouse neurovirulence assays (`IC`/`IS`/`IM`/`IP`, `PD50`), in vitro markers, `GenBank`, VP1 divergence, and substitutions |
+| [`data/digitized_figure_points.csv`](digitized_figure_points.csv) | `fig_pt_id` | 0 | Calibrated, overlay-verified empirical data points extracted from primary figures (paired titer scatters, RCDCs, age serology/GMT/PAR curves, interval histograms, epidemic curves, secular time series) |
 | [`data/source_discrepancies.csv`](source_discrepancies.csv) | `disc_id` | 864 | Queryable errata log covering printed vs. recomputed values, row-sum mismatches, text/abstract conflicts, cross-paper revisions, and replaced PDFs |
 
 ## SQLite Views (`build/polio_atlas.sqlite`)
@@ -75,6 +76,7 @@ Pre-policy extractions completed before Wave 4 (`M0`, `M2b`, and Waves 1–3) wi
 | `v_virological_surveillance` | Primary atomic isolation yields, carriage, and shedding records (`is_primary_extract = 'TRUE'`, `row_granularity = 'atomic_stratum'`) joined to setting metadata | 970 |
 | `v_animal_nv_ladder` | Primary monkey/Tg-mouse neurovirulence and sequence-reversion records | 551 |
 | `v_open_discrepancies` | Complete source-level errata and cross-paper revision log | 864 |
+| `v_digitized_figures` | Visually verified, overlay-verified primary digitized figure points (`visual_verified = 'TRUE'`, `overlay_verified = 'TRUE'`, `is_primary_extract = 'TRUE'`) joined to setting metadata | 0 |
 
 ## Commands
 
@@ -87,6 +89,15 @@ python3 scripts/sync_verified_extractions.py
 
 # Layer 1 zero-token anomaly and QC red-flag scan
 python3 scripts/audit_wave_anomalies.py
+
+# Compile native Swift PDF renderer / coordinate-grid / red-overlay verifier (once)
+swiftc -O scripts/render_figure_overlay.swift -o build/render_figure_overlay
+
+# Render raw + gridded PDF page, calibrate pixels -> v2.4 rows + back-projected overlay spec, and stamp overlay
+./build/render_figure_overlay render --pdf <pdf> --page <N> --out <raw.png> --dpi 300
+./build/render_figure_overlay render --pdf <pdf> --page <N> --out <grid.png> --dpi 300 --grid 50
+python3 scripts/figure_digitize_helper.py --input <calib.json> --overlay-spec-out <spec.json> --rows-out <rows.json>
+./build/render_figure_overlay overlay --image <raw.png> --spec <spec.json> --out <overlay.png>
 
 # Rebuild schema/extraction.schema.json, data/*.csv, and build/polio_atlas.sqlite
 python3 scripts/build_atlas.py --build --print-summary

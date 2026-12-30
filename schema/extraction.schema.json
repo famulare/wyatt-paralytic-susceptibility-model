@@ -287,6 +287,232 @@
       ],
       "type": "object"
     },
+    "row_digitized_figure_points": {
+      "additionalProperties": false,
+      "properties": {
+        "calibration_method": {
+          "enum": [
+            "pixel_grid_affine_2pt",
+            "pixel_grid_multi_tick_ols",
+            "exact_bar_count_verified"
+          ],
+          "type": "string"
+        },
+        "evidence_unit_id": {
+          "type": "string"
+        },
+        "extra": {
+          "type": "object"
+        },
+        "fig_pt_id": {
+          "type": "string"
+        },
+        "figure_class": {
+          "enum": [
+            "paired_titer_scatter",
+            "rcdc_titer_curve",
+            "age_serology_or_gmt_curve",
+            "age_attack_rate_or_case_share",
+            "onset_or_shedding_interval_hist",
+            "epidemic_curve_cases",
+            "secular_time_series",
+            "other_empirical_curve"
+          ],
+          "type": "string"
+        },
+        "figure_id": {
+          "type": "string"
+        },
+        "is_primary_extract": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "n_represented": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string"
+        },
+        "overlay_verified": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "panel_id": {
+          "type": "string"
+        },
+        "point_order": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "series_label": {
+          "type": "string"
+        },
+        "setting_id": {
+          "type": "string"
+        },
+        "target_agent": {
+          "enum": [
+            "PV1",
+            "PV2",
+            "PV3",
+            "PV1_and_PV2",
+            "triple_positive",
+            "triple_negative",
+            "any_PV",
+            "Sabin1",
+            "Sabin2",
+            "Sabin3",
+            "Cox_PV1",
+            "Cox_PV2",
+            "Cox_PV3",
+            "CHAT_PV1",
+            "Fox_PV3",
+            "cVDPV1",
+            "cVDPV2",
+            "cVDPV3",
+            "non_polio_ev",
+            "all_enterovirus",
+            "other"
+          ],
+          "type": "string"
+        },
+        "value_provenance": {
+          "enum": [
+            "printed_verbatim",
+            "arithmetic_sum_of_printed",
+            "author_estimated",
+            "digitized_from_figure_exact",
+            "digitized_from_figure_approx"
+          ],
+          "type": "string"
+        },
+        "visual_verified": {
+          "enum": [
+            "TRUE",
+            "FALSE"
+          ],
+          "type": "string"
+        },
+        "x_label_raw": {
+          "type": "string"
+        },
+        "x_scale": {
+          "enum": [
+            "linear",
+            "log2",
+            "log10",
+            "categorical_ordered"
+          ],
+          "type": "string"
+        },
+        "x_unit": {
+          "type": "string"
+        },
+        "x_value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "x_variable": {
+          "type": "string"
+        },
+        "y_lower": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "y_scale": {
+          "enum": [
+            "linear",
+            "log2",
+            "log10",
+            "categorical_ordered"
+          ],
+          "type": "string"
+        },
+        "y_unit": {
+          "type": "string"
+        },
+        "y_upper": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "y_value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "y_variable": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fig_pt_id",
+        "setting_id",
+        "figure_id",
+        "figure_class",
+        "series_label",
+        "point_order",
+        "x_variable",
+        "x_scale",
+        "x_label_raw",
+        "y_variable",
+        "y_scale",
+        "y_value",
+        "y_unit",
+        "calibration_method",
+        "overlay_verified",
+        "value_provenance",
+        "is_primary_extract",
+        "locator"
+      ],
+      "type": "object"
+    },
     "row_human_clinical_rates": {
       "additionalProperties": false,
       "properties": {
@@ -1570,6 +1796,12 @@
       },
       "type": "array"
     },
+    "digitized_figure_points": {
+      "items": {
+        "$ref": "#/$defs/row_digitized_figure_points"
+      },
+      "type": "array"
+    },
     "human_clinical_rates": {
       "items": {
         "$ref": "#/$defs/row_human_clinical_rates"
@@ -1600,7 +1832,7 @@
       "type": "string"
     },
     "schema_version": {
-      "const": "2.3"
+      "const": "2.4"
     },
     "secondary_evidence_units": {
       "items": {
@@ -1679,6 +1911,6 @@
     "verification_method",
     "study_settings"
   ],
-  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.3)",
+  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.4)",
   "type": "object"
 }

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fail-closed validator for a single per-paper extraction JSON and optional
-local transcript cache (Polio Phenotype Atlas v2.2).
+local transcript cache (Polio Phenotype Atlas v2.4).
 
 Reuses validation primitives from scripts/build_atlas.py so subagent pre-checks
 match the full compiler identically without rebuilding CSVs or SQLite.
@@ -314,6 +314,27 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
                     errors.append(f"{ctx}: n_paralyzed ({np_}) > n_tested ({nt})")
                 if nl is not None and nt is not None and nl > nt:
                     errors.append(f"{ctx}: n_lesions ({nl}) > n_tested ({nt})")
+            elif tname == "digitized_figure_points":
+                yv = ba.parse_float(r["y_value"])
+                yl = ba.parse_float(r["y_lower"])
+                yu = ba.parse_float(r["y_upper"])
+                if yl is not None and yv is not None and yl > yv:
+                    errors.append(f"{ctx}: y_lower ({yl}) > y_value ({yv})")
+                if yu is not None and yv is not None and yv > yu:
+                    errors.append(f"{ctx}: y_value ({yv}) > y_upper ({yu})")
+                if yl is not None and yu is not None and yl > yu:
+                    errors.append(f"{ctx}: y_lower ({yl}) > y_upper ({yu})")
+                if r["value_provenance"] not in {"digitized_from_figure_exact", "digitized_from_figure_approx"}:
+                    errors.append(
+                        f"{ctx}: invalid value_provenance {r['value_provenance']!r} for digitized_figure_points"
+                    )
+                if r["x_scale"] != "categorical_ordered" and ba.parse_float(r["x_value"]) is None:
+                    errors.append(f"{ctx}: x_value must be numeric when x_scale={r['x_scale']!r}")
+                if r["overlay_verified"] != "TRUE":
+                    errors.append(f"{ctx}: overlay_verified must be TRUE before passing single-file check")
+                for fld in ("extra_json", "notes", "locator"):
+                    if "pdfs/figure_qc" in r[fld]:
+                        errors.append(f"{ctx}.{fld}: forbidden local path pdfs/figure_qc detected")
 
     for eid in sorted(sec_eus - used_sec_eus):
         errors.append(f"extractions/{bn}: secondary_evidence_units.{eid} is unreferenced by any row")

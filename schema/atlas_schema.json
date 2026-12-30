@@ -1,6 +1,6 @@
 {
-  "schema_version": "2.3",
-  "title": "Polio Phenotype Atlas Kernel Schema (v2.3)",
+  "schema_version": "2.4",
+  "title": "Polio Phenotype Atlas Kernel Schema (v2.4)",
   "description": "Single declarative schema driving per-paper extraction JSON validation (schema/extraction.schema.json), canonical flat CSV compilation (data/*.csv), and relational SQLite compilation (build/polio_atlas.sqlite). Optional columns default deterministically to NA so older extraction JSON files remain valid when new columns are added; new semantic modalities are added as new optional sub-tables.",
   "enums": {
     "unit_type": [
@@ -343,6 +343,50 @@
     "bool_str": [
       "TRUE",
       "FALSE"
+    ],
+    "axis_scale": [
+      "linear",
+      "log2",
+      "log10",
+      "categorical_ordered"
+    ],
+    "figure_class": [
+      "paired_titer_scatter",
+      "rcdc_titer_curve",
+      "age_serology_or_gmt_curve",
+      "age_attack_rate_or_case_share",
+      "onset_or_shedding_interval_hist",
+      "epidemic_curve_cases",
+      "secular_time_series",
+      "other_empirical_curve"
+    ],
+    "figure_target": [
+      "PV1",
+      "PV2",
+      "PV3",
+      "PV1_and_PV2",
+      "triple_positive",
+      "triple_negative",
+      "any_PV",
+      "Sabin1",
+      "Sabin2",
+      "Sabin3",
+      "Cox_PV1",
+      "Cox_PV2",
+      "Cox_PV3",
+      "CHAT_PV1",
+      "Fox_PV3",
+      "cVDPV1",
+      "cVDPV2",
+      "cVDPV3",
+      "non_polio_ev",
+      "all_enterovirus",
+      "other"
+    ],
+    "calibration_method": [
+      "pixel_grid_affine_2pt",
+      "pixel_grid_multi_tick_ols",
+      "exact_bar_count_verified"
     ]
   },
   "tables": {
@@ -642,6 +686,43 @@
         {"name": "notes", "type": "str", "required": false, "default": "NA"}
       ]
     },
+    "digitized_figure_points": {
+      "role": "modality",
+      "primary_key": "fig_pt_id",
+      "extraction_key": "digitized_figure_points",
+      "columns": [
+        {"name": "fig_pt_id", "type": "str", "required": true},
+        {"name": "setting_id", "type": "str", "required": true, "fk": ["study_settings", "setting_id"]},
+        {"name": "source_id", "type": "str", "required": true, "fk": ["sources", "source_id"], "injected": true},
+        {"name": "evidence_unit_id", "type": "str", "required": true, "fk": ["evidence_units", "evidence_unit_id"], "inherit_from_setting": true},
+        {"name": "figure_id", "type": "str", "required": true},
+        {"name": "panel_id", "type": "str", "required": false, "default": "NA"},
+        {"name": "figure_class", "type": "enum", "enum": "figure_class", "required": true},
+        {"name": "series_label", "type": "str", "required": true},
+        {"name": "target_agent", "type": "enum", "enum": "figure_target", "required": false, "default": "other"},
+        {"name": "point_order", "type": "int_nonneg", "required": true},
+        {"name": "x_variable", "type": "str", "required": true},
+        {"name": "x_scale", "type": "enum", "enum": "axis_scale", "required": true},
+        {"name": "x_label_raw", "type": "str", "required": true},
+        {"name": "x_value", "type": "num_any", "required": false, "default": "NA"},
+        {"name": "x_unit", "type": "str", "required": false, "default": "NA"},
+        {"name": "y_variable", "type": "str", "required": true},
+        {"name": "y_scale", "type": "enum", "enum": "axis_scale", "required": true},
+        {"name": "y_value", "type": "num_any", "required": true},
+        {"name": "y_lower", "type": "num_any", "required": false, "default": "NA"},
+        {"name": "y_upper", "type": "num_any", "required": false, "default": "NA"},
+        {"name": "y_unit", "type": "str", "required": true},
+        {"name": "n_represented", "type": "int_nonneg", "required": false, "default": "NA"},
+        {"name": "calibration_method", "type": "enum", "enum": "calibration_method", "required": true},
+        {"name": "overlay_verified", "type": "enum", "enum": "bool_str", "required": true},
+        {"name": "value_provenance", "type": "enum", "enum": "value_provenance", "required": true},
+        {"name": "is_primary_extract", "type": "enum", "enum": "bool_str", "required": true},
+        {"name": "locator", "type": "str", "required": true},
+        {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true, "inherit_from_setting": true},
+        {"name": "extra_json", "type": "json_str", "required": false, "default": "{}"},
+        {"name": "notes", "type": "str", "required": false, "default": "NA"}
+      ]
+    },
     "source_discrepancies": {
       "role": "modality",
       "primary_key": "disc_id",
@@ -666,6 +747,7 @@
     "v_verified_serology": "SELECT hs.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime FROM human_serology hs JOIN study_settings s ON hs.setting_id = s.setting_id WHERE hs.visual_verified = 'TRUE' AND hs.is_primary_extract = 'TRUE' AND hs.row_granularity = 'atomic_stratum';",
     "v_virological_surveillance": "SELECT v.*, s.geography, s.country_iso3, s.year_start, s.year_end FROM virological_surveillance_and_shedding v JOIN study_settings s ON v.setting_id = s.setting_id WHERE v.is_primary_extract = 'TRUE' AND v.row_granularity = 'atomic_stratum';",
     "v_animal_nv_ladder": "SELECT a.assay_id, a.source_id, a.evidence_unit_id, a.strain_or_isolate_id, a.serotype_stratum, a.assay_category, a.species_or_system, a.route, a.dose_or_titer_raw, a.n_paralyzed, a.n_lesions, a.n_tested, a.pd50_log10_pfu, a.genbank_accession, a.vp1_pct_divergence, a.key_substitutions, a.marker_summary, a.locator FROM animal_and_molecular_phenotypes a WHERE a.is_primary_extract = 'TRUE';",
-    "v_open_discrepancies": "SELECT d.disc_id, d.source_id, d.evidence_unit_id, d.target_table, d.target_row_id, d.discrepancy_type, d.printed_value, d.recomputed_or_alt_value, d.resolution_status, d.locator, d.notes FROM source_discrepancies d ORDER BY d.source_id, d.disc_id;"
+    "v_open_discrepancies": "SELECT d.disc_id, d.source_id, d.evidence_unit_id, d.target_table, d.target_row_id, d.discrepancy_type, d.printed_value, d.recomputed_or_alt_value, d.resolution_status, d.locator, d.notes FROM source_discrepancies d ORDER BY d.source_id, d.disc_id;",
+    "v_digitized_figures": "SELECT d.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime FROM digitized_figure_points d JOIN study_settings s ON d.setting_id = s.setting_id WHERE d.visual_verified = 'TRUE' AND d.overlay_verified = 'TRUE' AND d.is_primary_extract = 'TRUE';"
   }
 }
