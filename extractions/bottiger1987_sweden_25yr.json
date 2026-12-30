@@ -37,43 +37,35 @@
         "digitizable_figures": [
           {
             "figure_id": "Fig. 1",
-            "page": 5,
-            "printed_page": 598,
-            "bucket": 3,
-            "plot_type": "multi_line_graph",
-            "description": "Mean log10 neutralizing antibody titers against PV1, PV2, PV3 by birth cohort (1975-76 to <=1928) in 1968 (dashed) and 1978 (solid), with x marking 5th injection 1974-77",
-            "x_axis": "year of birth cohorts (categorical, 1975-76 to 1928 or earlier)",
-            "y_axis": "log10 titer (ticks at 100 [2], 1000 [3]; Type 3 also shows 10 [1])"
+            "page": "p. 598 (PDF p. 5)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Mean log10 neutralizing antibody titers against PV1, PV2, PV3 by birth cohort (1975-76 to <=1928) in 1968 (dashed) and 1978 (solid), with x marking 5th injection 1974-77",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
           },
           {
             "figure_id": "Fig. 2",
-            "page": 5,
-            "printed_page": 598,
-            "bucket": 2,
-            "plot_type": "multi_line_graph",
-            "description": "Mean log10 antibody titers in 1948-59 young adults (1956-59, 1952-55, 1948-51) for 1976 random (dashed), 1978 boosted 5th dose (solid), and 1981 random (dash-dot)",
-            "x_axis": "birth cohort: 1956-59, 1952-55, 1948-51",
-            "y_axis": "log10 titer: 1.5 to 3.0"
+            "page": "p. 598 (PDF p. 5)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Mean log10 antibody titers in 1948-59 young adults (1956-59, 1952-55, 1948-51) for 1976 random (dashed), 1978 boosted 5th dose (solid), and 1981 random (dash-dot)",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
           },
           {
             "figure_id": "Fig. 3",
-            "page": 6,
-            "printed_page": 599,
-            "bucket": 2,
-            "plot_type": "grouped_dot_plot",
-            "description": "Mean log10 antibody titers for PV1, PV2, PV3 by time since last booster (5-8 yr teenagers n=207, 9-12 yr teenagers n=160, 9-12 yr partly exposed adults n=50)",
-            "x_axis": "3 exposure/interval groups",
-            "y_axis": "log10 titer: 0, 10 [1], 100 [2], 1000 [3]"
+            "page": "p. 599 (PDF p. 6)",
+            "kind": "empirical_summary_graph",
+            "what_is_plotted": "Mean log10 antibody titers for PV1, PV2, PV3 by time since last booster (5-8 yr teenagers n=207, 9-12 yr teenagers n=160, 9-12 yr partly exposed adults n=50)",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
           },
           {
             "figure_id": "Fig. 4",
-            "page": 6,
-            "printed_page": 599,
-            "bucket": 3,
-            "plot_type": "paired_scatter_plot",
-            "description": "Paired neutralization titers (n=50 12-yr-old Swedish children) against Saukett vaccine strain vs 1984 Finnish PV3 outbreak isolate",
-            "x_axis": "AB titer against Saukett strain (log2 ticks <4 to >4096)",
-            "y_axis": "AB titer against Finnish 1984 isolate (log2 ticks 4 to >4096)"
+            "page": "p. 599 (PDF p. 6)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Paired neutralization titers (n=50 12-yr-old Swedish children) against Saukett vaccine strain vs 1984 Finnish PV3 outbreak isolate",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
           }
         ]
       },
@@ -584,7 +576,7 @@
       "timing_relative_to_outbreak": "longitudinal_followup",
       "assay_method": "neutralization test vs Stockholm 53",
       "age_label_raw": "all vaccinated ages (1978 survey, n=705)",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "subcohort_label": "1978_overall_mean",
       "n_tested": 705,
       "gmt": 500,
@@ -604,7 +596,7 @@
       "timing_relative_to_outbreak": "longitudinal_followup",
       "assay_method": "neutralization test vs MEF-1",
       "age_label_raw": "all vaccinated ages (1978 survey, n=705)",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "subcohort_label": "1978_overall_mean",
       "n_tested": 705,
       "gmt": 800,
@@ -624,7 +616,7 @@
       "timing_relative_to_outbreak": "longitudinal_followup",
       "assay_method": "neutralization test vs Saukett",
       "age_label_raw": "all vaccinated ages (1978 survey, n=705)",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "subcohort_label": "1978_overall_mean",
       "n_tested": 705,
       "gmt": 100,

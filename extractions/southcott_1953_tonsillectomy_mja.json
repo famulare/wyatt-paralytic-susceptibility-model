@@ -48,13 +48,6 @@
           "Fig. I (p. 284): redundant plot of Table XXXI-XXXII 1952 school tonsillectomy % by age",
           "Fig. II (p. 284): redundant plot + smoothed curves of Table XXXIII-XXXIV 1947 back-calculated school tonsillectomy % by age"
         ],
-        "table_xxiv_mean_age_stats": {
-          "bulbar_mean_age_yr": 14.67,
-          "bulbar_sd_yr": 1.431,
-          "non_bulbar_paralytic_mean_age_yr": 16.99,
-          "non_bulbar_paralytic_sd_yr": 1.4929,
-          "source": "Table XXX, p. 290 (difference not significant; SD values printed exactly as shown, likely SE or log-scale typo not stated)"
-        },
         "table_xliv_observed_transmissions": {
           "total_pairs": 25,
           "involving_bulbar": {
@@ -88,7 +81,14 @@
           "palatal_or_pharyngeal_palsy_n": 4,
           "locator": "p. 294"
         },
-        "fowler_1951_autopsy_note": "10 fatal 1947-1948 cases reviewed by Fowler (1951): 8 bulbar, 2 spinal (p. 295)"
+        "fowler_1951_autopsy_note": "10 fatal 1947-1948 cases reviewed by Fowler (1951): 8 bulbar, 2 spinal (p. 295)",
+        "table_xxx_mean_age_stats": {
+          "bulbar_mean_age_yr": 14.67,
+          "bulbar_sd_yr": 1.431,
+          "non_bulbar_paralytic_mean_age_yr": 16.99,
+          "non_bulbar_paralytic_sd_yr": 1.4929,
+          "source": "Table XXX, p. 290 (difference not significant; SD values printed exactly as shown, likely SE or log-scale typo not stated)"
+        }
       }
     },
     {
@@ -912,7 +912,7 @@
         "urban_sch_t": 17,
         "urban_sch_nt": 8,
         "urban_sch_unk": 0,
-        "urban_nsch_t": 8,
+        "urban_nsch_t": 9,
         "urban_nsch_nt": 20,
         "urban_nsch_unk": 1
       }

@@ -8,7 +8,7 @@
   "study_settings": [
     {
       "setting_id": "davis_1958_chicago_1956_contacts",
-      "evidence_unit_id": "us_cleveland_1955_1957_wpv_ipv",
+      "evidence_unit_id": "us_chicago_1956_wpv_ipv",
       "geography": "Chicago, Illinois, United States (laboratory testing in Cleveland, OH and New Haven, CT)",
       "country_iso3": "USA",
       "year_start": 1956,
@@ -35,16 +35,56 @@
         "n_throat_families_with_positive": 10,
         "duplicate_lab_testing": "70 specimens split between Cleveland and New Haven with 3 discrepancies (low-concentration poliovirus)",
         "table_i_children_by_age_and_doses": {
-          "0-4y": {"0d": 51, "1d": 0, "2d": 3, "3d": 1},
-          "5-9y": {"0d": 21, "1d": 12, "2d": 23, "3d": 1},
-          "10-16y": {"0d": 10, "1d": 7, "2d": 8, "3d": 1},
-          "total": {"0d": 82, "1d": 19, "2d": 34, "3d": 3}
+          "0-4y": {
+            "0d": 51,
+            "1d": 0,
+            "2d": 3,
+            "3d": 1
+          },
+          "5-9y": {
+            "0d": 21,
+            "1d": 12,
+            "2d": 23,
+            "3d": 1
+          },
+          "10-16y": {
+            "0d": 10,
+            "1d": 7,
+            "2d": 8,
+            "3d": 1
+          },
+          "total": {
+            "0d": 82,
+            "1d": 19,
+            "2d": 34,
+            "3d": 3
+          }
         },
         "table_i_specimens_by_age_and_doses": {
-          "0-4y": {"0d": 75, "1d": 0, "2d": 6, "3d": 2},
-          "5-9y": {"0d": 34, "1d": 18, "2d": 37, "3d": 1},
-          "10-16y": {"0d": 17, "1d": 12, "2d": 13, "3d": 1},
-          "total": {"0d": 126, "1d": 30, "2d": 56, "3d": 4}
+          "0-4y": {
+            "0d": 75,
+            "1d": 0,
+            "2d": 6,
+            "3d": 2
+          },
+          "5-9y": {
+            "0d": 34,
+            "1d": 18,
+            "2d": 37,
+            "3d": 1
+          },
+          "10-16y": {
+            "0d": 17,
+            "1d": 12,
+            "2d": 13,
+            "3d": 1
+          },
+          "total": {
+            "0d": 126,
+            "1d": 30,
+            "2d": 56,
+            "3d": 4
+          }
         },
         "table_ii_specimens_by_interval_days": {
           "0-7": 67,
@@ -62,7 +102,7 @@
         "digitizable_figures": [
           {
             "figure_id": "davis_1958_fig2",
-            "page": 6,
+            "page": "PDF p. 6",
             "kind": "empirical_scatter_or_coordinate_plot",
             "what_is_plotted": "Fecal poliovirus titer (negative log10 of highest stool dilution with detectable virus, 0 to >5.0, including <1 category) by day after exposure (days 1 to 40; day 1 = index case onset) and vaccination status (open circles = vaccinated, filled circles = not vaccinated).",
             "has_table_equivalent": false,
@@ -347,7 +387,11 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 5 Table IV and text (journal p. 36)",
       "extra": {
-        "dose_split": {"1_dose": "1/6", "2_doses": "3/7", "3_doses": "0/3"}
+        "dose_split": {
+          "1_dose": "1/6",
+          "2_doses": "3/7",
+          "3_doses": "0/3"
+        }
       }
     },
     {
@@ -755,7 +799,7 @@
   "source_discrepancies": [
     {
       "disc_id": "davis_1958_disc_t3_1d_10_16_pct",
-      "evidence_unit_id": "us_cleveland_1955_1957_wpv_ipv",
+      "evidence_unit_id": "us_chicago_1956_wpv_ipv",
       "target_table": "virological_surveillance_and_shedding",
       "target_row_id": "davis_1958_viro_t3_1d_10_16",
       "discrepancy_type": "pct_arithmetic_error",
@@ -767,7 +811,7 @@
     },
     {
       "disc_id": "davis_1958_disc_t1_vs_t3_n",
-      "evidence_unit_id": "us_cleveland_1955_1957_wpv_ipv",
+      "evidence_unit_id": "us_chicago_1956_wpv_ipv",
       "target_table": "virological_surveillance_and_shedding",
       "target_row_id": "davis_1958_viro_t3_unvacc_total",
       "discrepancy_type": "text_vs_table_conflict",

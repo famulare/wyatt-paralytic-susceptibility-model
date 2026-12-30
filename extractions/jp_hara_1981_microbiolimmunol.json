@@ -63,7 +63,7 @@
       "shedding_duration_days": 1235,
       "sampling_design_note": "Calendar exact interval from 2nd tOPV (1976-04-16) to last positive stool V (1979-09-03); first negative W on 1979-09-18 (1250 d exact)",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim",
+      "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "p.907,Table 1 (PDF p.3)",
       "extra": {
@@ -455,14 +455,46 @@
       "locator": "pp.909-910,Table 5 (PDF pp.5-6)",
       "extra": {
         "nk_matrix": {
-          "Sabin2": {"anti_Sabin2": 100, "anti_BA": 86, "anti_A": 33},
-          "Hokkaido_BA": {"anti_Sabin2": 44, "anti_BA": 100, "anti_A": 83},
-          "Hokkaido_A": {"anti_Sabin2": 37, "anti_BA": 83, "anti_A": 100},
-          "Hokkaido_C": {"anti_Sabin2": 34, "anti_BA": 79, "anti_A": 88},
-          "Hokkaido_E": {"anti_Sabin2": 39, "anti_BA": 75, "anti_A": 84},
-          "Hokkaido_G": {"anti_Sabin2": 31, "anti_BA": 57, "anti_A": 78},
-          "Hokkaido_L": {"anti_Sabin2": 20, "anti_BA": 49, "anti_A": 78},
-          "Hokkaido_V": {"anti_Sabin2": 29, "anti_BA": 54, "anti_A": 79}
+          "Sabin2": {
+            "anti_Sabin2": 100,
+            "anti_BA": 86,
+            "anti_A": 33
+          },
+          "Hokkaido_BA": {
+            "anti_Sabin2": 44,
+            "anti_BA": 100,
+            "anti_A": 83
+          },
+          "Hokkaido_A": {
+            "anti_Sabin2": 37,
+            "anti_BA": 83,
+            "anti_A": 100
+          },
+          "Hokkaido_C": {
+            "anti_Sabin2": 34,
+            "anti_BA": 79,
+            "anti_A": 88
+          },
+          "Hokkaido_E": {
+            "anti_Sabin2": 39,
+            "anti_BA": 75,
+            "anti_A": 84
+          },
+          "Hokkaido_G": {
+            "anti_Sabin2": 31,
+            "anti_BA": 57,
+            "anti_A": 78
+          },
+          "Hokkaido_L": {
+            "anti_Sabin2": 20,
+            "anti_BA": 49,
+            "anti_A": 78
+          },
+          "Hokkaido_V": {
+            "anti_Sabin2": 29,
+            "anti_BA": 54,
+            "anti_A": 79
+          }
         }
       },
       "notes": "Demonstrates progressive antigenic drift away from Sabin 2 and earlier Hokkaido BA over 1976-1979."

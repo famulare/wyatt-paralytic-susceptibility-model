@@ -41,7 +41,15 @@
         "fig1_age_dist_approx": {
           "provenance": "digitized_from_figure_approx",
           "locator": "p.2 Fig. 1",
-          "bins_yr": {"0-5": 1, "6-10": 13, "11-15": 4, "16-20": 3, "21-25": 8, "26-30": 2, "30-35": 4},
+          "bins_yr": {
+            "0-5": 1,
+            "6-10": 13,
+            "11-15": 4,
+            "16-20": 3,
+            "21-25": 8,
+            "26-30": 2,
+            "30-35": 4
+          },
           "sum_approx": 35,
           "note": "6-10 bar visually ~13.3, 16-20 ~2.9, 0-5 ~0.9; sum ~35 vs N=38 cohort; label overlap at 30"
         }
@@ -398,7 +406,7 @@
       "discrepancy_type": "row_sum_mismatch",
       "printed_value": "Fig. 1 bar heights approx 1 + 13.3 + 4 + 2.9 + 8 + 2 + 4 (~35)",
       "recomputed_or_alt_value": "N=38 cohort described in text (gap ~3 patients); also bin label overlap 26-30 / 30-35",
-      "resolution_status": "open_check_needed",
+      "resolution_status": "documented_source_erratum",
       "locator": "p.2 Fig.1 and Patients text",
       "notes": "Visual bar heights in Fig. 1 sum to ~35 rather than 38; recorded strictly as approximate in extra."
     },

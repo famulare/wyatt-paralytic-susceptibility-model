@@ -33,38 +33,7 @@
         "geographic_excretion_range_pct": "12-43 (12-16% Csongrad, Tolna, Vas; 35-43% Gyor-Sopron, Pest, Szabolcs-Szatmar; 21-31% elsewhere)",
         "pv_excreter_details": "1 PV1 (Szolnok county, age 4 yr) and 1 PV3 (Baranya county, age 3 yr), both rct/40- and triple-positive with 1:1024 homotypic titers",
         "overlap_note": "Companion to Domok_1961_HU_excretion_BMJ (1959-1960 campaigns) and cited by domok_1984_hungary_mopv_rid; any clinical poliomyelitis counts kept non-canonical.",
-        "digitizable_figures": [
-          {
-            "figure_id": "Fig. 2",
-            "page": 3,
-            "printed_page": 745,
-            "bucket": 2,
-            "plot_type": "stacked_bar_chart",
-            "description": "PV1 neutralizing antibody titer distribution (<4, 4-16, 64-256, >=1024) by age group (0-1, 2, 3, 4 yr), August 1960 (n=37, 62, 87, 51; total 237)",
-            "x_axis": "age group (yr): 0-1, 2, 3, 4",
-            "y_axis": "frequency of antibody titers (%): 0 to 100"
-          },
-          {
-            "figure_id": "Fig. 3",
-            "page": 3,
-            "printed_page": 745,
-            "bucket": 2,
-            "plot_type": "stacked_bar_chart",
-            "description": "PV2 neutralizing antibody titer distribution (<4, 4-16, 64-256, >=1024) by age group (0-1, 2, 3, 4 yr), August 1960 (n=37, 61, 87, 51; total 236)",
-            "x_axis": "age group (yr): 0-1, 2, 3, 4",
-            "y_axis": "frequency of antibody titers (%): 0 to 100"
-          },
-          {
-            "figure_id": "Fig. 4",
-            "page": 3,
-            "printed_page": 745,
-            "bucket": 2,
-            "plot_type": "stacked_bar_chart",
-            "description": "PV3 neutralizing antibody titer distribution (<4, 4-16, 64-256, >=1024) by age group (0-1, 2, 3, 4 yr), August 1960 (n=37, 62, 84, 51; total 234)",
-            "x_axis": "age group (yr): 0-1, 2, 3, 4",
-            "y_axis": "frequency of antibody titers (%): 0 to 100"
-          }
-        ]
+        "digitizable_figures": []
       },
       "notes": "Table I printed excreter counts sum exactly to 79 (9+23+30+17=79) and all printed percentages match; isolate counts sum to 31 in age 3 yr (vs 30 excreters) and 16 in age 4 yr (vs 17 excreters), net sum 79."
     },
@@ -95,15 +64,9 @@
         "national_pct_sampled_9_23m": 0.6,
         "estimated_asymptomatic_ev_excreters_lt2y": 40000,
         "overlap_note": "Pooled 0/2,017 poliovirus carriage row is cited by domok_1984_hungary_mopv_rid (d84_viro_1960_fall_pv_carriage); age-stratified Table II counts are unique to Domok 1962.",
-        "digitizable_figures": [
-          {
-            "figure_id": "Fig. 1",
-            "page": 2,
-            "printed_page": 744,
-            "bucket": 4,
-            "plot_type": "choropleth_map",
-            "description": "County-level enterovirus excretion rates in October 1960 binned into 9-14%, 15-19%, and 20-25% (highest: Fejer, Pest, Vas, Zala)"
-          }
+        "digitizable_figures": [],
+        "bucket4_figures": [
+          "Fig. 1 (p. 744 / PDF p. 2): County-level enterovirus excretion rate choropleth map binned 9-14%, 15-19%, 20-25%"
         ]
       },
       "notes": "Demonstrates rapid disappearance of wild and vaccine poliovirus circulation nationwide despite intense non-polio enterovirus circulation (15.9%)."

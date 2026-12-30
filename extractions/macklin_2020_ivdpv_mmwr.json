@@ -33,20 +33,106 @@
         "overlap_reconciliation_note": "macklin_2017 covered 101 prolonged/chronic (>6 mo) cases through July 2016 (1962-2016); macklin_2020 covers 149 all-duration lab-confirmed iVDPVs through Dec 2019 (data as of May 17, 2020). Overlapping cumulative 1961-2019 totals and 2010-2016 annual bars are marked is_canonical_partition=FALSE here; unique post-switch 2017-2019 annual serotype bars (n=28) and all 16 Table 2 case line-list rows (Jul 2018-Dec 2019) are preserved.",
         "data_cutoff": "May 17, 2020",
         "figure_2010_2019_vector_exact": [
-          {"year": 2010, "s1": 0, "s2": 4, "s3": 0, "mixed": 0, "total": 4},
-          {"year": 2011, "s1": 1, "s2": 10, "s3": 7, "mixed": 1, "total": 19},
-          {"year": 2012, "s1": 0, "s2": 6, "s3": 0, "mixed": 2, "total": 8},
-          {"year": 2013, "s1": 1, "s2": 9, "s3": 0, "mixed": 1, "total": 11},
-          {"year": 2014, "s1": 2, "s2": 2, "s3": 3, "mixed": 0, "total": 7},
-          {"year": 2015, "s1": 0, "s2": 14, "s3": 3, "mixed": 0, "total": 17},
-          {"year": 2016, "s1": 0, "s2": 8, "s3": 1, "mixed": 0, "total": 9},
-          {"year": 2017, "s1": 1, "s2": 1, "s3": 5, "mixed": 0, "total": 7},
-          {"year": 2018, "s1": 8, "s2": 0, "s3": 6, "mixed": 0, "total": 14},
-          {"year": 2019, "s1": 2, "s2": 1, "s3": 4, "mixed": 0, "total": 7}
+          {
+            "year": 2010,
+            "s1": 0,
+            "s2": 4,
+            "s3": 0,
+            "mixed": 0,
+            "total": 4
+          },
+          {
+            "year": 2011,
+            "s1": 1,
+            "s2": 10,
+            "s3": 7,
+            "mixed": 1,
+            "total": 19
+          },
+          {
+            "year": 2012,
+            "s1": 0,
+            "s2": 6,
+            "s3": 0,
+            "mixed": 2,
+            "total": 8
+          },
+          {
+            "year": 2013,
+            "s1": 1,
+            "s2": 9,
+            "s3": 0,
+            "mixed": 1,
+            "total": 11
+          },
+          {
+            "year": 2014,
+            "s1": 2,
+            "s2": 2,
+            "s3": 3,
+            "mixed": 0,
+            "total": 7
+          },
+          {
+            "year": 2015,
+            "s1": 0,
+            "s2": 14,
+            "s3": 3,
+            "mixed": 0,
+            "total": 17
+          },
+          {
+            "year": 2016,
+            "s1": 0,
+            "s2": 8,
+            "s3": 1,
+            "mixed": 0,
+            "total": 9
+          },
+          {
+            "year": 2017,
+            "s1": 1,
+            "s2": 1,
+            "s3": 5,
+            "mixed": 0,
+            "total": 7
+          },
+          {
+            "year": 2018,
+            "s1": 8,
+            "s2": 0,
+            "s3": 6,
+            "mixed": 0,
+            "total": 14
+          },
+          {
+            "year": 2019,
+            "s1": 2,
+            "s2": 1,
+            "s3": 4,
+            "mixed": 0,
+            "total": 7
+          }
         ],
-        "table1_period_counts": {"1961_2000": 19, "2001_2010": 31, "2011_2020": 99},
-        "table1_region_counts": {"AFR": 10, "EMR": 74, "EUR": 16, "AMR": 18, "SEAR": 15, "WPR": 16},
-        "table1_outcome_counts": {"alive_excreting": 16, "alive_stopped": 52, "dead": 65, "unknown_ltfu": 16},
+        "table1_period_counts": {
+          "1961_2000": 19,
+          "2001_2010": 31,
+          "2011_2020": 99
+        },
+        "table1_region_counts": {
+          "AFR": 10,
+          "EMR": 74,
+          "EUR": 16,
+          "AMR": 18,
+          "SEAR": 15,
+          "WPR": 16
+        },
+        "table1_outcome_counts": {
+          "alive_excreting": 16,
+          "alive_stopped": 52,
+          "dead": 65,
+          "unknown_ltfu": 16
+        },
         "table1_age_known_n": 145,
         "table1_pid_known_n": 139,
         "post_switch_ivdpv2_2017_2019": 2,
@@ -154,7 +240,9 @@
       "case_share_pct": 2.0,
       "is_primary_extract": "TRUE",
       "locator": "p.2, Table 1",
-      "extra": {"serotypes_mixed": "PV1+PV2"},
+      "extra": {
+        "serotypes_mixed": "PV1+PV2"
+      },
       "notes": "Overlaps macklin_2017 (PV1+2=2 through Jul 2016)."
     },
     {
@@ -174,7 +262,9 @@
       "case_share_pct": 2.0,
       "is_primary_extract": "TRUE",
       "locator": "p.2, Table 1",
-      "extra": {"serotypes_mixed": "PV2+PV3"},
+      "extra": {
+        "serotypes_mixed": "PV2+PV3"
+      },
       "notes": "Matches macklin_2017 (PV2+3=3 through Jul 2016)."
     },
     {
@@ -270,7 +360,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Figure",
-      "extra": {"s1": 1, "s2": 10, "s3": 7, "mixed": 1},
+      "extra": {
+        "s1": 1,
+        "s2": 10,
+        "s3": 7,
+        "mixed": 1
+      },
       "notes": "Exact vector bar sum for 2011; overlaps macklin_2017."
     },
     {
@@ -288,7 +383,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Figure",
-      "extra": {"s1": 0, "s2": 6, "s3": 0, "mixed": 2},
+      "extra": {
+        "s1": 0,
+        "s2": 6,
+        "s3": 0,
+        "mixed": 2
+      },
       "notes": "Exact vector bar sum for 2012; overlaps macklin_2017."
     },
     {
@@ -306,7 +406,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Figure",
-      "extra": {"s1": 1, "s2": 9, "s3": 0, "mixed": 1},
+      "extra": {
+        "s1": 1,
+        "s2": 9,
+        "s3": 0,
+        "mixed": 1
+      },
       "notes": "Exact vector bar sum for 2013; overlaps macklin_2017."
     },
     {
@@ -324,7 +429,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Figure",
-      "extra": {"s1": 2, "s2": 2, "s3": 3, "mixed": 0},
+      "extra": {
+        "s1": 2,
+        "s2": 2,
+        "s3": 3,
+        "mixed": 0
+      },
       "notes": "Exact vector bar sum for 2014; overlaps macklin_2017."
     },
     {
@@ -342,7 +452,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Figure",
-      "extra": {"s1": 0, "s2": 14, "s3": 3, "mixed": 0},
+      "extra": {
+        "s1": 0,
+        "s2": 14,
+        "s3": 3,
+        "mixed": 0
+      },
       "notes": "Exact vector bar sum for 2015; overlaps macklin_2017."
     },
     {
@@ -360,7 +475,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Figure",
-      "extra": {"s1": 0, "s2": 8, "s3": 1, "mixed": 0},
+      "extra": {
+        "s1": 0,
+        "s2": 8,
+        "s3": 1,
+        "mixed": 0
+      },
       "notes": "Exact vector bar sum for 2016; partially overlaps macklin_2017 cutoff (Jul 2016)."
     },
     {
@@ -392,7 +512,7 @@
       "age_label_raw": "2017 (all ages)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "year_serotype_2017_2019",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "digitized_from_figure_exact",
       "cases_n": 1,
       "denominator_type": "case_only_no_denom",
@@ -410,7 +530,7 @@
       "age_label_raw": "2017 (all ages)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "year_serotype_2017_2019",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "digitized_from_figure_exact",
       "cases_n": 1,
       "denominator_type": "case_only_no_denom",
@@ -428,7 +548,7 @@
       "age_label_raw": "2017 (all ages)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "year_serotype_2017_2019",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "digitized_from_figure_exact",
       "cases_n": 5,
       "denominator_type": "case_only_no_denom",
@@ -446,7 +566,7 @@
       "age_label_raw": "2018 (all ages)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "year_serotype_2017_2019",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "digitized_from_figure_exact",
       "cases_n": 8,
       "denominator_type": "case_only_no_denom",
@@ -464,7 +584,7 @@
       "age_label_raw": "2018 (all ages)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "year_serotype_2017_2019",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "digitized_from_figure_exact",
       "cases_n": 6,
       "denominator_type": "case_only_no_denom",
@@ -482,7 +602,7 @@
       "age_label_raw": "2019 (all ages)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "year_serotype_2017_2019",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "digitized_from_figure_exact",
       "cases_n": 2,
       "denominator_type": "case_only_no_denom",
@@ -500,7 +620,7 @@
       "age_label_raw": "2019 (all ages)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "year_serotype_2017_2019",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "digitized_from_figure_exact",
       "cases_n": 1,
       "denominator_type": "case_only_no_denom",
@@ -518,13 +638,70 @@
       "age_label_raw": "2019 (all ages)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "year_serotype_2017_2019",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "digitized_from_figure_exact",
       "cases_n": 4,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Figure & Table 2",
       "notes": "Non-overlapping post-switch update (2019 iVDPV3; matches Table 2 exact count)."
+    },
+    {
+      "obs_id": "mk20_afp_yes",
+      "setting_id": "macklin2020_who_ivdpv_global",
+      "parent_obs_id": "mk20_total_1961_2019",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "all ages",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "afp_status_1961_2019",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 95,
+      "denominator_value": "NA",
+      "denominator_type": "case_only_no_denom",
+      "case_share_pct": 63.8,
+      "is_primary_extract": "TRUE",
+      "locator": "p.914 (PDF p.2), Table 1",
+      "notes": "Canonical cumulative 1961-2019 WHO iVDPV registry AFP cases (excludes 51 non-AFP carriers and 3 unknown per QC11/QC13)."
+    },
+    {
+      "obs_id": "mk20_afp_no",
+      "setting_id": "macklin2020_who_ivdpv_global",
+      "parent_obs_id": "mk20_total_1961_2019",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "unaffected_control",
+      "age_label_raw": "all ages",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "afp_status_1961_2019",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 51,
+      "denominator_value": "NA",
+      "denominator_type": "case_only_no_denom",
+      "case_share_pct": 34.2,
+      "is_primary_extract": "TRUE",
+      "locator": "p.914 (PDF p.2), Table 1",
+      "notes": "Non-paralytic (non-AFP) iVDPV excretors; kept non-canonical per QC11/QC13."
+    },
+    {
+      "obs_id": "mk20_afp_unk",
+      "setting_id": "macklin2020_who_ivdpv_global",
+      "parent_obs_id": "mk20_total_1961_2019",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "combined_clinical",
+      "age_label_raw": "all ages",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "afp_status_1961_2019",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 3,
+      "denominator_value": "NA",
+      "denominator_type": "case_only_no_denom",
+      "case_share_pct": 2.0,
+      "is_primary_extract": "TRUE",
+      "locator": "p.914 (PDF p.2), Table 1",
+      "notes": "Unknown AFP status in WHO iVDPV registry; kept non-canonical per QC11/QC13."
     }
   ],
   "human_serology": [],

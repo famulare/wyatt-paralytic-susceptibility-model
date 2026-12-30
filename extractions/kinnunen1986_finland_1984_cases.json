@@ -225,28 +225,26 @@
       "notes": "Unique regional breakdown of the 9 paralytic cases (5 South + 1 Middle + 3 North = 9). Non-canonical."
     }
   ],
-  "human_serology": [],
-  "virological_surveillance_and_shedding": [
+  "human_serology": [
     {
-      "viro_id": "fi84_kin_csf_nt_ratio_5",
+      "sero_id": "fi84_kin_csf_nt_ratio_5",
       "setting_id": "fi_national_1984_1985_kinnunen_cases",
-      "target_agent": "PV3",
-      "metric_type": "positive_case_isolates",
+      "serotype_tested": "PV3",
+      "metric_type": "fourfold_rise_rate",
       "timing_relative_to_outbreak": "acute",
-      "specimen_type": "csf_isolation",
-      "assay_method": "CSF/serum PV3 neutralizing antibody ratio (normal <=1:100)",
-      "age_label_raw": "paralytic cases with suitable paired CSF/serum",
-      "n_positive": 5,
+      "assay_method": "Paired serum/CSF microneutralization titer ratio (>=4-fold reduction)",
+      "n_event": 5,
       "n_tested": 5,
       "reported_pct": 100.0,
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "sampling_design_note": "Increased CSF/serum PV3 NT ratio observed in all 5 patients with suitable specimens (including Case 2 ratio 1:16 and Case 9 ratio 1:4).",
       "is_primary_extract": "TRUE",
       "locator": "pp.16-18 (PDF pp.3-5),Table I",
-      "notes": "Corroborates hovi_1986_finland_lancet note of 5/5 elevated CSF PV3 antibody in 1984 paralytic cases. Coded under csf_isolation specimen enum for intrathecal diagnostic marker."
+      "notes": "Moved from virological_surveillance_and_shedding during W4QC: intrathecal neutralizing antibody ratio >=4-fold reduced (0/105 CSF virus isolations in Finland 1984-85 per Hovi 1986).",
+      "age_label_raw": "paralytic cases tested (n=5)"
     }
   ],
+  "virological_surveillance_and_shedding": [],
   "human_cofactors_and_ve": [],
   "case_line_lists": [
     {
@@ -263,7 +261,7 @@
       "marker_or_seq_summary": "Serum NT PV3 rise 64 to 2048",
       "residual_outcome": "7 mo: moderate paresis of right leg",
       "pid_or_cofactor": "NA",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.16-18 (PDF pp.3-5),Table I",
       "extra": {
         "onset_month_yr": "8/84",
@@ -287,7 +285,7 @@
       "marker_or_seq_summary": "CSF NT 32, serum NT 512 (ratio 1:16); CSF leukocytes 157x10^6/l; ENMG consistent with polio",
       "residual_outcome": "7 mo: proximal weakness right leg, atrophy left calf muscles",
       "pid_or_cofactor": "NA",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.16-18 (PDF pp.3-5),Table I",
       "extra": {
         "onset_month_yr": "9/84",
@@ -311,7 +309,7 @@
       "marker_or_seq_summary": "Stool PV3+; serum NT PV3 rise 32 to 256",
       "residual_outcome": "Severe tetraparesis and respiratory paralysis; died 1/85 (VF during anaesthesia induction for tracheostomy repair)",
       "pid_or_cofactor": "NA",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.16-17 (PDF pp.3-4),Table I",
       "extra": {
         "onset_month_yr": "10/84",
@@ -334,7 +332,7 @@
       "marker_or_seq_summary": "Stool PV3+; 1-mo serum NT PV3=128 (PV1=8, PV2=64); no early serum",
       "residual_outcome": "5 mo: mild weakness of left leg",
       "pid_or_cofactor": "NA",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.16-17 (PDF pp.3-4),Table I",
       "extra": {
         "onset_month_yr": "10/84",
@@ -358,7 +356,7 @@
       "marker_or_seq_summary": "Stool PV3+",
       "residual_outcome": "4 mo: proximal weakness and atrophy of the leg",
       "pid_or_cofactor": "NA",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.16-17 (PDF pp.3-4),Table I",
       "extra": {
         "onset_month_yr": "11/84",
@@ -381,7 +379,7 @@
       "marker_or_seq_summary": "Stool PV3+; serum NT PV3 rise 64 to 128 in 8 d",
       "residual_outcome": "4 mo: moderate paraparesis, moves in a wheel chair",
       "pid_or_cofactor": "pregnant at onset (normal delivery 2/85)",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.16-17 (PDF pp.3-4),Table I",
       "extra": {
         "onset_month_yr": "11/84",
@@ -404,7 +402,7 @@
       "marker_or_seq_summary": "Stool PV3+; 1-mo serum NT PV3=3000; ENMG consistent with polio",
       "residual_outcome": "4 mo: mild weakness of the arm, slight ulnar atrophy",
       "pid_or_cofactor": "NA",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.16-17 (PDF pp.3-4),Table I",
       "extra": {
         "onset_month_yr": "11/84",
@@ -427,7 +425,7 @@
       "marker_or_seq_summary": "Stool PV3+; serum NT PV3 rise 32 to 256",
       "residual_outcome": "4 mo: respiratory paralysis, severe paralysis of arms",
       "pid_or_cofactor": "Hodgkin's disease gr. II A since 1981; cytostatic treatment 1984",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.16-17 (PDF pp.3-4),Table I",
       "extra": {
         "onset_month_yr": "12/84",
@@ -450,7 +448,7 @@
       "marker_or_seq_summary": "CSF NT 128, serum NT 512 (ratio 1:4); CSF leukocytes 306x10^6/l (97% lymphocytes); ENMG consistent with polio",
       "residual_outcome": "3 mo: slight asymmetric paraparesis",
       "pid_or_cofactor": "cerebellar ataxia noted in adult patient",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.16-17 (PDF pp.3-4),Table I",
       "extra": {
         "onset_month_yr": "1/85",

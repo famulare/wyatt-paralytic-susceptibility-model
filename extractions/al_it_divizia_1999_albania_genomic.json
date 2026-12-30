@@ -51,7 +51,14 @@
         },
         "bio_safety_framing": "Non-procedural epidemiological and aggregate molecular-divergence summary only; raw nucleotide alignments (Figs. 1-2), primer sequences, ultrafiltration, plaque, and RT-PCR protocols omitted.",
         "digitizable_figures": [
-          "Fig. 4 (p.6/j.p.3538): Albania district case-count maps for May, July, and September 1996 (index dots for Lac in May, Durres and Berat in July; no district name labels for remaining districts)"
+          {
+            "figure_id": "Fig. 4",
+            "page": "p. 3538 (PDF p. 6)",
+            "kind": "empirical_count_map",
+            "what_is_plotted": "Albania district case-count maps for May, July, and September 1996 (index dots for Lac in May, Durres and Berat in July; no district labels for remaining districts)",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": false
+          }
         ],
         "bucket4_figures": [
           "Fig. 1 (p.3/j.p.3535): 5-UTR nucleotide alignment (excluded per non-procedural framing)",
@@ -157,7 +164,12 @@
       "extra": {
         "total_enterovirus_pfu_per_l": "10^3 to 10^4",
         "water_volume_l": 10,
-        "isolates": ["Lana A (Sabin2 nt481 A->G)", "Lana B (Sabin2 nt481 A->G / WPV1 recomb)", "Lana C (WPV1)", "Lana D (WPV1)"]
+        "isolates": [
+          "Lana A (Sabin2 nt481 A->G)",
+          "Lana B (Sabin2 nt481 A->G / WPV1 recomb)",
+          "Lana C (WPV1)",
+          "Lana D (WPV1)"
+        ]
       },
       "notes": "4 poliovirus isolates characterized from environmental water sample."
     },
@@ -202,7 +214,10 @@
       "residual_outcome": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,Fig. 3 (j.pp.3535-3537)",
-      "extra": { "district_pair": "Durres or Berat", "note_on_mapping": "Text describes 22-yr MOPV case first and 17-yr TOPV case second without explicitly pairing isolate IDs AFP6 and AFP8." },
+      "extra": {
+        "district_pair": "Durres or Berat",
+        "note_on_mapping": "Text describes 22-yr MOPV case first and 17-yr TOPV case second without explicitly pairing isolate IDs AFP6 and AFP8."
+      },
       "notes": "Unique clinical-virological pair detail; mapping between first/second patient text and AFP6/AFP8 IDs is inferred rather than explicitly stated."
     },
     {
@@ -221,7 +236,10 @@
       "residual_outcome": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,Fig. 3 (j.pp.3535-3537)",
-      "extra": { "district_pair": "Durres or Berat", "note_on_mapping": "Text describes 22-yr MOPV case first and 17-yr TOPV case second without explicitly pairing isolate IDs AFP6 and AFP8." },
+      "extra": {
+        "district_pair": "Durres or Berat",
+        "note_on_mapping": "Text describes 22-yr MOPV case first and 17-yr TOPV case second without explicitly pairing isolate IDs AFP6 and AFP8."
+      },
       "notes": "Unique clinical-virological pair detail; mapping between first/second patient text and AFP6/AFP8 IDs is inferred rather than explicitly stated."
     }
   ],
@@ -238,7 +256,12 @@
       "marker_summary": "Sabin-like PV2: 5-UTR 96% similar to Sabin 2 (P712,ch,2ab) with nt 481 A->G; VP1 99% nt (p.3537) / 100% aa identity to Sabin 2 (p.3538 summary erroneously prints 96% for both)",
       "is_primary_extract": "TRUE",
       "locator": "pp.2,5-6 (j.pp.3534,3537-3538)",
-      "extra": { "source_matrix": "environmental_water", "utr5_homology_sabin2_pct": 96.0, "vp1_homology_sabin2_pct_results": 99.0, "nt481_status": "G_revertant" },
+      "extra": {
+        "source_matrix": "environmental_water",
+        "utr5_homology_sabin2_pct": 96.0,
+        "vp1_homology_sabin2_pct_results": 99.0,
+        "nt481_status": "G_revertant"
+      },
       "notes": "vp1_pct_divergence=1.0 reflects 99% homology to Sabin 2 in Results p.3537."
     },
     {
@@ -253,7 +276,14 @@
       "marker_summary": "Intertypic Sabin 2/WPV1 recombinant: 5-UTR Sabin 2-like with nt 481 A->G; VP1 98% nt homologous to Albanian WPV1 (POV7966-9), 80% nt / 95% aa to Mahoney",
       "is_primary_extract": "TRUE",
       "locator": "pp.2,5-6 (j.pp.3534,3537-3538)",
-      "extra": { "source_matrix": "environmental_water", "recombinant_type": "Sabin2_5UTR_WPV1_VP1", "vp1_homology_alb_wpv1_pct": 98.0, "vp1_homology_mahoney_nt_pct": 80.0, "vp1_homology_mahoney_aa_pct": 95.0, "nt481_status": "G_revertant" },
+      "extra": {
+        "source_matrix": "environmental_water",
+        "recombinant_type": "Sabin2_5UTR_WPV1_VP1",
+        "vp1_homology_alb_wpv1_pct": 98.0,
+        "vp1_homology_mahoney_nt_pct": 80.0,
+        "vp1_homology_mahoney_aa_pct": 95.0,
+        "nt481_status": "G_revertant"
+      },
       "notes": "vp1_pct_divergence=2.0 reflects 98% homology to epidemic Albanian WPV1 (POV7966-9). This is the environmental Sabin 2/WPV1 recombinant referenced (with a likely ref-number swap) in al_it_marturano_2002_albania_74."
     },
     {
@@ -268,7 +298,13 @@
       "marker_summary": "Environmental WPV1: VP1 98% nt homologous to POV7966-9 and 80% nt / 95% aa to Mahoney; 5-UTR closest BLAST match to PV3 URSS/87 (L76413, E=e^-128) and PV1 Hong Kong/81 (L76402, E=e^-113)",
       "is_primary_extract": "TRUE",
       "locator": "pp.2,5-6 (j.pp.3534,3537-3538)",
-      "extra": { "source_matrix": "environmental_water", "vp1_homology_alb_wpv1_pct": 98.0, "vp1_homology_mahoney_nt_pct": 80.0, "vp1_homology_mahoney_aa_pct": 95.0, "note_marturano_2002": "Later shown by Marturano 2002 to match 1995 Pakistan WPV1 donor 5-UTR directly" },
+      "extra": {
+        "source_matrix": "environmental_water",
+        "vp1_homology_alb_wpv1_pct": 98.0,
+        "vp1_homology_mahoney_nt_pct": 80.0,
+        "vp1_homology_mahoney_aa_pct": 95.0,
+        "note_marturano_2002": "Later shown by Marturano 2002 to match 1995 Pakistan WPV1 donor 5-UTR directly"
+      },
       "notes": "Authors initially interpreted 5-UTR match to URSS/87 and Hong Kong/81 as possible local wild PV1/PV3 circulation; Marturano 2002 later demonstrated direct Pakistan 1995 importation."
     },
     {
@@ -283,7 +319,12 @@
       "marker_summary": "Human AFP WPV1: VP1 98% nt homologous to POV7966-9 and 80% nt / 95% aa to Mahoney",
       "is_primary_extract": "TRUE",
       "locator": "pp.5-6 (j.pp.3537-3538)",
-      "extra": { "source_matrix": "human_stool_afp", "vp1_homology_alb_wpv1_pct": 98.0, "vp1_homology_mahoney_nt_pct": 80.0, "vp1_homology_mahoney_aa_pct": 95.0 },
+      "extra": {
+        "source_matrix": "human_stool_afp",
+        "vp1_homology_alb_wpv1_pct": 98.0,
+        "vp1_homology_mahoney_nt_pct": 80.0,
+        "vp1_homology_mahoney_aa_pct": 95.0
+      },
       "notes": "Confirms linkage of unclassifiable Durres/Berat AFP isolates to the epidemic WPV1 cluster and environmental Lana C/D isolates."
     }
   ],

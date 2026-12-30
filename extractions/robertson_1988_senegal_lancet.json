@@ -31,9 +31,21 @@
       "extra": {
         "journal_citation": "Lancet. 1988 Apr 23;331(8591):897-899",
         "coverage_surveys_table_iii_may_1986_12_35mo": {
-          "Kolda": {"ge1_dose_pct": 45, "ge2_dose_pct": 27, "n_approx": 210},
-          "Sedhiou": {"ge1_dose_pct": 44, "ge2_dose_pct": 26, "n_approx": 210},
-          "Velingara": {"ge1_dose_pct": 54, "ge2_dose_pct": 28, "n_approx": 210}
+          "Kolda": {
+            "ge1_dose_pct": 45,
+            "ge2_dose_pct": 27,
+            "n_approx": 210
+          },
+          "Sedhiou": {
+            "ge1_dose_pct": 44,
+            "ge2_dose_pct": 26,
+            "n_approx": 210
+          },
+          "Velingara": {
+            "ge1_dose_pct": 54,
+            "ge2_dose_pct": 28,
+            "n_approx": 210
+          }
         },
         "clinical_outcome_cases_gt_12mo_pct": {
           "unable_to_walk": 44,
@@ -59,7 +71,7 @@
         "digitizable_figures": [
           {
             "figure_id": "Fig_2",
-            "page": 2,
+            "page": "PDF p. 2",
             "kind": "empirical_scatter_or_coordinate_plot",
             "what_is_plotted": "Monthly histogram of 89 confirmed paralytic polio cases in Kolda region, Apr 1986 to Feb 1987 (y-axis 0-30, ticks every 5)",
             "has_table_equivalent": false,
@@ -96,7 +108,7 @@
         "digitizable_figures": [
           {
             "figure_id": "Fig_1",
-            "page": 1,
+            "page": "PDF p. 1",
             "kind": "empirical_scatter_or_coordinate_plot",
             "what_is_plotted": "Monthly histogram of reported paralytic polio cases in Senegal, Feb 1986 to May 1987 (645 of 676 cases with known onset month; y-axis 0-250, ticks every 50)",
             "has_table_equivalent": false,
@@ -162,7 +174,7 @@
       "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "NA",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 676,
       "deaths_n": "NA",

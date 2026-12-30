@@ -51,7 +51,7 @@
           "Cited by macklin_2017_who_ivdpv_registry (Ref 18) and macklin_2020_ivdpv_mmwr (Ref 5)"
         ]
       },
-      "notes": "No individual site reports from Refs 27-29 are currently extracted separately in extractions/. Note Sri Lanka iVDPV1/2/3 prolonged excretor had paralysis at diagnosis (Results p.3) contrasting with Abstract p.1 and Discussion p.4 statements."
+      "notes": "No individual site reports from Refs 27-29 are currently extracted separately in extractions/. Note Sri Lanka iVDPV (type 2 or 3) prolonged excretor had paralysis at diagnosis (Results p.3) contrasting with Abstract p.1 and Discussion p.4 statements."
     }
   ],
   "vaccine_formulations": [],
@@ -102,7 +102,12 @@
       "denominator_type": "pid_patients_screened",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 1",
-      "extra": {"country": "China", "cvid_enrolled_n": 22, "ivdpv_n": 0, "gt6mo_n": 0},
+      "extra": {
+        "country": "China",
+        "cvid_enrolled_n": 22,
+        "ivdpv_n": 0,
+        "gt6mo_n": 0
+      },
       "notes": "Screening yield (non-paralytic cohort); kept is_canonical_partition=FALSE per QC11 because outcome is poliovirus excretion screening rather than paralytic disease."
     },
     {
@@ -124,7 +129,12 @@
       "denominator_type": "pid_patients_screened",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 1",
-      "extra": {"country": "Russia", "cvid_enrolled_n": 27, "ivdpv_n": 0, "gt6mo_n": 0},
+      "extra": {
+        "country": "Russia",
+        "cvid_enrolled_n": 27,
+        "ivdpv_n": 0,
+        "gt6mo_n": 0
+      },
       "notes": "Zero excretors identified among 136 enrolled PID patients (27 CVID)."
     },
     {
@@ -146,7 +156,12 @@
       "denominator_type": "pid_patients_screened",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 1",
-      "extra": {"country": "Tunisia", "cvid_enrolled_n": 14, "ivdpv_n": 0, "gt6mo_n": 0},
+      "extra": {
+        "country": "Tunisia",
+        "cvid_enrolled_n": 14,
+        "ivdpv_n": 0,
+        "gt6mo_n": 0
+      },
       "notes": "6/82 PID patients excreted Sabin-like poliovirus; 0 iVDPV, 0 >6 mo."
     },
     {
@@ -168,7 +183,12 @@
       "denominator_type": "pid_patients_screened",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 1",
-      "extra": {"country": "Philippines", "cvid_enrolled_n": 6, "ivdpv_n": 0, "gt6mo_n": 0},
+      "extra": {
+        "country": "Philippines",
+        "cvid_enrolled_n": 6,
+        "ivdpv_n": 0,
+        "gt6mo_n": 0
+      },
       "notes": "1/70 PID patients excreted poliovirus; 0 iVDPV, 0 >6 mo."
     },
     {
@@ -190,7 +210,12 @@
       "denominator_type": "pid_patients_screened",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 1",
-      "extra": {"country": "Sri Lanka", "cvid_enrolled_n": 13, "ivdpv_n": 2, "gt6mo_n": 1},
+      "extra": {
+        "country": "Sri Lanka",
+        "cvid_enrolled_n": 13,
+        "ivdpv_n": 2,
+        "gt6mo_n": 1
+      },
       "notes": "5/51 PID patients excreted poliovirus, including both iVDPV cases (1 CVID >6 mo paralyzed at diagnosis; 1 SCID who died after 1 positive sample)."
     },
     {
@@ -212,7 +237,12 @@
       "denominator_type": "pid_patients_screened",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 1",
-      "extra": {"country": "Iran", "cvid_enrolled_n": 16, "ivdpv_n": 0, "gt6mo_n": 0},
+      "extra": {
+        "country": "Iran",
+        "cvid_enrolled_n": 16,
+        "ivdpv_n": 0,
+        "gt6mo_n": 0
+      },
       "notes": "1/43 PID patients excreted poliovirus; 0 iVDPV, 0 >6 mo."
     },
     {
@@ -234,7 +264,12 @@
       "denominator_type": "pid_patients_screened",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 1",
-      "extra": {"country": "Bangladesh", "cvid_enrolled_n": 0, "ivdpv_n": 0, "gt6mo_n": 0},
+      "extra": {
+        "country": "Bangladesh",
+        "cvid_enrolled_n": 0,
+        "ivdpv_n": 0,
+        "gt6mo_n": 0
+      },
       "notes": "1/13 PID patients excreted poliovirus; 0 CVID enrolled, 0 iVDPV, 0 >6 mo."
     },
     {
@@ -373,7 +408,12 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1, p.3 Tables 1-2",
-      "extra": {"median_duration_mo": 1, "range_duration_mo_table2": "1-8", "range_duration_text": "<1-8", "single_sample_positive_n": 5},
+      "extra": {
+        "median_duration_mo": 1,
+        "range_duration_mo_table2": "1-8",
+        "range_duration_text": "<1-8",
+        "single_sample_positive_n": 5
+      },
       "notes": "17/562 (3.02%, printed 3%) shed poliovirus; median shedding 1 mo (30 d proxy). Marginal total of country-level rows."
     },
     {
@@ -519,7 +559,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Results & Table 1",
-      "extra": {"ci95_lo_pct": 0.0, "ci95_hi_pct": 0.53},
+      "extra": {
+        "ci95_lo_pct": 0.0,
+        "ci95_hi_pct": 0.53
+      },
       "notes": "1/562 (0.18%, 95% CI 0%-0.53%) prolonged excretor (>6 mo); 0 chronic (>5 yr)."
     },
     {
@@ -537,7 +580,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Results",
-      "extra": {"ci95_lo_pct": 0.0, "ci95_hi_pct": 2.97},
+      "extra": {
+        "ci95_lo_pct": 0.0,
+        "ci95_hi_pct": 2.97
+      },
       "notes": "1/98 (1%, printed 95% CI 0%-2.97%) CVID patients excreted >6 mo."
     },
     {

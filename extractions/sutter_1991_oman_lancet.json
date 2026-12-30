@@ -222,7 +222,7 @@
       "cases_n": 2,
       "denominator_value": 7194,
       "denominator_type": "resident_population",
-      "reported_rate_per_100k": 27.8,
+      "reported_rate_per_100k": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.718-719,Table IV,Fig.2",
       "extra": {
@@ -251,7 +251,7 @@
       "cases_n": 1,
       "denominator_value": 9386,
       "denominator_type": "resident_population",
-      "reported_rate_per_100k": 10.7,
+      "reported_rate_per_100k": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.718-719,Table IV,Fig.2",
       "extra": {
@@ -280,7 +280,7 @@
       "cases_n": 8,
       "denominator_value": 10061,
       "denominator_type": "resident_population",
-      "reported_rate_per_100k": 79.5,
+      "reported_rate_per_100k": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.718-719,Table IV,Fig.2",
       "extra": {
@@ -309,7 +309,7 @@
       "cases_n": 3,
       "denominator_value": 6126,
       "denominator_type": "resident_population",
-      "reported_rate_per_100k": 49.0,
+      "reported_rate_per_100k": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.718-719,Table IV,Fig.2",
       "extra": {
@@ -339,7 +339,7 @@
       "cases_n": 0,
       "denominator_value": 1068,
       "denominator_type": "resident_population",
-      "reported_rate_per_100k": 0.0,
+      "reported_rate_per_100k": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.718-719,Table IV,Fig.2",
       "extra": {
@@ -683,7 +683,7 @@
       "age_label_raw": "9-18 mo (Rustaq I + Khasab I, Jan-Feb 1989)",
       "age_min_yr": 0.75,
       "age_max_yr": 1.5,
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "subcohort_label": "pv1_controls_early_gmt",
       "n_tested": 70,
       "gmt": 617.0,
@@ -702,7 +702,7 @@
       "age_label_raw": "9-18 mo (Rustaq II + Khasab II, 7-12 mo post-outbreak)",
       "age_min_yr": 0.75,
       "age_max_yr": 1.5,
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "subcohort_label": "pv1_controls_late_gmt",
       "n_tested": 70,
       "gmt": 243.0,
@@ -1075,6 +1075,18 @@
       "recomputed_or_alt_value": "300 - 831 = -531 (likely rounding of unrounded susceptible estimate 831.x)",
       "resolution_status": "documented_source_erratum",
       "locator": "p.718,Table IV"
+    },
+    {
+      "disc_id": "om91_disc_t4_capital_rate_rounding",
+      "evidence_unit_id": "om_national_1988_1989_wpv1",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "om91_t4_capital",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "Capital 9-23 mo attack rate 6/100 000 printed in text p.718 (Batinah 117/100 000; overall 57/100 000)",
+      "recomputed_or_alt_value": "Table IV 1 / 15,850 = 6.31 per 100,000 (5.15% integer-rounding difference; Batinah 26/22,314 = 116.52; overall 41/71,999 = 56.95)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.718 text vs Table IV",
+      "notes": "Authors rounded verbatim regional attack rates to integers in p.718 prose."
     }
   ]
 }

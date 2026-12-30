@@ -23,7 +23,7 @@
       "breastfeeding_note": "NA",
       "routine_vaccine_era": "opv_gt98pct_coverage_belarus",
       "endemicity_class": "controlled_opv",
-      "population_total": 154,
+      "population_total": "NA",
       "case_definition_summary": "Recipient VAPP child (onset 21 d post-OPV) yielding tripartite Sabin 3/Sabin 2/Sabin 1 capsid recombinant (strain 31043), plus cross-sectional neutralization comparison in n=154 Belarus sera",
       "ascertainment_note": "National Polio Laboratory Belarus VAPP isolate collection sent to NIBSC UK for phenotypic, antigenic, TgPVR21 neurovirulence, and human serum neutralization testing",
       "locator": "pp.1-7 (j.pp.10921-10927)",
@@ -38,12 +38,11 @@
         "digitizable_figures": [
           {
             "figure_id": "Fig. 3A",
-            "page": 6,
-            "bucket": 3,
-            "plot_type": "paired_dot_scatter_plot",
-            "description": "Individual neutralization titer ratios (Sabin 3 / recombinant 31043) across 154 Belarus human sera",
-            "x_axis": "Human serum (154 individual sera, arbitrary ordering, unlabeled ticks)",
-            "y_axis": "Neutralization titre ratio Sabin 3 / 31043 (log2 ratio scale with ticks <0.25, 0.25, 0.5, 1.0, 2.0, 4.0, >8.0; dashed line at 1.0)"
+            "page": "p. 10926 (PDF p. 6)",
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Individual neutralization titer ratios (Sabin 3 / recombinant 31043) across 154 Belarus human sera; x-axis: Human serum (154 sera, arbitrary order, unlabeled ticks); y-axis: Neutralisation titre ratio Sabin 3/31043 (log2 ratio scale with ticks <0.25, 0.25, 0.5, 1.0, 2.0, 4.0, >8.0; dashed reference line at 1.0)",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
           }
         ],
         "bucket4_figures": [
@@ -118,7 +117,12 @@
         "gmt_scale": "log2_reciprocal_dilution",
         "gmt_se_log2": 0.13,
         "gmt_linear_equiv": 18.0,
-        "titer_bins_n": {"<8": 9, "8-16": 75, "16-64": 53, ">64": 17},
+        "titer_bins_n": {
+          "<8": 9,
+          "8-16": 75,
+          "16-64": 53,
+          ">64": 17
+        },
         "paired_comparison_p": "<0.001 vs recombinant 31043"
       },
       "notes": "Sum of bins >=1:8: 75+53+17=145/154 (94.2%). GMT is log2 reciprocal dilution (4.17 +/- 0.13 SE; 2^4.17 = 18.0)."
@@ -134,7 +138,7 @@
       "age_label_raw": "0-65 yr (Belarus, 3 regions)",
       "age_min_yr": 0.0,
       "age_max_yr": 65.0,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "belarus_154_vs_recombinant_31043",
       "value_provenance": "arithmetic_sum_of_printed",
       "n_event": 114,
@@ -142,13 +146,18 @@
       "reported_pct": 74.0,
       "gmt": 3.4,
       "sampling_design_note": "Same 154 paired Belarus sera tested against capsid recombinant 31043",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "pp.5-6,Fig.3B",
       "extra": {
         "gmt_scale": "log2_reciprocal_dilution",
         "gmt_se_log2": 0.13,
         "gmt_linear_equiv": 10.56,
-        "titer_bins_n": {"<8": 40, "8-16": 71, "16-64": 31, ">64": 12},
+        "titer_bins_n": {
+          "<8": 40,
+          "8-16": 71,
+          "16-64": 31,
+          ">64": 12
+        },
         "paired_comparison_p": "<0.001 vs Sabin 3"
       },
       "notes": "Sum of bins >=1:8: 71+31+12=114/154 (74.0%). Significantly lower neutralizing activity vs 31043 than Sabin 3 (P<0.001). GMT is log2 reciprocal dilution (3.40 +/- 0.13 SE; 2^3.40 = 10.6)."
