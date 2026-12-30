@@ -1,0 +1,280 @@
+{
+  "schema_version": "2.3",
+  "source_id": "shulman_2014_israel_silent_wpv1_jid",
+  "pdf_sha256": "81c7ee848490067b776744b0d3c64733cf34c404409d7e095ec3887900109776",
+  "pdf_page_count": 11,
+  "visual_verified": true,
+  "verification_method": "Visual inspection of all 11 PDF pages at high resolution (rendered page images); cross-checked 2013 totals and vaccination phase history against companion rapid report anis_2013_israel_silent_wpv1.",
+  "study_settings": [
+    {
+      "setting_id": "shulman_2014_il_2013_2014_silent_wpv1",
+      "evidence_unit_id": "il_national_2013_2014_silent_wpv1",
+      "geography": "Israel (national; epicenter in Bedouin communities of Southern district including Rahat and Beer Sheva)",
+      "country_iso3": "ISR",
+      "year_start": 2013,
+      "year_end": 2014,
+      "setting_type": "post_elimination_importation",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV1 (WPV1-SOAS R3A)",
+      "serotype_typing_method": "Environmental sewage virus isolation, VP1 capsid phylogenetic analysis, and strain-specific qRT-PCR",
+      "prior_immunity_context": "Exclusive eIPV schedule since 2005 (2, 4, 6, 12 mo plus 7 y booster; >90 pct coverage, >95 pct cited p. 1). Nine birth cohorts vaccinated exclusively with IPV. Earlier phases: 1957-1960 IPV (75-90 pct); 1961-1981 OPV (81-91 pct); 1982-1987 parallel 3 programs (12 of 14 districts OPV, 2 of 14 eIPV); 1989-2005 combined eIPV/OPV (3 doses each by 18 mo plus 6-7 y IPV booster).",
+      "maternal_antibody_status": "unknown",
+      "routine_vaccine_era": "Exclusive eIPV since 2005; combined eIPV/OPV 1989-2005",
+      "endemicity_class": "post_elimination",
+      "case_definition_summary": "Silent sustained WPV1-SOAS transmission detected by routine and intensified environmental surveillance (epi week 1 2013 through epi week 17 2014), with stool surveys, serosurveys, and enhanced AFP surveillance.",
+      "ascertainment_note": "Routine surveillance since 1989 covered 11-15 monthly sites (30-40 pct of national population); expanded to weekly sampling at positive sites, peaking at 43 sites in 1 week (week of 4 Aug 2013). No paralytic polio cases reported through early 2014. Data extend companion report anis_2013.",
+      "locator": "pp. 1-10 (S304-S313, Figures 1-3, Table 1)",
+      "visual_verified": "TRUE",
+      "extra": {
+        "companion_report_overlap": "Extends anis_2013_israel_silent_wpv1 under il_national_2013_2014_silent_wpv1 through epi week 17 of 2014; finalized 2013 bOPV SIA counts supersede anis_2013 interim Sep 2013 counts.",
+        "rahat_stp_catchment_population": {
+          "rahat_city": 53600,
+          "givot_bar": 400,
+          "mishmar_hanegev": 1000,
+          "total": 55000
+        },
+        "peak_weekly_sites_sampled_aug4_2013": 43,
+        "bopv_sia_2013_coverage": {
+          "national_week41_vaccinated_approx": 870000,
+          "national_cumulative_vaccinated": 902192,
+          "national_cumulative_eligible_u10": 1181604,
+          "national_cumulative_pct": 76,
+          "national_computed_pct": 76.35,
+          "southern_district_dose1_pct": 85,
+          "epicenter_bedouin_dose1_vaccinated": 50876,
+          "epicenter_bedouin_dose1_eligible_u10": 56695,
+          "epicenter_bedouin_dose1_pct": 90,
+          "epicenter_bedouin_computed_pct": 89.74,
+          "southern_district_dose2_of_vaccinated_pct": 51,
+          "live_vaccine_contraindications_pct": 4.3
+        },
+        "negev_bedouin_settlement_split": {
+          "in_7_towns_central_sewage_pct": 60,
+          "scattered_septic_tanks_pct": 40,
+          "main_reservoir_note": "IPV-vaccinated children aged <9 years (unpublished data, p. 8)"
+        },
+        "phylogeny_note": "WPV1-SOAS R3A most closely related to Pakistan endemic lineage and Dec 2012 Egypt sewage isolate; Israeli and EGY lineages diverged Sep 2012; 2 Israeli subbranches formed after Jan 2013 (complete capsid 2643 nt time-clock analysis, ref 25).",
+        "unpublished_phenotype_note": "NIBSC neurovirulence and antigenicity analyses (unpublished data, p. 8) indicated WPV1-SOAS phenotype was not exceptional; authors note antigenic profile changes may have aided silent transmission and slightly reduced neurovirulence may have contributed to absence of paralytic cases.",
+        "ongoing_serosurveys_note": "Two additional serosurveys described as ongoing on p. 8 (2012 pre- vs 2013 post-introduction in Bedouin children; mucosal IgA titers sent to RIVM).",
+        "digitizable_figures": [
+          {
+            "figure_id": "shulman_2014_fig2",
+            "page": 6,
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Categorical environmental surveillance matrix across Israel sewage treatment facilities (STF) and trunk lines (TL) by district (Ashkelon, Southern, Central, Tel Aviv, Jerusalem, Haifa, Northern, Golan) and epi week (2013 wk 1 through 2014 wk 17); cells encode WPV1-SOAS positive (direct/culture/both), WPV1 plus Sabin, Sabin only, aVDPV, negative, or no sample.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": false
+          },
+          {
+            "figure_id": "shulman_2014_fig3",
+            "page": 7,
+            "kind": "empirical_scatter_or_coordinate_plot",
+            "what_is_plotted": "Rahat sewage plant longitudinal time series (7 Dec 2012 to 2 Mar 2014): left axis 0.0-6.0 shows WPV1-SOAS plaque log10 PFU/L and qRT-PCR (50-Ct/ml/10) for WPV1-SOAS, Sabin 1, and Sabin 3 (shaded band 0-1 = between LOQ and LOD); right axis 0-100 pct shows cumulative bOPV 1st-dose coverage among Rahat children <10 y and 2nd-dose coverage among recipients.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ]
+      },
+      "notes": "J Infect Dis 2014;210(Suppl 1):S304-S314 (DOI: 10.1093/infdis/jiu294). Epi-only non-procedural framing: procedural PCR Ct/MS2 rules from Table 1 (p. 8) and assay protocols are omitted from structured tables."
+    },
+    {
+      "setting_id": "shulman_2014_il_1949_2012_background",
+      "evidence_unit_id": "il_national_2013_2014_silent_wpv1",
+      "geography": "Israel (historical epidemiological stages 1-6)",
+      "country_iso3": "ISR",
+      "year_start": 1949,
+      "year_end": 2012,
+      "setting_type": "national_surveillance",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV1",
+      "prior_immunity_context": "Stages 2-6 spanning pre-vaccine epidemics (1949-1960), IPV/OPV/combined eras, and polio-free period 1989-Q1 2013 with environmental detections of 1996 WPV1 and 3 immunodeficient VDPV1/VDPV2 excretors (1998-2014).",
+      "maternal_antibody_status": "unknown",
+      "routine_vaccine_era": "Phases 1-5 described p. 2 (S305)",
+      "endemicity_class": "transitional",
+      "ascertainment_note": "Secondary background review citing Swartz 2008 (ref 3) and prior environmental surveillance reports (refs 4-6).",
+      "locator": "pp. 1-2 (S304-S305)",
+      "visual_verified": "TRUE",
+      "notes": "Secondary citations marked is_primary_extract=FALSE and is_canonical_partition=FALSE."
+    }
+  ],
+  "vaccine_formulations": [
+    {
+      "formulation_id": "shulman_2014_vf_eipv",
+      "setting_id": "shulman_2014_il_2013_2014_silent_wpv1",
+      "strain_name": "Enhanced IPV (Mahoney type 1 vaccine reference)",
+      "serotype_stratum": "mixed_PV",
+      "formulation_type": "inactivated_injectable",
+      "schedule_note": "Exclusive routine schedule post-2005: 2, 4, 6, 12 months plus 7 years booster (>90 pct coverage). Also catch-up campaign in Rahat and surrounding areas (children 2 mo to 7 y) in 2013.",
+      "locator": "p. 2 (S305); p. 8 (S311); p. 9 (S312)",
+      "notes": "Routine IPV coverage exceeded 90 pct (abstract and p. 1 note >95 pct)."
+    },
+    {
+      "formulation_id": "shulman_2014_vf_bopv",
+      "setting_id": "shulman_2014_il_2013_2014_silent_wpv1",
+      "strain_name": "Sabin bivalent OPV (types 1 and 3)",
+      "serotype_stratum": "Sabin_bOPV_1_3",
+      "formulation_type": "liquid_bivalent",
+      "schedule_note": "2013 emergency SIA: Southern district started 5 Aug 2013, national expansion 18 Aug 2013; eligible children <10 y with >=1 prior IPV dose. 902,192/1,181,604 (76 pct) received dose 1 nationally; 51 pct of vaccinated in Southern district received dose 2.",
+      "locator": "p. 9 (S312)",
+      "notes": "bOPV selected over tOPV for safety considerations; live-vaccine contraindications affected 4.3 pct of children (pers. comm.)."
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "shulman_2014_obs_wpv1_paralytic_2013_2014",
+      "setting_id": "shulman_2014_il_2013_2014_silent_wpv1",
+      "serotype_stratum": "PV1",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (2013 through early 2014)",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1 abstract (S304); p. 4 (S307)",
+      "notes": "No paralytic poliomyelitis or AFP cases linked to WPV1-SOAS throughout 2013 and early 2014 (silent sustained transmission). Non-canonical because national population denominator is not printed and overlaps anis_2013."
+    },
+    {
+      "obs_id": "shulman_2014_obs_bg_stage2_1949_1960",
+      "setting_id": "shulman_2014_il_1949_2012_background",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages, 1949-1960 annual epidemic range (28.4-128.0 per 100k)",
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "resident_population",
+      "is_primary_extract": "FALSE",
+      "locator": "p. 1 (S304, citing ref 3)",
+      "extra": {
+        "reported_rate_per_100k_min": 28.4,
+        "reported_rate_per_100k_max": 128.0
+      },
+      "notes": "Multi-year range cited from Swartz 2008 (ref 3); no single point rate printed. Compare anis_2013 citing 1950 peak 129.4 per 100,000 mostly Jewish population."
+    },
+    {
+      "obs_id": "shulman_2014_obs_bg_stage6_1989_q1_2013",
+      "setting_id": "shulman_2014_il_1949_2012_background",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages, 1989-Q1 2013",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "FALSE",
+      "locator": "p. 2 (S305, citing refs 4-6)",
+      "notes": "Zero clinical cases during stage 6 (1989-Q1 2013), despite environmental detection of 1 WPV1 introduction (1996) and intermittent excretion presumably by 3 immunodeficient VDPV1/VDPV2 excretors (1998-2014)."
+    }
+  ],
+  "human_serology": [
+    {
+      "sero_id": "shulman_2014_sero_survey1_pv1_mahoney",
+      "setting_id": "shulman_2014_il_2013_2014_silent_wpv1",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "acute",
+      "assay_method": "serum neutralization (against IPV Mahoney type 1 vaccine strain)",
+      "cutoff_titer": "1:8 (implied from text comparing low-titer subset >1:8)",
+      "age_label_raw": "general population (Serosurvey #1)",
+      "row_granularity": "atomic_stratum",
+      "subcohort_label": "Serosurvey #1 (launched wk 27 per text / wk 26 per Fig 1)",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 400,
+      "sampling_design_note": "Population serosurvey cited to ICDC Hebrew report 2013 (ref 26, Bassal et al.); exact positive count not printed, only >98 pct.",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 5 Fig 1 (S308); p. 8 (S311, citing ref 26)",
+      "extra": {
+        "reported_pct_raw": ">98%",
+        "assay_strain": "Mahoney (IPV type 1 vaccine strain)"
+      },
+      "notes": "Reported as >98 pct neutralizing titers against Mahoney PV1 strain in n=400; exact numerator omitted rather than dropping the inequality bound."
+    },
+    {
+      "sero_id": "shulman_2014_sero_survey2_mahoney_vs_wpv1",
+      "setting_id": "shulman_2014_il_2013_2014_silent_wpv1",
+      "serotype_tested": "PV1",
+      "metric_type": "geometric_mean_titer",
+      "timing_relative_to_outbreak": "acute",
+      "assay_method": "comparative serum neutralization (Mahoney vaccine strain vs outbreak WPV1-SOAS)",
+      "cutoff_titer": "1:8",
+      "age_label_raw": "low-titer subset (Serosurvey #2)",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "Serosurvey #2: 23 sera with low titers to Mahoney strain",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 23,
+      "sampling_design_note": "Targeted low-titer subset comparing Mahoney PV1 vs circulating WPV1-SOAS (unpublished data, D. S.).",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 5 Fig 1 (S308); p. 8 (S311)",
+      "extra": {
+        "relative_titer_ratio_wpv1_vs_mahoney": "3-fold lower titer against WPV1 than Mahoney",
+        "qualitative_discordance": "Some sera with titers >1:8 against Mahoney had titers <1:8 against WPV1"
+      },
+      "notes": "Absolute GMTs and exact discordant counts not printed; demonstrates heterotypic neutralization gap between vaccine strain and WPV1-SOAS."
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "shulman_2014_viro_stool_survey1_design",
+      "setting_id": "shulman_2014_il_2013_2014_silent_wpv1",
+      "target_agent": "PV1",
+      "metric_type": "carriage_prevalence",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "assay_method": "Parallel WHO tissue-culture isolation (CDC) and qRT-PCR screening with isolation (CVL)",
+      "age_label_raw": "southern Israel asymptomatic residents (predominantly Bedouin children)",
+      "n_tested": 2594,
+      "sampling_design_note": "Stool survey #1 launched epi week 26 (Fig 1, p. 5) to estimate point prevalence of silent excretors in southern Israel; exact positive count and pct are NOT printed in this paper (cited as unpublished/separate report).",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 5 Fig 1 (S308); pp. 7-8 (S310-S311)",
+      "extra": {
+        "stool_survey2_weekly_n": "50-150 weekly starting wk 36 (Fig 1)",
+        "positivity_reported_in_paper": false
+      },
+      "notes": "Sample size n=2594 printed verbatim in Fig 1; text p. 8 notes main reservoir was IPV-vaccinated Bedouin children aged <9 y (unpublished data). No positive count fabricated."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "shulman_2014_disc_fig1_env8089",
+      "evidence_unit_id": "il_national_2013_2014_silent_wpv1",
+      "target_table": "study_settings",
+      "target_row_id": "shulman_2014_il_2013_2014_silent_wpv1",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Week 17: ENV #8089 & 99: L20B many plaques",
+      "recomputed_or_alt_value": "Week 15 collected ENV #8098 & 99 (consistent with p. 4 text: Be'er Sheva/Rahat samples)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 5 Fig 1 (S308)",
+      "notes": "Digit transposition typo (#8089 instead of #8098) in Figure 1 timeline label at epi week 17."
+    },
+    {
+      "disc_id": "shulman_2014_disc_serosurvey1_week",
+      "evidence_unit_id": "il_national_2013_2014_silent_wpv1",
+      "target_table": "human_serology",
+      "target_row_id": "shulman_2014_sero_survey1_pv1_mahoney",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Fig 1 (p. 5): Serosurvey #1 (n=400) placed at week 26",
+      "recomputed_or_alt_value": "Text (p. 8): Serosurvey (n=400) launched on week 27",
+      "resolution_status": "open_check_needed",
+      "locator": "p. 5 Fig 1 (S308) vs p. 8 text (S311)",
+      "notes": "One-week discrepancy between Figure 1 timeline tick and main text launch week for Serosurvey #1."
+    },
+    {
+      "disc_id": "shulman_2014_disc_schedule_vs_anis",
+      "evidence_unit_id": "il_national_2013_2014_silent_wpv1",
+      "target_table": "study_settings",
+      "target_row_id": "shulman_2014_il_2013_2014_silent_wpv1",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "Phase 3 (1982-1987): 2 of 14 health districts eIPV; Phase 4 (1989-2005): combined eIPV/OPV; 2013 bOPV1 902,192/1,181,604 (76 pct)",
+      "recomputed_or_alt_value": "anis_2013 reports 2 of 15 sub-districts IPV (1982-1988); combined IPV+OPV 1990-2004; interim bOPV1 ~750,000/1,200,000 (63 pct) as of 15 Sep 2013",
+      "resolution_status": "resolved_by_later_paper",
+      "locator": "p. 2 (S305); p. 9 (S312) vs anis_2013 pp. 1, 4",
+      "notes": "Historical phase boundary differences and expected interim-to-cumulative update of 2013 bOPV SIA totals."
+    }
+  ],
+  "notes": "Epi-only non-procedural extraction; no primer/probe/nucleotide sequences, PCR cycling parameters, sewage concentration recipes, or cell-culture passage steps copied. Table 1 lab algorithm (p. 8) summarized strictly at high level in transcript only."
+}

@@ -1,0 +1,239 @@
+{
+  "schema_version": "2.3",
+  "source_id": "cn_vapp_pid_xiao_2022",
+  "pdf_sha256": "666b47ddcf0609ae6872aa9e4e75a4d7bbbb1fb2920e7fad49e5703cc60faaef",
+  "pdf_page_count": 7,
+  "visual_verified": true,
+  "verification_method": "page_image_high_res_visual_audit",
+  "secondary_evidence_units": [],
+  "study_settings": [
+    {
+      "setting_id": "cn_jiangsu_2018_2019_scid_ivdpv3_case",
+      "evidence_unit_id": "cn_jiangsu_2021_scid_ivdpv3",
+      "geography": "Jiangsu Province (referred to Children's Hospital of Fudan University, Shanghai), China",
+      "country_iso3": "CHN",
+      "year_start": 2018,
+      "year_end": 2019,
+      "setting_type": "pid_cohort",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "iVDPV3",
+      "serotype_typing_method": "WHO rRT-PCR ITD, Sanger VP1 sequencing, and whole-genome NGS (Jiangsu CDC)",
+      "prior_immunity_context": "Male infant born 2017-10-02 in Jiangsu Province; SCID with low T and B cells by flow cytometry; 1 IPV at 2 mo (Dec 2017), 2 bOPV (types 1 and 3) at 3 and 4 mo (Jan and Feb 2018); persistent diarrhea, pneumonia, CMV at 6-8 mo; bilateral lower limb hypotonia on admission",
+      "maternal_antibody_status": "unknown",
+      "breastfeeding_note": "NA",
+      "routine_vaccine_era": "1_ipv_plus_2_bopv_2016",
+      "endemicity_class": "post_elimination",
+      "population_total": "NA",
+      "case_definition_summary": "SCID infant presenting with persistent diarrhea, pneumonia, CMV, and bilateral lower limb hypotonia; excreting Sabin 3/Sabin 1 recombinant iVDPV3 across 7 stools (2 Shanghai CDC Jun 2018 + 5 Jiangsu CDC Jul 2018-Jan 2019)",
+      "ascertainment_note": "Clinical admission at Children's Hospital of Fudan University (Shanghai); serial follow-up stool sampling via Jiangsu CDC plus 24 close-contact stool samples",
+      "locator": "pp.1-6,Tables 1-2",
+      "visual_verified": "TRUE",
+      "extra": {
+        "bg_global_ivdpv_jul2018_dec2019": "16 iVDPVs in 5 countries: 7 PV3 (44%), 1 PV2 (6%), 8 PV1 (50%) (citing Macklin et al. 2020)",
+        "bg_china_prior_ivdpv_2001_2013": "4 cases (all PV2 or PV3; citing Wang et al. 2017)",
+        "bg_china_post_2016_switch_ivdpv2": "0 new iVDPV2 reported after 2016 tOPV-to-bOPV switch",
+        "recombination_stats_rdp4": "Sabin 3 (5'UTR-2C nt 4115-4880) / Sabin 1 (2C-3'UTR nt 4918-5110), crossover ~nt 4880; RDP p=2.422e-172, GENECONV p=7.340e-171, BootScan p=5.898e-173",
+        "patient_outcome": "Died 7 mo after last stool (2019-01-07), approx Aug 2019 (~22 mo old)",
+        "bucket4_figures": [
+          "Fig. 1 (p.3): SimPlot whole-genome similarity plot (molecular sequence figure, not digitized)",
+          "Fig. 2 (p.3): Neighbor-joining phylogenetic trees for whole genome and P1/capsid (not digitized)"
+        ]
+      },
+      "notes": "First reported Sabin 3/Sabin 1 recombinant iVDPV in China post-2016 tOPV-to-bOPV switch. Epi-only summary; zero raw nt sequences or NGS/MDA protocols."
+    }
+  ],
+  "vaccine_formulations": [
+    {
+      "formulation_id": "cn_js_2017_ipv",
+      "setting_id": "cn_jiangsu_2018_2019_scid_ivdpv3_case",
+      "strain_name": "Inactivated Poliovirus Vaccine (IPV)",
+      "serotype_stratum": "Sabin_tOPV",
+      "formulation_type": "inactivated_injectable",
+      "schedule_note": "1 dose at age 2 mo (Dec 2017)",
+      "locator": "p.5 (Sec. 3.1)",
+      "notes": "Specific IPV strain type not stated in paper."
+    },
+    {
+      "formulation_id": "cn_js_2018_bopv",
+      "setting_id": "cn_jiangsu_2018_2019_scid_ivdpv3_case",
+      "strain_name": "Bivalent Oral Poliovirus Vaccine (bOPV, Sabin 1+3)",
+      "serotype_stratum": "Sabin_bOPV_1_3",
+      "formulation_type": "liquid_bivalent",
+      "schedule_note": "2 doses at ages 3 and 4 mo (Jan and Feb 2018)",
+      "locator": "p.5 (Sec. 3.1)",
+      "notes": "Paper notes 1 IPV + 2 bOPV routine schedule since 2016 (cf. Yao 2022 noting 1+3 in 2016 then 2+2 in 2020)."
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "cn_js_2018_scid_hypotonia",
+      "setting_id": "cn_jiangsu_2018_2019_scid_ivdpv3_case",
+      "parent_obs_id": "NA",
+      "serotype_stratum": "iVDPV3",
+      "clinical_endpoint": "tentative_mild_signs",
+      "vapp_exposure_class": "pid_immunodeficient",
+      "age_label_raw": "6-8 mo at admission (died ~22 mo)",
+      "age_min_yr": 0.5,
+      "age_max_yr": 0.67,
+      "sex_stratum": "male",
+      "dose_stratum": "1_IPV_2_bOPV",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "NA",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 1,
+      "deaths_n": 0,
+      "denominator_value": "NA",
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.5-6 (Sec. 3.1-3.2)",
+      "notes": "Methods report bilateral lower limb hypotonia on admission without explicit classic asymmetric AFP or confirmed paralytic polio diagnosis; coded as tentative_mild_signs with is_canonical_partition=FALSE per QC11. Child died 7 mo after 2019-01-07 (~Aug 2019), cause of death not attributed to polio."
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "cn_js_2018_patient_isolates",
+      "setting_id": "cn_jiangsu_2018_2019_scid_ivdpv3_case",
+      "target_agent": "iVDPV3",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "specimen_type": "stool_isolation",
+      "assay_method": "RD/L20B culture, rRT-PCR ITD, NGS whole genome",
+      "age_label_raw": "9.5-15 mo (Jul 2018 - Jan 2019)",
+      "age_min_yr": 0.79,
+      "age_max_yr": 1.27,
+      "n_positive": 5,
+      "n_tested": 5,
+      "reported_pct": 100.0,
+      "sampling_design_note": "5 serial Jiangsu CDC stools: 301-1 (2018-07-19), 301-2 (2018-09-28), 301-3 (2018-11-07), 301-4 (2018-12-06), 301-5 (2019-01-07); 2 earlier Jun 2018 stools sent to Shanghai CDC were also PV3 VDPV",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.2,5-6",
+      "notes": "All 5 Jiangsu isolates (GenBank OK042928-OK042932) were Sabin 3/Sabin 1 recombinants."
+    },
+    {
+      "viro_id": "cn_js_2018_shed_duration",
+      "setting_id": "cn_jiangsu_2018_2019_scid_ivdpv3_case",
+      "target_agent": "iVDPV3",
+      "metric_type": "shedding_duration",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "specimen_type": "stool_isolation",
+      "assay_method": "RD/L20B culture and rRT-PCR ITD",
+      "age_label_raw": "9.5-15 mo (301-1 to 301-5)",
+      "age_min_yr": 0.79,
+      "age_max_yr": 1.27,
+      "shedding_duration_days": 172,
+      "sampling_design_note": "Exact span between first (2018-07-19) and last (2019-01-07) Jiangsu CDC isolates; ~6-7 mo including earlier Jun 2018 Shanghai CDC stools, and ~12 mo from bOPV1 (~Jan 2018)",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.1-2,5-6",
+      "notes": "Paper describes excretion window as 'almost 6 months' (p.5) and 'following 7 months' (Abstract p.1, counting from Jun 2018)."
+    },
+    {
+      "viro_id": "cn_js_2018_contacts_zero",
+      "setting_id": "cn_jiangsu_2018_2019_scid_ivdpv3_case",
+      "target_agent": "any_PV",
+      "metric_type": "carriage_prevalence",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "specimen_type": "stool_isolation",
+      "assay_method": "RD/L20B culture and rRT-PCR ITD",
+      "age_label_raw": "all ages (close contacts)",
+      "age_min_yr": "NA",
+      "age_max_yr": "NA",
+      "n_positive": 0,
+      "n_tested": 24,
+      "reported_pct": 0.0,
+      "sampling_design_note": "Stool specimens from 24 close contacts of the SCID patient",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.1-2,6",
+      "notes": "Zero secondary transmission detected among 24 close contacts tested."
+    }
+  ],
+  "case_line_lists": [
+    {
+      "case_id": "cn_js_2018_scid_case1",
+      "setting_id": "cn_jiangsu_2018_2019_scid_ivdpv3_case",
+      "case_label_raw": "Jiangsu SCID infant (2018-2019, 301-1 to 301-5)",
+      "age_yr": 0.67,
+      "age_label_raw": "8 mo at detection (born 2017-10-02)",
+      "sex_stratum": "male",
+      "clinical_endpoint": "tentative_mild_signs",
+      "vapp_exposure_class": "pid_immunodeficient",
+      "vaccine_history": "1 IPV (2 mo, Dec 2017); 2 bOPV (3 and 4 mo, Jan and Feb 2018)",
+      "onset_interval_days": "NA (bilateral lower limb hypotonia at 6-8 mo; 301-5 ~365 d post-bOPV1)",
+      "isolated_serotype": "iVDPV3",
+      "marker_or_seq_summary": "Sabin 3/Sabin 1 recombinant (2C crossover ~nt 4880); P1 subs 19->36 (0.72%-1.37%); VP1 NGS subs 11->17 (1.22%-1.89%)",
+      "residual_outcome": "died_~Aug_2019_7mo_post_last_stool",
+      "pid_or_cofactor": "SCID (low T and B cells by flow cytometry); persistent diarrhea, pneumonia, CMV infection",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.5-6 (Sec. 3.1-3.2)",
+      "notes": "Exact cause of death not specified; no classic asymmetric AFP diagnosis reported."
+    }
+  ],
+  "animal_and_molecular_phenotypes": [
+    {
+      "assay_id": "cn_js_2018_301_5_wgs",
+      "setting_id": "cn_jiangsu_2018_2019_scid_ivdpv3_case",
+      "strain_or_isolate_id": "2018-301-5",
+      "serotype_stratum": "iVDPV3",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Whole-genome NGS vs Sabin 3 (5'UTR-2C) and Sabin 1 (2C-3'UTR)",
+      "genbank_accession": "OK042928-OK042932",
+      "vp1_pct_divergence": 1.89,
+      "key_substitutions": "5'UTR T472C, G395A (301-5 only); VP2-155 K>E, VP2-172 E>K (Ag2b); VP3-59 S>N (301-3/5, Ag3b), VP3-77 D>N (Ag3b), VP3-91 F>S; VP1-6 T>I, VP1-54 A>V, VP1-105 M>T, VP1-265 V>I, VP1-286 R>K (Ag3a); 2B-88 T>I; 3C-114 V>I; 3D-73 H>Y, 3D-362 I>T",
+      "marker_summary": "Last isolate (7 Jan 2019): 408 nt subs (94.5% id) across 7402 nt, 35 AA subs (98.4% id) across 2206 AA vs Sabin 3; P1 36/2634 nt (1.37%, reported ~1.4%/yr); VP1 17/900 nt (1.89%, Sanger 20/900 = 2.22%); Sabin 3/1 crossover in 2C (~nt 4880)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.2,4-6,Tables 1-2",
+      "extra": {
+        "p1_nt_diffs_series": {"301-1": 19, "301-2": 21, "301-3": 32, "301-4": 32, "301-5": 36},
+        "vp1_nt_diffs_ngs_table2": {"301-1": 11, "301-2": 11, "301-3": 16, "301-4": 15, "301-5": 17},
+        "vp1_nt_diffs_sanger_text": {"301-1": 10, "301-5": 20},
+        "table1_nt_pct_id_301_5": {"5UTR": 98.6, "P1": 98.6, "VP4": 99.0, "VP2": 99.5, "VP3": 98.2, "VP1": 98.1, "P2": 96.9, "2A": 97.8, "2B": 96.6, "2C": 96.6, "P3": 86.5, "3A": 86.2, "3B": 86.4, "3C": 89.4, "3D": 85.5, "3UTR": 94.3, "entire": 94.5},
+        "p1_est_evolution_rate_pct_per_yr": 1.4
+      },
+      "notes": "Summary positions/AA only; raw sequence alignments and bench protocols excluded per epi-only framing."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "cn_js_2018_disc_vp1_16_vs_17",
+      "evidence_unit_id": "cn_jiangsu_2021_scid_ivdpv3",
+      "target_table": "animal_and_molecular_phenotypes",
+      "target_row_id": "cn_js_2018_301_5_wgs",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "16 variants in VP1 of 301-5 (p.5 text, citing Table 1)",
+      "recomputed_or_alt_value": "17 nt substitutions in VP1 of 301-5 (Table 1 p.2 and Table 2 p.4; 16 is isolate 301-3)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.2 Table 1; p.4 Table 2; p.5 col.2",
+      "notes": "Both Table 1 and itemized Table 2 agree on 17 VP1 nt substitutions for 301-5 (1.89%)."
+    },
+    {
+      "disc_id": "cn_js_2018_disc_2a_ala6val",
+      "evidence_unit_id": "cn_jiangsu_2021_scid_ivdpv3",
+      "target_table": "animal_and_molecular_phenotypes",
+      "target_row_id": "cn_js_2018_301_5_wgs",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Ala6Val in 2A (p.5 text)",
+      "recomputed_or_alt_value": "Ala46Val at nt 3513 (Table 2 p.4: (3513-3377)/3 + 1 = 46)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.4 Table 2; p.5 col.1",
+      "notes": "Minor digit omission in prose referencing Table 2 codon 46 of 2A (isolates 301-4 and 301-5)."
+    },
+    {
+      "disc_id": "cn_js_2018_disc_vp3_59_scope",
+      "evidence_unit_id": "cn_jiangsu_2021_scid_ivdpv3",
+      "target_table": "animal_and_molecular_phenotypes",
+      "target_row_id": "cn_js_2018_301_5_wgs",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Abstract lists VP3-59 alongside pan-isolate mutations without noting subset",
+      "recomputed_or_alt_value": "VP3-59 (nt 1938, Ser>Asn) present only in 301-3 and 301-5 (Table 2 p.4; text p.5)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.1 Abstract; p.4 Table 2; p.5 col.2",
+      "notes": "Same nuance applies to 5'UTR G395A, present only in 301-5."
+    }
+  ]
+}
