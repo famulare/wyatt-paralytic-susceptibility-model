@@ -220,6 +220,17 @@ def main() -> int:
         x_a0 = x_apx = x_apy = 0.0
         rms_x_px = 0.0
         skew_deg = skew_y
+        if cfg.get("axis_lines_for_skew"):
+            # Categories have no numerical x transform. Fit y against vertical
+            # distance from the measured baseline, retaining raw category x.
+            tilt = math.tan(math.radians(axis_skew_deg))
+            heights = [float(t["py"]) - tilt * float(t["px"]) for t in y_ticks]
+            values = [fwd_scale(float(t["value"]), y_scale) for t in y_ticks]
+            y_a0, y_apy = fit_1d_affine(heights, values)
+            y_apx = -tilt * y_apy
+            errors = [(y_a0 + y_apy * h - v) / y_apy for h, v in zip(heights, values)]
+            rms_y_px = math.sqrt(sum(e * e for e in errors) / len(errors))
+            skew_deg = axis_skew_deg
         inv_px0 = inv_px_u = inv_px_v = inv_py0 = inv_py_u = inv_py_v = 0.0
 
     calib_method_default = meta.get("calibration_method")
@@ -321,7 +332,11 @@ def main() -> int:
             py_lo_back, py_hi_back = py_hi_back, py_lo_back
 
         # Back-project stored rounded values to verify round-trip overlay accuracy
-        px_back, py_back = data_to_px(x_val_out, float(y_val_out), px)
+        if args.exact_counts and pt.get("y_value") is not None:
+            # Counted boxes can be unevenly spaced. Mark the observed top.
+            px_back, py_back = px, py
+        else:
+            px_back, py_back = data_to_px(x_val_out, float(y_val_out), px)
 
         op: dict[str, Any] = {
             "px": round(px_back, 2),
