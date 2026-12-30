@@ -20,7 +20,14 @@
 
 ## Empirical-vs-Model Figure-Digitization Policy
 
-The Atlas separates empirical observations and crude empirical data summaries from model outputs, fitted curves, and redundant plots of already-tabulated data. Under **`v2.4`**, primary empirical figures (both Class 1 phenotypes and Class 2 epidemic curves / secular time series) are stored in the 13th canonical table `digitized_figure_points` after calibrated pixel-overlay verification: `value_provenance` distinguishes exact versus approximate figure reads, `overlay_verified = "TRUE"` requires visual confirmation that back-projected serialized coordinates align within `<=1-2 px` on the raw raster, and `study_settings[].extra.digitizable_figures` tracks the `M6` queue. Local raster/overlay artifacts live strictly in gitignored `pdfs/figure_qc/` and must never be referenced from tracked JSONs.
+The Atlas separates empirical observations and crude empirical data summaries from model outputs, fitted curves, and redundant plots of already-tabulated data. Under **`v2.4`**, primary empirical figures (both Class 1 phenotypes and Class 2 epidemic curves / secular time series) are stored in the 13th canonical table `digitized_figure_points` after calibrated pixel-overlay verification: `value_provenance` distinguishes exact versus approximate figure reads, `overlay_verified = "TRUE"` requires visual confirmation that back-projected serialized coordinates align within `<=1-2 px` on the raw raster, and `study_settings[].extra.digitizable_figures` tracks the `M6` queue (strict 6-key objects). Local raster/overlay artifacts live strictly in gitignored `pdfs/figure_qc/` and must never be referenced from tracked JSONs.
+
+**`digitized_figure_points` modeling conventions:**
+- **`n_represented` aggregation:** For discrete scatter/tally/dot-cell plots, `n_represented` is the count inside that cell/dot so `SUM(n_represented) == N`. For cumulative/continuous curves (`rcdc_titer_curve`, `age_serology_or_gmt_curve`, Kaplan–Meier curves) where total cohort/arm `N` is repeated on each curve vertex, aggregate using `MAX(n_represented)` per series (never `SUM`).
+- **`point_order`:** Always reset `point_order` to contiguous `1..N` within each `(source_id, figure_id, panel_id, series_label)`.
+- **Horizontal / rotated / 2D-matrix figures:** Map the domain/category/time axis to `x_*` and the measured response to `y_*` (pre-rotating 90° CCW page rasters if needed for overlay QC). For true 2D categorical/timeline matrices, encode each row/facility/emergence in `series_label`.
+- **Secondary / overlapping figures:** Secondary review figures and cross-paper reprints/overlaps set `is_primary_extract = "FALSE"` so `v_digitized_figures` remains deduplicated.
+- **`figure_target`:** Union of `serotype_stratum`, `virology_target_agent`, `serology_target`, `"non_polio_afp"`, and `"other"`.
 
 | Bucket | Examples | Action during wave extraction | Provenance / metadata |
 | --- | --- | --- | --- |

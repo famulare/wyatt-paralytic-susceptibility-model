@@ -125,6 +125,10 @@ def main() -> int:
     parser.add_argument("--allow-high-rms", action="store_true", help="Allow RMS residual above --max-rms-px with warning.")
     parser.add_argument("--sig-figs", type=int, default=4, help="Significant digits for continuous data coordinates (default 4).")
     parser.add_argument("--round-y-int", action="store_true", help="Round y_value (and y_lower/y_upper) to nearest integer.")
+    parser.add_argument("--round-x-int", action="store_true", help="Round continuous x_value to nearest integer.")
+    parser.add_argument("--clamp-y-min", type=float, default=None, help="Clamp continuous y_value/y_lower/y_upper at this minimum (raw kept in extra.y_unclamped).")
+    parser.add_argument("--clamp-y-max", type=float, default=None, help="Clamp continuous y_value/y_lower/y_upper at this maximum (raw kept in extra.y_unclamped).")
+    parser.add_argument("--exact-counts", action="store_true", help="Use printed y_value directly with calibration_method=exact_bar_count_verified (still requires px/py for overlay).")
     args = parser.parse_args()
 
     cfg = json.load(open(args.input, "r", encoding="utf-8"))
@@ -165,7 +169,7 @@ def main() -> int:
                 res_px = [((a0 + apx * float(t["px"]) + apy * float(t["py"])) - ui) / slope for t, ui in zip(ticks, u)]
                 rms = math.sqrt(sum(r * r for r in res_px) / len(res_px))
                 orth_slope = apy if primary == "px" else apx
-                skew = math.degrees(math.atan2(orth_slope, slope))
+                skew = math.degrees(math.atan2(orth_slope, abs(slope)))
                 return a0, apx, apy, rms, skew
             except ValueError:
                 pass
@@ -254,6 +258,8 @@ def main() -> int:
         return round_sig(val, args.sig_figs)
 
     def fmt_x(val: float) -> int | float:
+        if args.round_x_int:
+            return int(round(val))
         return round_sig(val, args.sig_figs)
 
     def data_to_px(x_val: float | None, y_val: float, raw_px: float) -> tuple[float, float]:
@@ -283,8 +289,19 @@ def main() -> int:
             u_raw = x_a0 + x_apx * px + x_apy * py
             x_val_out = fmt_x(inv_scale(u_raw, x_scale))
 
-        v_raw = y_a0 + y_apx * px + y_apy * py
-        y_val_out = fmt_y(inv_scale(v_raw, y_scale))
+        raw_y_unclamped = None
+        if args.exact_counts and pt.get("y_value") is not None:
+            y_val_out: int | float = int(pt["y_value"]) if float(pt["y_value"]).is_integer() else float(pt["y_value"])
+        else:
+            v_raw = y_a0 + y_apx * px + y_apy * py
+            yv_tmp = inv_scale(v_raw, y_scale)
+            if args.clamp_y_min is not None and yv_tmp < args.clamp_y_min:
+                raw_y_unclamped = round_sig(yv_tmp, args.sig_figs)
+                yv_tmp = args.clamp_y_min
+            if args.clamp_y_max is not None and yv_tmp > args.clamp_y_max:
+                raw_y_unclamped = round_sig(yv_tmp, args.sig_figs)
+                yv_tmp = args.clamp_y_max
+            y_val_out = fmt_y(yv_tmp)
 
         y_lo_out: int | float | None = None
         y_hi_out: int | float | None = None
@@ -319,6 +336,8 @@ def main() -> int:
 
         fig_pt_id = str(pt.get("fig_pt_id") or f"{meta['id_prefix']}_{slabel}_{porder:03d}")
         extra_dict = dict(pt.get("extra", {}))
+        if raw_y_unclamped is not None:
+            extra_dict["y_unclamped"] = raw_y_unclamped
         extra_dict.update({
             "calib_rms_x_px": round(rms_x_px, 2),
             "calib_rms_y_px": round(rms_y_px, 2),
