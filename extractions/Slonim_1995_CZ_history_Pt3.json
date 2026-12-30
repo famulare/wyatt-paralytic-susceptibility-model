@@ -1,0 +1,198 @@
+{
+  "schema_version": "2.3",
+  "source_id": "Slonim_1995_CZ_history_Pt3",
+  "pdf_sha256": "19302b00a86b856dbcf9fc83d60bd7d9022c9f57d7355f344d3d0471b3c372e1",
+  "pdf_page_count": 1,
+  "visual_verified": true,
+  "verification_method": "high_res_page_image_inspection_all_1_pages",
+  "study_settings": [
+    {
+      "setting_id": "cz_slonim1995_pt3_summary",
+      "evidence_unit_id": "cz_national_1919_1999_polio_hist",
+      "geography": "Czech Republic (and Slovakia / former Czechoslovakia)",
+      "country_iso3": "CZE",
+      "year_start": 1957,
+      "year_end": 1961,
+      "setting_type": "national_surveillance",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "mixed_PV",
+      "prior_immunity_context": "Spring 1957 intradermal IPV campaign (~87 pct of 1-7 yr, ~40 pct of 8-15 yr); winter 1958-59 Sabin OPV trial (>110,000 aged 2-6 yr); spring 1960 nationwide OPV (~93 pct of children)",
+      "maternal_antibody_status": "mixed_transitional",
+      "routine_vaccine_era": "ipv_1957_to_mass_sabin_opv_1960",
+      "endemicity_class": "controlled_opv",
+      "case_definition_summary": "Summary-only historical overview (p.124 of 3-page article pp.124-126) covering 1957-1960 repression phase and 1961 first year of elimination.",
+      "ascertainment_note": "Truncated 1-page PDF (pp.125-126 missing). Overlaps primary Czechoslovakia Sabin report Zacek_1962_CS_Sabin_BMJ; all extracted rows marked non-primary and non-canonical.",
+      "locator": "p.1 (j.p.124), Summary",
+      "visual_verified": "TRUE",
+      "notes": "Same PDF SHA-256 erroneously attached under Slonim_1994_CZ_history_Pt2. Body pages 125-126 are missing."
+    }
+  ],
+  "vaccine_formulations": [
+    {
+      "formulation_id": "cz95_ipv_1957",
+      "setting_id": "cz_slonim1995_pt3_summary",
+      "strain_name": "Intradermal IPV (1957 campaign)",
+      "serotype_stratum": "mixed_PV",
+      "formulation_type": "inactivated_injectable",
+      "schedule_note": "2-dose VE evaluated in 1957; 3-dose seronegativity evaluated in <8 yr",
+      "locator": "p.1 (j.p.124), Summary",
+      "notes": "Spring 1957 campaign coverage ~87 pct (1-7 yr) and ~40 pct (8-15 yr)."
+    },
+    {
+      "formulation_id": "cz95_sabin_opv_1958_1960",
+      "setting_id": "cz_slonim1995_pt3_summary",
+      "strain_name": "Sabin attenuated OPV (1958-59 trial and 1960 mass campaign)",
+      "serotype_stratum": "Sabin_tOPV",
+      "formulation_type": "unknown",
+      "schedule_note": ">110,000 aged 2-6 yr in winter 1958-59 trial; ~93 pct of children in spring 1960 nationwide campaign",
+      "locator": "p.1 (j.p.124), Summary",
+      "notes": "Exact formulation/dosing schedule not given on summary page (see Zacek_1962_CS_Sabin_BMJ)."
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "cz95_h2_1960_par_zero",
+      "setting_id": "cz_slonim1995_pt3_summary",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (second half of 1960)",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 (j.p.124), Summary",
+      "notes": "Summary statement only (zero paralytic cases in H2 1960); overlaps full-year 1960 data in Zacek_1962_CS_Sabin_BMJ."
+    },
+    {
+      "obs_id": "cz95_1961_par_zero",
+      "setting_id": "cz_slonim1995_pt3_summary",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (full year 1961)",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 (j.p.124), Summary",
+      "notes": "Summary statement only (zero paralytic cases in 1961, first year of elimination); missing pp.125-126."
+    }
+  ],
+  "human_serology": [
+    {
+      "sero_id": "cz95_post3ipv_pv1_neg",
+      "setting_id": "cz_slonim1995_pt3_summary",
+      "serotype_tested": "PV1",
+      "metric_type": "seronegative_prevalence",
+      "timing_relative_to_outbreak": "post_campaign",
+      "assay_method": "virus-neutralizing antibodies",
+      "age_label_raw": "<8 yr (given 3 IPV doses)",
+      "age_min_yr": 0,
+      "age_max_yr": 7,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "author_estimated",
+      "reported_pct": 39,
+      "sampling_design_note": "Summary approximate percentage only; n_event and n_tested absent (pp.125-126 missing).",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 (j.p.124), Summary",
+      "notes": "Secondary summary figure (~39 pct lacking PV1 antibodies after 3 IPV doses)."
+    },
+    {
+      "sero_id": "cz95_post3ipv_pv2_neg",
+      "setting_id": "cz_slonim1995_pt3_summary",
+      "serotype_tested": "PV2",
+      "metric_type": "seronegative_prevalence",
+      "timing_relative_to_outbreak": "post_campaign",
+      "assay_method": "virus-neutralizing antibodies",
+      "age_label_raw": "<8 yr (given 3 IPV doses)",
+      "age_min_yr": 0,
+      "age_max_yr": 7,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "author_estimated",
+      "reported_pct": 13,
+      "sampling_design_note": "Summary approximate percentage only; n_event and n_tested absent (pp.125-126 missing).",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 (j.p.124), Summary",
+      "notes": "Secondary summary figure (~13 pct lacking PV2 antibodies after 3 IPV doses)."
+    },
+    {
+      "sero_id": "cz95_post3ipv_pv3_neg",
+      "setting_id": "cz_slonim1995_pt3_summary",
+      "serotype_tested": "PV3",
+      "metric_type": "seronegative_prevalence",
+      "timing_relative_to_outbreak": "post_campaign",
+      "assay_method": "virus-neutralizing antibodies",
+      "age_label_raw": "<8 yr (given 3 IPV doses)",
+      "age_min_yr": 0,
+      "age_max_yr": 7,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "author_estimated",
+      "reported_pct": 41,
+      "sampling_design_note": "Summary approximate percentage only; n_event and n_tested absent (pp.125-126 missing).",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 (j.p.124), Summary",
+      "notes": "Secondary summary figure (~41 pct lacking PV3 antibodies after 3 IPV doses)."
+    }
+  ],
+  "human_cofactors_and_ve": [
+    {
+      "exp_id": "cz95_ipv2d_ve_cz",
+      "setting_id": "cz_slonim1995_pt3_summary",
+      "serotype_stratum": "all_PV_untyped",
+      "cofactor_domain": "ipv_doses",
+      "stratum_label": "Czech Republic 1957: 2 intradermal IPV doses protective effect",
+      "clinical_endpoint": "paralytic_all",
+      "contrast_design": "cohort_denominator",
+      "reported_effect_measure": "vaccine_effectiveness_pct",
+      "reported_effect_value": 66,
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 (j.p.124), Summary",
+      "notes": "Summary VE statement without raw case counts or denominators (pp.125-126 missing)."
+    },
+    {
+      "exp_id": "cz95_ipv2d_ve_sk",
+      "setting_id": "cz_slonim1995_pt3_summary",
+      "serotype_stratum": "all_PV_untyped",
+      "cofactor_domain": "ipv_doses",
+      "stratum_label": "Slovakia 1957: 2 intradermal IPV doses protective effect",
+      "clinical_endpoint": "paralytic_all",
+      "contrast_design": "cohort_denominator",
+      "reported_effect_measure": "vaccine_effectiveness_pct",
+      "reported_effect_value": 74,
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 (j.p.124), Summary",
+      "notes": "Summary VE statement without raw case counts or denominators (pp.125-126 missing)."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "disc_slonim95_truncated_p1",
+      "evidence_unit_id": "cz_national_1919_1999_polio_hist",
+      "target_table": "sources",
+      "target_row_id": "Slonim_1995_CZ_history_Pt3",
+      "discrepancy_type": "citation_omission",
+      "printed_value": "1-page PDF (j.p.124, Title + Summary only)",
+      "recomputed_or_alt_value": "Full article header states p. 124-126 (3 pages; pp.125-126 missing)",
+      "resolution_status": "requires_secondary_source",
+      "locator": "p.1 (j.p.124)",
+      "notes": "Missing body pages 125-126 prevent extraction of underlying tables, figures, and denominators."
+    },
+    {
+      "disc_id": "disc_slonim95_author_strand",
+      "evidence_unit_id": "cz_national_1919_1999_polio_hist",
+      "target_table": "sources",
+      "target_row_id": "Slonim_1995_CZ_history_Pt3",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "P. Strand (p.1 author line)",
+      "recomputed_or_alt_value": "P. Strnad (source_registry and manifest)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.1 (j.p.124)",
+      "notes": "Minor surname transposition in journal printing."
+    }
+  ]
+}

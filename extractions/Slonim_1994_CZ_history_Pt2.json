@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.3",
+  "source_id": "Slonim_1994_CZ_history_Pt2",
+  "pdf_sha256": "19302b00a86b856dbcf9fc83d60bd7d9022c9f57d7355f344d3d0471b3c372e1",
+  "pdf_page_count": 1,
+  "visual_verified": true,
+  "verification_method": "high_res_page_image_inspection_all_1_pages",
+  "study_settings": [
+    {
+      "setting_id": "cz_slonim1994_pt2_missing_pdf",
+      "evidence_unit_id": "cz_national_1919_1999_polio_hist",
+      "geography": "Czech Republic (intended Part II, 1994; wrong PDF attached)",
+      "country_iso3": "CZE",
+      "year_start": 1919,
+      "year_end": 1957,
+      "setting_type": "national_surveillance",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "all_PV_untyped",
+      "maternal_antibody_status": "unknown",
+      "endemicity_class": "unknown",
+      "case_definition_summary": "Placeholder metadata only; attached PDF is byte-for-byte duplicate of Slonim_1995_CZ_history_Pt3.pdf (page 1 summary of Part III, 1995).",
+      "ascertainment_note": "No Part II content is available in this PDF; all Part III summary values are extracted solely under Slonim_1995_CZ_history_Pt3 to prevent duplication.",
+      "locator": "p.1 (wrong PDF: Part III title/summary)",
+      "visual_verified": "TRUE",
+      "notes": "Requires replacement with the actual 1994 Part II PDF."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "disc_slonim94_wrong_pdf_dup",
+      "evidence_unit_id": "cz_national_1919_1999_polio_hist",
+      "target_table": "sources",
+      "target_row_id": "Slonim_1994_CZ_history_Pt2",
+      "discrepancy_type": "wrong_pdf_replaced",
+      "printed_value": "Centr. eur. J. publ. Hlth 3, 1995, No. 3, p. 124 (Part III page 1 summary only)",
+      "recomputed_or_alt_value": "Expected Slonim et al. (1994) History of poliomyelitis in the Czech Republic - Part II",
+      "resolution_status": "requires_secondary_source",
+      "locator": "p.1",
+      "notes": "Exact SHA-256 duplicate (19302b00a86b...) of Slonim_1995_CZ_history_Pt3.pdf. Zero data extracted here to avoid duplicating Part III."
+    }
+  ]
+}

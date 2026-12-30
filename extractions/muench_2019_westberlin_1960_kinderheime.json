@@ -1,0 +1,155 @@
+{
+  "schema_version": "2.3",
+  "source_id": "muench_2019_westberlin_1960_kinderheime",
+  "pdf_sha256": "e9972deacf680b5b3fe6d53277674219f015d60b156d8ba7c0ba95645fcabe5f",
+  "pdf_page_count": 6,
+  "visual_verified": true,
+  "verification_method": "high_res_page_image_inspection_all_6_pages",
+  "study_settings": [
+    {
+      "setting_id": "de_wb60_muench_archival",
+      "evidence_unit_id": "de_west_berlin_1960_cox",
+      "geography": "West Berlin (Kinderheim Elisabethstift and unnamed homes; archival review)",
+      "country_iso3": "DEU",
+      "year_start": 1959,
+      "year_end": 1961,
+      "setting_type": "multi_site_review",
+      "viral_regime": "WPV_and_VAPP",
+      "dominant_serotypes": "Cox_PV1, Cox_PV2, Cox_PV3",
+      "serotype_typing_method": "secondary historical review of 1960-1961 virological studies and archival minutes",
+      "prior_immunity_context": "West Germany Salk IPV coverage <15 pct after March 1957; East Berlin Soviet OPV campaign Mar-May 1960 reached ~90 pct of birth cohorts 1940-1960",
+      "maternal_antibody_status": "unknown",
+      "breastfeeding_note": "NA",
+      "routine_vaccine_era": "mass_cox_lederle_topv_may_1960",
+      "endemicity_class": "transitional",
+      "case_definition_summary": "Secondary historical and ethical review of 1960 West Berlin Cox-Lederle OPV trials in children's homes; all epi/trial counts overlap existing West Berlin 6-pack.",
+      "ascertainment_note": "PDF copy has Google Machine Translation overlay over original German text (hybrid DE/EN wording with minor MT artifacts). Unique contribution is Bundesarchiv Koblenz and Landesarchiv Berlin archival chronology.",
+      "locator": "pp.1-6, Abb.1-2",
+      "visual_verified": "TRUE",
+      "extra": {
+        "archival_timeline": {
+          "1959_09": "DVK meeting discussed experimental OPV studies in children's homes (BArch B 142/28)",
+          "1960_01_05": "Ausschuss Lebendvakzine set lab QA, disclosure, disinfection, 6-wk quarantine, and staff IPV rules (BArch B 208/1002)",
+          "1960_03_04": "West Berlin decision to run live OPV campaign, notified to Federal Ministry of Interior",
+          "1960_03_31": "Permission for small children's home field trials not yet granted (BArch B 142/33)",
+          "1960_04_14": "Juristen-Kommission first meeting on third-party transmission liability",
+          "1960_04_28": "Haas advocated small controlled trials with contact monitoring before mass rollout",
+          "1960_05_11_to_18": "Main West Berlin Cox-Lederle campaign (~280,000 vaccinated; Marburg sampling window cited as May 11-20)",
+          "1960_04_01_to_1961_03_31": "Lab observation window in archival record; exact timing of Elisabethstift vs mass campaign unresolved"
+        },
+        "comparator_context": {
+          "frg_postwar_polio_rate_per_100k": 5.72,
+          "frg_ipv_coverage_pct": "<15",
+          "global_sabin_opv_by_1960_m": ">100",
+          "east_berlin_1960_opv_pct_1940_1960_cohorts": 90
+        }
+      },
+      "notes": "Overlaps primary West Berlin Cox 6-pack (kochs_1962, raettig_1962, lennartz_valenciano_1961, enders_ruckle_siegert_1961_part1/2, wiesener_lennartz_enders_ruckle_1961). All quantitative rows kept non-canonical and non-primary."
+    }
+  ],
+  "vaccine_formulations": [
+    {
+      "formulation_id": "de_wb60_muench_cox_topv",
+      "setting_id": "de_wb60_muench_archival",
+      "strain_name": "Cox-Lederle trivalent oral poliomyelitis vaccine (donated by Lederle)",
+      "serotype_stratum": "mixed_PV",
+      "manufacturer": "Lederle",
+      "formulation_type": "liquid_trivalent",
+      "schedule_note": "Single oral dose during May 11-18, 1960 West Berlin campaign (~280,000 vaccinated)",
+      "locator": "p.2",
+      "notes": "Secondary citation to 1960-1961 primary reports."
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "wb60_m_elis_lennartz_vac",
+      "setting_id": "de_wb60_muench_archival",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "0-15 yr (Elisabethstift vaccinated, cited via Lennartz 1961)",
+      "age_min_yr": 0,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_value": 139,
+      "denominator_type": "opv_recipients_vaccinated",
+      "is_primary_extract": "FALSE",
+      "locator": "p.2",
+      "notes": "Secondary citation overlapping lennartz_valenciano_1961_west_berlin_dmw; Muench prints 139 vaccinated + 12 unvaccinated whereas Lennartz 1961 specifies 139 total (127 vac + 12 unvac)."
+    },
+    {
+      "obs_id": "wb60_m_elis_eggert_cohort",
+      "setting_id": "de_wb60_muench_archival",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "combined_clinical",
+      "age_label_raw": "children (Elisabethstift, Eggert & Koehn 1961 series)",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_value": 55,
+      "denominator_type": "surveyed_sample",
+      "is_primary_extract": "FALSE",
+      "locator": "p.3",
+      "extra": {
+        "unvaccinated_contacts_all_infected": 31,
+        "separate_unnamed_home_vaccinated_shedding_n": 50
+      },
+      "notes": "Unique archival pointer to Eggert & Koehn (1961) Bundesgesundheitsblatt 25:399 (not in West Berlin 6-pack). Secondary summary only; exact clinical counts not reported here."
+    },
+    {
+      "obs_id": "wb60_m_frg_postwar_rate",
+      "setting_id": "de_wb60_muench_archival",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "combined_clinical",
+      "age_label_raw": "all ages (West Germany post-WWII comparator, year range unspecified)",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "resident_population",
+      "reported_rate_per_100k": 5.72,
+      "is_primary_extract": "FALSE",
+      "locator": "p.1",
+      "notes": "Secondary background figure cited as second highest in Europe after Italy; no exact year range specified."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "disc_wb60_m_elis_139_vs_127",
+      "evidence_unit_id": "de_west_berlin_1960_cox",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "wb60_m_elis_lennartz_vac",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "139 children vaccinated orally + 12 kept unvaccinated (p.2)",
+      "recomputed_or_alt_value": "139 total = 127 vaccinated + 12 unvaccinated contacts (lennartz_valenciano_1961_west_berlin_dmw)",
+      "resolution_status": "resolved_by_later_paper",
+      "locator": "p.2",
+      "notes": "Secondary historical summary appears to conflate total cohort (139) with vaccinated subgroup (127)."
+    },
+    {
+      "disc_id": "disc_wb60_m_ref23_pages",
+      "evidence_unit_id": "de_west_berlin_1960_cox",
+      "target_table": "sources",
+      "target_row_id": "muench_2019_westberlin_1960_kinderheime",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Ref. 23 page range 1479-1150",
+      "recomputed_or_alt_value": "1497-1503 (Lennartz & Valenciano 1961, Dtsch Med Wochenschr 32)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.6, Ref. 23",
+      "notes": "Typographical transposition in reference list."
+    },
+    {
+      "disc_id": "disc_wb60_m_mt_overlay",
+      "evidence_unit_id": "de_west_berlin_1960_cox",
+      "target_table": "sources",
+      "target_row_id": "muench_2019_westberlin_1960_kinderheime",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Hybrid DE/EN PDF with Google Machine Translation overlay",
+      "recomputed_or_alt_value": "Original German Monatsschr Kinderheilkd 2019 article",
+      "resolution_status": "open_check_needed",
+      "locator": "pp.1-6",
+      "notes": "Contains minor MT wording glitches (e.g., Polio shot for Polioschluckimpfung); numeric values visually checked against German phrasing."
+    }
+  ]
+}
