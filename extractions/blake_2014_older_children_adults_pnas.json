@@ -29,53 +29,210 @@
       "locator": "pp.1-6,SI pp.1-8,Table 1,Tables S1-S2,Figs.1,S1-S4",
       "visual_verified": "TRUE",
       "extra": {
-        "who_2010_pop_by_age_thousands": {"0_5_yr": 656, "6_14_yr": 1249, "ge15_yr": 3721},
+        "who_2010_pop_by_age_thousands": {
+          "0_5_yr": 656,
+          "6_14_yr": 1249,
+          "ge15_yr": 3721
+        },
         "data_window": "2009-10-01 to 2010-09-30",
         "pct_cases_gt5_yr": 32,
-        "mopv1_sia_dates_2010": ["2010-05-04/08 (0-5y)", "2010-05-18/22 (0-5y)", "2010-06-01/05 (0-14y)", "2010-06-15/19 (0-14y)"],
-        "topv_sia_dates": ["2010-10-04/08", "2010-11-08/12", "2011-04-18/23"],
-        "admin_mopv1_cov_pct": [99.4, 99.4, 98.8, 99.3],
+        "mopv1_sia_dates_2010": [
+          "2010-05-04/08 (0-5y)",
+          "2010-05-18/22 (0-5y)",
+          "2010-06-01/05 (0-14y)",
+          "2010-06-15/19 (0-14y)"
+        ],
+        "topv_sia_dates": [
+          "2010-10-04/08",
+          "2010-11-08/12",
+          "2011-04-18/23"
+        ],
+        "admin_mopv1_cov_pct": [
+          99.4,
+          99.4,
+          98.8,
+          99.3
+        ],
         "table1_best_fit_model2": {
           "aic": 806,
           "overall_R0_eigenvalue": 1.88,
-          "R_0_5_yr": {"est": 2.18, "ci95_lo": 2.06, "ci95_hi": 2.45},
-          "R_gt5_yr": {"est": 0.46, "ci95_lo": 0.42, "ci95_hi": 0.52},
-          "duration_infectiousness_days": {"est": 4.6, "ci95_lo": 3.6, "ci95_hi": 7.0},
+          "R_0_5_yr": {
+            "est": 2.18,
+            "ci95_lo": 2.06,
+            "ci95_hi": 2.45
+          },
+          "R_gt5_yr": {
+            "est": 0.46,
+            "ci95_lo": 0.42,
+            "ci95_hi": 0.52
+          },
+          "duration_infectiousness_days": {
+            "est": 4.6,
+            "ci95_lo": 3.6,
+            "ci95_hi": 7.0
+          },
           "date_first_infection": "2009-12-17",
-          "date_first_infection_ci95": ["2009-11-21", "2010-01-06"],
-          "campaign_ve_pct": {"est": 69, "ci95_lo": 55, "ci95_hi": 80},
-          "case_infection_ratio_pre_apr16": {"est": "1/210", "ci95": ["1/278", "1/160"]},
-          "pct_ge15_susceptible_start": {"est": 2.8, "ci95_lo": 2.3, "ci95_hi": 3.7},
-          "beta_0_5_yr": {"est": 2.56e-7, "ci95_lo": 1.72e-7, "ci95_hi": 4.27e-7},
-          "beta_older_printed": {"est": 6.46e-8, "ci95_lo": 0, "ci95_hi": 1.65e-5, "note": "Upper CI 1.65e-5 likely typo for 1.65e-7 per Fig.S4"}
+          "date_first_infection_ci95": [
+            "2009-11-21",
+            "2010-01-06"
+          ],
+          "campaign_ve_pct": {
+            "est": 69,
+            "ci95_lo": 55,
+            "ci95_hi": 80
+          },
+          "case_infection_ratio_pre_apr16": {
+            "est": "1/210",
+            "ci95": [
+              "1/278",
+              "1/160"
+            ]
+          },
+          "pct_ge15_susceptible_start": {
+            "est": 2.8,
+            "ci95_lo": 2.3,
+            "ci95_hi": 3.7
+          },
+          "beta_older_gt5_yr": {
+            "est": 2.56e-07,
+            "ci95_lo": 1.72e-07,
+            "ci95_hi": 4.27e-07
+          }
         },
         "est_susceptibles_start_thousands": {
-          "0_5_yr": {"est": 110, "ci95_lo": 91, "ci95_hi": 131},
-          "6_14_yr": {"est": 176, "ci95_lo": 141, "ci95_hi": 219},
-          "ge15_yr": {"est": 105, "ci95_lo": 86, "ci95_hi": 138}
+          "0_5_yr": {
+            "est": 110,
+            "ci95_lo": 91,
+            "ci95_hi": 131
+          },
+          "6_14_yr": {
+            "est": 176,
+            "ci95_lo": 141,
+            "ci95_hi": 219
+          },
+          "ge15_yr": {
+            "est": 105,
+            "ci95_lo": 86,
+            "ci95_hi": 138
+          }
         },
         "simulated_cases_prevented": {
-          "implemented": {"median": 121, "iqr_lo": 92, "iqr_hi": 199, "pct_median": 20, "pct_iqr": [16, 31]},
-          "two_wk_earlier": {"median": 251, "iqr_lo": 187, "iqr_hi": 348},
-          "four_wk_earlier": {"median": 421, "iqr_lo": 333, "iqr_hi": 484},
-          "extending_age_range_additional": {"cases": 29, "pct": 4.8}
+          "implemented": {
+            "median": 121,
+            "iqr_lo": 92,
+            "iqr_hi": 199,
+            "pct_median": 20,
+            "pct_iqr": [
+              16,
+              31
+            ]
+          },
+          "two_wk_earlier": {
+            "median": 251,
+            "iqr_lo": 187,
+            "iqr_hi": 348
+          },
+          "four_wk_earlier": {
+            "median": 421,
+            "iqr_lo": 333,
+            "iqr_hi": 484
+          },
+          "extending_age_range_additional": {
+            "cases": 29,
+            "pct": 4.8
+          }
         },
         "table_s1_models": {
-          "m1_homog": {"params": 6, "logL": -791, "aic": 1594},
-          "m2_beta_c_vs_a": {"params": 7, "logL": -396.0, "aic": 806},
-          "m3_susc_child": {"params": 7, "logL": -396.9, "aic": 808},
-          "m4_inf_child": {"params": 7, "logL": -585.7, "aic": 1185},
-          "m5_3rates": {"params": 8, "logL": -396.0, "aic": 808},
-          "m6_4rates": {"params": 9, "logL": -395.9, "aic": 810},
-          "m7_5rates": {"params": 10, "logL": -394.7, "aic": 809},
-          "m8_5rates_full": {"params": 11, "logL": -394.2, "aic": 810}
+          "m1_homog": {
+            "params": 6,
+            "logL": -791,
+            "aic": 1594
+          },
+          "m2_beta_c_vs_a": {
+            "params": 7,
+            "logL": -396.0,
+            "aic": 806
+          },
+          "m3_susc_child": {
+            "params": 7,
+            "logL": -396.9,
+            "aic": 808
+          },
+          "m4_inf_child": {
+            "params": 7,
+            "logL": -585.7,
+            "aic": 1185
+          },
+          "m5_3rates": {
+            "params": 8,
+            "logL": -396.0,
+            "aic": 808
+          },
+          "m6_4rates": {
+            "params": 9,
+            "logL": -395.9,
+            "aic": 810
+          },
+          "m7_5rates": {
+            "params": 10,
+            "logL": -394.7,
+            "aic": 809
+          },
+          "m8_5rates_full": {
+            "params": 11,
+            "logL": -394.2,
+            "aic": 810
+          }
         },
         "table_s2_sensitivity": {
-          "reinfection_model": {"R_0_5": 2.18, "R_gt5": 0.47, "dur_d": 4.4, "ve_pct": 69, "rel_inf": 0.001, "rel_inf_ci95": [0, 0.37], "logL": -396.1},
-          "lab_confirmed_only": {"R_0_5": 2.13, "R_gt5": 0.47, "dur_d": 4.5, "ve_pct": 90, "ve_ci95": [71, 100], "logL": -369.8},
-          "two_pop_spatial": {"R_0_5_west": 2.46, "R_0_5_east": 2.16, "R_gt5_west": 0.45, "R_gt5_east": 0.67, "dur_d": 5.6, "ve_pct": 73, "ve_ci95": [57, 84], "logL": -503, "nonspatial_logL": -562}
+          "reinfection_model": {
+            "R_0_5": 2.18,
+            "R_gt5": 0.47,
+            "dur_d": 4.4,
+            "ve_pct": 69,
+            "rel_inf": 0.001,
+            "rel_inf_ci95": [
+              0,
+              0.37
+            ],
+            "logL": -396.1
+          },
+          "lab_confirmed_only": {
+            "R_0_5": 2.13,
+            "R_gt5": 0.47,
+            "dur_d": 4.5,
+            "ve_pct": 90,
+            "ve_ci95": [
+              71,
+              100
+            ],
+            "logL": -369.8
+          },
+          "two_pop_spatial": {
+            "R_0_5_west": 2.46,
+            "R_0_5_east": 2.16,
+            "R_gt5_west": 0.45,
+            "R_gt5_east": 0.67,
+            "dur_d": 5.6,
+            "ve_pct": 73,
+            "ve_ci95": [
+              57,
+              84
+            ],
+            "logL": -503,
+            "nonspatial_logL": -562
+          }
         },
-        "si5_free_susceptibility_R_ci95": {"R_0_5": [2.05, 2.69], "R_gt5": [0.35, 0.97]},
+        "si5_free_susceptibility_R_ci95": {
+          "R_0_5": [
+            2.05,
+            2.69
+          ],
+          "R_gt5": [
+            0.35,
+            0.97
+          ]
+        },
         "doi": "10.1073/pnas.1323688111",
         "pmcid": "PMC4115498",
         "pmid": "25002465"
@@ -104,52 +261,200 @@
       "locator": "pp.2-6,SI pp.1-9,Table 2,Tables S3-S4,Figs.2,S2,S5",
       "visual_verified": "TRUE",
       "extra": {
-        "who_2010_pop_by_age_thousands": {"0_5_yr": 750, "6_14_yr": 779, "ge15_yr": 1301},
+        "who_2010_pop_by_age_thousands": {
+          "0_5_yr": 750,
+          "6_14_yr": 779,
+          "ge15_yr": 1301
+        },
         "data_window": "2010-05-01 to 2011-05-31",
         "pct_cases_gt14_yr": 76,
         "pct_cases_gt5_yr": 86,
-        "sia_dates_all_ages": ["2010-11-12/22 (mOPV1)", "2010-12-03/07 (mOPV1)", "2011-01-11/15 (bOPV)", "2011-02-22/26 (bOPV)", "2011-04-28/30 (bOPV)"],
-        "admin_mopv1_cov_pct_overall": [105.2, 108.0],
-        "admin_mopv1_cov_pct_kouilou": [84.0, 98.5],
+        "sia_dates_all_ages": [
+          "2010-11-12/22 (mOPV1)",
+          "2010-12-03/07 (mOPV1)",
+          "2011-01-11/15 (bOPV)",
+          "2011-02-22/26 (bOPV)",
+          "2011-04-28/30 (bOPV)"
+        ],
+        "admin_mopv1_cov_pct_overall": [
+          105.2,
+          108.0
+        ],
+        "admin_mopv1_cov_pct_kouilou": [
+          84.0,
+          98.5
+        ],
         "independent_monitoring_cov_pointenoire_pct": 62,
         "table2_best_fit_model2": {
           "aic": 681,
           "overall_R0_eigenvalue": 1.82,
-          "R_0_5_yr": {"est": 1.57, "ci95_lo": 1.53, "ci95_hi": 3.39},
-          "R_gt5_yr": {"est": 1.85, "ci95_lo": 1.83, "ci95_hi": 4.00},
-          "duration_infectiousness_days": {"est": 1.0, "ci95_lo": 1.0, "ci95_hi": 11.5},
+          "R_0_5_yr": {
+            "est": 1.57,
+            "ci95_lo": 1.53,
+            "ci95_hi": 3.39
+          },
+          "R_gt5_yr": {
+            "est": 1.85,
+            "ci95_lo": 1.83,
+            "ci95_hi": 4.0
+          },
+          "duration_infectiousness_days": {
+            "est": 1.0,
+            "ci95_lo": 1.0,
+            "ci95_hi": 11.5
+          },
           "date_first_infection": "2010-08-12",
-          "date_first_infection_ci95": ["2010-07-18", "2010-08-22"],
-          "campaign_ve_pct": {"est": 0.4, "ci95_lo": 0.0, "ci95_hi": 14.0},
-          "case_infection_ratio_pre_oct9": {"est": "1/108", "ci95": ["1/253", "1/48"]},
-          "pct_0_5_susceptible_start": {"est": 2.4, "ci95_lo": 1.8, "ci95_hi": 3.1},
-          "pct_6_14_susceptible_start": {"est": 1.5, "ci95_lo": 1.1, "ci95_hi": 2.0},
-          "pct_ge15_susceptible_start": {"est": 6.9, "ci95_lo": 6.1, "ci95_hi": 7.8},
-          "beta_0_5_yr": {"est": 1.40e-5, "ci95_lo": 4.7e-6, "ci95_hi": 1.69e-5}
+          "date_first_infection_ci95": [
+            "2010-07-18",
+            "2010-08-22"
+          ],
+          "campaign_ve_pct": {
+            "est": 0.4,
+            "ci95_lo": 0.0,
+            "ci95_hi": 14.0
+          },
+          "case_infection_ratio_pre_oct9": {
+            "est": "1/108",
+            "ci95": [
+              "1/253",
+              "1/48"
+            ]
+          },
+          "pct_0_5_susceptible_start": {
+            "est": 2.4,
+            "ci95_lo": 1.8,
+            "ci95_hi": 3.1
+          },
+          "pct_6_14_susceptible_start": {
+            "est": 1.5,
+            "ci95_lo": 1.1,
+            "ci95_hi": 2.0
+          },
+          "pct_ge15_susceptible_start": {
+            "est": 6.9,
+            "ci95_lo": 6.1,
+            "ci95_hi": 7.8
+          },
+          "beta_0_5_yr": {
+            "est": 6.46e-08,
+            "ci95_lo": 0.0,
+            "ci95_hi": 1.65e-05
+          },
+          "beta_older_gt5_yr": {
+            "est": 1.4e-05,
+            "ci95_lo": 4.7e-06,
+            "ci95_hi": 1.69e-05
+          }
         },
         "est_susceptibles_start_thousands": {
-          "0_5_yr": {"est": 19, "ci95_lo": 14, "ci95_hi": 23},
-          "6_14_yr": {"est": 11, "ci95_lo": 8, "ci95_hi": 16},
-          "ge15_yr": {"est": 89, "ci95_lo": 79, "ci95_hi": 101}
+          "0_5_yr": {
+            "est": 19,
+            "ci95_lo": 14,
+            "ci95_hi": 23
+          },
+          "6_14_yr": {
+            "est": 11,
+            "ci95_lo": 8,
+            "ci95_hi": 16
+          },
+          "ge15_yr": {
+            "est": 89,
+            "ci95_lo": 79,
+            "ci95_hi": 101
+          }
         },
         "table_s3_models": {
-          "m1_homog": {"params": 8, "logL": -331.26, "aic": 679, "R0": 1.80},
-          "m2_beta_c_vs_a": {"params": 9, "logL": -331.21, "aic": 681},
-          "m3_homog_gt14_rep": {"params": 8, "logL": -331.42, "aic": 679},
-          "m4_m2_gt14_rep": {"params": 9, "logL": -331.20, "aic": 681},
-          "m5_homog_gt5_rep": {"params": 8, "logL": -331.29, "aic": 679},
-          "m6_m2_gt5_rep": {"params": 9, "logL": -331.44, "aic": 681},
-          "m7_0_5_less_inf": {"params": 9, "logL": -332.10, "aic": 682}
+          "m1_homog": {
+            "params": 8,
+            "logL": -331.26,
+            "aic": 679,
+            "R0": 1.8
+          },
+          "m2_beta_c_vs_a": {
+            "params": 9,
+            "logL": -331.21,
+            "aic": 681
+          },
+          "m3_homog_gt14_rep": {
+            "params": 8,
+            "logL": -331.42,
+            "aic": 679
+          },
+          "m4_m2_gt14_rep": {
+            "params": 9,
+            "logL": -331.2,
+            "aic": 681
+          },
+          "m5_homog_gt5_rep": {
+            "params": 8,
+            "logL": -331.29,
+            "aic": 679
+          },
+          "m6_m2_gt5_rep": {
+            "params": 9,
+            "logL": -331.44,
+            "aic": 681
+          },
+          "m7_0_5_less_inf": {
+            "params": 9,
+            "logL": -332.1,
+            "aic": 682
+          }
         },
         "table_s4_sensitivity": {
-          "reinfection_model": {"R_0_5": 4.32, "R_gt5": 5.69, "R0_overall": 5.41, "dur_d": 1.0, "ve_pct": 0.1, "logL": -331.0, "p_vs_m2": 0.53},
-          "lab_confirmed_only": {"R_0_5": 1.21, "R_gt5": 1.63, "dur_d": 1.1, "ve_pct": 0.2, "logL": -153.0},
-          "two_pop_spatial": {"R_0_5_kouilou": 2.9, "R_0_5_other": 1.0, "R_gt5_kouilou": 3.2, "R_gt5_other": 0.5, "dur_d": 4.6, "ve_pct": 14.4, "ve_ci95": [0.0, 46.6], "logL": -409.4, "nonspatial_logL": -741},
-          "remove_last_2_cases": {"R_0_5": 1.56, "R_gt5": 1.83, "dur_d": 1.14, "ve_pct": 9.8, "ve_ci95": [0.0, 29.2], "logL": -323.3}
+          "reinfection_model": {
+            "R_0_5": 4.32,
+            "R_gt5": 5.69,
+            "R0_overall": 5.41,
+            "dur_d": 1.0,
+            "ve_pct": 0.1,
+            "logL": -331.0,
+            "p_vs_m2": 0.53
+          },
+          "lab_confirmed_only": {
+            "R_0_5": 1.21,
+            "R_gt5": 1.63,
+            "dur_d": 1.1,
+            "ve_pct": 0.2,
+            "logL": -153.0
+          },
+          "two_pop_spatial": {
+            "R_0_5_kouilou": 2.9,
+            "R_0_5_other": 1.0,
+            "R_gt5_kouilou": 3.2,
+            "R_gt5_other": 0.5,
+            "dur_d": 4.6,
+            "ve_pct": 14.4,
+            "ve_ci95": [
+              0.0,
+              46.6
+            ],
+            "logL": -409.4,
+            "nonspatial_logL": -741
+          },
+          "remove_last_2_cases": {
+            "R_0_5": 1.56,
+            "R_gt5": 1.83,
+            "dur_d": 1.14,
+            "ve_pct": 9.8,
+            "ve_ci95": [
+              0.0,
+              29.2
+            ],
+            "logL": -323.3
+          }
         },
         "si7_2x_reporting_sensitivity": {
-          "gt14_2x": {"R_0_5": 1.38, "R_gt5": 1.85, "pct_ge15_susc": 3.5},
-          "gt5_2x": {"R_0_5": 1.36, "R_gt5": 1.92, "pct_6_14_susc": 0.7}
+          "gt14_2x": {
+            "R_0_5": 1.38,
+            "R_gt5": 1.85,
+            "pct_ge15_susc": 3.5
+          },
+          "gt5_2x": {
+            "R_0_5": 1.36,
+            "R_gt5": 1.92,
+            "pct_6_14_susc": 0.7
+          }
         },
         "doi": "10.1073/pnas.1323688111",
         "pmcid": "PMC4115498",
@@ -216,7 +521,12 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "FALSE",
       "locator": "pp.1-2,5",
-      "extra": {"lab_confirmed_n": 460, "lab_confirmed_pct": 89, "polio_compatible_n": 58, "gt5_yr_pct": 32},
+      "extra": {
+        "lab_confirmed_n": 460,
+        "lab_confirmed_pct": 89,
+        "polio_compatible_n": 58,
+        "gt5_yr_pct": 32
+      },
       "notes": "Overlapping Tajikistan 2010 clinical total (460 lab-confirmed + 58 compatible); non-canonical vs khetsuriani_2013_tajikistan_serosurvey (461 lab-confirmed)."
     },
     {
@@ -244,7 +554,15 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "FALSE",
       "locator": "pp.2-3,5",
-      "extra": {"lab_confirmed_n": 64, "lab_confirmed_pct": 14, "clinically_confirmed_n": 378, "missing_age_n": 6, "modeled_n": 436, "gt14_yr_pct": 76, "gt5_yr_pct": 86},
+      "extra": {
+        "lab_confirmed_n": 64,
+        "lab_confirmed_pct": 14,
+        "clinically_confirmed_n": 378,
+        "missing_age_n": 6,
+        "modeled_n": 436,
+        "gt14_yr_pct": 76,
+        "gt5_yr_pct": 86
+      },
       "notes": "Overlapping ROC 2010-2011 clinical total (non-canonical; gregory_2012_congo_cid is canonical for Pointe-Noire clinical cases)."
     }
   ],
@@ -270,7 +588,11 @@
       "sampling_design_note": "Secondary re-aggregation from Khetsuriani et al. Vaccine 2013 (n=2,447 overall)",
       "is_primary_extract": "FALSE",
       "locator": "SI p.2,§4",
-      "extra": {"ci95_lo": 80.0, "ci95_hi": 86.2, "source_cited": "khetsuriani_2013_tajikistan_serosurvey"},
+      "extra": {
+        "ci95_lo": 80.0,
+        "ci95_hi": 86.2,
+        "source_cited": "khetsuriani_2013_tajikistan_serosurvey"
+      },
       "notes": "Marked non-primary to prevent double-counting with khetsuriani_2013_tajikistan_serosurvey."
     },
     {
@@ -294,7 +616,11 @@
       "sampling_design_note": "Secondary re-aggregation from Khetsuriani et al. Vaccine 2013 (n=2,447 overall)",
       "is_primary_extract": "FALSE",
       "locator": "SI p.2,§4",
-      "extra": {"ci95_lo": 82.5, "ci95_hi": 88.7, "source_cited": "khetsuriani_2013_tajikistan_serosurvey"},
+      "extra": {
+        "ci95_lo": 82.5,
+        "ci95_hi": 88.7,
+        "source_cited": "khetsuriani_2013_tajikistan_serosurvey"
+      },
       "notes": "Marked non-primary to prevent double-counting with khetsuriani_2013_tajikistan_serosurvey."
     },
     {
@@ -318,7 +644,11 @@
       "sampling_design_note": "Secondary re-aggregation from Khetsuriani et al. Vaccine 2013 (n=2,447 overall)",
       "is_primary_extract": "FALSE",
       "locator": "SI p.2,§4",
-      "extra": {"ci95_lo": 87.2, "ci95_hi": 91.8, "source_cited": "khetsuriani_2013_tajikistan_serosurvey"},
+      "extra": {
+        "ci95_lo": 87.2,
+        "ci95_hi": 91.8,
+        "source_cited": "khetsuriani_2013_tajikistan_serosurvey"
+      },
       "notes": "Marked non-primary to prevent double-counting with khetsuriani_2013_tajikistan_serosurvey."
     }
   ],
@@ -345,7 +675,15 @@
       "value_provenance": "author_estimated",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1",
-      "extra": {"model": "Model 2 stochastic SEIR (iterated particle filtering)", "admin_cov_pct": [99.4, 99.4, 98.8, 99.3]},
+      "extra": {
+        "model": "Model 2 stochastic SEIR (iterated particle filtering)",
+        "admin_cov_pct": [
+          99.4,
+          99.4,
+          98.8,
+          99.3
+        ]
+      },
       "notes": "Unique model-estimated per-campaign mOPV1 effectiveness (efficacy x coverage) for Tajikistan 2010."
     },
     {
@@ -369,7 +707,9 @@
       "value_provenance": "author_estimated",
       "is_primary_extract": "FALSE",
       "locator": "SI p.8,Table S2",
-      "extra": {"model": "Sensitivity: lab-confirmed only (n=460)"},
+      "extra": {
+        "model": "Sensitivity: lab-confirmed only (n=460)"
+      },
       "notes": "Sensitivity estimate."
     },
     {
@@ -393,7 +733,9 @@
       "value_provenance": "author_estimated",
       "is_primary_extract": "FALSE",
       "locator": "SI p.8,Table S2",
-      "extra": {"model": "Sensitivity: 2-population spatial (West/East)"},
+      "extra": {
+        "model": "Sensitivity: 2-population spatial (West/East)"
+      },
       "notes": "Sensitivity estimate."
     },
     {
@@ -417,7 +759,14 @@
       "value_provenance": "author_estimated",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 2",
-      "extra": {"model": "Model 2 stochastic SEIR (iterated particle filtering)", "admin_cov_pct": [105.2, 108.0], "indep_monitoring_cov_pct": 62},
+      "extra": {
+        "model": "Model 2 stochastic SEIR (iterated particle filtering)",
+        "admin_cov_pct": [
+          105.2,
+          108.0
+        ],
+        "indep_monitoring_cov_pct": 62
+      },
       "notes": "Very low estimated per-campaign mOPV1 effectiveness in ROC (0.4%, 95% CI 0.0-14.0%)."
     },
     {
@@ -441,7 +790,9 @@
       "value_provenance": "author_estimated",
       "is_primary_extract": "FALSE",
       "locator": "p.3; SI p.9,Table S4",
-      "extra": {"model": "Sensitivity: 2-population spatial (Kouilou vs rest of south)"},
+      "extra": {
+        "model": "Sensitivity: 2-population spatial (Kouilou vs rest of south)"
+      },
       "notes": "Sensitivity estimate."
     },
     {
@@ -465,25 +816,15 @@
       "value_provenance": "author_estimated",
       "is_primary_extract": "FALSE",
       "locator": "SI p.9,Table S4",
-      "extra": {"model": "Sensitivity: excluding last 2 cases"},
+      "extra": {
+        "model": "Sensitivity: excluding last 2 cases"
+      },
       "notes": "Sensitivity estimate."
     }
   ],
   "case_line_lists": [],
   "animal_and_molecular_phenotypes": [],
   "source_discrepancies": [
-    {
-      "disc_id": "blake_disc_tj_beta_a_ci_typo",
-      "evidence_unit_id": "cg_tj_2010_wpv1",
-      "target_table": "study_settings",
-      "target_row_id": "tj_national_2010_wpv1_blake",
-      "discrepancy_type": "typographical_error",
-      "printed_value": "Main text p.3: Tajikistan older-age transmission rate 6.46e-8 (95% CI, 0-1.65e-5)",
-      "recomputed_or_alt_value": "Fig. S4 Beta_a x-axis spans 1e-7 to 5e-7, suggesting 1.65e-5 is a likely exponent typo for 1.65e-7",
-      "resolution_status": "open_check_needed",
-      "locator": "p.3; SI p.5,Fig.S4",
-      "notes": "Printed upper CI exceeds plotted profile range by two orders of magnitude."
-    },
     {
       "disc_id": "blake_disc_table_s2_pct_susc_ci",
       "evidence_unit_id": "cg_tj_2010_wpv1",

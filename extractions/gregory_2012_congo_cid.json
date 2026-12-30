@@ -52,31 +52,119 @@
         "who_unicef_opv3_national_2001_pct": 32,
         "who_unicef_opv3_national_2009_pct": 91,
         "non_cofactor_table1_treatments": {
-          "oseltamivir": {"n": 114, "died": 51, "died_pct": 45, "survived": 63, "survived_pct": 55, "or": 0.7, "ci95_lo": 0.5, "ci95_hi": 1.2},
-          "steroids": {"n": 191, "died": 98, "died_pct": 51, "survived": 93, "survived_pct": 49, "or": 1.1, "ci95_lo": 0.7, "ci95_hi": 1.7}
+          "oseltamivir": {
+            "n": 114,
+            "died": 51,
+            "died_pct": 45,
+            "survived": 63,
+            "survived_pct": 55,
+            "or": 0.7,
+            "ci95_lo": 0.5,
+            "ci95_hi": 1.2
+          },
+          "steroids": {
+            "n": 191,
+            "died": 98,
+            "died_pct": 51,
+            "survived": 93,
+            "survived_pct": 49,
+            "or": 1.1,
+            "ci95_lo": 0.7,
+            "ci95_hi": 1.7
+          }
         },
         "non_cofactor_table3_postparalysis_treatments": {
-          "antibiotics": {"n": 34, "died": 19, "died_pct": 56, "survived": 15, "survived_pct": 44, "or": 1.02, "ci95_lo": 0.4, "ci95_hi": 2.4},
-          "vitamin_b": {"n": 46, "died": 24, "died_pct": 52, "survived": 22, "survived_pct": 48, "or": 0.8, "ci95_lo": 0.3, "ci95_hi": 1.8}
+          "antibiotics": {
+            "n": 34,
+            "died": 19,
+            "died_pct": 56,
+            "survived": 15,
+            "survived_pct": 44,
+            "or": 1.02,
+            "ci95_lo": 0.4,
+            "ci95_hi": 2.4
+          },
+          "vitamin_b": {
+            "n": 46,
+            "died": 24,
+            "died_pct": 52,
+            "survived": 22,
+            "survived_pct": 48,
+            "or": 0.8,
+            "ci95_lo": 0.3,
+            "ci95_hi": 1.8
+          }
         },
         "table2_interviewed_vs_not_comparison": {
-          "age_lt15": {"interviewed": "21 (22%)", "not_interviewed": "56 (21%)", "p": 0.78},
-          "age_ge15": {"interviewed": "75 (78%)", "not_interviewed": "217 (79%)"},
-          "female": {"interviewed": "26 (27%)", "not_interviewed": "93 (34%)", "p": 0.21},
-          "male": {"interviewed": "70 (73%)", "not_interviewed": "180 (66%)"},
-          "loandjili": {"interviewed": "32 (33%)", "not_interviewed": "135 (50%)", "p": "<0.001"},
-          "lumumba": {"interviewed": "16 (17%)", "not_interviewed": "23 (8%)"},
-          "mvoumvou": {"interviewed": "1 (1%)", "not_interviewed": "21 (8%)"},
-          "tie_tie": {"interviewed": "45 (47%)", "not_interviewed": "80 (29%)"},
-          "hospital_a": {"interviewed": "25 (26%)", "not_interviewed": "96 (38% printed; 36.4% of 264)", "p": 0.07},
-          "hospital_b": {"interviewed": "71 (74%)", "not_interviewed": "168 (62% printed; 63.6% of 264)"},
-          "time_to_care_lt24h": {"interviewed": "50 (52%)", "not_interviewed": "146/270 (54%)", "p": 0.74},
-          "time_to_care_ge24h": {"interviewed": "46 (48%)", "not_interviewed": "124/270 (46%)"},
-          "died": {"interviewed": "52 (54%)", "not_interviewed": "134 (49%)", "p": 0.39},
-          "survived": {"interviewed": "44 (46%)", "not_interviewed": "139 (51%)"}
+          "age_lt15": {
+            "interviewed": "21 (22%)",
+            "not_interviewed": "56 (21%)",
+            "p": 0.78
+          },
+          "age_ge15": {
+            "interviewed": "75 (78%)",
+            "not_interviewed": "217 (79%)"
+          },
+          "female": {
+            "interviewed": "26 (27%)",
+            "not_interviewed": "93 (34%)",
+            "p": 0.21
+          },
+          "male": {
+            "interviewed": "70 (73%)",
+            "not_interviewed": "180 (66%)"
+          },
+          "loandjili": {
+            "interviewed": "32 (33%)",
+            "not_interviewed": "135 (50%)",
+            "p": "<0.001"
+          },
+          "lumumba": {
+            "interviewed": "16 (17%)",
+            "not_interviewed": "23 (8%)"
+          },
+          "mvoumvou": {
+            "interviewed": "1 (1%)",
+            "not_interviewed": "21 (8%)"
+          },
+          "tie_tie": {
+            "interviewed": "45 (47%)",
+            "not_interviewed": "80 (29%)"
+          },
+          "hospital_a": {
+            "interviewed": "25 (26%)",
+            "not_interviewed": "96 (38% printed; 36.4% of 264)",
+            "p": 0.07
+          },
+          "hospital_b": {
+            "interviewed": "71 (74%)",
+            "not_interviewed": "168 (62% printed; 63.6% of 264)"
+          },
+          "time_to_care_lt24h": {
+            "interviewed": "50 (52%)",
+            "not_interviewed": "146/270 (54%)",
+            "p": 0.74
+          },
+          "time_to_care_ge24h": {
+            "interviewed": "46 (48%)",
+            "not_interviewed": "124/270 (46%)"
+          },
+          "died": {
+            "interviewed": "52 (54%)",
+            "not_interviewed": "134 (49%)",
+            "p": 0.39
+          },
+          "survived": {
+            "interviewed": "44 (46%)",
+            "not_interviewed": "139 (51%)"
+          }
         },
         "figure_1_note": "GPS map of 96 interviewed cases (open circles = survivors, filled circles = nonsurvivors) across Pointe Noire; clustered/overlapping dots, not digitized under Option A; no obvious spatial clustering of deaths.",
-        "water_shortage_subgroup_well_users_no_treatment": {"or": 3.78, "ci95_lo": 1.37, "ci95_hi": 10.45},
+        "water_shortage_subgroup_well_users_no_treatment": {
+          "or": 3.78,
+          "ci95_lo": 1.37,
+          "ci95_hi": 10.45
+        },
         "doi": "10.1093/cid/cis715",
         "pmid": "22911644"
       },
@@ -110,7 +198,12 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1299-1301,Table 1",
-      "extra": {"survived_n": 183, "afp_reported_n": 472, "computed_cfr_pct": 50.4, "computed_rate_per_100k": 47.9},
+      "extra": {
+        "survived_n": 183,
+        "afp_reported_n": 472,
+        "computed_cfr_pct": 50.4,
+        "computed_rate_per_100k": 47.9
+      },
       "notes": "Canonical total for Pointe-Noire 2010 WPV1/compatible outbreak investigation window (7 Oct-7 Dec 2010)."
     },
     {
@@ -138,7 +231,12 @@
       "case_share_pct": 20.9,
       "is_primary_extract": "TRUE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 47, "cfr_pct_printed": 39, "survived_pct_printed": 61, "text_share_pct_rounded": 21},
+      "extra": {
+        "survived_n": 47,
+        "cfr_pct_printed": 39,
+        "survived_pct_printed": 61,
+        "text_share_pct_rounded": 21
+      },
       "notes": "Canonical age partition stratum (<15 yr) of N=369 cohort."
     },
     {
@@ -166,7 +264,14 @@
       "case_share_pct": 79.1,
       "is_primary_extract": "TRUE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 136, "cfr_pct_printed": 53, "survived_pct_printed": 47, "univariate_mortality_or": 1.8, "univariate_mortality_ci95_lo": 1.1, "univariate_mortality_ci95_hi": 3.0},
+      "extra": {
+        "survived_n": 136,
+        "cfr_pct_printed": 53,
+        "survived_pct_printed": 47,
+        "univariate_mortality_or": 1.8,
+        "univariate_mortality_ci95_lo": 1.1,
+        "univariate_mortality_ci95_hi": 3.0
+      },
       "notes": "Canonical age partition stratum (>=15 yr) of N=369 cohort."
     },
     {
@@ -183,18 +288,21 @@
       "dose_stratum": "all",
       "row_granularity": "marginal_total",
       "partition_axis": "NA",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 186,
       "deaths_n": 186,
       "denominator_value": 369,
       "denominator_type": "clinical_cases_for_cfr",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 50.4,
+      "reported_pct": "NA",
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 183, "computed_pct": 50.41},
+      "extra": {
+        "survived_n": 183,
+        "computed_pct": 50.41
+      },
       "notes": "Endpoint-specific fatal total for N=369 Pointe-Noire cohort (QC9)."
     },
     {
@@ -211,7 +319,7 @@
       "dose_stratum": "all",
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_2group",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 30,
       "deaths_n": 30,
@@ -222,7 +330,11 @@
       "case_share_pct": 16.1,
       "is_primary_extract": "TRUE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 47, "exact_cfr_pct": 38.96, "or_role": "referent"},
+      "extra": {
+        "survived_n": 47,
+        "exact_cfr_pct": 38.96,
+        "or_role": "referent"
+      },
       "notes": "Endpoint-specific CFR among <15 yr cases (30/77, printed 39%)."
     },
     {
@@ -239,7 +351,7 @@
       "dose_stratum": "all",
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_2group",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 156,
       "deaths_n": 156,
@@ -250,7 +362,13 @@
       "case_share_pct": 83.9,
       "is_primary_extract": "TRUE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 136, "exact_cfr_pct": 53.42, "univariate_or": 1.8, "univariate_ci95_lo": 1.1, "univariate_ci95_hi": 3.0},
+      "extra": {
+        "survived_n": 136,
+        "exact_cfr_pct": 53.42,
+        "univariate_or": 1.8,
+        "univariate_ci95_lo": 1.1,
+        "univariate_ci95_hi": 3.0
+      },
       "notes": "Endpoint-specific CFR among >=15 yr cases (156/292, printed 53%; OR 1.8, 95% CI 1.1-3.0 vs <15 yr)."
     },
     {
@@ -278,7 +396,11 @@
       "case_share_pct": 32.2,
       "is_primary_extract": "FALSE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 65, "cfr_pct_printed": 45, "or_role": "referent"},
+      "extra": {
+        "survived_n": 65,
+        "cfr_pct_printed": 45,
+        "or_role": "referent"
+      },
       "notes": "Non-canonical sex split of N=369 cohort (119/369 = 32.2%)."
     },
     {
@@ -306,7 +428,13 @@
       "case_share_pct": 67.8,
       "is_primary_extract": "FALSE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 118, "cfr_pct_printed": 53, "univariate_mortality_or": 1.3, "univariate_mortality_ci95_lo": 0.9, "univariate_mortality_ci95_hi": 2.1},
+      "extra": {
+        "survived_n": 118,
+        "cfr_pct_printed": 53,
+        "univariate_mortality_or": 1.3,
+        "univariate_mortality_ci95_lo": 0.9,
+        "univariate_mortality_ci95_hi": 2.1
+      },
       "notes": "Non-canonical sex split of N=369 cohort (male OR 1.3, 95% CI 0.9-2.1 vs female)."
     },
     {
@@ -334,7 +462,13 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 78, "cfr_pct_printed": 53, "univariate_mortality_or": 1.2, "univariate_mortality_ci95_lo": 0.8, "univariate_mortality_ci95_hi": 1.9},
+      "extra": {
+        "survived_n": 78,
+        "cfr_pct_printed": 53,
+        "univariate_mortality_or": 1.2,
+        "univariate_mortality_ci95_lo": 0.8,
+        "univariate_mortality_ci95_hi": 1.9
+      },
       "notes": "Arrondissement sum = 356 (13 missing of 369; deaths sum = 181, 5 missing)."
     },
     {
@@ -362,7 +496,13 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 18, "cfr_pct_printed": 54, "univariate_mortality_or": 1.2, "univariate_mortality_ci95_lo": 0.6, "univariate_mortality_ci95_hi": 2.6},
+      "extra": {
+        "survived_n": 18,
+        "cfr_pct_printed": 54,
+        "univariate_mortality_or": 1.2,
+        "univariate_mortality_ci95_lo": 0.6,
+        "univariate_mortality_ci95_hi": 2.6
+      },
       "notes": "Arrondissement sum = 356 (13 missing of 369)."
     },
     {
@@ -390,7 +530,13 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 13, "cfr_pct_printed": 41, "univariate_mortality_or": 0.7, "univariate_mortality_ci95_lo": 0.3, "univariate_mortality_ci95_hi": 1.9},
+      "extra": {
+        "survived_n": 13,
+        "cfr_pct_printed": 41,
+        "univariate_mortality_or": 0.7,
+        "univariate_mortality_ci95_lo": 0.3,
+        "univariate_mortality_ci95_hi": 1.9
+      },
       "notes": "Arrondissement sum = 356 (13 missing of 369)."
     },
     {
@@ -418,7 +564,11 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 66, "cfr_pct_printed": 48, "or_role": "referent"},
+      "extra": {
+        "survived_n": 66,
+        "cfr_pct_printed": 48,
+        "or_role": "referent"
+      },
       "notes": "Referent arrondissement; sum = 356 (13 missing of 369)."
     },
     {
@@ -446,7 +596,11 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 60, "cfr_pct_printed": 50, "or_role": "referent"},
+      "extra": {
+        "survived_n": 60,
+        "cfr_pct_printed": 50,
+        "or_role": "referent"
+      },
       "notes": "Hospital sum = 360 (9 missing of 369; deaths sum = 183)."
     },
     {
@@ -474,7 +628,13 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 117, "cfr_pct_printed": 51, "univariate_mortality_or": 1.0, "univariate_mortality_ci95_lo": 0.7, "univariate_mortality_ci95_hi": 1.6},
+      "extra": {
+        "survived_n": 117,
+        "cfr_pct_printed": 51,
+        "univariate_mortality_or": 1.0,
+        "univariate_mortality_ci95_lo": 0.7,
+        "univariate_mortality_ci95_hi": 1.6
+      },
       "notes": "Hospital sum = 360 (9 missing of 369)."
     },
     {
@@ -502,7 +662,11 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 101, "cfr_pct_printed": 48, "or_role": "referent"},
+      "extra": {
+        "survived_n": 101,
+        "cfr_pct_printed": 48,
+        "or_role": "referent"
+      },
       "notes": "Time-to-care sum = 366 (3 missing of 369; deaths sum = 184)."
     },
     {
@@ -530,7 +694,13 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1301,Table 1",
-      "extra": {"survived_n": 81, "cfr_pct_printed": 52, "univariate_mortality_or": 1.2, "univariate_mortality_ci95_lo": 0.8, "univariate_mortality_ci95_hi": 1.8},
+      "extra": {
+        "survived_n": 81,
+        "cfr_pct_printed": 52,
+        "univariate_mortality_or": 1.2,
+        "univariate_mortality_ci95_lo": 0.8,
+        "univariate_mortality_ci95_hi": 1.8
+      },
       "notes": "Time-to-care sum = 366 (3 missing of 369)."
     },
     {
@@ -558,7 +728,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1303,Table 3",
-      "extra": {"survived_n": 15, "or_role": "referent"},
+      "extra": {
+        "survived_n": 15,
+        "or_role": "referent"
+      },
       "notes": "Nested interviewed subcohort (n=96 of 369)."
     },
     {
@@ -586,7 +759,16 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1303,Table 3",
-      "extra": {"survived_n": 29, "univariate_or": 4.0, "univariate_ci95_lo": 1.4, "univariate_ci95_hi": 11.4, "multivariable_aor": 7.2, "multivariable_ci95_lo": 1.6, "multivariable_ci95_hi": 32.6, "multivariable_complete_case_n": 78},
+      "extra": {
+        "survived_n": 29,
+        "univariate_or": 4.0,
+        "univariate_ci95_lo": 1.4,
+        "univariate_ci95_hi": 11.4,
+        "multivariable_aor": 7.2,
+        "multivariable_ci95_lo": 1.6,
+        "multivariable_ci95_hi": 32.6,
+        "multivariable_complete_case_n": 78
+      },
       "notes": "Nested interviewed subcohort (n=96; multivariable aOR 7.2 [1.6-32.6] in n=78 complete cases)."
     },
     {
@@ -614,7 +796,13 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1300",
-      "extra": {"window": "Sep 2010-Jan 2011", "pointenoire_region_cases": 390, "pointenoire_region_cfr_pct": 47, "rest_of_roc_cases": 55, "rest_of_roc_cfr_pct": 20},
+      "extra": {
+        "window": "Sep 2010-Jan 2011",
+        "pointenoire_region_cases": 390,
+        "pointenoire_region_cfr_pct": 47,
+        "rest_of_roc_cases": 55,
+        "rest_of_roc_cfr_pct": 20
+      },
       "notes": "Broader ROC outbreak summary cited in Introduction; non-canonical vs N=369 Table 1 investigation cohort."
     },
     {
@@ -642,7 +830,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1300",
-      "extra": {"cfr_pct_printed": 47.0, "note_pct_meaning": "CFR 47% printed for Pointe Noire region"},
+      "extra": {
+        "cfr_pct_printed": 47.0,
+        "note_pct_meaning": "CFR 47% printed for Pointe Noire region"
+      },
       "notes": "Non-canonical regional intro summary overlapping Table 1 cohort."
     },
     {
@@ -670,7 +861,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.1300",
-      "extra": {"cfr_pct_printed": 20.0, "note_pct_meaning": "CFR 20% printed for rest of ROC"},
+      "extra": {
+        "cfr_pct_printed": 20.0,
+        "note_pct_meaning": "CFR 20% printed for rest of ROC"
+      },
       "notes": "Non-canonical regional intro summary."
     }
   ],
@@ -698,7 +892,11 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1303,Table 3",
-      "extra": {"exposed_died_pct": 58, "exposed_survived": 16, "exposed_survived_pct": 42},
+      "extra": {
+        "exposed_died_pct": 58,
+        "exposed_survived": 16,
+        "exposed_survived_pct": 42
+      },
       "notes": "Unexposed counts not explicitly printed in Table 3."
     },
     {
@@ -722,7 +920,15 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1303,Table 3",
-      "extra": {"multivariable_aor": 3.9, "multivariable_ci95_lo": 1.3, "multivariable_ci95_hi": 11.4, "recomputed_n_exposed_31_plus_17": 48, "recomputed_n_unexposed_18_plus_26": 44, "exposed_survived": 17, "unexposed_survived": 26},
+      "extra": {
+        "multivariable_aor": 3.9,
+        "multivariable_ci95_lo": 1.3,
+        "multivariable_ci95_hi": 11.4,
+        "recomputed_n_exposed_31_plus_17": 48,
+        "recomputed_n_unexposed_18_plus_26": 44,
+        "exposed_survived": 17,
+        "unexposed_survived": 26
+      },
       "notes": "Printed No. column (49, 43) disagrees by 1 with Died+Survived sums (48, 44); see source_discrepancies. Multivariable aOR 3.9 (1.3-11.4) in n=78 complete cases."
     },
     {
@@ -746,7 +952,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1303,Table 3",
-      "extra": {"multivariable_result": "NS"},
+      "extra": {
+        "multivariable_result": "NS"
+      },
       "notes": "Not significant after stepwise multivariable selection."
     },
     {
@@ -770,7 +978,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1303,Table 3",
-      "extra": {"missing_responses_n": 12},
+      "extra": {
+        "missing_responses_n": 12
+      },
       "notes": "Total 84 responses (12 missing of 96)."
     },
     {
@@ -794,7 +1004,11 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.1302-1303,Table 3",
-      "extra": {"text_or_exact": 2.20, "text_ci95_lo": 0.92, "text_ci95_hi": 5.29},
+      "extra": {
+        "text_or_exact": 2.2,
+        "text_ci95_lo": 0.92,
+        "text_ci95_hi": 5.29
+      },
       "notes": "Multi-select water source item; unexposed reference group not separately printed."
     },
     {
@@ -818,7 +1032,38 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1303,Table 3",
-      "extra": {"multivariable_aor": 5.1, "multivariable_ci95_lo": 1.7, "multivariable_ci95_hi": 15.0, "other_shortage_sources": {"borehole": {"n": 20, "died": 10, "or": 0.8}, "bottle_water": {"n": 26, "died": 14, "or": 0.95}, "open_well": {"n": 8, "died": 2, "or": 0.3}, "home_tap": {"n": 10, "died": 6, "or": 1.3}, "public_tap": {"n": 33, "died": 19, "or": 1.2}}},
+      "extra": {
+        "multivariable_aor": 5.1,
+        "multivariable_ci95_lo": 1.7,
+        "multivariable_ci95_hi": 15.0,
+        "other_shortage_sources": {
+          "borehole": {
+            "n": 20,
+            "died": 10,
+            "or": 0.8
+          },
+          "bottle_water": {
+            "n": 26,
+            "died": 14,
+            "or": 0.95
+          },
+          "open_well": {
+            "n": 8,
+            "died": 2,
+            "or": 0.3
+          },
+          "home_tap": {
+            "n": 10,
+            "died": 6,
+            "or": 1.3
+          },
+          "public_tap": {
+            "n": 33,
+            "died": 19,
+            "or": 1.2
+          }
+        }
+      },
       "notes": "Independent mortality risk factor in multivariable model (aOR 5.1, 95% CI 1.7-15.0)."
     },
     {
@@ -842,7 +1087,14 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.1303-1304,Table 3",
-      "extra": {"text_or_exact": 1.90, "text_ci95_lo": 0.84, "text_ci95_hi": 4.31, "subgroup_well_users_or": 3.78, "subgroup_well_users_ci95_lo": 1.37, "subgroup_well_users_ci95_hi": 10.45},
+      "extra": {
+        "text_or_exact": 1.9,
+        "text_ci95_lo": 0.84,
+        "text_ci95_hi": 4.31,
+        "subgroup_well_users_or": 3.78,
+        "subgroup_well_users_ci95_lo": 1.37,
+        "subgroup_well_users_ci95_hi": 10.45
+      },
       "notes": "Full interviewed sample uOR 1.90 (0.84-4.31); significant among well-water users during shortage (OR 3.78, 95% CI 1.37-10.45)."
     },
     {
@@ -866,7 +1118,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1303,Table 3",
-      "extra": {"multivariable_result": "NS"},
+      "extra": {
+        "multivariable_result": "NS"
+      },
       "notes": "Not significant after stepwise multivariable selection."
     },
     {
@@ -890,7 +1144,14 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1302",
-      "extra": {"survivors_ge1_dose_pct": 90, "nonsurvivors_ge1_dose_pct": 81, "survivors_ge3_doses_pct": 68, "nonsurvivors_ge3_doses_pct": 58, "ge3_doses_p": 0.47, "missing_adults_pct": 56},
+      "extra": {
+        "survivors_ge1_dose_pct": 90,
+        "nonsurvivors_ge1_dose_pct": 81,
+        "survivors_ge3_doses_pct": 68,
+        "nonsurvivors_ge3_doses_pct": 58,
+        "ge3_doses_p": 0.47,
+        "missing_adults_pct": 56
+      },
       "notes": "Exact denominator with known status not printed; vaccination history missing for 56% of adults."
     }
   ],

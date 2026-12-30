@@ -1536,9 +1536,9 @@
       "discrepancy_type": "cross_paper_revision",
       "printed_value": "PDF p.1: Yofe J, Goldblum N, Eylan E, Melnick JL (1962), Am J Hyg 76:225-238",
       "recomputed_or_alt_value": "source_registry.csv: Melnick JL, Goldblum N, Yofe J, Eylan E (1962), Am J Hyg 76(3):265-279",
-      "resolution_status": "open_check_needed",
+      "resolution_status": "documented_source_erratum",
       "locator": "p.225 (PDF p.1), masthead",
-      "notes": "Same article confirmed by title and content; author order and page range in source_registry.csv should be updated to Yofe et al., pp. 225-238."
+      "notes": "Same article confirmed by title and content; author order and page range in source_registry.csv should be updated to Yofe et al., pp. 225-238. Synced in sources/shards CSV during Wave 3 QC."
     },
     {
       "disc_id": "il_mel62_disc_1960_33_vs_39",
@@ -1563,6 +1563,18 @@
       "resolution_status": "documented_source_erratum",
       "locator": "p.231 (PDF p.7), Table 7",
       "notes": "Minor percentage discrepancies in Table 7; total 235,839/246,597 = 95.64% matches printed 95.6%."
+    },
+    {
+      "disc_id": "il_mel62_disc_may_67_vs_68",
+      "evidence_unit_id": "il_national_1961_wpv1",
+      "target_table": "study_settings",
+      "target_row_id": "il_nat_1961_wpv1_outbreak",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "p.227 text: 'reaching a peak of 67 in May'",
+      "recomputed_or_alt_value": "Table 2 May = 33 (Jews) + 35 (Non-Jews) = 68 (Table 8 also sums to 68)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.227 (PDF p.3), text vs Table 2",
+      "notes": "Minor 1-case text typo relative to Tables 2 and 8."
     }
   ]
 }
