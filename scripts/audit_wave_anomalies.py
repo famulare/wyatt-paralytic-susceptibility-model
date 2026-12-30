@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Layer 1 zero-token anomaly and QC red-flag detector for Polio Phenotype Atlas
-(v2.2).
+(v2.3).
 
 Inspects build/polio_atlas.sqlite, extractions/*.json, and local
 pdfs/transcripts/*.md to produce a compact Red-Flag Queue for independent
@@ -234,6 +234,107 @@ def main() -> int:
             if scope and r["source_id"] not in scope:
                 continue
             flags["h_figure_pedigree_line_lists"].append(dict(r))
+
+        # (i) Semantic cofactor corruption: coverage/pct-paralytic metrics storing counts in cases_exposed/unexposed under a disease endpoint
+        for r in conn.execute("""
+            SELECT exp_id, source_id, clinical_endpoint, contrast_design,
+                   cases_exposed, cases_unexposed, reported_effect_measure
+            FROM human_cofactors_and_ve
+            WHERE clinical_endpoint NOT IN ('unaffected_control', 'subclinical_infection_or_seroconversion')
+              AND (cases_exposed IS NOT NULL OR cases_unexposed IS NOT NULL)
+              AND (
+                  LOWER(COALESCE(reported_effect_measure, '')) LIKE '%coverage%'
+                  OR LOWER(COALESCE(reported_effect_measure, '')) LIKE '%unvaccinated_pct%'
+                  OR LOWER(COALESCE(reported_effect_measure, '')) LIKE '%pct_paralytic%'
+              )
+            ORDER BY source_id, exp_id
+        """):
+            if scope and r["source_id"] not in scope:
+                continue
+            flags["i_cofactor_semantic_endpoint_mismatch"].append(dict(r))
+
+        # (j) Within-paper duplicate person_cluster_id (distinct patients accidentally merged under outbreak cluster label)
+        for r in conn.execute("""
+            SELECT source_id, person_cluster_id, COUNT(*) AS n_rows,
+                   GROUP_CONCAT(case_id) AS case_ids
+            FROM case_line_lists
+            WHERE person_cluster_id IS NOT NULL
+            GROUP BY source_id, person_cluster_id
+            HAVING COUNT(*) >= 2
+            ORDER BY source_id, person_cluster_id
+        """):
+            if scope and r["source_id"] not in scope:
+                continue
+            flags["j_within_paper_duplicate_person_cluster_id"].append(dict(r))
+
+        # (k) Evidence units with primary clinical/serology rows that contribute 0 rows to the curated views
+        for r in conn.execute("""
+            SELECT h.evidence_unit_id, GROUP_CONCAT(DISTINCT h.source_id) AS srcs, COUNT(*) AS n_primary
+            FROM human_clinical_rates h
+            WHERE h.is_primary_extract = 'TRUE'
+              AND h.clinical_endpoint NOT IN ('unaffected_control', 'non_polio_afp', 'fatal')
+              AND h.evidence_unit_id NOT IN (SELECT DISTINCT evidence_unit_id FROM v_atomic_clinical_rates)
+            GROUP BY h.evidence_unit_id
+            ORDER BY h.evidence_unit_id
+        """):
+            srcs = r["srcs"].split(",")
+            if scope and not (set(srcs) & scope):
+                continue
+            flags["k_primary_clinical_dropped_from_view"].append({
+                "evidence_unit_id": r["evidence_unit_id"],
+                "sources": srcs,
+                "n_primary": r["n_primary"],
+            })
+
+        for r in conn.execute("""
+            SELECT hs.evidence_unit_id, GROUP_CONCAT(DISTINCT hs.source_id) AS srcs, COUNT(*) AS n_primary
+            FROM human_serology hs
+            WHERE hs.is_primary_extract = 'TRUE'
+              AND hs.evidence_unit_id NOT IN (SELECT DISTINCT evidence_unit_id FROM v_verified_serology)
+            GROUP BY hs.evidence_unit_id
+            ORDER BY hs.evidence_unit_id
+        """):
+            srcs = r["srcs"].split(",")
+            if scope and not (set(srcs) & scope):
+                continue
+            flags["k_primary_serology_dropped_from_view"].append({
+                "evidence_unit_id": r["evidence_unit_id"],
+                "sources": srcs,
+                "n_primary": r["n_primary"],
+            })
+
+        # (l) Non-atomic granularity marked is_canonical_partition='TRUE' or non-standard country_iso3='ZZZ'
+        for r in conn.execute("""
+            SELECT obs_id, source_id, row_granularity, is_canonical_partition
+            FROM human_clinical_rates
+            WHERE is_canonical_partition = 'TRUE'
+              AND row_granularity != 'atomic_stratum'
+            ORDER BY source_id, obs_id
+        """):
+            if scope and r["source_id"] not in scope:
+                continue
+            flags["l_non_atomic_canonical_clinical"].append(dict(r))
+
+        for r in conn.execute("""
+            SELECT setting_id, source_id, country_iso3
+            FROM study_settings
+            WHERE country_iso3 = 'ZZZ'
+            ORDER BY source_id, setting_id
+        """):
+            if scope and r["source_id"] not in scope:
+                continue
+            flags["l_invalid_country_iso3"].append(dict(r))
+
+        # (m) Non-case endpoints leaking into v_atomic_clinical_rates
+        for r in conn.execute("""
+            SELECT obs_id, source_id, evidence_unit_id, clinical_endpoint, cases_n
+            FROM v_atomic_clinical_rates
+            WHERE clinical_endpoint IN ('unaffected_control', 'non_polio_afp', 'fatal')
+            ORDER BY source_id, obs_id
+        """):
+            if scope and r["source_id"] not in scope:
+                continue
+            flags["m_non_case_endpoint_in_atomic_view"].append(dict(r))
 
     finally:
         conn.close()

@@ -1,0 +1,1033 @@
+{
+  "schema_version": "2.3",
+  "source_id": "jp_kitaoka_1953_jjmsb",
+  "pdf_sha256": "640893c10ed4eb2afd1ae03b63612fc0c23bfc2a07eb0042f1a4d0295abd0006",
+  "pdf_page_count": 11,
+  "visual_verified": true,
+  "verification_method": "page_image_high_res_visual_audit",
+  "study_settings": [
+    {
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "evidence_unit_id": "jp_national_1948_1952_wpv_typing",
+      "geography": "Multi-prefecture Japan (Shibetsu in Hokkaido, Hachinohe in Aomori, Tokyo, and Takatsuki in Osaka)",
+      "country_iso3": "JPN",
+      "year_start": 1948,
+      "year_end": 1952,
+      "setting_type": "multi_site_review",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV1 (Hachinohe); PV2 (B34, Tokyo); PV3 presumed (Shibetsu, Takatsuki)",
+      "serotype_typing_method": "Macaca cyclopis cross-challenge with Brunhilde (PV1) and Leon (PV3) plus mouse neutralization against Lansing (PV2) and B34",
+      "prior_immunity_context": "Pre-vaccine natural immunity; post-WWII era with major 1949 epidemic in northern Japan",
+      "maternal_antibody_status": "unknown",
+      "breastfeeding_note": "NA",
+      "routine_vaccine_era": "pre_vaccine",
+      "endemicity_class": "transitional",
+      "case_definition_summary": "Five selected indigenous Japanese poliovirus isolates (three autopsy spinal cords from fatal cases, one stool from a paralytic child, one stool from a healthy family contact of a polio patient); p. 463 also cites 1949 paralytic epidemic totals for Hokkaido and Aomori",
+      "ascertainment_note": "All monkeys were Macaca cyclopis (1.8-2.5 kg, air-transported from Formosa, tuberculin-negative). Combined challenge plus serum neutralization in the same monkeys; GLC-VB1 intrathecal therapy was administered to paralyzed immunized monkeys.",
+      "locator": "pp. 463-473 (PDF pp. 1-11), Tables 1-6, Figs. 1-3",
+      "visual_verified": "TRUE",
+      "extra": {
+        "journal_citation": "Jpn J Med Sci Biol 6(5):463-473 (received Feb 9, 1953)",
+        "polio_research_committee_formed": 1951,
+        "standard_strain_sources": "Brunhilde and Leon from W. McD. Hammon (Dec 1951); Lansing from 406 Med. Gen. Lab. US Army Tokyo",
+        "figure_policy_note": "Fig. 1 (p. 464) is a location map (Bucket 4); Fig. 2 (p. 464) is an isolation flowchart with mouse passage counts (1/5 and 3/5 paralyzed) recorded in animal_and_molecular_phenotypes; Fig. 3 (p. 466) shows illustrative fever curves for 3 monkeys (Nos. 12, 13, 19)."
+      },
+      "notes": "First systematic PV1/PV2/PV3 immunological classification of indigenous Japanese poliovirus isolates. 1949 Hokkaido and Aomori paralytic case totals overlap jp_kitaoka_1951_jpnmedj (461 and 188 cases vs 501 and 194 here) and are kept non-canonical."
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "jp_kit53_hokkaido_1949_par_overlap",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (Hokkaido 1949)",
+      "age_min_yr": 0,
+      "age_max_yr": 100,
+      "sex_stratum": "all",
+      "row_granularity": "marginal_total",
+      "partition_axis": "prefecture_1949_epidemic_background",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 501,
+      "denominator_type": "resident_population",
+      "reported_rate_per_100k": 12.5,
+      "is_primary_extract": "FALSE",
+      "locator": "p. 463 (PDF p. 1), Introduction para 3",
+      "extra": {
+        "overlap_source_id": "jp_kitaoka_1951_jpnmedj",
+        "overlap_cases_n_1951": 461,
+        "overlap_rate_1951": 11.4,
+        "note_on_denom": "501 / 4,021,320 (population in Kitaoka 1951) = 12.46 per 100,000"
+      },
+      "notes": "Non-canonical background count overlapping jp_kitaoka_1951_jpnmedj (461 vs 501 paralytic cases); see source_discrepancies."
+    },
+    {
+      "obs_id": "jp_kit53_aomori_1949_par_overlap",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (Aomori 1949)",
+      "age_min_yr": 0,
+      "age_max_yr": 100,
+      "sex_stratum": "all",
+      "row_granularity": "marginal_total",
+      "partition_axis": "prefecture_1949_epidemic_background",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 194,
+      "denominator_type": "resident_population",
+      "reported_rate_per_100k": 18.9,
+      "is_primary_extract": "FALSE",
+      "locator": "p. 463 (PDF p. 1), Introduction para 3",
+      "extra": {
+        "overlap_source_id": "jp_kitaoka_1951_jpnmedj",
+        "overlap_cases_n_1951": 188,
+        "overlap_rate_1951": 15.4,
+        "note_on_rate": "194 / 1,218,325 (population in Kitaoka 1951) = 15.92 per 100,000; printed 18.9 implies denominator ~1,026,455 or typographical error (8 vs 5)"
+      },
+      "notes": "Non-canonical background count overlapping jp_kitaoka_1951_jpnmedj (188 vs 194 paralytic cases); see source_discrepancies."
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "jp_kit53_strain_panel_pv1_cns",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "target_agent": "PV1",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "convalescent_post_outbreak",
+      "specimen_type": "cns_tissue_autopsy",
+      "assay_method": "Monkey cross-challenge and mouse neutralization typing",
+      "age_label_raw": "1 or 2 yr (fatal case)",
+      "n_positive": 1,
+      "n_tested": 3,
+      "sampling_design_note": "Selected reference panel of 3 autopsy spinal cords (Hachinohe, Shibetsu, Tokyo); not a population-representative surveillance denominator.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "is_primary_extract": "FALSE",
+      "locator": "pp. 463-464, 472 (PDF pp. 1-2, 10), Table 6",
+      "extra": {
+        "strain_names": [
+          "Hachinohe"
+        ],
+        "classification_confidence": "confirmed"
+      },
+      "notes": "Hachinohe strain (Aomori 1949 spinal cord) classified as Brunhilde (PV1); kept non-canonical because panel is purposively selected."
+    },
+    {
+      "viro_id": "jp_kit53_strain_panel_pv2_cns",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "target_agent": "PV2",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "convalescent_post_outbreak",
+      "specimen_type": "cns_tissue_autopsy",
+      "assay_method": "Monkey cross-challenge and mouse neutralization typing",
+      "age_label_raw": "17 yr (fatal case)",
+      "n_positive": 1,
+      "n_tested": 3,
+      "sampling_design_note": "Selected reference panel of 3 autopsy spinal cords (Hachinohe, Shibetsu, Tokyo); not a population-representative surveillance denominator.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "is_primary_extract": "FALSE",
+      "locator": "pp. 464, 471-472 (PDF pp. 2, 9-10), Table 6",
+      "extra": {
+        "strain_names": [
+          "Tokyo"
+        ],
+        "classification_confidence": "confirmed"
+      },
+      "notes": "Tokyo strain (1950 spinal cord) classified as Lansing (PV2); kept non-canonical because panel is purposively selected."
+    },
+    {
+      "viro_id": "jp_kit53_strain_panel_pv3_cns",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "target_agent": "PV3",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "convalescent_post_outbreak",
+      "specimen_type": "cns_tissue_autopsy",
+      "assay_method": "Monkey cross-challenge and mouse neutralization typing",
+      "age_label_raw": "1 or 2 yr (fatal case)",
+      "n_positive": 1,
+      "n_tested": 3,
+      "sampling_design_note": "Selected reference panel of 3 autopsy spinal cords (Hachinohe, Shibetsu, Tokyo); not a population-representative surveillance denominator.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "is_primary_extract": "FALSE",
+      "locator": "pp. 463, 470, 472 (PDF pp. 1, 8, 10), Table 6",
+      "extra": {
+        "strain_names": [
+          "Shibetsu"
+        ],
+        "classification_confidence": "presumed"
+      },
+      "notes": "Shibetsu strain (Hokkaido 1949 spinal cord) presumed Leon (PV3); kept non-canonical because panel is purposively selected."
+    },
+    {
+      "viro_id": "jp_kit53_strain_panel_pv2_stool",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "target_agent": "PV2",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "assay_method": "Mouse passage isolation and neutralization typing",
+      "age_label_raw": "age unspecified (healthy family contact)",
+      "n_positive": 1,
+      "n_tested": 2,
+      "sampling_design_note": "Selected panel of 2 stool isolates (B34 healthy family contact, Takatsuki paralytic case); not a surveillance denominator.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "is_primary_extract": "FALSE",
+      "locator": "pp. 463, 471-472 (PDF pp. 1, 9-10), Table 6",
+      "extra": {
+        "strain_names": [
+          "B34"
+        ],
+        "classification_confidence": "confirmed"
+      },
+      "notes": "B34 strain (Tokyo healthy family contact stool) confirmed Lansing (PV2)."
+    },
+    {
+      "viro_id": "jp_kit53_strain_panel_pv3_stool",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "target_agent": "PV3",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "assay_method": "Monkey intracisternal isolation and cross-challenge typing",
+      "age_label_raw": "2 yr (paralytic case)",
+      "n_positive": 1,
+      "n_tested": 2,
+      "sampling_design_note": "Selected panel of 2 stool isolates (B34 healthy family contact, Takatsuki paralytic case); not a surveillance denominator.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "is_primary_extract": "FALSE",
+      "locator": "pp. 465, 470, 472 (PDF pp. 3, 8, 10), Table 6",
+      "extra": {
+        "strain_names": [
+          "Takatsuki"
+        ],
+        "classification_confidence": "presumed"
+      },
+      "notes": "Takatsuki strain (Osaka 2-yr-old paralytic stool) presumed Leon (PV3)."
+    }
+  ],
+  "case_line_lists": [
+    {
+      "case_id": "jp_kit53_case_hachinohe_1949",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "case_label_raw": "Hachinohe strain source (Aomori 1949 fatal case)",
+      "person_cluster_id": "jp_kit53_hachinohe_1949_patient",
+      "age_label_raw": "1 or 2 yr (exact mapping unspecified)",
+      "sex_stratum": "unknown",
+      "clinical_endpoint": "fatal",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "Hachinohe strain; isolated from spinal cord in monkey March 1950; classified as Brunhilde (PV1) confirmed",
+      "residual_outcome": "fatal",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 463, 469, 472 (PDF pp. 1, 7, 10), Table 6",
+      "extra": {
+        "specimen": "autopsy spinal cord",
+        "prior_report_ref": "Kitaoka, Miura, Ogata 1951 (ref. 6)"
+      },
+      "notes": "Paper states the two 1949 fatal patients (Shibetsu and Hachinohe) were aged 1 yr and 2 yr without specifying which age belonged to which city."
+    },
+    {
+      "case_id": "jp_kit53_case_shibetsu_1949",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "case_label_raw": "Shibetsu strain source (Hokkaido 1949 fatal case)",
+      "person_cluster_id": "jp_kit53_shibetsu_1949_patient",
+      "age_label_raw": "1 or 2 yr (exact mapping unspecified)",
+      "sex_stratum": "unknown",
+      "clinical_endpoint": "fatal",
+      "isolated_serotype": "PV3",
+      "marker_or_seq_summary": "Shibetsu strain; isolated from spinal cord in monkey March 1950; presumed Leon (PV3); one Shibetsu-immune monkey had NI >4.65 to Lansing (inapparent infection suspected)",
+      "residual_outcome": "fatal",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 463, 470-472 (PDF pp. 1, 8-10), Table 6",
+      "extra": {
+        "specimen": "autopsy spinal cord",
+        "prior_report_ref": "Kitaoka, Miura, Ogata 1951 (ref. 6)",
+        "classification_confidence": "presumed"
+      },
+      "notes": "Exact age (1 vs 2 yr) unspecified between Shibetsu and Hachinohe patients."
+    },
+    {
+      "case_id": "jp_kit53_case_tokyo_1950",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "case_label_raw": "Tokyo strain source (Tokyo First National Hospital 1950 fatal iron-lung case)",
+      "person_cluster_id": "jp_kit53_tokyo_1950_boy",
+      "age_yr": 17,
+      "age_label_raw": "17 years old boy",
+      "sex_stratum": "male",
+      "clinical_endpoint": "fatal",
+      "isolated_serotype": "PV2",
+      "marker_or_seq_summary": "Tokyo strain; isolated in monkeys Jan 14, 1952 (No. 6) and Mar 3, 1952 (Nos. 25, 26); mouse-adapted from No. 26 spinal cord; classified as Lansing (PV2) confirmed",
+      "residual_outcome": "fatal (6 days after onset, Sept 18, 1950)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 464, 471-472 (PDF pp. 2, 9-10), Fig. 2, Table 6",
+      "extra": {
+        "onset_date_text": "1950-09-12",
+        "death_date_text": "1950-09-18",
+        "fig2_printed_date": "Feb. 19, 1950",
+        "iron_lung_note": "First polio case in Japan treated in iron lung (provided by Dr. Manitoff)",
+        "specimen": "autopsy spinal cord"
+      },
+      "notes": "Date conflict between text (onset Sept 12, died Sept 18, 1950) and Fig. 2 (Feb 19, 1950); logged in source_discrepancies."
+    },
+    {
+      "case_id": "jp_kit53_case_takatsuki",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "case_label_raw": "Takatsuki strain source (Osaka Medical College, 2-yr-old paralytic case)",
+      "person_cluster_id": "jp_kit53_takatsuki_patient",
+      "age_yr": 2,
+      "age_label_raw": "two year old paralytic case",
+      "sex_stratum": "unknown",
+      "clinical_endpoint": "paralytic_all",
+      "isolated_serotype": "PV3",
+      "marker_or_seq_summary": "Takatsuki strain; supplied by Dr. Tatsumi (Osaka Medical College); isolated by intracisternal monkey inoculation from stool; presumed Leon (PV3)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 465, 470, 472 (PDF pp. 3, 8, 10), Table 6",
+      "extra": {
+        "specimen": "stool",
+        "classification_confidence": "presumed"
+      },
+      "notes": "Isolation year not explicitly printed; prior to Feb 1953."
+    },
+    {
+      "case_id": "jp_kit53_case_b34_contact",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "case_label_raw": "B34 strain source (Tokyo healthy member of a polio patient family)",
+      "person_cluster_id": "jp_kit53_b34_family_contact",
+      "age_label_raw": "age unspecified (healthy family member)",
+      "sex_stratum": "unknown",
+      "clinical_endpoint": "unaffected_control",
+      "isolated_serotype": "PV2",
+      "marker_or_seq_summary": "B34 strain; isolated from stool by mouse passage; confirmed Lansing (PV2)",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 463, 471-472 (PDF pp. 1, 9-10), Table 6",
+      "extra": {
+        "specimen": "stool",
+        "location_per_discussion": "Tokyo (p. 472)",
+        "prior_report_ref": "Kitaoka & Miura 1951 (ref. 5)"
+      },
+      "notes": "Healthy asymptomatic member of a polio patient family; excluded from paralytic case endpoints."
+    }
+  ],
+  "animal_and_molecular_phenotypes": [
+    {
+      "assay_id": "jp_kit53_t1_b34",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "B34",
+      "serotype_stratum": "PV2",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis",
+      "route": "IM (both thighs, 2 cc total, paraffin oil-sorbitan adjuvant)",
+      "dose_or_titer_raw": "10% mouse spinal cord emulsion + 0.1% formalin, 3 d at 4 C",
+      "n_paralyzed": 0,
+      "n_tested": 2,
+      "marker_summary": "Table 1 active vaccine safety test: 1 no sign, 1 fever only, 0 paralyzed, 0 died",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 465-466 (PDF pp. 3-4), Table 1",
+      "extra": {
+        "no_sign": 1,
+        "fever_only": 1,
+        "paralysis_survived": 0,
+        "died": 0
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t1_hachinohe",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Hachinohe",
+      "serotype_stratum": "PV1",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis",
+      "route": "IM (both thighs, 2 cc total, paraffin oil-sorbitan adjuvant)",
+      "dose_or_titer_raw": "10% monkey spinal cord emulsion + 0.1% formalin, 3 d at 4 C",
+      "n_paralyzed": 2,
+      "n_tested": 3,
+      "marker_summary": "Table 1 active vaccine test: 0 no sign, 1 fever only, 1 paralyzed (survived), 1 died of paralysis",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 465-466 (PDF pp. 3-4), Table 1",
+      "extra": {
+        "no_sign": 0,
+        "fever_only": 1,
+        "paralysis_survived": 1,
+        "died": 1,
+        "glc_vb1_note": "Paralyzed monkeys received intrathecal GLC-VB1"
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t1_shibetsu",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Shibetsu",
+      "serotype_stratum": "PV3",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis",
+      "route": "IM (both thighs, 2 cc total, paraffin oil-sorbitan adjuvant)",
+      "dose_or_titer_raw": "10% monkey spinal cord emulsion + 0.1% formalin, 3 d at 4 C",
+      "n_paralyzed": 3,
+      "n_tested": 3,
+      "marker_summary": "Table 1 active vaccine test: 0 no sign, 0 fever only, 1 paralyzed (survived), 2 died of paralysis",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 465-466 (PDF pp. 3-4), Table 1",
+      "extra": {
+        "no_sign": 0,
+        "fever_only": 0,
+        "paralysis_survived": 1,
+        "died": 2,
+        "glc_vb1_note": "Paralyzed monkeys received intrathecal GLC-VB1"
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t1_takatsuki",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Takatsuki",
+      "serotype_stratum": "PV3",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis",
+      "route": "IM (both thighs, 2 cc total, paraffin oil-sorbitan adjuvant)",
+      "dose_or_titer_raw": "10% monkey spinal cord emulsion + 0.1% formalin, 3 d at 4 C",
+      "n_paralyzed": 1,
+      "n_tested": 2,
+      "marker_summary": "Table 1 active vaccine test: 1 no sign, 0 fever only, 1 paralyzed (survived), 0 died",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 465-466 (PDF pp. 3-4), Table 1",
+      "extra": {
+        "no_sign": 1,
+        "fever_only": 0,
+        "paralysis_survived": 1,
+        "died": 0
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t1_brunhilde",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Brunhilde_ref",
+      "serotype_stratum": "PV1",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis",
+      "route": "IM (both thighs, 2 cc total, paraffin oil-sorbitan adjuvant)",
+      "dose_or_titer_raw": "10% monkey spinal cord emulsion + 0.1% formalin, 3 d at 4 C",
+      "n_paralyzed": 1,
+      "n_tested": 2,
+      "marker_summary": "Table 1 active vaccine test: 0 no sign, 1 fever only, 1 paralyzed (survived), 0 died",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 465-466 (PDF pp. 3-4), Table 1",
+      "extra": {
+        "no_sign": 0,
+        "fever_only": 1,
+        "paralysis_survived": 1,
+        "died": 0
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t2_inactivated_total",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Hachinohe_Shibetsu_Brunhilde_Leon_inactivated",
+      "serotype_stratum": "mixed_PV",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis",
+      "route": "IM (paraffin adjuvant)",
+      "dose_or_titer_raw": "0.1% formalin, 3 d at room temperature (complete inactivation)",
+      "n_paralyzed": 0,
+      "n_tested": 5,
+      "marker_summary": "Table 2 completely inactivated vaccine safety check: 0/5 fever, paralysis, or death (Hachinohe 1, Shibetsu 2, Brunhilde 1, Leon 1)",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 467 (PDF p. 5), Table 2",
+      "extra": {
+        "hachinohe": 1,
+        "shibetsu": 2,
+        "brunhilde": 1,
+        "leon": 1
+      }
+    },
+    {
+      "assay_id": "jp_kit53_fig2_tokyo_mouse_p2",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Tokyo_No26_mouse_p2",
+      "serotype_stratum": "PV2",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Mouse (passage from Macaca cyclopis No. 26 spinal cord)",
+      "route": "unspecified mouse passage (likely IC per Lansing protocol)",
+      "n_paralyzed": 1,
+      "n_tested": 5,
+      "marker_summary": "Fig. 2 Tokyo strain monkey No. 26 spinal cord passed through mice: 1/5 paralyzed at 2nd mouse passage",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 464 (PDF p. 2), Fig. 2",
+      "extra": {
+        "note": "Schematic flowchart exact fraction printed as 1/5 paralysis"
+      }
+    },
+    {
+      "assay_id": "jp_kit53_fig2_tokyo_mouse_p3",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Tokyo_No26_mouse_p3",
+      "serotype_stratum": "PV2",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Mouse (3rd mouse passage from Macaca cyclopis No. 26 spinal cord)",
+      "route": "unspecified mouse passage (likely IC per Lansing protocol)",
+      "n_paralyzed": 3,
+      "n_tested": 5,
+      "marker_summary": "Fig. 2 Tokyo strain 3rd mouse passage: 3/5 paralyzed",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 464 (PDF p. 2), Fig. 2",
+      "extra": {
+        "note": "Schematic flowchart exact fraction printed as 3/5 paralysis"
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t3p1_nonvac_brunhilde",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Brunhilde_challenge_control",
+      "serotype_stratum": "PV1",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (non-vaccinated controls)",
+      "route": "IC",
+      "dose_or_titer_raw": "10^-1 (No.28), 10^-2 (No.31), 10^-3 (No.29)",
+      "n_paralyzed": 3,
+      "n_tested": 3,
+      "marker_summary": "Table 3 Part I non-vaccinated Brunhilde challenge: 3/3 paralyzed, 3/3 died (days 7, 8, 13); No.28 onset day 1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 468 (PDF p. 6), Table 3 Part I",
+      "extra": {
+        "monkey_nos": [
+          28,
+          31,
+          29
+        ],
+        "died_n": 3,
+        "death_days": [
+          7,
+          8,
+          13
+        ]
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t3p1_brunhilde_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Brunhilde_immunized_vs_Brunhilde",
+      "serotype_stratum": "PV1",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Brunhilde-immunized)",
+      "route": "IC (combined with 1:2 immune serum)",
+      "dose_or_titer_raw": "10^-2.5 Brunhilde",
+      "n_paralyzed": 1,
+      "n_tested": 3,
+      "marker_summary": "Table 3 Part I positive control: 1/3 paralyzed (No.10, day 13), 0/3 died; Nos.11 and 23 protected",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 468 (PDF p. 6), Table 3 Part I",
+      "extra": {
+        "monkey_nos": [
+          10,
+          11,
+          23
+        ],
+        "died_n": 0,
+        "prior_ic_nos": [
+          23
+        ]
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t3p1_b34_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "B34_immunized_vs_Brunhilde",
+      "serotype_stratum": "PV2",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (B34-immunized)",
+      "route": "IC (combined with 1:2 immune serum)",
+      "dose_or_titer_raw": "10^-2.5 Brunhilde",
+      "n_paralyzed": 2,
+      "n_tested": 2,
+      "marker_summary": "Table 3 Part I: 2/2 paralyzed (days 9-10), 1/2 died (No.8, day 15); non-Brunhilde",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 468 (PDF p. 6), Table 3 Part I",
+      "extra": {
+        "monkey_nos": [
+          8,
+          17
+        ],
+        "died_n": 1,
+        "prior_ic_nos": [
+          8
+        ]
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t3p1_tokyo_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Tokyo_immunized_vs_Brunhilde",
+      "serotype_stratum": "PV2",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Tokyo-immunized)",
+      "route": "IC (combined with 1:2 immune serum)",
+      "dose_or_titer_raw": "10^-2.5 Brunhilde",
+      "n_paralyzed": 1,
+      "n_tested": 2,
+      "marker_summary": "Table 3 Part I: 2/2 fever, 1/2 paralyzed (No.9, day 10), 0/2 died; non-Brunhilde",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 468 (PDF p. 6), Table 3 Part I",
+      "extra": {
+        "monkey_nos": [
+          9,
+          25
+        ],
+        "died_n": 0,
+        "prior_ic_nos": [
+          9,
+          25
+        ]
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t3p1_hachinohe_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Hachinohe_immunized_vs_Brunhilde",
+      "serotype_stratum": "PV1",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Hachinohe-immunized)",
+      "route": "IC (combined with 1:2 immune serum)",
+      "dose_or_titer_raw": "10^-2.5 Brunhilde",
+      "n_paralyzed": 0,
+      "n_tested": 2,
+      "marker_summary": "Table 3 Part I: 0/2 fever or paralysis, 0/2 died; confirms Hachinohe as Brunhilde (PV1)",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 468 (PDF p. 6), Table 3 Part I",
+      "extra": {
+        "monkey_nos": [
+          12,
+          21
+        ],
+        "died_n": 0
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t3p1_shibetsu_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Shibetsu_immunized_vs_Brunhilde_p1",
+      "serotype_stratum": "PV3",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Shibetsu-immunized)",
+      "route": "IC (combined with 1:2 immune serum)",
+      "dose_or_titer_raw": "10^-2.5 Brunhilde",
+      "n_paralyzed": 2,
+      "n_tested": 3,
+      "marker_summary": "Table 3 Part I: 3/3 fever, 2/3 paralyzed (Nos.22, 24), 0/3 died; non-Brunhilde",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 468 (PDF p. 6), Table 3 Part I",
+      "extra": {
+        "monkey_nos": [
+          14,
+          22,
+          24
+        ],
+        "died_n": 0
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t3p1_takatsuki_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Takatsuki_immunized_vs_Brunhilde",
+      "serotype_stratum": "PV3",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Takatsuki-immunized)",
+      "route": "IC (combined with 1:2 immune serum)",
+      "dose_or_titer_raw": "10^-2.5 Brunhilde",
+      "n_paralyzed": 2,
+      "n_tested": 2,
+      "marker_summary": "Table 3 Part I: 2/2 paralyzed (days 15, 9), 1/2 died (No.18, day 13); non-Brunhilde",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 468 (PDF p. 6), Table 3 Part I",
+      "extra": {
+        "monkey_nos": [
+          16,
+          18
+        ],
+        "died_n": 1
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t3p2_nonvac_brunhilde",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Brunhilde_challenge_control_p2",
+      "serotype_stratum": "PV1",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (non-vaccinated control)",
+      "route": "IC",
+      "dose_or_titer_raw": "10^-2 Brunhilde",
+      "n_paralyzed": 1,
+      "n_tested": 1,
+      "marker_summary": "Table 3 Part II control No.35: fever days 6-8, paralysis day 9, died day 11",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 468 (PDF p. 6), Table 3 Part II",
+      "extra": {
+        "monkey_nos": [
+          35
+        ],
+        "died_n": 1,
+        "death_days": [
+          11
+        ]
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t3p2_hachinohe_rechallenge",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Hachinohe_rechallenge_vs_Brunhilde_p2",
+      "serotype_stratum": "PV1",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Hachinohe-immunized No.12 rechallenge)",
+      "route": "IC (combined with 1:2 immune serum)",
+      "dose_or_titer_raw": "10^-2 Brunhilde",
+      "n_paralyzed": 0,
+      "n_tested": 1,
+      "marker_summary": "Table 3 Part II rechallenge of No.12: no fever, no paralysis, survived",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 468 (PDF p. 6), Table 3 Part II",
+      "extra": {
+        "monkey_nos": [
+          12
+        ],
+        "died_n": 0
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t3p2_shibetsu_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Shibetsu_immunized_vs_Brunhilde_p2",
+      "serotype_stratum": "PV3",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Shibetsu-immunized)",
+      "route": "IC (combined with 1:2 immune serum)",
+      "dose_or_titer_raw": "10^-2 Brunhilde",
+      "n_paralyzed": 3,
+      "n_tested": 3,
+      "marker_summary": "Table 3 Part II: 3/3 paralyzed, 2/3 died (Nos.65 and 66 died day 10; No.67 survived); text p. 469 erroneously says one died",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 468-469 (PDF pp. 6-7), Table 3 Part II",
+      "extra": {
+        "monkey_nos": [
+          65,
+          66,
+          67
+        ],
+        "died_n": 2,
+        "text_erratum_note": "p. 469 says of which one died vs Table 3 Part II showing two deaths"
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t4_nonvac_leon",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Leon_challenge_control",
+      "serotype_stratum": "PV3",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (non-vaccinated control)",
+      "route": "IC",
+      "dose_or_titer_raw": "10^-1 Leon",
+      "n_paralyzed": 1,
+      "n_tested": 1,
+      "marker_summary": "Table 4 control No.32: fever days 3-4, paralysis day 6, died day 7",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 470 (PDF p. 8), Table 4",
+      "extra": {
+        "monkey_nos": [
+          32
+        ],
+        "died_n": 1
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t4_leon_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Leon_immunized_vs_Leon",
+      "serotype_stratum": "PV3",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Leon-immunized positive control)",
+      "route": "IC (0.5 cc combined with immune serum)",
+      "dose_or_titer_raw": "10^-3.7 Leon",
+      "n_paralyzed": 1,
+      "n_tested": 1,
+      "marker_summary": "Table 4 positive control No.30 (4 doses): unexpectedly developed fever days 4-16 and paralysis day 6, survived",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 470 (PDF p. 8), Table 4",
+      "extra": {
+        "monkey_nos": [
+          30
+        ],
+        "died_n": 0
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t4_brunhilde_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Brunhilde_immunized_vs_Leon",
+      "serotype_stratum": "PV1",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Brunhilde-immunized)",
+      "route": "IC (0.5 cc combined with immune serum)",
+      "dose_or_titer_raw": "10^-3.0 Leon",
+      "n_paralyzed": 2,
+      "n_tested": 2,
+      "marker_summary": "Table 4 negative control: 2/2 paralyzed (days 10, 6), 2/2 died day 20",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 470 (PDF p. 8), Table 4",
+      "extra": {
+        "monkey_nos": [
+          10,
+          23
+        ],
+        "died_n": 2
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t4_b34_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "B34_immunized_vs_Leon",
+      "serotype_stratum": "PV2",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (B34-immunized)",
+      "route": "IC (0.5 cc combined with immune serum)",
+      "dose_or_titer_raw": "10^-4.0 Leon",
+      "n_paralyzed": 2,
+      "n_tested": 2,
+      "marker_summary": "Table 4 negative control: 2/2 paralyzed (days 7, 8), 0/2 died",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 470 (PDF p. 8), Table 4",
+      "extra": {
+        "monkey_nos": [
+          7,
+          27
+        ],
+        "died_n": 0
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t4_shibetsu_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Shibetsu_immunized_vs_Leon",
+      "serotype_stratum": "PV3",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Shibetsu-immunized)",
+      "route": "IC (0.5 cc combined with immune serum)",
+      "dose_or_titer_raw": "10^-3.7 Leon",
+      "n_paralyzed": 0,
+      "n_tested": 3,
+      "marker_summary": "Table 4: 3/3 fever, 0/3 new paralysis (had prior residual paralysis), 0/3 died; presumed Leon (PV3)",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 470 (PDF p. 8), Table 4",
+      "extra": {
+        "monkey_nos": [
+          14,
+          22,
+          24
+        ],
+        "died_n": 0
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t4_takatsuki_imm",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Takatsuki_immunized_vs_Leon",
+      "serotype_stratum": "PV3",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Macaca cyclopis (Takatsuki-immunized)",
+      "route": "IC (0.5 cc combined with immune serum)",
+      "dose_or_titer_raw": "10^-3.7 Leon",
+      "n_paralyzed": 0,
+      "n_tested": 1,
+      "marker_summary": "Table 4 No.16 (6 doses): no fever, no paralysis, survived; presumed Leon (PV3)",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 470 (PDF p. 8), Table 4",
+      "extra": {
+        "monkey_nos": [
+          16
+        ],
+        "died_n": 0
+      }
+    },
+    {
+      "assay_id": "jp_kit53_t5_lansing_b34_ni_summary",
+      "setting_id": "jp_kitaoka53_wpv_typing_1948_1952",
+      "strain_or_isolate_id": "Table5_immune_sera_vs_Lansing_B34",
+      "serotype_stratum": "PV2",
+      "assay_category": "monkey_nv",
+      "species_or_system": "Mouse neutralization test of Macaca cyclopis pre-challenge immune sera",
+      "route": "mouse neutralization (method ref. 4)",
+      "n_tested": 19,
+      "marker_summary": "Table 5 NI vs Lansing / B34: Lansing (1: 5.62/4.41); B34 (5 listed: >4.65/5.16, 0.50/0.49, 3.42/4.16, 4.25/4.91, 2.85/3.78); Tokyo (3: 5.50/4.06, 4.23/4.16, 3.65/3.49); Hachinohe (2: 0.75/1.26, 0.51/-); Shibetsu (3: >4.65/>2.06, 2.23/-, 0.50/-); Takatsuki (2: 1.50/<1.16, <0.75/-); Brunhilde (3: 1.38/<1.35, <0.75/-, <0.75/-)",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 471 (PDF p. 9), Table 5",
+      "extra": {
+        "ni_table": {
+          "Lansing": {
+            "4": {
+              "Lansing": "5.62",
+              "B34": "4.41"
+            }
+          },
+          "B34": {
+            "7": {
+              "Lansing": ">4.65",
+              "B34": "5.16"
+            },
+            "8": {
+              "Lansing": "0.50",
+              "B34": "0.49"
+            },
+            "17": {
+              "Lansing": "3.42",
+              "B34": "4.16"
+            },
+            "21": {
+              "Lansing": "4.25",
+              "B34": "4.91"
+            },
+            "27": {
+              "Lansing": "2.85",
+              "B34": "3.78"
+            }
+          },
+          "Tokyo": {
+            "6": {
+              "Lansing": "5.50",
+              "B34": "4.06"
+            },
+            "9": {
+              "Lansing": "4.23",
+              "B34": "4.16"
+            },
+            "25": {
+              "Lansing": "3.65",
+              "B34": "3.49"
+            }
+          },
+          "Hachinohe": {
+            "12": {
+              "Lansing": "0.75",
+              "B34": "1.26"
+            },
+            "13": {
+              "Lansing": "0.51",
+              "B34": "NA"
+            }
+          },
+          "Shibetsu": {
+            "14": {
+              "Lansing": ">4.65",
+              "B34": ">2.06"
+            },
+            "22": {
+              "Lansing": "2.23",
+              "B34": "NA"
+            },
+            "24": {
+              "Lansing": "0.50",
+              "B34": "NA"
+            }
+          },
+          "Takatsuki": {
+            "16": {
+              "Lansing": "1.50",
+              "B34": "<1.16"
+            },
+            "18": {
+              "Lansing": "<0.75",
+              "B34": "NA"
+            }
+          },
+          "Brunhilde": {
+            "10": {
+              "Lansing": "1.38",
+              "B34": "<1.35"
+            },
+            "11": {
+              "Lansing": "<0.75",
+              "B34": "NA"
+            },
+            "23": {
+              "Lansing": "<0.75",
+              "B34": "NA"
+            }
+          }
+        }
+      },
+      "notes": "Table 5 lists 5 B34 monkeys (including No. 21, which is listed under Hachinohe in Table 3 Part I), whereas text p. 471 states six B34 immune sera; logged in source_discrepancies."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "jp_kit53_disc_1949_hokkaido_cases",
+      "evidence_unit_id": "jp_national_1948_1952_wpv_typing",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "jp_kit53_hokkaido_1949_par_overlap",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "501 paralytic cases (12.5/100,000) in Hokkaido, 1949",
+      "recomputed_or_alt_value": "461 paralytic cases (11.4/100,000) in jp_kitaoka_1951_jpnmedj",
+      "resolution_status": "open_check_needed",
+      "locator": "p. 463 (PDF p. 1) vs Kitaoka 1951 p. 219",
+      "notes": "Difference of +40 cases likely reflects updated/finalized 1949 Hokkaido reporting; 501 / 4,021,320 = 12.46/100k matches 12.5."
+    },
+    {
+      "disc_id": "jp_kit53_disc_1949_aomori_cases_rate",
+      "evidence_unit_id": "jp_national_1948_1952_wpv_typing",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "jp_kit53_aomori_1949_par_overlap",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "194 paralytic cases (18.9/100,000) in Aomori, 1949",
+      "recomputed_or_alt_value": "188 paralytic cases (15.4/100,000) in jp_kitaoka_1951_jpnmedj; 194/1,218,325 = 15.9/100,000",
+      "resolution_status": "open_check_needed",
+      "locator": "p. 463 (PDF p. 1) vs Kitaoka 1951 p. 219",
+      "notes": "Difference of +6 cases vs 1951 paper; printed rate 18.9/100k also exceeds 15.9/100k computed from Kitaoka 1951 Aomori population (1,218,325), suggesting either a different denominator (~1.03M) or digit typo (18.9 vs 15.9)."
+    },
+    {
+      "disc_id": "jp_kit53_disc_tokyo_date_conflict",
+      "evidence_unit_id": "jp_national_1948_1952_wpv_typing",
+      "target_table": "case_line_lists",
+      "target_row_id": "jp_kit53_case_tokyo_1950",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Fig. 2 (p. 464): spinal cord Feb. 19, 1950",
+      "recomputed_or_alt_value": "Text (p. 464): ill Sept. 12, 1950; died Sept. 18, 1950",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 464 (PDF p. 2), Fig. 2 vs body text para 1",
+      "notes": "Seven-month internal date discrepancy between Fig. 2 flowchart and main text for Tokyo strain patient."
+    },
+    {
+      "disc_id": "jp_kit53_disc_t3p2_shibetsu_deaths",
+      "evidence_unit_id": "jp_national_1948_1952_wpv_typing",
+      "target_table": "animal_and_molecular_phenotypes",
+      "target_row_id": "jp_kit53_t3p2_shibetsu_imm",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Text p. 469: of which one died",
+      "recomputed_or_alt_value": "Table 3 Part II p. 468: two died (Nos. 65 and 66 died at 10 days; No. 67 survived)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 468 (PDF p. 6) Table 3 Part II vs p. 469 (PDF p. 7) text",
+      "notes": "Text understates mortality among Shibetsu-immunized monkeys challenged with Brunhilde 10^-2."
+    },
+    {
+      "disc_id": "jp_kit53_disc_t5_b34_count_and_no21",
+      "evidence_unit_id": "jp_national_1948_1952_wpv_typing",
+      "target_table": "animal_and_molecular_phenotypes",
+      "target_row_id": "jp_kit53_t5_lansing_b34_ni_summary",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Text p. 471: six B34 immune sera; Table 5 assigns monkey No. 21 to B34",
+      "recomputed_or_alt_value": "Table 5 lists 5 B34 sera (Nos. 7, 8, 17, 21, 27); Table 3 Part I assigns No. 21 to Hachinohe",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 468 Table 3 Part I vs p. 471 Table 5 and text",
+      "notes": "Two internal inconsistencies involving B34 serum count (6 vs 5) and monkey No. 21 group assignment (Hachinohe in Table 3 vs B34 in Table 5, where No. 21 shows high NI 4.25/4.91 to Lansing/B34)."
+    },
+    {
+      "disc_id": "jp_kit53_disc_t1_missing_tokyo",
+      "evidence_unit_id": "jp_national_1948_1952_wpv_typing",
+      "target_table": "animal_and_molecular_phenotypes",
+      "target_row_id": "jp_kit53_t1_b34",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Text p. 465 mentions Tokyo and Leon vaccines prepared",
+      "recomputed_or_alt_value": "Table 1 p. 466 lists only B34, Hachinohe, Shibetsu, Takatsuki, and Brunhilde (total 12)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "pp. 465-466 (PDF pp. 3-4), text vs Table 1",
+      "notes": "Tokyo monkeys Nos. 9 and 25 survived prior IC inoculation and were immunized without appearing in Table 1; Leon appears in Table 2 (n=1 inactivated)."
+    }
+  ]
+}

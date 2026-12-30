@@ -1,0 +1,893 @@
+{
+  "schema_version": "2.3",
+  "source_id": "BR_BARBOSA_1977",
+  "pdf_sha256": "b382e2d95093ba65184aa64bf43651dcf75a73f31ab1460fe18215cd0a4bb053",
+  "pdf_page_count": 8,
+  "visual_verified": true,
+  "verification_method": "high_resolution_visual_page_inspection_all_8_pages",
+  "secondary_evidence_units": [],
+  "study_settings": [
+    {
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "evidence_unit_id": "br_saopaulo_1960_1980_wpv",
+      "geography": "Municipality of Sao Paulo (municipal 1st-8th grade public schools), Brazil",
+      "country_iso3": "BRA",
+      "year_start": 1974,
+      "year_end": 1974,
+      "setting_type": "urban_epidemic",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV1, PV2, PV3 (serological testing)",
+      "serotype_typing_method": "Microneutralization (same 1974 survey sera and protocol as BR_STEWIEN_1977A; cutoff >=1:10)",
+      "prior_immunity_context": "Same 1974 schoolchild sample as BR_STEWIEN_1977A. Among 1501 children with dose history (Tabela 1): 14.1% zero doses, 22.2% 1-2 doses, 38.4% 3-4 doses, 25.3% 5+ doses (63.7% >=3 doses). Most histories from parent recall (small minority by vaccination card).",
+      "maternal_antibody_status": "present_endemic",
+      "breastfeeding_note": "NA",
+      "routine_vaccine_era": "topv_mass_and_routine_dual_scheme",
+      "endemicity_class": "transitional",
+      "population_total": "NA",
+      "case_definition_summary": "Healthy 1st-8th grade municipal elementary schoolchildren (ages 7 to 15+ yr), probabilistic class sample (1974), re-stratified by OPV dose count, housing type, and maternal literacy",
+      "ascertainment_note": "1559 questionnaires (96.7% of probabilistic sample); 1489 complete serologic results (95.5% of 1559). Tabela 1 N=1501; Tabelas 2+3 N=318+1162=1480 (9 missing dose/age); Tabela 4 N=1413; Tabela 5 N=1411. All human_serology rows marked nested_subcohort to avoid double-counting BR_STEWIEN_1977A.",
+      "locator": "pp.330-336,Tabelas 1-5 (PDF pp.1-7)",
+      "visual_verified": "TRUE",
+      "extra": {
+        "journal_citation": "Rev Saude Publ, S. Paulo 1977;11:330-337",
+        "rspu_code": "RSPU-B/364",
+        "publication_language_verified": "pt (with English ABSTRACT on p.336)",
+        "received_date": "1976-12-08",
+        "approved_date": "1976-12-17",
+        "overlap_with": "BR_STEWIEN_1977A (exact same 1974 municipal schoolchild cohort; N=1559 questionnaires, N=1489 serology)",
+        "tabela1_dose_history": {
+          "total_n": 1501,
+          "rows": [
+            {
+              "doses": "0",
+              "n": 211,
+              "pct_printed": 14.1
+            },
+            {
+              "doses": "1-2",
+              "n": 333,
+              "pct_printed": 22.2
+            },
+            {
+              "doses": "3-4",
+              "n": 576,
+              "pct_printed": 38.4
+            },
+            {
+              "doses": "5+",
+              "n": 381,
+              "pct_printed": 25.3
+            }
+          ]
+        },
+        "tabela4_housing_double_plus_triple": {
+          "metric_note": "Double + triple immune (>=2 of 3 poliovirus types >=1:10); stored in extra because v2.3 serology_target has no exact >=2/3 enum.",
+          "total_n": 1413,
+          "favela_e_cortico": {
+            "0_dose": {
+              "n_pos": 16,
+              "n_tested": 22,
+              "pct_printed": 72.7
+            },
+            "1_2_doses": {
+              "n_pos": 52,
+              "n_tested": 59,
+              "pct_printed": 88.1
+            },
+            "3plus_doses": {
+              "n_pos": 49,
+              "n_tested": 63,
+              "pct_printed": 77.8
+            },
+            "total": {
+              "n_pos": 117,
+              "n_tested": 144,
+              "pct_printed": 81.3
+            }
+          },
+          "residencia": {
+            "0_dose": {
+              "n_pos": 134,
+              "n_tested": 186,
+              "pct_printed": 72.0
+            },
+            "1_2_doses": {
+              "n_pos": 184,
+              "n_tested": 245,
+              "pct_printed": 75.1
+            },
+            "3plus_doses": {
+              "n_pos": 670,
+              "n_tested": 838,
+              "pct_printed": 80.0
+            },
+            "total": {
+              "n_pos": 988,
+              "n_tested": 1269,
+              "pct_printed": 77.9
+            }
+          },
+          "pct_3plus_doses_text_printed": {
+            "residencia": 79.9,
+            "favela_e_cortico": 43.8
+          },
+          "pct_3plus_doses_recomputed": {
+            "residencia": 66.04,
+            "favela_e_cortico": 43.75
+          }
+        },
+        "tabela5_maternal_literacy_double_plus_triple": {
+          "metric_note": "Double + triple immune (>=2 of 3 poliovirus types >=1:10); stored in extra because v2.3 serology_target has no exact >=2/3 enum.",
+          "total_n": 1411,
+          "analfabeta": {
+            "0_dose": {
+              "n_pos": 107,
+              "n_tested": 148,
+              "pct_printed": 72.3
+            },
+            "1_2_doses": {
+              "n_pos": 170,
+              "n_tested": 210,
+              "pct_printed": 80.9
+            },
+            "3plus_doses": {
+              "n_pos": 388,
+              "n_tested": 475,
+              "pct_printed": 81.7
+            },
+            "total": {
+              "n_pos": 665,
+              "n_tested": 833,
+              "pct_printed": 79.8
+            }
+          },
+          "alfabetizada": {
+            "0_dose": {
+              "n_pos": 43,
+              "n_tested": 60,
+              "pct_printed": 71.6
+            },
+            "1_2_doses": {
+              "n_pos": 66,
+              "n_tested": 92,
+              "pct_printed": 71.7
+            },
+            "3plus_doses": {
+              "n_pos": 331,
+              "n_tested": 426,
+              "pct_printed": 77.7
+            },
+            "total": {
+              "n_pos": 440,
+              "n_tested": 578,
+              "pct_printed": 77.1
+            }
+          },
+          "pct_3plus_doses_text": {
+            "alfabetizada": 73.7,
+            "analfabeta": 57.0
+          }
+        },
+        "digitizable_figures": []
+      },
+      "notes": "Companion re-stratification of BR_STEWIEN_1977A 1974 schoolchild serosurvey. Recommends expanding primary Sabin tOPV series from 3 to at least 5 doses based on 7-8 yr dose-response. Note: Tabelas 4-5 double+triple outcomes kept in extra (not mapped to human_cofactors_and_ve paralytic endpoint or mislabeled serology_target enum)."
+    }
+  ],
+  "vaccine_formulations": [
+    {
+      "formulation_id": "br_b77_topv_sabin",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "strain_name": "Sabin trivalent OPV",
+      "serotype_stratum": "Sabin_tOPV",
+      "formulation_type": "liquid_trivalent",
+      "schedule_note": "Standard primary series 3 doses; authors recommend at least 5 doses in the primary series plus periodic boosters for tropical/subtropical settings.",
+      "locator": "pp.331-333,336 (PDF pp.2-4,7)",
+      "notes": "No manufacturer, lot, or titer printed in this paper."
+    }
+  ],
+  "human_clinical_rates": [],
+  "human_serology": [
+    {
+      "sero_id": "br_b77_t2_7_8y_0d_pv1",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (0 doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_0d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 18,
+      "n_tested": 32,
+      "reported_pct": 56.3,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "0 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 1 neutralizing antibody prevalence in 7-8 yr olds receiving 0 doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_0d_pv2",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV2",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (0 doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_0d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 25,
+      "n_tested": 32,
+      "reported_pct": 78.1,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "0 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 2 neutralizing antibody prevalence in 7-8 yr olds receiving 0 doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_0d_pv3",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV3",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (0 doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_0d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 9,
+      "n_tested": 32,
+      "reported_pct": 28.1,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "0 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 3 neutralizing antibody prevalence in 7-8 yr olds receiving 0 doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_1_2d_pv1",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (1-2 doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_1_2d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 26,
+      "n_tested": 44,
+      "reported_pct": 59.1,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "1-2 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 1 neutralizing antibody prevalence in 7-8 yr olds receiving 1-2 doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_1_2d_pv2",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV2",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (1-2 doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_1_2d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 33,
+      "n_tested": 44,
+      "reported_pct": 75.0,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "1-2 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 2 neutralizing antibody prevalence in 7-8 yr olds receiving 1-2 doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_1_2d_pv3",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV3",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (1-2 doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_1_2d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 25,
+      "n_tested": 44,
+      "reported_pct": 56.8,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "1-2 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 3 neutralizing antibody prevalence in 7-8 yr olds receiving 1-2 doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_3_4d_pv1",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (3-4 doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_3_4d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 92,
+      "n_tested": 131,
+      "reported_pct": 70.2,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "3-4 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 1 neutralizing antibody prevalence in 7-8 yr olds receiving 3-4 doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_3_4d_pv2",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV2",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (3-4 doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_3_4d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 108,
+      "n_tested": 131,
+      "reported_pct": 82.4,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "3-4 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 2 neutralizing antibody prevalence in 7-8 yr olds receiving 3-4 doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_3_4d_pv3",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV3",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (3-4 doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_3_4d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 82,
+      "n_tested": 131,
+      "reported_pct": 62.6,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "3-4 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 3 neutralizing antibody prevalence in 7-8 yr olds receiving 3-4 doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_5plusd_pv1",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (5+ doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_5plusd",
+      "value_provenance": "printed_verbatim",
+      "n_event": 87,
+      "n_tested": 111,
+      "reported_pct": 78.3,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "5+ doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 1 neutralizing antibody prevalence in 7-8 yr olds receiving 5+ doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_5plusd_pv2",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV2",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (5+ doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_5plusd",
+      "value_provenance": "printed_verbatim",
+      "n_event": 101,
+      "n_tested": 111,
+      "reported_pct": 91.0,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "5+ doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 2 neutralizing antibody prevalence in 7-8 yr olds receiving 5+ doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t2_7_8y_5plusd_pv3",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV3",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "7-8 yr (5+ doses tOPV)",
+      "age_min_yr": 7,
+      "age_max_yr": 8,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t2_7_8y_5plusd",
+      "value_provenance": "printed_verbatim",
+      "n_event": 77,
+      "n_tested": 111,
+      "reported_pct": 69.4,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.332,Tabela 2 (PDF p.3)",
+      "extra": {
+        "opv_dose_group": "5+ doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 3 neutralizing antibody prevalence in 7-8 yr olds receiving 5+ doses (N=318 across Tabela 2)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_0d_pv1",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (0 doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_0d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 144,
+      "n_tested": 177,
+      "reported_pct": 81.4,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "0 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 1 neutralizing antibody prevalence in 9-15+ yr olds receiving 0 doses (N=1162 across Tabela 3)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_0d_pv2",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV2",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (0 doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_0d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 142,
+      "n_tested": 177,
+      "reported_pct": 81.0,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "0 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 2 neutralizing antibody prevalence in 9-15+ yr olds receiving 0 doses (N=1162 across Tabela 3). Printed 81.0% vs recomputed 80.23% (logged in source_discrepancies)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_0d_pv3",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV3",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (0 doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_0d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 124,
+      "n_tested": 177,
+      "reported_pct": 70.1,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "0 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 3 neutralizing antibody prevalence in 9-15+ yr olds receiving 0 doses (N=1162 across Tabela 3)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_1_2d_pv1",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (1-2 doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_1_2d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 237,
+      "n_tested": 287,
+      "reported_pct": 82.5,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "1-2 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 1 neutralizing antibody prevalence in 9-15+ yr olds receiving 1-2 doses (N=1162 across Tabela 3)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_1_2d_pv2",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV2",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (1-2 doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_1_2d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 230,
+      "n_tested": 287,
+      "reported_pct": 80.9,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "1-2 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 2 neutralizing antibody prevalence in 9-15+ yr olds receiving 1-2 doses (N=1162 across Tabela 3). Printed 80.9% vs recomputed 80.14% (logged in source_discrepancies)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_1_2d_pv3",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV3",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (1-2 doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_1_2d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 196,
+      "n_tested": 287,
+      "reported_pct": 68.3,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "1-2 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 3 neutralizing antibody prevalence in 9-15+ yr olds receiving 1-2 doses (N=1162 across Tabela 3)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_3_4d_pv1",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (3-4 doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_3_4d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 349,
+      "n_tested": 443,
+      "reported_pct": 78.8,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "3-4 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 1 neutralizing antibody prevalence in 9-15+ yr olds receiving 3-4 doses (N=1162 across Tabela 3)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_3_4d_pv2",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV2",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (3-4 doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_3_4d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 377,
+      "n_tested": 443,
+      "reported_pct": 86.0,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "3-4 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 2 neutralizing antibody prevalence in 9-15+ yr olds receiving 3-4 doses (N=1162 across Tabela 3). Printed 86.0% vs recomputed 85.1% (logged in source_discrepancies)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_3_4d_pv3",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV3",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (3-4 doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_3_4d",
+      "value_provenance": "printed_verbatim",
+      "n_event": 283,
+      "n_tested": 443,
+      "reported_pct": 63.9,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "3-4 doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 3 neutralizing antibody prevalence in 9-15+ yr olds receiving 3-4 doses (N=1162 across Tabela 3)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_5plusd_pv1",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (5+ doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_5plusd",
+      "value_provenance": "printed_verbatim",
+      "n_event": 190,
+      "n_tested": 255,
+      "reported_pct": 74.5,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "5+ doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 1 neutralizing antibody prevalence in 9-15+ yr olds receiving 5+ doses (N=1162 across Tabela 3)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_5plusd_pv2",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV2",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (5+ doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_5plusd",
+      "value_provenance": "printed_verbatim",
+      "n_event": 218,
+      "n_tested": 255,
+      "reported_pct": 85.5,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "5+ doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 2 neutralizing antibody prevalence in 9-15+ yr olds receiving 5+ doses (N=1162 across Tabela 3)."
+    },
+    {
+      "sero_id": "br_b77_t3_9_15y_5plusd_pv3",
+      "setting_id": "br_sp_city_1974_school_sero_b77",
+      "serotype_tested": "PV3",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "assay_method": "Microneutralization in Hep-2 cells (same 1974 school survey assay as BR_STEWIEN_1977A)",
+      "cutoff_titer": "1:10",
+      "age_label_raw": "9-15+ yr (5+ doses tOPV)",
+      "age_min_yr": 9,
+      "age_max_yr": 15,
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "school_1974_b77_t3_9_15y_5plusd",
+      "value_provenance": "printed_verbatim",
+      "n_event": 158,
+      "n_tested": 255,
+      "reported_pct": 62.0,
+      "sampling_design_note": "Companion dose-stratified re-analysis of the same 1974 Sao Paulo schoolchild cohort (N=1489 serology) in BR_STEWIEN_1977A; marked nested_subcohort to prevent double-counting.",
+      "is_primary_extract": "TRUE",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "extra": {
+        "opv_dose_group": "5+ doses",
+        "shared_cohort_with": "BR_STEWIEN_1977A"
+      },
+      "notes": "Type 3 neutralizing antibody prevalence in 9-15+ yr olds receiving 5+ doses (N=1162 across Tabela 3)."
+    }
+  ],
+  "virological_surveillance_and_shedding": [],
+  "human_cofactors_and_ve": [],
+  "case_line_lists": [],
+  "animal_and_molecular_phenotypes": [],
+  "source_discrepancies": [
+    {
+      "disc_id": "disc_b77_t3_0d_pv2_pct",
+      "evidence_unit_id": "br_saopaulo_1960_1980_wpv",
+      "target_table": "human_serology",
+      "target_row_id": "br_b77_t3_9_15y_0d_pv2",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "81.0% (142/177)",
+      "recomputed_or_alt_value": "80.23%",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "notes": "PV2 percentage printed 0.77 percentage points above 142/177; same systematic offset occurs in 1+2 and 3+4 dose PV2 rows of Tabela 3."
+    },
+    {
+      "disc_id": "disc_b77_t3_1_2d_pv2_pct",
+      "evidence_unit_id": "br_saopaulo_1960_1980_wpv",
+      "target_table": "human_serology",
+      "target_row_id": "br_b77_t3_9_15y_1_2d_pv2",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "80.9% (230/287)",
+      "recomputed_or_alt_value": "80.14%",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "notes": "PV2 percentage printed 0.76 percentage points above 230/287."
+    },
+    {
+      "disc_id": "disc_b77_t3_3_4d_pv2_pct",
+      "evidence_unit_id": "br_saopaulo_1960_1980_wpv",
+      "target_table": "human_serology",
+      "target_row_id": "br_b77_t3_9_15y_3_4d_pv2",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "86.0% (377/443)",
+      "recomputed_or_alt_value": "85.10%",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.334,Tabela 3 (PDF p.5)",
+      "notes": "PV2 percentage printed 0.90 percentage points above 377/443."
+    },
+    {
+      "disc_id": "disc_b77_t5_lit_tot_pct",
+      "evidence_unit_id": "br_saopaulo_1960_1980_wpv",
+      "target_table": "study_settings",
+      "target_row_id": "br_sp_city_1974_school_sero_b77",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "77.1% (440/578)",
+      "recomputed_or_alt_value": "76.12%",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.335,Tabela 5 (PDF p.6)",
+      "notes": "Literate-mother total percentage printed ~1.0 percentage point above exact 440/578 (row counts sum consistently: 43+66+331=440, 60+92+426=578)."
+    },
+    {
+      "disc_id": "disc_b77_p334_p_direction",
+      "evidence_unit_id": "br_saopaulo_1960_1980_wpv",
+      "target_table": "study_settings",
+      "target_row_id": "br_sp_city_1974_school_sero_b77",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "statistically significant at p >= 0.05 (1-2 doses housing comparison)",
+      "recomputed_or_alt_value": "p <= 0.05 (2-sided Fisher exact p = 0.0361 for 52/59 vs 184/245)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.334 (PDF p.5)",
+      "notes": "Inverted inequality symbol in text describing significant housing difference at 1-2 doses (88.1% favela/cortico vs 75.1% residencia)."
+    },
+    {
+      "disc_id": "disc_b77_p334_residencia_cov_pct",
+      "evidence_unit_id": "br_saopaulo_1960_1980_wpv",
+      "target_table": "study_settings",
+      "target_row_id": "br_sp_city_1974_school_sero_b77",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "79.9% (838/1269 for >=3 doses in residencia group)",
+      "recomputed_or_alt_value": "66.04% (note 670/838 = 79.95% is the immunity rate in the 3+ dose residencia cell)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.334 (PDF p.5)",
+      "notes": "Text appears to have substituted the immunity proportion among 3+ dose residencia children (670/838 = 79.95%) for the 3+ dose coverage proportion (838/1269 = 66.04%)."
+    }
+  ]
+}
