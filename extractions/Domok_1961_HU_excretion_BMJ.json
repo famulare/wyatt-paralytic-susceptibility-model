@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "Domok_1961_HU_excretion_BMJ",
   "pdf_sha256": "cb9306484324c5044244a893f0f1eb7c4b3448a9d76de59a4e7a1f0e2c555bea",
   "pdf_page_count": 8,
@@ -677,7 +677,8 @@
         "echo_n": 8,
         "coxsackie_n": 5
       },
-      "notes": "Total EV=17/34 (PV1=1, PV3=3, ECHO=8, Cox=5)."
+      "notes": "Total EV=17/34 (PV1=1, PV3=3, ECHO=8, Cox=5).",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_3_23m_any_PV",
@@ -700,7 +701,8 @@
         "echo_n": 8,
         "coxsackie_n": 5
       },
-      "notes": "PV1=1, PV3=3."
+      "notes": "PV1=1, PV3=3.",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_3_23m_PV1",
@@ -792,7 +794,8 @@
         "echo_n": 3,
         "coxsackie_n": 3
       },
-      "notes": "Total EV=15/31 (PV1=6, PV3=3, ECHO=3, Cox=3)."
+      "notes": "Total EV=15/31 (PV1=6, PV3=3, ECHO=3, Cox=3).",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_2_3y_any_PV",
@@ -815,7 +818,8 @@
         "echo_n": 3,
         "coxsackie_n": 3
       },
-      "notes": "PV1=6, PV3=3."
+      "notes": "PV1=6, PV3=3.",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_2_3y_PV1",
@@ -907,7 +911,8 @@
         "echo_n": 3,
         "coxsackie_n": 3
       },
-      "notes": "Total EV=12/31 (PV1=5, PV3=1, ECHO=3, Cox=3)."
+      "notes": "Total EV=12/31 (PV1=5, PV3=1, ECHO=3, Cox=3).",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_4_5y_any_PV",
@@ -930,7 +935,8 @@
         "echo_n": 3,
         "coxsackie_n": 3
       },
-      "notes": "PV1=5, PV3=1."
+      "notes": "PV1=5, PV3=1.",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_4_5y_PV1",
@@ -1022,7 +1028,8 @@
         "echo_n": 2,
         "coxsackie_n": 0
       },
-      "notes": "Total EV=4/36 (PV1=0, PV3=2, ECHO=2, Cox=0)."
+      "notes": "Total EV=4/36 (PV1=0, PV3=2, ECHO=2, Cox=0).",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_6_9y_any_PV",
@@ -1045,7 +1052,8 @@
         "echo_n": 2,
         "coxsackie_n": 0
       },
-      "notes": "PV1=0, PV3=2."
+      "notes": "PV1=0, PV3=2.",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_6_9y_PV1",
@@ -1137,7 +1145,8 @@
         "echo_n": 0,
         "coxsackie_n": 0
       },
-      "notes": "Total EV=4/28 (PV1=2, PV3=2, ECHO=0, Cox=0)."
+      "notes": "Total EV=4/28 (PV1=2, PV3=2, ECHO=0, Cox=0).",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_10_15y_any_PV",
@@ -1160,7 +1169,8 @@
         "echo_n": 0,
         "coxsackie_n": 0
       },
-      "notes": "PV1=2, PV3=2."
+      "notes": "PV1=2, PV3=2.",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_10_15y_PV1",
@@ -1254,7 +1264,8 @@
         "coxsackie_n": 11,
         "coxsackie_pct": 6.9
       },
-      "notes": "Marginal total across 5 Győr-Sopron age strata (QC8 non-primary)."
+      "notes": "Marginal total across 5 Győr-Sopron age strata (QC8 non-primary).",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_tot_any_PV",
@@ -1279,7 +1290,8 @@
         "coxsackie_n": 11,
         "coxsackie_pct": 6.9
       },
-      "notes": "Marginal total across 5 Győr-Sopron age strata (QC8 non-primary)."
+      "notes": "Marginal total across 5 Győr-Sopron age strata (QC8 non-primary).",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_pre_tot_PV1",
@@ -1371,7 +1383,8 @@
       "reported_pct": 76.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1411,Fig.1",
-      "notes": "Text p.1411: 76% total virus excreters wk 1 after 1st tOPV feeding."
+      "notes": "Text p.1411: 76% total virus excreters wk 1 after 1st tOPV feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_post_wk1_any_pv",
@@ -1388,7 +1401,9 @@
       "reported_pct": 72.5,
       "is_primary_extract": "TRUE",
       "locator": "pp.1416-1417,Fig.1",
-      "notes": "Discussion/Summary print 72.5% peak PV excretion wk 1 post-1st feeding."
+      "notes": "Discussion/Summary print 72.5% peak PV excretion wk 1 post-1st feeding.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_post_wk2_all_ev",
@@ -1405,7 +1420,8 @@
       "reported_pct": 62.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1411,Fig.1",
-      "notes": "Wk 2 post-1st feeding."
+      "notes": "Wk 2 post-1st feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_post_wk4_all_ev",
@@ -1422,7 +1438,8 @@
       "reported_pct": 50.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1411,Fig.1",
-      "notes": "Wk 4 post-1st feeding."
+      "notes": "Wk 4 post-1st feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_post_wk6_pre_refeed",
@@ -1439,7 +1456,8 @@
       "reported_pct": 8.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1411,Fig.1",
-      "notes": "Wk 6 post-1st feeding (prior to 2nd feeding)."
+      "notes": "Wk 6 post-1st feeding (prior to 2nd feeding).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_post_refeed_d3_5",
@@ -1456,7 +1474,8 @@
       "reported_pct": 9.2,
       "is_primary_extract": "TRUE",
       "locator": "pp.1412,1416-1417,Fig.1",
-      "notes": "Days 3+5 post-2nd tOPV feeding (mostly PV3)."
+      "notes": "Days 3+5 post-2nd tOPV feeding (mostly PV3).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_post_refeed_d12_15",
@@ -1473,7 +1492,8 @@
       "reported_pct": 7.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1412,Fig.1",
-      "notes": "Days 12+15 post-2nd tOPV feeding."
+      "notes": "Days 12+15 post-2nd tOPV feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_post_refeed_d22_24",
@@ -1490,7 +1510,8 @@
       "reported_pct": 5.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1412,Fig.1",
-      "notes": "Days 22+24 post-2nd tOPV feeding."
+      "notes": "Days 22+24 post-2nd tOPV feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_post_cum4w_primary_pv",
@@ -1507,7 +1528,8 @@
       "reported_pct": 81.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1416-1417",
-      "notes": "4-wk cumulative PV excretion after primary tOPV feeding."
+      "notes": "4-wk cumulative PV excretion after primary tOPV feeding.",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_gs_post_cum4w_refeed_pv",
@@ -1524,7 +1546,8 @@
       "reported_pct": 16.2,
       "is_primary_extract": "TRUE",
       "locator": "pp.1416-1417",
-      "notes": "4-wk cumulative PV excretion after 2nd tOPV feeding."
+      "notes": "4-wk cumulative PV excretion after 2nd tOPV feeding.",
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "d61_gs_cum_3_23m_any_pv",
@@ -1549,7 +1572,8 @@
         "pv1_prevac_adj_pct": 50,
         "pv3_prevac_adj_pct": 77
       },
-      "notes": "Complete-series children (n=141 total across A-E). Pre-vac-adjusted PV1/PV3 values from text pp.1412-1413."
+      "notes": "Complete-series children (n=141 total across A-E). Pre-vac-adjusted PV1/PV3 values from text pp.1412-1413.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_cum_3_23m_pv1",
@@ -1569,7 +1593,8 @@
       "extra": {
         "prevac_adjusted_pct": 50
       },
-      "notes": "Raw PV1 cumulative 50%; pre-vac subtracted 50%."
+      "notes": "Raw PV1 cumulative 50%; pre-vac subtracted 50%.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_cum_2_3y_any_pv",
@@ -1594,7 +1619,8 @@
         "pv1_prevac_adj_pct": 40,
         "pv3_prevac_adj_pct": 77
       },
-      "notes": "Complete-series children (n=141 total across A-E). Pre-vac-adjusted PV1/PV3 values from text pp.1412-1413."
+      "notes": "Complete-series children (n=141 total across A-E). Pre-vac-adjusted PV1/PV3 values from text pp.1412-1413.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_cum_2_3y_pv1",
@@ -1614,7 +1640,8 @@
       "extra": {
         "prevac_adjusted_pct": 40
       },
-      "notes": "Raw PV1 cumulative 61%; pre-vac subtracted 40%."
+      "notes": "Raw PV1 cumulative 61%; pre-vac subtracted 40%.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_cum_4_5y_any_pv",
@@ -1639,7 +1666,8 @@
         "pv1_prevac_adj_pct": 30,
         "pv3_prevac_adj_pct": 80
       },
-      "notes": "Complete-series children (n=141 total across A-E). Pre-vac-adjusted PV1/PV3 values from text pp.1412-1413."
+      "notes": "Complete-series children (n=141 total across A-E). Pre-vac-adjusted PV1/PV3 values from text pp.1412-1413.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_cum_4_5y_pv1",
@@ -1659,7 +1687,8 @@
       "extra": {
         "prevac_adjusted_pct": 30
       },
-      "notes": "Raw PV1 cumulative 46%; pre-vac subtracted 30%."
+      "notes": "Raw PV1 cumulative 46%; pre-vac subtracted 30%.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_cum_6_9y_any_pv",
@@ -1684,7 +1713,8 @@
         "pv1_prevac_adj_pct": 36,
         "pv3_prevac_adj_pct": 67
       },
-      "notes": "Complete-series children (n=141 total across A-E). Pre-vac-adjusted PV1/PV3 values from text pp.1412-1413."
+      "notes": "Complete-series children (n=141 total across A-E). Pre-vac-adjusted PV1/PV3 values from text pp.1412-1413.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_cum_6_9y_pv1",
@@ -1704,7 +1734,8 @@
       "extra": {
         "prevac_adjusted_pct": 36
       },
-      "notes": "Raw PV1 cumulative 36%; pre-vac subtracted 36%."
+      "notes": "Raw PV1 cumulative 36%; pre-vac subtracted 36%.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_cum_10_15y_any_pv",
@@ -1729,7 +1760,8 @@
         "pv1_prevac_adj_pct": 16,
         "pv3_prevac_adj_pct": 25
       },
-      "notes": "Complete-series children (n=141 total across A-E). Pre-vac-adjusted PV1/PV3 values from text pp.1412-1413."
+      "notes": "Complete-series children (n=141 total across A-E). Pre-vac-adjusted PV1/PV3 values from text pp.1412-1413.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_gs_cum_10_15y_pv1",
@@ -1749,7 +1781,8 @@
       "extra": {
         "prevac_adjusted_pct": 16
       },
-      "notes": "Raw PV1 cumulative 24%; pre-vac subtracted 16%."
+      "notes": "Raw PV1 cumulative 24%; pre-vac subtracted 16%.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_pre_all_enterovirus",
@@ -1773,7 +1806,8 @@
         "echo_breakdown": "E1=3,E2=2,E6=2,E7=4,E8=2,E12=7,E14=3",
         "cox_breakdown": "A9=1,B2=1,B3=1,B4=9"
       },
-      "notes": "Total pre-vac EV (13 PV + 23 ECHO + 12 Cox + 2 unid = 50)."
+      "notes": "Total pre-vac EV (13 PV + 23 ECHO + 12 Cox + 2 unid = 50).",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_nat_pre_any_PV",
@@ -1797,7 +1831,8 @@
         "echo_breakdown": "E1=3,E2=2,E6=2,E7=4,E8=2,E12=7,E14=3",
         "cox_breakdown": "A9=1,B2=1,B3=1,B4=9"
       },
-      "notes": "PV1=11, PV3=2."
+      "notes": "PV1=11, PV3=2.",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "d61_nat_pre_PV1",
@@ -1886,7 +1921,9 @@
       "reported_pct": 42.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.4",
-      "notes": "Wk 1 post-mOPV1 feeding."
+      "notes": "Wk 1 post-mOPV1 feeding.",
+      "row_granularity": "marginal_total",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_mopv1_wk4",
@@ -1903,7 +1940,8 @@
       "reported_pct": 12.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Wk 4 post-mOPV1 feeding."
+      "notes": "Wk 4 post-mOPV1 feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_mopv1_wk6",
@@ -1920,7 +1958,8 @@
       "reported_pct": 3.2,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Wk 6 post-mOPV1 feeding."
+      "notes": "Wk 6 post-mOPV1 feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_mopv1_wk9",
@@ -1937,7 +1976,8 @@
       "reported_pct": 0.4,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Wk 9 post-mOPV1 feeding."
+      "notes": "Wk 9 post-mOPV1 feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_mopv1_wk11",
@@ -1954,7 +1994,8 @@
       "reported_pct": 0.4,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Wk 11 post-mOPV1 feeding."
+      "notes": "Wk 11 post-mOPV1 feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_mopv3_wk1",
@@ -1971,7 +2012,9 @@
       "reported_pct": 83.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.4",
-      "notes": "Wk 1 post-mOPV3 feeding (200,000 CPD50/dose)."
+      "notes": "Wk 1 post-mOPV3 feeding (200,000 CPD50/dose).",
+      "row_granularity": "marginal_total",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_mopv3_wk4",
@@ -1988,7 +2031,8 @@
       "reported_pct": 48.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Wk 4 post-mOPV3 feeding."
+      "notes": "Wk 4 post-mOPV3 feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_mopv3_wk6",
@@ -2005,7 +2049,8 @@
       "reported_pct": 22.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Wk 6 post-mOPV3 feeding."
+      "notes": "Wk 6 post-mOPV3 feeding.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_mopv2_wk1",
@@ -2022,7 +2067,9 @@
       "reported_pct": 59.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.4",
-      "notes": "Wk 1 post-mOPV2 feeding."
+      "notes": "Wk 1 post-mOPV2 feeding.",
+      "row_granularity": "marginal_total",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_npev_wk1",
@@ -2039,7 +2086,8 @@
       "reported_pct": 7.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Non-polio EV wk 1 post-vaccination."
+      "notes": "Non-polio EV wk 1 post-vaccination.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_npev_wk4",
@@ -2056,7 +2104,8 @@
       "reported_pct": 8.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Non-polio EV wk 4 post-vaccination."
+      "notes": "Non-polio EV wk 4 post-vaccination.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_npev_wk6",
@@ -2073,7 +2122,8 @@
       "reported_pct": 3.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Non-polio EV wk 6 post-vaccination."
+      "notes": "Non-polio EV wk 6 post-vaccination.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_npev_wk9",
@@ -2090,7 +2140,8 @@
       "reported_pct": 4.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Non-polio EV wk 9 post-vaccination."
+      "notes": "Non-polio EV wk 9 post-vaccination.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_npev_wk11",
@@ -2107,7 +2158,8 @@
       "reported_pct": 2.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1414,Fig.4",
-      "notes": "Non-polio EV wk 11 post-vaccination."
+      "notes": "Non-polio EV wk 11 post-vaccination.",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_post_mean10_pv1",
@@ -2175,7 +2227,8 @@
       "reported_pct": 49,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.5",
-      "notes": "Complete 12-specimen series (n=226 across A-D)."
+      "notes": "Complete 12-specimen series (n=226 across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_3_6m_pv2",
@@ -2192,7 +2245,8 @@
       "reported_pct": 77,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.5",
-      "notes": "Complete 12-specimen series (n=226 across A-D)."
+      "notes": "Complete 12-specimen series (n=226 across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_3_6m_any_pv",
@@ -2214,7 +2268,8 @@
         "two_types_pct": 41,
         "pv3_age_range_pct": "81-95"
       },
-      "notes": "PV3 individual age percentages not printed (range 81-95% across A-D)."
+      "notes": "PV3 individual age percentages not printed (range 81-95% across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_7_12m_pv1",
@@ -2231,7 +2286,8 @@
       "reported_pct": 58,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.5",
-      "notes": "Complete 12-specimen series (n=226 across A-D)."
+      "notes": "Complete 12-specimen series (n=226 across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_7_12m_pv2",
@@ -2248,7 +2304,8 @@
       "reported_pct": 62,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.5",
-      "notes": "Complete 12-specimen series (n=226 across A-D)."
+      "notes": "Complete 12-specimen series (n=226 across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_7_12m_any_pv",
@@ -2270,7 +2327,8 @@
         "two_types_pct": 48,
         "pv3_age_range_pct": "81-95"
       },
-      "notes": "PV3 individual age percentages not printed (range 81-95% across A-D)."
+      "notes": "PV3 individual age percentages not printed (range 81-95% across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_13_23m_pv1",
@@ -2287,7 +2345,8 @@
       "reported_pct": 46,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.5",
-      "notes": "Complete 12-specimen series (n=226 across A-D)."
+      "notes": "Complete 12-specimen series (n=226 across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_13_23m_pv2",
@@ -2304,7 +2363,8 @@
       "reported_pct": 56,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.5",
-      "notes": "Complete 12-specimen series (n=226 across A-D)."
+      "notes": "Complete 12-specimen series (n=226 across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_13_23m_any_pv",
@@ -2326,7 +2386,8 @@
         "two_types_pct": 47,
         "pv3_age_range_pct": "81-95"
       },
-      "notes": "PV3 individual age percentages not printed (range 81-95% across A-D)."
+      "notes": "PV3 individual age percentages not printed (range 81-95% across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_2_3y_pv1",
@@ -2343,7 +2404,8 @@
       "reported_pct": 32,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.5",
-      "notes": "Complete 12-specimen series (n=226 across A-D)."
+      "notes": "Complete 12-specimen series (n=226 across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_2_3y_pv2",
@@ -2360,7 +2422,8 @@
       "reported_pct": 47,
       "is_primary_extract": "TRUE",
       "locator": "p.1414,Fig.5",
-      "notes": "Complete 12-specimen series (n=226 across A-D)."
+      "notes": "Complete 12-specimen series (n=226 across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_cum_2_3y_any_pv",
@@ -2382,7 +2445,8 @@
         "two_types_pct": 46,
         "pv3_age_range_pct": "81-95"
       },
-      "notes": "PV3 individual age percentages not printed (range 81-95% across A-D)."
+      "notes": "PV3 individual age percentages not printed (range 81-95% across A-D).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_fig6_szabolcs_pv1",
@@ -2402,7 +2466,8 @@
       "extra": {
         "avg_1957_1959_attack_rate_per_100k": 30
       },
-      "notes": "Lowest post-vac PV1 take in highest-incidence county (subset of 10-area cohort)."
+      "notes": "Lowest post-vac PV1 take in highest-incidence county (subset of 10-area cohort).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_fig6_tolna_pv1",
@@ -2422,7 +2487,8 @@
       "extra": {
         "avg_1957_1959_attack_rate_per_100k": 10
       },
-      "notes": "Highest post-vac PV1 take in lowest-incidence county (subset of 10-area cohort)."
+      "notes": "Highest post-vac PV1 take in lowest-incidence county (subset of 10-area cohort).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "viro_id": "d61_nat_1960_h2_followup",

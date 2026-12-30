@@ -522,7 +522,9 @@
           "enum": [
             "printed_verbatim",
             "arithmetic_sum_of_printed",
-            "author_estimated"
+            "author_estimated",
+            "digitized_from_figure_exact",
+            "digitized_from_figure_approx"
           ],
           "type": "string"
         },
@@ -639,7 +641,10 @@
             "afp_compatible",
             "afp_declared_all_causes",
             "residual_paralysis_60d",
-            "unaffected_control"
+            "unaffected_control",
+            "fecal_or_pharyngeal_shedding",
+            "subclinical_infection_or_seroconversion",
+            "viremia"
           ],
           "type": "string"
         },
@@ -787,7 +792,9 @@
           "enum": [
             "printed_verbatim",
             "arithmetic_sum_of_printed",
-            "author_estimated"
+            "author_estimated",
+            "digitized_from_figure_exact",
+            "digitized_from_figure_approx"
           ],
           "type": "string"
         },
@@ -967,7 +974,18 @@
             "cross_sectional_endemic",
             "post_sia",
             "pre_campaign",
-            "post_campaign"
+            "post_campaign",
+            "longitudinal_followup"
+          ],
+          "type": "string"
+        },
+        "value_provenance": {
+          "enum": [
+            "printed_verbatim",
+            "arithmetic_sum_of_printed",
+            "author_estimated",
+            "digitized_from_figure_exact",
+            "digitized_from_figure_approx"
           ],
           "type": "string"
         },
@@ -1410,6 +1428,14 @@
             }
           ]
         },
+        "row_granularity": {
+          "enum": [
+            "atomic_stratum",
+            "marginal_total",
+            "nested_subcohort"
+          ],
+          "type": "string"
+        },
         "sampling_design_note": {
           "type": "string"
         },
@@ -1487,7 +1513,18 @@
             "cross_sectional_endemic",
             "post_sia",
             "pre_campaign",
-            "post_campaign"
+            "post_campaign",
+            "longitudinal_followup"
+          ],
+          "type": "string"
+        },
+        "value_provenance": {
+          "enum": [
+            "printed_verbatim",
+            "arithmetic_sum_of_printed",
+            "author_estimated",
+            "digitized_from_figure_exact",
+            "digitized_from_figure_approx"
           ],
           "type": "string"
         },
@@ -1563,7 +1600,7 @@
       "type": "string"
     },
     "schema_version": {
-      "const": "2.2"
+      "const": "2.3"
     },
     "secondary_evidence_units": {
       "items": {
@@ -1642,6 +1679,6 @@
     "verification_method",
     "study_settings"
   ],
-  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.2)",
+  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.3)",
   "type": "object"
 }

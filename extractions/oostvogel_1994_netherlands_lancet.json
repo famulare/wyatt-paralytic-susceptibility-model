@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "oostvogel_1994_netherlands_lancet",
   "pdf_sha256": "2a9460d35d86b028ec779cef40c05d4b45b15fad6655cc1874bad352628dd46e",
   "pdf_page_count": 6,
@@ -803,7 +803,7 @@
       "age_label_raw": "10 d to 61 yr (cases)",
       "age_min_yr": 0,
       "age_max_yr": 61,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "clinical_cases_pv3_igm",
       "n_event": 64,
       "n_tested": 70,

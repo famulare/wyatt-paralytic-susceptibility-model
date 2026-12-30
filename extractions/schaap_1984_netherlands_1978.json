@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "schaap_1984_netherlands_1978",
   "pdf_sha256": "40766ccd86c6432346a4b1a5acbc771b9f377d9f5a020ee91f3d2753321c791d",
   "pdf_page_count": 19,
@@ -1393,7 +1393,7 @@
       "assay_method": "neutralizing antibody assay",
       "age_label_raw": "all ages (<=20 yr: 50, >20 yr: 13)",
       "age_min_yr": 0,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "nl_1978_polio_patients_nonimm_n63",
       "n_tested": 63,
       "reported_pct": 100,
@@ -1409,7 +1409,8 @@
         "n_le20": 50,
         "n_gt20": 13
       },
-      "notes": "Digitized bar height from Fig. 5 (cross-checked against Table V bars in same chart: within 0.5 pct)."
+      "notes": "Digitized bar height from Fig. 5 (cross-checked against Table V bars in same chart: within 0.5 pct).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "sero_id": "nl78_sch_fig5_patients_pv2",
@@ -1420,7 +1421,7 @@
       "assay_method": "neutralizing antibody assay",
       "age_label_raw": "all ages (<=20 yr: 50, >20 yr: 13)",
       "age_min_yr": 0,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "nl_1978_polio_patients_nonimm_n63",
       "n_tested": 63,
       "reported_pct": 14,
@@ -1436,7 +1437,8 @@
         "n_le20": 50,
         "n_gt20": 13
       },
-      "notes": "Digitized bar height from Fig. 5 (cross-checked against Table V bars in same chart: within 0.5 pct)."
+      "notes": "Digitized bar height from Fig. 5 (cross-checked against Table V bars in same chart: within 0.5 pct).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "sero_id": "nl78_sch_fig5_patients_pv3",
@@ -1447,7 +1449,7 @@
       "assay_method": "neutralizing antibody assay",
       "age_label_raw": "all ages (<=20 yr: 50, >20 yr: 13)",
       "age_min_yr": 0,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "nl_1978_polio_patients_nonimm_n63",
       "n_tested": 63,
       "reported_pct": 34,
@@ -1463,7 +1465,8 @@
         "n_le20": 50,
         "n_gt20": 13
       },
-      "notes": "Digitized bar height from Fig. 5 (cross-checked against Table V bars in same chart: within 0.5 pct)."
+      "notes": "Digitized bar height from Fig. 5 (cross-checked against Table V bars in same chart: within 0.5 pct).",
+      "value_provenance": "digitized_from_figure_approx"
     },
     {
       "sero_id": "nl76_sch_fig5_random_pv1",

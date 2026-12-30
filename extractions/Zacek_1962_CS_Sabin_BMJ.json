@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "Zacek_1962_CS_Sabin_BMJ",
   "pdf_sha256": "c0840fc6778a6b07c58ec4ca4fd1d2fa93ae70228f227f3bb6f565718012d9c6",
   "pdf_page_count": 8,
@@ -264,7 +264,7 @@
       "age_label_raw": "1960 (P)",
       "row_granularity": "atomic_stratum",
       "partition_axis": "annual_czech_table10",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 49,
       "denominator_type": "case_only_no_denom",
@@ -2134,7 +2134,7 @@
       "age_label_raw": "2-8 yr",
       "age_min_yr": 2,
       "age_max_yr": 8,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "t7_usti_jihlava_nonvacc_mar59",
       "n_tested": 303,
       "reported_pct": 28.7,
@@ -2156,7 +2156,7 @@
       "age_label_raw": "2-8 yr",
       "age_min_yr": 2,
       "age_max_yr": 8,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "t7_usti_jihlava_nonvacc_mar59",
       "n_tested": 303,
       "reported_pct": 13.6,
@@ -2178,7 +2178,7 @@
       "age_label_raw": "2-8 yr",
       "age_min_yr": 2,
       "age_max_yr": 8,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "t7_usti_jihlava_nonvacc_mar59",
       "n_tested": 303,
       "reported_pct": 28.7,
@@ -2200,7 +2200,7 @@
       "age_label_raw": "2-8 yr",
       "age_min_yr": 2,
       "age_max_yr": 8,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "t7_usti_jihlava_nonvacc_mar59",
       "n_tested": 303,
       "reported_pct": 6.6,
@@ -2222,7 +2222,7 @@
       "age_label_raw": "2-8 yr",
       "age_min_yr": 2,
       "age_max_yr": 8,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "t7_usti_jihlava_nonvacc_mar59",
       "n_tested": 303,
       "reported_pct": 45.9,
@@ -2354,7 +2354,7 @@
       "age_label_raw": "2-8 yr",
       "age_min_yr": 2,
       "age_max_yr": 8,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "t7_usti_jihlava_vacc_mar59",
       "n_tested": 257,
       "reported_pct": 1.9,
@@ -2376,7 +2376,7 @@
       "age_label_raw": "2-8 yr",
       "age_min_yr": 2,
       "age_max_yr": 8,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "t7_usti_jihlava_vacc_mar59",
       "n_tested": 257,
       "reported_pct": 1.9,
@@ -2398,7 +2398,7 @@
       "age_label_raw": "2-8 yr",
       "age_min_yr": 2,
       "age_max_yr": 8,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "t7_usti_jihlava_vacc_mar59",
       "n_tested": 257,
       "reported_pct": 4.5,
@@ -2420,7 +2420,7 @@
       "age_label_raw": "2-8 yr",
       "age_min_yr": 2,
       "age_max_yr": 8,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "t7_usti_jihlava_vacc_mar59",
       "n_tested": 257,
       "reported_pct": 0.0,
@@ -2442,7 +2442,7 @@
       "age_label_raw": "2-8 yr",
       "age_min_yr": 2,
       "age_max_yr": 8,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "t7_usti_jihlava_vacc_mar59",
       "n_tested": 257,
       "reported_pct": 92.0,
@@ -5830,7 +5830,7 @@
       "n_tested": 47,
       "reported_pct": 66.0,
       "sampling_design_note": "Table X Czech regions 1960 P clinical cases: PV1=20, PV2=3, PV3=8.",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "Table X, p. 1096",
       "extra": {
         "year": 1960,
@@ -5838,7 +5838,8 @@
         "pv1": 20,
         "pv2": 3,
         "pv3": 8
-      }
+      },
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "zac62_t10_1960_fp_anypv",
@@ -5853,7 +5854,7 @@
       "n_tested": 129,
       "reported_pct": 13.0,
       "sampling_design_note": "Table X Czech regions 1960 FP clinical cases: PV1=4, PV2=7, PV3=6.",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "Table X, p. 1096",
       "extra": {
         "year": 1960,
@@ -5861,7 +5862,8 @@
         "pv1": 4,
         "pv2": 7,
         "pv3": 6
-      }
+      },
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "zac62_t10_1960_am_anypv",
@@ -5876,7 +5878,7 @@
       "n_tested": 449,
       "reported_pct": 8.7,
       "sampling_design_note": "Table X Czech regions 1960 AM clinical cases: PV1=9, PV2=10, PV3=20.",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "Table X, p. 1096",
       "extra": {
         "year": 1960,
@@ -5884,7 +5886,8 @@
         "pv1": 9,
         "pv2": 10,
         "pv3": 20
-      }
+      },
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "zac62_t10_1960_tot_pv1",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "luo_2013_xinjiang_nejm",
   "pdf_sha256": "9d6c5310183124537536063ccb6c233f73e3ddfab35a699c8ea251811f729390",
   "pdf_page_count": 10,
@@ -79,7 +79,10 @@
       "reported_rate_per_100k": 0.1,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 total; cumulative outbreak incidence per 100,000 southern Xinjiang population (exact population count not printed)."
+      "notes": "Table 1 total; cumulative outbreak incidence per 100,000 southern Xinjiang population (exact population count not printed). Table 1 Total row rate uses whole Xinjiang (~21.8M), not southern Xinjiang (~9.7M).",
+      "extra": {
+        "rate_denominator_scope": "whole_xinjiang_province_erratum_~21.8M"
+      }
     },
     {
       "obs_id": "luo13_t1_wpv_age_lt1yr",
@@ -317,7 +320,10 @@
       "reported_rate_per_100k": 0.11,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 total; cumulative outbreak incidence per 100,000 southern Xinjiang population (exact population count not printed)."
+      "notes": "Table 1 total; cumulative outbreak incidence per 100,000 southern Xinjiang population (exact population count not printed). Table 1 Total row rate uses whole Xinjiang (~21.8M), not southern Xinjiang (~9.7M).",
+      "extra": {
+        "rate_denominator_scope": "whole_xinjiang_province_erratum_~21.8M"
+      }
     },
     {
       "obs_id": "luo13_t1_cc_age_lt1yr",
@@ -548,14 +554,14 @@
       "age_label_raw": "all ages (southern Xinjiang)",
       "row_granularity": "marginal_total",
       "partition_axis": "age_table1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 44,
       "denominator_type": "resident_population",
       "reported_rate_per_100k": 0.2,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 total; cumulative outbreak incidence per 100,000 southern Xinjiang population (exact population count not printed).",
+      "notes": "Table 1 total; cumulative outbreak incidence per 100,000 southern Xinjiang population (exact population count not printed). Table 1 Total row rate uses whole Xinjiang (~21.8M), not southern Xinjiang (~9.7M).",
       "extra": {
         "fig2_weekly_epi_curve": {
           "weeks_start": [
@@ -610,7 +616,8 @@
             0
           ]
         },
-        "adult_share_ge15_pct": 61.4
+        "adult_share_ge15_pct": 61.4,
+        "rate_denominator_scope": "whole_xinjiang_province_erratum_~21.8M"
       }
     },
     {
@@ -624,7 +631,7 @@
       "age_max_yr": 1,
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_table1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 8,
       "denominator_type": "resident_population",
@@ -645,7 +652,7 @@
       "age_max_yr": 4,
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_table1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 8,
       "denominator_type": "resident_population",
@@ -666,7 +673,7 @@
       "age_max_yr": 14,
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_table1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 1,
       "denominator_type": "resident_population",
@@ -687,7 +694,7 @@
       "age_max_yr": 39,
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_table1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 24,
       "denominator_type": "resident_population",
@@ -708,7 +715,7 @@
       "age_max_yr": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "age_table1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 3,
       "denominator_type": "resident_population",
@@ -842,7 +849,7 @@
       "age_label_raw": "all ages (since Jan 2010)",
       "row_granularity": "marginal_total",
       "partition_axis": "afp_search_age",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 410,
       "denominator_type": "case_only_no_denom",
@@ -860,7 +867,7 @@
       "age_max_yr": 14,
       "row_granularity": "atomic_stratum",
       "partition_axis": "afp_search_age",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 122,
       "denominator_type": "case_only_no_denom",
@@ -878,7 +885,7 @@
       "age_min_yr": 15,
       "row_granularity": "atomic_stratum",
       "partition_axis": "afp_search_age",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 288,
       "denominator_type": "case_only_no_denom",
@@ -897,13 +904,13 @@
       "assay_method": "Neutralizing antibody assay",
       "cutoff_titer": ">=1:4",
       "age_label_raw": "all ages (healthy persons, southern Xinjiang)",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "marginal_total",
       "subcohort_label": "presia_all_ages_n2611",
       "n_tested": 2611,
       "reported_pct": 90.4,
       "gmt": 39,
       "sampling_design_note": "Serum samples obtained from healthy persons of any age in southern Xinjiang before round 1 SIA.",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p. 1985",
       "extra": {
         "gmt_raw": "1:39",
@@ -1225,6 +1232,30 @@
       "resolution_status": "documented_source_erratum",
       "locator": "Fig. 3, p. 1986; p. 1987",
       "notes": "Minor editorial typos in published PDF."
+    },
+    {
+      "disc_id": "luo13_disc_cutoff_vs_wang14",
+      "evidence_unit_id": "cn_xinjiang_2011_wpv1",
+      "target_table": "human_serology",
+      "target_row_id": "luo13_presia_pv1_allages",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": ">=1:4, PV1 90.4%, GMT 1:39 ('healthy persons of any age', n=2611)",
+      "recomputed_or_alt_value": ">=1:8, PV1 2253/2611 = 86.3%, GMT 38.6 (Wang 2014, hospital convenience <=60 yr)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.5 (j.p.1985) vs Wang 2014 p.2,Table 1",
+      "notes": "Same n=2,611 pre-SIA southern Xinjiang survey; marked non-primary here to avoid double-counting Wang 2014's 25 atomic rows."
+    },
+    {
+      "disc_id": "luo13_disc_t1_total_rate_denom",
+      "evidence_unit_id": "cn_xinjiang_2011_wpv1",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "luo13_t1_tot_tot",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "Total rates 0.10 (WPV), 0.11 (compatible), 0.20 (total) per 100k",
+      "recomputed_or_alt_value": "Southern Xinjiang ~9.7M implies ~0.22, ~0.24, ~0.45 per 100k (Total 0.20 < min(Male 0.70, Female 0.21))",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.7,Table 1 (j.p.1987)",
+      "notes": "Total row inadvertently divided by whole Xinjiang (~21.8M) rather than Footnote * southern Xinjiang (~9.7M). Caught by Wave 2 Carbon QC (W2QC-V2)."
     }
   ]
 }

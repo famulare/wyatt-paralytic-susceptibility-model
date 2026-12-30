@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "mbaeyi_2017_middle_east_syria_mmwr",
   "pdf_sha256": "c86650dca1148a85fc67305f01e23b098289514ff52e1a22bf3cc0c82c981a4a",
   "pdf_page_count": 5,
@@ -29,8 +29,20 @@
       "locator": "pp.227-230,Table,Figs.1-2",
       "visual_verified": "TRUE",
       "extra": {
-        "countries_with_cases": ["SYR", "IRQ"],
-        "response_countries": ["EGY", "IRN", "IRQ", "JOR", "LBN", "PSE", "SYR", "TUR"],
+        "countries_with_cases": [
+          "SYR",
+          "IRQ"
+        ],
+        "response_countries": [
+          "EGY",
+          "IRN",
+          "IRQ",
+          "JOR",
+          "LBN",
+          "PSE",
+          "SYR",
+          "TUR"
+        ],
         "index_case_onset": "2013-07-14",
         "index_case_location": "Aleppo, Syria",
         "last_case_onset": "2014-04-07",
@@ -40,10 +52,22 @@
         "syria_post_campaign_monitoring_pct": "79% (Dec 2013) to 93% (Mar 2014); >=88% majority of campaigns",
         "iraq_post_campaign_monitoring_pct": "86-94% (2014)",
         "npafp_6_59mo_opv_status": {
-          "syria_ge3_doses_pct_2013_to_2015": [82, 94],
-          "syria_0_doses_pct_2013_to_2015": [9, 2],
-          "iraq_ge3_doses_pct_2013_to_2015": [93, 93],
-          "iraq_0_doses_pct_2013_to_2015": [1, 3]
+          "syria_ge3_doses_pct_2013_to_2015": [
+            82,
+            94
+          ],
+          "syria_0_doses_pct_2013_to_2015": [
+            9,
+            2
+          ],
+          "iraq_ge3_doses_pct_2013_to_2015": [
+            93,
+            93
+          ],
+          "iraq_0_doses_pct_2013_to_2015": [
+            1,
+            3
+          ]
         }
       },
       "notes": "First WPV in Syria in ~10 years; interrupted within 6 months of Oct 2013 identification. Syria 2013-2015 SIAs: 14 NIDs, 3 SNIDs; Iraq: 14 NIDs, 4 SNIDs. Conflict limited monitoring and displaced population denominators affected NPAFP accuracy."
@@ -157,7 +181,12 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.2",
-      "extra": {"country_iso3": "SYR", "governorate": "Deir-ez-Zor", "text_spelling": "Deirez-Zour", "pct_of_syria_cases_printed": 69},
+      "extra": {
+        "country_iso3": "SYR",
+        "governorate": "Deir-ez-Zor",
+        "text_spelling": "Deirez-Zour",
+        "pct_of_syria_cases_printed": 69
+      },
       "notes": "Text p.228 reports 25 (69%) of Syria's 36 cases (25/36 = 69.4%)"
     },
     {
@@ -185,7 +214,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.2",
-      "extra": {"country_iso3": "SYR", "governorate": "Aleppo"},
+      "extra": {
+        "country_iso3": "SYR",
+        "governorate": "Aleppo"
+      },
       "notes": "Includes index case (Jul 14, 2013)"
     },
     {
@@ -213,7 +245,11 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.2",
-      "extra": {"country_iso3": "SYR", "governorate": "Idleb", "text_spelling": "Edleb"},
+      "extra": {
+        "country_iso3": "SYR",
+        "governorate": "Idleb",
+        "text_spelling": "Edleb"
+      },
       "notes": "Syria governorate"
     },
     {
@@ -241,7 +277,11 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.2",
-      "extra": {"country_iso3": "SYR", "governorate": "Al-Hasakeh", "text_spelling": "Hasakeh"},
+      "extra": {
+        "country_iso3": "SYR",
+        "governorate": "Al-Hasakeh",
+        "text_spelling": "Hasakeh"
+      },
       "notes": "Syria governorate"
     },
     {
@@ -269,7 +309,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.2",
-      "extra": {"country_iso3": "SYR", "governorate": "Hama"},
+      "extra": {
+        "country_iso3": "SYR",
+        "governorate": "Hama"
+      },
       "notes": "Syria governorate"
     },
     {
@@ -297,7 +340,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.2",
-      "extra": {"country_iso3": "IRQ", "governorate": "Baghdad-Resafa"},
+      "extra": {
+        "country_iso3": "IRQ",
+        "governorate": "Baghdad-Resafa"
+      },
       "notes": "Iraq; onset Feb and Apr 2014 (last case Apr 7, 2014); closely linked to Syria WPV1"
     },
     {
@@ -487,7 +533,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.1",
-      "extra": {"onset_month": "2013-07", "country_iso3": "SYR"},
+      "extra": {
+        "onset_month": "2013-07",
+        "country_iso3": "SYR"
+      },
       "notes": "Syria index case (Jul 14, 2013)"
     },
     {
@@ -515,7 +564,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.1",
-      "extra": {"onset_month": "2013-09", "country_iso3": "SYR"},
+      "extra": {
+        "onset_month": "2013-09",
+        "country_iso3": "SYR"
+      },
       "notes": "Syria Fig.1 bar height"
     },
     {
@@ -543,7 +595,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.1",
-      "extra": {"onset_month": "2013-10", "country_iso3": "SYR"},
+      "extra": {
+        "onset_month": "2013-10",
+        "country_iso3": "SYR"
+      },
       "notes": "Syria Fig.1 peak bar"
     },
     {
@@ -571,7 +626,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.1",
-      "extra": {"onset_month": "2013-11", "country_iso3": "SYR"},
+      "extra": {
+        "onset_month": "2013-11",
+        "country_iso3": "SYR"
+      },
       "notes": "Syria Fig.1 bar height"
     },
     {
@@ -599,7 +657,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.1",
-      "extra": {"onset_month": "2013-12", "country_iso3": "SYR"},
+      "extra": {
+        "onset_month": "2013-12",
+        "country_iso3": "SYR"
+      },
       "notes": "Syria Fig.1 bar height (2013 sum = 35 matches text)"
     },
     {
@@ -627,7 +688,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.1",
-      "extra": {"onset_month": "2014-01", "country_iso3": "SYR"},
+      "extra": {
+        "onset_month": "2014-01",
+        "country_iso3": "SYR"
+      },
       "notes": "Last Syria case (Jan 2014)"
     },
     {
@@ -655,7 +719,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.1",
-      "extra": {"onset_month": "2014-02", "country_iso3": "IRQ"},
+      "extra": {
+        "onset_month": "2014-02",
+        "country_iso3": "IRQ"
+      },
       "notes": "Iraq Baghdad-Resafa case 1"
     },
     {
@@ -683,7 +750,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.228,Fig.1",
-      "extra": {"onset_month": "2014-04", "country_iso3": "IRQ"},
+      "extra": {
+        "onset_month": "2014-04",
+        "country_iso3": "IRQ"
+      },
       "notes": "Iraq Baghdad-Resafa last case (Apr 7, 2014)"
     }
   ],

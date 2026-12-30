@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "mirzoev_2022_tajikistan_cvdpv2_serosurvey",
   "pdf_sha256": "a43f9c7c6afc279279d4259931dc102094d63b0209ffa98ee4a33d222bf500a8",
   "pdf_page_count": 8,
@@ -35,15 +35,39 @@
         "ethics_who": "ERC.0003599",
         "funding": "WHO, CDC, Rotary International",
         "demographics_table1_n228": {
-          "female": [112, 49],
-          "male": [116, 51],
+          "female": [
+            112,
+            49
+          ],
+          "male": [
+            116,
+            51
+          ],
           "median_age_mo": 36,
-          "age_range_mo": [2, 66],
-          "age_0_6mo": [6, 3],
-          "age_7_12mo": [18, 8],
-          "age_13_36mo": [92, 40],
-          "age_37_61mo": [93, 41],
-          "age_62_66mo_pre_switch": [19, 8],
+          "age_range_mo": [
+            2,
+            66
+          ],
+          "age_0_6mo": [
+            6,
+            3
+          ],
+          "age_7_12mo": [
+            18,
+            8
+          ],
+          "age_13_36mo": [
+            92,
+            40
+          ],
+          "age_37_61mo": [
+            93,
+            41
+          ],
+          "age_62_66mo_pre_switch": [
+            19,
+            8
+          ],
           "districts": {
             "Dushanbe": 56,
             "Faizabad": 30,
@@ -53,22 +77,62 @@
             "Vakhsh": 29,
             "Jaloliddin Balkhi": 27
           },
-          "vaccination_card_available": [222, 97],
-          "ipv_received_routine_or_catchup": [200, 88],
+          "vaccination_card_available": [
+            222,
+            97
+          ],
+          "ipv_received_routine_or_catchup": [
+            200,
+            88
+          ],
           "bopv_median_doses": 5,
-          "bopv_dose_range": [1, 5],
+          "bopv_dose_range": [
+            1,
+            5
+          ],
           "bopv_1_dose": 3,
           "bopv_2_doses": 1,
           "bopv_ge3_doses": 221,
           "bopv_unknown": 3
         },
         "dbs_samples_total": 684,
-        "dbs_sufficient_pv1": [648, 95],
-        "dbs_sufficient_pv2": [623, 91],
-        "dbs_sufficient_pv3": [642, 94],
+        "dbs_sufficient_pv1": [
+          648,
+          95
+        ],
+        "dbs_sufficient_pv2": [
+          623,
+          91
+        ],
+        "dbs_sufficient_pv3": [
+          642,
+          94
+        ],
         "fig1a_afp_weekly_bar_sum": 36,
         "fig1a_env_bar_sum": 17,
-        "fig1a_afp_bar_heights_left_to_right": [1, 1, 1, 1, 2, 1, 1, 1, 1, 3, 2, 1, 2, 3, 2, 3, 2, 5, 1, 1, 1],
+        "fig1a_afp_bar_heights_left_to_right": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          3,
+          2,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          5,
+          1,
+          1,
+          1
+        ],
         "outbreak_closed_last_env_date": "2021-08-13"
       },
       "notes": "Distinct prospective 2021 DBS serosurvey (n=228) evaluating nOPV2 SIAs during active cVDPV2 circulation; non-overlapping with Tsvirkun 2023 (2020 serum survey). Clinical outbreak count (36 AFP cases) overlaps O'Connor 2022 canonical record and is flagged non-canonical."
@@ -168,7 +232,7 @@
       "dose_stratum": "2_nopv2_sia_doses",
       "row_granularity": "atomic_stratum",
       "partition_axis": "NA",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 0,
       "deaths_n": 0,
@@ -216,7 +280,7 @@
       "age_label_raw": "2-66 mo (born >=Jan 1, 2016)",
       "age_min_yr": 0.17,
       "age_max_yr": 5.5,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "mirzoev22_all_analysed_visit2_post_nopv2_d1",
       "n_event": "NA",
       "n_tested": 217,
@@ -282,7 +346,7 @@
       "age_label_raw": "2-66 mo (born >=Jan 1, 2016)",
       "age_min_yr": 0.17,
       "age_max_yr": 5.5,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "mirzoev22_all_analysed_visit2_post_nopv2_d1",
       "n_event": "NA",
       "n_tested": 214,
@@ -339,7 +403,10 @@
         "ci95_lo": 20,
         "ci95_hi": 33,
         "median_log2_titer": 2.5,
-        "iqr_log2_titer": [2.5, 3.17]
+        "iqr_log2_titer": [
+          2.5,
+          3.17
+        ]
       },
       "notes": "Marginal total combining pre-switch (12/19) and post-switch (41/185) birth cohorts."
     },
@@ -461,7 +528,7 @@
       "age_label_raw": "2-66 mo (born >=Jan 1, 2016)",
       "age_min_yr": 0.17,
       "age_max_yr": 5.5,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "mirzoev22_pv2_v2_post_nopv2_d1",
       "n_event": 161,
       "n_tested": 210,
@@ -474,10 +541,16 @@
         "ci95_lo": 70,
         "ci95_hi": 82,
         "delta_pp_vs_v1": 51,
-        "delta_pp_ci95": [42, 59],
+        "delta_pp_ci95": [
+          42,
+          59
+        ],
         "p_vs_v1": "<0.0001",
         "median_log2_titer": 7.77,
-        "iqr_log2_titer": [3.17, 10.5]
+        "iqr_log2_titer": [
+          3.17,
+          10.5
+        ]
       },
       "notes": "+51 percentage points vs Visit 1 (p<0.0001)."
     },
@@ -505,10 +578,16 @@
         "ci95_lo": 77,
         "ci95_hi": 88,
         "delta_pp_vs_v2": 6,
-        "delta_pp_ci95": [-2, 15],
+        "delta_pp_ci95": [
+          -2,
+          15
+        ],
         "p_vs_v2": 0.12,
         "median_log2_titer": 7.17,
-        "iqr_log2_titer": [3.83, 10.17]
+        "iqr_log2_titer": [
+          3.83,
+          10.17
+        ]
       },
       "notes": "+6 percentage points vs Visit 2 (p=0.12)."
     },
@@ -628,7 +707,7 @@
       "age_label_raw": ">6 mo (3 analysable samples, seropos <=1:362 at V2)",
       "age_min_yr": 0.5,
       "age_max_yr": 5.5,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "subcohort_label": "mirzoev22_boost_v2_to_v3_d2",
       "n_event": 12,
       "n_tested": 137,
@@ -641,7 +720,7 @@
         "ci95_lo": 5,
         "ci95_hi": 15
       },
-      "notes": "Includes baseline seropositives and dose-1 seroconverters with V2 titer <=1:362."
+      "notes": "Includes baseline seropositives and dose-1 seroconverters with V2 titer <=1:362. Note: 45 + 137 = 182 (entire >6 mo paired cohort), showing the <=1:362 baseline cap was not applied at V2."
     },
     {
       "sero_id": "mirzoev22_pv2_boost_v1_v3",
@@ -654,14 +733,14 @@
       "age_label_raw": ">6 mo (3 analysable samples, seropos <=1:362 at V1)",
       "age_min_yr": 0.5,
       "age_max_yr": 5.5,
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "marginal_total",
       "subcohort_label": "mirzoev22_boost_v1_to_v3_d1d2",
       "n_event": 27,
       "n_tested": 50,
       "reported_pct": 54.0,
       "gmt": "NA",
       "sampling_design_note": "Overall V1 to V3 boosting across 2 nOPV2 doses",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.5 (e1811) Table 2",
       "extra": {
         "ci95_lo": 39,
@@ -711,7 +790,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 univariate stratification; p=0.25 vs male",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.25},
+      "extra": {
+        "p_value": 0.25
+      },
       "notes": "Nested within n=132 V1-to-V3 seroconversion cohort."
     },
     {
@@ -756,7 +837,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 district stratification; p=0.11 vs Dushanbe",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.11},
+      "extra": {
+        "p_value": 0.11
+      },
       "notes": "Nested within n=132."
     },
     {
@@ -779,7 +862,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 district stratification; p=0.12 vs Dushanbe",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.12},
+      "extra": {
+        "p_value": 0.12
+      },
       "notes": "Nested within n=132."
     },
     {
@@ -802,7 +887,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 district stratification; p=0.46 vs Dushanbe",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.46},
+      "extra": {
+        "p_value": 0.46
+      },
       "notes": "Nested within n=132."
     },
     {
@@ -825,7 +912,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 district stratification; p=0.24 vs Dushanbe",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.24},
+      "extra": {
+        "p_value": 0.24
+      },
       "notes": "Nested within n=132."
     },
     {
@@ -848,7 +937,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 district stratification; p=0.048 vs Dushanbe",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.048},
+      "extra": {
+        "p_value": 0.048
+      },
       "notes": "Nested within n=132."
     },
     {
@@ -871,7 +962,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 district stratification; p=0.048 vs Dushanbe",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.048},
+      "extra": {
+        "p_value": 0.048
+      },
       "notes": "Nested within n=132."
     },
     {
@@ -916,7 +1009,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 IPV stratification; p=0.74; see disc_mirzoev22_table3_ipv_swap",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.74},
+      "extra": {
+        "p_value": 0.74
+      },
       "notes": "Printed as 'Yes' in Table 3 and text p.6, likely swapped with 'No'."
     },
     {
@@ -961,7 +1056,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 age stratification; p=0.89 vs 7-12 mo",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.89},
+      "extra": {
+        "p_value": 0.89
+      },
       "notes": "Nested within n=132."
     },
     {
@@ -984,7 +1081,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 age stratification; p=0.11 vs 7-12 mo",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.11},
+      "extra": {
+        "p_value": 0.11
+      },
       "notes": "Nested within n=132."
     },
     {
@@ -1007,7 +1106,9 @@
       "sampling_design_note": "Table 3 V1-to-V3 age stratification; p=0.52 vs 7-12 mo",
       "is_primary_extract": "FALSE",
       "locator": "p.6 (e1812) Table 3",
-      "extra": {"p_value": 0.52},
+      "extra": {
+        "p_value": 0.52
+      },
       "notes": "Nested within n=132."
     }
   ],
@@ -1045,7 +1146,7 @@
       "discrepancy_type": "text_vs_table_conflict",
       "printed_value": "Table 3 & text p.6: IPV No = 76% (89/117); IPV Yes = 80% (12/15)",
       "recomputed_or_alt_value": "Table 1: 200/228 (88%) received IPV; p.5 post-switch V1: 163/185 (88%) received IPV (127 IPV-yes vs 17 IPV-no seronegative); labels likely swapped",
-      "resolution_status": "open_check_needed",
+      "resolution_status": "documented_source_erratum",
       "locator": "p.4 (e1810) Table 1,p.5 (e1811),p.6 (e1812) Table 3",
       "notes": "Strong arithmetic signal (117 vs 15 mirrors 127 vs 17) that No/Yes labels were inadvertently inverted in Table 3 and repeated in prose."
     },
@@ -1055,10 +1156,10 @@
       "target_table": "human_serology",
       "target_row_id": "mirzoev22_pv1_v1",
       "discrepancy_type": "typographical_error",
-      "printed_value": "p.5 text: 'stereotypes 1 and 3 was more than 90% (figure 4)'",
+      "printed_value": "serotypes 1 and 3 ... (figure 4)",
       "recomputed_or_alt_value": "serotypes 1 and 3 shown in Figure 3 (Figure 4 shows PV2 reverse cumulative titer curves)",
       "resolution_status": "documented_source_erratum",
-      "locator": "p.5 (e1811)",
+      "locator": "p.6 (e1812)",
       "notes": "Minor wording and figure cross-reference typo."
     },
     {
@@ -1081,9 +1182,33 @@
       "discrepancy_type": "row_sum_mismatch",
       "printed_value": "V2-to-V3 seroconversion denominator n=45 (20/45, 44%)",
       "recomputed_or_alt_value": "132 baseline seronegative - 89 V1-to-V2 seroconverters = 43",
-      "resolution_status": "open_check_needed",
+      "resolution_status": "documented_source_erratum",
       "locator": "p.5 (e1811) Table 2",
       "notes": "Difference of 2 reflects children who were seronegative at Visit 2 despite being seropositive at Visit 1 (within n=182 >6 mo cohort with 3 samples)."
+    },
+    {
+      "disc_id": "disc_mirzoev22_v2v3_boost_uncapped_137",
+      "evidence_unit_id": "tj_national_2020_2021_cvdpv2",
+      "target_table": "human_serology",
+      "target_row_id": "mirzoev22_pv2_boost_v2_v3",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "12/137 (9%) V2->V3 boosting",
+      "recomputed_or_alt_value": "45 (V2 seroneg) + 137 (V2 boost N) = 182 (entire >6 mo paired cohort; >25% had V2 titers >=1:1448 ceiling)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "pp.4-5,Table 2 (e1810-e1811)",
+      "notes": "Authors omitted <=1:362 cap at V2, depressing dose-2 boosting. Caught by Wave 2 Carbon QC (W2QC-V2)."
+    },
+    {
+      "disc_id": "disc_mirzoev22_cases_36_vs_31",
+      "evidence_unit_id": "tj_national_2020_2021_cvdpv2",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "mirzoev22_cohort_afp_zero",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "36 AFP cases (Mirzoev 2022, later cutoff)",
+      "recomputed_or_alt_value": "31 text / 32 figure bars (O'Connor 2022, Aug 2021 cutoff)",
+      "resolution_status": "requires_secondary_source",
+      "locator": "p.1,p.3 Fig.1A vs O'Connor 2022",
+      "notes": "Cross-paper cutoff difference in Tajikistan 2020-21 cVDPV2 outbreak."
     }
   ]
 }

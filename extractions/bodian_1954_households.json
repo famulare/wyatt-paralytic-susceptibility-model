@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "bodian_1954_households",
   "pdf_sha256": "a2571ffbf285a5148716b35e787a92f98ba7f3192b86bb7cdd0f5fdf62ab9f10",
   "pdf_page_count": 16,
@@ -118,7 +118,7 @@
       "age_label_raw": "all ages",
       "row_granularity": "atomic_stratum",
       "partition_axis": "outbreak_total_jul_nov",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 161,
       "denominator_value": 49000,
@@ -133,9 +133,9 @@
       "serotype_stratum": "PV1",
       "clinical_endpoint": "fatal",
       "age_label_raw": "all ages",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "partition_axis": "outbreak_total_jul_nov",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 14,
       "deaths_n": 14,
@@ -157,7 +157,7 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "cases_n": 34,
       "denominator_type": "case_only_no_denom",
-      "is_primary_extract": "FALSE",
+      "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
       "notes": "Rochester study paralytic index cases (subset of 161 outbreak paralytic cases)."
     },
@@ -177,7 +177,7 @@
       "cases_n": 9,
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 26.5,
-      "is_primary_extract": "FALSE",
+      "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
       "notes": "Study index cases, Table 1 (0-4 yr)."
     },
@@ -197,7 +197,7 @@
       "cases_n": 6,
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 17.6,
-      "is_primary_extract": "FALSE",
+      "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
       "notes": "Study index cases, Table 1 (5-9 yr)."
     },
@@ -217,7 +217,7 @@
       "cases_n": 3,
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 8.8,
-      "is_primary_extract": "FALSE",
+      "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
       "notes": "Study index cases, Table 1 (10-14 yr)."
     },
@@ -237,7 +237,7 @@
       "cases_n": 1,
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 2.9,
-      "is_primary_extract": "FALSE",
+      "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
       "notes": "Study index cases, Table 1 (15-19 yr)."
     },
@@ -257,7 +257,7 @@
       "cases_n": 1,
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 2.9,
-      "is_primary_extract": "FALSE",
+      "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
       "notes": "Study index cases, Table 1 (20-24 yr)."
     },
@@ -277,7 +277,7 @@
       "cases_n": 6,
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 17.6,
-      "is_primary_extract": "FALSE",
+      "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
       "notes": "Study index cases, Table 1 (25-29 yr)."
     },
@@ -297,7 +297,7 @@
       "cases_n": 5,
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 14.7,
-      "is_primary_extract": "FALSE",
+      "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
       "notes": "Study index cases, Table 1 (30-34 yr)."
     },
@@ -317,7 +317,7 @@
       "cases_n": 3,
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 8.8,
-      "is_primary_extract": "FALSE",
+      "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
       "notes": "Study index cases, Table 1 (35+ yr)."
     },
@@ -348,7 +348,7 @@
       "age_max_yr": 4,
       "row_granularity": "atomic_stratum",
       "partition_axis": "index_case_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 4,
       "denominator_type": "case_only_no_denom",
@@ -368,7 +368,7 @@
       "age_max_yr": 9,
       "row_granularity": "atomic_stratum",
       "partition_axis": "index_case_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 6,
       "denominator_type": "case_only_no_denom",
@@ -388,7 +388,7 @@
       "age_max_yr": 14,
       "row_granularity": "atomic_stratum",
       "partition_axis": "index_case_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 3,
       "denominator_type": "case_only_no_denom",
@@ -408,7 +408,7 @@
       "age_max_yr": 19,
       "row_granularity": "atomic_stratum",
       "partition_axis": "index_case_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 0,
       "denominator_type": "case_only_no_denom",
@@ -428,7 +428,7 @@
       "age_max_yr": 24,
       "row_granularity": "atomic_stratum",
       "partition_axis": "index_case_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 2,
       "denominator_type": "case_only_no_denom",
@@ -448,7 +448,7 @@
       "age_max_yr": 29,
       "row_granularity": "atomic_stratum",
       "partition_axis": "index_case_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 2,
       "denominator_type": "case_only_no_denom",
@@ -468,7 +468,7 @@
       "age_max_yr": 34,
       "row_granularity": "atomic_stratum",
       "partition_axis": "index_case_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 1,
       "denominator_type": "case_only_no_denom",
@@ -488,7 +488,7 @@
       "age_max_yr": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "index_case_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 1,
       "denominator_type": "case_only_no_denom",
@@ -1019,7 +1019,7 @@
       "age_max_yr": 14,
       "row_granularity": "marginal_total",
       "partition_axis": "contact_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "arithmetic_sum_of_printed",
       "cases_n": 53,
       "denominator_value": 98,
@@ -1040,7 +1040,7 @@
       "age_max_yr": 4,
       "row_granularity": "atomic_stratum",
       "partition_axis": "contact_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 33,
       "denominator_value": 56,
@@ -1060,7 +1060,7 @@
       "age_max_yr": 9,
       "row_granularity": "atomic_stratum",
       "partition_axis": "contact_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 14,
       "denominator_value": 28,
@@ -1080,7 +1080,7 @@
       "age_max_yr": 14,
       "row_granularity": "atomic_stratum",
       "partition_axis": "contact_age_t1",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 6,
       "denominator_value": 14,
@@ -1978,7 +1978,7 @@
       "subcohort_label": "pooled_t4_interval_d2_5",
       "n_event": 22,
       "n_tested": 60,
-      "reported_pct": 44.0,
+      "reported_pct": "NA",
       "sampling_design_note": "Table 4 raw converters 22/60 contacts bled days 2-5 after index onset. Printed conversion rate 44% excludes unprinted subset of the 18 PV1 no-infection contacts (footnote *); see source_discrepancies.",
       "is_primary_extract": "FALSE",
       "locator": "Table 4, p. 91",
@@ -1988,7 +1988,9 @@
         "roch_contacts": 36,
         "balt_contacts": 24,
         "roch_conv": 11,
-        "balt_conv": 11
+        "balt_conv": 11,
+        "inferred_excl_noinf_denom_n": 50,
+        "all_contacts_n": 60
       }
     },
     {
@@ -2006,7 +2008,7 @@
       "subcohort_label": "pooled_t4_interval_d6_14",
       "n_event": 11,
       "n_tested": 72,
-      "reported_pct": 17.0,
+      "reported_pct": "NA",
       "sampling_design_note": "Table 4 raw converters 11/72 contacts bled days 6-14 after index onset. Printed conversion rate 17% excludes unprinted subset of the 18 PV1 no-infection contacts (footnote *); see source_discrepancies.",
       "is_primary_extract": "FALSE",
       "locator": "Table 4, p. 91",
@@ -2016,7 +2018,9 @@
         "roch_contacts": 62,
         "balt_contacts": 10,
         "roch_conv": 10,
-        "balt_conv": 1
+        "balt_conv": 1,
+        "inferred_excl_noinf_denom_n": 64,
+        "all_contacts_n": 72
       }
     },
     {
@@ -2109,13 +2113,14 @@
       "subcohort_label": "roch_t5_paralytic_hh_immune",
       "n_event": 47,
       "n_tested": 61,
-      "reported_pct": 77.0,
+      "reported_pct": "NA",
       "sampling_design_note": "Table 5 paralytic-case child contacts (printed total 61; sum of row cells 64).",
       "is_primary_extract": "FALSE",
       "locator": "Table 5, p. 92",
       "extra": {
         "row_cell_sum": 64,
-        "printed_total": 61
+        "printed_total": 61,
+        "computed_pct_on_erroneous_61": 77.0
       }
     },
     {
@@ -2133,13 +2138,14 @@
       "subcohort_label": "roch_t5_paralytic_hh_noinf",
       "n_event": 0,
       "n_tested": 61,
-      "reported_pct": 0.0,
+      "reported_pct": "NA",
       "sampling_design_note": "Table 5 paralytic-case child contacts (printed total 61; sum of row cells 64).",
       "is_primary_extract": "FALSE",
       "locator": "Table 5, p. 92",
       "extra": {
         "row_cell_sum": 64,
-        "printed_total": 61
+        "printed_total": 61,
+        "computed_pct_on_erroneous_61": 0.0
       }
     },
     {
@@ -2157,7 +2163,7 @@
       "subcohort_label": "roch_t5_paralytic_hh_converters",
       "n_event": 17,
       "n_tested": 61,
-      "reported_pct": 27.9,
+      "reported_pct": "NA",
       "sampling_design_note": "Table 5 converters among paralytic-case child contacts (1st serum 1:4-1:50=8, undiluted-1:2=4, <undiluted=5; printed total 61; sum of row cells 64).",
       "is_primary_extract": "FALSE",
       "locator": "Table 5, p. 92",
@@ -2166,7 +2172,8 @@
         "conv_1st_undil_1to2": 4,
         "conv_1st_lt_undil": 5,
         "row_cell_sum": 64,
-        "printed_total": 61
+        "printed_total": 61,
+        "computed_pct_on_erroneous_61": 27.9
       }
     },
     {
@@ -2484,7 +2491,7 @@
       "stratum_label": "Detectable PV1 antibody at 1st bleed (undiluted to 1:50) vs undetectable (<undiluted) among converters",
       "age_min_yr": 1,
       "age_max_yr": 13,
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "viremia",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 0,
       "n_exposed_or_controls": 19,
@@ -2670,7 +2677,7 @@
       "recomputed_or_alt_value": "Raw converters/total contacts: days 2-5 = 22/60 (36.7%); days 6-14 = 11/72 (15.3%)",
       "resolution_status": "documented_source_erratum",
       "locator": "Table 4, p. 91 (footnote *)",
-      "notes": "Footnote * specifies denominator excludes the 18 contacts with no PV1 infection, whose day-by-day split is not printed (subtracting 10 from days 2-5 gives 22/50=44.0%, subtracting 8 from days 6-14 gives 11/64=17.2%)."
+      "notes": "Valid footnote-defined exclusion of 18 uninfected PV1 contacts (unprinted day-split: inferred 50 on d2-5 [22/50=44%] and 64 on d6-14 [11/64=17.2%])."
     },
     {
       "disc_id": "bod54_disc_contact_age_label",
@@ -2683,6 +2690,18 @@
       "resolution_status": "documented_source_erratum",
       "locator": "p. 84; Table 1, p. 88; p. 89; Table 3, p. 90; Table 5, p. 92",
       "notes": "Inconsistent wording for upper/lower bound of child contact age range."
+    },
+    {
+      "disc_id": "bod54_disc_t4_adj_pct_d6_14",
+      "evidence_unit_id": "us_olmsted_1952_1953_wpv",
+      "target_table": "human_serology",
+      "target_row_id": "bod54_pooled_t4_d6_14",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "17% (days 6-14, excluding uninfected contacts)",
+      "recomputed_or_alt_value": "11/72 = 15.3% unadjusted; ~11/64 = 17.2% excluding uninfected",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.9,Table 4 footnote * (j.p.91)",
+      "notes": "Same footnote exclusion as bod54_disc_t4_adj_pct."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "conyn_van_spaendonck_1996_netherlands",
   "pdf_sha256": "1a9161613f783928e3e5b36055d79d65d99a8ecccc5f32f4caf2de5f4aae0bf6",
   "pdf_page_count": 7,
@@ -22,9 +22,9 @@
       "maternal_antibody_status": "mixed_transitional",
       "routine_vaccine_era": "routine_ipv_only",
       "endemicity_class": "controlled_ipv",
-      "population_total": 237337,
+      "population_total": "NA",
       "case_definition_summary": "Cross-sectional mail fecal excretion survey (week 12 of 1992-93 outbreak, December 1992); random register sample of 2,400 children (5-14 yr) and 3,000 adults (40-64 yr)",
-      "ascertainment_note": "3,182 respondents with questionnaire and stool sample (58.9% response: 1,467/2,400 children [61.1%], 1,715/3,000 adults [57.2%]); 7 localities totaling 237,337 inhabitants as of Jan 1, 1992",
+      "ascertainment_note": "3,182 respondents with questionnaire and stool sample (58.9% response: 1,467/2,400 children [61.1%], 1,715/3,000 adults [57.2%]); 7 localities totaling unprinted sum (literal 7-row sum 237,237; Opheusden 5,578 nested in Kesteren 9,896, est. dedup 231,659) as of Jan 1, 1992",
       "locator": "pp.929-934,Tables 1-4",
       "visual_verified": "TRUE",
       "extra": {
@@ -45,7 +45,10 @@
         "sabin_not_vax_during_epidemic_per_1000": {
           "children": 4.2,
           "adults": 1.3
-        }
+        },
+        "literal_7row_inhabitants_sum": 237237,
+        "dedup_6municipality_inhabitants_est": 231659,
+        "opheusden_nested_in_kesteren": true
       },
       "notes": "Canonical source for the December 1992 population-based stool excretion survey during nl_biblebelt_1992_1993_wpv3. Clinical case total (71) is marked non-primary and deferred to oostvogel_1994_netherlands_lancet."
     }

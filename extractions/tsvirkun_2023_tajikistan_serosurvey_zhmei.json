@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "tsvirkun_2023_tajikistan_serosurvey_zhmei",
   "pdf_sha256": "f7c40301e1a35ebaa616d9f30039a847ad9f389c65d47ffe03058e2a27d7d380",
   "pdf_page_count": 9,
@@ -38,13 +38,29 @@
         "polio_tested_total_n": 359,
         "polio_birth_cohort_table3_n": 330,
         "polio_unstratified_residual_n": 29,
-        "residual_n29_implied_pos": {"PV1": 25, "PV2": 25, "PV3": 19},
-        "residual_n29_implied_neg": {"PV1": 4, "PV2": 4, "PV3": 10},
+        "residual_n29_implied_pos": {
+          "PV1": 25,
+          "PV2": 25,
+          "PV3": 19
+        },
+        "residual_n29_implied_neg": {
+          "PV1": 4,
+          "PV2": 4,
+          "PV3": 10
+        },
         "measles_seropos_pct_n563": 54.5,
         "rubella_seropos_pct_n563": 87.9,
-        "rubella_by_group_pct": {"children": 86.2, "adolescents": 93.1, "adults": 93.5},
+        "rubella_by_group_pct": {
+          "children": 86.2,
+          "adolescents": 93.1,
+          "adults": 93.5
+        },
         "tajikistan_pop_million": ">9 (3.4M children <15y)",
-        "publication_dates": {"received": "2023-04-12", "accepted": "2023-06-15", "published": "2023-06-28"}
+        "publication_dates": {
+          "received": "2023-04-12",
+          "accepted": "2023-06-15",
+          "published": "2023-06-28"
+        }
       },
       "notes": "Completely separate 2020 cross-sectional serum survey (n=359 tested; Chumakov Center HEp-2 nAb) from Mirzoev 2022 (2021 prospective DBS n=228; CDC assay). 2020-2021 cVDPV2 clinical case mention (36 cases) is a secondary overlap and flagged non-canonical."
     }
@@ -215,7 +231,11 @@
       "sampling_design_note": "Printed GMT log2 ± error = 7.04 ± 0.14 (reciprocal 1:132)",
       "is_primary_extract": "TRUE",
       "locator": "p.200 (PDF p.7)",
-      "extra": {"log2_gmt": 7.04, "log2_pm": 0.14, "dispersion_unit": "unspecified_SE_or_SD"},
+      "extra": {
+        "log2_gmt": 7.04,
+        "log2_pm": 0.14,
+        "dispersion_unit": "unspecified_SE_or_SD"
+      },
       "notes": "2^7.04 = 131.6 (printed 1:132); appears in text right after n=359 results."
     },
     {
@@ -238,7 +258,11 @@
       "sampling_design_note": "Printed GMT log2 ± error = 5.83 ± 0.15 (reciprocal 1:56)",
       "is_primary_extract": "TRUE",
       "locator": "p.200 (PDF p.7)",
-      "extra": {"log2_gmt": 5.83, "log2_pm": 0.15, "dispersion_unit": "unspecified_SE_or_SD"},
+      "extra": {
+        "log2_gmt": 5.83,
+        "log2_pm": 0.15,
+        "dispersion_unit": "unspecified_SE_or_SD"
+      },
       "notes": "2^5.83 = 56.9 (printed 1:56)."
     },
     {
@@ -261,7 +285,11 @@
       "sampling_design_note": "Printed GMT log2 ± error = 5.18 ± 0.16 (reciprocal 1:36)",
       "is_primary_extract": "TRUE",
       "locator": "p.200 (PDF p.7)",
-      "extra": {"log2_gmt": 5.18, "log2_pm": 0.16, "dispersion_unit": "unspecified_SE_or_SD"},
+      "extra": {
+        "log2_gmt": 5.18,
+        "log2_pm": 0.16,
+        "dispersion_unit": "unspecified_SE_or_SD"
+      },
       "notes": "2^5.18 = 36.25 (printed 1:36)."
     },
     {

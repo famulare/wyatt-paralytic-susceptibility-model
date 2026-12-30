@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "estivariz_2008_indonesia_madura_jid",
   "pdf_sha256": "d09a27e0e87729b278205d4dd6af875566af9006cd5fdcfa0ac7c589f59eaf5b",
   "pdf_page_count": 8,
@@ -33,11 +33,25 @@
         "pmid": "18199031",
         "population_density_per_km2": 616,
         "indonesia_2005_population": 219000000,
-        "human_poverty_index": {"madura": 33.7, "east_java": 21.7, "indonesia": 22.7},
-        "madura_npafp_per_100k_lt15": {"2003": 0.4, "2004": 0.7, "2005": 3.3},
+        "human_poverty_index": {
+          "madura": 33.7,
+          "east_java": 21.7,
+          "indonesia": 22.7
+        },
+        "madura_npafp_per_100k_lt15": {
+          "2003": 0.4,
+          "2004": 0.7,
+          "2005": 3.3
+        },
         "stool_adequacy_jan_oct_2005_pct": 68,
         "npev_isolation_rate_pct": "<1",
-        "madura_afp_fig1_counts": {"total": 94, "nonpolio_afp": 31, "vdpv": 45, "compatible": 10, "wpv": 8},
+        "madura_afp_fig1_counts": {
+          "total": 94,
+          "nonpolio_afp": 31,
+          "vdpv": 45,
+          "compatible": 10,
+          "wpv": 8
+        },
         "npafp_lt5_coverage_2005": {
           "madura_ge3_doses": "6/20 (30 pct)",
           "east_java_rest_ge3_doses": "72/91 (79 pct)",
@@ -100,7 +114,9 @@
       "reported_rate_per_100k": 2.2,
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 2",
-      "extra": {"district": "Bangkalan"}
+      "extra": {
+        "district": "Bangkalan"
+      }
     },
     {
       "obs_id": "id_vdpv_dist_pamekasan",
@@ -119,7 +135,9 @@
       "reported_rate_per_100k": 1.9,
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 2",
-      "extra": {"district": "Pamekasan"}
+      "extra": {
+        "district": "Pamekasan"
+      }
     },
     {
       "obs_id": "id_vdpv_dist_sampang",
@@ -138,7 +156,9 @@
       "reported_rate_per_100k": 1.1,
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 2",
-      "extra": {"district": "Sampang"}
+      "extra": {
+        "district": "Sampang"
+      }
     },
     {
       "obs_id": "id_vdpv_dist_sumenep",
@@ -157,7 +177,9 @@
       "reported_rate_per_100k": 0.3,
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 2",
-      "extra": {"district": "Sumenep"}
+      "extra": {
+        "district": "Sumenep"
+      }
     },
     {
       "obs_id": "id_vdpv_affected_subdist_all",
@@ -714,7 +736,12 @@
       "reported_rate_per_100k": 3.0,
       "is_primary_extract": "TRUE",
       "locator": "p.4",
-      "extra": {"ar_total_per_100k": 3.0, "ar_lt15_per_100k": 10.6, "ar_lt5_per_100k": 28.6, "ar_lt5_underimm_per_100k": 40.9},
+      "extra": {
+        "ar_total_per_100k": 3.0,
+        "ar_lt15_per_100k": 10.6,
+        "ar_lt5_per_100k": 28.6,
+        "ar_lt5_underimm_per_100k": 40.9
+      },
       "notes": "Denominators not printed in text; AR reported per 100k: total 3.0, <15 yr 10.6, <5 yr 28.6, underimm <5 yr 40.9"
     },
     {
@@ -875,7 +902,11 @@
       "marker_summary": "4 distinct lineages from single 2004 initiating event; VP1 divergence 1.1-2.2 pct (~2 yr replication); discordant ITD; species C noncapsid recombination",
       "is_primary_extract": "TRUE",
       "locator": "pp.4-5,Fig.2",
-      "extra": {"vp1_divergence_range_pct": "1.1-2.2", "n_lineages": 4, "est_initiation_year": 2004},
+      "extra": {
+        "vp1_divergence_range_pct": "1.1-2.2",
+        "n_lineages": 4,
+        "est_initiation_year": 2004
+      },
       "notes": "vp1_pct_divergence field holds midpoint of printed 1.1-2.2 pct range; exact range in extra and marker_summary"
     }
   ],

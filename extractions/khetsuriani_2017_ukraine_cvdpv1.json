@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "khetsuriani_2017_ukraine_cvdpv1",
   "pdf_sha256": "3a6cc97f95fe2dcb2fc04a9376943acdbcee3e0088e03e83693eeb34a296fab8",
   "pdf_page_count": 8,
@@ -31,29 +31,126 @@
       "extra": {
         "outbreak_confirmed_date": "2015-08-28",
         "who_notification_date": "2015-09-01",
-        "pol3_coverage_pct_key_years": {"2008": 91, "2014": 45, "mid_2015": 15},
+        "pol3_coverage_pct_key_years": {
+          "2008": 91,
+          "2014": 45,
+          "mid_2015": 15
+        },
         "topv_to_bopv_switch_date": "2016-04-18",
-        "vaccines_supplied_doses": {"ipv": 1500000, "topv": 12600000},
+        "vaccines_supplied_doses": {
+          "ipv": 1500000,
+          "topv": 12600000
+        },
         "sia_rounds": [
-          {"round": 1, "dates_table2": "2015-10-19 to 2015-11-09", "target_age": "2 mos-5 yrs", "targeted": 2298922, "vaccinated": 1480936, "reported_pct": 64.4, "survey_pct": 69.0},
-          {"round": 2, "dates_table2": "2015-11-30 to 2015-12-19", "target_age": "2 mos-5 yrs", "targeted": 2291374, "vaccinated": 1643142, "reported_pct": 71.7, "survey_pct": 68.9},
-          {"round": 3, "dates_table2": "2016-01-25 to 2016-02-26", "target_age": "2 mos-9 yrs", "targeted": 3704676, "vaccinated": 2990436, "reported_pct": 80.7, "survey_pct_2mo_5yr": 67.9}
+          {
+            "round": 1,
+            "dates_table2": "2015-10-19 to 2015-11-09",
+            "target_age": "2 mos-5 yrs",
+            "targeted": 2298922,
+            "vaccinated": 1480936,
+            "reported_pct": 64.4,
+            "survey_pct": 69.0
+          },
+          {
+            "round": 2,
+            "dates_table2": "2015-11-30 to 2015-12-19",
+            "target_age": "2 mos-5 yrs",
+            "targeted": 2291374,
+            "vaccinated": 1643142,
+            "reported_pct": 71.7,
+            "survey_pct": 68.9
+          },
+          {
+            "round": 3,
+            "dates_table2": "2016-01-25 to 2016-02-26",
+            "target_age": "2 mos-9 yrs",
+            "targeted": 3704676,
+            "vaccinated": 2990436,
+            "reported_pct": 80.7,
+            "survey_pct_2mo_5yr": 67.9
+          }
         ],
-        "npafp_ge3_doses_pct_pre_vs_post": {"mar_aug_2015": 63, "sep_2015_apr_2016": 77},
+        "npafp_ge3_doses_pct_pre_vs_post": {
+          "mar_aug_2015": 63,
+          "sep_2015_apr_2016": 77
+        },
         "afp_table3_2008_2016": {
-          "2008": {"afp": 105, "confirmed": 0, "npafp_rate": 1.67, "index": 0.92, "stool_adeq_pct": 95.6},
-          "2009": {"afp": 104, "confirmed": 0, "npafp_rate": 1.70, "index": 0.81, "stool_adeq_pct": 86.6},
-          "2010": {"afp": 130, "confirmed": 0, "npafp_rate": 2.10, "index": 0.94, "stool_adeq_pct": 94.4},
-          "2011": {"afp": 127, "confirmed": 0, "npafp_rate": 2.05, "index": 0.94, "stool_adeq_pct": 93.9},
-          "2012": {"afp": 120, "confirmed": 0, "npafp_rate": 2.01, "index": 0.83, "stool_adeq_pct": 87.5},
-          "2013": {"afp": 118, "confirmed": 0, "npafp_rate": 2.09, "index": 0.92, "stool_adeq_pct": 94.4},
-          "2014": {"afp": 133, "confirmed": 0, "npafp_rate": 2.18, "index": 0.86, "stool_adeq_pct": 89.1},
-          "2015": {"afp": 154, "confirmed": 3, "confirmed_detail": "cVDPV1-2, VAPP-1", "npafp_rate": 2.67, "index": 0.84, "stool_adeq_pct": 86.3},
-          "2016_prelim_w35": {"afp": 125, "confirmed": 0, "npafp_rate": 1.97, "index": 0.68, "stool_adeq_pct": 82.7}
+          "2008": {
+            "afp": 105,
+            "confirmed": 0,
+            "npafp_rate": 1.67,
+            "index": 0.92,
+            "stool_adeq_pct": 95.6
+          },
+          "2009": {
+            "afp": 104,
+            "confirmed": 0,
+            "npafp_rate": 1.7,
+            "index": 0.81,
+            "stool_adeq_pct": 86.6
+          },
+          "2010": {
+            "afp": 130,
+            "confirmed": 0,
+            "npafp_rate": 2.1,
+            "index": 0.94,
+            "stool_adeq_pct": 94.4
+          },
+          "2011": {
+            "afp": 127,
+            "confirmed": 0,
+            "npafp_rate": 2.05,
+            "index": 0.94,
+            "stool_adeq_pct": 93.9
+          },
+          "2012": {
+            "afp": 120,
+            "confirmed": 0,
+            "npafp_rate": 2.01,
+            "index": 0.83,
+            "stool_adeq_pct": 87.5
+          },
+          "2013": {
+            "afp": 118,
+            "confirmed": 0,
+            "npafp_rate": 2.09,
+            "index": 0.92,
+            "stool_adeq_pct": 94.4
+          },
+          "2014": {
+            "afp": 133,
+            "confirmed": 0,
+            "npafp_rate": 2.18,
+            "index": 0.86,
+            "stool_adeq_pct": 89.1
+          },
+          "2015": {
+            "afp": 154,
+            "confirmed": 3,
+            "confirmed_detail": "cVDPV1-2, VAPP-1",
+            "npafp_rate": 2.67,
+            "index": 0.84,
+            "stool_adeq_pct": 86.3
+          },
+          "2016_prelim_w35": {
+            "afp": 125,
+            "confirmed": 0,
+            "npafp_rate": 1.97,
+            "index": 0.68,
+            "stool_adeq_pct": 82.7
+          }
         },
         "caregiver_kap_survey": {
-          "polio_awareness_pct": {"baseline": 68, "r1": 89, "r2": 91, "r3": 96},
-          "fear_vaccine_complications_refusers_pct": {"2014": 67, "r3": 38},
+          "polio_awareness_pct": {
+            "baseline": 68,
+            "r1": 89,
+            "r2": 91,
+            "r3": 96
+          },
+          "fear_vaccine_complications_refusers_pct": {
+            "2014": 67,
+            "r3": 38
+          },
           "believed_sia_needed_pct_r3": 71
         }
       },
@@ -184,7 +281,11 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4774,Table 3",
-      "extra": {"npafp_rate_per_100k_printed": 2.67, "adequate_stool_pct_printed": 86.3, "surveillance_index": 0.84},
+      "extra": {
+        "npafp_rate_per_100k_printed": 2.67,
+        "adequate_stool_pct_printed": 86.3,
+        "surveillance_index": 0.84
+      },
       "notes": "Table 3 reported AFP cases in 2015 (incl. 3 confirmed polio); NPAFP rate 2.67/100k <15y printed separately (population denom not printed)"
     }
   ],
@@ -252,7 +353,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4770",
-      "extra": {"onset_date": "2015-06-30", "province": "Zakarpattya"},
+      "extra": {
+        "onset_date": "2015-06-30",
+        "province": "Zakarpattya"
+      },
       "notes": "Unrelated to case 2; different districts of Zakarpattya"
     },
     {
@@ -274,7 +378,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4770",
-      "extra": {"onset_date": "2015-07-07", "province": "Zakarpattya"},
+      "extra": {
+        "onset_date": "2015-07-07",
+        "province": "Zakarpattya"
+      },
       "notes": "Unrelated to case 1; different districts of Zakarpattya"
     }
   ],
@@ -298,7 +405,11 @@
       "marker_summary": "20 nt (2.2%) VP1 divergence from Sabin 1; shorter branch in Fig. 2B; ~1.5-2.0 yr evolution",
       "is_primary_extract": "TRUE",
       "locator": "pp.4770-4772,Fig.2B",
-      "extra": {"nt_divergence_from_sabin1": 20, "shared_mutations_with_pair": 18, "patient_mapping_explicit_in_text": false},
+      "extra": {
+        "nt_divergence_from_sabin1": 20,
+        "shared_mutations_with_pair": 18,
+        "patient_mapping_explicit_in_text": false
+      },
       "notes": "Fig. 2B places 52643UKR on the shorter branch from SABIN1, matching 20 nt (2.2%); text does not name which patient yielded 52643UKR"
     },
     {
@@ -320,7 +431,11 @@
       "marker_summary": "26 nt (2.9%) VP1 divergence from Sabin 1; longer branch in Fig. 2B; ~1.5-2.0 yr evolution",
       "is_primary_extract": "TRUE",
       "locator": "pp.4770-4772,Fig.2B",
-      "extra": {"nt_divergence_from_sabin1": 26, "shared_mutations_with_pair": 18, "patient_mapping_explicit_in_text": false},
+      "extra": {
+        "nt_divergence_from_sabin1": 26,
+        "shared_mutations_with_pair": 18,
+        "patient_mapping_explicit_in_text": false
+      },
       "notes": "Fig. 2B places 52747UKR on the longer branch from SABIN1, matching 26 nt (2.9%); text does not name which patient yielded 52747UKR"
     }
   ],

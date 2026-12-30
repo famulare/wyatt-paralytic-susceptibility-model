@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "hovi_1986_finland_lancet",
   "pdf_sha256": "fd53fb95218ed0e9f1378f3915f385d51f25f6640ff56b07cb932509942968b4",
   "pdf_page_count": 6,
@@ -573,7 +573,7 @@
       "stratum_label": ">=3 IPV doses as scheduled vs incomplete IPV (outcome: stool PV3 excretion, NOT paralysis)",
       "age_min_yr": 1,
       "age_max_yr": 6,
-      "clinical_endpoint": "unaffected_control",
+      "clinical_endpoint": "fecal_or_pharyngeal_shedding",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 25,
       "n_exposed_or_controls": 92,

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "NL_Bijkerk1979_NTvG_1978Outbreak",
   "pdf_sha256": "319eca1d95511d265eeefdeff973255019dd7b2b034642c5e30d5f8a17a69022",
   "pdf_page_count": 15,
@@ -3305,6 +3305,30 @@
       "resolution_status": "documented_source_erratum",
       "locator": "p.1702 Tabel 3; p.1706 Tabel 7; p.1707 text",
       "notes": "Cleanly reconciles; Tabel 3 marked is_primary_extract FALSE to prevent double-counting."
+    },
+    {
+      "disc_id": "bij79_disc_t8_ggnna_rate_round",
+      "evidence_unit_id": "nl_ca_us_1978_1979_wpv1",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "nl78_bij_t8_ggnna_lt27",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "0.5 per 1,000 (50.0 per 100k)",
+      "recomputed_or_alt_value": "11/20,750 = 53.01 per 100k",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.9,Tabel 8 (j.p.1708)",
+      "notes": "Table footnote flags rates per 1,000 as rough 1-sig-fig estimates."
+    },
+    {
+      "disc_id": "bij79_disc_t8_geref_bond_rate_round",
+      "evidence_unit_id": "nl_ca_us_1978_1979_wpv1",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "nl78_bij_t8_geref_bond_lt27",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "0.4 per 1,000 (40.0 per 100k)",
+      "recomputed_or_alt_value": "13/30,000 = 43.33 per 100k",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.9,Tabel 8 (j.p.1708)",
+      "notes": "Table footnote flags rates per 1,000 as rough 1-sig-fig estimates."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "schema_version": "2.2",
-  "title": "Polio Phenotype Atlas Kernel Schema (v2.2)",
+  "schema_version": "2.3",
+  "title": "Polio Phenotype Atlas Kernel Schema (v2.3)",
   "description": "Single declarative schema driving per-paper extraction JSON validation (schema/extraction.schema.json), canonical flat CSV compilation (data/*.csv), and relational SQLite compilation (build/polio_atlas.sqlite). Optional columns default deterministically to NA so older extraction JSON files remain valid when new columns are added; new semantic modalities are added as new optional sub-tables.",
   "enums": {
     "unit_type": [
@@ -116,6 +116,25 @@
       "residual_paralysis_60d",
       "unaffected_control"
     ],
+    "cofactor_outcome_endpoint": [
+      "paralytic_all",
+      "spinal",
+      "bulbar_or_bulbospinal",
+      "cranial_facial",
+      "nonparalytic_meningitis",
+      "tentative_mild_signs",
+      "minor_illness",
+      "combined_clinical",
+      "fatal",
+      "afp_confirmed_polio",
+      "afp_compatible",
+      "afp_declared_all_causes",
+      "residual_paralysis_60d",
+      "unaffected_control",
+      "fecal_or_pharyngeal_shedding",
+      "subclinical_infection_or_seroconversion",
+      "viremia"
+    ],
     "vapp_exposure_class": [
       "recipient",
       "contact",
@@ -137,7 +156,9 @@
     "value_provenance": [
       "printed_verbatim",
       "arithmetic_sum_of_printed",
-      "author_estimated"
+      "author_estimated",
+      "digitized_from_figure_exact",
+      "digitized_from_figure_approx"
     ],
     "denominator_type": [
       "resident_population",
@@ -235,7 +256,8 @@
       "cross_sectional_endemic",
       "post_sia",
       "pre_campaign",
-      "post_campaign"
+      "post_campaign",
+      "longitudinal_followup"
     ],
     "specimen_type": [
       "serum_neutralization",
@@ -484,6 +506,7 @@
         {"name": "age_max_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "row_granularity", "type": "enum", "enum": "sero_row_granularity", "required": false, "default": "atomic_stratum"},
         {"name": "subcohort_label", "type": "str", "required": false, "default": "NA"},
+        {"name": "value_provenance", "type": "enum", "enum": "value_provenance", "required": false, "default": "printed_verbatim"},
         {"name": "n_event", "type": "int_nonneg", "required": false, "default": "NA"},
         {"name": "n_tested", "type": "int_nonneg", "required": false, "default": "NA"},
         {"name": "reported_pct", "type": "num_pct", "required": false, "default": "NA"},
@@ -518,6 +541,8 @@
         {"name": "reported_pct", "type": "num_pct", "required": false, "default": "NA"},
         {"name": "shedding_duration_days", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "sampling_design_note", "type": "str", "required": false, "default": "NA"},
+        {"name": "row_granularity", "type": "enum", "enum": "sero_row_granularity", "required": false, "default": "atomic_stratum"},
+        {"name": "value_provenance", "type": "enum", "enum": "value_provenance", "required": false, "default": "printed_verbatim"},
         {"name": "is_primary_extract", "type": "enum", "enum": "bool_str", "required": true},
         {"name": "locator", "type": "str", "required": true},
         {"name": "visual_verified", "type": "enum", "enum": "bool_str", "required": true, "inherit_from_setting": true},
@@ -539,7 +564,7 @@
         {"name": "stratum_label", "type": "str", "required": true},
         {"name": "age_min_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "age_max_yr", "type": "num_nonneg", "required": false, "default": "NA"},
-        {"name": "clinical_endpoint", "type": "enum", "enum": "clinical_endpoint", "required": true},
+        {"name": "clinical_endpoint", "type": "enum", "enum": "cofactor_outcome_endpoint", "required": true},
         {"name": "contrast_design", "type": "enum", "enum": "contrast_design", "required": false, "default": "cohort_denominator"},
         {"name": "cases_exposed", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "n_exposed_or_controls", "type": "num_nonneg", "required": false, "default": "NA"},
@@ -639,7 +664,7 @@
   "sqlite_views": {
     "v_atomic_clinical_rates": "SELECT h.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime, s.endemicity_class FROM human_clinical_rates h JOIN study_settings s ON h.setting_id = s.setting_id WHERE h.row_granularity = 'atomic_stratum' AND h.is_primary_extract = 'TRUE' AND h.is_canonical_partition = 'TRUE';",
     "v_verified_serology": "SELECT hs.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime FROM human_serology hs JOIN study_settings s ON hs.setting_id = s.setting_id WHERE hs.visual_verified = 'TRUE' AND hs.is_primary_extract = 'TRUE' AND hs.row_granularity = 'atomic_stratum';",
-    "v_virological_surveillance": "SELECT v.*, s.geography, s.country_iso3, s.year_start, s.year_end FROM virological_surveillance_and_shedding v JOIN study_settings s ON v.setting_id = s.setting_id WHERE v.is_primary_extract = 'TRUE';",
+    "v_virological_surveillance": "SELECT v.*, s.geography, s.country_iso3, s.year_start, s.year_end FROM virological_surveillance_and_shedding v JOIN study_settings s ON v.setting_id = s.setting_id WHERE v.is_primary_extract = 'TRUE' AND v.row_granularity = 'atomic_stratum';",
     "v_animal_nv_ladder": "SELECT a.assay_id, a.source_id, a.evidence_unit_id, a.strain_or_isolate_id, a.serotype_stratum, a.assay_category, a.species_or_system, a.route, a.dose_or_titer_raw, a.n_paralyzed, a.n_lesions, a.n_tested, a.pd50_log10_pfu, a.genbank_accession, a.vp1_pct_divergence, a.key_substitutions, a.marker_summary, a.locator FROM animal_and_molecular_phenotypes a WHERE a.is_primary_extract = 'TRUE';",
     "v_open_discrepancies": "SELECT d.disc_id, d.source_id, d.evidence_unit_id, d.target_table, d.target_row_id, d.discrepancy_type, d.printed_value, d.recomputed_or_alt_value, d.resolution_status, d.locator, d.notes FROM source_discrepancies d ORDER BY d.source_id, d.disc_id;"
   }

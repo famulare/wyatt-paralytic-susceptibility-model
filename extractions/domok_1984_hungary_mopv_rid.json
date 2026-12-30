@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.2",
+  "schema_version": "2.3",
   "source_id": "domok_1984_hungary_mopv_rid",
   "pdf_sha256": "7988b8dd4a205bcf6723be634e6e5385e5bf947c0de1ccb3fe79597dac4b0706",
   "pdf_page_count": 6,
@@ -77,7 +77,13 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.S415-S417,Table 1",
       "notes": "Non-canonical: overlaps estivariz_2011. 47/57 (82%) of 1961-1982 cases; 39/47 (83%) virologically confirmed (3 PV1, 5 PV2, 31 PV3), 8 untested. 32/47 (68%) <12 mo (21 recipients, 11 contacts). Lower limbs involved in all 47; upper limbs in 15. All 3 deaths associated with Type 3 (2 rec, 1 cont).",
-      "extra": {"confirmed_n": 39, "untested_n": 8, "lt12mo_n": 32, "upper_limb_involved_n": 15, "share_of_57_pct": 82}
+      "extra": {
+        "confirmed_n": 39,
+        "untested_n": 8,
+        "lt12mo_n": 32,
+        "upper_limb_involved_n": 15,
+        "share_of_57_pct": 82
+      }
     },
     {
       "obs_id": "d84_t1_mopv1_rec",
@@ -102,7 +108,11 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.S415,S417,Tables 1-2",
       "notes": "Non-canonical: overlaps estivariz_2011. Table 2 prints 0.27/M total doses (3 confirmed PV1; 1 simultaneously excreted echovirus 14).",
-      "extra": {"confirmed_n": 3, "printed_per_million": 0.27, "coexcretion": "echovirus type 14 (1 case)"}
+      "extra": {
+        "confirmed_n": 3,
+        "printed_per_million": 0.27,
+        "coexcretion": "echovirus type 14 (1 case)"
+      }
     },
     {
       "obs_id": "d84_t1_mopv2_rec",
@@ -127,7 +137,11 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.S415,S417,Tables 1-2",
       "notes": "Non-canonical: overlaps estivariz_2011. Table 2 prints 0.19/M total doses (2 untested).",
-      "extra": {"confirmed_n": 0, "untested_n": 2, "printed_per_million": 0.19}
+      "extra": {
+        "confirmed_n": 0,
+        "untested_n": 2,
+        "printed_per_million": 0.19
+      }
     },
     {
       "obs_id": "d84_t1_mopv2_cont",
@@ -152,7 +166,11 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.S415,S417,Tables 1-2",
       "notes": "Non-canonical: overlaps estivariz_2011. Denominator is estimated susceptible contacts <38 mo (1.38M). Table 2 prints 3.62/M (5 confirmed PV2).",
-      "extra": {"confirmed_n": 5, "printed_per_million": 3.62, "denom_definition": "estimated susceptible contacts <38 mo"}
+      "extra": {
+        "confirmed_n": 5,
+        "printed_per_million": 3.62,
+        "denom_definition": "estimated susceptible contacts <38 mo"
+      }
     },
     {
       "obs_id": "d84_t1_mopv3_rec",
@@ -177,7 +195,11 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.S415,S417,Tables 1-2",
       "notes": "Non-canonical: overlaps estivariz_2011. Table 2 prints 2.49/M total doses (exact 27/10.81M = 2.498/M; see disc_d84_t2_mopv3_round). 24 confirmed PV3, 3 untested, 2 fatal.",
-      "extra": {"confirmed_n": 24, "untested_n": 3, "printed_per_million": 2.49}
+      "extra": {
+        "confirmed_n": 24,
+        "untested_n": 3,
+        "printed_per_million": 2.49
+      }
     },
     {
       "obs_id": "d84_t1_mopv3_cont",
@@ -202,7 +224,12 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.S415,S417,Tables 1-2",
       "notes": "Non-canonical: overlaps estivariz_2011. Denominator is estimated susceptible contacts <38 mo (1.61M). Table 2 prints 4.97/M (7 confirmed PV3, 1 untested, 1 fatal).",
-      "extra": {"confirmed_n": 7, "untested_n": 1, "printed_per_million": 4.97, "denom_definition": "estimated susceptible contacts <38 mo"}
+      "extra": {
+        "confirmed_n": 7,
+        "untested_n": 1,
+        "printed_per_million": 4.97,
+        "denom_definition": "estimated susceptible contacts <38 mo"
+      }
     },
     {
       "obs_id": "d84_t1_bopv_topv_rec",
@@ -248,7 +275,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.S417,Table 2",
       "notes": "Non-canonical: unique Domok primary-vaccinee denominator (3.03M). Prints 0.99 per million. Contacts: 0 cases among 1.35M est. susceptible contacts.",
-      "extra": {"printed_per_million": 0.99, "est_susceptible_contacts_m": 1.35}
+      "extra": {
+        "printed_per_million": 0.99,
+        "est_susceptible_contacts_m": 1.35
+      }
     },
     {
       "obs_id": "d84_t2_mopv2_primary",
@@ -272,7 +302,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.S417,Table 2",
       "notes": "Non-canonical: unique Domok primary-vaccinee denominator (3.08M). Prints 0.65 per million.",
-      "extra": {"printed_per_million": 0.65, "est_susceptible_contacts_m": 1.38}
+      "extra": {
+        "printed_per_million": 0.65,
+        "est_susceptible_contacts_m": 1.38
+      }
     },
     {
       "obs_id": "d84_t2_mopv3_primary",
@@ -296,7 +329,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.S417,Table 2",
       "notes": "Non-canonical: unique Domok primary-vaccinee denominator (3.03M). Prints 8.91 per million.",
-      "extra": {"printed_per_million": 8.91, "est_susceptible_contacts_m": 1.61}
+      "extra": {
+        "printed_per_million": 8.91,
+        "est_susceptible_contacts_m": 1.61
+      }
     },
     {
       "obs_id": "d84_t1_non_temporal_imported",
