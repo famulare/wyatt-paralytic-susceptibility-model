@@ -618,7 +618,19 @@
       "recomputed_or_alt_value": "No numerical GMT values are printed anywhere in text, Table 1, or Figure 1; Figure 1 shows reverse cumulative percent curves only.",
       "resolution_status": "documented_source_erratum",
       "locator": "p.112,Figure 1 (PDF p.2)",
-      "notes": "Figure 1 queued in digitizable_figures (Bucket 3) for future extraction of cumulative distributions."
+      "notes": "Figure 1 reverse cumulative distribution curves have been digitized into digitized_figure_points (194 points across 6 panels); no printed numerical GMT table exists in the source paper."
+    },
+    {
+      "disc_id": "disc_br_s86_fig1_vs_table1_1to5_offsets",
+      "evidence_unit_id": "br_rio_1983_1985_opv_ipv_trial",
+      "target_table": "digitized_figure_points",
+      "target_row_id": "br_s86_f1_opv_pv1_opv_post_3_doses_002",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Fig. 1 p.112 digitized curves at reciprocal dilution 1:5: opv_pv1 3d = 87.03%, opv_pv3 3d = 91.20%, ipv_pv2 2d = 96.84%, ipv_pv3 2d = 97.22%, ipv_pv1 2d = 96.29%",
+      "recomputed_or_alt_value": "Table 1 p.112 detectable NT >=1:5 (n_tested minus non-responders): opv_pv1 3d = 68/75 (90.67%), opv_pv3 3d = 71/75 (94.67%), ipv_pv2 2d = 80/80 (100.0%), ipv_pv3 2d = 80/80 (100.0%), ipv_pv1 2d = 79/80 (98.75%)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.112,Table 1,Figure 1 (PDF p.2)",
+      "notes": "Hand-drafted Fig. 1 curves show modest downward offsets (~2.5 to 3.6 pp) at 1:5 relative to Table 1 exact counts across these five post-vaccination curves; both printed Table 1 counts (human_serology) and digitized Fig. 1 coordinates (digitized_figure_points) are preserved without alteration."
     }
   ],
   "digitized_figure_points": [
