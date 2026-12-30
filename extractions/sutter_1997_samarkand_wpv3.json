@@ -48,8 +48,13 @@
         "mean_stool_delay_culture_pos_days": 6.3,
         "mean_stool_delay_culture_neg_days": 12.5,
         "post_outbreak_khashkadariynskaya_1994_cases": 45,
-        "nid_dates_1994": ["1994-10-11", "1994-11-11"],
-        "digitizable_figures": ["Fig.2 (p.S83): unlabeled 3-mo/1-yr bars of age-specific attack rate/100,000 (0-59 mo); only printed values <3 mo=0, 9-11 mo=65, 12-14 mo=60 extracted to human_clinical_rates; qualitative heights 3-5m ~30, 6-8m ~40, 15-17m ~35, 18-20m ~35, 21-23m ~20, 24-35m ~10, 36-47m ~7-8, 48-59m ~2-3."],
+        "nid_dates_1994": [
+          "1994-10-11",
+          "1994-11-11"
+        ],
+        "digitizable_figures": [
+          "Fig.2 (p.S83): unlabeled 3-mo/1-yr bars of age-specific attack rate/100,000 (0-59 mo); only printed values <3 mo=0, 9-11 mo=65, 12-14 mo=60 extracted to human_clinical_rates; qualitative heights 3-5m ~30, 6-8m ~40, 15-17m ~35, 18-20m ~35, 21-23m ~20, 24-35m ~10, 36-47m ~7-8, 48-59m ~2-3."
+        ],
         "doi": "10.1093/infdis/175.Supplement_1.S82"
       },
       "notes": "Natural experiment: 9-month OPV stockout (Nov 1992-Aug 1993) followed by narrow <2 yr catch-up (Sep 1993) shifted subsequent cases toward >=2 yr and vaccinated children (chi^2 trend 11.3, P<.001; Kruskal-Wallis median age P=.04)."
@@ -87,7 +92,7 @@
       "dose_stratum": "all",
       "row_granularity": "marginal_total",
       "partition_axis": "NA",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 74,
       "deaths_n": "NA",
@@ -98,7 +103,14 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.S82-S84,Table 1",
-      "extra": {"median_age_days": 436, "ge2_yr_n": 17, "ge2_yr_pct": 23, "not_or_inadeq_vacc_n": 50, "not_or_inadeq_vacc_pct": 67.6, "computed_rate_per_100k": 3.08},
+      "extra": {
+        "median_age_days": 436,
+        "ge2_yr_n": 17,
+        "ge2_yr_pct": 23,
+        "not_or_inadeq_vacc_n": 50,
+        "not_or_inadeq_vacc_pct": 67.6,
+        "computed_rate_per_100k": 3.08
+      },
       "notes": "Crude attack rate printed as 3.2/100,000 (74/2,400,000 = 3.08/100,000; see source_discrepancies)."
     },
     {
@@ -126,7 +138,13 @@
       "case_share_pct": 47.3,
       "is_primary_extract": "TRUE",
       "locator": "p.S84,Table 1",
-      "extra": {"ge2_yr_n": 4, "ge2_yr_pct": 11, "median_age_days": 373, "not_or_inadeq_vacc_n": 30, "not_or_inadeq_vacc_pct": 85.7},
+      "extra": {
+        "ge2_yr_n": 4,
+        "ge2_yr_pct": 11,
+        "median_age_days": 373,
+        "not_or_inadeq_vacc_n": 30,
+        "not_or_inadeq_vacc_pct": 85.7
+      },
       "notes": "Canonical Table 1 outbreak-period partition (pre-resumption)."
     },
     {
@@ -154,7 +172,13 @@
       "case_share_pct": 37.8,
       "is_primary_extract": "TRUE",
       "locator": "p.S84,Table 1",
-      "extra": {"ge2_yr_n": 8, "ge2_yr_pct": 29, "median_age_days": 509, "not_or_inadeq_vacc_n": 16, "not_or_inadeq_vacc_pct": 57.1},
+      "extra": {
+        "ge2_yr_n": 8,
+        "ge2_yr_pct": 29,
+        "median_age_days": 509,
+        "not_or_inadeq_vacc_n": 16,
+        "not_or_inadeq_vacc_pct": 57.1
+      },
       "notes": "Canonical Table 1 outbreak-period partition (transition)."
     },
     {
@@ -182,7 +206,16 @@
       "case_share_pct": 14.9,
       "is_primary_extract": "TRUE",
       "locator": "p.S84,Table 1",
-      "extra": {"ge2_yr_n": 5, "ge2_yr_pct": 45, "median_age_days": 628, "not_or_inadeq_vacc_n": 4, "not_or_inadeq_vacc_pct": 36.4, "kruskal_wallis_median_age_p": 0.04, "trend_vacc_chi2": 11.3, "trend_vacc_p": "<0.001"},
+      "extra": {
+        "ge2_yr_n": 5,
+        "ge2_yr_pct": 45,
+        "median_age_days": 628,
+        "not_or_inadeq_vacc_n": 4,
+        "not_or_inadeq_vacc_pct": 36.4,
+        "kruskal_wallis_median_age_p": 0.04,
+        "trend_vacc_chi2": 11.3,
+        "trend_vacc_p": "<0.001"
+      },
       "notes": "Canonical Table 1 outbreak-period partition (post-resumption shift to older/vaccinated children)."
     },
     {
@@ -210,7 +243,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1993-03"},
+      "extra": {
+        "month": "1993-03"
+      },
       "notes": "Exact discrete unit bar height from Fig.1 (sum 1993-03..1993-09 = 35)."
     },
     {
@@ -238,7 +273,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1993-04"},
+      "extra": {
+        "month": "1993-04"
+      },
       "notes": "Exact discrete unit bar height from Fig.1."
     },
     {
@@ -266,7 +303,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1993-05"},
+      "extra": {
+        "month": "1993-05"
+      },
       "notes": "Zero bar in Fig.1."
     },
     {
@@ -294,7 +333,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1993-06"},
+      "extra": {
+        "month": "1993-06"
+      },
       "notes": "Exact discrete unit bar height from Fig.1."
     },
     {
@@ -322,7 +363,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1993-07"},
+      "extra": {
+        "month": "1993-07"
+      },
       "notes": "Exact discrete unit bar height from Fig.1."
     },
     {
@@ -350,7 +393,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1993-08"},
+      "extra": {
+        "month": "1993-08"
+      },
       "notes": "Exact discrete unit bar height from Fig.1."
     },
     {
@@ -378,7 +423,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1993-09", "text_pS83_prints": 23},
+      "extra": {
+        "month": "1993-09",
+        "text_pS83_prints": 23
+      },
       "notes": "Exact bar height in Fig.1 is 22 (matches Table 1 Mar-Sep=35), whereas text p.S83 prints 23; see source_discrepancies."
     },
     {
@@ -406,7 +454,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1993-10"},
+      "extra": {
+        "month": "1993-10"
+      },
       "notes": "Exact discrete unit bar height from Fig.1 (sum 1993-10..1993-12 = 28)."
     },
     {
@@ -434,7 +484,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1993-11"},
+      "extra": {
+        "month": "1993-11"
+      },
       "notes": "Exact discrete unit bar height from Fig.1."
     },
     {
@@ -462,7 +514,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1993-12"},
+      "extra": {
+        "month": "1993-12"
+      },
       "notes": "Exact discrete unit bar height from Fig.1."
     },
     {
@@ -490,7 +544,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1994-01"},
+      "extra": {
+        "month": "1994-01"
+      },
       "notes": "Exact discrete unit bar height from Fig.1 (sum 1994-01..1994-04 = 11)."
     },
     {
@@ -518,7 +574,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1994-02"},
+      "extra": {
+        "month": "1994-02"
+      },
       "notes": "Exact discrete unit bar height from Fig.1."
     },
     {
@@ -546,7 +604,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1994-03"},
+      "extra": {
+        "month": "1994-03"
+      },
       "notes": "Exact discrete unit bar height from Fig.1."
     },
     {
@@ -574,7 +634,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.1",
-      "extra": {"month": "1994-04"},
+      "extra": {
+        "month": "1994-04"
+      },
       "notes": "Exact discrete unit bar height from Fig.1."
     },
     {
@@ -602,7 +664,9 @@
       "case_share_pct": 58.1,
       "is_primary_extract": "FALSE",
       "locator": "p.S83",
-      "extra": {"implied_female_n": 31},
+      "extra": {
+        "implied_female_n": 31
+      },
       "notes": "Text reports 43 boys (58.1%)."
     },
     {
@@ -714,7 +778,10 @@
       "case_share_pct": 98.6,
       "is_primary_extract": "FALSE",
       "locator": "p.S83",
-      "extra": {"pct_of_le4y_cohort_infected": 37, "printed_share_pct_le4y": 99},
+      "extra": {
+        "pct_of_le4y_cohort_infected": 37,
+        "printed_share_pct_le4y": 99
+      },
       "notes": "Author estimate: 73 cases x 2,000 = ~146,000 infections (~37% of <=4 yr cohort)."
     }
   ],
@@ -740,7 +807,11 @@
       "sampling_design_note": "20 additional paralytic cases with 4-fold rise in neutralizing antibody to PV3 beyond 8 culture-positive PV3 cases (combined 28/74 = 38%). Exact paired-sera denominator not printed.",
       "is_primary_extract": "TRUE",
       "locator": "p.S84",
-      "extra": {"combined_with_isolation_n": 28, "combined_with_isolation_denom": 74, "combined_pct": 38},
+      "extra": {
+        "combined_with_isolation_n": 28,
+        "combined_with_isolation_denom": 74,
+        "combined_pct": 38
+      },
       "notes": "Paired sera collected during hospital stay; exact number of patients with paired sera not printed."
     }
   ],
@@ -765,7 +836,12 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S84",
-      "extra": {"mean_delay_days_all": 11.6, "mean_delay_days_pos": 6.3, "mean_delay_days_neg": 12.5, "dual_pv3_pv2_samples": 1},
+      "extra": {
+        "mean_delay_days_all": 11.6,
+        "mean_delay_days_pos": 6.3,
+        "mean_delay_days_neg": 12.5,
+        "dual_pv3_pv2_samples": 1
+      },
       "notes": "Confirmed wild PV3 closely related to prior former Soviet Union isolates."
     },
     {
@@ -788,7 +864,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S84",
-      "extra": {"co_isolated_with": "PV3"},
+      "extra": {
+        "co_isolated_with": "PV3"
+      },
       "notes": "Co-isolation with PV3."
     },
     {
@@ -811,7 +889,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S84",
-      "extra": {"exact_pct": 37.84},
+      "extra": {
+        "exact_pct": 37.84
+      },
       "notes": "Marked marginal_total (QC8) so v_virological_surveillance does not double-count with uz_sam_stool_pv3_isolates."
     }
   ],
@@ -837,7 +917,13 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.S82-S84,Table 1",
-      "extra": {"inadequately_vaccinated_n": 17, "inadequately_vaccinated_pct": 23.0, "combined_not_or_inadeq_n": 50, "combined_pct": 67.6, "adequately_vaccinated_implied_n": 24},
+      "extra": {
+        "inadequately_vaccinated_n": 17,
+        "inadequately_vaccinated_pct": 23.0,
+        "combined_not_or_inadeq_n": 50,
+        "combined_pct": 67.6,
+        "adequately_vaccinated_implied_n": 24
+      },
       "notes": "Case-only split (QC2); population denominators by dose not printed."
     },
     {

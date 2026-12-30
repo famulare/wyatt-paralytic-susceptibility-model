@@ -654,13 +654,17 @@
       "stratum_label": "Age <12 mo among 47 VAPP cases: 32/47 (68%: 21 recipients, 11 contacts)",
       "age_max_yr": 1,
       "clinical_endpoint": "paralytic_all",
-      "contrast_design": "cohort_denominator",
+      "contrast_design": "case_only_split",
       "cases_exposed": 32,
-      "n_exposed_or_controls": 47,
+      "n_exposed_or_controls": "NA",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S417",
-      "notes": "All 1961-1982 domestic cases occurred in patients <25 mo old (only 1 imported adult case)."
+      "notes": "All 1961-1982 domestic cases occurred in patients <25 mo old (only 1 imported adult case).",
+      "cases_unexposed": 15,
+      "extra": {
+        "total_vapp_cases_n": 47
+      }
     }
   ],
   "case_line_lists": [],

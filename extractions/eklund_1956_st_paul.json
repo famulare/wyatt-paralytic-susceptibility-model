@@ -2546,9 +2546,9 @@
       "age_min_yr": 12,
       "age_max_yr": 15,
       "clinical_endpoint": "bulbar_or_bulbospinal",
-      "contrast_design": "cohort_denominator",
+      "contrast_design": "case_only_split",
       "cases_exposed": 4,
-      "n_exposed_or_controls": 4,
+      "n_exposed_or_controls": "NA",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.125",
@@ -2558,7 +2558,8 @@
         "school_prev_11_14_pct": 75,
         "school_prev_gt14_pct": 79
       },
-      "notes": "4/4 bulbar cases tonsillectomized; population prevalence jumped from 25 pct (<11) to 75 pct (11-14) and 79 pct (>14)"
+      "notes": "4/4 bulbar cases tonsillectomized; population prevalence jumped from 25 pct (<11) to 75 pct (11-14) and 79 pct (>14)",
+      "cases_unexposed": 0
     },
     {
       "exp_id": "ekl_pv2_cross_protection_ge33",
@@ -2567,7 +2568,7 @@
       "cofactor_domain": "prior_heterotypic_ab",
       "stratum_label": "Prior Type 2 Ab+ (titer >=128) vs Type 2 Ab- among persons 33+ yr (outcome: PV3 Ab+)",
       "age_min_yr": 33,
-      "clinical_endpoint": "combined_clinical",
+      "clinical_endpoint": "subclinical_infection_or_seroconversion",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 9,
       "n_exposed_or_controls": 15,

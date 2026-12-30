@@ -86,7 +86,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.785-788,Tables 1,2,8",
       "visual_verified": "TRUE",
-      "notes": "21-mo cumulative (10 P1 + 29 P2); text says ~75k, Table 7 76.4k"
+      "notes": "21-mo cumulative (10 P1 + 29 P2); text says ~75k, Table 7 76.4k",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "leo_p3_p1_ovlp",
@@ -113,7 +114,8 @@
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
       "notes": "Overlaps Part 2; clarifies 0 cases <6m and all 25 in 6-11m",
-      "case_share_pct": 25
+      "case_share_pct": 25,
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "leo_p3_p2_1y",
@@ -302,7 +304,8 @@
       "locator": "pp.786,792,Table 2-3",
       "visual_verified": "TRUE",
       "notes": "29 vacc + 47 unvacc; PV3-dominant Jun 1959-Feb 1960",
-      "case_share_pct": 100
+      "case_share_pct": 100,
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "leo_p3_rural_525",
@@ -522,8 +525,8 @@
       "age_max_yr": 5,
       "clinical_endpoint": "paralytic_all",
       "cases_exposed": 5,
-      "n_exposed_or_controls": 39,
-      "cases_unexposed": "NA",
+      "n_exposed_or_controls": "NA",
+      "cases_unexposed": 34,
       "n_unexposed_or_controls": "NA",
       "reported_effect_measure": "observed_vs_expected_count",
       "reported_effect_value": 5,
@@ -534,7 +537,11 @@
       "locator": "pp.788-789,Tables 8-9",
       "visual_verified": "TRUE",
       "notes": "Expected 7.8; includes Case 201 (15d, NT) missing from Part 2 Table 14 and Case 46-59 (29d, PV3)",
-      "contrast_design": "cohort_denominator"
+      "contrast_design": "case_only_split",
+      "extra": {
+        "total_vaccinated_cases_21mo_n": 39,
+        "expected_lt1mo_n": 7.8
+      }
     },
     {
       "exp_id": "leo_p3_ve_21m",

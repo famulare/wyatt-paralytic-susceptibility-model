@@ -245,6 +245,7 @@ def main() -> int:
               AND (
                   LOWER(COALESCE(reported_effect_measure, '')) LIKE '%coverage%'
                   OR LOWER(COALESCE(reported_effect_measure, '')) LIKE '%unvaccinated_pct%'
+                  OR LOWER(COALESCE(reported_effect_measure, '')) LIKE '%zero_dose%'
                   OR LOWER(COALESCE(reported_effect_measure, '')) LIKE '%pct_paralytic%'
               )
             ORDER BY source_id, exp_id

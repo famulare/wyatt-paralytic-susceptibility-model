@@ -971,6 +971,18 @@
       "resolution_status": "documented_source_erratum",
       "locator": "p.1498",
       "notes": "Internal table-number cross-reference typo."
+    },
+    {
+      "disc_id": "disc_lv61_t4_title_127_vs_139",
+      "evidence_unit_id": "de_west_berlin_1960_cox",
+      "target_table": "study_settings",
+      "target_row_id": "de_west_berlin_1960_cox_hamburg",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Table 4 titled bei 127 Kindern (vaccinated only)",
+      "recomputed_or_alt_value": "Column sums match Table 3 vaccinated + unvaccinated contacts (PV1 52/35/38, PV3 110/75/71)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 1498, Table 4 vs Table 3",
+      "notes": "Caught during Wave 7 transcript backfill; PV2 d21 sums to 9 vs Table 3 8+0=8."
     }
   ]
 }

@@ -64,7 +64,7 @@
       "dose_stratum": "NA",
       "row_granularity": "marginal_total",
       "partition_axis": "etiology",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 15,
       "deaths_n": "NA",
@@ -441,6 +441,18 @@
       "resolution_status": "open_check_needed",
       "locator": "p.934",
       "notes": "9V had hemiparesis Oct 1999 and AFP Apr 2000; DOB 9 Aug 1998 matches Table I Born 1998."
+    },
+    {
+      "disc_id": "disc_kb09_ctrl_freq_032_vs_042",
+      "evidence_unit_id": "it_national_1990_2008_cd155_genetics",
+      "target_table": "study_settings",
+      "target_row_id": "it_cd155_ala67thr_1990_2008",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "p. 935 Results prose prints Italian control mutated-allele frequency 0.032",
+      "recomputed_or_alt_value": "Table II prints 0.042 (6/142 = 0.0423)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 935, Results vs Table II",
+      "notes": "Extraction already uses Table II value 0.042."
     }
   ]
 }

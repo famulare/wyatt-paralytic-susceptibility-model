@@ -798,6 +798,18 @@
       "resolution_status": "requires_secondary_source",
       "locator": "pp.1212-1217",
       "notes": "Do not attribute Flipse PAHO 1960 clinical/PY figures to Erickson 1961; extract Flipse PAHO 1960 separately once ingested."
+    },
+    {
+      "disc_id": "disc_er61_t1_1959_typo",
+      "evidence_unit_id": "us_dade_1960_cox",
+      "target_table": "study_settings",
+      "target_row_id": "us_dade_1960_erickson_design",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Table 1 caption prints DADE COUNTY 1959 and 1960",
+      "recomputed_or_alt_value": "Actual columns are 1950* (Paul et al. 1952) and 1960",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p. 1217, Table 1",
+      "notes": "Caught during Wave 7 transcript backfill."
     }
   ]
 }

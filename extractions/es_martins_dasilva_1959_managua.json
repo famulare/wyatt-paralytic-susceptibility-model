@@ -98,7 +98,7 @@
       "age_max_yr": 10,
       "sex_stratum": "all",
       "dose_stratum": "completed_3_mono_or_newborn_tri",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
       "cases_n": 0,
       "deaths_n": 0,
@@ -111,7 +111,7 @@
       "visual_verified": "TRUE",
       "notes": "Includes 2,418 newborns given trivalent",
       "partition_axis": "vaccine_safety_zero",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ni_man58_cox_pv2_rec",
@@ -126,7 +126,7 @@
       "age_max_yr": 10,
       "sex_stratum": "all",
       "dose_stratum": "dose_1_MEF1",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
       "cases_n": 0,
       "deaths_n": 0,
@@ -139,7 +139,7 @@
       "visual_verified": "TRUE",
       "notes": "Thru 15 Jun 1959; later Alcocer 1961 found 3 unreported Managua cases Jan/May/Jun 1959",
       "partition_axis": "vaccine_safety_zero",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ni_man58_cox_pv3_rec",
@@ -154,7 +154,7 @@
       "age_max_yr": 10,
       "sex_stratum": "all",
       "dose_stratum": "dose_2_Fox",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
       "cases_n": 0,
       "deaths_n": 0,
@@ -167,7 +167,7 @@
       "visual_verified": "TRUE",
       "notes": "Liquid monovalent 10^5.2 TCID50",
       "partition_axis": "vaccine_safety_zero",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ni_man58_dept_10_14y",
@@ -502,7 +502,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.211-212",
       "visual_verified": "TRUE",
-      "notes": "Author reconstruction: ~53% of ~7,700 susceptibles infected => ~1:45 paralytic ratio"
+      "notes": "Author reconstruction: ~53% of ~7,700 susceptibles infected => ~1:45 paralytic ratio",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ni_man58_nic_10_14y",
@@ -811,7 +812,7 @@
       "notes": "Alcocer 1961 Cuadro 4 prints 256 (18.6/100k)",
       "case_share_pct": 100,
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "FALSE"
     }
   ],
   "human_serology": [

@@ -237,7 +237,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.221,Table 11",
       "visual_verified": "TRUE",
-      "notes": "Denominator is 96 known-site cases"
+      "notes": "Denominator is 96 known-site cases",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "leo_p2_hist_lt1",
@@ -345,7 +346,8 @@
       "locator": "pp.216,222,Table 1,10",
       "visual_verified": "TRUE",
       "notes": "Aug 1958-Apr 1959",
-      "case_share_pct": 99
+      "case_share_pct": 99,
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "leo_p2_spinal",
@@ -371,7 +373,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.221,Table 11",
       "visual_verified": "TRUE",
-      "notes": "Denominator is 96 known-site cases (fn b discrepancy 96+29=125)"
+      "notes": "Denominator is 96 known-site cases (fn b discrepancy 96+29=125)",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "leo_p2_tot",
@@ -398,7 +401,8 @@
       "locator": "pp.220-222,Table 10",
       "visual_verified": "TRUE",
       "notes": "Aug 1958-Apr 1959; 21 PV1, 2 PV2, 1 PV3, 7 untyped PV, 2 Coxsackie, 5 neg of 38 stools",
-      "case_share_pct": 100
+      "case_share_pct": 100,
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "leo_p2_vacc_10",
@@ -424,7 +428,8 @@
       "is_primary_extract": "FALSE",
       "locator": "pp.216,222-223,Tables 1,13,14",
       "visual_verified": "TRUE",
-      "notes": "Superseded by Part 3 21-mo cumulative 39; 6 PV1 wild-like, 4 NT"
+      "notes": "Superseded by Part 3 21-mo cumulative 39; 6 PV1 wild-like, 4 NT",
+      "is_canonical_partition": "FALSE"
     }
   ],
   "human_serology": [
@@ -888,7 +893,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
-      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%"
+      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
+      "subcohort_label": "unvaccinated_controls_3mo_rebleed"
     },
     {
       "sero_id": "leo_p2_t5_u_pv2",
@@ -910,7 +916,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
-      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%"
+      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
+      "subcohort_label": "unvaccinated_controls_3mo_rebleed"
     },
     {
       "sero_id": "leo_p2_t5_u_pv3",
@@ -932,7 +939,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
-      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%"
+      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
+      "subcohort_label": "unvaccinated_controls_3mo_rebleed"
     },
     {
       "sero_id": "leo_p2_t5_v_pv1",
@@ -954,7 +962,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
-      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%"
+      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
+      "subcohort_label": "chat_vaccinated_3mo_rebleed"
     },
     {
       "sero_id": "leo_p2_t5_v_pv2",
@@ -976,7 +985,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
-      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%"
+      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
+      "subcohort_label": "chat_vaccinated_3mo_rebleed"
     },
     {
       "sero_id": "leo_p2_t5_v_pv3",
@@ -998,7 +1008,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
-      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%"
+      "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
+      "subcohort_label": "chat_vaccinated_3mo_rebleed"
     }
   ],
   "virological_surveillance_and_shedding": [],
@@ -1014,9 +1025,9 @@
       "age_max_yr": 5,
       "clinical_endpoint": "paralytic_all",
       "cases_exposed": 2,
-      "n_exposed_or_controls": 5,
+      "n_exposed_or_controls": "NA",
       "cases_unexposed": 2,
-      "n_unexposed_or_controls": 61,
+      "n_unexposed_or_controls": "NA",
       "reported_effect_measure": "NA",
       "reported_effect_value": "NA",
       "ci95_lo": "NA",
@@ -1026,7 +1037,13 @@
       "locator": "p.226,Table 17",
       "visual_verified": "TRUE",
       "notes": "2/5 vacc cases vs 2/61 (3.3%) unvacc cases had vaccinated siblings",
-      "contrast_design": "cohort_denominator"
+      "contrast_design": "case_only_split",
+      "extra": {
+        "vaccinated_cases_total": 5,
+        "vaccinated_cases_no_vacc_sib": 3,
+        "unvaccinated_cases_total": 61,
+        "unvaccinated_cases_no_vacc_sib": 59
+      }
     },
     {
       "exp_id": "leo_p2_ve_pw",

@@ -124,7 +124,7 @@
       "dose_stratum": "0_doses_all_3_cases",
       "row_granularity": "marginal_total",
       "partition_axis": "NA",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "arithmetic_sum_of_printed",
       "cases_n": 3,
       "deaths_n": 0,
@@ -248,7 +248,7 @@
       "dose_stratum": "mixed",
       "row_granularity": "marginal_total",
       "partition_axis": "NA",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 10,
       "deaths_n": "NA",
@@ -283,7 +283,7 @@
       "dose_stratum": "mixed",
       "row_granularity": "atomic_stratum",
       "partition_axis": "serotype_strain_count",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "arithmetic_sum_of_printed",
       "cases_n": 3,
       "deaths_n": "NA",
@@ -313,7 +313,7 @@
       "dose_stratum": "mixed",
       "row_granularity": "atomic_stratum",
       "partition_axis": "serotype_strain_count",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "arithmetic_sum_of_printed",
       "cases_n": 5,
       "deaths_n": "NA",
@@ -343,7 +343,7 @@
       "dose_stratum": "mixed",
       "row_granularity": "atomic_stratum",
       "partition_axis": "serotype_strain_count",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 2,
       "deaths_n": "NA",
@@ -444,7 +444,7 @@
       "stratum_label": "Guizhou 2004 survey >=3 OPV doses, ages 1-3 yr",
       "age_min_yr": 1,
       "age_max_yr": 3,
-      "clinical_endpoint": "combined_clinical",
+      "clinical_endpoint": "unaffected_control",
       "contrast_design": "cohort_denominator",
       "cases_exposed": "NA",
       "n_exposed_or_controls": 4035,
@@ -471,9 +471,9 @@
       "stratum_label": "Jiaoyang Village <5 yr zero-dose OPV (convenience survey)",
       "age_min_yr": 0,
       "age_max_yr": 5,
-      "clinical_endpoint": "combined_clinical",
+      "clinical_endpoint": "unaffected_control",
       "contrast_design": "cohort_denominator",
-      "cases_exposed": 6,
+      "cases_exposed": "NA",
       "n_exposed_or_controls": 6,
       "cases_unexposed": "NA",
       "n_unexposed_or_controls": "NA",
@@ -485,7 +485,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.4",
       "extra": {
-        "metric": "history of never receiving OPV"
+        "metric": "history of never receiving OPV",
+        "n_children_in_dose_stratum": 6
       },
       "notes": "Immunization services had not been delivered in Jiaoyang for several years."
     },
@@ -497,9 +498,9 @@
       "stratum_label": "Yaoshang Village <5 yr zero-dose OPV (convenience survey)",
       "age_min_yr": 0,
       "age_max_yr": 5,
-      "clinical_endpoint": "combined_clinical",
+      "clinical_endpoint": "unaffected_control",
       "contrast_design": "cohort_denominator",
-      "cases_exposed": 38,
+      "cases_exposed": "NA",
       "n_exposed_or_controls": 59,
       "cases_unexposed": "NA",
       "n_unexposed_or_controls": "NA",
@@ -512,7 +513,8 @@
       "locator": "p.4",
       "extra": {
         "metric": "history of never receiving OPV",
-        "exact_pct": 64.41
+        "exact_pct": 64.41,
+        "n_children_in_dose_stratum": 38
       },
       "notes": "Immunization services had not been delivered in Yaoshang for 6 years."
     },
@@ -524,9 +526,9 @@
       "stratum_label": "Zhenfeng + 6 adjacent counties, born after 1999, zero-dose OPV",
       "age_min_yr": 0,
       "age_max_yr": 5,
-      "clinical_endpoint": "combined_clinical",
+      "clinical_endpoint": "unaffected_control",
       "contrast_design": "cohort_denominator",
-      "cases_exposed": 142,
+      "cases_exposed": "NA",
       "n_exposed_or_controls": 619,
       "cases_unexposed": "NA",
       "n_unexposed_or_controls": "NA",
@@ -541,7 +543,8 @@
         "cov_ge3_opv_range_pct": "24-67",
         "bcg_scar_n": 193,
         "bcg_scar_tested": 529,
-        "bcg_scar_pct": 36
+        "bcg_scar_pct": 36,
+        "n_children_in_dose_stratum": 142
       },
       "notes": "142/619 = 22.94% (printed 23%) zero-dose OPV; >=3 OPV ranged 24%-67%; BCG scar present in 193/529 (36.48%, printed 36%)."
     }

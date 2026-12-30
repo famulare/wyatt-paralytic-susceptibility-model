@@ -69,14 +69,15 @@
       "deaths_n": "NA",
       "denominator_value": 2000000,
       "denominator_type": "resident_population",
-      "reported_rate_per_100k": 0.5,
+      "reported_rate_per_100k": "NA",
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.144,Table 1",
       "notes": "Pre-campaign baseline; Table 1 prints 0.05 per 10,000 annualized (4 / 2,000,000 * 52/20 * 10,000 = 0.052). Crude non-annualized denominator implied ~2,000,000.",
       "extra": {
         "printed_annualized_rate_per_10k": 0.05,
-        "weeks": "1-20"
+        "weeks": "1-20",
+        "annualized_rate_per_100k_py": 0.5
       }
     },
     {
@@ -93,13 +94,13 @@
       "dose_stratum": "cox_topv_1dose_wk21_24_incl_d35",
       "row_granularity": "marginal_total",
       "partition_axis": "wb60_raettig_canonical_wk_status",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 17,
       "deaths_n": "NA",
       "denominator_value": 279914,
       "denominator_type": "opv_recipients_vaccinated",
-      "reported_rate_per_100k": 79.0,
+      "reported_rate_per_100k": "NA",
       "reported_pct": 0.0061,
       "is_primary_extract": "TRUE",
       "locator": "pp.142,144,Table 1",
@@ -107,7 +108,8 @@
       "extra": {
         "printed_annualized_rate_per_10k": 7.9,
         "crude_rate_per_million": 60.73,
-        "weeks": "21-24"
+        "weeks": "21-24",
+        "annualized_rate_per_100k_py": 79.0
       }
     },
     {
@@ -187,20 +189,21 @@
       "dose_stratum": "unvaccinated_wk21_24_total",
       "row_granularity": "marginal_total",
       "partition_axis": "wb60_raettig_canonical_wk_status",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 8,
       "deaths_n": "NA",
       "denominator_value": 2000000,
       "denominator_type": "resident_population",
-      "reported_rate_per_100k": 5.2,
+      "reported_rate_per_100k": "NA",
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.144,146,Table 1",
       "notes": "6 demonstrable contacts + 2 noncontacts; Table 1 prints 0.52 per 10,000 annualized (8 / 2,000,000 * 13 * 10,000 = 0.52). Implied unvaccinated pop = 2,000,000.",
       "extra": {
         "printed_annualized_rate_per_10k": 0.52,
-        "weeks": "21-24"
+        "weeks": "21-24",
+        "annualized_rate_per_100k_py": 5.2
       }
     },
     {
@@ -253,14 +256,15 @@
       "deaths_n": "NA",
       "denominator_value": 2000000,
       "denominator_type": "resident_population",
-      "reported_rate_per_100k": 1.3,
+      "reported_rate_per_100k": "NA",
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.146",
       "notes": "2 unvaccinated cases with no demonstrable contact; text prints annualized morbidity 0.13 per 10,000 (2 / 2,000,000 * 13 * 10,000 = 0.13).",
       "extra": {
         "printed_annualized_rate_per_10k": 0.13,
-        "weeks": "21-24"
+        "weeks": "21-24",
+        "annualized_rate_per_100k_py": 1.3
       }
     },
     {
@@ -283,14 +287,15 @@
       "deaths_n": "NA",
       "denominator_value": 279914,
       "denominator_type": "opv_recipients_vaccinated",
-      "reported_rate_per_100k": 0.7,
+      "reported_rate_per_100k": "NA",
       "reported_pct": 0.0004,
       "is_primary_extract": "TRUE",
       "locator": "pp.143-144,Table 1",
       "notes": "Single late vaccinated case (mild facial paresis in 2-year-old child, p.143); Table 1 prints 0.07 per 10,000 annualized (1 / 279,914 * 52/28 * 10,000 = 0.066).",
       "extra": {
         "printed_annualized_rate_per_10k": 0.07,
-        "weeks": "25-52"
+        "weeks": "25-52",
+        "annualized_rate_per_100k_py": 0.7
       }
     },
     {
@@ -313,7 +318,7 @@
       "deaths_n": "NA",
       "denominator_value": 2000000,
       "denominator_type": "resident_population",
-      "reported_rate_per_100k": 2.2,
+      "reported_rate_per_100k": "NA",
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.143-144,Table 1",
@@ -322,7 +327,8 @@
         "printed_annualized_rate_per_10k": 0.22,
         "age_split": "4 ages 2-5 (2,4,4,5); 4 ages 10-17 (10,15,16,17); 16 adults 19-59",
         "mean_age_yr": 24.1,
-        "weeks": "25-52"
+        "weeks": "25-52",
+        "annualized_rate_per_100k_py": 2.2
       }
     },
     {
@@ -429,7 +435,7 @@
       "dose_stratum": "all_1960_total",
       "row_granularity": "marginal_total",
       "partition_axis": "wb60_raettig_canonical_wk_status",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 54,
       "deaths_n": "NA",

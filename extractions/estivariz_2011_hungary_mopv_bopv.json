@@ -712,13 +712,14 @@
       "cofactor_domain": "primary_immunodeficiency_subtype",
       "stratum_label": "Clinical history compatible with PID among 46 VAPP cases",
       "clinical_endpoint": "residual_paralysis_60d",
-      "contrast_design": "cohort_denominator",
+      "contrast_design": "case_only_split",
       "cases_exposed": 0,
-      "n_exposed_or_controls": 46,
+      "n_exposed_or_controls": "NA",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.320",
-      "notes": "None of the 46 children with VAPP had clinical histories compatible with primary immunodeficiency."
+      "notes": "None of the 46 children with VAPP had clinical histories compatible with primary immunodeficiency.",
+      "cases_unexposed": 46
     }
   ],
   "case_line_lists": [

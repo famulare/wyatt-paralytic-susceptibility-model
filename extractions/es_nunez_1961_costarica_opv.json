@@ -28,7 +28,7 @@
       "ascertainment_note": "17 Mar 1959-17 Apr 1960 surveillance; case reviews thru mid-May 1960",
       "locator": "pp.109-119",
       "visual_verified": "TRUE",
-      "notes": "Population_total is <11 yr target; Lederle supplied mono (122,552) + tri (149,079) + newborns (2,225) = 271,631"
+      "notes": "Population_total is <11 yr target; Lederle supplied mono (122,552) + tri (149,079) = 271,631 (already including 2,225 newborns per Cuadro 2 footnote)"
     }
   ],
   "vaccine_formulations": [
@@ -92,7 +92,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.119",
       "visual_verified": "TRUE",
-      "notes": "San Jose metro unvaccinated rate printed 128/100k"
+      "notes": "San Jose metro unvaccinated rate printed 128/100k",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "cr_5960_metro_v",
@@ -118,7 +119,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.110,119,Cuadro 2",
       "visual_verified": "TRUE",
-      "notes": "San Jose metro rate printed 14/100k (13/73,134=17.8; likely adjusted denom)"
+      "notes": "San Jose metro rate printed 14/100k (13/73,134=17.8; likely adjusted denom)",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "cr_5960_nonpar",
@@ -171,7 +173,8 @@
       "locator": "pp.116-117,Cuadro 8-9",
       "visual_verified": "TRUE",
       "notes": "45 unvacc + 14 vacc (26 metro, 33 provinces)",
-      "case_share_pct": 100
+      "case_share_pct": 100,
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "cr_5960_u_1y",
@@ -929,6 +932,18 @@
       "resolution_status": "documented_source_erratum",
       "locator": "p.113,Cuadro 6,Fig 3",
       "notes": "Rounding discrepancy"
+    },
+    {
+      "disc_id": "disc_cr59_metro_v_rate",
+      "evidence_unit_id": "cr_national_1959_1960_cox",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "cr_5960_metro_v",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "14 per 100,000 San Jose metropolitan vaccinated attack rate (p. 119)",
+      "recomputed_or_alt_value": "17.8 per 100,000 using Cuadro 2 revised metro vaccinated population (13 / 73,134)",
+      "resolution_status": "documented_source_erratum",
+      "locator": "pp. 110, 119, Cuadro 2",
+      "notes": "Authors do not print the unadjusted/person-time denominator underlying 14/100k and 128/100k on p. 119."
     }
   ]
 }

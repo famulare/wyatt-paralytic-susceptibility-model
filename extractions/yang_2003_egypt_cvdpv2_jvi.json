@@ -1,0 +1,1237 @@
+{
+  "schema_version": "2.3",
+  "source_id": "yang_2003_egypt_cvdpv2_jvi",
+  "pdf_sha256": "f7276d4aae970b41f40c8632a265428772580363ba65c43e3a659e54e6ffd9e2",
+  "pdf_page_count": 13,
+  "visual_verified": true,
+  "verification_method": "page_image_high_res_visual_audit",
+  "secondary_evidence_units": [],
+  "study_settings": [
+    {
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "evidence_unit_id": "eg_national_1983_1993_cvdpv2",
+      "geography": "Egypt (8 named governorates in Table 1 and Fig. 1: Giza, Qalyubiya, Beni Suef, Menufiya, Cairo, Fayyum, Sharqiya, Minya; plus 2 cases with unrecorded governorate; Abstract states 7 governorates)",
+      "country_iso3": "EGY",
+      "year_start": 1988,
+      "year_end": 1993,
+      "setting_type": "national_surveillance",
+      "viral_regime": "cVDPV",
+      "dominant_serotypes": "cVDPV2",
+      "serotype_typing_method": "Clinical specimen virus isolation at VACSERA and diagnostic intratypic characterization",
+      "prior_immunity_context": "Last characterized indigenous WPV2 in Egypt isolated in 1979 (exact last circulation year unknown before 1990s AFP surveillance); routine OPV coverage in late 1980s and early 1990s was low (especially in southern governorates) and insufficient to eliminate indigenous WPV1 (persisting 2001-2002) and WPV3 (last detected Dec 2000); many cVDPV2 patients were unimmunized with no history of recent OPV exposure",
+      "maternal_antibody_status": "unknown",
+      "breastfeeding_note": "NA",
+      "routine_vaccine_era": "low_routine_opv_rising_early_1990s",
+      "endemicity_class": "transitional",
+      "population_total": "NA",
+      "case_definition_summary": "Clinically confirmed paralytic poliomyelitis patients (Polio case in Table 1) yielding type 2 circulating vaccine-derived poliovirus between 7 September 1988 and 9 February 1993",
+      "ascertainment_note": "Specimens collected at the Poliomyelitis Institute in Cairo (main rehabilitation hospital in Egypt for polio patients) under VACSERA monitoring initiated in 1971, two decades before national AFP surveillance; pre-1988 poliovirus isolates were discarded; large majority of polio cases during cVDPV2 endemicity were likely not investigated",
+      "locator": "PDF pp. 2-8, 10 (J. Virol. pp. 8366-8372, 8374), Table 1, Fig. 1",
+      "visual_verified": "TRUE",
+      "extra": {
+        "doi": "10.1128/JVI.77.15.8366-8377.2003",
+        "pmid": "12857906",
+        "estimated_initiating_opv_date": "August 1983 (95% CI: July 1979 to March 1986)",
+        "estimated_circulation_duration": "approximately 10 years (circa 1983 to February 1993) along multiple independent chains of transmission",
+        "qualitative_total_infections_estimate": "hundreds of thousands (authors qualitative discussion estimate on PDF p. 10 / J. Virol. p. 8374)",
+        "egypt_polio_season": "early April to end of March of following calendar year",
+        "last_egypt_wpv2_characterized": 1979,
+        "last_egypt_wpv3_detected": "December 2000",
+        "egypt_wpv1_status_2001_2002": "still repeatedly isolated in 2001-2002 primarily in southern governorates (Minya, Asyut, Sohag, Qina) from AFP clinical specimens and environmental samples",
+        "extraction_scope": "strictly epidemiological and public-health surveillance data"
+      },
+      "notes": "PDF p. 1 is ASM J. Virol. cover sheet; journal pp. 8366-8377 correspond to PDF pp. 2-13. Individual patient ages and OPV dose counts are not tabulated."
+    },
+    {
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "evidence_unit_id": "eg_national_1983_1993_cvdpv2",
+      "geography": "Egypt national AFP surveillance (Aswan, Behaira, Beni Suef, Giza, Alexandria, Sohag in Table 1) and 2001-2002 urban sewage surveillance (Gharbiya, Menufiya, Sharqiya, Cairo, Fayyum, Beni Suef, Minya, Asyut, Sohag)",
+      "country_iso3": "EGY",
+      "year_start": 1995,
+      "year_end": 2002,
+      "setting_type": "national_surveillance",
+      "viral_regime": "cVDPV",
+      "dominant_serotypes": "Sabin2",
+      "serotype_typing_method": "National AFP clinical specimen and urban environmental sewage surveillance with diagnostic intratypic characterization",
+      "prior_immunity_context": "Rising OPV coverage rates in Egypt during the 1990s coincided with disappearance of type 2 cVDPV after February 1993; precise national OPV coverage figures for early 1990s unavailable; WPV3 eliminated Dec 2000 while WPV1 persisted in southern governorates through 2002",
+      "maternal_antibody_status": "unknown",
+      "breastfeeding_note": "NA",
+      "routine_vaccine_era": "rising_routine_and_campaign_opv_1990s",
+      "endemicity_class": "controlled_opv",
+      "population_total": "NA",
+      "case_definition_summary": "AFP clinical surveillance isolates (1995-2000) and urban environmental sewage isolates (2001-2002) yielding type 2 poliovirus after cVDPV2 cessation",
+      "ascertainment_note": "Sensitivity of national AFP surveillance improved throughout the 1990s (though gaps persisted in southern governorates in early 1990s); vaccine-like isolates prior to 2001 were generally discarded except 6 DR-reactive OPV-like AFP isolates retained from 1995-2000; 0 type 2 VDPVs detected in AFP or sewage samples over 9 years after 1993",
+      "locator": "PDF pp. 3-5, 8, 10 (J. Virol. pp. 8367-8369, 8372, 8374), Table 1, Fig. 1",
+      "visual_verified": "TRUE",
+      "extra": {
+        "sewage_governorates_2001_2002": [
+          "Gharbiya",
+          "Menufiya",
+          "Sharqiya",
+          "Cairo",
+          "Fayyum",
+          "Beni Suef",
+          "Minya",
+          "Asyut",
+          "Sohag"
+        ],
+        "afp_opv_like_governorates_1995_2000": [
+          "Aswan",
+          "Behaira",
+          "Beni Suef",
+          "Giza",
+          "Alexandria",
+          "Sohag"
+        ]
+      },
+      "notes": "Post-outbreak clinical AFP and environmental sewage follow-up demonstrating absence of type 2 VDPV circulation in Egypt after February 1993."
+    }
+  ],
+  "vaccine_formulations": [],
+  "human_clinical_rates": [
+    {
+      "obs_id": "eg_cvdpv2_1988_1993_total",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "NA",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (individual ages not reported)",
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 30,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "PDF pp. 2, 4-5, 8 (J. Virol. pp. 8366, 8368-8369, 8372), Table 1",
+      "notes": "All 30 cVDPV2 isolates were obtained from patients with clinically confirmed paralytic poliomyelitis between September 1988 and February 1993; many were unimmunized with no history of recent OPV exposure."
+    },
+    {
+      "obs_id": "eg_cvdpv2_yr_1988",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (1988 specimens)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "specimen_year_1988_1993",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 3,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "specimen_year": 1988,
+        "isolates": "Giza/88, Qalyubiya/88-1, Qalyubiya/88-2"
+      },
+      "notes": "3 paralytic polio cases with specimens collected 7 Sep to 29 Oct 1988."
+    },
+    {
+      "obs_id": "eg_cvdpv2_yr_1989",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (1989 specimens)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "specimen_year_1988_1993",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 5,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "specimen_year": 1989,
+        "isolates": "Menufiya/89-1, Cairo/89, Giza/89, Menufiya/89-2, Qalyubiya/89"
+      },
+      "notes": "5 paralytic polio cases with specimens collected 16 Apr to 20 Nov 1989."
+    },
+    {
+      "obs_id": "eg_cvdpv2_yr_1990",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (1990 specimens)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "specimen_year_1988_1993",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 9,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "specimen_year": 1990,
+        "isolates": "Fayyum/90-1, Qalyubiya/90-1, Qalyubiya/90-2, Giza/90-1, Giza/90-2, Giza/90-3, Giza/90-4, Qalyubiya/90-3, Qalyubiya/90-4"
+      },
+      "notes": "9 paralytic polio cases with specimens collected 6 Jan to 24 Nov 1990."
+    },
+    {
+      "obs_id": "eg_cvdpv2_yr_1991",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (1991 specimens)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "specimen_year_1988_1993",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 5,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "specimen_year": 1991,
+        "isolates": "EGY/91-1, EGY/91-2, Giza/91-1, Beni Suef/91, Giza/91-2"
+      },
+      "notes": "5 paralytic polio cases with specimens collected 4 Apr to 27 Nov 1991 (including 2 cases with unrecorded governorate)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_yr_1992",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (1992 specimens)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "specimen_year_1988_1993",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 7,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "specimen_year": 1992,
+        "isolates": "Sharqiya/92, Minya/92, Beni Suef/92-1, Beni Suef/92-2, Beni Suef/92-3, Beni Suef/92-4, Beni Suef/92-5"
+      },
+      "notes": "7 paralytic polio cases in 1992 (exact day/month unknown for Sharqiya/92 and Minya/92; 5 Beni Suef cases collected 8 Aug to 19 Nov 1992)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_yr_1993",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (1993 specimen)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "specimen_year_1988_1993",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 1,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; text PDF p. 8 (J. Virol. pp. 8368, 8372)",
+      "extra": {
+        "specimen_year": 1993,
+        "isolates": "Beni Suef/93"
+      },
+      "notes": "Last detected cVDPV2 case in Egypt (Beni Suef/93, paralysis onset February 1993, specimen 9 February 1993, near end of 1992 polio season)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_gov_giza",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (Giza governorate, 1988-1991)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "governorate_1988_1993",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 8,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Giza",
+        "map_code": "GZ",
+        "years_observed": "1988-1991"
+      },
+      "notes": "8 cases in Giza (1 in 1988, 1 in 1989, 4 in 1990, 2 in 1991); non-canonical orthogonal partition to prevent double-counting."
+    },
+    {
+      "obs_id": "eg_cvdpv2_gov_qalyubiya",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (Qalyubiya governorate, 1988-1990)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "governorate_1988_1993",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 7,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Qalyubiya",
+        "map_code": "QL",
+        "years_observed": "1988-1990"
+      },
+      "notes": "7 cases in Qalyubiya (2 in 1988, 1 in 1989, 4 in 1990)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_gov_beni_suef",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (Beni Suef governorate, 1991-1993)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "governorate_1988_1993",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 7,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Beni Suef",
+        "map_code": "BS",
+        "years_observed": "1991-1993"
+      },
+      "notes": "7 cases in Beni Suef (1 in Oct 1991, 5 in Aug-Nov 1992, 1 in Feb 1993)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_gov_menufiya",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (Menufiya governorate, 1989)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "governorate_1988_1993",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 2,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Menufiya",
+        "map_code": "MF",
+        "years_observed": "1989"
+      },
+      "notes": "2 cases in Menufiya (16 Apr 1989 and 28 Sep 1989)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_gov_cairo",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (Cairo governorate, 1989)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "governorate_1988_1993",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 1,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Cairo",
+        "map_code": "CR",
+        "years_observed": "1989"
+      },
+      "notes": "1 case in Cairo (Cairo/89, 8 Jun 1989)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_gov_fayyum",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (Fayyum governorate, 1990)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "governorate_1988_1993",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 1,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Fayyum",
+        "map_code": "FY",
+        "years_observed": "1990"
+      },
+      "notes": "1 case in Fayyum (Fayyum/90-1, 6 Jan 1990)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_gov_sharqiya",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (Sharqiya governorate, 1992)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "governorate_1988_1993",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 1,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Sharqiya",
+        "map_code": "SQ (labeled SK on map graphic)",
+        "years_observed": "1992"
+      },
+      "notes": "1 case in Sharqiya (Sharqiya/92, exact collection day/month not recorded)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_gov_minya",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (Minya governorate, 1992)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "governorate_1988_1993",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "cases_n": 1,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5; text PDF pp. 6-7 (J. Virol. pp. 8368-8371)",
+      "extra": {
+        "governorate": "Minya",
+        "map_code": "MY",
+        "years_observed": "1992"
+      },
+      "notes": "1 case in Minya (Minya/92, southern Egypt where OPV coverage and AFP surveillance were lower than in the rest of Egypt)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_gov_unrecorded",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "parent_obs_id": "eg_cvdpv2_1988_1993_total",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages (governorate not recorded, 1991)",
+      "row_granularity": "atomic_stratum",
+      "partition_axis": "governorate_1988_1993",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 2,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1 legend, PDF p. 5; text PDF p. 6 (J. Virol. pp. 8368-8370)",
+      "extra": {
+        "governorate": "unrecorded",
+        "isolates": "EGY/91-1, EGY/91-2",
+        "years_observed": "1991"
+      },
+      "notes": "Fig. 1 legend and p. 8370 state verbatim that 2 of the 30 cVDPV isolates were not mapped because their source governorates were not recorded (EGY/91-1 on 4 Apr 1991 and EGY/91-2 on 13 Jun 1991)."
+    },
+    {
+      "obs_id": "eg_cvdpv2_1994_2002_post_cessation_zero",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "parent_obs_id": "NA",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "all ages (post-1993 AFP surveillance)",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "deaths_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "PDF pp. 8, 10 (J. Virol. pp. 8372, 8374)",
+      "notes": "Zero type 2 VDPV cases detected in clinical specimens from AFP patients during the 9 years of improving AFP surveillance after 1993."
+    },
+    {
+      "obs_id": "eg_sabin2_1995_2000_afp_opv_like",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "parent_obs_id": "NA",
+      "serotype_stratum": "Sabin2",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "age_label_raw": "all ages (AFP patients with DR-reactive OPV-like type 2 isolates, 1995-2000)",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 6,
+      "deaths_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "reported_pct": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5; text PDF p. 8 (J. Virol. pp. 8368-8369, 8372)",
+      "notes": "All 6 DR-reactive type 2 polioviruses isolated from AFP patients in Egypt after 1993 (Aswan/95, Behaira/97, Beni Suef/98, Giza/98, Alexandria/98, Sohag/00) were OPV-like Sabin 2 isolates rather than VDPVs."
+    }
+  ],
+  "human_serology": [],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "eg_viro_1988_1993_dr_cvdpv2",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "target_agent": "cVDPV2",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "specimen_type": "stool_or_throat_clinical",
+      "assay_method": "VACSERA clinical virus isolation and diagnostic intratypic characterization",
+      "age_label_raw": "all ages (1988-1993 paralytic polio cases with DR type 2 isolates)",
+      "n_positive": 30,
+      "n_tested": 30,
+      "reported_pct": "NA",
+      "sampling_design_note": "30 DR-reactive type 2 clinical isolates from clinically confirmed paralytic polio cases in Egypt (1988-1993) selected for characterization; all 30 confirmed as type 2 cVDPV",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "PDF pp. 4-5, 8 (J. Virol. pp. 8368-8369, 8372), Table 1",
+      "notes": "Total type 2 isolates recovered before selection or discarded prior to 1988 not reported."
+    },
+    {
+      "viro_id": "eg_viro_1995_2000_afp_sabin2",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "target_agent": "Sabin2",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "specimen_type": "stool_or_throat_clinical",
+      "assay_method": "National AFP surveillance isolation and diagnostic intratypic characterization",
+      "age_label_raw": "all ages (1995-2000 AFP patients with DR type 2 isolates)",
+      "n_positive": 6,
+      "n_tested": 6,
+      "reported_pct": "NA",
+      "sampling_design_note": "All 6 DR-reactive type 2 poliovirus isolates from AFP patients in Egypt after 1993 (1995-2000) were OPV-like Sabin 2 isolates",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; text PDF p. 8 (J. Virol. pp. 8368, 8372)",
+      "notes": "Routine vaccine-like isolates obtained before 2001 were otherwise discarded."
+    },
+    {
+      "viro_id": "eg_viro_1995_2000_afp_cvdpv2_zero",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "target_agent": "cVDPV2",
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "specimen_type": "stool_or_throat_clinical",
+      "assay_method": "National AFP surveillance isolation and diagnostic intratypic characterization",
+      "age_label_raw": "all ages (1995-2000 AFP patients with DR type 2 isolates)",
+      "n_positive": 0,
+      "n_tested": 6,
+      "reported_pct": "NA",
+      "sampling_design_note": "Zero cVDPV2 isolates among the 6 post-1993 DR type 2 AFP isolates characterized in Table 1",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; text PDF p. 8 (J. Virol. pp. 8368, 8372)",
+      "notes": "Complements eg_viro_1995_2000_afp_sabin2 (6/6 Sabin 2 OPV-like, 0/6 cVDPV2)."
+    },
+    {
+      "viro_id": "eg_viro_2001_2002_sewage_sabin2",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "target_agent": "Sabin2",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "specimen_type": "environmental_sewage",
+      "assay_method": "Environmental sewage surveillance virus isolation and diagnostic characterization",
+      "age_label_raw": "NA (environmental sewage, 9 Egyptian governorates, 2001-2002)",
+      "n_positive": 29,
+      "n_tested": "NA",
+      "reported_pct": "NA",
+      "sampling_design_note": "29 Sabin 2-derived OPV-like poliovirus isolates from sewage samples taken in 2001-2002 in urban areas of Gharbiya, Menufiya, Sharqiya, Cairo, Fayyum, Beni Suef, Minya, Asyut, and Sohag (L. El-Bassioni, unpublished results)",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "PDF p. 8 (J. Virol. p. 8372)",
+      "notes": "Total number of sewage samples screened is not reported; all 29 type 2 sewage isolates were OPV-like and 0 were VDPV."
+    },
+    {
+      "viro_id": "eg_viro_2001_2002_sewage_cvdpv2_zero",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "target_agent": "cVDPV2",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "specimen_type": "environmental_sewage",
+      "assay_method": "Environmental sewage surveillance virus isolation and diagnostic characterization",
+      "age_label_raw": "NA (environmental sewage type 2 isolates, 9 Egyptian governorates, 2001-2002)",
+      "n_positive": 0,
+      "n_tested": 29,
+      "reported_pct": "NA",
+      "sampling_design_note": "Zero cVDPV2 among 29 type 2 poliovirus isolates recovered from urban sewage samples in 9 governorates during 2001-2002",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "PDF p. 8 (J. Virol. p. 8372)",
+      "notes": "Demonstrated cessation of type 2 VDPV environmental circulation in surveyed urban governorates."
+    }
+  ],
+  "human_cofactors_and_ve": [],
+  "case_line_lists": [
+    {
+      "case_id": "eg_cvdpv2_01_giza_88",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Giza/88",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported (many patients in series unimmunized with no recent OPV exposure)",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Giza",
+        "specimen_date": "1988-09-07",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_02_qalyubiya_88_1",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Qalyubiya/88-1",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Qalyubiya",
+        "specimen_date": "1988-09-22",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_03_qalyubiya_88_2",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Qalyubiya/88-2",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Qalyubiya",
+        "specimen_date": "1988-10-29",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_04_menufiya_89_1",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Menufiya/89-1",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Menufiya",
+        "specimen_date": "1989-04-16",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_05_cairo_89",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Cairo/89",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Cairo",
+        "specimen_date": "1989-06-08",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_06_giza_89",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Giza/89",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Giza",
+        "specimen_date": "1989-09-14",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_07_menufiya_89_2",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Menufiya/89-2",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Menufiya",
+        "specimen_date": "1989-09-28",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_08_qalyubiya_89",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Qalyubiya/89",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Qalyubiya",
+        "specimen_date": "1989-11-20",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_09_fayyum_90_1",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Fayyum/90-1",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Fayyum",
+        "specimen_date": "1990-01-06",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_10_qalyubiya_90_1",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Qalyubiya/90-1",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Qalyubiya",
+        "specimen_date": "1990-02-05",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_11_qalyubiya_90_2",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Qalyubiya/90-2",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Qalyubiya",
+        "specimen_date": "1990-06-26",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_12_giza_90_1",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Giza/90-1",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Giza",
+        "specimen_date": "1990-06-26",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_13_giza_90_2",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Giza/90-2",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Giza",
+        "specimen_date": "1990-08-08",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_14_giza_90_3",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Giza/90-3",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Giza",
+        "specimen_date": "1990-08-30",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_15_giza_90_4",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Giza/90-4",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Giza",
+        "specimen_date": "1990-09-12",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_16_qalyubiya_90_3",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Qalyubiya/90-3",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Qalyubiya",
+        "specimen_date": "1990-11-11",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_17_qalyubiya_90_4",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Qalyubiya/90-4",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Qalyubiya",
+        "specimen_date": "1990-11-24",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_18_egy_91_1",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "EGY/91-1",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1 legend, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "unrecorded",
+        "specimen_date": "1991-04-04",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case; source governorate not recorded."
+    },
+    {
+      "case_id": "eg_cvdpv2_19_egy_91_2",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "EGY/91-2",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1 legend, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "unrecorded",
+        "specimen_date": "1991-06-13",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case; source governorate not recorded."
+    },
+    {
+      "case_id": "eg_cvdpv2_20_giza_91_1",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Giza/91-1",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Giza",
+        "specimen_date": "1991-10-18",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_21_beni_suef_91",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Beni Suef/91",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Beni Suef",
+        "specimen_date": "1991-10-30",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_22_giza_91_2",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Giza/91-2",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Giza",
+        "specimen_date": "1991-11-27",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_23_sharqiya_92",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Sharqiya/92",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; text PDF p. 3 (J. Virol. pp. 8367-8368)",
+      "extra": {
+        "governorate": "Sharqiya",
+        "specimen_date": "1992",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case; exact day and month of specimen collection in 1992 not known."
+    },
+    {
+      "case_id": "eg_cvdpv2_24_minya_92",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Minya/92",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; text PDF pp. 3, 6-7 (J. Virol. pp. 8367-8368, 8370-8371)",
+      "extra": {
+        "governorate": "Minya",
+        "specimen_date": "1992",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case from southern Egypt; exact day and month of specimen collection in 1992 not known."
+    },
+    {
+      "case_id": "eg_cvdpv2_25_beni_suef_92_1",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Beni Suef/92-1",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Beni Suef",
+        "specimen_date": "1992-08-08",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_26_beni_suef_92_2",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Beni Suef/92-2",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Beni Suef",
+        "specimen_date": "1992-10-10",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_27_beni_suef_92_3",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Beni Suef/92-3",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Beni Suef",
+        "specimen_date": "1992-11-02",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_28_beni_suef_92_4",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Beni Suef/92-4",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Beni Suef",
+        "specimen_date": "1992-11-10",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_29_beni_suef_92_5",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Beni Suef/92-5",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4 (J. Virol. p. 8368)",
+      "extra": {
+        "governorate": "Beni Suef",
+        "specimen_date": "1992-11-19",
+        "contributor": "TN"
+      },
+      "notes": "Clinically confirmed paralytic polio case."
+    },
+    {
+      "case_id": "eg_cvdpv2_30_beni_suef_93",
+      "setting_id": "eg_1988_1993_cvdpv2_endemic",
+      "case_label_raw": "Beni Suef/93",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "not individually reported",
+      "isolated_serotype": "cVDPV2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; text PDF p. 8 (J. Virol. pp. 8368, 8372)",
+      "extra": {
+        "governorate": "Beni Suef",
+        "specimen_date": "1993-02-09",
+        "paralysis_onset_month": "1993-02",
+        "contributor": "TN"
+      },
+      "notes": "Final detected cVDPV2 paralytic polio case in Egypt (onset February 1993, specimen 9 February 1993)."
+    },
+    {
+      "case_id": "eg_afp_opvl_01_aswan_95",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "case_label_raw": "Aswan/95",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "vaccine_history": "not reported",
+      "isolated_serotype": "Sabin2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Aswan",
+        "specimen_date": "1995-07-02",
+        "category_table1": "OPV-L",
+        "contributor": "TN"
+      },
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+    },
+    {
+      "case_id": "eg_afp_opvl_02_behaira_97",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "case_label_raw": "Behaira/97",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "vaccine_history": "not reported",
+      "isolated_serotype": "Sabin2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Behaira",
+        "specimen_date": "1997-11-07",
+        "category_table1": "OPV-L",
+        "contributor": "TN"
+      },
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+    },
+    {
+      "case_id": "eg_afp_opvl_03_beni_suef_98",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "case_label_raw": "Beni Suef/98",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "vaccine_history": "not reported",
+      "isolated_serotype": "Sabin2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Beni Suef",
+        "specimen_date": "1998-01-22",
+        "category_table1": "OPV-L",
+        "contributor": "TN"
+      },
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+    },
+    {
+      "case_id": "eg_afp_opvl_04_giza_98",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "case_label_raw": "Giza/98",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "vaccine_history": "not reported",
+      "isolated_serotype": "Sabin2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Giza",
+        "specimen_date": "1998-01-27",
+        "category_table1": "OPV-L",
+        "contributor": "TN"
+      },
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+    },
+    {
+      "case_id": "eg_afp_opvl_05_alexandria_98",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "case_label_raw": "Alexandria/98",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "vaccine_history": "not reported",
+      "isolated_serotype": "Sabin2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Alexandria",
+        "specimen_date": "1998-07-02",
+        "category_table1": "OPV-L",
+        "contributor": "TN"
+      },
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+    },
+    {
+      "case_id": "eg_afp_opvl_06_sohag_00",
+      "setting_id": "eg_1995_2002_post_cvdpv2_surveillance",
+      "case_label_raw": "Sohag/00",
+      "age_label_raw": "not reported",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "vaccine_history": "not reported",
+      "isolated_serotype": "Sabin2",
+      "is_primary_extract": "TRUE",
+      "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5 (J. Virol. pp. 8368-8369)",
+      "extra": {
+        "governorate": "Sohag",
+        "specimen_date": "2000-07-24",
+        "category_table1": "OPV-L",
+        "contributor": "LEB"
+      },
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+    }
+  ],
+  "animal_and_molecular_phenotypes": [],
+  "source_discrepancies": [
+    {
+      "disc_id": "yang2003_disc_01_gov_count",
+      "evidence_unit_id": "eg_national_1983_1993_cvdpv2",
+      "target_table": "study_settings",
+      "target_row_id": "eg_1988_1993_cvdpv2_endemic",
+      "discrepancy_type": "abstract_vs_body_conflict",
+      "printed_value": "seven governorates of Egypt (Abstract, PDF p. 2 / J. Virol. p. 8366)",
+      "recomputed_or_alt_value": "8 named governorates across 28 mapped cVDPV2 cases in Table 1 and Fig. 1 (Giza 8, Qalyubiya 7, Beni Suef 7, Menufiya 2, Cairo 1, Fayyum 1, Sharqiya 1, Minya 1) plus 2 cases with unrecorded governorate (EGY/91-1, EGY/91-2)",
+      "resolution_status": "open_check_needed",
+      "locator": "Abstract PDF p. 2 (p. 8366) vs Table 1 PDF p. 4 (p. 8368) and Fig. 1 PDF p. 5 (p. 8369)",
+      "notes": "Abstract states 30 cases were found in seven governorates, whereas Table 1 isolate prefixes and Fig. 1 map circles place the 28 geographically recorded cases across eight distinct governorates (Cairo and Giza may have been counted together as Greater Cairo in the abstract). Also note Fig. 1 map graphic prints SK for Sharqiya while Fig. 1 legend defines SQ."
+    }
+  ],
+  "notes": "Strictly epidemiological and public-health surveillance extraction of Egypt endemic cVDPV2 circulation (30 confirmed paralytic cases collected 1988-1993; estimated circulation circa 1983-1993) and post-1993 AFP/environmental surveillance follow-up (1995-2002). Laboratory characterization subsections are intentionally omitted per epidemiological extraction scope. Primary standalone record for eg_national_1983_1993_cvdpv2; nathanson_2010_epidemiology_deconstructed holds only a secondary review table row (is_primary_extract=FALSE)."
+}

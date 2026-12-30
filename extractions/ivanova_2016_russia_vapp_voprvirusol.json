@@ -392,7 +392,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.4-5,Table 3 (j.pp.12-13)",
-      "notes": "Printed: 1 case per 1.9M distributed OPV doses (28M / 15 = 1.87M)."
+      "notes": "Printed: 1 case per 1.9M distributed OPV doses (28M / 15 = 1.87M).",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ru_06_07_vapp_births",
@@ -417,7 +418,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 3 (j.p.13)",
-      "notes": "Printed: 4.9 per 1M newborns (4.2 rVAPP, 0.7 cVAPP; Table 3 also prints 0.7 for dose-1 rVAPP, see discrepancy)."
+      "notes": "Printed: 4.9 per 1M newborns (4.2 rVAPP, 0.7 cVAPP; Table 3 also prints 0.7 for dose-1 rVAPP, see discrepancy).",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ru_06_07_rvapp_births",
@@ -496,7 +498,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 3 (j.p.13)",
-      "notes": "Printed: 1 case per 4.9M distributed OPV doses (72.8M / 15 = 4.85M)."
+      "notes": "Printed: 1 case per 4.9M distributed OPV doses (72.8M / 15 = 4.85M).",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ru_08_13_vapp_births",
@@ -521,7 +524,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 3 (j.p.13)",
-      "notes": "Printed: 1.4 per 1M newborns (0.2 rVAPP, 0.2 dose-1 rVAPP, 1.2 cVAPP)."
+      "notes": "Printed: 1.4 per 1M newborns (0.2 rVAPP, 0.2 dose-1 rVAPP, 1.2 cVAPP).",
+      "is_canonical_partition": "FALSE"
     },
     {
       "obs_id": "ru_08_13_rvapp_births",
@@ -600,7 +604,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.5 (j.p.13)",
-      "notes": "Secondary citation of Ref 8: 9.3/1M newborns (6.7 rVAPP, 5.4 dose-1 rVAPP, 2.6 cVAPP); 1 per 1.6M distributed OPV doses. PV3 53% overall, 56% rVAPP, 43% cVAPP."
+      "notes": "Secondary citation of Ref 8: 9.3/1M newborns (6.7 rVAPP, 5.4 dose-1 rVAPP, 2.6 cVAPP); 1 per 1.6M distributed OPV doses. PV3 53% overall, 56% rVAPP, 43% cVAPP.",
+      "is_canonical_partition": "FALSE"
     }
   ],
   "human_serology": [
@@ -615,7 +620,7 @@
       "age_label_raw": "rVAPP patients",
       "age_min_yr": "NA",
       "age_max_yr": "NA",
-      "row_granularity": "nested_subcohort",
+      "row_granularity": "atomic_stratum",
       "subcohort_label": "rvapp_paired_sera",
       "n_event": 8,
       "n_tested": 10,
@@ -637,7 +642,7 @@
       "age_label_raw": "rVAPP single-type isolate",
       "age_min_yr": "NA",
       "age_max_yr": "NA",
-      "row_granularity": "nested_subcohort",
+      "row_granularity": "atomic_stratum",
       "subcohort_label": "rvapp_single_pv_isolate",
       "n_event": 3,
       "n_tested": 4,

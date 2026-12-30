@@ -81,7 +81,7 @@
       "age_max_yr": 16,
       "sex_stratum": "all",
       "dose_stratum": "CHAT_dose_1",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
       "cases_n": 0,
       "deaths_n": 0,
@@ -92,7 +92,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.733",
       "visual_verified": "TRUE",
-      "notes": "Wyszkow pilot Oct 1958; pop 8,716; 95% target coverage; no symptoms"
+      "notes": "Wyszkow pilot Oct 1958; pop 8,716; 95% target coverage; no symptoms",
+      "is_canonical_partition": "FALSE"
     }
   ],
   "human_serology": [

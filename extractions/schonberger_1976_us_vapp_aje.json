@@ -1374,15 +1374,21 @@
       "cofactor_domain": "onset_interval_days",
       "stratum_label": "Contact onset <=30 d: household (79% of 30) vs non-household (5/12)",
       "clinical_endpoint": "residual_paralysis_60d",
-      "contrast_design": "cohort_denominator",
+      "contrast_design": "case_only_split",
       "cases_exposed": 24,
-      "n_exposed_or_controls": 30,
+      "n_exposed_or_controls": "NA",
       "cases_unexposed": 5,
-      "n_unexposed_or_controls": 12,
+      "n_unexposed_or_controls": "NA",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.205",
-      "notes": "Text p.205 prints 79% of 30 household contacts (23/30=76.7%, 24/30=80.0%; see disc_s76_hh_79pct_of_30) vs 5/12 (41.7%) non-household contacts became ill <=30 d after recipient vaccination (p<0.05 chi-square)."
+      "notes": "Text p.205 prints 79% of 30 household contacts (23/30=76.7%, 24/30=80.0%; see disc_s76_hh_79pct_of_30) vs 5/12 (41.7%) non-household contacts became ill <=30 d after recipient vaccination (p<0.05 chi-square).",
+      "extra": {
+        "hh_contact_cases_total": 30,
+        "hh_gt30d_cases": 6,
+        "nonhh_contact_cases_total": 12,
+        "nonhh_gt30d_cases": 7
+      }
     },
     {
       "exp_id": "s76_cof_cont_t3_interval_4_20",
@@ -1436,15 +1442,21 @@
       "cofactor_domain": "prior_heterotypic_ab",
       "stratum_label": "Contact PV3 incriminated when source recipient previously ingested all 3 OPV types (6/7) vs not (3/13)",
       "clinical_endpoint": "residual_paralysis_60d",
-      "contrast_design": "cohort_denominator",
+      "contrast_design": "case_only_split",
       "cases_exposed": 6,
-      "n_exposed_or_controls": 7,
+      "n_exposed_or_controls": "NA",
       "cases_unexposed": 3,
-      "n_unexposed_or_controls": 13,
+      "n_unexposed_or_controls": "NA",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.207",
-      "notes": "p<0.025; 22 contact cases excluded (no single PV type incriminated or recipient vaccination history unreported)."
+      "notes": "p<0.025; 22 contact cases excluded (no single PV type incriminated or recipient vaccination history unreported).",
+      "extra": {
+        "prior_all3_contact_cases_total": 7,
+        "prior_all3_non_pv3_cases": 1,
+        "not_all3_contact_cases_total": 13,
+        "not_all3_non_pv3_cases": 10
+      }
     },
     {
       "exp_id": "s76_cof_cont_adult_vs_child_hh",
@@ -1453,15 +1465,21 @@
       "cofactor_domain": "household_size",
       "stratum_label": "Household contact share: adults (23/24) vs children (7/18)",
       "clinical_endpoint": "residual_paralysis_60d",
-      "contrast_design": "cohort_denominator",
+      "contrast_design": "case_only_split",
       "cases_exposed": 23,
-      "n_exposed_or_controls": 24,
+      "n_exposed_or_controls": "NA",
       "cases_unexposed": 7,
-      "n_unexposed_or_controls": 18,
+      "n_unexposed_or_controls": "NA",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.207",
-      "notes": "Sum check: 23+7=30 household, 1+11=12 non-household, total 42. Household cases were associated with recipients <1 yr significantly more often than non-household cases (p<0.05)."
+      "notes": "Sum check: 23+7=30 household, 1+11=12 non-household, total 42. Household cases were associated with recipients <1 yr significantly more often than non-household cases (p<0.05).",
+      "extra": {
+        "adult_contact_cases_total": 24,
+        "adult_nonhh_cases": 1,
+        "child_contact_cases_total": 18,
+        "child_nonhh_cases": 11
+      }
     },
     {
       "exp_id": "s76_cof_rec_post64_ipv0",
@@ -1470,15 +1488,19 @@
       "cofactor_domain": "ipv_doses",
       "stratum_label": "Recipient cases since July 1964: 0 prior IPV (19/22) vs >=3 prior IPV (0/22)",
       "clinical_endpoint": "residual_paralysis_60d",
-      "contrast_design": "cohort_denominator",
+      "contrast_design": "case_only_split",
       "cases_exposed": 19,
-      "n_exposed_or_controls": 22,
+      "n_exposed_or_controls": "NA",
       "cases_unexposed": 0,
-      "n_unexposed_or_controls": 22,
+      "n_unexposed_or_controls": "NA",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.204",
-      "notes": "Of 22 recipient cases since July 1964, 19 had 0 IPV (3 within 30 d of 2nd TOPV dose) and 0 had >=3 IPV."
+      "notes": "Of 22 recipient cases since July 1964, 19 had 0 IPV (3 within 30 d of 2nd TOPV dose) and 0 had >=3 IPV.",
+      "extra": {
+        "total_recipient_cases_post1964_n": 22,
+        "other_cases_n": 3
+      }
     }
   ],
   "case_line_lists": [
