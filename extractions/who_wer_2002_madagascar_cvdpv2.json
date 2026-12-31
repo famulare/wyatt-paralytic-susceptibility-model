@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.5",
+  "source_id": "who_wer_2002_madagascar_cvdpv2",
+  "pdf_sha256": "cfe85d950d28955775823d12bb6988f4558122ee7d73358976b2717f17c19b99",
+  "pdf_page_count": 2,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "who_wer_2002_madagascar_cvdpv2_s1",
+      "evidence_unit_id": "mg_south_2001_2005_cvdpv2",
+      "visual_verified": "TRUE",
+      "geography": "Toalgnaro district, Toliara province, Madagascar",
+      "country_iso3": "MDG",
+      "year_start": 2002,
+      "year_end": 2002,
+      "setting_type": "national_surveillance",
+      "locator": "pp. 241–242",
+      "viral_regime": "cVDPV",
+      "dominant_serotypes": "cVDPV2",
+      "case_definition_summary": "AFP surveillance, paralytic cases with type 2 vaccine-derived isolates. Circulation considered provisional.",
+      "extra": {
+        "national_opv3_pct_1999_under_one": 37,
+        "national_nonpolio_afp_rate_per_100k_under15_2001": 0.4
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "who_wer_2002_madagascar_cvdpv2_obs1",
+      "locator": "p. 241 opening paragraph",
+      "setting_id": "who_wer_2002_madagascar_cvdpv2_s1",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "age_label_raw": "Children",
+      "row_granularity": "atomic_stratum",
+      "cases_n": 4,
+      "clinical_endpoint": "afp_confirmed_polio",
+      "serotype_stratum": "cVDPV2",
+      "is_canonical_partition": "TRUE",
+      "denominator_type": "case_only_no_denom",
+      "notes": "Onsets 21 March–12 April. None fully vaccinated. Early cluster within the wider southern Madagascar evidence unit."
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "who_wer_2002_madagascar_cvdpv2_viro1",
+      "locator": "p. 241 opening paragraph",
+      "setting_id": "who_wer_2002_madagascar_cvdpv2_s1",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "age_label_raw": "Children",
+      "row_granularity": "atomic_stratum",
+      "target_agent": "cVDPV2",
+      "n_positive": 4,
+      "metric_type": "positive_case_isolates",
+      "specimen_type": "stool_or_throat_clinical",
+      "timing_relative_to_outbreak": "acute",
+      "notes": "Cases with isolates, specimen matrix unspecified. Sequencing showed drift and recombination with non-polio enteroviruses. Circulation under investigation."
+    }
+  ]
+}

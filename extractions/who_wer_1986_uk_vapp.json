@@ -1,0 +1,79 @@
+{
+  "schema_version": "2.5",
+  "source_id": "who_wer_1986_uk_vapp",
+  "pdf_sha256": "f54d6804e8d139f5d0c4c68d1f5d8b759f3657ff3f5ad187b36a1eae9d4bc3ed",
+  "pdf_page_count": 1,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "gb86wer_s",
+      "evidence_unit_id": "gb_national_1965_1991_vapp",
+      "country_iso3": "GBR",
+      "geography": "United Kingdom",
+      "year_start": 1986,
+      "year_end": 1986,
+      "setting_type": "vapp_registry",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "PV3",
+      "visual_verified": "TRUE",
+      "locator": "p.1 UK report and editorial note",
+      "case_definition_summary": "Known contact with onset 7–60 days after OPV in vaccinee.",
+      "notes": "Individual notification within national surveillance period. Editorial continuation cropped. No intratypic result shown."
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "setting_id": "gb86wer_s",
+      "locator": "p.1 UK report and editorial note",
+      "age_label_raw": "23 years",
+      "is_primary_extract": "FALSE",
+      "obs_id": "gb86wer_c1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "bulbar_or_bulbospinal",
+      "denominator_type": "case_only_no_denom",
+      "serotype_stratum": "PV3",
+      "cases_n": 1,
+      "notes": "Likely overlaps the single 1986 contact in Joce et al. 1992, England and Wales. Exact person linkage uncertain. Do not add to national counts.",
+      "sex_stratum": "male",
+      "vapp_exposure_class": "contact",
+      "age_min_yr": 23,
+      "age_max_yr": 23
+    }
+  ],
+  "case_line_lists": [
+    {
+      "setting_id": "gb86wer_s",
+      "locator": "p.1 UK report and editorial note",
+      "age_label_raw": "23 years",
+      "is_primary_extract": "TRUE",
+      "case_id": "gb86wer_l1",
+      "case_label_raw": "Father of 7-month-old vaccinee",
+      "age_yr": 23,
+      "sex_stratum": "male",
+      "clinical_endpoint": "bulbar_or_bulbospinal",
+      "vapp_exposure_class": "contact",
+      "isolated_serotype": "PV3",
+      "onset_interval_days": "47",
+      "vaccine_history": "Unimmunized. Son received first OPV dose 27 January 1986.",
+      "residual_outcome": "Gradual improvement after 24 hours on ventilator",
+      "notes": "Onset 13 March 1986. Type 3 isolated from stool."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "gb86wer_d1",
+      "discrepancy_type": "typographical_error",
+      "target_table": "case_line_lists",
+      "target_row_id": "gb86wer_l1",
+      "evidence_unit_id": "gb_national_1965_1991_vapp",
+      "printed_value": "47 days",
+      "recomputed_or_alt_value": "45 elapsed days",
+      "resolution_status": "open_check_needed",
+      "locator": "p.1 UK report and editorial note",
+      "notes": "27 January to 13 March 1986. Both intervals meet the definition."
+    }
+  ]
+}

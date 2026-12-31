@@ -248,6 +248,7 @@ WPV1 (typed in Wood 1953),1,0,0,WPV,FALSE,typed in Wood 1953
 WPV1 (with ECHO-19 co-circulation),1,0,0,WPV,FALSE,with ECHO-19 co-circulation
 WPV1 and WPV3,1,0,1,WPV,FALSE,NA
 "WPV1, PV2, PV3",1,1,1,WPV,FALSE,NA
+"WPV1, VDPV2",1,1,0,VDPV;WPV,FALSE,NA
 "WPV1, WPV2, WPV3",1,1,1,WPV,FALSE,NA
 "WPV1, WPV2, WPV3 (+ Coxsackie A7 / ""type IV"")",1,1,1,WPV,FALSE,"+ Coxsackie A7 / ""type IV"""
 "WPV1, WPV2, WPV3 (+ VDPV)",1,1,1,VDPV;WPV,FALSE,+ VDPV
@@ -278,6 +279,8 @@ WPV1; WPV2; WPV3 (and NPEV),1,1,1,WPV,FALSE,and NPEV
 WPV1; WPV2; WPV3; cVDPV1; cVDPV2; cVDPV3,1,1,1,WPV;cVDPV,FALSE,NA
 WPV1; WPV3,1,0,1,WPV,FALSE,NA
 WPV1; WPV3; cVDPV2,1,1,1,WPV;cVDPV,FALSE,NA
+WPV1; cVDPV (type unspecified),1,0,0,WPV;cVDPV,TRUE,cVDPV serotype unspecified in source
+WPV1; cVDPV2,1,1,0,WPV;cVDPV,FALSE,NA
 "WPV1–3, Sabin PV1–3",1,1,1,Sabin;WPV,FALSE,NA
 "WPV1–3, cVDPV",1,1,1,WPV;cVDPV,FALSE,NA
 WPV2,0,1,0,WPV,FALSE,NA
@@ -303,6 +306,7 @@ all_PV_untyped (authors assume mostly PV1),1,0,0,NA,TRUE,authors assume mostly P
 all_PV_untyped (serotypes not stratified in paper),0,0,0,NA,TRUE,serotypes not stratified in paper
 all_PV_untyped in Peart 1949 (PV1 typed in companion Wood et al. 1953),1,0,0,NA,TRUE,PV1 typed in companion Wood et al. 1953
 cVDPV (DRC 2021–2023 outbreaks),0,0,0,cVDPV,TRUE,DRC 2021–2023 outbreaks
+cVDPV (type unspecified),0,0,0,cVDPV,TRUE,cVDPV serotype unspecified in source
 cVDPV1,1,0,0,cVDPV,FALSE,NA
 "cVDPV1, PV1",1,0,0,cVDPV,FALSE,NA
 "cVDPV1, aVDPV1, aVDPV2, aVDPV3",1,1,1,aVDPV;cVDPV,FALSE,NA
