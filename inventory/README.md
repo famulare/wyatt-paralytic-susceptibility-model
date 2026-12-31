@@ -1,5 +1,7 @@
 # What can the evidence explorer show?
 
+[Pre-prototype assessment of measurement semantics](measurement-audit.md) · [Age encodings](age_encodings.csv) · [Screen results](semantics.csv)
+
 Inventory of the compiled collection at [90d3bc4](https://github.com/famulare/wyatt-paralytic-susceptibility-model/tree/90d3bc4/data), following the [explorer design](../evidence-explorer-design.md). Counts describe this repository's coverage. They do not measure the amount or quality of independent scientific evidence.
 
 **Start with age.** A scientist can ask “How often were people of each age paralyzed?” and “How old were the people who became paralyzed?” The two questions lead to different figures, sometimes in the same literature. The first prototype should make the difference obvious before anyone opens a tooltip. Then follow a point back to the study and see what else the investigators measured.
