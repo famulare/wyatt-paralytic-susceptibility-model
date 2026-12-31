@@ -1,0 +1,23 @@
+{
+  "series": {
+    "southern_cone": {
+      "table": "human_clinical_rates",
+      "basis": "Tables 1–13. Preserve cumulative under-age cutoffs as overlapping intervals. All means total in the reported frame.",
+      "ages": {
+        "20+": "[20, ∞)",
+        "<1": "[0, 1)",
+        "<10": "[0, 10)",
+        "<13": "[0, 13)",
+        "<15": "[0, 15)",
+        "<2": "[0, 2)",
+        "<20": "[0, 20)",
+        "<25": "[0, 25)",
+        "<3": "[0, 3)",
+        "<30": "[0, 30)",
+        "<5": "[0, 5)",
+        "all": "total"
+      }
+    }
+  },
+  "deferred": "Period boundaries differ across countries. Do not equate cumulative shares with exclusive bins or assign common denominators."
+}

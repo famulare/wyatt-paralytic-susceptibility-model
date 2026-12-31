@@ -1,0 +1,94 @@
+{
+  "deferred": "Leave GMT population unresolved beyond Table 1 and defer discussion estimates and secondary comparisons. Zero glyphs in the added series remain unverified.",
+  "series": {
+    "moscow": {
+      "table": "human_serology",
+      "basis": "Survey ages by year. Table 1 footnote a per sero_10. GMT among antibody-positive children only.",
+      "where": {
+        "locator": [
+          "p.318 Table 1"
+        ]
+      },
+      "ages": {
+        "1": "single [1, 2)",
+        "2": "single [2, 3)",
+        "3": "single [3, 4)",
+        "4": "single [4, 5)",
+        "5": "single [5, 6)",
+        "6": "single [6, 7)",
+        "7": "single [7, 8)",
+        "8": "single [8, 9)",
+        "9": "single [9, 10)",
+        "10": "single [10, 11)",
+        "11": "single [11, 12)",
+        "12": "single [12, 13)",
+        "13": "single [13, 14)",
+        "14": "single [14, 15)",
+        "15": "single [15, 16)",
+        "Total": "total"
+      },
+      "time": "survey",
+      "fields": {
+        "n_tested": {
+          "origin": "printed"
+        },
+        "reported_pct": {
+          "origin": "printed",
+          "basis": "surveyed_children",
+          "size": "n_tested"
+        },
+        "gmt": {
+          "origin": "printed",
+          "unit": "reciprocal_titer",
+          "basis": "antibody_positive_children",
+          "size": "unknown"
+        },
+        "n_event": {
+          "origin": "printed"
+        }
+      },
+      "reference": "sampling"
+    },
+    "moscow_followup": {
+      "table": "human_serology",
+      "basis": "Tables 3–5. Single years plus 6–11 completed months, survey-specific totals. Assays differ. Do not import the Table 1 positive-only footnote. Reciprocal GMT in Tables 4 and 5 only. Table 3 log2 values remain in extra_json.",
+      "reference": "sampling",
+      "time": "survey",
+      "where": {
+        "locator": [
+          "p.321 Table 3",
+          "p.322 Table 4",
+          "p.327 Table 5"
+        ]
+      },
+      "ages": {
+        "1": "single [1, 2)",
+        "10": "single [10, 11)",
+        "11": "single [11, 12)",
+        "12": "single [12, 13)",
+        "13": "single [13, 14)",
+        "14": "single [14, 15)",
+        "15": "single [15, 16)",
+        "2": "single [2, 3)",
+        "3": "single [3, 4)",
+        "4": "single [4, 5)",
+        "5": "single [5, 6)",
+        "6": "single [6, 7)",
+        "6–11 months": "months [6, 12)",
+        "7": "single [7, 8)",
+        "8": "single [8, 9)",
+        "9": "single [9, 10)",
+        "Total": "total"
+      },
+      "fields": {
+        "reported_pct": {
+          "origin": "printed_nonzero"
+        },
+        "gmt": {
+          "origin": "printed",
+          "unit": "reciprocal_titer"
+        }
+      }
+    }
+  }
+}

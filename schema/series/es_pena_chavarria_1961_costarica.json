@@ -1,0 +1,18 @@
+{
+  "series": {
+    "costa_rica": {
+      "table": "human_clinical_rates",
+      "basis": "Table 5 age shares. Retain literal >15 as unresolved because it follows 5–14. Other tables labeled all are totals within their reported populations.",
+      "ages": {
+        "1-4": "[1, 5)",
+        "5-14": "[5, 15)",
+        "<1": "[0, 1)",
+        "<11": "[0, 11)",
+        ">11": "unresolved",
+        ">15": "unresolved",
+        "all": "total"
+      }
+    }
+  },
+  "deferred": "The age 11 and 15 boundaries, mixed register coverage and derived denominators require further checks."
+}

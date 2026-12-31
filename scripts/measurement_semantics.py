@@ -48,15 +48,6 @@ FIELDS = {
 NA = "not_applicable"
 UN = "unresolved"
 TABLES = ("measurement_context", "measurement_value")
-RULES = {
-    "peart": CLIN,
-    "winston": CLIN,
-    "winston_serology": SERO,
-    "thrupp": CLIN,
-    "moscow": SERO,
-    "waldman": CLIN,
-    "morais": CLIN,
-}
 
 
 def present(x):
@@ -72,34 +63,167 @@ def fingerprint(rows, key):
     return hashlib.sha256(raw.encode()).hexdigest()
 
 
+def unique(items):
+    result = {}
+    for key, value in items:
+        if key in result:
+            raise ValueError(f"Duplicate key {key}")
+        result[key] = value
+    return result
+
+
+def read_json(path):
+    return json.loads(path.read_text(), object_pairs_hook=unique)
+
+
+def load_rules():
+    rules = {}
+    for path in sorted((SCHEMA / "series").glob("*.json")):
+        doc = read_json(path)
+        if set(doc) != {"deferred", "series"} or not doc["deferred"] or not doc["series"]:
+            raise ValueError(f"{path}: explain remaining scope")
+        for name, rule in doc["series"].items():
+            if not name or name in rules or "source" in rule:
+                raise ValueError(f"{path}: invalid or repeated series {name}")
+            rules[name] = dict(rule, source=path.stem)
+    return rules
+
+
 def selected(rows, rule, key):
+    where = rule.get("where", {})
     return [
         r
         for r in rows
         if r["source_id"] == rule["source"]
-        and r[key].startswith(rule["prefix"])
-        and (not rule["locator"] or r["locator"] == rule["locator"])
+        and r[key].startswith(rule.get("prefix", ""))
+        and rule.get("locator_contains", "") in r["locator"]
+        and all(r[k] in vs for k, vs in where.items())
     ]
 
 
-def assign(spec, tables, rules):
+def validate_rule(rule, rows, key):
+    allowed = {
+        "table",
+        "source",
+        "basis",
+        "prefix",
+        "locator_contains",
+        "where",
+        "ages",
+        "reference",
+        "time",
+        "fields",
+        "exceptions",
+    }
+    if set(rule) - allowed or not rule.get("basis") or not rows:
+        raise ValueError("malformed or empty series")
+    where = rule.get("where", {})
+    for k, vs in where.items():
+        if not isinstance(vs, list) or set(vs) != {r[k] for r in rows}:
+            raise ValueError(f"unused selector {k}")
+    labels = {r["age_label_raw"] for r in rows}
+    if "ages" in rule and set(rule["ages"]) != labels:
+        raise ValueError(f"unmatched age labels {labels ^ set(rule['ages'])}")
+    if "reference" in rule and "ages" not in rule:
+        raise ValueError("age reference requires ages")
+    if rule.get("time", "unknown") not in {
+        "unknown",
+        "year",
+        "period",
+        "survey",
+        "epidemic",
+        "person_time",
+        "observation_window",
+    }:
+        raise ValueError("unknown time basis")
+    if not (rule.get("ages") or rule.get("fields") or rule.get("time")):
+        raise ValueError("rule has no effect")
+    by_id = {r[key]: r for r in rows}
+    for row_id, fields in [(None, rule.get("fields", {})), *rule.get("exceptions", {}).items()]:
+        if row_id is not None and row_id not in by_id:
+            raise ValueError(f"unknown override {row_id}")
+        scope = rows if row_id is None else [by_id[row_id]]
+        if row_id is not None and not fields:
+            raise ValueError("empty override")
+        for field, op in fields.items():
+            applicable = [
+                r
+                for r in scope
+                if row_id is not None or field not in rule.get("exceptions", {}).get(r[key], {})
+            ]
+            if field not in FIELDS[rule["table"]] or not any(present(r[field]) for r in applicable):
+                raise ValueError(f"unused field: {field}")
+            if set(op) - {
+                "origin",
+                "unit",
+                "basis",
+                "size",
+                "printed_extra",
+                "sum",
+                "divisor",
+                "factor",
+                "places",
+            }:
+                raise ValueError(f"unknown field directive: {op}")
+            if ("size" in op) != ("basis" in op):
+                raise ValueError("declare size status with denominator basis")
+            if "unit" in op and (field, op["unit"]) not in {
+                ("gmt", "reciprocal_titer"),
+                ("denominator_value", "persons"),
+            }:
+                raise ValueError(f"invalid unit for {field}")
+            if "basis" in op and (
+                not op["basis"]
+                or field not in {"reported_pct", "gmt", "case_share_pct", "reported_rate_per_100k"}
+            ):
+                raise ValueError(f"invalid denominator for {field}")
+            origin = op.get("origin", UN)
+            if origin not in {
+                UN,
+                "printed",
+                "printed_nonzero",
+                "printed_or_dash",
+                "converted",
+                "ratio",
+                "subtotal",
+            }:
+                raise ValueError("unknown origin")
+            if ("factor" in op) != (origin == "converted") or ("sum" in op) != (origin == "subtotal"):
+                raise ValueError("unexpected conversion or sum")
+            if ("divisor" in op) != (origin == "ratio") or ("places" in op) != (origin == "ratio"):
+                raise ValueError("invalid arithmetic")
+            if "printed_extra" in op and origin not in {"converted", "ratio"}:
+                raise ValueError("invalid printed counterpart")
+            if origin == "converted" and "printed_extra" not in op:
+                raise ValueError("missing original unit or value")
+            if origin in {"printed_nonzero", "printed_or_dash"} and not any(
+                present(r[field]) and Decimal(r[field]) == 0 for r in applicable
+            ):
+                raise ValueError("unused zero interpretation")
+            if not op:
+                raise ValueError("empty field directive")
+
+
+def assign(spec, tables, rules, lock=None):
+    if lock is None:
+        lock = read_json(SCHEMA / "measurement_series.json")
+    if rules.keys() != lock.keys():
+        raise ValueError("series register differs from input lock")
     matched = {}
-    if rules.keys() != RULES.keys():
-        raise ValueError("Series definitions and declared profiles differ")
     for name, rule in rules.items():
         table = rule["table"]
-        if (
-            table != RULES[name]
-            or set(rule) != {"table", "source", "prefix", "locator", "basis", "sha256"}
-            or not rule["basis"]
-        ):
-            raise ValueError(f"{name}: malformed series rule")
+        if table not in (CLIN, SERO):
+            raise ValueError(f"{name}: unsupported series table")
         key = spec["tables"][table]["primary_key"]
         rows = selected(tables[table], rule, key)
-        if not rows or fingerprint(rows, key) != rule["sha256"]:
+        if not rows or fingerprint(rows, key) != lock[name]:
             raise ValueError(
                 f"{name}: reviewed series changed. Recheck source and selection before updating digest"
             )
+        try:
+            validate_rule(rule, rows, key)
+        except (ValueError, KeyError, TypeError) as exc:
+            raise ValueError(f"{name}: {exc}") from exc
         for r in rows:
             pair = table, r[key]
             if pair in matched:
@@ -146,45 +270,47 @@ def age(row, rule):
     label = row.get("age_label_raw", "NA")
     if "fig_pt_id" in row:
         return NA, NA, NA, None, None
-    if re.fullmatch(r"all ages|totals? \(all ages\)", label, re.IGNORECASE) or (
-        rule and (label == "Total" or label.startswith("all ages ("))
-    ):
+    if rule and "ages" in rule:
+        annotation = rule["ages"][label]
+        if annotation == "total":
+            return "total", NA, NA, None, None
+        if annotation in ("unknown", NA):
+            return annotation, annotation, annotation, None, None
+        if annotation != UN:
+            m = re.fullmatch(r"(?:(months|single) )?\[(\d+(?:\.\d+)?), (\d+(?:\.\d+)?|∞)\)", annotation)
+            if not m:
+                raise ValueError(f"Invalid half-open support: {annotation}")
+            unit = "months" if m[1] == "months" else "years"
+            scale = 12 if unit == "months" else 1
+            lo = float(m[2]) / scale
+            hi = None if m[3] == "∞" else float(m[3]) / scale
+            if hi is not None and hi <= lo:
+                raise ValueError("empty age interval")
+            kind = "open_upper" if hi is None else "interval"
+            if m[1] == "single":
+                if hi != lo + 1:
+                    raise ValueError("invalid single completed year")
+                kind = "single_age"
+            return kind, unit, rule.get("reference", "unknown"), lo, hi
+        return UN, "unknown", "unknown", None, None
+    if re.fullmatch(r"all ages|totals? \(all ages\)", label, re.IGNORECASE):
         return "total", NA, NA, None, None
-    if not rule:
-        if support := literal_age(label, row):
-            return support
-        if label.lower() == "not applicable":
-            return NA, NA, NA, None, None
-        if label.lower() in ("unknown", "age unspecified", "not reported", "unspecified"):
-            return "unknown", "unknown", "unknown", None, None
-        unit = "unknown"
-        if re.search(r"\b(yr|yrs|years?)\.?$", label, re.IGNORECASE):
-            unit = "years"
-        elif re.search(r"\b(mo|mos|months?)\.?$", label, re.IGNORECASE):
-            unit = "months"
-        known = any(present(row.get(k)) for k in ("age_label_raw", "age_min_yr", "age_max_yr", "age_yr"))
-        return UN if known else "unknown", unit, "unknown", None, None
-    ref = "sampling" if rule == "moscow" else "unknown"
-    if rule == "moscow":
-        n = int(label)
-        return "single_age", "years", ref, n, n + 1
-    if rule == "winston_serology" and label == "<1":
-        # Companion clinical row ws1948_par_lt1 documents the actual sampling range.
-        return "interval", "years", "unknown", 0.5, 1
-    if label.startswith(("<3 mo", "<6 mo")):
-        return "interval", "months", ref, 0, int(label[1]) / 12
-    if label in ("<1", "<1 yr"):
-        return "interval", "years", ref, 0, 1
-    if m := re.fullmatch(r"(\d+)-(\d+)(?: yr)?", label):
-        return "interval", "years", ref, int(m[1]), int(m[2]) + 1
-    if m := re.fullmatch(r"(\d+)(?:\+|\+ yr|-)", label):
-        return "open_upper", "years", ref, int(m[1]), None
-    if label == ">=15 yr":
-        return "open_upper", "years", ref, 15, None
-    raise ValueError(f"Unknown age group for {rule}: {label}")
+    if support := literal_age(label, row):
+        return support
+    if label.lower() == "not applicable":
+        return NA, NA, NA, None, None
+    if label.lower() in ("unknown", "age unspecified", "not reported", "unspecified"):
+        return "unknown", "unknown", "unknown", None, None
+    unit = "unknown"
+    if re.search(r"\b(yr|yrs|years?)\.?$", label, re.IGNORECASE):
+        unit = "years"
+    elif re.search(r"\b(mo|mos|months?)\.?$", label, re.IGNORECASE):
+        unit = "months"
+    known = any(present(row.get(k)) for k in ("age_label_raw", "age_min_yr", "age_max_yr", "age_yr"))
+    return UN if known else "unknown", unit, "unknown", None, None
 
 
-def measurement(table, row, field, rule, totals):
+def measurement(table, row, field, rule, totals, name):
     v = row[field]
     unit = FIELDS[table][field]
     kind = field
@@ -234,71 +360,67 @@ def measurement(table, row, field, rule, totals):
         kind = field + ":" + row["reported_effect_measure"]
         basis = status = UN
     if rule:
-        origin = "printed"
-        time = {
-            "peart": "epidemic",
-            "winston": "epidemic",
-            "winston_serology": "epidemic",
-            "moscow": "survey",
-            "thrupp": "year",
-            "waldman": "year",
-            "morais": "period",
-        }[rule]
-        extra = json.loads(row["extra_json"])
-        if rule == "peart":
-            if row["obs_id"] == "peart_t2_5plus":
-                origin = "calculated"
-                arithmetic = "sum Table II ages 5+"
-            if field == "denominator_value":
-                unit = "persons"
-            if field in ("reported_pct", "reported_rate_per_100k"):
-                origin = "calculated"
-                scale = 100 if field == "reported_pct" else 100000
-                arithmetic = f"{scale} * cases_n / denominator_value"
-                places = 2 if scale == 100 else 1
-                expected = Decimal(row["cases_n"]) * scale / Decimal(row["denominator_value"])
-                if abs(expected - Decimal(v)) > Decimal("0.5").scaleb(-places):
-                    raise ValueError(f"Unexpected Peart arithmetic: {row['obs_id']}")
-                if row["parent_obs_id"] == "peart_t2_total":
-                    original = str(extra["printed_case_pct_table_ii"])
-                    original_unit = "percent"
-        if rule == "winston" and field == "reported_rate_per_100k":
-            origin = "converted"
-            original = str(extra["printed_case_rate_per_1000"])
-            original_unit = "per_1000"
-            arithmetic = "100 * printed_case_rate_per_1000"
-            if Decimal(original) * 100 != Decimal(v):
-                raise ValueError("Rate conversion mismatch")
-        if rule == "winston" and field == "denominator_value":
-            unit = "persons"
-        if rule in ("moscow", "winston_serology") and field == "reported_pct":
-            basis = "surveyed_children" if rule == "moscow" else "baseline_antibody_negative"
-            size, status = row["n_tested"], "recorded"
-        if rule == "moscow" and field == "gmt":
-            unit = "reciprocal_titer"
-            basis, status = "antibody_positive_children", "unknown"
-        if rule in ("thrupp", "waldman") and field == "case_share_pct":
-            basis = "cases_with_specified_status" if rule == "thrupp" else "annual_cases"
-            size = totals[rule, row["clinical_endpoint"], row["obs_year_start"]]
-            status = "recorded"
-        if rule == "waldman":
-            if field == "reported_rate_per_100k":
-                basis, status = "resident_population", "not_reported"
-            if field in ("cases_n", "case_share_pct") and Decimal(v) == 0:
-                origin = "encoded_dash"
-        if rule == "morais" and field == "case_share_pct":
+        time = rule.get("time", time)
+        if time == "observation_window":
+            time = (
+                ("year" if row["obs_year_start"] == row["obs_year_end"] else "period")
+                if present(row["obs_year_start"]) and present(row["obs_year_end"])
+                else "unknown"
+            )
+        key = row.get("obs_id", row.get("sero_id"))
+        op = rule.get("exceptions", {}).get(key, {}).get(field, rule.get("fields", {}).get(field, {}))
+        origin = op.get("origin", UN)
+        unit = op.get("unit", unit)
+        if "basis" in op:
+            basis, status, size = op["basis"], op["size"], None
+            if status == "annual_total":
+                size = totals[name, row["clinical_endpoint"], row["obs_year_start"]]
+            elif status in ("n_tested", "denominator_value"):
+                size = row[status]
+            elif isinstance(status, int):
+                size = str(status)
+            elif status not in ("unknown", "not_reported", UN):
+                raise ValueError(f"invalid denominator {status}")
+            if size is not None:
+                if not present(size) or Decimal(size) <= 0:
+                    raise ValueError(f"{key}: missing or nonpositive size")
+                status = "recorded"
+        if "printed_extra" in op:
+            attr, original_unit = op["printed_extra"]
+            original = str(json.loads(row["extra_json"])[attr])
+            if not Decimal(original).is_finite():
+                raise ValueError("nonfinite printed value")
+        if origin == "converted":
+            arithmetic = f"{op['factor']} * {attr}"
+            if Decimal(original) * op["factor"] != Decimal(v):
+                raise ValueError(f"{key}: conversion mismatch")
+        if origin == "subtotal":
+            origin, arithmetic = "calculated", op["sum"]
+        if origin == "ratio":
             origin = "calculated"
-            arithmetic = "100 * cases_n / 141"
-            basis, status, size = "cases_2019_2020", "recorded", "141"
-            if abs(Decimal(row["cases_n"]) * 100 / 141 - Decimal(v)) > Decimal("0.05"):
-                raise ValueError("Case-share arithmetic mismatch")
+            scale = {"reported_pct": 100, "reported_rate_per_100k": 100000, "case_share_pct": 100}[field]
+            divisor = op["divisor"]
+            arithmetic = f"{scale} * cases_n / {divisor}"
+            denominator = Decimal(row[divisor] if divisor == "denominator_value" else divisor)
+            if denominator <= 0:
+                raise ValueError("nonpositive divisor")
+            expected = Decimal(row["cases_n"]) * scale / denominator
+            if abs(expected - Decimal(v)) > Decimal("0.5").scaleb(-op["places"]):
+                raise ValueError(f"{key}: arithmetic mismatch")
+        if origin == "printed_nonzero":
+            origin = UN if Decimal(v) == 0 else "printed"
+        if origin == "printed_or_dash":
+            origin = "encoded_dash" if Decimal(v) == 0 else "printed"
         if origin == "printed":
+            if row["value_provenance"] != "printed_verbatim":
+                raise ValueError(f"{key}: printed origin conflicts with row provenance")
             original, original_unit = v, unit
-        published = (
-            "numeric"
-            if original is not None
-            else ("dash" if origin == "encoded_dash" else "not_reported")
-        )
+        if origin != UN:
+            published = (
+                "numeric"
+                if original is not None
+                else ("dash" if origin == "encoded_dash" else "not_reported")
+            )
     return (
         v,
         unit,
@@ -317,13 +439,19 @@ def measurement(table, row, field, rule, totals):
 
 def compile_layer(spec, tables):
     """Build from the same validated rows used for CSV/SQLite, never a stale database."""
-    rules = json.loads((SCHEMA / "measurement_series.json").read_text())
+    rules = load_rules()
     matched = assign(spec, tables, rules)
     totals = {}
     for r in tables[CLIN]:
-        rule = matched.get((CLIN, r["obs_id"]))
-        if rule in ("thrupp", "waldman") and r["age_label_raw"].lower().startswith("all ages"):
-            key = rule, r["clinical_endpoint"], r["obs_year_start"]
+        name = matched.get((CLIN, r["obs_id"]))
+        if not name:
+            continue
+        rule = rules[name]
+        if (
+            any(op.get("size") == "annual_total" for op in rule.get("fields", {}).values())
+            and age(r, rule)[0] == "total"
+        ):
+            key = name, r["clinical_endpoint"], r["obs_year_start"]
             if key in totals or not present(r["cases_n"]):
                 raise ValueError(f"Invalid total for {key}")
             totals[key] = r["cases_n"]
@@ -332,7 +460,8 @@ def compile_layer(spec, tables):
         pk = spec["tables"][table]["primary_key"]
         for r in tables[table]:
             pair = table, r[pk]
-            rule = matched.get(pair)
+            name = matched.get(pair)
+            rule = rules.get(name)
             support = age(r, rule)
             contexts.append(
                 (
@@ -342,7 +471,7 @@ def compile_layer(spec, tables):
                     r["evidence_unit_id"],
                     r["locator"],
                     r.get("value_provenance"),
-                    rule,
+                    name,
                     r.get("age_label_raw"),
                     number(r.get("age_min_yr")),
                     number(r.get("age_max_yr")),
@@ -352,7 +481,7 @@ def compile_layer(spec, tables):
             )
             for field in fields:
                 if present(r[field]):
-                    values.append((*pair, field, *measurement(table, r, field, rule, totals)))
+                    values.append((*pair, field, *measurement(table, r, field, rule, totals, name)))
     return tuple(sorted(rows) for rows in (contexts, values))
 
 

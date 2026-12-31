@@ -1,0 +1,83 @@
+{
+  "deferred": "Outside the named tables, retain existing classifications pending source review.",
+  "series": {
+    "peart": {
+      "table": "human_clinical_rates",
+      "prefix": "peart_t2_",
+      "basis": "Table II, p.410. Completed years, 60- open. Printed percentages on age rows in extra. Total blank. 5+ is a computed subtotal.",
+      "ages": {
+        "0-4": "[0, 5)",
+        "10-14": "[10, 15)",
+        "15-19": "[15, 20)",
+        "20-24": "[20, 25)",
+        "25-29": "[25, 30)",
+        "30-34": "[30, 35)",
+        "35-39": "[35, 40)",
+        "40-44": "[40, 45)",
+        "45-49": "[45, 50)",
+        "50-54": "[50, 55)",
+        "55-59": "[55, 60)",
+        "5-9": "[5, 10)",
+        "5+ yr": "[5, ∞)",
+        "60-": "[60, ∞)",
+        "all ages": "total"
+      },
+      "time": "epidemic",
+      "fields": {
+        "cases_n": {
+          "origin": "printed"
+        },
+        "deaths_n": {
+          "origin": "printed"
+        },
+        "denominator_value": {
+          "origin": "printed",
+          "unit": "persons"
+        },
+        "reported_pct": {
+          "origin": "ratio",
+          "divisor": "denominator_value",
+          "places": 2,
+          "printed_extra": [
+            "printed_case_pct_table_ii",
+            "percent"
+          ]
+        },
+        "reported_rate_per_100k": {
+          "origin": "ratio",
+          "divisor": "denominator_value",
+          "places": 1
+        }
+      },
+      "exceptions": {
+        "peart_t2_total": {
+          "reported_pct": {
+            "origin": "ratio",
+            "divisor": "denominator_value",
+            "places": 2
+          }
+        },
+        "peart_t2_5plus": {
+          "cases_n": {
+            "origin": "subtotal",
+            "sum": "sum Table II ages 5+"
+          },
+          "deaths_n": {
+            "origin": "subtotal",
+            "sum": "sum Table II ages 5+"
+          },
+          "denominator_value": {
+            "origin": "subtotal",
+            "unit": "persons",
+            "sum": "sum Table II ages 5+"
+          },
+          "reported_pct": {
+            "origin": "ratio",
+            "divisor": "denominator_value",
+            "places": 2
+          }
+        }
+      }
+    }
+  }
+}

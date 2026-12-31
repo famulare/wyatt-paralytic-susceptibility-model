@@ -1,0 +1,69 @@
+{
+  "series": {
+    "kalwij_province": {
+      "table": "human_clinical_rates",
+      "basis": "Table 10 and Appendix III use sex pairs by completed age. Age 0 is under one. Keep 50 plus unknown separate. Count dashes need individual verification.",
+      "locator_contains": "Appendix III,",
+      "time": "year",
+      "ages": {
+        "0": "single [0, 1)",
+        "1-4": "[1, 5)",
+        "10-14": "[10, 15)",
+        "15-19": "[15, 20)",
+        "20-24": "[20, 25)",
+        "25-29": "[25, 30)",
+        "30-39": "[30, 40)",
+        "40-49": "[40, 50)",
+        "5-9": "[5, 10)",
+        "50+": "[50, ∞)",
+        "all": "total"
+      },
+      "fields": {
+        "cases_n": {
+          "origin": "printed_nonzero"
+        }
+      }
+    },
+    "kalwij_national": {
+      "table": "human_clinical_rates",
+      "basis": "Table 10 and Appendix III use sex pairs by completed age. Age 0 is under one. Keep 50 plus unknown separate. Count dashes need individual verification.",
+      "locator_contains": "Table 10,",
+      "time": "year",
+      "ages": {
+        "0": "single [0, 1)",
+        "1-4": "[1, 5)",
+        "10-14": "[10, 15)",
+        "15-19": "[15, 20)",
+        "20-24": "[20, 25)",
+        "25-29": "[25, 30)",
+        "30-39": "[30, 40)",
+        "40-49": "[40, 50)",
+        "5-9": "[5, 10)",
+        "50 e.o. en onbekend": "unresolved",
+        "all": "total"
+      },
+      "fields": {
+        "cases_n": {
+          "origin": "printed_nonzero"
+        }
+      }
+    },
+    "kalwij_rates": {
+      "table": "human_clinical_rates",
+      "basis": "Appendix IIb explicitly gives yearly provincial morbidity per 100,000. Preserve rate-only records; total population size unavailable here.",
+      "locator_contains": "Appendix IIb,",
+      "time": "year",
+      "ages": {
+        "all": "total"
+      },
+      "fields": {
+        "reported_rate_per_100k": {
+          "origin": "printed",
+          "basis": "resident_population",
+          "size": "not_reported"
+        }
+      }
+    }
+  },
+  "deferred": "Mixed oldest/unknown group stays unresolved. Other chapters include recruit cohorts, estimates and distinct geographical summaries. Zero glyphs in the added series remain unverified."
+}

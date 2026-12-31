@@ -107,13 +107,48 @@ class Semantics(unittest.TestCase):
         )
 
     def test_drift(self):
-        rules = json.loads((ms.SCHEMA / "measurement_series.json").read_text())
-        rules["peart"]["sha256"] = "bad"
+        rules = ms.load_rules()
+        locks = ms.read_json(ms.SCHEMA / "measurement_series.json")
+        locks["peart"] = "bad"
         with self.assertRaisesRegex(ValueError, "series changed"):
-            ms.assign(self.spec, self.tables, rules)
+            ms.assign(self.spec, self.tables, rules, locks)
+        locks["peart"] = locks["winston"]
         rules["peart"] = rules["winston"]
         with self.assertRaisesRegex(ValueError, "overlapping"):
-            ms.assign(self.spec, self.tables, rules)
+            ms.assign(self.spec, self.tables, rules, locks)
+
+    def test_series_support(self):
+        for key, expected in [
+            ("fox57_t2_age1_y56_mean", ("[1, 2)", "years", "age_in_1953")),
+            ("hill_1950_inoculation_bmj_obs10", ("[2, 3)", "months", "unknown")),
+            ("fr55_c524", ("[0, 0.5)", "months", "unknown")),
+            ("BS72_Y1961_1_2", ("[1, 2)", "years", "unknown")),
+        ]:
+            row = self.db.execute(
+                "SELECT interval_years,source_age_unit,age_reference FROM measurement_context WHERE row_key=?",
+                (key,),
+            ).fetchone()
+            self.assertEqual(tuple(row), expected, key)
+        self.assertEqual(self.cell("kw59_c100", "cases_n")["published_status"], "unresolved")
+        key = "it_santoro_1984_italy_sero_sero_14"
+        self.assertEqual(self.cell(key, "reported_pct")["denominator_size"], "225")
+        self.assertIsNone(self.cell(key, "gmt")["denominator_size"])
+
+    def test_invalid_annotations(self):
+        rule = ms.load_rules()["hill"]
+        rows = ms.selected(self.tables[ms.CLIN], rule, "obs_id")
+        for change, error in [
+            ({"ages": {}}, "unmatched age"),
+            ({"exceptions": {"absent": {"cases_n": {"origin": "printed"}}}}, "unknown override"),
+            ({"fields": {"cases_n": {"origin": "inferred"}}}, "unknown origin"),
+            ({"fields": {"cases_n": {"unit": "persons"}}}, "invalid unit"),
+            ({"time": "sometimes"}, "unknown time"),
+            ({"typo": True}, "malformed"),
+        ]:
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, error):
+                ms.validate_rule({**rule, **change}, rows, "obs_id")
+        with self.assertRaisesRegex(ValueError, "empty age"):
+            ms.age({"age_label_raw": "x"}, {"ages": {"x": "[3, 3)"}})
 
     def test_sql_constraints(self):
         with self.assertRaises(sqlite3.IntegrityError):

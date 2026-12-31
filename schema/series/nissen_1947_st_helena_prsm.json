@@ -1,0 +1,29 @@
+{
+  "series": {
+    "st_helena": {
+      "table": "human_clinical_rates",
+      "basis": "Tables 1 and 2 use five-year bands. Keep all, nonfatal and other outcome columns separate.",
+      "time": "epidemic",
+      "where": {
+        "locator": [
+          "16 Table 1",
+          "16 Table 2"
+        ]
+      },
+      "ages": {
+        "0–4": "[0, 5)",
+        "10–14": "[10, 15)",
+        "15–19": "[15, 20)",
+        "20–24": "[20, 25)",
+        "25–29": "[25, 30)",
+        "30–34": "[30, 35)",
+        "35–39": "[35, 40)",
+        "40–44": "[40, 45)",
+        "45–49": "[45, 50)",
+        "5–9": "[5, 10)",
+        "all": "total"
+      }
+    }
+  },
+  "deferred": "Retain possible arithmetic reconstruction of counts and other study summaries for review."
+}

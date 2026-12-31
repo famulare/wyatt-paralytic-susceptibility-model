@@ -1,0 +1,32 @@
+{
+  "deferred": "Outside the named tables, retain existing classifications pending source review.",
+  "series": {
+    "morais": {
+      "table": "human_clinical_rates",
+      "prefix": "ao_cvdpv2_20",
+      "basis": "Page 2. Two annual counts and calculated shares of 141 cases across 2019–20.",
+      "where": {
+        "locator": [
+          "p.2"
+        ]
+      },
+      "ages": {
+        "all ages (2019)": "total",
+        "all ages (2020)": "total"
+      },
+      "time": "period",
+      "fields": {
+        "case_share_pct": {
+          "origin": "ratio",
+          "basis": "cases_2019_2020",
+          "size": 141,
+          "divisor": 141,
+          "places": 1
+        },
+        "cases_n": {
+          "origin": "printed"
+        }
+      }
+    }
+  }
+}

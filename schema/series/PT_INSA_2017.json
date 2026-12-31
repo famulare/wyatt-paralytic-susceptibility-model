@@ -1,0 +1,22 @@
+{
+  "series": {
+    "insa": {
+      "table": "human_serology",
+      "basis": "Tables 4.9.5–14 include ages 2–14 and component groups. Weighted percentages cannot be reconstructed from the sample size.",
+      "time": "survey",
+      "reference": "sampling",
+      "ages": {
+        "10-14": "[10, 15)",
+        "2-14": "[2, 15)",
+        "2-4": "[2, 5)",
+        "5-9": "[5, 10)"
+      },
+      "fields": {
+        "reported_pct": {
+          "origin": "printed"
+        }
+      }
+    }
+  },
+  "deferred": "No simple denominator for weighted results. Keep sample sizes in source rows. Defer joint and titer breakdowns."
+}

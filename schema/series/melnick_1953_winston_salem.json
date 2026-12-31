@@ -1,0 +1,104 @@
+{
+  "deferred": "No interval for placental samples. Leave other tables and age-adjusted summaries outside this rule. Zero glyphs in the added series remain unverified.",
+  "series": {
+    "winston": {
+      "table": "human_clinical_rates",
+      "prefix": "ws1948_par_",
+      "basis": "Epidemic, completed years. Published rates per 1,000, including the discrepant 15–19 rate.",
+      "where": {
+        "locator": [
+          "p.217,Table 11"
+        ]
+      },
+      "ages": {
+        "10-14": "[10, 15)",
+        "15-19": "[15, 20)",
+        "1-2": "[1, 3)",
+        "20+": "[20, ∞)",
+        "3-4": "[3, 5)",
+        "5-9": "[5, 10)",
+        "Totals (all ages)": "total",
+        "<1": "[0, 1)"
+      },
+      "time": "epidemic",
+      "fields": {
+        "cases_n": {
+          "origin": "printed"
+        },
+        "denominator_value": {
+          "origin": "printed",
+          "unit": "persons"
+        },
+        "reported_rate_per_100k": {
+          "origin": "converted",
+          "printed_extra": [
+            "printed_case_rate_per_1000",
+            "per_1000"
+          ],
+          "factor": 100
+        }
+      }
+    },
+    "winston_serology": {
+      "table": "human_serology",
+      "prefix": "ws1948_t11_",
+      "basis": "Table 11 footnote. Separate denominator and infant support per ws1948_par_lt1.",
+      "where": {
+        "locator": [
+          "p.217,Table 11"
+        ]
+      },
+      "ages": {
+        "10-14": "[10, 15)",
+        "1-2": "[1, 3)",
+        "3-4": "[3, 5)",
+        "5-9": "[5, 10)",
+        "<1": "[0.5, 1)"
+      },
+      "time": "epidemic",
+      "fields": {
+        "n_event": {
+          "origin": "printed"
+        },
+        "n_tested": {
+          "origin": "printed"
+        },
+        "reported_pct": {
+          "origin": "printed",
+          "basis": "baseline_antibody_negative",
+          "size": "n_tested"
+        }
+      }
+    },
+    "winston_table1": {
+      "table": "human_serology",
+      "basis": "Table 1 uses ages in years and half-year infants. Placental sera remain a distinct source category. Reported percentages by age and survey.",
+      "time": "survey",
+      "where": {
+        "locator": [
+          "p.210,Table 1"
+        ]
+      },
+      "ages": {
+        "0.5-1": "[0.5, 1)",
+        "1": "single [1, 2)",
+        "10-11": "[10, 12)",
+        "12-14": "[12, 15)",
+        "2": "single [2, 3)",
+        "3": "single [3, 4)",
+        "4": "single [4, 5)",
+        "5": "single [5, 6)",
+        "6": "single [6, 7)",
+        "7-9": "[7, 10)",
+        "Newborn (placental)": "unresolved"
+      },
+      "fields": {
+        "reported_pct": {
+          "origin": "printed_nonzero",
+          "basis": "tested_sera",
+          "size": "n_tested"
+        }
+      }
+    }
+  }
+}

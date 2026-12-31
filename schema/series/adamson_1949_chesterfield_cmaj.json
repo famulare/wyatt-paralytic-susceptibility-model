@@ -1,0 +1,32 @@
+{
+  "series": {
+    "chesterfield": {
+      "table": "human_clinical_rates",
+      "basis": "Tables III and IV. Completed years. First groups start at 3 and 0 respectively.",
+      "where": {
+        "locator": [
+          "p.343 Table III",
+          "p.343 Table IV"
+        ]
+      },
+      "ages": {
+        "0-4": "[0, 5)",
+        "10-14": "[10, 15)",
+        "15-19": "[15, 20)",
+        "20-24": "[20, 25)",
+        "25-29": "[25, 30)",
+        "3-4": "[3, 5)",
+        "30-34": "[30, 35)",
+        "35-39": "[35, 40)",
+        "40-44": "[40, 45)",
+        "45-49": "[45, 50)",
+        "5-9": "[5, 10)",
+        "50-54": "[50, 55)",
+        "55-59": "[55, 60)",
+        "60+": "[60, ∞)",
+        "all": "total"
+      }
+    }
+  },
+  "deferred": "Possible overlap with Peart. Other group and time summaries deferred."
+}

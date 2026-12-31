@@ -1,0 +1,46 @@
+{
+  "series": {
+    "chin": {
+      "table": "human_clinical_rates",
+      "basis": "Tables 2–5 give city and subgroup rates per 100,000 in epidemic years. Retain the printed 42.2 and its discrepancy. Group descriptors qualify the original age labels.",
+      "time": "year",
+      "where": {
+        "locator": [
+          "p. 557 (PDF p. 5), Table 2",
+          "p. 558 (PDF p. 6), Table 3",
+          "p. 558 (PDF p. 6), Table 4",
+          "p. 559 (PDF p. 7), Table 5"
+        ]
+      },
+      "ages": {
+        "0-4 yr": "[0, 5)",
+        "0-4 yr (Negro Lower)": "[0, 5)",
+        "0-4 yr (Negro Middle)": "[0, 5)",
+        "0-4 yr (Negro)": "[0, 5)",
+        "0-4 yr (White Lower)": "[0, 5)",
+        "0-4 yr (White Middle)": "[0, 5)",
+        "0-4 yr (White Upper)": "[0, 5)",
+        "10-14 yr": "[10, 15)",
+        "15-19 yr": "[15, 20)",
+        "20-39 yr": "[20, 40)",
+        "40 and over yr": "[40, ∞)",
+        "5-14 yr (Negro Lower)": "[5, 15)",
+        "5-14 yr (Negro Middle)": "[5, 15)",
+        "5-14 yr (Negro)": "[5, 15)",
+        "5-14 yr (White Lower)": "[5, 15)",
+        "5-14 yr (White Middle)": "[5, 15)",
+        "5-14 yr (White Upper)": "[5, 15)",
+        "5-9 yr": "[5, 10)"
+      },
+      "fields": {
+        "cases_n": {
+          "origin": "printed_nonzero"
+        },
+        "reported_rate_per_100k": {
+          "origin": "printed_nonzero"
+        }
+      }
+    }
+  },
+  "deferred": "Other tables have different populations. Age support does not establish common exposure or equal ascertainment. Zero glyphs in the added series remain unverified."
+}

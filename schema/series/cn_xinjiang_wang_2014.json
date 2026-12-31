@@ -1,0 +1,90 @@
+{
+  "series": {
+    "xinjiang": {
+      "table": "human_serology",
+      "basis": "Table 2 prints seropositivity and GMT by prefecture, age and other strata. Only the age breakdown supplies intervals. Do not project the prevalence denominator onto GMT.",
+      "time": "survey",
+      "reference": "sampling",
+      "where": {
+        "locator": [
+          "Table 2, pp.5-7"
+        ]
+      },
+      "ages": {
+        "Akesu age: 1-4 yr": "[1, 5)",
+        "Akesu age: 15-39 yr": "[15, 40)",
+        "Akesu age: 5-14 yr": "[5, 15)",
+        "Akesu age: <1 yr": "[0, 1)",
+        "Akesu age: >=40 yr": "unresolved",
+        "Akesu district: Akesu City": "unresolved",
+        "Akesu district: Awati County": "unresolved",
+        "Akesu district: Kuche County": "unresolved",
+        "Akesu district: Wensu County": "unresolved",
+        "Akesu sex: Female": "unresolved",
+        "Akesu sex: Male": "unresolved",
+        "Bayinguole age: 1-4 yr": "[1, 5)",
+        "Bayinguole age: 15-39 yr": "[15, 40)",
+        "Bayinguole age: 5-14 yr": "[5, 15)",
+        "Bayinguole age: <1 yr": "[0, 1)",
+        "Bayinguole age: >=40 yr": "unresolved",
+        "Bayinguole district: Bazhou City": "unresolved",
+        "Bayinguole district: Hejing County": "unresolved",
+        "Bayinguole district: Kuerle County": "unresolved",
+        "Bayinguole district: Luntai County": "unresolved",
+        "Bayinguole district: Qiemo County": "unresolved",
+        "Bayinguole district: Ruoqiang County": "unresolved",
+        "Bayinguole district: Yanqi County": "unresolved",
+        "Bayinguole sex: Female": "unresolved",
+        "Bayinguole sex: Male": "unresolved",
+        "Hotan age: 1-4 yr": "[1, 5)",
+        "Hotan age: 15-39 yr": "[15, 40)",
+        "Hotan age: 5-14 yr": "[5, 15)",
+        "Hotan age: <1 yr": "[0, 1)",
+        "Hotan age: >=40 yr": "unresolved",
+        "Hotan district: Cele County": "unresolved",
+        "Hotan district: Hotan City": "unresolved",
+        "Hotan district: Luopu County": "unresolved",
+        "Hotan district: Minfeng County": "unresolved",
+        "Hotan district: Moyu County": "unresolved",
+        "Hotan district: Pishan County": "unresolved",
+        "Hotan district: Yutian County": "unresolved",
+        "Hotan sex: Female": "unresolved",
+        "Hotan sex: Male": "unresolved",
+        "Kashgar age: 1-4 yr": "[1, 5)",
+        "Kashgar age: 15-39 yr": "[15, 40)",
+        "Kashgar age: 5-14 yr": "[5, 15)",
+        "Kashgar age: <1 yr": "[0, 1)",
+        "Kashgar age: >=40 yr": "unresolved",
+        "Kashgar district: Jiashi County": "unresolved",
+        "Kashgar district: Kashgar City": "unresolved",
+        "Kashgar district: Shache County": "unresolved",
+        "Kashgar district: Yecheng County": "unresolved",
+        "Kashgar sex: Female": "unresolved",
+        "Kashgar sex: Male": "unresolved",
+        "Kezilesukeer age: 1-4 yr": "[1, 5)",
+        "Kezilesukeer age: 15-39 yr": "[15, 40)",
+        "Kezilesukeer age: 5-14 yr": "[5, 15)",
+        "Kezilesukeer age: <1 yr": "[0, 1)",
+        "Kezilesukeer age: >=40 yr": "unresolved",
+        "Kezilesukeer district: Aheqi County": "unresolved",
+        "Kezilesukeer district: Aketao County": "unresolved",
+        "Kezilesukeer district: Atushi County": "unresolved",
+        "Kezilesukeer district: Kezilesukeer City": "unresolved",
+        "Kezilesukeer district: Wuqia County": "unresolved",
+        "Kezilesukeer sex: Female": "unresolved",
+        "Kezilesukeer sex: Male": "unresolved"
+      },
+      "fields": {
+        "reported_pct": {
+          "origin": "printed",
+          "basis": "survey_sample",
+          "size": "n_tested"
+        },
+        "gmt": {
+          "origin": "printed"
+        }
+      }
+    }
+  },
+  "deferred": "Study ceiling at 60 complicates the oldest group. No age inference for district or sex labels. Pooled reconstructions and GMT denominators deferred. The GMT scale remains unresolved."
+}

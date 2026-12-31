@@ -1,0 +1,33 @@
+{
+  "series": {
+    "miranda": {
+      "table": "human_serology",
+      "basis": "Tables 3 and 5. Completed years, with >64 following 45–64. Keep the two positivity thresholds distinct.",
+      "time": "survey",
+      "reference": "sampling",
+      "where": {
+        "locator": [
+          "p.134,Tab.3 (PDF p.2)",
+          "p.136,Tab.5 (PDF p.4)"
+        ]
+      },
+      "ages": {
+        "10-14 yr": "[10, 15)",
+        "15-19 yr": "[15, 20)",
+        "2-4 yr": "[2, 5)",
+        "20-29 yr": "[20, 30)",
+        "30-44 yr": "[30, 45)",
+        "45-64 yr": "[45, 65)",
+        "5-9 yr": "[5, 10)",
+        ">64 yr": "[65, ∞)",
+        "Total (>=2 yr)": "total"
+      },
+      "fields": {
+        "reported_pct": {
+          "origin": "printed"
+        }
+      }
+    }
+  },
+  "deferred": "Birth cohorts and concentration summaries deferred. No inference of numerators from percentages."
+}

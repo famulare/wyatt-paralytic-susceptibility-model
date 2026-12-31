@@ -1,0 +1,68 @@
+{
+  "series": {
+    "sp_1975": {
+      "table": "human_clinical_rates",
+      "basis": "São Paulo city annual counts and rates per 100,000. No printed population sizes in these columns.",
+      "time": "year",
+      "where": {
+        "locator": [
+          "p.140,Tabela 2"
+        ]
+      },
+      "ages": {
+        "all ages (1955)": "total",
+        "all ages (1956)": "total",
+        "all ages (1957)": "total",
+        "all ages (1958)": "total",
+        "all ages (1959)": "total",
+        "all ages (1960)": "total",
+        "all ages (1961)": "total",
+        "all ages (1962)": "total",
+        "all ages (1963)": "total",
+        "all ages (1964)": "total",
+        "all ages (1965)": "total",
+        "all ages (1966)": "total",
+        "all ages (1967)": "total",
+        "all ages (1968)": "total",
+        "all ages (1969)": "total",
+        "all ages (1970)": "total",
+        "all ages (1971)": "total",
+        "all ages (1972)": "total",
+        "all ages (1973)": "total"
+      },
+      "fields": {
+        "cases_n": {
+          "origin": "printed"
+        },
+        "reported_rate_per_100k": {
+          "origin": "printed",
+          "basis": "resident_population",
+          "size": "not_reported"
+        }
+      }
+    },
+    "sp_age_1975": {
+      "table": "human_clinical_rates",
+      "basis": "Age in years. Under one precedes completed single years. Preserve subtotals and adjacent boundaries.",
+      "where": {
+        "locator": [
+          "p.144,Tabela 3"
+        ]
+      },
+      "ages": {
+        "1 yr": "single [1, 2)",
+        "2 yr": "single [2, 3)",
+        "3 yr": "single [3, 4)",
+        "4 yr": "single [4, 5)",
+        "5 yr": "single [5, 6)",
+        "6 yr": "single [6, 7)",
+        "7 yr": "single [7, 8)",
+        "8 yr": "single [8, 9)",
+        "< 1 yr": "[0, 1)",
+        ">=15 yr": "[15, ∞)",
+        "Total (labeled 1973, N=114)": "total"
+      }
+    }
+  },
+  "deferred": "Overlapping city series across Barbosa papers. Keep other summaries separate. Age table year disputed (1972 or 1973). Leave its time basis and the separate survey unresolved."
+}

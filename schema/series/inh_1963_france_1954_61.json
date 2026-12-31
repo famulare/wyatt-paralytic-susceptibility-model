@@ -1,0 +1,90 @@
+{
+  "series": {
+    "france_notifications": {
+      "table": "human_clinical_rates",
+      "basis": "INH VI p.403, VII p.404, VII p.405. Counts and indices per 100,000. The 0 à 1 an band precedes 1 à 4. Mortality and morbidity remain separate. Multiyear summaries retain the period.",
+      "time": "observation_window",
+      "where": {
+        "locator": [
+          "VI p.403",
+          "VII p.404",
+          "VII p.405"
+        ]
+      },
+      "ages": {
+        "0 à 1 an": "[0, 1)",
+        "1 à 4 ans": "[1, 5)",
+        "10 à 14 ans": "[10, 15)",
+        "15 à 19 ans": "[15, 20)",
+        "20 à 24 ans": "[20, 25)",
+        "25 à 29 ans": "[25, 30)",
+        "30 à 34 ans": "[30, 35)",
+        "35 à 39 ans": "[35, 40)",
+        "40 à 44 ans": "[40, 45)",
+        "40 à 49 ans": "[40, 50)",
+        "45 à 49 ans": "[45, 50)",
+        "5 à 9 ans": "[5, 10)",
+        "50 à 54 ans": "[50, 55)",
+        "50 à 59 ans": "[50, 60)",
+        "55 à 59 ans": "[55, 60)",
+        "60 à 64 ans": "[60, 65)",
+        "60 à 69 ans": "[60, 70)",
+        "65 à 69 ans": "[65, 70)",
+        "70 à 74 ans": "[70, 75)",
+        "70 à 79 ans": "[70, 80)",
+        "75 à 79 ans": "[75, 80)",
+        "80 et plus": "[80, ∞)",
+        "80 à 84 ans": "[80, 85)",
+        "85 à 89 ans": "[85, 90)",
+        "Age non connu": "unknown",
+        "Tous âges": "total"
+      },
+      "fields": {
+        "reported_rate_per_100k": {
+          "origin": "printed_nonzero"
+        },
+        "cases_n": {
+          "origin": "printed_nonzero"
+        }
+      }
+    },
+    "france_mortality": {
+      "table": "human_clinical_rates",
+      "basis": "INH XV p.417, XVI p.418, XVII p.419. Counts and indices per 100,000. The 0 à 1 an band precedes 1 à 4. Mortality and morbidity remain separate. Multiyear summaries retain the period.",
+      "time": "observation_window",
+      "where": {
+        "locator": [
+          "XV p.417",
+          "XVI p.418",
+          "XVII p.419"
+        ]
+      },
+      "ages": {
+        "0 à 1 an": "[0, 1)",
+        "1 à 4 ans": "[1, 5)",
+        "10 à 14 ans": "[10, 15)",
+        "15 à 19 ans": "[15, 20)",
+        "20 à 24 ans": "[20, 25)",
+        "25 à 29 ans": "[25, 30)",
+        "30 à 34 ans": "[30, 35)",
+        "35 à 39 ans": "[35, 40)",
+        "40 à 49 ans": "[40, 50)",
+        "5 à 9 ans": "[5, 10)",
+        "50 à 59 ans": "[50, 60)",
+        "60 à 69 ans": "[60, 70)",
+        "70 à 79 ans": "[70, 80)",
+        "80 et plus": "[80, ∞)",
+        "Tous âges": "total"
+      },
+      "fields": {
+        "reported_rate_per_100k": {
+          "origin": "printed_nonzero"
+        },
+        "deaths_n": {
+          "origin": "printed_nonzero"
+        }
+      }
+    }
+  },
+  "deferred": "Other cross-tabulations and uncertain plus de 25 boundary deferred. Period does not imply known annualization. Zero glyphs in the added series remain unverified."
+}

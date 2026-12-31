@@ -1,0 +1,46 @@
+{
+  "deferred": "Outside the named tables, retain existing classifications pending source review.",
+  "series": {
+    "waldman": {
+      "table": "human_clinical_rates",
+      "prefix": "br_sp_metro_",
+      "basis": "Tables 1–3, pp.10–13. Nested month groups, completed years. Printed shares of annual cases vs population rates. Zeros encoded from dashes.",
+      "ages": {
+        "1-4 yr": "[1, 5)",
+        "5-14 yr": "[5, 15)",
+        ">=15 yr": "[15, ∞)",
+        "<1 yr": "[0, 1)",
+        "all ages (1970)": "total",
+        "all ages (1971)": "total",
+        "all ages (1972)": "total",
+        "all ages (1973)": "total",
+        "all ages (1974)": "total",
+        "<3 mo (nested inside <1 yr)": "months [0, 3)",
+        "<6 mo (nested inside <1 yr)": "months [0, 6)",
+        "all ages (1975)": "total",
+        "all ages (1976)": "total",
+        "all ages (1977)": "total",
+        "all ages (1978)": "total",
+        "all ages (1979)": "total",
+        "all ages (1980)": "total",
+        "all ages (1981)": "total"
+      },
+      "time": "year",
+      "fields": {
+        "case_share_pct": {
+          "origin": "printed_or_dash",
+          "basis": "annual_cases",
+          "size": "annual_total"
+        },
+        "cases_n": {
+          "origin": "printed_or_dash"
+        },
+        "reported_rate_per_100k": {
+          "origin": "printed",
+          "basis": "resident_population",
+          "size": "not_reported"
+        }
+      }
+    }
+  }
+}

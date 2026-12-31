@@ -1,0 +1,61 @@
+{
+  "series": {
+    "st_paul_6": {
+      "table": "human_clinical_rates",
+      "basis": "Completed years with a final open band. Preserve broader summaries.",
+      "where": {
+        "locator": [
+          "p.119,Table 6"
+        ]
+      },
+      "ages": {
+        "0-14 (Groups 1+2)": "[0, 15)",
+        "0-14 (Groups 1+2+3)": "[0, 15)",
+        "0-4 (Groups 1+2)": "[0, 5)",
+        "0-4 (Groups 1+2+3 total)": "[0, 5)",
+        "10-14 (Groups 1+2)": "[10, 15)",
+        "10-14 (Groups 1+2+3 total)": "[10, 15)",
+        "15-19 (Groups 1+2)": "[15, 20)",
+        "15-19 (Groups 1+2+3 total)": "[15, 20)",
+        "20-24 (Groups 1+2)": "[20, 25)",
+        "20-24 (Groups 1+2+3 total)": "[20, 25)",
+        "25-29 (Groups 1+2)": "[25, 30)",
+        "25-29 (Groups 1+2+3 total)": "[25, 30)",
+        "30-34 (Groups 1+2)": "[30, 35)",
+        "30-34 (Groups 1+2+3 total)": "[30, 35)",
+        "35-39 (Groups 1+2)": "[35, 40)",
+        "35-39 (Groups 1+2+3 total)": "[35, 40)",
+        "40- (Groups 1+2)": "[40, ∞)",
+        "40- (Groups 1+2+3 total)": "[40, ∞)",
+        "5-9 (Groups 1+2)": "[5, 10)",
+        "5-9 (Groups 1+2+3 total)": "[5, 10)",
+        "all ages (Groups 1+2)": "total"
+      }
+    },
+    "st_paul_7": {
+      "table": "human_serology",
+      "basis": "Completed years with a final open band. Preserve broader summaries.",
+      "where": {
+        "locator": [
+          "p.120,Table 7"
+        ]
+      },
+      "ages": {
+        "0-4": "[0, 5)",
+        "10-14": "[10, 15)",
+        "15-19": "[15, 20)",
+        "20-24": "[20, 25)",
+        "25-29": "[25, 30)",
+        "30-34": "[30, 35)",
+        "35-39": "[35, 40)",
+        "40-44": "[40, 45)",
+        "45-49": "[45, 50)",
+        "5-9": "[5, 10)",
+        "50-54": "[50, 55)",
+        "55-": "[55, ∞)",
+        "all ages (Sept 1954)": "total"
+      }
+    }
+  },
+  "deferred": "Calculation and printed counterparts vary. Cross-table reconstructions deferred."
+}

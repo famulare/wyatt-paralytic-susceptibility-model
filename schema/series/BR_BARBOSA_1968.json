@@ -1,0 +1,85 @@
+{
+  "series": {
+    "sp_1968": {
+      "table": "human_clinical_rates",
+      "basis": "São Paulo city annual counts and rates per 100,000. No printed population sizes in these columns.",
+      "time": "year",
+      "where": {
+        "locator": [
+          "p.69,Tabela 1"
+        ]
+      },
+      "ages": {
+        "all ages (1933)": "total",
+        "all ages (1934)": "total",
+        "all ages (1935)": "total",
+        "all ages (1936)": "total",
+        "all ages (1937)": "total",
+        "all ages (1938)": "total",
+        "all ages (1939)": "total",
+        "all ages (1940)": "total",
+        "all ages (1941)": "total",
+        "all ages (1942)": "total",
+        "all ages (1943)": "total",
+        "all ages (1944)": "total",
+        "all ages (1945)": "total",
+        "all ages (1946)": "total",
+        "all ages (1947)": "total",
+        "all ages (1948)": "total",
+        "all ages (1949)": "total",
+        "all ages (1950)": "total",
+        "all ages (1951)": "total",
+        "all ages (1952)": "total",
+        "all ages (1953)": "total",
+        "all ages (1954)": "total",
+        "all ages (1955)": "total",
+        "all ages (1956)": "total",
+        "all ages (1957)": "total",
+        "all ages (1958)": "total",
+        "all ages (1959)": "total",
+        "all ages (1960)": "total",
+        "all ages (1961)": "total",
+        "all ages (1962)": "total",
+        "all ages (1963)": "total",
+        "all ages (1964)": "total",
+        "all ages (1965)": "total",
+        "all ages (1966)": "total",
+        "all ages (1967)": "total"
+      },
+      "fields": {
+        "cases_n": {
+          "origin": "printed"
+        },
+        "reported_rate_per_100k": {
+          "origin": "printed",
+          "basis": "resident_population",
+          "size": "not_reported"
+        }
+      }
+    },
+    "sp_age_1968": {
+      "table": "human_clinical_rates",
+      "basis": "Age in years. Under one precedes completed single years. Preserve subtotals and adjacent boundaries.",
+      "where": {
+        "locator": [
+          "p.71,Tabela 2"
+        ]
+      },
+      "ages": {
+        "0-5 yr subtotal (0|-5)": "[0, 5)",
+        "1 yr": "single [1, 2)",
+        "10-15 yr (10|-15)": "[10, 15)",
+        "2 yr": "single [2, 3)",
+        "3 yr": "single [3, 4)",
+        "4 yr": "single [4, 5)",
+        "5-10 yr (5|-10)": "[5, 10)",
+        "< 1 yr": "[0, 1)",
+        ">=15 yr (15 e +)": "[15, ∞)",
+        "Ignorada (unknown)": "unknown",
+        "Total (all ages), official notifications 1954-1959": "total",
+        "Total (all ages), private physicians registry 1954-1959": "total"
+      }
+    }
+  },
+  "deferred": "Overlapping city series across Barbosa papers. Keep other summaries separate. Monthly records deferred."
+}

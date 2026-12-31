@@ -1,0 +1,24 @@
+{
+  "series": {
+    "maass": {
+      "table": "human_serology",
+      "basis": "Tables 2a–c, 3 and 4. German age columns use completed years. >40 left unresolved. Printed summaries mix institute means and percentages.",
+      "time": "survey",
+      "reference": "sampling",
+      "ages": {
+        "0-6 yr": "[0, 7)",
+        "15-20 yr": "[15, 21)",
+        "18-25 yr": "[18, 26)",
+        "21-30 yr": "[21, 31)",
+        "7-14 yr": "[7, 15)",
+        ">40 yr": "unresolved"
+      },
+      "fields": {
+        "reported_pct": {
+          "origin": "printed"
+        }
+      }
+    }
+  },
+  "deferred": "No universal denominator for institute summaries. Exact lower edge of >40 deferred."
+}

@@ -1,0 +1,27 @@
+{
+  "series": {
+    "denmark": {
+      "table": "human_clinical_rates",
+      "basis": "Danish Table XVI age-specific notification rates per 100,000. The group preceding 1–4 has stored maximum 0.999. Keep paralytic and other endpoints separate.",
+      "time": "observation_window",
+      "where": {
+        "locator": [
+          "p. 90, Table XVI"
+        ]
+      },
+      "ages": {
+        "0-1": "[0, 1)",
+        "1-4": "[1, 5)",
+        "15+": "[15, ∞)",
+        "5-14": "[5, 15)",
+        "All ages": "total"
+      },
+      "fields": {
+        "reported_rate_per_100k": {
+          "origin": "printed"
+        }
+      }
+    }
+  },
+  "deferred": "Other country tables and overlapping reprints need their own definitions. Do not infer primary status from this monograph."
+}

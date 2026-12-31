@@ -2,7 +2,7 @@
 
 [Kernel schema](SCHEMA.md) · [Assessment](../inventory/measurement-audit.md) · [Coverage by series](../inventory/measurement-coverage.csv)
 
-This additive SQLite layer compiles the existing v2.5 records. It leaves all paper JSON, canonical CSVs, original numeric bounds and analytical views intact. The [series register](../schema/measurement_series.json) identifies the sources, locators, selection rules and rationale for the reviewed interpretations. These are judgments based on the existing extracts and selected transcripts. They do not certify entire papers.
+This additive SQLite layer compiles the existing v2.5 records. It leaves all paper JSON, canonical CSVs, original numeric bounds and analytical views intact. The [source register](../schema/series/) identifies the sources, locators, selection rules and rationale for the reviewed interpretations. These are judgments based on the existing extracts and selected transcripts. They do not certify entire papers.
 
 ## Age intervals
 
@@ -33,7 +33,7 @@ Join `measurement_context` and `measurement_value` on **both** `source_table` an
 
 ## Coverage and review
 
-The compiler projects 86,993 populated cells from 64,424 rows in six tables. The [field list](../scripts/measurement_semantics.py) covers clinical, serology, surveillance and cofactor measures, line-list ages and onset intervals, and digitized y values and limits. Ancillary fields, animal observations and formulation records remain in their original tables. This is a partial semantic migration. Seven source-specific rules cover 236 rows and 578 values. The extraction supplies figure digitization provenance. Field origin for 55,836 other values remains explicitly unresolved. A missing interpretation does not establish an error.
+The compiler projects 86,993 populated cells from 64,424 rows in six tables. The [field list](../scripts/measurement_semantics.py) covers clinical, serology, surveillance and cofactor measures, line-list ages and onset intervals, and digitized y values and limits. Ancillary fields, animal observations and formulation records remain in their original tables. This is a partial semantic migration. See the [series tracker](../inventory/series-pass.md) for current coverage, unresolved questions and the stopping point. The extraction supplies figure digitization provenance. A missing interpretation does not establish an error.
 
 ```sql
 SELECT source_table, row_key, age_label_raw, interval_years, field,
@@ -58,3 +58,23 @@ sqlite3 -readonly build/polio_atlas.sqlite < scripts/measurement_coverage.sql
 ```
 
 The [relational constraints](../schema/measurement_semantics.sql) are exercised in memory on ordinary checks. SQLite parity checks compare all compiled context and value rows. The [coverage report](../inventory/measurement-coverage.csv) counts stored cells and printed counterparts separately, so its categories can overlap.
+
+## Adding a series
+
+Use [Melnick](../schema/series/melnick_1953_winston_salem.json) for multiple series or [Peart](../schema/series/peart_1949_chesterfield.json) for row exceptions. The filename supplies the source ID. Each series name must be unique. Record a source-specific rationale in `basis` and remaining work in the file's `deferred` entry.
+
+1. Select a clinical or serology table. Optional `where` lists match exact values, `prefix` restricts the row key and `locator_contains` restricts the locator. All conditions must hold. Selections cannot overlap.
+2. If supplying `ages`, cover every distinct native label exactly. Use `[0.5, 1)`, `months [6, 12)`, `single [1, 2)`, `[60, ∞)`, `total`, `unknown`, `not_applicable` or `unresolved` as appropriate. Set `reference` only where supported. `time` applies to the observation window. The `observation_window` option reads the clinical start and end years.
+3. Annotate only supported `fields`. A row-key exception replaces the whole directive for that field. Unspecified fields retain the default projection. `printed_nonzero` leaves zero provenance unresolved. `printed_or_dash` requires evidence that zeros encode dashes. Conversions and ratios check stored arithmetic. Subtotal labels describe the extraction without recomputing sums.
+4. Compare proposed SHA-256 fingerprints with the [input lock](../schema/measurement_series.json). Each covers all selected canonical fields sorted by primary key, including notes. Inspect every change before accepting the relevant entries. The lock utility reads current CSVs and writes only to stdout. The build checks the original inputs independently.
+5. Rebuild, run checks and regenerate both reports. Update the tracker when the scope changes.
+
+```sh
+uv run scripts/series_lock.py | diff -u schema/measurement_series.json -
+# Review and update the affected lock entries before building.
+uv run scripts/build_atlas.py --build
+uv run scripts/build_atlas.py --check --check-sqlite
+uv run scripts/test_measurement_semantics.py
+sqlite3 -readonly build/polio_atlas.sqlite < scripts/measurement_coverage.sql | tr -d '\r' > inventory/measurement-coverage.csv
+sqlite3 -readonly build/polio_atlas.sqlite < scripts/series_status.sql | tr -d '\r' > inventory/series-status.csv
+```

@@ -1,0 +1,40 @@
+{
+  "series": {
+    "santoro": {
+      "table": "human_serology",
+      "basis": "Table 3. Infant band ends at the single year 1. Completed years thereafter. GMT refers to positives only. Printed titers are reciprocal.",
+      "time": "survey",
+      "reference": "sampling",
+      "where": {
+        "locator": [
+          "p.593 Table 3"
+        ]
+      },
+      "ages": {
+        "0.5–1": "[0.5, 1)",
+        "1": "single [1, 2)",
+        "11–20": "[11, 21)",
+        "2": "single [2, 3)",
+        "21–30": "[21, 31)",
+        "3": "single [3, 4)",
+        "4": "single [4, 5)",
+        "5–10": "[5, 11)",
+        ">30": "[31, ∞)"
+      },
+      "fields": {
+        "reported_pct": {
+          "origin": "printed",
+          "basis": "survey_sample",
+          "size": "n_tested"
+        },
+        "gmt": {
+          "origin": "printed",
+          "basis": "antibody_positive_participants",
+          "size": "unknown",
+          "unit": "reciprocal_titer"
+        }
+      }
+    }
+  },
+  "deferred": "Tables 1 and 2 use other groups. Do not reconstruct positive sample sizes."
+}
