@@ -132,7 +132,8 @@
             965
           ]
         }
-      }
+      },
+      "notes": "Deferred unextracted Ch. IV tables (explicitly out of scope for Batch 2): Ch. IV.2 Table 18 (paired repeat 1:5 neutralization), Ch. IV.3.b family rosters Tables 21-30, and Ch. IV.3.c-e Tables 31-50 (typed PV1/2/3 patient/contact isolation yields, Weeks 1-8 shedding duration, Table 47 tonsillectomy and IM provocation cofactors, and 1,366 Amsterdam/Rotterdam control stools)."
     },
     {
       "setting_id": "nl_kalwij59_sero",
@@ -143,13 +144,14 @@
       "year_start": 1956,
       "year_end": 1958,
       "viral_regime": "WPV",
-      "dominant_serotypes": "WPV",
+      "dominant_serotypes": "PV1, PV2, PV3",
       "visual_verified": "TRUE",
       "locator": "PDF 109–120, Tables 51–56",
       "extra": {
         "visual_scope": "Aggregate antibody tables from supplied page images, approximately 150 dpi. No individual histories.",
         "interpretation": "Antibody status at examination. Types overlap. Family classification refers to source grouping. Parent and hygiene tables overlap the age tables. No inference of secondary infections."
-      }
+      },
+      "notes": "Deferred unextracted Ch. IV tables (explicitly out of scope for Batch 2): Ch. IV.2 Table 18 (paired repeat 1:5 neutralization), Ch. IV.3.b family rosters Tables 21-30, and Ch. IV.3.c-e Tables 31-50 (typed PV1/2/3 patient/contact isolation yields, Weeks 1-8 shedding duration, Table 47 tonsillectomy and IM provocation cofactors, and 1,366 Amsterdam/Rotterdam control stools)."
     }
   ],
   "human_clinical_rates": [
@@ -21965,7 +21967,7 @@
       "is_canonical_partition": "FALSE",
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
-      "reported_rate_per_100k": 22.2,
+      "reported_rate_per_100k": 22.3,
       "denominator_type": "resident_population"
     },
     {
@@ -85372,7 +85374,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 1",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s2",
@@ -85393,7 +85396,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 1",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s3",
@@ -85414,7 +85418,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 1",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s4",
@@ -85435,7 +85440,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 1",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s5",
@@ -85456,7 +85462,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 1",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s6",
@@ -85477,7 +85484,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 1",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s7",
@@ -85498,7 +85506,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 1",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s8",
@@ -85519,7 +85528,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 1",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s9",
@@ -85540,7 +85550,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s10",
@@ -85561,7 +85572,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s11",
@@ -85582,7 +85594,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s12",
@@ -85603,7 +85616,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s13",
@@ -85624,7 +85638,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s14",
@@ -85645,7 +85660,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s15",
@@ -85666,7 +85682,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s16",
@@ -85687,7 +85704,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s17",
@@ -85708,7 +85726,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s18",
@@ -85729,7 +85748,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s19",
@@ -85750,7 +85770,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s20",
@@ -85771,7 +85792,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s21",
@@ -85790,7 +85812,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s22",
@@ -85809,7 +85832,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s23",
@@ -85828,7 +85852,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s24",
@@ -85847,7 +85872,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 2",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s25",
@@ -85868,7 +85894,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s26",
@@ -85889,7 +85916,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s27",
@@ -85910,7 +85938,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s28",
@@ -85931,7 +85960,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s29",
@@ -85952,7 +85982,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s30",
@@ -85973,7 +86004,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s31",
@@ -85994,7 +86026,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s32",
@@ -86015,7 +86048,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s33",
@@ -86034,7 +86068,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s34",
@@ -86053,7 +86088,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s35",
@@ -86072,7 +86108,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s36",
@@ -86091,7 +86128,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patient type 3",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s37",
@@ -86112,7 +86150,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s38",
@@ -86133,7 +86172,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s39",
@@ -86154,7 +86194,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s40",
@@ -86175,7 +86216,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s41",
@@ -86199,7 +86241,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 23
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s42",
@@ -86223,7 +86266,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 14
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s43",
@@ -86244,7 +86288,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s44",
@@ -86268,7 +86313,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 0
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s45",
@@ -86292,7 +86338,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 7
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s46",
@@ -86313,7 +86360,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s47",
@@ -86334,7 +86382,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s48",
@@ -86358,7 +86407,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 1
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s49",
@@ -86382,7 +86432,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 42
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s50",
@@ -86406,7 +86457,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 41
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s51",
@@ -86430,7 +86482,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 41
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s52",
@@ -86451,7 +86504,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s53",
@@ -86472,7 +86526,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s54",
@@ -86493,7 +86548,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s55",
@@ -86514,7 +86570,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s56",
@@ -86535,7 +86592,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s57",
@@ -86556,7 +86614,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s58",
@@ -86580,7 +86639,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 10
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s59",
@@ -86601,7 +86661,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s60",
@@ -86625,7 +86686,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 2
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s61",
@@ -86639,14 +86701,15 @@
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "assay_method": "Neutralization",
       "n_tested": 4,
-      "n_event": 2,
+      "n_event": 3,
       "obs_year_start": 1956,
       "obs_year_end": 1957,
       "is_primary_extract": "TRUE",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s62",
@@ -86667,7 +86730,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s63",
@@ -86688,7 +86752,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s64",
@@ -86709,7 +86774,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s65",
@@ -86730,7 +86796,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s66",
@@ -86754,7 +86821,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 31
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s67",
@@ -86775,7 +86843,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s68",
@@ -86796,7 +86865,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s69",
@@ -86817,7 +86887,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s70",
@@ -86838,7 +86909,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s71",
@@ -86859,7 +86931,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s72",
@@ -86880,7 +86953,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s73",
@@ -86901,7 +86975,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s74",
@@ -86922,7 +86997,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s75",
@@ -86943,7 +87019,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s76",
@@ -86964,7 +87041,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s77",
@@ -86985,7 +87063,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s78",
@@ -87006,7 +87085,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s79",
@@ -87027,7 +87107,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s80",
@@ -87048,7 +87129,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s81",
@@ -87069,7 +87151,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s82",
@@ -87093,7 +87176,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 22
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s83",
@@ -87117,7 +87201,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 30
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s84",
@@ -87138,7 +87223,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s85",
@@ -87159,7 +87245,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s86",
@@ -87180,7 +87267,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s87",
@@ -87201,7 +87289,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s88",
@@ -87222,7 +87311,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s89",
@@ -87243,7 +87333,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s90",
@@ -87264,7 +87355,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s91",
@@ -87285,7 +87377,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s92",
@@ -87306,7 +87399,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s93",
@@ -87327,7 +87421,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s94",
@@ -87348,7 +87443,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s95",
@@ -87369,7 +87465,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s96",
@@ -87390,7 +87487,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s97",
@@ -87414,7 +87512,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 37
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s98",
@@ -87438,7 +87537,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 36
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s99",
@@ -87462,7 +87562,8 @@
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "combined_examinations_event": 39
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s100",
@@ -87483,7 +87584,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Family contact group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s101",
@@ -87502,7 +87604,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s102",
@@ -87521,7 +87624,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s103",
@@ -87540,7 +87644,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s104",
@@ -87559,7 +87664,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s105",
@@ -87578,7 +87684,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s106",
@@ -87597,7 +87704,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s107",
@@ -87616,7 +87724,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s108",
@@ -87635,7 +87744,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s109",
@@ -87654,7 +87764,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s110",
@@ -87673,7 +87784,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s111",
@@ -87692,7 +87804,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s112",
@@ -87711,7 +87824,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s113",
@@ -87730,7 +87844,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s114",
@@ -87749,7 +87864,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s115",
@@ -87768,7 +87884,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s116",
@@ -87787,7 +87904,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s117",
@@ -87806,7 +87924,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s118",
@@ -87825,7 +87944,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s119",
@@ -87844,7 +87964,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s120",
@@ -87863,7 +87984,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s121",
@@ -87882,7 +88004,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Fathers group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s122",
@@ -87901,7 +88024,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s123",
@@ -87920,7 +88044,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s124",
@@ -87939,7 +88064,8 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Mothers group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s125",
@@ -87960,7 +88086,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s126",
@@ -87981,7 +88108,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s127",
@@ -88002,7 +88130,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s128",
@@ -88023,7 +88152,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s129",
@@ -88044,7 +88174,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s130",
@@ -88065,7 +88196,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s131",
@@ -88086,7 +88218,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s132",
@@ -88107,7 +88240,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s133",
@@ -88128,7 +88262,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s134",
@@ -88149,7 +88284,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s135",
@@ -88170,7 +88306,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s136",
@@ -88191,7 +88328,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam May 1957",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s137",
@@ -88212,7 +88350,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Amsterdam-West",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s138",
@@ -88233,7 +88372,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Amsterdam-West",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s139",
@@ -88254,7 +88394,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Amsterdam-West",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s140",
@@ -88275,7 +88416,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Amsterdam-West",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s141",
@@ -88296,7 +88438,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Amsterdam-West",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s142",
@@ -88317,7 +88460,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Amsterdam-West",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s143",
@@ -88338,7 +88482,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Amsterdam-West",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s144",
@@ -88359,7 +88504,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Amsterdam-West",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s145",
@@ -88380,7 +88526,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee G",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s146",
@@ -88401,7 +88548,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee G",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s147",
@@ -88422,7 +88570,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee G",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s148",
@@ -88443,7 +88592,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee G",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s149",
@@ -88464,7 +88614,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee G",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s150",
@@ -88485,7 +88636,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee G",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s151",
@@ -88506,7 +88658,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee G",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s152",
@@ -88527,7 +88680,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee G",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s153",
@@ -88548,7 +88702,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee H",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s154",
@@ -88569,7 +88724,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee H",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s155",
@@ -88590,7 +88746,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee H",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s156",
@@ -88611,7 +88768,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee H",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s157",
@@ -88632,7 +88790,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee H",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s158",
@@ -88653,7 +88812,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee H",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s159",
@@ -88674,7 +88834,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee H",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s160",
@@ -88695,7 +88856,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "B Ee H",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s161",
@@ -88716,7 +88878,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s162",
@@ -88737,7 +88900,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s163",
@@ -88758,7 +88922,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s164",
@@ -88779,7 +88944,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s165",
@@ -88800,7 +88966,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s166",
@@ -88821,7 +88988,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s167",
@@ -88842,7 +89010,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s168",
@@ -88863,7 +89032,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s169",
@@ -88884,7 +89054,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s170",
@@ -88905,7 +89076,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s171",
@@ -88926,7 +89098,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s172",
@@ -88947,7 +89120,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Utrecht",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s173",
@@ -88969,7 +89143,8 @@
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
-      "notes": "Includes one vaccinated child."
+      "notes": "Includes one vaccinated child.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s174",
@@ -88991,7 +89166,8 @@
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
-      "notes": "Includes one vaccinated child."
+      "notes": "Includes one vaccinated child.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s175",
@@ -89013,7 +89189,8 @@
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
-      "notes": "Includes one vaccinated child."
+      "notes": "Includes one vaccinated child.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s176",
@@ -89035,7 +89212,8 @@
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
-      "notes": "Includes one vaccinated child."
+      "notes": "Includes one vaccinated child.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s177",
@@ -89056,7 +89234,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s178",
@@ -89077,7 +89256,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s179",
@@ -89098,7 +89278,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s180",
@@ -89119,7 +89300,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s181",
@@ -89140,7 +89322,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s182",
@@ -89161,7 +89344,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s183",
@@ -89182,7 +89366,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s184",
@@ -89203,7 +89388,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s185",
@@ -89224,7 +89410,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s186",
@@ -89245,7 +89432,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s187",
@@ -89266,7 +89454,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s188",
@@ -89287,7 +89476,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "C Almelo",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s189",
@@ -89308,7 +89498,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "D Zuid-Holland",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s190",
@@ -89329,7 +89520,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "D Zuid-Holland",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s191",
@@ -89350,7 +89542,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "D Zuid-Holland",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s192",
@@ -89371,7 +89564,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "D Zuid-Holland",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s193",
@@ -89392,7 +89586,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "D Zuid-Holland",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s194",
@@ -89413,7 +89608,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "D Zuid-Holland",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s195",
@@ -89434,7 +89630,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "D Zuid-Holland",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s196",
@@ -89455,7 +89652,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "D Zuid-Holland",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s197",
@@ -89474,7 +89672,8 @@
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "A Rotterdam text",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s198",
@@ -89495,7 +89694,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s199",
@@ -89516,7 +89716,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s200",
@@ -89537,7 +89738,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s201",
@@ -89558,7 +89760,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s202",
@@ -89579,7 +89782,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s203",
@@ -89600,7 +89804,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s204",
@@ -89621,7 +89826,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s205",
@@ -89642,7 +89848,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s206",
@@ -89663,7 +89870,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s207",
@@ -89684,7 +89892,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s208",
@@ -89705,7 +89914,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s209",
@@ -89726,7 +89936,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s210",
@@ -89747,7 +89958,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s211",
@@ -89768,7 +89980,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s212",
@@ -89789,7 +90002,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s213",
@@ -89810,7 +90024,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s214",
@@ -89831,7 +90046,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s215",
@@ -89852,7 +90068,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s216",
@@ -89873,7 +90090,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s217",
@@ -89894,7 +90112,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s218",
@@ -89915,7 +90134,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s219",
@@ -89936,7 +90156,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s220",
@@ -89957,7 +90178,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s221",
@@ -89978,7 +90200,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s222",
@@ -89999,7 +90222,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s223",
@@ -90020,7 +90244,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s224",
@@ -90041,7 +90266,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s225",
@@ -90062,7 +90288,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s226",
@@ -90083,7 +90310,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s227",
@@ -90104,7 +90332,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s228",
@@ -90125,7 +90354,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s229",
@@ -90146,7 +90376,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group I",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s230",
@@ -90167,7 +90398,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s231",
@@ -90188,7 +90420,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s232",
@@ -90209,7 +90442,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s233",
@@ -90230,7 +90464,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s234",
@@ -90251,7 +90486,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s235",
@@ -90272,7 +90508,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s236",
@@ -90293,7 +90530,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s237",
@@ -90314,7 +90552,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s238",
@@ -90335,7 +90574,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s239",
@@ -90356,7 +90596,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s240",
@@ -90377,7 +90618,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s241",
@@ -90398,7 +90640,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s242",
@@ -90419,7 +90662,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s243",
@@ -90440,7 +90684,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s244",
@@ -90461,7 +90706,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s245",
@@ -90482,7 +90728,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s246",
@@ -90503,7 +90750,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s247",
@@ -90524,7 +90772,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s248",
@@ -90545,7 +90794,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s249",
@@ -90566,7 +90816,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group II",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s250",
@@ -90587,7 +90838,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s251",
@@ -90608,7 +90860,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s252",
@@ -90629,7 +90882,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s253",
@@ -90650,7 +90904,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s254",
@@ -90671,7 +90926,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s255",
@@ -90692,7 +90948,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s256",
@@ -90713,7 +90970,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s257",
@@ -90734,7 +90992,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s258",
@@ -90755,7 +91014,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s259",
@@ -90776,7 +91036,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s260",
@@ -90797,7 +91058,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s261",
@@ -90818,7 +91080,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s262",
@@ -90839,7 +91102,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s263",
@@ -90860,7 +91124,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s264",
@@ -90881,7 +91146,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s265",
@@ -90902,7 +91168,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s266",
@@ -90923,7 +91190,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s267",
@@ -90944,7 +91212,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s268",
@@ -90965,7 +91234,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s269",
@@ -90986,7 +91256,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s270",
@@ -91007,7 +91278,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s271",
@@ -91028,7 +91300,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s272",
@@ -91049,7 +91322,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s273",
@@ -91070,7 +91344,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s274",
@@ -91091,7 +91366,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s275",
@@ -91112,7 +91388,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s276",
@@ -91133,7 +91410,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s277",
@@ -91154,7 +91432,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s278",
@@ -91175,7 +91454,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s279",
@@ -91196,7 +91476,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s280",
@@ -91217,7 +91498,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s281",
@@ -91238,7 +91520,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group III",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s282",
@@ -91259,7 +91542,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s283",
@@ -91280,7 +91564,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s284",
@@ -91301,7 +91586,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s285",
@@ -91322,7 +91608,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s286",
@@ -91343,7 +91630,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s287",
@@ -91364,7 +91652,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s288",
@@ -91385,7 +91674,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s289",
@@ -91406,7 +91696,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s290",
@@ -91427,7 +91718,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s291",
@@ -91448,7 +91740,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s292",
@@ -91469,7 +91762,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s293",
@@ -91490,7 +91784,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s294",
@@ -91511,7 +91806,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s295",
@@ -91532,7 +91828,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s296",
@@ -91553,7 +91850,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s297",
@@ -91574,7 +91872,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Patients group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s298",
@@ -91595,7 +91894,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s299",
@@ -91616,7 +91916,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s300",
@@ -91637,7 +91938,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s301",
@@ -91658,7 +91960,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s302",
@@ -91679,7 +91982,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s303",
@@ -91700,7 +92004,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s304",
@@ -91721,7 +92026,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s305",
@@ -91742,7 +92048,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s306",
@@ -91763,7 +92070,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s307",
@@ -91784,7 +92092,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s308",
@@ -91805,7 +92114,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s309",
@@ -91826,7 +92136,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s310",
@@ -91847,7 +92158,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s311",
@@ -91868,7 +92180,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s312",
@@ -91889,7 +92202,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s313",
@@ -91910,7 +92224,8 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "Contacts group uncertain",
-      "sampling_design_note": "Selected study participants, not a national probability sample."
+      "sampling_design_note": "Selected study participants, not a national probability sample.",
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s314",
@@ -91928,13 +92243,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "positive families, good hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 44
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s315",
@@ -91952,13 +92268,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "positive families, good hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 44
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s316",
@@ -91976,13 +92293,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "positive families, moderate hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 27
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s317",
@@ -92000,13 +92318,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "positive families, moderate hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 27
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s318",
@@ -92024,13 +92343,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "positive families, good hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 125
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s319",
@@ -92048,13 +92368,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "positive families, good hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 125
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s320",
@@ -92072,13 +92393,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "positive families, moderate hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 41
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s321",
@@ -92096,13 +92418,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "positive families, moderate hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 41
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s322",
@@ -92120,13 +92443,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "negative families, good hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 8
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s323",
@@ -92144,13 +92468,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "negative families, good hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 8
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s324",
@@ -92168,13 +92493,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "negative families, moderate hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 16
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s325",
@@ -92192,13 +92518,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "negative families, moderate hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 16
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s326",
@@ -92216,13 +92543,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "negative families, good hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 43
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s327",
@@ -92240,13 +92568,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "negative families, good hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 43
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s328",
@@ -92264,13 +92593,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "negative families, moderate hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 38
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s329",
@@ -92288,13 +92618,14 @@
       "obs_year_start": 1956,
       "obs_year_end": 1958,
       "is_primary_extract": "TRUE",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "subcohort_label": "negative families, moderate hygiene",
       "sampling_design_note": "Selected study participants, not a national probability sample.",
       "extra": {
         "at_least_two_types": 38
-      }
+      },
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s330",
@@ -92320,7 +92651,8 @@
         "at_least_two_types": 52,
         "at_least_two_pct": 32
       },
-      "reported_pct": 91.9
+      "reported_pct": 91.9,
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s331",
@@ -92346,7 +92678,8 @@
         "at_least_two_types": 52,
         "at_least_two_pct": 32
       },
-      "reported_pct": 17.9
+      "reported_pct": 17.9,
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s332",
@@ -92372,7 +92705,8 @@
         "at_least_two_types": 43,
         "at_least_two_pct": 62.3
       },
-      "reported_pct": 89.8
+      "reported_pct": 89.8,
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s333",
@@ -92398,7 +92732,8 @@
         "at_least_two_types": 43,
         "at_least_two_pct": 62.3
       },
-      "reported_pct": 40.5
+      "reported_pct": 40.5,
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s334",
@@ -92424,7 +92759,8 @@
         "at_least_two_types": 168,
         "at_least_two_pct": 72.1
       },
-      "reported_pct": 96.1
+      "reported_pct": 96.1,
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s335",
@@ -92450,7 +92786,8 @@
         "at_least_two_types": 168,
         "at_least_two_pct": 72.1
       },
-      "reported_pct": 42
+      "reported_pct": 42,
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s336",
@@ -92476,7 +92813,8 @@
         "at_least_two_types": 79,
         "at_least_two_pct": 91.8
       },
-      "reported_pct": 97.6
+      "reported_pct": 97.6,
+      "cutoff_titer": ">=1:5"
     },
     {
       "sero_id": "kw59_s337",
@@ -92502,7 +92840,8 @@
         "at_least_two_types": 79,
         "at_least_two_pct": 91.8
       },
-      "reported_pct": 63.9
+      "reported_pct": 63.9,
+      "cutoff_titer": ">=1:5"
     }
   ],
   "digitized_figure_points": [
@@ -92537,7 +92876,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_male_002",
@@ -92570,7 +92910,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_male_003",
@@ -92603,7 +92944,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_male_004",
@@ -92636,7 +92978,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_male_005",
@@ -92669,7 +93012,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_male_006",
@@ -92702,7 +93046,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_male_007",
@@ -92735,7 +93080,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_male_008",
@@ -92768,7 +93114,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_female_001",
@@ -92801,7 +93148,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_female_002",
@@ -92834,7 +93182,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_female_003",
@@ -92867,7 +93216,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_female_004",
@@ -92900,7 +93250,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_female_005",
@@ -92933,7 +93284,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_female_006",
@@ -92966,7 +93318,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female. Approximate position along dashed line at age tick."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female. Approximate position along dashed line at age tick.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_female_007",
@@ -92999,7 +93352,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_excluding_1943_female_008",
@@ -93032,7 +93386,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_male_001",
@@ -93065,7 +93420,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_male_002",
@@ -93098,7 +93454,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_male_003",
@@ -93131,7 +93488,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_male_004",
@@ -93164,7 +93522,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_male_005",
@@ -93197,7 +93556,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_male_006",
@@ -93230,7 +93590,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_male_007",
@@ -93263,7 +93624,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_male_008",
@@ -93296,7 +93658,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_female_001",
@@ -93329,7 +93692,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_female_002",
@@ -93362,7 +93726,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_female_003",
@@ -93395,7 +93760,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_female_004",
@@ -93428,7 +93794,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_female_005",
@@ -93461,7 +93828,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_female_006",
@@ -93494,7 +93862,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female. Approximate position along dashed line at age tick."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female. Approximate position along dashed line at age tick.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_female_007",
@@ -93527,7 +93896,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_am_including_1942_female_008",
@@ -93560,7 +93930,8 @@
         "scan_skew_deg": 0.03
       },
       "representation_type": "line_or_point_curve",
-      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female."
+      "notes": "Amsterdam 1943. Left excludes Jewish residents, population base 31 December 1943. Right includes Jewish deportees in Westerbork, population base 31 December 1942. Dashed curves female.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_001",
@@ -93593,8 +93964,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1924.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_002",
@@ -93627,8 +93999,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1925.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_003",
@@ -93661,8 +94034,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1926.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_004",
@@ -93695,8 +94069,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1927.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_005",
@@ -93729,8 +94104,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1928.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_006",
@@ -93763,8 +94139,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1929.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_007",
@@ -93797,8 +94174,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1930.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_008",
@@ -93831,8 +94209,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1931.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_009",
@@ -93865,8 +94244,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1932.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_010",
@@ -93899,8 +94279,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1933.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_011",
@@ -93933,8 +94314,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1934.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_012",
@@ -93967,8 +94349,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1935.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_013",
@@ -94001,8 +94384,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1936.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_014",
@@ -94035,8 +94419,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1937.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_015",
@@ -94069,8 +94454,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1938.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_016",
@@ -94103,8 +94489,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1939.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_017",
@@ -94137,8 +94524,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1940.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_018",
@@ -94171,8 +94559,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1941.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_019",
@@ -94205,8 +94594,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1942.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_020",
@@ -94239,8 +94629,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1943.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_021",
@@ -94273,8 +94664,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1944.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_022",
@@ -94307,8 +94699,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1945.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_023",
@@ -94341,8 +94734,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1946.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_024",
@@ -94375,8 +94769,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1947.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_025",
@@ -94409,8 +94804,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1950.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_026",
@@ -94443,8 +94839,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1951.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_027",
@@ -94477,8 +94874,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1952.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_028",
@@ -94511,8 +94909,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1953.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_029",
@@ -94545,8 +94944,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1955.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_deaths_030",
@@ -94579,8 +94979,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1956.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_notifications_001",
@@ -94613,8 +95014,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1924.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_notifications_002",
@@ -94647,8 +95049,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1925.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_notifications_003",
@@ -94681,8 +95084,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1926.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_notifications_004",
@@ -94715,8 +95119,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1927.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_notifications_005",
@@ -94749,8 +95154,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1928.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kw59_a_notifications_006",
@@ -94783,8 +95189,9 @@
         "scan_skew_deg": 0.53
       },
       "x_value": 1929.0,
-      "representation_type": "stacked_cumulative_top",
-      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series."
+      "representation_type": "discrete_count_bar",
+      "notes": "Bar height is a population rate. Black from baseline gives mortality, outlined top gives total notification rate. No distinct death bar for 1948, 1949, 1954 or 1957. In 1951–57 the outlined bars appear closer to the paralytic series.",
+      "n_represented_role": "not_applicable"
     }
   ],
   "source_discrepancies": [
@@ -95597,7 +96004,7 @@
       "age_label_raw": "6 jaar",
       "age_yr": 6,
       "sex_stratum": "male",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "afp_declared_all_causes",
       "is_primary_extract": "TRUE",
       "locator": "PDF 77, Table 27 and history",
       "notes": "Mild weakness with meningeal signs. Author favors another cause.",
@@ -95612,7 +96019,7 @@
       "age_label_raw": "3 jaar",
       "age_yr": 3,
       "sex_stratum": "male",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "afp_declared_all_causes",
       "is_primary_extract": "TRUE",
       "locator": "PDF 77–78, Table 28 and history",
       "notes": "Left leg paresis. Author considers polio unlikely.",
@@ -95627,7 +96034,7 @@
       "age_label_raw": "1 jaar",
       "age_yr": 1,
       "sex_stratum": "female",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "afp_compatible",
       "is_primary_extract": "TRUE",
       "locator": "PDF 78–79, Table 29 and history",
       "notes": "Right leg paresis. Etiology unresolved.",
@@ -95642,7 +96049,7 @@
       "age_label_raw": "11 jaar",
       "age_yr": 11,
       "sex_stratum": "female",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "afp_compatible",
       "is_primary_extract": "TRUE",
       "locator": "PDF 79–80, Table 30 and history",
       "notes": "Right leg paralysis. Clinical diagnosis remained uncertain.",
