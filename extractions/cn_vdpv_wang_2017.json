@@ -515,7 +515,9 @@
         "vp1_11_15_nt": 16,
         "vp1_ge_16_nt": 5
       },
-      "notes": "Grand total VDPV-positive children in China 2001-2013."
+      "notes": "Grand total VDPV-positive children in China 2001-2013.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "cn_w17_viro_nonpolio_afp_15",
@@ -544,7 +546,9 @@
         "vp1_11_15_nt": 2,
         "vp1_ge_16_nt": 1
       },
-      "notes": "Non-polio AFP cases with VDPV isolation (Table 1)."
+      "notes": "Non-polio AFP cases with VDPV isolation (Table 1).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cn_w17_viro_healthy_19",
@@ -579,7 +583,9 @@
         "vp1_11_15_nt": 7,
         "vp1_ge_16_nt": 3
       },
-      "notes": "Contacts of AFP cases and healthy children with VDPV isolation (Table 1)."
+      "notes": "Contacts of AFP cases and healthy children with VDPV isolation (Table 1).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cn_w17_viro_sero_t1_20",
@@ -599,7 +605,9 @@
       "sampling_design_note": "Table 1 sum across groups (6 VDPV + 3 non-polio AFP + 11 healthy); Fig 2 by yr: 2002=1, 2004=6, 2006=8, 2007=4, 2011=1",
       "is_primary_extract": "FALSE",
       "locator": "pp.3-4,Table 1,Fig.2",
-      "notes": "First-isolation Type 1 VDPV subjects."
+      "notes": "First-isolation Type 1 VDPV subjects. Count printed in the results text on p. 3.",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "cn_w17_viro_sero_t2_20",
@@ -619,7 +627,9 @@
       "sampling_design_note": "Table 1 sum across groups (4 VDPV + 10 non-polio AFP + 6 healthy); Fig 2 by yr: 2004=1, 2009=1, 2010=5, 2011=7, 2012=5, 2013=1",
       "is_primary_extract": "FALSE",
       "locator": "pp.3-4,Table 1,Fig.2",
-      "notes": "First-isolation Type 2 VDPV subjects."
+      "notes": "First-isolation Type 2 VDPV subjects. Count printed in the results text on p. 3.",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "cn_w17_viro_sero_t3_7",
@@ -639,7 +649,9 @@
       "sampling_design_note": "Table 1 sum across groups (3 VDPV + 2 non-polio AFP + 2 healthy); Fig 2 by yr: 2001=1, 2002=1, 2006=1, 2010=2, 2011=1, 2013=1",
       "is_primary_extract": "FALSE",
       "locator": "pp.3-4,Table 1,Fig.2",
-      "notes": "First-isolation Type 3 VDPV subjects."
+      "notes": "First-isolation Type 3 VDPV subjects. Count printed in the results text on p. 3.",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "cn_w17_viro_sero_t23_2",
@@ -659,7 +671,9 @@
       "sampling_design_note": "Table 1 (2 VDPV cases); Fig 2 by yr: 2005=1, 2012=1",
       "is_primary_extract": "FALSE",
       "locator": "pp.3-4,Table 1,Fig.2",
-      "notes": "First-isolation Type 2+3 co-excretion iVDPV cases."
+      "notes": "First-isolation Type 2+3 co-excretion iVDPV cases. Count printed in the results text on p. 3.",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "cn_w17_viro_yr_2001",
@@ -681,7 +695,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2001).",
       "obs_year_start": 2001,
-      "obs_year_end": 2001
+      "obs_year_end": 2001,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "viro_id": "cn_w17_viro_yr_2002",
@@ -703,7 +719,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2002).",
       "obs_year_start": 2002,
-      "obs_year_end": 2002
+      "obs_year_end": 2002,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "viro_id": "cn_w17_viro_yr_2004",
@@ -725,7 +743,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2004).",
       "obs_year_start": 2004,
-      "obs_year_end": 2004
+      "obs_year_end": 2004,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "viro_id": "cn_w17_viro_yr_2005",
@@ -747,7 +767,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2005).",
       "obs_year_start": 2005,
-      "obs_year_end": 2005
+      "obs_year_end": 2005,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "viro_id": "cn_w17_viro_yr_2006",
@@ -769,7 +791,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2006); note text reports 7 Guangxi contacts.",
       "obs_year_start": 2006,
-      "obs_year_end": 2006
+      "obs_year_end": 2006,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "viro_id": "cn_w17_viro_yr_2007",
@@ -791,7 +815,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2007).",
       "obs_year_start": 2007,
-      "obs_year_end": 2007
+      "obs_year_end": 2007,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "viro_id": "cn_w17_viro_yr_2009",
@@ -813,7 +839,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2009).",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "viro_id": "cn_w17_viro_yr_2010",
@@ -835,7 +863,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2010).",
       "obs_year_start": 2010,
-      "obs_year_end": 2010
+      "obs_year_end": 2010,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "viro_id": "cn_w17_viro_yr_2011",
@@ -857,7 +887,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2011).",
       "obs_year_start": 2011,
-      "obs_year_end": 2011
+      "obs_year_end": 2011,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "viro_id": "cn_w17_viro_yr_2012",
@@ -879,7 +911,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2012).",
       "obs_year_start": 2012,
-      "obs_year_end": 2012
+      "obs_year_end": 2012,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "viro_id": "cn_w17_viro_yr_2013",
@@ -901,7 +935,9 @@
       "locator": "p.4,Figs.1-2",
       "notes": "Annual count from Fig 1 and Fig 2 (2013).",
       "obs_year_start": 2013,
-      "obs_year_end": 2013
+      "obs_year_end": 2013,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "digitized_from_figure_exact"
     }
   ],
   "human_cofactors_and_ve": [

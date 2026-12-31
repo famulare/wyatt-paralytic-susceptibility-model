@@ -126,7 +126,8 @@
         "igm_elisa": "negative",
         "collection_date": "2018-11-01"
       },
-      "notes": "Single-patient titer; not a cohort GMT."
+      "notes": "Single-patient titer; not a cohort GMT.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "iv22_sero_s1_t2",
@@ -151,7 +152,8 @@
         "collection_date": "2018-11-01",
         "interpretation": "Possible silent PV2 circulation noted by authors despite bOPV-only history"
       },
-      "notes": "Single-patient titer; not a cohort GMT."
+      "notes": "Single-patient titer; not a cohort GMT.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "iv22_sero_s1_t3",
@@ -175,7 +177,8 @@
         "igm_elisa": "positive",
         "collection_date": "2018-11-01"
       },
-      "notes": "Single-patient acute titer paired with RUS 61026 showing 4-fold rise."
+      "notes": "Single-patient acute titer paired with RUS 61026 showing 4-fold rise.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "iv22_sero_s2_t1",
@@ -199,7 +202,8 @@
         "igm_elisa": "negative",
         "collection_date": "2018-11-13"
       },
-      "notes": "Single-patient convalescent titer; unchanged vs Serum 1."
+      "notes": "Single-patient convalescent titer; unchanged vs Serum 1.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "iv22_sero_s2_t2",
@@ -223,7 +227,8 @@
         "igm_elisa": "negative",
         "collection_date": "2018-11-13"
       },
-      "notes": "Single-patient convalescent titer; unchanged vs Serum 1."
+      "notes": "Single-patient convalescent titer; unchanged vs Serum 1.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "iv22_sero_s2_t3_4fold",
@@ -249,7 +254,8 @@
         "igm_s1": "positive",
         "igm_s2": "doubtful"
       },
-      "notes": "Four-fold rise in anti-S3 nAb (1:64 to 1:256) with declining IgM from positive to doubtful."
+      "notes": "Four-fold rise in anti-S3 nAb (1:64 to 1:256) with declining IgM from positive to doubtful.",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -277,7 +283,8 @@
         "coisolation_echovirus7_days": "2, 3",
         "note_on_vdpv3": "Days 15 and 18 (Sanger) and day 33 (HTS) exceeded VP1 threshold and classified as aVDPV3"
       },
-      "notes": "Six of nine serial stool samples yielded PV3 (last positive day 33; first negative day 39). Days 2 and 3 also yielded echovirus 7."
+      "notes": "Six of nine serial stool samples yielded PV3 (last positive day 33; first negative day 39). Days 2 and 3 also yielded echovirus 7.",
+      "value_provenance": "arithmetic_sum_of_printed"
     },
     {
       "viro_id": "iv22_case_mother_stool",
@@ -294,7 +301,8 @@
       "row_granularity": "atomic_stratum",
       "is_primary_extract": "TRUE",
       "locator": "pp. 36-37 (PDF pp. 2-3)",
-      "notes": "Negative for all enteroviruses."
+      "notes": "Negative for all enteroviruses.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "iv22_tj_contacts_ev_any",
@@ -319,7 +327,8 @@
         "discussion_printed_pct": 27.9,
         "pv2_detected": 0
       },
-      "notes": "Source prints 27.8 pct (p. 37) and 27.9 pct (p. 40) for 28 of 97; exact ratio is 28.87 pct (logged in source_discrepancies)."
+      "notes": "Source prints 27.8 pct (p. 37) and 27.9 pct (p. 40) for 28 of 97; exact ratio is 28.87 pct (logged in source_discrepancies).",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "iv22_tj_contacts_sl_pv",
@@ -339,7 +348,8 @@
       "extra": {
         "breakdown": "1 PV1SL, 3 PV3SL, 1 mixed PV1SL+PV3SL; 0 PV2"
       },
-      "notes": "Five children excreted Sabin-like PV; no PV2 detected."
+      "notes": "Five children excreted Sabin-like PV; no PV2 detected.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "iv22_tj_contacts_npev_id",
@@ -359,7 +369,8 @@
       "extra": {
         "breakdown": "E11=4, E19=4, CVA17=4, E3=2, E13=2, E9=1, E14=1, CVA2=1, EV-B78=1 (sum=20)"
       },
-      "notes": "20 identified NPEVs (including 4 HEV-C CVA17); together with 5 SL-PV sums to 25 vs 28 reported positive specimens (logged in source_discrepancies)."
+      "notes": "20 identified NPEVs (including 4 HEV-C CVA17); together with 5 SL-PV sums to 25 vs 28 reported positive specimens (logged in source_discrepancies).",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "case_line_lists": [

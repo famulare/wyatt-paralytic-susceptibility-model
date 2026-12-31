@@ -142,7 +142,9 @@
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
       "notes": "New 12-mo period (non-overlapping with Part 2)",
-      "case_share_pct": 49
+      "case_share_pct": 49,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p3_p2_2y",
@@ -169,7 +171,9 @@
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
       "notes": "New 12-mo period (non-overlapping with Part 2)",
-      "case_share_pct": 21
+      "case_share_pct": 21,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p3_p2_3y",
@@ -196,7 +200,9 @@
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
       "notes": "New 12-mo period (non-overlapping with Part 2)",
-      "case_share_pct": 5
+      "case_share_pct": 5,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p3_p2_4p",
@@ -223,7 +229,9 @@
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
       "notes": "New 12-mo period (non-overlapping with Part 2)",
-      "case_share_pct": 3
+      "case_share_pct": 3,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p3_p2_6_11m",
@@ -250,7 +258,9 @@
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
       "notes": "New 12-mo period (non-overlapping with Part 2)",
-      "case_share_pct": 18
+      "case_share_pct": 18,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p3_p2_lt6m",
@@ -277,7 +287,9 @@
       "locator": "p.786,Table 3",
       "visual_verified": "TRUE",
       "notes": "New 12-mo period (non-overlapping with Part 2)",
-      "case_share_pct": 4
+      "case_share_pct": 4,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p3_p2_tot",
@@ -331,7 +343,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.789-790,Table 11",
       "visual_verified": "TRUE",
-      "notes": "European woman, onset 10 Jan 1960 (41d post-village CHAT); isolate 525 wild-like (dT=0.0, Wecker 43%)"
+      "notes": "European woman, onset 10 Jan 1960 (41d post-village CHAT); isolate 525 wild-like (dT=0.0, Wecker 43%)",
+      "is_canonical_partition": "TRUE"
     }
   ],
   "human_serology": [],
@@ -356,7 +369,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.787,Table 6",
       "visual_verified": "TRUE",
-      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13"
+      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "leo_p3_t6_u_pv1",
@@ -378,7 +393,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.787,Table 6",
       "visual_verified": "TRUE",
-      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13"
+      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "leo_p3_t6_u_pv2",
@@ -400,7 +417,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.787,Table 6",
       "visual_verified": "TRUE",
-      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13"
+      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "leo_p3_t6_u_pv3",
@@ -422,7 +441,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.787,Table 6",
       "visual_verified": "TRUE",
-      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13"
+      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "leo_p3_t6_v_npev",
@@ -444,7 +465,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.787,Table 6",
       "visual_verified": "TRUE",
-      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13"
+      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "leo_p3_t6_v_pv1",
@@ -466,7 +489,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.787,Table 6",
       "visual_verified": "TRUE",
-      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13"
+      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "leo_p3_t6_v_pv2",
@@ -488,7 +513,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.787,Table 6",
       "visual_verified": "TRUE",
-      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13"
+      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "leo_p3_t6_v_pv3",
@@ -510,7 +537,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.787,Table 6",
       "visual_verified": "TRUE",
-      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13"
+      "notes": "Total 32 isolates (16 PV3, 5 PV1, 5 PV2, 6 non-polio); Five-districts row sum=12 vs printed 13",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [

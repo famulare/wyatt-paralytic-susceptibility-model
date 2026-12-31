@@ -98,7 +98,9 @@
       "locator": "pp.221-222,Table 10",
       "visual_verified": "TRUE",
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
-      "case_share_pct": 58
+      "case_share_pct": 58,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p2_age_2y",
@@ -125,7 +127,9 @@
       "locator": "pp.221-222,Table 10",
       "visual_verified": "TRUE",
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
-      "case_share_pct": 15
+      "case_share_pct": 15,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p2_age_3y",
@@ -152,7 +156,9 @@
       "locator": "pp.221-222,Table 10",
       "visual_verified": "TRUE",
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
-      "case_share_pct": 1
+      "case_share_pct": 1,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p2_age_4y",
@@ -179,7 +185,9 @@
       "locator": "pp.221-222,Table 10",
       "visual_verified": "TRUE",
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
-      "case_share_pct": 0
+      "case_share_pct": 0,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p2_age_gt5",
@@ -206,7 +214,9 @@
       "locator": "pp.221-222,Table 10",
       "visual_verified": "TRUE",
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
-      "case_share_pct": 1
+      "case_share_pct": 1,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p2_age_lt1",
@@ -233,7 +243,9 @@
       "locator": "pp.221-222,Table 10",
       "visual_verified": "TRUE",
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
-      "case_share_pct": 25
+      "case_share_pct": 25,
+      "partition_axis": "age",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p2_bulbar",
@@ -315,7 +327,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.219",
       "visual_verified": "TRUE",
-      "notes": "Explicit: none of 2,527 illnesses were aseptic meningitis"
+      "notes": "Explicit: none of 2,527 illnesses were aseptic meningitis",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p2_hv_par",
@@ -341,7 +354,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.219-220,230,Table 6",
       "visual_verified": "TRUE",
-      "notes": "7,645 reg, 7,311 d8, 7,195 d15; ~3,400 PV1-neg, ~2,100 triple-neg; 1 unrelated encephalitis d16"
+      "notes": "7,645 reg, 7,311 d8, 7,195 d15; ~3,400 PV1-neg, ~2,100 triple-neg; 1 unrelated encephalitis d16",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "leo_p2_lt5",
@@ -475,7 +489,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv1_2y",
@@ -497,7 +513,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv1_3y",
@@ -519,7 +537,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv1_4y",
@@ -541,7 +561,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv1_6_11m",
@@ -563,7 +585,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv2_1y",
@@ -585,7 +609,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv2_2y",
@@ -607,7 +633,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Printed 31% (exact 55/172=32.0%)"
+      "notes": "Printed 31% (exact 55/172=32.0%)",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv2_3y",
@@ -629,7 +657,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv2_4y",
@@ -651,7 +681,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv2_6_11m",
@@ -673,7 +705,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv3_1y",
@@ -695,7 +729,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Table 4 PV3 Total prints 402 vs row sum 422"
+      "notes": "Table 4 PV3 Total prints 402 vs row sum 422",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv3_2y",
@@ -717,7 +753,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Table 4 PV3 Total prints 402 vs row sum 422"
+      "notes": "Table 4 PV3 Total prints 402 vs row sum 422",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv3_3y",
@@ -739,7 +777,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Table 4 PV3 Total prints 402 vs row sum 422"
+      "notes": "Table 4 PV3 Total prints 402 vs row sum 422",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv3_4y",
@@ -761,7 +801,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Table 4 PV3 Total prints 402 vs row sum 422"
+      "notes": "Table 4 PV3 Total prints 402 vs row sum 422",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_pv3_6_11m",
@@ -783,7 +825,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Table 4 PV3 Total prints 402 vs row sum 422"
+      "notes": "Table 4 PV3 Total prints 402 vs row sum 422",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_tn_1y",
@@ -805,7 +849,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_tn_2y",
@@ -827,7 +873,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_tn_3y",
@@ -849,7 +897,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_tn_4y",
@@ -871,7 +921,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t4_tn_6_11m",
@@ -893,7 +945,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.218,Table 4",
       "visual_verified": "TRUE",
-      "notes": "Aug-Nov 1958 excl Nouvelle Cite"
+      "notes": "Aug-Nov 1958 excl Nouvelle Cite",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "leo_p2_t5_u_pv1",
@@ -916,7 +970,9 @@
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
-      "subcohort_label": "unvaccinated_controls_3mo_rebleed"
+      "subcohort_label": "unvaccinated_controls_3mo_rebleed",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "sero_id": "leo_p2_t5_u_pv2",
@@ -939,7 +995,9 @@
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
-      "subcohort_label": "unvaccinated_controls_3mo_rebleed"
+      "subcohort_label": "unvaccinated_controls_3mo_rebleed",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "sero_id": "leo_p2_t5_u_pv3",
@@ -962,7 +1020,9 @@
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
-      "subcohort_label": "unvaccinated_controls_3mo_rebleed"
+      "subcohort_label": "unvaccinated_controls_3mo_rebleed",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "sero_id": "leo_p2_t5_v_pv1",
@@ -985,7 +1045,9 @@
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
-      "subcohort_label": "chat_vaccinated_3mo_rebleed"
+      "subcohort_label": "chat_vaccinated_3mo_rebleed",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "sero_id": "leo_p2_t5_v_pv2",
@@ -1008,7 +1070,9 @@
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
-      "subcohort_label": "chat_vaccinated_3mo_rebleed"
+      "subcohort_label": "chat_vaccinated_3mo_rebleed",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "sero_id": "leo_p2_t5_v_pv3",
@@ -1031,7 +1095,9 @@
       "locator": "p.219,Table 5",
       "visual_verified": "TRUE",
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
-      "subcohort_label": "chat_vaccinated_3mo_rebleed"
+      "subcohort_label": "chat_vaccinated_3mo_rebleed",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     }
   ],
   "virological_surveillance_and_shedding": [],

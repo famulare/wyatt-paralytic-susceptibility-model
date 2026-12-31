@@ -342,7 +342,7 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,8-11,Fig.2",
-      "notes": "Single confirmed aVDPV1 paralytic case with residual paralysis; 2nd IPV given Aug 13 after fever/cough onset Aug 7; no OPV received",
+      "notes": "Single confirmed aVDPV1 paralytic case with residual paralysis; 2nd IPV given Aug 13 after fever/cough onset Aug 7; no OPV received. Case classification and residual paralysis reported in the Results text.",
       "obs_year_start": 2024,
       "obs_year_end": 2024
     },
@@ -425,9 +425,11 @@
       "sampling_design_note": "10 serial stool specimens collected from index case at 7-day intervals; specimens 1-6 positive, specimens 7-10 negative",
       "is_primary_extract": "TRUE",
       "locator": "pp.10-11,Fig.2-3 (dup pp.35-37)",
-      "notes": "Positive serial stools 1-6 carried 10-15 nt changes from Sabin 1; exact calendar dates of all 10 weekly collections not tabulated",
+      "notes": "Positive serial stools 1-6 carried 10-15 nt changes from Sabin 1; exact calendar dates of all 10 weekly collections not tabulated. Results text reports specimens 1–6 positive and 7–10 negative.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "cn_sc_2024_contacts_healthy",
@@ -449,7 +451,9 @@
       "locator": "p.12 (dup p.37)",
       "notes": "All 66 specimens tested negative for poliovirus; separate counts of close contacts vs healthy children not reported",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cn_sc_2024_wastewater_es",
@@ -469,9 +473,11 @@
       "sampling_design_note": "Puge County wastewater treatment plant sampled for 6 consecutive months, Sep 2024-Feb 2025",
       "is_primary_extract": "TRUE",
       "locator": "p.12,Fig.3 (dup p.37)",
-      "notes": "Paper reports none were found to have the VDPV; Sabin-like poliovirus and non-polio enterovirus yields not reported",
+      "notes": "Paper reports none were found to have the VDPV; Sabin-like poliovirus and non-polio enterovirus yields not reported. Results text reports no VDPV in nine samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "human_cofactors_and_ve": [],

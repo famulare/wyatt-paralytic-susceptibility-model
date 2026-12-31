@@ -334,7 +334,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.7",
       "notes": "Discussion p.7 states 75 (54 pct) in Huambo, Luanda, and Lunda Norte (38 pct of Angola pop); 75/141=53.19 pct; conflicts with p.3 hotspot list naming Cuanza Sul",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "province"
     },
     {
       "obs_id": "ao_cvdpv2_peak_wk42",
@@ -351,7 +352,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3",
       "notes": "Peak weekly onset count (epi week 42, October 2019)",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "epidemiological_week"
     },
     {
       "obs_id": "ao_afp_all_956",
@@ -454,7 +456,9 @@
         "sites_meeting_50pct_npev": 1,
         "site_meeting_npev_benchmark": "Centro Medico Bethel (Luanda, 2020)"
       },
-      "notes": "15/199 = 7.5 pct (printed 8 pct); yielded 27 cVDPV2 isolates (14 ANG-LUA-1, 13 ANG-HUI-1)"
+      "notes": "15/199 = 7.5 pct (printed 8 pct); yielded 27 cVDPV2 isolates (14 ANG-LUA-1, 13 ANG-HUI-1)",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "ao_other_human_pos_22",
@@ -469,7 +473,9 @@
       "sampling_design_note": "Sum of Table 1 Nb. other positive samples across 5 emergence groups (1+1+3+15+2=22)",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Non-AFP human contacts/community positive cVDPV2 samples"
+      "notes": "Non-AFP human contacts/community positive cVDPV2 samples",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [],

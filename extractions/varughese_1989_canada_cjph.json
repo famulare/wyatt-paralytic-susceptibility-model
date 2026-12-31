@@ -1629,9 +1629,10 @@
           "British Columbia": 94
         }
       },
-      "notes": "Sample size printed as approximately 2,000",
+      "notes": "Sample size printed as approximately 2,000. Seroprevalence printed in the 1978 survey summary.",
       "obs_year_start": 1978,
-      "obs_year_end": 1978
+      "obs_year_end": 1978,
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "ca_1978_pv2_all",
@@ -1654,9 +1655,10 @@
       "is_primary_extract": "FALSE",
       "locator": "p.6",
       "extra": {},
-      "notes": "Sample size printed as approximately 2,000",
+      "notes": "Sample size printed as approximately 2,000. Seroprevalence printed in the 1978 survey summary.",
       "obs_year_start": 1978,
-      "obs_year_end": 1978
+      "obs_year_end": 1978,
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "ca_1978_pv3_all",
@@ -1679,9 +1681,10 @@
       "is_primary_extract": "FALSE",
       "locator": "p.6",
       "extra": {},
-      "notes": "Sample size printed as approximately 2,000",
+      "notes": "Sample size printed as approximately 2,000. Seroprevalence printed in the 1978 survey summary.",
       "obs_year_start": 1978,
-      "obs_year_end": 1978
+      "obs_year_end": 1978,
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -1710,7 +1713,9 @@
       },
       "notes": "NL-linked 1978 WPV1 outbreak; strains identical to Netherlands outbreak strain by genetic marker tests",
       "obs_year_start": 1978,
-      "obs_year_end": 1978
+      "obs_year_end": 1978,
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [

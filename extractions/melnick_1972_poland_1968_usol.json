@@ -247,7 +247,9 @@
       "sampling_design_note": "20 coded stool extracts reisolated in London (4 Leon 12a1b, 4 USOL-D bac, 12 paralytic cases)",
       "is_primary_extract": "TRUE",
       "locator": "p.2",
-      "notes": "19/20 yielded PV3; 2 PV3-positive samples also yielded non-polio enteroviruses (20/92 echo-11; 28/28 cox-B5)."
+      "notes": "19/20 yielded PV3; 2 PV3-positive samples also yielded non-polio enteroviruses (20/92 echo-11; 28/28 cox-B5).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "pl_melnick_iso_pv1",
@@ -267,7 +269,9 @@
       "sampling_design_note": "Sample 92/31 (early stool, 3 d post-Leon 12a1b vaccination, Bialystok) yielded only PV1",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table 1",
-      "notes": "Excluded from PV3 marker tables; late stool 65/67 from same child yielded PV3."
+      "notes": "Excluded from PV3 marker tables; late stool 65/67 from same child yielded PV3.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "pl_melnick_iso_npev_coinf",
@@ -287,7 +291,9 @@
       "sampling_design_note": "Co-isolated alongside PV3 in 20/92 (echovirus 11) and 28/28 (coxsackievirus B5)",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table 1",
-      "notes": "20/92 was a 7 yr paralytic case; 28/28 was a 9 mo Leon 12a1b vaccinee late stool."
+      "notes": "20/92 was a 7 yr paralytic case; 28/28 was a 9 mo Leon 12a1b vaccinee late stool.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     }
   ],
   "human_cofactors_and_ve": [],

@@ -233,7 +233,8 @@
       "sampling_design_note": "Secondary multi-site extrapolation from 4,946 sera (text prints 4,885)",
       "is_primary_extract": "FALSE",
       "locator": "p.1323,Table 2",
-      "notes": "Author-estimated seronegative counts summed across 10 regions (excl. Dade County)."
+      "notes": "Author-estimated seronegative counts summed across 10 regions (excl. Dade County).",
+      "value_provenance": "author_estimated"
     },
     {
       "sero_id": "cab1960_retab_t2_pv2_tot",
@@ -250,7 +251,8 @@
       "sampling_design_note": "Secondary multi-site extrapolation from 4,946 sera (text prints 4,885)",
       "is_primary_extract": "FALSE",
       "locator": "p.1323,Table 2",
-      "notes": "Author-estimated seronegative counts summed across 10 regions (excl. Dade County)."
+      "notes": "Author-estimated seronegative counts summed across 10 regions (excl. Dade County).",
+      "value_provenance": "author_estimated"
     },
     {
       "sero_id": "cab1960_retab_t2_pv3_tot",
@@ -267,7 +269,8 @@
       "sampling_design_note": "Secondary multi-site extrapolation from 4,946 sera (text prints 4,885)",
       "is_primary_extract": "FALSE",
       "locator": "p.1323,Table 2",
-      "notes": "Author-estimated seronegative counts summed across 10 regions (excl. Dade County)."
+      "notes": "Author-estimated seronegative counts summed across 10 regions (excl. Dade County).",
+      "value_provenance": "author_estimated"
     },
     {
       "sero_id": "cab1960_retab_t2_tn_tot",
@@ -284,7 +287,8 @@
       "sampling_design_note": "Secondary multi-site extrapolation from 4,946 sera (text prints 4,885)",
       "is_primary_extract": "FALSE",
       "locator": "p.1323,Table 2",
-      "notes": "Author-estimated triple-negative counts summed across 10 regions (excl. Dade County)."
+      "notes": "Author-estimated triple-negative counts summed across 10 regions (excl. Dade County).",
+      "value_provenance": "author_estimated"
     },
     {
       "sero_id": "cab1960_retab_t13_ch_mono_pv1",
@@ -301,7 +305,9 @@
       "sampling_design_note": "Secondary citation of Kleinman et al. 1960 Univ Minn M Bull (ref 21)",
       "is_primary_extract": "FALSE",
       "locator": "p.1328,Table 13",
-      "notes": "Direct mono vs tri comparison (58 children mono)."
+      "notes": "Direct mono vs tri comparison (58 children mono).",
+      "value_provenance": "printed_verbatim",
+      "subcohort_label": "3rd_mn_trial_mono_vs_tri"
     },
     {
       "sero_id": "cab1960_retab_t13_ch_tri_pv1",
@@ -318,7 +324,9 @@
       "sampling_design_note": "Secondary citation of Kleinman et al. 1960 Univ Minn M Bull (ref 21)",
       "is_primary_extract": "FALSE",
       "locator": "p.1328,Table 13",
-      "notes": "Direct mono vs tri comparison (48 children tri)."
+      "notes": "Direct mono vs tri comparison (48 children tri).",
+      "value_provenance": "printed_verbatim",
+      "subcohort_label": "3rd_mn_trial_mono_vs_tri"
     },
     {
       "sero_id": "cab1960_retab_t13_ad_mono_pv1",
@@ -336,7 +344,9 @@
       "sampling_design_note": "Secondary citation of Kleinman et al. 1960 Univ Minn M Bull (ref 21)",
       "is_primary_extract": "FALSE",
       "locator": "p.1328,Table 13",
-      "notes": "Direct mono vs tri comparison (53 adults mono)."
+      "notes": "Direct mono vs tri comparison (53 adults mono).",
+      "value_provenance": "printed_verbatim",
+      "subcohort_label": "3rd_mn_trial_mono_vs_tri"
     },
     {
       "sero_id": "cab1960_retab_t13_ad_tri_pv1",
@@ -354,7 +364,9 @@
       "sampling_design_note": "Secondary citation of Kleinman et al. 1960 Univ Minn M Bull (ref 21)",
       "is_primary_extract": "FALSE",
       "locator": "p.1328,Table 13",
-      "notes": "Direct mono vs tri comparison (52 adults tri)."
+      "notes": "Direct mono vs tri comparison (52 adults tri).",
+      "value_provenance": "printed_verbatim",
+      "subcohort_label": "3rd_mn_trial_mono_vs_tri"
     },
     {
       "sero_id": "cab1960_persist_ad_9_12m",
@@ -371,7 +383,9 @@
       "sampling_design_note": "Secondary citation of Kleinman et al. 1960 (ref 21)",
       "is_primary_extract": "FALSE",
       "locator": "p.1328",
-      "notes": "Among those owing antibodies to 1958 vaccination; median 4-fold decline."
+      "notes": "Among those owing antibodies to 1958 vaccination; median 4-fold decline.",
+      "value_provenance": "printed_verbatim",
+      "subcohort_label": "2nd_mn_trial_persistence_9_12m"
     },
     {
       "sero_id": "cab1960_persist_ch_9_12m",
@@ -387,7 +401,9 @@
       "sampling_design_note": "Secondary citation of Kleinman et al. 1960 (ref 21)",
       "is_primary_extract": "FALSE",
       "locator": "p.1328",
-      "notes": "Among those owing antibodies to 1958 vaccination; median 4-fold decline, most frequent with Type 3."
+      "notes": "Among those owing antibodies to 1958 vaccination; median 4-fold decline, most frequent with Type 3.",
+      "value_provenance": "printed_verbatim",
+      "subcohort_label": "2nd_mn_trial_persistence_9_12m"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -416,7 +432,9 @@
         "detected_0_2ml": 3,
         "detected_additional_2_0ml": 4,
         "non_responder_id": "444"
-      }
+      },
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "cab1960_vir_stcloud_ad_cap_pv1",
@@ -434,7 +452,9 @@
       "sampling_design_note": "Subgroup of St. Cloud n=98 (sample nos. 444, 576, 583)",
       "is_primary_extract": "TRUE",
       "locator": "p.1324,Tables 3-4",
-      "notes": "No. 444 remained <1:4 post-vaccination despite d3 serum T1 isolation."
+      "notes": "No. 444 remained <1:4 post-vaccination despite d3 serum T1 isolation.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_vir_stcloud_ad_liq_pv1",
@@ -452,7 +472,9 @@
       "sampling_design_note": "Subgroup of St. Cloud n=98 (sample nos. 411, 491, 511, 516)",
       "is_primary_extract": "TRUE",
       "locator": "p.1324,Tables 3-4",
-      "notes": "Subgroup of n=98 total."
+      "notes": "Subgroup of n=98 total.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_vir_stcloud_ad_cap_pv3",
@@ -470,7 +492,9 @@
       "sampling_design_note": "Sample no. 565 (pre 16/64/<4, post 64/256/4); 1/98 overall across liquid+capsule",
       "is_primary_extract": "TRUE",
       "locator": "pp.1324-1325,Tables 3-4",
-      "notes": "Zero Type 3 viremia in liquid group (0/45) and zero Type 2 viremia in all 98 adults."
+      "notes": "Zero Type 3 viremia in liquid group (0/45) and zero Type 2 viremia in all 98 adults.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_vir_mn_ch_tri_pv1",
@@ -487,7 +511,9 @@
       "sampling_design_note": "Kleinman et al. Minnesota children, nonencapsulated liquid trivalent",
       "is_primary_extract": "TRUE",
       "locator": "p.1324,Table 3",
-      "notes": "Day 5 specimen from 2-yr-old triple-negative child; Type 1 also isolated from throat; post-vaccination Type 1 titer 1:64. Clinically well."
+      "notes": "Day 5 specimen from 2-yr-old triple-negative child; Type 1 also isolated from throat; post-vaccination Type 1 titer 1:64. Clinically well.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_vir_mn_ch_mono_pv3",
@@ -504,7 +530,9 @@
       "sampling_design_note": "Kleinman et al. Minnesota children, liquid monovalent Type 3",
       "is_primary_extract": "TRUE",
       "locator": "p.1324,Table 3",
-      "notes": "Zero Type 3 blood isolates; 3/35 had Type 3 throat isolates (1 d6, 2 d8)."
+      "notes": "Zero Type 3 blood isolates; 3/35 had Type 3 throat isolates (1 d6, 2 d8).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_thr_stcloud_ad_cap",
@@ -521,7 +549,9 @@
       "sampling_design_note": "Staggered d2-d8 throat swabs",
       "is_primary_extract": "TRUE",
       "locator": "p.1324,Table 3",
-      "notes": "Text p.1324 mistakenly writes liquid trivalent in capsules citing Table 4 instead of Table 3."
+      "notes": "Text p.1324 mistakenly writes liquid trivalent in capsules citing Table 4 instead of Table 3.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_thr_stcloud_ad_liq",
@@ -538,7 +568,9 @@
       "sampling_design_note": "Pharyngeal swabs d3, d5, d7 (vs 0 in placebo controls)",
       "is_primary_extract": "TRUE",
       "locator": "p.1324,Table 3",
-      "notes": "One, two, or all three poliovirus types isolated from 28/45 adults fed liquid trivalent."
+      "notes": "One, two, or all three poliovirus types isolated from 28/45 adults fed liquid trivalent.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_thr_mn_ch_tri",
@@ -554,7 +586,9 @@
       "sampling_design_note": "Staggered d2-d8 throat swabs",
       "is_primary_extract": "TRUE",
       "locator": "p.1324,Table 3",
-      "notes": "Breakdown: 4 Type 1, 1 Type 1+2, 7 Type 3 (sum 12/31)."
+      "notes": "Breakdown: 4 Type 1, 1 Type 1+2, 7 Type 3 (sum 12/31).",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_thr_mn_ch_mono_pv3",
@@ -570,7 +604,9 @@
       "sampling_design_note": "Staggered d2-d8 throat swabs (1 d6, 2 d8)",
       "is_primary_extract": "TRUE",
       "locator": "p.1324,Table 3",
-      "notes": "Positive pharyngeal swabs on day 6 (1) and day 8 (2)."
+      "notes": "Positive pharyngeal swabs on day 6 (1) and day 8 (2).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_dick1957_vir_pv1",
@@ -586,7 +622,9 @@
       "sampling_design_note": "Secondary citation of Dick et al. 1957 BMJ 1:65-70 (ref 33)",
       "is_primary_extract": "FALSE",
       "locator": "p.1324,Table 3",
-      "notes": "10^3.6 TCID50 Type 1 SM capsule; traces of virus in blood d8 in triple-negative volunteer."
+      "notes": "10^3.6 TCID50 Type 1 SM capsule; traces of virus in blood d8 in triple-negative volunteer.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_mn2_stool_pv1",
@@ -602,7 +640,9 @@
       "sampling_design_note": "Single stool d14-d23 post-feeding (2nd MN trial, Barr et al. 1959 cohort)",
       "is_primary_extract": "TRUE",
       "locator": "p.1322",
-      "notes": "Dose 10^4.8 TCID50 Type 1 after Type 2; unique stool carriage result not printed in Barr 1959."
+      "notes": "Dose 10^4.8 TCID50 Type 1 after Type 2; unique stool carriage result not printed in Barr 1959.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_mn2_stool_pv2",
@@ -618,7 +658,9 @@
       "sampling_design_note": "Single stool d14-d23 post-feeding (2nd MN trial, Barr et al. 1959 cohort)",
       "is_primary_extract": "TRUE",
       "locator": "p.1322",
-      "notes": "Dose 10^5.1 TCID50 monkey-kidney-grown Type 2 (note Barr 1959 prints 10^5.0)."
+      "notes": "Dose 10^5.1 TCID50 monkey-kidney-grown Type 2 (note Barr 1959 prints 10^5.0).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "cab1960_mn2_stool_pv3",
@@ -634,7 +676,9 @@
       "sampling_design_note": "Single stool d14-d23 post-feeding (2nd MN trial, Barr et al. 1959 cohort)",
       "is_primary_extract": "TRUE",
       "locator": "p.1322",
-      "notes": "Dose 10^5.3 TCID50 Type 3; exact 97/279 = 34.8% (printed 35%)."
+      "notes": "Dose 10^5.3 TCID50 Type 3; exact 97/279 = 34.8% (printed 35%).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [],

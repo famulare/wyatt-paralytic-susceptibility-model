@@ -939,7 +939,8 @@
       "extra": {
         "gmt_raw": "1:39",
         "detailed_table": "Supplementary Appendix Part B (not in PDF)"
-      }
+      },
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "luo13_presia_pv1_lt5y_range",
@@ -960,7 +961,8 @@
       "extra": {
         "seropositive_pct_range": "80.0-92.0",
         "gmt_range": "1:40-1:106"
-      }
+      },
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "luo13_postsia_r1_pv1",
@@ -980,7 +982,8 @@
       "extra": {
         "pooled_r1_r3_pct_range": "97.8-99.3",
         "pooled_r1_r3_gmt_range": "1:267-1:281"
-      }
+      },
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "luo13_postsia_r2_pv1",
@@ -1000,7 +1003,8 @@
       "extra": {
         "pooled_r1_r3_pct_range": "97.8-99.3",
         "pooled_r1_r3_gmt_range": "1:267-1:281"
-      }
+      },
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "luo13_postsia_r3_pv1",
@@ -1020,7 +1024,8 @@
       "extra": {
         "pooled_r1_r3_pct_range": "97.8-99.3",
         "pooled_r1_r3_gmt_range": "1:267-1:281"
-      }
+      },
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -1038,7 +1043,9 @@
       "reported_pct": 2.1,
       "sampling_design_note": "Convenience sample of approx 5 close contacts per AFP patient in Hotan, Kashgar, Bazhou, and Akesu.",
       "is_primary_extract": "TRUE",
-      "locator": "Abstract p. 1981; pp. 1984-1985"
+      "locator": "Abstract p. 1981; pp. 1984-1985",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "luo13_viro_healthy_xj",
@@ -1055,7 +1062,9 @@
       "reported_pct": 2.6,
       "sampling_design_note": "Convenience sample of 30-50 healthy persons per patient neighborhood in Hotan, Kashgar, Bazhou, and Akesu.",
       "is_primary_extract": "TRUE",
-      "locator": "Abstract p. 1981; pp. 1982, 1985"
+      "locator": "Abstract p. 1981; pp. 1982, 1985",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "luo13_viro_healthy_beijing",
@@ -1069,7 +1078,10 @@
       "n_positive": 3,
       "sampling_design_note": "3 WPV1 isolates obtained in Beijing among healthy students from Hotan (denominator not printed); shown as blue diamonds in Fig. 1, omitted from Fig. 3 count.",
       "is_primary_extract": "TRUE",
-      "locator": "p. 1985; Fig. 1, p. 1984"
+      "locator": "p. 1985; Fig. 1, p. 1984",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "notes": "Count printed in the text on p. 1985."
     },
     {
       "viro_id": "luo13_viro_env_total",
@@ -1085,7 +1097,9 @@
       "reported_pct": 8.0,
       "sampling_design_note": "25 environmental samples pre-round 1 SIA (3 Kashgar sewage + 12 Hotan sewage + 10 Hotan river water); 1 Hotan sewage and 1 Hotan river sample positive.",
       "is_primary_extract": "TRUE",
-      "locator": "pp. 1983, 1985"
+      "locator": "pp. 1983, 1985",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "luo13_viro_env_sewage_sub",
@@ -1099,8 +1113,10 @@
       "n_tested": 15,
       "reported_pct": 6.7,
       "sampling_design_note": "Overlapping subset of env_total: 3 Kashgar + 12 Hotan sewage samples; 1 Hotan sewage positive.",
-      "is_primary_extract": "FALSE",
-      "locator": "pp. 1983, 1985"
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 1983, 1985",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "luo13_viro_env_river_sub",
@@ -1114,8 +1130,10 @@
       "n_tested": 10,
       "reported_pct": 10.0,
       "sampling_design_note": "Overlapping subset of env_total: 10 Hotan river water samples; 1 positive.",
-      "is_primary_extract": "FALSE",
-      "locator": "pp. 1983, 1985"
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 1983, 1985",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "luo13_viro_total_isolates",
@@ -1128,7 +1146,10 @@
       "n_positive": 53,
       "sampling_design_note": "Marginal sum across all sources: 21 AFP cases + 14 contacts + 13 healthy XJ + 3 healthy Hotan students in Beijing + 2 environmental = 53 isolates.",
       "is_primary_extract": "FALSE",
-      "locator": "p. 1985; Fig. 1, p. 1984"
+      "locator": "p. 1985; Fig. 1, p. 1984",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "notes": "Count printed in the text on p. 1985."
     }
   ],
   "human_cofactors_and_ve": [

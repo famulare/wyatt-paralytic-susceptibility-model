@@ -2614,7 +2614,8 @@
       "extra": {
         "category_raw": "Triplo imunes"
       },
-      "notes": "84.0% exact = 330/393 = 83.97%"
+      "notes": "84.0% exact = 330/393 = 83.97%",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "br_sp_mat1980_double_immune",
@@ -2639,7 +2640,8 @@
       "extra": {
         "category_raw": "Duplo imunes (single-type gap)"
       },
-      "notes": "13.0% exact = 51/393 = 12.98%"
+      "notes": "13.0% exact = 51/393 = 12.98%",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "br_sp_mat1980_mono_immune",
@@ -2665,7 +2667,8 @@
         "category_raw": "Mono imunes (double-type gap)",
         "exact_pct_computed": 3.05
       },
-      "notes": "Printed 3.0% (exact 12/393 = 3.05%)"
+      "notes": "Printed 3.0% (exact 12/393 = 3.05%)",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "br_sp_mat1980_triple_neg",
@@ -2690,7 +2693,8 @@
       "extra": {
         "category_raw": "Triplo suscetiveis"
       },
-      "notes": "Zero triple-susceptible pregnant women detected"
+      "notes": "Zero triple-susceptible pregnant women detected",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "br_sp_mat1980_pv1_seroneg",
@@ -2739,7 +2743,8 @@
         "cum_lt_128_pct_text_p16": 79.9,
         "cum_lt_128_pct_table5": 79.9
       },
-      "notes": "NA"
+      "notes": "NA",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "br_sp_mat1980_pv1_seropos_derived",
@@ -2764,7 +2769,8 @@
       "extra": {
         "derived_from": "br_sp_mat1980_pv1_seroneg"
       },
-      "notes": "Exact complement (393 - n_lt8)"
+      "notes": "Exact complement (393 - n_lt8)",
+      "value_provenance": "arithmetic_sum_of_printed"
     },
     {
       "sero_id": "br_sp_mat1980_pv2_seroneg",
@@ -2813,7 +2819,8 @@
         "cum_lt_128_pct_text_p16": 68.2,
         "cum_lt_128_pct_table5": 68.2
       },
-      "notes": "Printed 16-64 pct 44.6% (exact 175/393 = 44.53%)"
+      "notes": "Printed 16-64 pct 44.6% (exact 175/393 = 44.53%)",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "br_sp_mat1980_pv2_seropos_derived",
@@ -2838,7 +2845,8 @@
       "extra": {
         "derived_from": "br_sp_mat1980_pv2_seroneg"
       },
-      "notes": "Exact complement (393 - n_lt8)"
+      "notes": "Exact complement (393 - n_lt8)",
+      "value_provenance": "arithmetic_sum_of_printed"
     },
     {
       "sero_id": "br_sp_mat1980_pv3_seroneg",
@@ -2887,7 +2895,8 @@
         "cum_lt_128_pct_text_p16": 89.9,
         "cum_lt_128_pct_table5": 89.8
       },
-      "notes": "CRITICAL TYPO in Tabela 5: titer 1:8 printed 17.2% for 172/393 (exact 43.77%, cum 52.7%); text p.16 prints 89.9% <128 vs Tabela 5 cum 89.8% (exact 353/393 = 89.82%)"
+      "notes": "CRITICAL TYPO in Tabela 5: titer 1:8 printed 17.2% for 172/393 (exact 43.77%, cum 52.7%); text p.16 prints 89.9% <128 vs Tabela 5 cum 89.8% (exact 353/393 = 89.82%)",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "br_sp_mat1980_pv3_seropos_derived",
@@ -2912,7 +2921,8 @@
       "extra": {
         "derived_from": "br_sp_mat1980_pv3_seroneg"
       },
-      "notes": "Exact complement (393 - n_lt8)"
+      "notes": "Exact complement (393 - n_lt8)",
+      "value_provenance": "arithmetic_sum_of_printed"
     }
   ],
   "virological_surveillance_and_shedding": [],

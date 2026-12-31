@@ -146,7 +146,9 @@
         "cat1_to_5_and_7_n": 0,
         "primary_attenuation_reversions_n": 0
       },
-      "notes": "251 total nOPV2 isolates characterized (Mar-Oct 2021): 0 primary attenuation-site reversions"
+      "notes": "251 total nOPV2 isolates characterized (Mar-Oct 2021): 0 primary attenuation-site reversions",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "martin22_nopv2_afp_isolates",
@@ -173,7 +175,9 @@
         "sia_interval_mean_d": 12.5,
         "sia_interval_median_d": 7
       },
-      "notes": "Component of the 251 total nOPV2 isolates (128 AFP + 123 ES)"
+      "notes": "Component of the 251 total nOPV2 isolates (128 AFP + 123 ES)",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "martin22_nopv2_es_isolates",
@@ -201,7 +205,9 @@
         "sia_interval_mean_d": 22.8,
         "sia_interval_median_d": 16
       },
-      "notes": "Component of the 251 total nOPV2 isolates (128 AFP + 123 ES)"
+      "notes": "Component of the 251 total nOPV2 isolates (128 AFP + 123 ES)",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "martin22_nopv2_cat9_identical",
@@ -224,7 +230,9 @@
       "extra": {
         "risk_category": 9
       },
-      "notes": "32/251 (printed 13%, exact 12.75%) unchanged from parental nOPV2"
+      "notes": "32/251 (printed 13%, exact 12.75%) unchanged from parental nOPV2. Count printed in the text.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "martin22_nopv2_cat8_stable",
@@ -247,7 +255,9 @@
       "extra": {
         "risk_category": 8
       },
-      "notes": "213/251 (printed 85%, exact 84.86%) in lowest-concern changed category"
+      "notes": "213/251 (printed 85%, exact 84.86%) in lowest-concern changed category. Count printed in the text.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "martin22_nopv2_cat6_recomb",
@@ -271,7 +281,9 @@
         "risk_category": 6,
         "partners": "Sabin 1 or unidentified species C enterovirus"
       },
-      "notes": "6/251 recombinant isolates in category 6 (percentage not printed verbatim); no primary attenuation-site reversion"
+      "notes": "6/251 recombinant isolates in category 6 (percentage not printed verbatim); no primary attenuation-site reversion. Count printed in the text.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "martin22_nopv2_primary_reversion_zero",
@@ -296,7 +308,9 @@
         "category_5_n": 0,
         "category_7_n": 0
       },
-      "notes": "0/251 nOPV2 isolates showed reversion at the primary attenuation site during March-October 2021"
+      "notes": "0/251 nOPV2 isolates showed reversion at the primary attenuation site during March-October 2021",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "martin22_nopv2_att_tier_sum",
@@ -328,7 +342,9 @@
         "distinct_profiles_n": 37,
         "total_change_occurrences_cross_check": 394
       },
-      "notes": "181/251 isolates had 1-5 attenuation-reducing changes (53+65+45+14+4=181; derived remainder 70 includes 32 unchanged category 9 isolates)"
+      "notes": "181/251 isolates had 1-5 attenuation-reducing changes (53+65+45+14+4=181; derived remainder 70 includes 32 unchanged category 9 isolates)",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "arithmetic_sum_of_printed"
     },
     {
       "viro_id": "martin22_cvdpv2_screened_nopv2_origin",
@@ -351,7 +367,9 @@
       "extra": {
         "markers_checked_count": 3
       },
-      "notes": "0/331 concurrent cVDPV2 isolates screened showed evidence of nOPV2-derived recombinant origin during March-October 2021"
+      "notes": "0/331 concurrent cVDPV2 isolates screened showed evidence of nOPV2-derived recombinant origin during March-October 2021. Count printed in the text.",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "human_cofactors_and_ve": [],

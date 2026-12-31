@@ -174,7 +174,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
       "notes": "Only Luzon-01-2 had residual paralysis at 60d",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "clinical_endpoint"
     },
     {
       "obs_id": "ph_cvdpv1_meningitis_1",
@@ -194,7 +195,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.3,5,Table 1",
       "notes": "Luzon-01-1 presented with AFP and aseptic meningitis",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "clinical_endpoint"
     }
   ],
   "human_serology": [],
@@ -214,7 +216,9 @@
       "sampling_design_note": "34 PV isolates from 22 AFP cases (Mar 2001-Dec 2003); all 34 vaccine-like by probe/PCR; 6 AFP-derived isolates non-vaccine-like or double-reactive by ITD-ELISA (3 cVDPV1 in 2001, 2 Sabin-like PV1 in 2002, 1 PV3 in 2003)",
       "is_primary_extract": "TRUE",
       "locator": "p.5",
-      "notes": "Excluding healthy contact Luzon-01-2c yields 6 non-vaccine-like/double-reactive among 34 AFP isolates"
+      "notes": "Excluding healthy contact Luzon-01-2c yields 6 non-vaccine-like/double-reactive among 34 AFP isolates",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "ph_afp_cases_cvdpv1_2001_2003",
@@ -231,7 +235,9 @@
       "sampling_design_note": "3 of 22 PV-positive AFP cases yielded cVDPV1; 1 additional cVDPV1 from healthy contact",
       "is_primary_extract": "TRUE",
       "locator": "p.5",
-      "notes": "2002 double-reactive PV1 isolates had <0.4 pct VP1 divergence and no noncapsid recombination"
+      "notes": "2002 double-reactive PV1 isolates had <0.4 pct VP1 divergence and no noncapsid recombination",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [

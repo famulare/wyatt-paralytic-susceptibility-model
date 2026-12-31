@@ -230,7 +230,7 @@
       "case_share_pct": 80.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1,4-5,Fig. (j.pp.300,303-304)",
-      "notes": "Haut Lomami outbreak area cVDPV2 emergence: 7 in Haut Lomami (Malemba-Nkulu 1, Butumba 2, Lwamba 1, Mukanga 3; onset Feb 20-Jul 27, 2017) + 13 in Tanganyika (Ankoro and Manono; onset Sep 14-Dec 22, 2017)."
+      "notes": "Haut Lomami outbreak area cVDPV2 emergence: 7 in Haut Lomami (Malemba-Nkulu 1, Butumba 2, Lwamba 1, Mukanga 3; onset Feb 20-Jul 27, 2017) + 13 in Tanganyika (Ankoro and Manono; onset Sep 14-Dec 22, 2017). Count printed in the 2017 case summary on p. 300."
     },
     {
       "obs_id": "cd_2017_cvdpv2_maniema",
@@ -257,7 +257,7 @@
       "case_share_pct": 8.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2,Fig. (j.pp.300-302)",
-      "notes": "Maniema cVDPV2 emergence: Kindu (onset Mar 26, 2017) and Kunda (onset Apr 18, 2017); identical VP1 sequences (7 nt from Sabin 2)."
+      "notes": "Maniema cVDPV2 emergence: Kindu (onset Mar 26, 2017) and Kunda (onset Apr 18, 2017); identical VP1 sequences (7 nt from Sabin 2). Count printed in the 2017 case summary on p. 300."
     },
     {
       "obs_id": "cd_2017_avdpv1_tanganyika",
@@ -284,7 +284,7 @@
       "case_share_pct": 4.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2,Fig. (j.pp.300-302)",
-      "notes": "Tanganyika aVDPV1 event in Ankoro health zone; onset Apr 1, 2017; 25 nt differences in VP1 from Sabin 1."
+      "notes": "Tanganyika aVDPV1 event in Ankoro health zone; onset Apr 1, 2017; 25 nt differences in VP1 from Sabin 1. Count printed in the 2017 case summary on p. 300."
     },
     {
       "obs_id": "cd_2017_avdpv2_lwamba",
@@ -311,7 +311,7 @@
       "case_share_pct": 4.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1,4,Fig. (j.pp.300,302-303)",
-      "notes": "Separate aVDPV2 emergence in Lwamba health zone, Haut Lomami; onset Nov 15, 2017."
+      "notes": "Separate aVDPV2 emergence in Lwamba health zone, Haut Lomami; onset Nov 15, 2017. Count printed in the 2017 case summary on p. 300."
     },
     {
       "obs_id": "cd_2017_vdpv2_pending_kabalo",
@@ -341,7 +341,7 @@
       "extra": {
         "printed_classification": "VDPV2 pending final classification"
       },
-      "notes": "VDPV2 case in Kabalo health zone, Tanganyika province; onset Dec 29, 2017; final classification pending."
+      "notes": "VDPV2 case in Kabalo health zone, Tanganyika province; onset Dec 29, 2017; final classification pending. Count printed in the 2017 case summary on p. 300."
     },
     {
       "obs_id": "cd_2017_prov_haut_lomami",
@@ -356,7 +356,7 @@
       "sex_stratum": "all",
       "dose_stratum": "all",
       "row_granularity": "nested_subwindow",
-      "partition_axis": "NA",
+      "partition_axis": "province",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 8,
@@ -383,7 +383,7 @@
       "sex_stratum": "all",
       "dose_stratum": "all",
       "row_granularity": "nested_subwindow",
-      "partition_axis": "NA",
+      "partition_axis": "province",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 15,

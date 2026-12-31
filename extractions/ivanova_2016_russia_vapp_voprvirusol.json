@@ -244,7 +244,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.3,5,Tables 1,3 (j.pp.11,13)",
       "notes": "Table 1 prints 13 rVAPP after dose 1 (86.7% of 15), 1 after dose 2, 1 after dose 3. Text p.13 and Table 3 compute 0.8/1M using 11 (see discrepancy).",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "vapp_exposure_class_x_dose"
     },
     {
       "obs_id": "ru_06_13_age_le1y",
@@ -641,7 +642,8 @@
       "sampling_design_note": "Paired sera from 10 of 15 rVAPP (and 7 of 15 cVAPP); total 20 patients sampled",
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.12)",
-      "notes": "1 hypogammaglobulinemia patient (3 OPV doses) lacked PV3 Ab; 1 hypogammaglobulinemia patient (1 OPV dose) lacked PV1 and PV2 Ab."
+      "notes": "1 hypogammaglobulinemia patient (3 OPV doses) lacked PV3 Ab; 1 hypogammaglobulinemia patient (1 OPV dose) lacked PV1 and PV2 Ab.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "ru_06_13_rvapp_4fold_single",
@@ -663,7 +665,8 @@
       "sampling_design_note": "Subset of paired rVAPP sera with single PV type isolated",
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.12)",
-      "notes": "3 additional mixed-isolate rVAPP patients showed >=4-fold rise to PV2 and PV3."
+      "notes": "3 additional mixed-isolate rVAPP patients showed >=4-fold rise to PV2 and PV3.",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -685,7 +688,9 @@
       "sampling_design_note": "12/15 rVAPP + 13/15 cVAPP isolated vaccine PV",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table 1 (j.pp.11-12)",
-      "notes": "19/25 (76%) single type (PV2=11 [44%], PV3=8 [32%]) vs 6/25 (24%) mixed (all rVAPP), p<0.05."
+      "notes": "19/25 (76%) single type (PV2=11 [44%], PV3=8 [32%]) vs 6/25 (24%) mixed (all rVAPP), p<0.05.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "ru_06_13_shedding_retest_d60_90",
@@ -705,7 +710,9 @@
       "sampling_design_note": "Serial stool collection on days 60, 90, and 120 post-onset in 27/30 VAPP patients",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 2 (j.p.12)",
-      "notes": "All 7 shedding viruses at day 60/90 had humoral immunodeficiency (4 CVID, 3 hypogammaglobulinemia). None shed >120d (0/7 at day 120). Only 2 shed PV at day 60 and 1 at day 90 (see case_line_lists)."
+      "notes": "All 7 shedding viruses at day 60/90 had humoral immunodeficiency (4 CVID, 3 hypogammaglobulinemia). None shed >120d (0/7 at day 120). Only 2 shed PV at day 60 and 1 at day 90 (see case_line_lists).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     }
   ],
   "human_cofactors_and_ve": [

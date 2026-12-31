@@ -214,7 +214,7 @@
       "case_share_pct": 0.5,
       "is_primary_extract": "TRUE",
       "locator": "pp.4-5,Fig 1",
-      "notes": "Southern states: Anambra (ANS07-01, 2007-3) and Lagos (LAS05-01, 2005-2); independent emergences with no known secondary spread; excluded from Wassilak 2011 outbreak counts"
+      "notes": "Southern states: Anambra (ANS07-01, 2007-3) and Lagos (LAS05-01, 2005-2); independent emergences with no known secondary spread; excluded from Wassilak 2011 outbreak counts. Counts printed in the Results text."
     },
     {
       "obs_id": "ng_cvdpv2_yr_2005",
@@ -418,7 +418,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.5,9,Table 1",
-      "notes": "Subtotal for 7 established cVDPV2 lineage groups (2004-1, 2005-5, 2005-6, 2005-8, 2005-10, 2007-4, 2007-5)"
+      "notes": "Subtotal for 7 established cVDPV2 lineage groups (2004-1, 2005-5, 2005-6, 2005-8, 2005-10, 2007-4, 2007-5)",
+      "partition_axis": "emergence_class"
     },
     {
       "obs_id": "ng_cvdpv2_singletons_subtotal",
@@ -434,7 +435,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.5,9,Table 1",
-      "notes": "Subtotal for 16 single-isolate independent VDPV2 emergences"
+      "notes": "Subtotal for 16 single-isolate independent VDPV2 emergences",
+      "partition_axis": "emergence_class"
     },
     {
       "obs_id": "ng_cvdpv2_em_2004_1",
@@ -1497,7 +1499,9 @@
       "n_positive": 1201,
       "is_primary_extract": "FALSE",
       "locator": "p.4",
-      "notes": "Total PV2s isolated from individual AFP patients in Nigeria, 2005-2011; all related to Sabin 2"
+      "notes": "Total PV2s isolated from individual AFP patients in Nigeria, 2005-2011; all related to Sabin 2",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "ng_viro_pv2_vp1_seq_total",
@@ -1512,7 +1516,9 @@
       "n_tested": 1201,
       "is_primary_extract": "FALSE",
       "locator": "p.4,Fig 2",
-      "notes": "695/1,201 Sabin 2-related PV2 AFP isolates sequenced in VP1 (612 north + 83 south)"
+      "notes": "695/1,201 Sabin 2-related PV2 AFP isolates sequenced in VP1 (612 north + 83 south). Counts printed in the Results text.",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "ng_viro_pv2_vp1_seq_north",
@@ -1526,7 +1532,9 @@
       "n_positive": 612,
       "is_primary_extract": "TRUE",
       "locator": "p.4,Fig 2A",
-      "notes": "VP1-sequenced Sabin 2-related PV2 AFP isolates from northern states (2005-2011)"
+      "notes": "VP1-sequenced Sabin 2-related PV2 AFP isolates from northern states (2005-2011). Counts printed in the Results text.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "ng_viro_pv2_vp1_seq_south",
@@ -1540,7 +1548,9 @@
       "n_positive": 83,
       "is_primary_extract": "TRUE",
       "locator": "p.4,Fig 2B",
-      "notes": "VP1-sequenced Sabin 2-related PV2 AFP isolates from southern states (2005-2011)"
+      "notes": "VP1-sequenced Sabin 2-related PV2 AFP isolates from southern states (2005-2011). Counts printed in the Results text.",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "ng_viro_cvdpv2_north_vs_seq",
@@ -1555,7 +1565,9 @@
       "n_tested": 612,
       "is_primary_extract": "TRUE",
       "locator": "p.4,Fig 2A",
-      "notes": "401 VDPV2 isolates (>=6 nt VP1 subs) among 612 VP1-sequenced northern PV2 AFP isolates (text notes 1 healthy contact in 403 total)"
+      "notes": "401 VDPV2 isolates (>=6 nt VP1 subs) among 612 VP1-sequenced northern PV2 AFP isolates (text notes 1 healthy contact in 403 total). Counts printed in the Results text.",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "ng_viro_cvdpv2_south_vs_seq",
@@ -1570,7 +1582,9 @@
       "n_tested": 83,
       "is_primary_extract": "TRUE",
       "locator": "p.4,Fig 2B",
-      "notes": "2 VDPV2 isolates (6 nt VP1 subs each) among 83 VP1-sequenced southern PV2 AFP isolates"
+      "notes": "2 VDPV2 isolates (6 nt VP1 subs each) among 83 VP1-sequenced southern PV2 AFP isolates. Counts printed in the Results text.",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "ng_viro_cvdpv2_total_vs_seq",
@@ -1585,7 +1599,9 @@
       "n_tested": 695,
       "is_primary_extract": "FALSE",
       "locator": "pp.4-5,Fig 2",
-      "notes": "403 VDPV2 isolates (402 AFP plus 1 healthy contact) among 695 VP1-sequenced PV2 AFP isolates"
+      "notes": "403 VDPV2 isolates (402 AFP plus 1 healthy contact) among 695 VP1-sequenced PV2 AFP isolates. Counts printed in the Results text.",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "human_cofactors_and_ve": [],

@@ -257,6 +257,8 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool, re
                 if oys is not None and oye is not None and oys > oye:
                     errors.append(f"{ctx}: obs_year_start ({int(oys)}) > obs_year_end ({int(oye)})")
             if tname == "human_clinical_rates":
+                if r["parent_obs_id"] != "NA" and r["partition_axis"] == "NA":
+                    errors.append(f"{ctx}.partition_axis: required (not 'NA') when parent_obs_id is set ({r['parent_obs_id']!r})")
                 c_n, d_n = ba.parse_float(r["cases_n"]), ba.parse_float(r["deaths_n"])
                 den = ba.parse_float(r["denominator_value"])
                 rpct = ba.parse_float(r["reported_pct"])
@@ -277,6 +279,8 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool, re
                             f"{ctx}: reported_pct ({rpct}) disagrees with 100*cases_n/denominator_value ({calc_pct:.2f})"
                         )
             elif tname == "human_serology":
+                if r["row_granularity"] == "nested_subcohort" and r["subcohort_label"] == "NA":
+                    errors.append(f"{ctx}.subcohort_label: required (not 'NA') when row_granularity='nested_subcohort'")
                 ne, nt = ba.parse_float(r["n_event"]), ba.parse_float(r["n_tested"])
                 if ne is not None and nt is not None and ne > nt:
                     errors.append(f"{ctx}: n_event ({ne}) > n_tested ({nt})")

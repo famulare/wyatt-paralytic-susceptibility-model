@@ -100,7 +100,7 @@
       "age_max_yr": 15,
       "sex_stratum": "all",
       "row_granularity": "nested_subwindow",
-      "partition_axis": "NA",
+      "partition_axis": "age",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 93,
@@ -197,7 +197,7 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.3,6,Fig. 2 (j.pp.942,945)",
-      "notes": "Non-polio AFP cases: 7 Coxsackie B (1 CBV2, 2 CBV3, 2 CBV4, 2 CBV5), 1 Echovirus, 9 unidentified isolates (PV not excluded), 65 negative."
+      "notes": "Non-polio AFP cases: 7 Coxsackie B (1 CBV2, 2 CBV3, 2 CBV4, 2 CBV5), 1 Echovirus, 9 unidentified isolates (PV not excluded), 65 negative. Total printed in the results text on p. 942."
     },
     {
       "obs_id": "al80_95_npafp_1980",
@@ -217,7 +217,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2 (1980-1995 bar sum = 82).",
       "obs_year_start": 1980,
-      "obs_year_end": 1980
+      "obs_year_end": 1980,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1981",
@@ -237,7 +238,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1981,
-      "obs_year_end": 1981
+      "obs_year_end": 1981,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1982",
@@ -257,7 +259,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1982,
-      "obs_year_end": 1982
+      "obs_year_end": 1982,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1983",
@@ -277,7 +280,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1983,
-      "obs_year_end": 1983
+      "obs_year_end": 1983,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1984",
@@ -297,7 +301,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1984,
-      "obs_year_end": 1984
+      "obs_year_end": 1984,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1985",
@@ -317,7 +322,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1985,
-      "obs_year_end": 1985
+      "obs_year_end": 1985,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1986",
@@ -337,7 +343,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1986,
-      "obs_year_end": 1986
+      "obs_year_end": 1986,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1987",
@@ -357,7 +364,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1987,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1988",
@@ -377,7 +385,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1988,
-      "obs_year_end": 1988
+      "obs_year_end": 1988,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1989",
@@ -397,7 +406,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1989,
-      "obs_year_end": 1989
+      "obs_year_end": 1989,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1990",
@@ -417,7 +427,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1990,
-      "obs_year_end": 1990
+      "obs_year_end": 1990,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1991",
@@ -437,7 +448,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1991,
-      "obs_year_end": 1991
+      "obs_year_end": 1991,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1992",
@@ -457,7 +469,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1992,
-      "obs_year_end": 1992
+      "obs_year_end": 1992,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1993",
@@ -477,7 +490,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1993,
-      "obs_year_end": 1993
+      "obs_year_end": 1993,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1994",
@@ -497,7 +511,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1994,
-      "obs_year_end": 1994
+      "obs_year_end": 1994,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al80_95_npafp_1995",
@@ -517,7 +532,8 @@
       "locator": "p.6,Fig. 2 (j.p.945)",
       "notes": "Exact integer bar from Fig. 2.",
       "obs_year_start": 1995,
-      "obs_year_end": 1995
+      "obs_year_end": 1995,
+      "partition_axis": "calendar_year"
     },
     {
       "obs_id": "al78_wpv_outbreak_bg",
@@ -553,7 +569,8 @@
       "sampling_design_note": "Secondary citation of Albania serosurveys 1980-1990 (Refs 18, 20)",
       "is_primary_extract": "FALSE",
       "locator": "p.2 (j.p.941)",
-      "notes": "Mean seropositive rate cited as background."
+      "notes": "Mean seropositive rate cited as background.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "al80_90_bg_pv2_pos",
@@ -568,7 +585,8 @@
       "sampling_design_note": "Secondary citation of Albania serosurveys 1980-1990 (Refs 18, 20)",
       "is_primary_extract": "FALSE",
       "locator": "p.2 (j.p.941)",
-      "notes": "Mean seropositive rate cited as background."
+      "notes": "Mean seropositive rate cited as background.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "al80_90_bg_pv3_pos",
@@ -583,7 +601,8 @@
       "sampling_design_note": "Secondary citation of Albania serosurveys 1980-1990 (Refs 18, 20)",
       "is_primary_extract": "FALSE",
       "locator": "p.2 (j.p.941)",
-      "notes": "Mean seropositive rate cited as background."
+      "notes": "Mean seropositive rate cited as background.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "al91_bg_squarcione_pv1_neg",
@@ -604,7 +623,8 @@
       "locator": "p.2 (j.p.941)",
       "notes": "24% lacking PV1 neutralizing antibody.",
       "obs_year_start": 1991,
-      "obs_year_end": 1991
+      "obs_year_end": 1991,
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "al91_bg_squarcione_pv2_neg",
@@ -625,7 +645,8 @@
       "locator": "p.2 (j.p.941)",
       "notes": "21% lacking PV2 neutralizing antibody.",
       "obs_year_start": 1991,
-      "obs_year_end": 1991
+      "obs_year_end": 1991,
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "al91_bg_squarcione_pv3_neg",
@@ -646,7 +667,8 @@
       "locator": "p.2 (j.p.941)",
       "notes": "46% lacking PV3 neutralizing antibody.",
       "obs_year_start": 1991,
-      "obs_year_end": 1991
+      "obs_year_end": 1991,
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -799,7 +821,7 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.3,6,Fig. 2 (j.pp.942,945)",
-      "notes": "7 Coxsackie B (1 CBV2, 2 CBV3, 2 CBV4, 2 CBV5) + 1 Echovirus. Plus 9 unidentified isolates (PV not excluded) and 65 culture-negative."
+      "notes": "7 Coxsackie B (1 CBV2, 2 CBV3, 2 CBV4, 2 CBV5) + 1 Echovirus. Plus 9 unidentified isolates (PV not excluded) and 65 culture-negative. Eight characterized isolates listed in the Fig. 2 caption."
     },
     {
       "viro_id": "al80_95_npafp_contacts_pv",

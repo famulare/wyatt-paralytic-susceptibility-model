@@ -168,7 +168,7 @@
       "sex_stratum": "all",
       "dose_stratum": "national_all",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim",
+      "value_provenance": "arithmetic_sum_of_printed",
       "cases_n": 222,
       "deaths_n": "NA",
       "denominator_value": "NA",
@@ -178,7 +178,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.476,Fig 4",
       "visual_verified": "TRUE",
-      "notes": "All-cause declared AFP sum 2006-2012 (total 1998-2012 = 570; 0 WPV)"
+      "notes": "All-cause declared AFP sum 2006-2012 (total 1998-2012 = 570; 0 WPV); summed annual labels printed in Fig. 4.",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "es_afp_98_05",
@@ -194,7 +195,7 @@
       "sex_stratum": "all",
       "dose_stratum": "national_all",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim",
+      "value_provenance": "arithmetic_sum_of_printed",
       "cases_n": 348,
       "deaths_n": "NA",
       "denominator_value": "NA",
@@ -204,7 +205,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.476,Fig 4",
       "visual_verified": "TRUE",
-      "notes": "All-cause declared AFP sum 1998-2005 (NOT confirmed polio; 0 WPV)"
+      "notes": "All-cause declared AFP sum 1998-2005 (NOT confirmed polio; 0 WPV); summed annual labels printed in Fig. 4.",
+      "is_canonical_partition": "TRUE"
     }
   ],
   "human_serology": [],
@@ -229,7 +231,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.476,Table 2",
       "visual_verified": "TRUE",
-      "notes": "All enterovirus isolates incl 3 iVDPV2 isolates in 2006"
+      "notes": "All enterovirus isolates incl 3 iVDPV2 isolates in 2006",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "es_06_12_pv_yield",
@@ -251,7 +255,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.476,Table 2",
       "visual_verified": "TRUE",
-      "notes": "3 residual iVDPV2 isolates in 2006 (tail of 2005 Moroccan case); 0 PV 2007-2012"
+      "notes": "3 residual iVDPV2 isolates in 2006 (tail of 2005 Moroccan case); 0 PV 2007-2012",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "es_98_05_ev_yield",
@@ -273,7 +279,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.476,Table 1",
       "visual_verified": "TRUE",
-      "notes": "All enterovirus isolates incl 224 PV; 2002 printed 6.7% vs calc 9.1%; Table 1 prints typo 5..922"
+      "notes": "All enterovirus isolates incl 224 PV; 2002 printed 6.7% vs calc 9.1%; Table 1 prints typo 5..922",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "es_98_05_pv_yield",
@@ -295,7 +303,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.476,Table 1",
       "visual_verified": "TRUE",
-      "notes": "PV subset of Table 1 (103 row-sum/105 printed PV1, 77 PV2, 24 PV3, 18 mixed); 0 WPV; +14 non-LRPEP PV"
+      "notes": "PV subset of Table 1 (103 row-sum/105 printed PV1, 77 PV2, 24 PV3, 18 mixed); 0 WPV; +14 non-LRPEP PV",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [

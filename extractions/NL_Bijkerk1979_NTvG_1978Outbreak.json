@@ -1682,7 +1682,7 @@
         "coverage_band_1971_1975_cohorts": "40-49% coverage",
         "n_places": 2
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 40-49% coverage (2 places)."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 40-49% coverage (2 places). Case count printed in Fig. 5 by coverage band."
     },
     {
       "obs_id": "nl78_bij_covband_50_59",
@@ -1705,7 +1705,7 @@
         "coverage_band_1971_1975_cohorts": "50-59% coverage",
         "n_places": 2
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 50-59% coverage (2 places)."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 50-59% coverage (2 places). Case count printed in Fig. 5 by coverage band."
     },
     {
       "obs_id": "nl78_bij_covband_60_69",
@@ -1728,7 +1728,7 @@
         "coverage_band_1971_1975_cohorts": "60-69% coverage",
         "n_places": 4
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 60-69% coverage (4 places)."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 60-69% coverage (4 places). Case count printed in Fig. 5 by coverage band."
     },
     {
       "obs_id": "nl78_bij_covband_70_79",
@@ -1751,7 +1751,7 @@
         "coverage_band_1971_1975_cohorts": "70-79% coverage",
         "n_places": 3
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 70-79% coverage (3 places)."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 70-79% coverage (3 places). Case count printed in Fig. 5 by coverage band."
     },
     {
       "obs_id": "nl78_bij_covband_80_89",
@@ -1774,7 +1774,7 @@
         "coverage_band_1971_1975_cohorts": "80-89% coverage",
         "n_places": 18
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 80-89% coverage (18 places)."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 80-89% coverage (18 places). Case count printed in Fig. 5 by coverage band."
     },
     {
       "obs_id": "nl78_bij_covband_90_94",
@@ -1797,7 +1797,7 @@
         "coverage_band_1971_1975_cohorts": "90-94% coverage",
         "n_places": 19
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 90-94% coverage (19 places)."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 90-94% coverage (19 places). Case count printed in Fig. 5 by coverage band."
     },
     {
       "obs_id": "nl78_bij_covband_ge95",
@@ -1820,7 +1820,7 @@
         "coverage_band_1971_1975_cohorts": ">=95% coverage",
         "n_places": 14
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage >=95% coverage (14 places)."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage >=95% coverage (14 places). Case count printed in Fig. 5 by coverage band."
     },
     {
       "obs_id": "nl56_bij_tot_all",
@@ -1842,7 +1842,7 @@
       "extra": {
         "pct_gt4_yr_printed": 43
       },
-      "notes": "Pre-IPV 1956 Netherlands epidemic baseline cited for age-shift comparison in Tabel 9 and Fig. 1A."
+      "notes": "Pre-IPV 1956 Netherlands epidemic baseline cited for age-shift comparison in Tabel 9 and Fig. 1A. Case total printed in Tabel 9."
     },
     {
       "obs_id": "nl56_bij_t9_lt1",
@@ -1992,7 +1992,7 @@
         "rate_note": "Fig. 1B national rate 0.30 per 100k vs Schaap 1984 Fig. 1 rate 0.27 per 100k",
         "pct_gt4_yr_printed": 80
       },
-      "notes": "Non-canonical reference copy of Staphorst 1971 (owned by NL_Bijkerk1972_NTvG_Staphorst1971 and van_eden_1983_staphorst_hla)."
+      "notes": "Non-canonical reference copy of Staphorst 1971 (owned by NL_Bijkerk1972_NTvG_Staphorst1971 and van_eden_1983_staphorst_hla). Case total printed in Tabel 9."
     },
     {
       "obs_id": "nl71_staph_bij_t9_lt1",
@@ -2208,7 +2208,9 @@
       },
       "notes": "Canonical atomic age stratum from Tabel 6 (duplicates Schaap 1984 Table II).",
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t6_hh_1_4",
@@ -2241,7 +2243,9 @@
       },
       "notes": "Canonical atomic age stratum from Tabel 6 (duplicates Schaap 1984 Table II).",
       "age_min_yr": 1,
-      "age_max_yr": 4
+      "age_max_yr": 4,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t6_hh_5_9",
@@ -2274,7 +2278,9 @@
       },
       "notes": "Canonical atomic age stratum from Tabel 6 (duplicates Schaap 1984 Table II).",
       "age_min_yr": 5,
-      "age_max_yr": 9
+      "age_max_yr": 9,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t6_hh_10_14",
@@ -2307,7 +2313,9 @@
       },
       "notes": "Canonical atomic age stratum from Tabel 6 (duplicates Schaap 1984 Table II).",
       "age_min_yr": 10,
-      "age_max_yr": 14
+      "age_max_yr": 14,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t6_hh_15_19",
@@ -2340,7 +2348,9 @@
       },
       "notes": "Canonical atomic age stratum from Tabel 6 (duplicates Schaap 1984 Table II).",
       "age_min_yr": 15,
-      "age_max_yr": 19
+      "age_max_yr": 19,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t6_hh_ge20",
@@ -2372,7 +2382,9 @@
         "not_tested_tot": 137
       },
       "notes": "Canonical atomic age stratum from Tabel 6 (duplicates Schaap 1984 Table II).",
-      "age_min_yr": 20
+      "age_min_yr": 20,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t6_hh_unknown",
@@ -2403,7 +2415,9 @@
         "not_tested_f": 4,
         "not_tested_tot": 6
       },
-      "notes": "Canonical atomic age stratum from Tabel 6 (duplicates Schaap 1984 Table II)."
+      "notes": "Canonical atomic age stratum from Tabel 6 (duplicates Schaap 1984 Table II).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t6_hh_total",
@@ -2430,7 +2444,9 @@
         "neg_unk": 0,
         "not_tested_tot": 278
       },
-      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8)."
+      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nl78_bij_t7_uddel_elspeet_may_complete",
@@ -2455,7 +2471,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 230
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_uddel_elspeet_may_not_or_incomplete",
@@ -2480,7 +2498,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 230
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_uddel_elspeet_may_unknown",
@@ -2505,7 +2525,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 230
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_uddel_elspeet_may_total",
@@ -2529,7 +2551,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 230
       },
-      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8)."
+      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nl78_bij_t7_gouda_may_complete",
@@ -2554,7 +2578,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 300
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_gouda_may_not_or_incomplete",
@@ -2579,7 +2605,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 300
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_gouda_may_unknown",
@@ -2604,7 +2632,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 300
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_gouda_may_total",
@@ -2628,7 +2658,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 300
       },
-      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8)."
+      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nl78_bij_t7_amersfoort_may_complete",
@@ -2653,7 +2685,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 1250
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_amersfoort_may_not_or_incomplete",
@@ -2678,7 +2712,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 1250
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_amersfoort_may_unknown",
@@ -2703,7 +2739,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 1250
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_amersfoort_may_total",
@@ -2727,7 +2765,9 @@
         "survey_month": "May 1978",
         "approx_enrollment": 1250
       },
-      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8)."
+      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nl78_bij_t7_ridderkerk_vlaardingen_jun_complete",
@@ -2752,7 +2792,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 600
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_ridderkerk_vlaardingen_jun_not_or_incomplete",
@@ -2777,7 +2819,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 600
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_ridderkerk_vlaardingen_jun_unknown",
@@ -2802,7 +2846,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 600
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_ridderkerk_vlaardingen_jun_total",
@@ -2826,7 +2872,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 600
       },
-      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8)."
+      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nl78_bij_t7_rotterdam_primary_jun_complete",
@@ -2851,7 +2899,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 900
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_rotterdam_primary_jun_not_or_incomplete",
@@ -2876,7 +2926,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 900
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_rotterdam_primary_jun_unknown",
@@ -2901,7 +2953,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 900
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_rotterdam_primary_jun_total",
@@ -2925,7 +2979,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 900
       },
-      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8)."
+      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nl78_bij_t7_rotterdam_secondary_jun_complete",
@@ -2950,7 +3006,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 1500
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_rotterdam_secondary_jun_not_or_incomplete",
@@ -2975,7 +3033,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 1500
       },
-      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III)."
+      "notes": "Canonical atomic school x vaccination stratum (duplicates Schaap 1984 Table III).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t7_rotterdam_secondary_jun_total",
@@ -2999,7 +3059,9 @@
         "survey_month": "June 1978",
         "approx_enrollment": 1500
       },
-      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8)."
+      "notes": "Marginal total (is_primary_extract FALSE per QC Rule 8).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nl78_bij_aug_brugklas",
@@ -3024,7 +3086,9 @@
         "fully_vaccinated_positive_n": 1,
         "schools_discrepancy_vs_schaap1984": "Bijkerk 1979 states 3 schools (Amersfoort, Gouda, Rotterdam); Schaap 1984 p.131 states 2 schools (Gouda, Amersfoort)."
       },
-      "notes": "Canonical August 1978 bridge-class survey (1 positive was fully vaccinated; 1 positive was vaccine strain in unvaccinated child with no prior OPV)."
+      "notes": "Canonical August 1978 bridge-class survey (1 positive was fully vaccinated; 1 positive was vaccine strain in unvaccinated child with no prior OPV).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_autumn_sewage",
@@ -3039,7 +3103,9 @@
       "sampling_design_note": "Weekly sewage sampling from September to Christmas holiday 1978 at 2 large regional Reformed secondary schools (Gouda, Rotterdam).",
       "is_primary_extract": "TRUE",
       "locator": "p.1701; p.1707 text",
-      "notes": "Zero poliovirus isolated from weekly sewage samples at Gouda and Rotterdam comprehensive schools (Sep-Dec 1978)."
+      "notes": "Zero poliovirus isolated from weekly sewage samples at Gouda and Rotterdam comprehensive schools (Sep-Dec 1978).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t2_minor_contacts",
@@ -3066,7 +3132,9 @@
           "Zevenhoven": 5
         }
       },
-      "notes": "Count of PV1 excretors with minor illness or non-household contact exposure; denominator not reported."
+      "notes": "Count of PV1 excretors with minor illness or non-household contact exposure; denominator not reported.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl78_bij_t3_school_municipalities",
@@ -3093,7 +3161,9 @@
           "Vlaardingen": 9
         }
       },
-      "notes": "Overlaps Tabel 7 and August bridge-class survey (is_primary_extract FALSE per QC Rule 8)."
+      "notes": "Overlaps Tabel 7 and August bridge-class survey (is_primary_extract FALSE per QC Rule 8).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nl78_bij_vaccine_isolates",
@@ -3112,7 +3182,9 @@
         "recently_vaccinated_contacts": 14,
         "unvaccinated_schoolchild": 1
       },
-      "notes": "Vaccine-like poliovirus isolates detected during contact/school screening."
+      "notes": "Vaccine-like poliovirus isolates detected during contact/school screening.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "nl76_bij_rotterdam_migrant",
@@ -3129,7 +3201,9 @@
       "sampling_design_note": "1976 survey in Rotterdam cited in discussion of poliovirus importation.",
       "is_primary_extract": "TRUE",
       "locator": "p.1711 text",
-      "notes": "3 PV1 isolations in 133 stool samples (Huisman 1978a)."
+      "notes": "3 PV1 isolations in 133 stool samples (Huisman 1978a).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nl76_bij_rotterdam_migrant_pv3",
@@ -3146,7 +3220,9 @@
       "sampling_design_note": "1976 survey in Rotterdam cited in discussion of poliovirus importation.",
       "is_primary_extract": "TRUE",
       "locator": "p.1711 text",
-      "notes": "1 PV3 isolation in 133 stool samples (Huisman 1978a)."
+      "notes": "1 PV3 isolation in 133 stool samples (Huisman 1978a).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [

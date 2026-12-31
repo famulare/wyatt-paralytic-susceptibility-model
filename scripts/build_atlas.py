@@ -478,12 +478,39 @@ def generate_json_schema(spec: dict) -> bytes:
         if any(c["name"] == "extra_json" for c in tspec["columns"]):
             tprops["extra"] = {"type": "object"}
         def_name = f"row_{tname}"
-        defs[def_name] = {
+        row_def: dict[str, object] = {
             "type": "object",
             "additionalProperties": False,
             "required": req,
             "properties": tprops,
         }
+        if tname == "human_clinical_rates":
+            row_def["allOf"] = [
+                {
+                    "if": {
+                        "required": ["parent_obs_id"],
+                        "properties": {"parent_obs_id": {"not": {"const": "NA"}}},
+                    },
+                    "then": {
+                        "required": ["partition_axis"],
+                        "properties": {"partition_axis": {"not": {"const": "NA"}, "pattern": "\\S"}},
+                    },
+                }
+            ]
+        elif tname == "human_serology":
+            row_def["allOf"] = [
+                {
+                    "if": {
+                        "required": ["row_granularity"],
+                        "properties": {"row_granularity": {"const": "nested_subcohort"}},
+                    },
+                    "then": {
+                        "required": ["subcohort_label"],
+                        "properties": {"subcohort_label": {"not": {"const": "NA"}, "pattern": "\\S"}},
+                    },
+                }
+            ]
+        defs[def_name] = row_def
         if tspec["extraction_key"] == "study_settings":
             arr_schema: dict[str, object] = {
                 "type": "array",
@@ -1019,6 +1046,8 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                 if oys is not None and oye is not None and oys > oye:
                     errors.append(f"{ctx}: obs_year_start ({int(oys)}) > obs_year_end ({int(oye)})")
             if tname == "human_clinical_rates":
+                if r["parent_obs_id"] != "NA" and r["partition_axis"] == "NA":
+                    errors.append(f"{ctx}.partition_axis: required (not 'NA') when parent_obs_id is set ({r['parent_obs_id']!r})")
                 c_n, d_n = parse_float(r["cases_n"]), parse_float(r["deaths_n"])
                 den = parse_float(r["denominator_value"])
                 rpct = parse_float(r["reported_pct"])
@@ -1040,6 +1069,8 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                             "use case_share_pct for share-of-cases or log pct_arithmetic_error in source_discrepancies"
                         )
             elif tname == "human_serology":
+                if r["row_granularity"] == "nested_subcohort" and r["subcohort_label"] == "NA":
+                    errors.append(f"{ctx}.subcohort_label: required (not 'NA') when row_granularity='nested_subcohort'")
                 ne, nt = parse_float(r["n_event"]), parse_float(r["n_tested"])
                 if ne is not None and nt is not None and ne > nt:
                     errors.append(f"{ctx}: n_event ({ne}) > n_tested ({nt})")

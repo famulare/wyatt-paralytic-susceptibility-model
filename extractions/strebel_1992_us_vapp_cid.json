@@ -999,7 +999,9 @@
       "reported_pct": 78.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.572-573,Table 4",
-      "notes": "3 PV1 (6%), 18 PV2 (37%), 36 PV3 (73%). By subgroup: recip 24 (92% PV3), HH 13 (77% PV3), non-HH 8 (38% PV3, 50% PV2), comm-acq 4."
+      "notes": "3 PV1 (6%), 18 PV2 (37%), 36 PV3 (73%). By subgroup: recip 24 (92% PV3), HH 13 (77% PV3), non-HH 8 (38% PV3, 50% PV2), comm-acq 4.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "st92_viro_pid_any",
@@ -1014,7 +1016,9 @@
       "reported_pct": 93.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.572-573,Table 4",
-      "notes": "6 PV1 (46%), 8 PV2 (62%), 1 PV3 (8%)."
+      "notes": "6 PV1 (46%), 8 PV2 (62%), 1 PV3 (8%).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "st92_viro_t4_tot_pv1",
@@ -1029,7 +1033,9 @@
       "reported_pct": 15.0,
       "is_primary_extract": "FALSE",
       "locator": "p.575,Table 4",
-      "notes": "8 cases yielded >1 type: 2 with 1+2+3, 5 with 2+3, 1 with 1+3. Recip 1, HH 0, non-HH 1, comm 1, PID 6."
+      "notes": "8 cases yielded >1 type: 2 with 1+2+3, 5 with 2+3, 1 with 1+3. Recip 1, HH 0, non-HH 1, comm 1, PID 6.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "st92_viro_t4_tot_pv2",
@@ -1044,7 +1050,9 @@
       "reported_pct": 42.0,
       "is_primary_extract": "FALSE",
       "locator": "p.575,Table 4",
-      "notes": "Recip 8 (33%), HH 4 (31%), non-HH 4 (50%), comm 2 (50%), PID 8 (62%)."
+      "notes": "Recip 8 (33%), HH 4 (31%), non-HH 4 (50%), comm 2 (50%), PID 8 (62%).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "st92_viro_t4_tot_pv3",
@@ -1059,7 +1067,9 @@
       "reported_pct": 60.0,
       "is_primary_extract": "FALSE",
       "locator": "p.575,Table 4",
-      "notes": "Recip 22 (92%), HH 10 (77%), non-HH 3 (38%), comm 1 (25%), PID 1 (8%)."
+      "notes": "Recip 22 (92%), HH 10 (77%), non-HH 3 (38%), comm 1 (25%), PID 1 (8%).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "st92_viro_shed_spor_gt14d",
@@ -1074,7 +1084,9 @@
       "reported_pct": 18.0,
       "is_primary_extract": "FALSE",
       "locator": "p.573",
-      "notes": "Compared with 33 (67%) of stool specimens taken <=14 d post-onset (Fisher exact P < .003; denom ~49 omitted in printed text)."
+      "notes": "Compared with 33 (67%) of stool specimens taken <=14 d post-onset (Fisher exact P < .003; denom ~49 omitted in printed text).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "st92_viro_shed_pid_le14d",
@@ -1089,7 +1101,9 @@
       "reported_pct": 89.0,
       "is_primary_extract": "FALSE",
       "locator": "p.573",
-      "notes": "Prolonged shedding vs sporadic (Fisher exact P = .54 vs >14 d PID specimens)."
+      "notes": "Prolonged shedding vs sporadic (Fisher exact P = .54 vs >14 d PID specimens).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "st92_viro_shed_pid_gt14d",
@@ -1104,7 +1118,9 @@
       "reported_pct": 83.0,
       "is_primary_extract": "FALSE",
       "locator": "p.573",
-      "notes": "Demonstrates prolonged poliovirus excretion >14 d after paralysis onset in immunodeficient cases (83% vs 18% in sporadic cases)."
+      "notes": "Demonstrates prolonged poliovirus excretion >14 d after paralysis onset in immunodeficient cases (83% vs 18% in sporadic cases).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     }
   ],
   "human_cofactors_and_ve": [

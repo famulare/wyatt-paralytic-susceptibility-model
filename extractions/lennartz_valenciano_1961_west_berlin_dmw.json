@@ -125,7 +125,8 @@
       "sampling_design_note": "Table 1: I+II+III=15, I+III=19, III=2 (sum=36)",
       "is_primary_extract": "TRUE",
       "locator": "p.1497,Table 1",
-      "notes": "15 + 19 = 34/36 converted to PV1."
+      "notes": "15 + 19 = 34/36 converted to PV1.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "wb60_len_t1_null_pv2_sc",
@@ -147,7 +148,8 @@
       "sampling_design_note": "Table 1: I+II+III=15",
       "is_primary_extract": "TRUE",
       "locator": "p.1497,Table 1",
-      "notes": "15/36 converted to PV2."
+      "notes": "15/36 converted to PV2.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "wb60_len_t1_null_pv3_sc",
@@ -169,7 +171,8 @@
       "sampling_design_note": "Table 1: 15+19+2 = 36",
       "is_primary_extract": "TRUE",
       "locator": "p.1497,Table 1",
-      "notes": "100% conversion to PV3."
+      "notes": "100% conversion to PV3.",
+      "value_provenance": "arithmetic_sum_of_printed"
     },
     {
       "sero_id": "wb60_len_trineg_prev",
@@ -191,7 +194,8 @@
       "sampling_design_note": "139 enrolled; 20 lacked second serum (p.1497)",
       "is_primary_extract": "TRUE",
       "locator": "p.1497,Table 1,Abb.1-3",
-      "notes": "36/119 triple-negative pre-campaign."
+      "notes": "36/119 triple-negative pre-campaign. Table 1 prints 36 and the text reports 119 paired sera.",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -213,7 +217,9 @@
       "sampling_design_note": "d7=50, d14=33, d21=37 (sum=120; 127 children)",
       "is_primary_extract": "TRUE",
       "locator": "p.1498,Table 3",
-      "notes": "Secondary shedding behind Cox_PV3."
+      "notes": "Secondary shedding behind Cox_PV3.",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "wb60_len_t3_vac_pv2",
@@ -233,7 +239,9 @@
       "sampling_design_note": "d7=10, d14=8, d21=8 (sum=26; 127 children)",
       "is_primary_extract": "TRUE",
       "locator": "p.1498,Table 3",
-      "notes": "Weakest enteric shedding."
+      "notes": "Weakest enteric shedding.",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "wb60_len_t3_vac_pv3",
@@ -253,7 +261,9 @@
       "sampling_design_note": "d7=107, d14=71, d21=66 (sum=244; 127 children)",
       "is_primary_extract": "TRUE",
       "locator": "p.1498,Table 3",
-      "notes": "Dominant enteric shedding."
+      "notes": "Dominant enteric shedding.",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "wb60_len_t3_con_pv1",
@@ -273,7 +283,9 @@
       "sampling_design_note": "d7=2, d14=2, d21=1 (sum=5)",
       "is_primary_extract": "TRUE",
       "locator": "p.1498,Table 3",
-      "notes": "Table 2 lists 11 contacts with complete paired serum/stool."
+      "notes": "Table 2 lists 11 contacts with complete paired serum/stool.",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "wb60_len_t3_con_pv2",
@@ -293,7 +305,9 @@
       "sampling_design_note": "d7=0, d14=0, d21=0",
       "is_primary_extract": "TRUE",
       "locator": "p.1498,Table 3",
-      "notes": "Zero Cox_PV2 transmission to home contacts."
+      "notes": "Zero Cox_PV2 transmission to home contacts.",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "wb60_len_t3_con_pv3",
@@ -313,7 +327,9 @@
       "sampling_design_note": "d7=3, d14=4, d21=5 (sum=12)",
       "is_primary_extract": "TRUE",
       "locator": "p.1498,Table 3",
-      "notes": "Cox_PV3 spread readily to susceptible contacts (Tab. 2)."
+      "notes": "Cox_PV3 spread readily to susceptible contacts (Tab. 2).",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [],

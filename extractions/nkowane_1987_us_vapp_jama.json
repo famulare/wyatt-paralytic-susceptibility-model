@@ -685,7 +685,9 @@
       "reported_pct": 91.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1338,Table 4",
-      "notes": "1 recipient also had echovirus 9 from nasopharyngeal swab. Among 32 with isolates: 7 PV1 (22%), 16 PV2 (50%), 23 PV3 (72%)."
+      "notes": "1 recipient also had echovirus 9 from nasopharyngeal swab. Among 32 with isolates: 7 PV1 (22%), 16 PV2 (50%), 23 PV3 (72%).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nk87_viro_contact_any",
@@ -701,7 +703,9 @@
       "reported_pct": 71.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1338,Table 4",
-      "notes": "23 household + 9 nonhousehold isolates; 1 additional had coxsackie B1 + 4-fold rise PV3. 10/13 unsuccessful isolations were household contacts."
+      "notes": "23 household + 9 nonhousehold isolates; 1 additional had coxsackie B1 + 4-fold rise PV3. 10/13 unsuccessful isolations were household contacts.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nk87_viro_pid_any",
@@ -717,7 +721,9 @@
       "reported_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1338,Table 4",
-      "notes": "4 PV1 (29%), 12 PV2 (86%), 3 PV3 (21%)."
+      "notes": "4 PV1 (29%), 12 PV2 (86%), 3 PV3 (21%).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "nk87_viro_t4_tot_pv1",
@@ -732,7 +738,9 @@
       "reported_pct": 17.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1339,Table 4",
-      "notes": "Multi-type isolations allowed (17 cases yielded >1 type: 4 with 1+2+3, 4 with 1+2, 1 with 1+3, 8 with 2+3). By group: recip 7, HH 1, non-HH 2, PID 4, other VA 0."
+      "notes": "Multi-type isolations allowed (17 cases yielded >1 type: 4 with 1+2+3, 4 with 1+2, 1 with 1+3, 8 with 2+3). By group: recip 7, HH 1, non-HH 2, PID 4, other VA 0.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nk87_viro_t4_tot_pv2",
@@ -747,7 +755,9 @@
       "reported_pct": 48.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1339,Table 4",
-      "notes": "By group: recip 16 (50%), HH 7 (30%), non-HH 4 (44%), PID 12 (86%), other VA 1 (17%)."
+      "notes": "By group: recip 16 (50%), HH 7 (30%), non-HH 4 (44%), PID 12 (86%), other VA 1 (17%).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nk87_viro_t4_tot_pv3",
@@ -762,7 +772,9 @@
       "reported_pct": 61.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1339,Table 4",
-      "notes": "By group: recip 23 (72%), HH 16 (70%), non-HH 4 (44%), PID 3 (21%), other VA 5 (83%)."
+      "notes": "By group: recip 23 (72%), HH 16 (70%), non-HH 4 (44%), PID 3 (21%), other VA 5 (83%).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "nk87_viro_cdc_vaccinelike",
@@ -778,7 +790,9 @@
       "reported_pct": 86.7,
       "is_primary_extract": "FALSE",
       "locator": "p.1338",
-      "notes": "32/65 vaccinelike characterizations made by Van Wezel and confirmed by oligonucleotide mapping."
+      "notes": "32/65 vaccinelike characterizations made by Van Wezel and confirmed by oligonucleotide mapping.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     }
   ],
   "human_cofactors_and_ve": [

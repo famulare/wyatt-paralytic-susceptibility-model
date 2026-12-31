@@ -336,7 +336,8 @@
         "virus_isolation_attempted": 136,
         "poliovirus_isolated": 60
       },
-      "notes": "1962-1969 subtotal (imported 1962-1963; type 3 lot 301 SO+3 1964-1969)"
+      "notes": "1962-1969 subtotal (imported 1962-1963; type 3 lot 301 SO+3 1964-1969)",
+      "partition_axis": "calendar_period"
     },
     {
       "obs_id": "jp84_t2_70_82_total",
@@ -365,7 +366,8 @@
         "virus_isolation_attempted": 32,
         "poliovirus_isolated": 25
       },
-      "notes": "1970-1982 subtotal (type 3 lots 305-311 SO+2)"
+      "notes": "1970-1982 subtotal (type 3 lots 305-311 SO+2)",
+      "partition_axis": "calendar_period"
     },
     {
       "obs_id": "jp84_t2_62_82_vapp",
@@ -395,7 +397,8 @@
         "virus_isolation_attempted": 81,
         "poliovirus_isolated": 57
       },
-      "notes": "Vaccine-associated (OPV 4-30d pre-onset), 1962-1982"
+      "notes": "Vaccine-associated (OPV 4-30d pre-onset), 1962-1982",
+      "partition_axis": "vapp_exposure_class"
     },
     {
       "obs_id": "jp84_t2_62_82_others",
@@ -426,7 +429,8 @@
         "poliovirus_isolated": 28,
         "includes_pid_cases": 2
       },
-      "notes": "Others (>=31d post-OPV or nonvaccinees/contacts), 1962-1982; includes 2 immunodeficient patients"
+      "notes": "Others (>=31d post-OPV or nonvaccinees/contacts), 1962-1982; includes 2 immunodeficient patients",
+      "partition_axis": "vapp_exposure_class"
     },
     {
       "obs_id": "jp84_t2_62_69_vapp",
@@ -2596,7 +2600,8 @@
       },
       "notes": "Text p.S427 prints 90% positive among children <1 yr old in 1962 after vaccination; n/N not printed",
       "obs_year_start": 1963,
-      "obs_year_end": 1963
+      "obs_year_end": 1963,
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -2621,7 +2626,9 @@
       "extra": {
         "computed_yield_pct": 68.7
       },
-      "notes": "1962-1969 vaccine-associated (4-30d) paralytic cases"
+      "notes": "1962-1969 vaccine-associated (4-30d) paralytic cases",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t2_viro_62_69_others",
@@ -2644,7 +2651,9 @@
       "extra": {
         "computed_yield_pct": 20.3
       },
-      "notes": "1962-1969 others (>=31d or nonvaccinees/contacts) paralytic cases"
+      "notes": "1962-1969 others (>=31d or nonvaccinees/contacts) paralytic cases",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t2_viro_70_82_vapp",
@@ -2667,7 +2676,9 @@
       "extra": {
         "computed_yield_pct": 78.6
       },
-      "notes": "1970-1982 vaccine-associated (4-30d) paralytic cases"
+      "notes": "1970-1982 vaccine-associated (4-30d) paralytic cases",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t2_viro_70_82_others",
@@ -2690,7 +2701,9 @@
       "extra": {
         "computed_yield_pct": 77.8
       },
-      "notes": "1970-1982 others (>=31d or nonvaccinees/contacts) paralytic cases; includes 2 PID"
+      "notes": "1970-1982 others (>=31d or nonvaccinees/contacts) paralytic cases; includes 2 PID",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1969_s1",
@@ -2721,7 +2734,9 @@
       },
       "notes": "1969 Late summer-early fall; CPE agents 118 (5.9%)",
       "obs_year_start": 1969,
-      "obs_year_end": 1969
+      "obs_year_end": 1969,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1969_s2",
@@ -2752,7 +2767,9 @@
       },
       "notes": "1969 Late fall-early winter; CPE agents 34 (2.0%); serotypes PV1=0, PV2=1, PV3=3",
       "obs_year_start": 1969,
-      "obs_year_end": 1969
+      "obs_year_end": 1969,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1970_s1",
@@ -2783,7 +2800,9 @@
       },
       "notes": "1970 Late summer-early fall; CPE agents 117 (7.3%); serotypes PV1=0, PV2=1, PV3=1",
       "obs_year_start": 1970,
-      "obs_year_end": 1970
+      "obs_year_end": 1970,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1970_s2",
@@ -2814,7 +2833,9 @@
       },
       "notes": "1970 Late fall-early winter; CPE agents 17 (1.2%); serotypes PV1=2, PV2=3, PV3=0",
       "obs_year_start": 1970,
-      "obs_year_end": 1970
+      "obs_year_end": 1970,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1971_s1",
@@ -2845,7 +2866,9 @@
       },
       "notes": "1971 Late summer-early fall; CPE agents 108 (7.0%); serotypes PV1=2, PV2=1, PV3=0",
       "obs_year_start": 1971,
-      "obs_year_end": 1971
+      "obs_year_end": 1971,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1971_s2",
@@ -2876,7 +2899,9 @@
       },
       "notes": "1971 Late fall-early winter; CPE agents 28 (2.6%); serotypes PV1=5, PV2=8, PV3=2; exceeds 0-0.6% stated in p.S427 text",
       "obs_year_start": 1971,
-      "obs_year_end": 1971
+      "obs_year_end": 1971,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1972_s1",
@@ -2907,7 +2932,9 @@
       },
       "notes": "1972 Late summer-early fall; CPE agents 64 (4.8%); serotypes PV1=2, PV2=2, PV3=2",
       "obs_year_start": 1972,
-      "obs_year_end": 1972
+      "obs_year_end": 1972,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1972_s2",
@@ -2938,7 +2965,9 @@
       },
       "notes": "1972 Late fall-early winter; CPE agents 8 (0.6%); serotypes PV1=2, PV2=2, PV3=3; printed CPE 0.6% vs 8/1,202=0.67%",
       "obs_year_start": 1972,
-      "obs_year_end": 1972
+      "obs_year_end": 1972,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1973",
@@ -2969,7 +2998,9 @@
       },
       "notes": "1973 Late summer-early winter; CPE agents 69 (6.9%); serotypes PV1=1, PV2=1, PV3=0",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1974",
@@ -3000,7 +3031,9 @@
       },
       "notes": "1974 Late summer-early winter; CPE agents 54 (5.1%); serotypes PV1=2, PV2=0, PV3=2",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1975",
@@ -3031,7 +3064,9 @@
       },
       "notes": "1975 Late summer-early winter; CPE agents 43 (6.1%); serotypes PV1=0, PV2=1, PV3=0",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1976",
@@ -3062,7 +3097,9 @@
       },
       "notes": "1976 Late summer-early winter; CPE agents 44 (6.3%); serotypes PV1=0, PV2=3, PV3=1",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1977",
@@ -3093,7 +3130,9 @@
       },
       "notes": "1977 Late summer-early winter; CPE agents 108 (11.6%); serotypes PV1=0, PV2=1, PV3=0",
       "obs_year_start": 1977,
-      "obs_year_end": 1977
+      "obs_year_end": 1977,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1978",
@@ -3124,7 +3163,9 @@
       },
       "notes": "1978 Late summer-early winter; CPE agents 76 (8.4%)",
       "obs_year_start": 1978,
-      "obs_year_end": 1978
+      "obs_year_end": 1978,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1979",
@@ -3155,7 +3196,9 @@
       },
       "notes": "1979 Late summer-early winter; CPE agents 160 (10.4%); serotypes PV1=3, PV2=3, PV3=0",
       "obs_year_start": 1979,
-      "obs_year_end": 1979
+      "obs_year_end": 1979,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1980",
@@ -3186,7 +3229,9 @@
       },
       "notes": "1980 Late summer-early winter; CPE agents 277 (11.9%); serotypes PV1=1, PV2=2, PV3=5",
       "obs_year_start": 1980,
-      "obs_year_end": 1980
+      "obs_year_end": 1980,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "jp84_t3_1981",
@@ -3217,7 +3262,9 @@
       },
       "notes": "1981 Late summer-early winter; CPE agents 100 (5.2%); serotypes PV1=1, PV2=1, PV3=3",
       "obs_year_start": 1981,
-      "obs_year_end": 1981
+      "obs_year_end": 1981,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [

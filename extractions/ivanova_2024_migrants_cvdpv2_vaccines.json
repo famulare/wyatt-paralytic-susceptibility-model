@@ -127,7 +127,9 @@
       "sampling_design_note": "Marginal total across 106 nOPV2 + 2 cVDPV2 + 1 Sabin 1+3 mixture; 81 Russian regions, Mar 2021-Apr 2022",
       "is_primary_extract": "FALSE",
       "locator": "p.3,p.4",
-      "notes": "Marginal total summing the three atomic serotype rows below; set FALSE per QC8."
+      "notes": "Marginal total summing the three atomic serotype rows below; set FALSE per QC8.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total"
     },
     {
       "viro_id": "ivanova24_mig_cvdpv2",
@@ -147,7 +149,9 @@
       "sampling_design_note": "2 asymptomatic 3-yr-old girls in 2 Russian regions; no cVDPV2 found in close contacts",
       "is_primary_extract": "TRUE",
       "locator": "p.1,p.4 Table 1,p.5",
-      "notes": "Genetically linked to Tajikistan cVDPV2 outbreak (3.21%-4.32% VP1 divergence from Sabin 2)."
+      "notes": "Genetically linked to Tajikistan cVDPV2 outbreak (3.21%-4.32% VP1 divergence from Sabin 2).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "ivanova24_mig_nopv2",
@@ -167,7 +171,9 @@
       "sampling_design_note": "106 children across 37 regions of Russia (22 with known nOPV2 date, 84 unknown date)",
       "is_primary_extract": "TRUE",
       "locator": "p.1,p.4,p.5",
-      "notes": "Percentage not printed in paper (0.87%); last nOPV2 isolation Jan 10, 2022."
+      "notes": "Percentage not printed in paper (0.87%); last nOPV2 isolation Jan 10, 2022.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "ivanova24_mig_sabin13_mix",
@@ -187,7 +193,9 @@
       "sampling_design_note": "1 child excreted a mixture of Sabin-like polioviruses types 1 and 3",
       "is_primary_extract": "TRUE",
       "locator": "p.4",
-      "notes": "Sabin-like PV1 + PV3 mixture."
+      "notes": "Sabin-like PV1 + PV3 mixture.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "ivanova24_shed_nopv2_known_all",
@@ -223,7 +231,9 @@
           149
         ]
       },
-      "notes": "SD=32.9, median=81, min–max=24–124 days stored in extra (never CI fields)."
+      "notes": "SD=32.9, median=81, min–max=24–124 days stored in extra (never CI fields). Mean of 81.4 days printed in the text on p. 5.",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "ivanova24_shed_nopv2_known_prev_vacc",
@@ -248,7 +258,9 @@
         "mean_prior_doses": 5.17,
         "sd_prior_doses": 1.7
       },
-      "notes": "Overlapping subgroup of n=22; not significantly different vs unvaccinated (text typo 'p<0.05')."
+      "notes": "Overlapping subgroup of n=22; not significantly different vs unvaccinated (text typo 'p<0.05').",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "ivanova24_shed_nopv2_known_unvacc",
@@ -271,7 +283,9 @@
       "extra": {
         "sd_days": 38.5
       },
-      "notes": "Overlapping subgroup of n=22; non-significant vs previously vaccinated."
+      "notes": "Overlapping subgroup of n=22; non-significant vs previously vaccinated.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "ivanova24_shed_nopv2_unk_date_entry",
@@ -295,7 +309,9 @@
         "sd_days": 35.4,
         "duration_basis": "since_border_crossing_into_russia"
       },
-      "notes": "Lower-bound excretion duration (since entry date, not vaccine date)."
+      "notes": "Lower-bound excretion duration (since entry date, not vaccine date).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "ivanova24_shed_nopv2_unk_alleged_vacc",
@@ -319,7 +335,9 @@
         "sd_days": 32.9,
         "duration_basis": "since_border_crossing_into_russia"
       },
-      "notes": "Overlapping subgroup of n=84."
+      "notes": "Overlapping subgroup of n=84.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "ivanova24_shed_nopv2_unk_alleged_unvacc",
@@ -343,7 +361,9 @@
         "sd_days": 35.7,
         "duration_basis": "since_border_crossing_into_russia"
       },
-      "notes": "Overlapping subgroup of n=84; non-significant vs n=9 (text typo 'p<0.05')."
+      "notes": "Overlapping subgroup of n=84; non-significant vs n=9 (text typo 'p<0.05').",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "ivanova24_ru_afp_2021_nopv2",
@@ -365,7 +385,9 @@
       "locator": "p.8",
       "notes": "Reported in Discussion as evidence of limited spillover beyond migrant community.",
       "obs_year_start": 2021,
-      "obs_year_end": 2021
+      "obs_year_end": 2021,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "ivanova24_ru_afp_2022_nopv2",
@@ -387,7 +409,9 @@
       "locator": "p.8",
       "notes": "Reported in Discussion.",
       "obs_year_start": 2022,
-      "obs_year_end": 2022
+      "obs_year_end": 2022,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "ivanova24_ru_contacts_2021_nopv2",
@@ -407,9 +431,11 @@
       "sampling_design_note": "Routine Russian AFP contact surveillance in 2021",
       "is_primary_extract": "TRUE",
       "locator": "p.8",
-      "notes": "Zero nOPV2-derived isolates.",
+      "notes": "Zero nOPV2-derived isolates. Contact count and negative result printed on p. 8.",
       "obs_year_start": 2021,
-      "obs_year_end": 2021
+      "obs_year_end": 2021,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "ivanova24_ru_contacts_2022_nopv2",
@@ -429,9 +455,11 @@
       "sampling_design_note": "Routine Russian AFP contact surveillance in 2022",
       "is_primary_extract": "TRUE",
       "locator": "p.8",
-      "notes": "Zero nOPV2-derived isolates.",
+      "notes": "Zero nOPV2-derived isolates. Contact count and negative result printed on p. 8.",
       "obs_year_start": 2022,
-      "obs_year_end": 2022
+      "obs_year_end": 2022,
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "ivanova24_ru_env_2021_2022_nopv2",
@@ -456,7 +484,9 @@
         "samples_2022": 17279,
         "positive_regions": 2
       },
-      "notes": "Sum of printed annual sample counts (17,350 + 17,279 = 34,629)."
+      "notes": "Sum of printed annual sample counts (17,350 + 17,279 = 34,629).",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "arithmetic_sum_of_printed"
     }
   ],
   "human_cofactors_and_ve": [],

@@ -216,7 +216,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.4,6,Table 2",
       "notes": "2000 census + 5 pct adjustment for 16 affected subdistricts",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "affected_subdistrict"
     },
     {
       "obs_id": "id_vdpv_age_6_35m",
@@ -292,7 +293,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.4",
       "notes": "4 of 45 VDPV cases missing vaccination status",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "dose_history_known"
     },
     {
       "obs_id": "id_vdpv_dose_0",
@@ -367,7 +369,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table 1",
       "notes": "29/45 = 64.4 pct with residual paralysis at 60d",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "clinical_endpoint"
     },
     {
       "obs_id": "id_vdpv_lt15_total",
@@ -486,7 +489,8 @@
       "reported_rate_per_100k": 17.5,
       "is_primary_extract": "TRUE",
       "locator": "pp.4,6,Table 2",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "affected_subdistrict"
     },
     {
       "obs_id": "id_vdpv_lt5_total",
@@ -606,7 +610,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.4,6,Table 2",
       "notes": "Total pop of those subdistricts = 767,495",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "affected_subdistrict"
     },
     {
       "obs_id": "id_vdpv_lt5_underimm_total",
@@ -731,7 +736,8 @@
       "reported_rate_per_100k": 72.1,
       "is_primary_extract": "TRUE",
       "locator": "pp.4,6,Table 2",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "affected_subdistrict"
     },
     {
       "obs_id": "id_wpv_all_8",
@@ -772,7 +778,8 @@
         "ar_lt5_underimm_per_100k": 40.9
       },
       "notes": "Denominators not printed in text; AR reported per 100k: total 3.0, <15 yr 10.6, <5 yr 28.6, underimm <5 yr 40.9",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "affected_subdistrict"
     },
     {
       "obs_id": "id_wpv_residual_4_of_5",
@@ -789,7 +796,8 @@
       "reported_pct": 80.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "clinical_endpoint"
     },
     {
       "obs_id": "id_compat_all_10",
@@ -825,7 +833,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1",
       "notes": "7/9 = 77.8 pct",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "clinical_endpoint"
     },
     {
       "obs_id": "id_madura_afp_all_94",

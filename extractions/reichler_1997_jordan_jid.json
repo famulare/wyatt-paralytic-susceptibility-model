@@ -150,7 +150,7 @@
         "cases_ge3_opv": 17,
         "cases_unknown_vax": 3
       },
-      "notes": "Total 37 paralytic cases Nov 1991 - Mar 1992; 5 deaths; 33/37 (89%) <36 mo."
+      "notes": "Total 37 paralytic cases Nov 1991 - Mar 1992; 5 deaths; 33/37 (89%) <36 mo; Case count printed in outbreak text."
     },
     {
       "obs_id": "jo91_in_jv_18",
@@ -172,7 +172,8 @@
       "extra": {
         "printed_attack_rate_per_100k": 13,
         "fig5_lt5_rate_approx_per_100k": 78
-      }
+      },
+      "notes": "Case count printed in outbreak text."
     },
     {
       "obs_id": "jo91_near_jv_9",
@@ -190,7 +191,8 @@
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 24.32,
       "is_primary_extract": "TRUE",
-      "locator": "pp.S63,S65,Fig.2"
+      "locator": "pp.S63,S65,Fig.2",
+      "notes": "Case count printed in outbreak text."
     },
     {
       "obs_id": "jo91_outside_jv_10",
@@ -224,7 +226,7 @@
       "age_max_yr": 3.0,
       "sex_stratum": "all",
       "row_granularity": "nested_subwindow",
-      "partition_axis": "NA",
+      "partition_axis": "age",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 33,
@@ -242,7 +244,7 @@
       "age_label_raw": "In or near Jordan Valley (combined)",
       "sex_stratum": "all",
       "row_granularity": "nested_subwindow",
-      "partition_axis": "NA",
+      "partition_axis": "region_jv_combined",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 27,
@@ -261,7 +263,7 @@
       "age_label_raw": "Jordanian nationality",
       "sex_stratum": "all",
       "row_granularity": "nested_subwindow",
-      "partition_axis": "NA",
+      "partition_axis": "nationality",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 33,
@@ -283,7 +285,7 @@
       "age_label_raw": "Pakistani migrant workers' children",
       "sex_stratum": "all",
       "row_granularity": "nested_subwindow",
-      "partition_axis": "NA",
+      "partition_axis": "nationality",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 3,
@@ -305,7 +307,7 @@
       "age_label_raw": "all fatal cases",
       "sex_stratum": "all",
       "row_granularity": "nested_subwindow",
-      "partition_axis": "NA",
+      "partition_axis": "clinical_endpoint",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 5,
@@ -336,7 +338,9 @@
       "gmt": 898.0,
       "sampling_design_note": "12 towns in Jordan Valley (6 with cases n=217, 6 without n=211); Feb 1992 pre-nationwide campaign #1; GMT vs outside JV p<0.05.",
       "is_primary_extract": "TRUE",
-      "locator": "pp.S63-S64,S66,Fig.3"
+      "locator": "pp.S63-S64,S66,Fig.3",
+      "notes": "Percentage printed in text.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "jo91_pv1_jv_case_towns_feb92",
@@ -403,7 +407,9 @@
       "gmt": 616.0,
       "sampling_design_note": "Cluster survey sample across 8 governorates excluding JV districts; Fig. 3 shows 6/203 <8 (197/203 = 97.0%, matching text).",
       "is_primary_extract": "TRUE",
-      "locator": "pp.S63-S64,S66,Fig.3"
+      "locator": "pp.S63-S64,S66,Fig.3",
+      "notes": "Percentage printed in text, numerator derived from Fig. 3 bars.",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "sero_id": "jo91_pv1_cases_feb92",
@@ -421,7 +427,8 @@
       "reported_pct": 100.0,
       "sampling_design_note": "11 with >=3 OPV + 6 with <3 OPV; all 17 had titer >=32 in Fig. 3.",
       "is_primary_extract": "TRUE",
-      "locator": "pp.S63,S66,Fig.3"
+      "locator": "pp.S63,S66,Fig.3",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "sero_id": "jo91_pv1_bedouin_feb92",
@@ -441,7 +448,8 @@
       "reported_pct": 83.33,
       "sampling_design_note": "Fig. 3 exact bar count: 3/18 <8 (2 with >=3 OPV, 1 with <3 OPV); bar sum = 18.",
       "is_primary_extract": "TRUE",
-      "locator": "pp.S63,S66,Fig.3"
+      "locator": "pp.S63,S66,Fig.3",
+      "value_provenance": "digitized_from_figure_exact"
     },
     {
       "sero_id": "jo91_pv1_pakistani_feb92",
@@ -481,7 +489,9 @@
       "reported_pct": 71.0,
       "sampling_design_note": "Printed verbatim in Abstract, p.S65, Fig. 5 caption.",
       "is_primary_extract": "TRUE",
-      "locator": "pp.S62,S65,S68,Fig.5"
+      "locator": "pp.S62,S65,S68,Fig.5",
+      "notes": "Percentage printed in abstract and Fig. 5 caption.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "jo91_pv3_other_3opv",
@@ -504,7 +514,9 @@
           100
         ],
         "p_vs_jv": "<0.06"
-      }
+      },
+      "notes": "Percentage printed in abstract and Fig. 5 caption.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "jo91_pv3_jv_5opv",
@@ -523,7 +535,9 @@
       "locator": "pp.S62,S65,S68,Fig.5",
       "extra": {
         "gain_3_to_5_doses_pct": 6
-      }
+      },
+      "notes": "Percentage printed in abstract and Fig. 5 caption.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "jo91_pv3_other_5opv",
@@ -547,7 +561,9 @@
         ],
         "p_vs_jv": "<0.001",
         "gain_3_to_5_doses_pct": 17
-      }
+      },
+      "notes": "Percentage printed in abstract and Fig. 5 caption.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "jo91_fig5_maan_3opv",
@@ -892,7 +908,9 @@
       "n_tested": 16,
       "reported_pct": 56.0,
       "is_primary_extract": "TRUE",
-      "locator": "pp.S63-S64"
+      "locator": "pp.S63-S64",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [

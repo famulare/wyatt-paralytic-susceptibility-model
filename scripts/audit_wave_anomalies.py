@@ -398,6 +398,128 @@ def main() -> int:
             for st, cnt in sorted(pending_counts.items())
         ]
 
+        # (q) Residual virological marginal cues, coverage-loss guard, cross-paper duplicate check,
+        #     and unexplained figure-only printed_verbatim rows
+        viro_rows = [
+            dict(r) for r in conn.execute("""
+                SELECT viro_id, setting_id, source_id, evidence_unit_id, metric_type, specimen_type,
+                       age_label_raw, target_agent, timing_relative_to_outbreak, n_tested
+                FROM v_virological_surveillance
+                ORDER BY source_id, setting_id, viro_id
+            """)
+        ]
+        viro_by_grp: dict[tuple[str, str, str, str, str], list[dict]] = defaultdict(list)
+        for vr in viro_rows:
+            viro_by_grp[(
+                vr["setting_id"],
+                vr["source_id"],
+                vr["metric_type"],
+                vr["specimen_type"],
+                vr["timing_relative_to_outbreak"],
+            )].append(vr)
+        viro_agg_cue_re = re.compile(r"\b(total|all[_\s]+ages|overall|combined|subtotal|marginal)\b", re.I)
+        specific_pv = {
+            "PV1", "PV2", "PV3",
+            "Sabin1", "Sabin2", "Sabin3",
+            "cVDPV1", "cVDPV2", "cVDPV3",
+            "iVDPV1", "iVDPV2", "iVDPV3",
+            "aVDPV1", "aVDPV2", "aVDPV3",
+            "Cox_PV1", "Cox_PV2", "Cox_PV3",
+            "CHAT_PV1", "Fox_PV3", "USOL_D_bac_PV3", "nOPV2",
+        }
+        for grp_key, g_rows in sorted(viro_by_grp.items()):
+            if len(g_rows) < 2:
+                continue
+            if scope and grp_key[1] not in scope:
+                continue
+            agents = {r["target_agent"] for r in g_rows}
+            ages = {r["age_label_raw"] for r in g_rows}
+            for r in g_rows:
+                age_txt = r["age_label_raw"] or ""
+                is_agg_age = bool(viro_agg_cue_re.search(age_txt) or re.search(r"(?:^|_)(total|all_ages|overall|combined|subtotal|marginal)(?:_|$)", r["viro_id"], re.I))
+                has_pv_sib = (r["target_agent"] == "any_PV" and bool(agents & specific_pv))
+                has_age_sib = (is_agg_age and len(ages) >= 2 and any(a != age_txt for a in ages))
+                if not (has_pv_sib or has_age_sib):
+                    continue
+                flags["q_viro_possible_marginal_in_view"].append({
+                    "viro_id": r["viro_id"],
+                    "source_id": r["source_id"],
+                    "setting_id": r["setting_id"],
+                    "target_agent": r["target_agent"],
+                    "age_label_raw": age_txt,
+                    "timing_relative_to_outbreak": r["timing_relative_to_outbreak"],
+                    "has_pv_sibling": has_pv_sib,
+                    "has_age_sibling": has_age_sib,
+                })
+
+        active_viro_grps = {
+            (r["setting_id"], r["source_id"], r["metric_type"], r["specimen_type"])
+            for r in viro_rows
+        }
+        for r in conn.execute("""
+            SELECT setting_id, source_id, metric_type, specimen_type, COUNT(*) AS n_excluded_primary
+            FROM virological_surveillance_and_shedding
+            WHERE is_primary_extract = 'TRUE' AND row_granularity != 'atomic_stratum'
+            GROUP BY setting_id, source_id, metric_type, specimen_type
+            ORDER BY source_id, setting_id, metric_type, specimen_type
+        """):
+            if scope and r["source_id"] not in scope:
+                continue
+            key4 = (r["setting_id"], r["source_id"], r["metric_type"], r["specimen_type"])
+            if key4 not in active_viro_grps:
+                flags["q_viro_excluded_marginal_without_active_siblings"].append(dict(r))
+
+        eu_viro_dup: dict[tuple[str, str, str, str, int], list[str]] = defaultdict(list)
+        eu_viro_srcs: dict[tuple[str, str, str, str, int], set[str]] = defaultdict(set)
+        for vr in viro_rows:
+            if vr["n_tested"] is None:
+                continue
+            kdup = (vr["evidence_unit_id"], vr["metric_type"], vr["specimen_type"], vr["target_agent"], vr["n_tested"])
+            eu_viro_dup[kdup].append(f"{vr['source_id']}:{vr['viro_id']}")
+            eu_viro_srcs[kdup].add(vr["source_id"])
+        for kdup, srcs in sorted(eu_viro_srcs.items()):
+            if len(srcs) < 2:
+                continue
+            if scope and not (srcs & scope):
+                continue
+            flags["q_viro_cross_paper_eu_duplicate"].append({
+                "evidence_unit_id": kdup[0],
+                "metric_type": kdup[1],
+                "specimen_type": kdup[2],
+                "target_agent": kdup[3],
+                "n_tested": kdup[4],
+                "sources": sorted(srcs),
+                "rows": eu_viro_dup[kdup],
+            })
+
+        fig_only_re = re.compile(r"\b(fig|figure|abb|abbildung|graf|grafico|diagram|chart|plot)\b", re.I)
+        tab_text_re = re.compile(r"\b(tab|table|cuadro|tafel|tabelle|tableau|text|page|abstract|summary|appendix)\b", re.I)
+        printed_note_re = re.compile(r"\b(printed|prints|label|caption|annotated|table|text|summary|abstract|results|states|stated|reported in text)\b", re.I)
+        neg_printed_re = re.compile(r"\b(not printed|unprinted)\b", re.I)
+        for tbl, idcol in [
+            ("human_clinical_rates", "obs_id"),
+            ("human_serology", "sero_id"),
+            ("virological_surveillance_and_shedding", "viro_id"),
+        ]:
+            for r in conn.execute(f"""
+                SELECT {idcol} AS row_id, source_id, locator, notes
+                FROM {tbl}
+                WHERE value_provenance = 'printed_verbatim'
+                ORDER BY source_id, {idcol}
+            """):
+                if scope and r["source_id"] not in scope:
+                    continue
+                loc = r["locator"] or ""
+                notes = r["notes"] or ""
+                cleaned_notes = neg_printed_re.sub("", notes)
+                if fig_only_re.search(loc) and not tab_text_re.search(loc) and not printed_note_re.search(cleaned_notes):
+                    flags["q_fig_only_printed_verbatim_unexplained"].append({
+                        "table": tbl,
+                        "row_id": r["row_id"],
+                        "source_id": r["source_id"],
+                        "locator": loc,
+                    })
+
     finally:
         conn.close()
 

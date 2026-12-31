@@ -1291,7 +1291,8 @@
       "locator": "p.204",
       "notes": "Diagnostic 4-fold rise in NV and/or CF antibody in 3/10.",
       "obs_year_start": 1964,
-      "obs_year_end": 1972
+      "obs_year_end": 1972,
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "s76_sero_rec_post64_lt1_8",
@@ -1311,7 +1312,8 @@
       "locator": "pp.204-205",
       "notes": "2 of the 3 had CF tests only; 1 was agammaglobulinemic (the only immunologically deficient recipient case reported in the period).",
       "obs_year_start": 1964,
-      "obs_year_end": 1972
+      "obs_year_end": 1972,
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "s76_sero_cont_4fold",
@@ -1328,7 +1330,8 @@
       "sampling_design_note": "Paired sera obtained from 35 of 42 contact cases; no case had convalescent neutralizing titer <1:40.",
       "is_primary_extract": "TRUE",
       "locator": "p.207",
-      "notes": "21/35 showed 4-fold rise in NV and/or CF antibody; 0 had convalescent NV titer <1:40."
+      "notes": "21/35 showed 4-fold rise in NV and/or CF antibody; 0 had convalescent NV titer <1:40.",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -1356,7 +1359,9 @@
         "characterized_n": 14,
         "vaccine_like_n": 14,
         "npev_n": 0
-      }
+      },
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "s76_viro_cont_single_pv",
@@ -1378,7 +1383,9 @@
         "vaccine_like_n": 30,
         "dual_pv1_pv3_extra_cases": 1,
         "coxsackie_a4_coisolate": 1
-      }
+      },
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "s76_viro_cont_cns_pv3",
@@ -1393,7 +1400,9 @@
       "n_tested": 1,
       "is_primary_extract": "TRUE",
       "locator": "p.206",
-      "notes": "Ref 10 (Riker et al., Pediatrics 1971;48:923-929): direct PV3 isolation from brain and spinal cord."
+      "notes": "Ref 10 (Riker et al., Pediatrics 1971;48:923-929): direct PV3 isolation from brain and spinal cord.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     }
   ],
   "human_cofactors_and_ve": [

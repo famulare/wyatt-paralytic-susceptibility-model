@@ -135,7 +135,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.195,197",
       "visual_verified": "TRUE",
-      "notes": "Estimated siblings/relatives 7-10 yr (~34 triple-neg)"
+      "notes": "Estimated siblings/relatives 7-10 yr (~34 triple-neg)",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "co_andes_cox_pv1_rec",
@@ -161,7 +162,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.190-191,195,199",
       "visual_verified": "TRUE",
-      "notes": "Pool 7-1231-115A 10^4.9 TCID50; 14.4 mo follow-up thru 17 Jul 1959; 17 non-polio deaths excluded"
+      "notes": "Pool 7-1231-115A 10^4.9 TCID50; 14.4 mo follow-up thru 17 Jul 1959; 17 non-polio deaths excluded",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "co_andes_cox_pv2_rec",
@@ -187,7 +189,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.190-191,195,199",
       "visual_verified": "TRUE",
-      "notes": "Pool 7-1232-213 10^5.3 TCID50"
+      "notes": "Pool 7-1232-213 10^5.3 TCID50",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "co_andes_cox_pv3_rec",
@@ -213,7 +216,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.190-191,195,199",
       "visual_verified": "TRUE",
-      "notes": "Pool 7-1232-318 10^5.1 TCID50; est ~952 triple-neg vaccinees"
+      "notes": "Pool 7-1232-318 10^5.1 TCID50; est ~952 triple-neg vaccinees",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "co_andes_post_may58_unvacc",
@@ -239,7 +243,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.193,199",
       "visual_verified": "TRUE",
-      "notes": "Occurred after 5 May 1958 in sectors not yet vaccinated"
+      "notes": "Occurred after 5 May 1958 in sectors not yet vaccinated",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "co_andes_pre_jan_mar58",
@@ -317,7 +322,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.192,Cuadro 3",
       "visual_verified": "TRUE",
-      "notes": "Unvaccinated household contacts 7-10 yr"
+      "notes": "Unvaccinated household contacts 7-10 yr",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_conv_c_pv2_all",
@@ -339,7 +346,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.192,Cuadro 3",
       "visual_verified": "TRUE",
-      "notes": "Unvaccinated household contacts 7-10 yr"
+      "notes": "Unvaccinated household contacts 7-10 yr",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_conv_c_pv3_all",
@@ -361,7 +370,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.192,Cuadro 3",
       "visual_verified": "TRUE",
-      "notes": "Unvaccinated household contacts 7-10 yr"
+      "notes": "Unvaccinated household contacts 7-10 yr",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_conv_pv1_all",
@@ -383,7 +394,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.191,Cuadro 2",
       "visual_verified": "TRUE",
-      "notes": "4x rise all <1:1024 (41 excluded)"
+      "notes": "4x rise all <1:1024 (41 excluded)",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_conv_pv1_lt4",
@@ -405,7 +418,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.191,Cuadro 2",
       "visual_verified": "TRUE",
-      "notes": "Vaccine recipients baseline <1:4"
+      "notes": "Vaccine recipients baseline <1:4",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "vaccinees_baseline_titer_lt_1_4"
     },
     {
       "sero_id": "co_andes_conv_pv2_all",
@@ -427,7 +443,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.191,Cuadro 2",
       "visual_verified": "TRUE",
-      "notes": "4x rise all <1:1024 (93 excluded)"
+      "notes": "4x rise all <1:1024 (93 excluded)",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_conv_pv2_lt4",
@@ -449,7 +467,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.191,Cuadro 2",
       "visual_verified": "TRUE",
-      "notes": "Vaccine recipients baseline <1:4"
+      "notes": "Vaccine recipients baseline <1:4",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "vaccinees_baseline_titer_lt_1_4"
     },
     {
       "sero_id": "co_andes_conv_pv3_all",
@@ -471,7 +492,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.191,Cuadro 2",
       "visual_verified": "TRUE",
-      "notes": "4x rise all <1:1024 (13 excluded); text typo 91% for 1:4-1:16 vs 81%"
+      "notes": "4x rise all <1:1024 (13 excluded); text typo 91% for 1:4-1:16 vs 81%",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_conv_pv3_lt4",
@@ -493,7 +516,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.191,Cuadro 2",
       "visual_verified": "TRUE",
-      "notes": "Vaccine recipients baseline <1:4"
+      "notes": "Vaccine recipients baseline <1:4",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort",
+      "subcohort_label": "vaccinees_baseline_titer_lt_1_4"
     },
     {
       "sero_id": "co_andes_pre_tn_10p",
@@ -515,7 +541,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tn_1y",
@@ -537,7 +565,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tn_2y",
@@ -559,7 +589,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tn_3y",
@@ -581,7 +613,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tn_4y",
@@ -603,7 +637,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tn_5_6y",
@@ -625,7 +661,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tn_6_11m",
@@ -647,7 +685,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tn_7_9y",
@@ -669,7 +709,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tn_tot",
@@ -693,7 +735,8 @@
       "visual_verified": "TRUE",
       "notes": "Exact counts printed in total row",
       "row_granularity": "marginal_total",
-      "subcohort_label": "all_ages_total"
+      "subcohort_label": "all_ages_total",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "co_andes_pre_tp_10p",
@@ -715,7 +758,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tp_1y",
@@ -737,7 +782,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tp_2y",
@@ -759,7 +806,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tp_3y",
@@ -781,7 +830,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tp_4y",
@@ -803,7 +854,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tp_5_6y",
@@ -825,7 +878,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tp_6_11m",
@@ -847,7 +902,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tp_7_9y",
@@ -869,7 +926,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.190,Cuadro 1",
       "visual_verified": "TRUE",
-      "notes": "Only % printed by age"
+      "notes": "Only % printed by age",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "sero_id": "co_andes_pre_tp_tot",
@@ -893,7 +952,8 @@
       "visual_verified": "TRUE",
       "notes": "Exact counts printed in total row",
       "row_granularity": "marginal_total",
-      "subcohort_label": "all_ages_total"
+      "subcohort_label": "all_ages_total",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [],

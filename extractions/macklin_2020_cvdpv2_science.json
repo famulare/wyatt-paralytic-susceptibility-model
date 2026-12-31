@@ -156,7 +156,9 @@
         "sequenced_for_model_n": 837,
         "mix_note": "Includes AFP stool and environmental sewage isolates; cVDPV2 and aVDPV2 combined"
       },
-      "notes": "859 total VDPV2 isolates detected globally 1 May 2016-1 Nov 2019 across 26 countries (AFP and ES combined)"
+      "notes": "859 total VDPV2 isolates detected globally 1 May 2016-1 Nov 2019 across 26 countries (AFP and ES combined)",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "glb_vdpv2_seq_postswitch_prob90",
@@ -184,7 +186,9 @@
         "logit_transmission_intercept": -2.27,
         "logit_transmission_p": "<0.001"
       },
-      "notes": "65.5% (548/837) of sequenced VDPV2 isolates had >=90% probability of being seeded after the April 2016 Switch"
+      "notes": "65.5% (548/837) of sequenced VDPV2 isolates had >=90% probability of being seeded after the April 2016 Switch",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "author_estimated"
     },
     {
       "viro_id": "glb_vdpv2_postswitch_same_country_mopv2",
@@ -207,7 +211,9 @@
       "extra": {
         "linkage_category": "same_country_mopv2"
       },
-      "notes": "71.5% (392/548) of post-Switch-seeded VDPV2 isolates were consistent with mOPV2 campaigns in the country of emergence"
+      "notes": "71.5% (392/548) of post-Switch-seeded VDPV2 isolates were consistent with mOPV2 campaigns in the country of emergence",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "author_estimated"
     },
     {
       "viro_id": "glb_vdpv2_postswitch_neighbor_mopv2",
@@ -232,7 +238,9 @@
         "combined_same_or_neighbor_n": 527,
         "unlinked_remainder_n": 21
       },
-      "notes": "24.6% (135/548) of post-Switch-seeded VDPV2 isolates were consistent with mOPV2 campaigns in a neighboring country"
+      "notes": "24.6% (135/548) of post-Switch-seeded VDPV2 isolates were consistent with mOPV2 campaigns in a neighboring country",
+      "row_granularity": "nested_subcohort",
+      "value_provenance": "author_estimated"
     },
     {
       "viro_id": "glb_cvdpv2_outbreaks_total",
@@ -288,7 +296,9 @@
         "longest_outbreak_som_ban_1_months": 22,
         "longest_outbreak_nie_jis_1_months": 21
       },
-      "notes": "41 independent cVDPV2 outbreaks emerged across 11 countries (1 May 2016-1 Nov 2019) with international spread to 9 additional countries (p.2 col.1 omits Niger; p.2 col.3 and Fig. 1 include Niger from NIE-JIG-1)"
+      "notes": "41 independent cVDPV2 outbreaks emerged across 11 countries (1 May 2016-1 Nov 2019) with international spread to 9 additional countries (p.2 col.1 omits Niger; p.2 col.3 and Fig. 1 include Niger from NIE-JIG-1). Outbreak count printed in the text.",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim"
     },
     {
       "viro_id": "glb_cvdpv2_outbreaks_mopv2_seeded",
@@ -311,7 +321,9 @@
       "extra": {
         "unit": "independent_cvdpv2_outbreaks"
       },
-      "notes": "27 of 41 cVDPV2 outbreaks were consistent with seeding by post-Switch mOPV2 campaigns (percentage not printed verbatim)"
+      "notes": "27 of 41 cVDPV2 outbreaks were consistent with seeding by post-Switch mOPV2 campaigns (percentage not printed verbatim)",
+      "value_provenance": "author_estimated",
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "glb_avdpv2_events_total",
@@ -334,7 +346,9 @@
       "extra": {
         "unit": "avdpv2_events"
       },
-      "notes": "62 aVDPV2 events detected between 1 May 2016 and 1 Nov 2019"
+      "notes": "62 aVDPV2 events detected between 1 May 2016 and 1 Nov 2019",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "glb_cvdpv2_yr1_2016_2017",
@@ -367,7 +381,9 @@
       },
       "notes": "Year 1 post-Switch: 6 cVDPV2 outbreaks (5 seeded pre-Switch, 1 close to Switch)",
       "obs_year_start": 2016,
-      "obs_year_end": 2017
+      "obs_year_end": 2017,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "glb_cvdpv2_yr2_2017_2018",
@@ -394,7 +410,9 @@
       },
       "notes": "Year 2 post-Switch: 5 cVDPV2 outbreaks (1 seeded pre-Switch, 4 seeded post-Switch)",
       "obs_year_start": 2017,
-      "obs_year_end": 2018
+      "obs_year_end": 2018,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "glb_cvdpv2_yr3_2018_2019",
@@ -419,7 +437,9 @@
       },
       "notes": "Year 3 post-Switch: 10 cVDPV2 outbreaks; all but 1 of the 30 outbreaks in May 2018-Nov 2019 were seeded post-Switch",
       "obs_year_start": 2018,
-      "obs_year_end": 2019
+      "obs_year_end": 2019,
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "glb_cvdpv2_yr4_may_nov2019",
@@ -442,7 +462,9 @@
       "extra": {
         "unit": "independent_cvdpv2_outbreaks"
       },
-      "notes": "Partial Year 4 post-Switch (May-Nov 2019): 20 cVDPV2 outbreaks; all but 1 of 30 outbreaks in May 2018-Nov 2019 were seeded post-Switch"
+      "notes": "Partial Year 4 post-Switch (May-Nov 2019): 20 cVDPV2 outbreaks; all but 1 of 30 outbreaks in May 2018-Nov 2019 were seeded post-Switch",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [

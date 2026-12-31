@@ -688,7 +688,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table III",
       "extra": {},
-      "notes": "Matches isolated serotype in all 4 cases"
+      "notes": "Matches isolated serotype in all 4 cases",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "gb_85_91_con_fourfold_rise",
@@ -711,7 +712,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table III",
       "extra": {},
-      "notes": "6/7 total rising cases had matching isolate (Case 11 had no isolate)"
+      "notes": "6/7 total rising cases had matching isolate (Case 11 had no isolate)",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -734,7 +736,9 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table III",
       "extra": {},
-      "notes": "14 total isolates from 13 cases because Case 7 yielded both Sabin2 and Sabin3"
+      "notes": "14 total isolates from 13 cases because Case 7 yielded both Sabin2 and Sabin3",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "gb_85_91_stool_2wk_yield",
@@ -755,7 +759,9 @@
       "is_primary_extract": "FALSE",
       "locator": "p.3",
       "extra": {},
-      "notes": "12/14 = 85.7%, printed as 86%"
+      "notes": "12/14 = 85.7%, printed as 86%",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     },
     {
       "viro_id": "gb_85_91_throat_urine_2wk",
@@ -776,7 +782,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3",
       "extra": {},
-      "notes": "0 isolates from urine or throat swabs among 8 PV-positive cases"
+      "notes": "0 isolates from urine or throat swabs among 8 PV-positive cases",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort"
     }
   ],
   "human_cofactors_and_ve": [

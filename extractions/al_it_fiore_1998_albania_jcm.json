@@ -536,7 +536,8 @@
       "is_primary_extract": "FALSE",
       "locator": "p.2 (j.p.1912)",
       "notes": "11 of 93 AFP cases in 1980-1995 classified as VAPP (Ref 5).",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "partition_axis": "who_case_classification"
     },
     {
       "obs_id": "yu96_kosovo_wpv1",
@@ -561,7 +562,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2 (j.p.1912)",
-      "notes": "Kosovo, FR Yugoslavia, Aug-Oct 1996; unvaccinated children."
+      "notes": "Kosovo, FR Yugoslavia, Aug-Oct 1996; unvaccinated children.",
+      "is_canonical_partition": "TRUE"
     },
     {
       "obs_id": "gr96_wpv1",
@@ -586,7 +588,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3 (j.pp.1912-1913)",
-      "notes": "End of June to Sep 1996, 3 distinct regions of Greece."
+      "notes": "End of June to Sep 1996, 3 distinct regions of Greece.",
+      "is_canonical_partition": "TRUE"
     }
   ],
   "human_serology": [
@@ -609,7 +612,8 @@
       "sampling_design_note": "124 AFP sera in Results pp.5-6 (Methods p.3 states venous blood drawn from 120 patients)",
       "is_primary_extract": "TRUE",
       "locator": "pp.3,5-6 (j.pp.1913,1915-1916)",
-      "notes": "No significant difference among confirmed polio, compatible, and excluded AFP."
+      "notes": "No significant difference among confirmed polio, compatible, and excluded AFP.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "al96_afp_pv2_ab",
@@ -630,7 +634,8 @@
       "sampling_design_note": "124 AFP sera in Results pp.5-6",
       "is_primary_extract": "TRUE",
       "locator": "pp.5-6 (j.pp.1915-1916)",
-      "notes": "No significant difference among confirmed, compatible, and excluded AFP."
+      "notes": "No significant difference among confirmed, compatible, and excluded AFP.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "al96_afp_pv3_ab",
@@ -651,7 +656,8 @@
       "sampling_design_note": "124 AFP sera in Results pp.5-6",
       "is_primary_extract": "TRUE",
       "locator": "pp.5-6 (j.pp.1915-1916)",
-      "notes": "No significant difference among confirmed, compatible, and excluded AFP."
+      "notes": "No significant difference among confirmed, compatible, and excluded AFP.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "al96_paired_seroconv_pv1",
@@ -672,7 +678,8 @@
       "sampling_design_note": "Paired sera collected from 48 patients",
       "is_primary_extract": "TRUE",
       "locator": "p.6 (j.p.1916)",
-      "notes": "15 WPV1-isolated confirmed polio + 5 virus-negative paralysis + 1 missing follow-up = 21 seroconversions to PV1."
+      "notes": "15 WPV1-isolated confirmed polio + 5 virus-negative paralysis + 1 missing follow-up = 21 seroconversions to PV1.",
+      "value_provenance": "arithmetic_sum_of_printed"
     },
     {
       "sero_id": "al96_igm_pv1_wpv_pos",
@@ -694,7 +701,8 @@
       "sampling_design_note": "Subset of 70 AFP patients tested for IgM",
       "is_primary_extract": "TRUE",
       "locator": "p.6 (j.p.1916)",
-      "notes": "6 additional virus-negative patients with persisting paralysis also had PV1 IgM; only 2/70 had PV2 or PV3 IgM. Combining seroconversion+IgM raises confirmed polio to >=85."
+      "notes": "6 additional virus-negative patients with persisting paralysis also had PV1 IgM; only 2/70 had PV2 or PV3 IgM. Combining seroconversion+IgM raises confirmed polio to >=85.",
+      "value_provenance": "printed_verbatim"
     },
     {
       "sero_id": "al96_opv_ctrl_gmt_epid",
@@ -716,7 +724,8 @@
       "sampling_design_note": "6 pre-outbreak Albanian subjects (2 children, 4 adults) + 10 OPV-immunized Italian children",
       "is_primary_extract": "TRUE",
       "locator": "pp.3,5 (j.pp.1913,1915)",
-      "notes": "GMT value is log10 titer (1.63 vs epidemic strain 3864Alb96, compared to 2.19-2.39 log10 vs Mahoney and Sabin 1; P=0.019 and 0.006). PRNT: 40-100-fold lower neutralization of epidemic strain."
+      "notes": "GMT value is log10 titer (1.63 vs epidemic strain 3864Alb96, compared to 2.19-2.39 log10 vs Mahoney and Sabin 1; P=0.019 and 0.006). PRNT: 40-100-fold lower neutralization of epidemic strain.",
+      "value_provenance": "arithmetic_sum_of_printed"
     },
     {
       "sero_id": "al80_91_adult_susc_bg",
@@ -737,7 +746,8 @@
       "sampling_design_note": "Secondary citation of Diamanti 1996 (Ref 4) and Squarcione 1992 (Ref 23)",
       "is_primary_extract": "FALSE",
       "locator": "p.2 (j.p.1912)",
-      "notes": "15 to 30% of surveyed adult population susceptible to poliovirus (1980-1990 Albania; 1991 Albanian immigrants in Italy)."
+      "notes": "15 to 30% of surveyed adult population susceptible to poliovirus (1980-1990 Albania; 1991 Albanian immigrants in Italy).",
+      "value_provenance": "printed_verbatim"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -759,7 +769,9 @@
       "sampling_design_note": "99 stools + 26 rectal swabs (125 pts; 20/145 had no sample). 32% collected <=48h post-admission; 50% <=2w post-onset.",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table 1 (j.pp.1913-1914)",
-      "notes": "Includes 1 dual WPV1+Sabin1 isolate (2-yr-old onset 26 May 1996)."
+      "notes": "Includes 1 dual WPV1+Sabin1 isolate (2-yr-old onset 26 May 1996).",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     },
     {
       "viro_id": "al96_sabin_isolates",
@@ -779,7 +791,9 @@
       "sampling_design_note": "Text p.4 states Sabin-like PV of different serotypes identified in 9 patients",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 1 (j.p.1914)",
-      "notes": "Table 1 shows 2 VAPP + 7 compatible (3 residual + 4 missing) = 9 Sabin-positive patients; note also dual WPV1+Sabin1 case in text p.3."
+      "notes": "Table 1 shows 2 VAPP + 7 compatible (3 residual + 4 missing) = 9 Sabin-positive patients; note also dual WPV1+Sabin1 case in text p.3.",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum"
     }
   ],
   "human_cofactors_and_ve": [],
