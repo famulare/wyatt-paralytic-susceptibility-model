@@ -360,13 +360,15 @@ def validate(registry: list[dict[str, str]], queue: list[dict[str, str]]) -> lis
             if PRIVACY_RE.search(v):
                 errors.append(f"{sid}.{k}: privacy/path leak matched '{PRIVACY_RE.search(v).group(0)}'")
 
-    # Check queue consistency
+    # Check queue consistency (exact membership, not just cardinality)
     q_ids = [r["source_id"] for r in queue]
     if len(q_ids) != len(set(q_ids)):
         errors.append("Duplicate source_id in acquisition_queue.csv")
-    expected_q = sum(1 for r in registry if r["availability_status"] != "held_in_repo_pdfs")
-    if len(queue) != expected_q:
-        errors.append(f"Queue count mismatch: {len(queue)} vs expected {expected_q}")
+    expected_q_ids = {r["source_id"] for r in registry if r["availability_status"] != "held_in_repo_pdfs"}
+    if set(q_ids) != expected_q_ids:
+        extra = sorted(set(q_ids) - expected_q_ids)
+        missing = sorted(expected_q_ids - set(q_ids))
+        errors.append(f"Queue membership mismatch: extra={extra[:10]} missing={missing[:10]}")
 
     return errors
 
@@ -385,6 +387,7 @@ def serialize_csv(rows: list[dict[str, str]], cols: list[str]) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Assemble and validate source_registry.csv and acquisition_queue.csv")
     parser.add_argument("--verify-determinism", action="store_true", help="Run assembly twice and assert byte-identical CSV output")
+    parser.add_argument("--check", action="store_true", help="Read-only check verifying validation and byte-identical existing CSVs without writing")
     parser.add_argument("--print-summary", action="store_true", help="Print breakdown tables")
     args = parser.parse_args()
 
@@ -405,10 +408,22 @@ def main() -> int:
             print("DETERMINISM CHECK FAILED", file=sys.stderr)
             return 1
 
-    with open(OUT_REGISTRY, "w", encoding="utf-8", newline="") as f:
-        f.write(s_reg1)
-    with open(OUT_QUEUE, "w", encoding="utf-8", newline="") as f:
-        f.write(s_q1)
+    if args.check:
+        mismatches = []
+        if not os.path.exists(OUT_REGISTRY) or open(OUT_REGISTRY, "r", encoding="utf-8").read() != s_reg1:
+            mismatches.append("sources/source_registry.csv differs from assembled bytes")
+        if not os.path.exists(OUT_QUEUE) or open(OUT_QUEUE, "r", encoding="utf-8").read() != s_q1:
+            mismatches.append("sources/acquisition_queue.csv differs from assembled bytes")
+        if mismatches:
+            print("CHECK FAILED:", file=sys.stderr)
+            for m in mismatches:
+                print(f"  - {m}", file=sys.stderr)
+            return 1
+    else:
+        with open(OUT_REGISTRY, "w", encoding="utf-8", newline="") as f:
+            f.write(s_reg1)
+        with open(OUT_QUEUE, "w", encoding="utf-8", newline="") as f:
+            f.write(s_q1)
 
     h_reg = hashlib.sha256(s_reg1.encode("utf-8")).hexdigest()[:12]
     h_q = hashlib.sha256(s_q1.encode("utf-8")).hexdigest()[:12]

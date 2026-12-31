@@ -26,6 +26,7 @@ import glob
 import hashlib
 import io
 import json
+import math
 import os
 import re
 import sqlite3
@@ -90,6 +91,186 @@ def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def parse_json_strict(text: str) -> object:
+    """Parse JSON rejecting duplicate object keys and NaN/Infinity constants."""
+
+    def _no_dupes(pairs: list[tuple[str, object]]) -> dict[str, object]:
+        obj: dict[str, object] = {}
+        for k, v in pairs:
+            if k in obj:
+                raise ValueError(f"duplicate JSON key {k!r}")
+            obj[k] = v
+        return obj
+
+    def _no_nonfinite(tok: str) -> object:
+        raise ValueError(f"non-finite JSON constant {tok!r} is forbidden")
+
+    def _finite_float(tok: str) -> float:
+        val = float(tok)
+        if not math.isfinite(val):
+            raise ValueError(f"non-finite JSON float literal {tok!r} is forbidden")
+        return val
+
+    return json.loads(
+        text,
+        object_pairs_hook=_no_dupes,
+        parse_constant=_no_nonfinite,
+        parse_float=_finite_float,
+    )
+
+
+def check_recursive_local_paths(errors: list[str], label: str, obj: object, path: str = "") -> None:
+    """Recursively reject forbidden local figure-QC paths in decoded JSON strings."""
+    if isinstance(obj, str):
+        if "pdfs/figure_qc" in obj:
+            errors.append(f"{label}{path}: forbidden local path pdfs/figure_qc detected")
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            check_recursive_local_paths(errors, label, v, f"{path}.{k}")
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            check_recursive_local_paths(errors, label, v, f"{path}[{i}]")
+
+
+DIGITIZABLE_FIG_KEYS = {
+    "figure_id",
+    "page",
+    "kind",
+    "what_is_plotted",
+    "has_table_equivalent",
+    "needs_pixel_calibration",
+}
+
+PERSON_DENOM_TYPES = {
+    "resident_population",
+    "surveyed_sample",
+    "seroconverted_infections",
+    "estimated_infections",
+    "clinical_cases_for_cfr",
+    "opv_recipients_vaccinated",
+    "estimated_seronegative_recipients",
+    "live_births_cohort",
+    "birth_cohort_or_eligible_pop",
+    "household_contacts_exposed",
+    "pid_patients_screened",
+}
+
+
+def validate_doc_header(errors: list[str], label: str, doc: object, spec: dict, expected_sid: str) -> tuple[bool, str, str, int]:
+    """Validate common extraction JSON header fields strictly."""
+    if not isinstance(doc, dict):
+        errors.append(f"{label}: root must be an object")
+        return False, "", "", 0
+    unknown_top = set(doc.keys()) - EXTRACTION_TOP_KEYS
+    if unknown_top:
+        errors.append(f"{label}: unknown top-level keys {sorted(unknown_top)}")
+    if doc.get("schema_version") != spec["schema_version"]:
+        errors.append(f"{label}: schema_version {doc.get('schema_version')!r} != {spec['schema_version']!r}")
+    sid = doc.get("source_id", "")
+    if sid != expected_sid:
+        errors.append(f"{label}: source_id {sid!r} != filename stem {expected_sid!r}")
+        return False, "", "", 0
+    pdf_sha = doc.get("pdf_sha256", "")
+    if not isinstance(pdf_sha, str) or not SHA256_RE.match(pdf_sha):
+        errors.append(f"{label}: invalid pdf_sha256 {pdf_sha!r}")
+    pc = doc.get("pdf_page_count")
+    if not isinstance(pc, int) or isinstance(pc, bool) or pc < 1:
+        errors.append(f"{label}: invalid pdf_page_count {pc!r}")
+        pc_int = 0
+    else:
+        pc_int = pc
+    vvis = doc.get("visual_verified")
+    if not isinstance(vvis, bool):
+        errors.append(f"{label}: visual_verified must be boolean")
+    vm = doc.get("verification_method", "")
+    if not isinstance(vm, str) or not vm.strip():
+        errors.append(f"{label}: missing verification_method")
+    if "notes" in doc and not isinstance(doc["notes"], str):
+        errors.append(f"{label}.notes: expected string (omit if absent)")
+    if "secondary_evidence_units" in doc and not isinstance(doc["secondary_evidence_units"], list):
+        errors.append(f"{label}.secondary_evidence_units: expected array (omit if absent)")
+    if "study_settings" not in doc or not isinstance(doc["study_settings"], list) or len(doc["study_settings"]) == 0:
+        errors.append(f"{label}: required non-empty study_settings array is missing")
+    check_recursive_local_paths(errors, label, doc)
+    return True, sid, (pdf_sha if isinstance(pdf_sha, str) else ""), pc_int
+
+
+def validate_digitizable_figures(errors: list[str], ctx: str, extra: dict) -> None:
+    if "digitizable_figures" not in extra:
+        return
+    dfs = extra["digitizable_figures"]
+    if not isinstance(dfs, list):
+        errors.append(f"{ctx}.extra.digitizable_figures: expected array")
+        return
+    for i, df in enumerate(dfs):
+        if not isinstance(df, dict):
+            errors.append(f"{ctx}.extra.digitizable_figures[{i}]: expected object")
+            continue
+        keys = set(df.keys())
+        if keys != DIGITIZABLE_FIG_KEYS:
+            errors.append(
+                f"{ctx}.extra.digitizable_figures[{i}]: keys {sorted(keys)} != {sorted(DIGITIZABLE_FIG_KEYS)}"
+            )
+
+
+def validate_dfp_series(errors: list[str], rows: list[dict[str, str]]) -> None:
+    """Enforce unique series key and contiguous 1..N point_order per series."""
+    seen: dict[tuple[str, str, str, str, str], str] = {}
+    groups: dict[tuple[str, str, str, str], list[tuple[int, str]]] = defaultdict(list)
+    for r in rows:
+        fid_pk = r["fig_pt_id"]
+        try:
+            po = int(r["point_order"])
+        except ValueError:
+            errors.append(f"digitized_figure_points.{fid_pk}: non-integer point_order {r['point_order']!r}")
+            continue
+        if po < 1:
+            errors.append(f"digitized_figure_points.{fid_pk}: point_order must be >= 1, got {po}")
+        skey = (r["source_id"], r["figure_id"], r["panel_id"], r["series_label"], str(po))
+        if skey in seen:
+            errors.append(
+                f"digitized_figure_points.{fid_pk}: duplicate series key {skey} (conflicts with {seen[skey]})"
+            )
+        else:
+            seen[skey] = fid_pk
+        groups[(r["source_id"], r["figure_id"], r["panel_id"], r["series_label"])].append((po, fid_pk))
+    for gkey, items in sorted(groups.items()):
+        orders = sorted(p for p, _ in items)
+        expected = list(range(1, len(orders) + 1))
+        if orders != expected:
+            errors.append(
+                f"digitized_figure_points series {gkey}: point_order not contiguous 1..{len(orders)} (sample={orders[:10]})"
+            )
+
+
+def check_sqlite_parity(spec: dict, tables: dict[str, list[dict[str, str]]], sqlite_path: str) -> list[str]:
+    """Read-only parity check of an existing SQLite DB against compiled tables."""
+    errs: list[str] = []
+    if not os.path.exists(sqlite_path):
+        return [f"SQLite file not found: {sqlite_path}"]
+    conn = sqlite3.connect(f"file:{sqlite_path}?mode=ro", uri=True)
+    try:
+        integ = conn.execute("PRAGMA integrity_check;").fetchall()
+        if integ != [("ok",)]:
+            errs.append(f"SQLite integrity_check failed: {integ}")
+        fks = conn.execute("PRAGMA foreign_key_check;").fetchall()
+        if fks:
+            errs.append(f"SQLite foreign_key_check failed: {fks[:10]}")
+        for tname in spec["tables"]:
+            expected = len(tables[tname])
+            actual = conn.execute(f'SELECT COUNT(*) FROM "{tname}"').fetchone()[0]
+            if actual != expected:
+                errs.append(f"SQLite table {tname}: row count {actual} != compiled {expected}")
+        for vname in spec.get("sqlite_views", {}):
+            try:
+                conn.execute(f'SELECT COUNT(*) FROM "{vname}"').fetchone()
+            except sqlite3.Error as exc:
+                errs.append(f"SQLite view {vname}: query error ({exc})")
+    finally:
+        conn.close()
+    return errs
+
+
 def check_hygiene_text(errors: list[str], label: str, raw: bytes) -> str | None:
     if raw.startswith(b"\xef\xbb\xbf"):
         errors.append(f"{label}: UTF-8 BOM detected")
@@ -133,6 +314,7 @@ def generate_json_schema(spec: dict) -> bytes:
 
     def col_schema(col: dict) -> dict:
         ctype = col["type"]
+        req = bool(col.get("required"))
         if ctype == "enum":
             return {"type": "string", "enum": enums[col["enum"]]}
         if ctype == "iso3":
@@ -140,12 +322,20 @@ def generate_json_schema(spec: dict) -> bytes:
         if ctype == "int_year":
             return {"type": "integer", "minimum": 1850, "maximum": 2030}
         if ctype == "int_nonneg":
+            if req:
+                return {"type": "integer", "minimum": 0}
             return {"anyOf": [{"type": "integer", "minimum": 0}, {"const": "NA"}]}
         if ctype == "num_nonneg":
+            if req:
+                return {"type": "number", "minimum": 0}
             return {"anyOf": [{"type": "number", "minimum": 0}, {"const": "NA"}]}
         if ctype == "num_pct":
+            if req:
+                return {"type": "number", "minimum": 0, "maximum": 100}
             return {"anyOf": [{"type": "number", "minimum": 0, "maximum": 100}, {"const": "NA"}]}
         if ctype == "num_any":
+            if req:
+                return {"type": "number"}
             return {"anyOf": [{"type": "number"}, {"const": "NA"}]}
         if ctype == "json_str":
             return {"type": "object"}
@@ -236,17 +426,20 @@ def validate_raw_json_value(errors: list[str], ctx: str, col: dict, raw_val: obj
     if isinstance(raw_val, bool):
         errors.append(f"{ctx}.{name}: raw JSON boolean is forbidden in row objects (use \"TRUE\" or \"FALSE\")")
         return False
-    if ctype in {"int_year", "int_nonneg"}:
+    elif ctype in {"int_year", "int_nonneg"}:
         if raw_val == "NA" and not req:
             return True
-        if not isinstance(raw_val, int):
+        if not isinstance(raw_val, int) or isinstance(raw_val, bool):
             errors.append(f"{ctx}.{name}: expected integer (or \"NA\" if optional), got {type(raw_val).__name__} {raw_val!r}")
             return False
-    elif ctype in {"num_nonneg", "num_pct", "num_any"}:
+        if abs(raw_val) > (2**63 - 1):
+            errors.append(f"{ctx}.{name}: integer out of SQLite 64-bit range {raw_val}")
+            return False
+    if ctype in {"num_nonneg", "num_pct", "num_any"}:
         if raw_val == "NA" and not req:
             return True
-        if not isinstance(raw_val, (int, float)):
-            errors.append(f"{ctx}.{name}: expected number (or \"NA\" if optional), got {type(raw_val).__name__} {raw_val!r}")
+        if not isinstance(raw_val, (int, float)) or not math.isfinite(float(raw_val)):
+            errors.append(f"{ctx}.{name}: expected finite number (or \"NA\" if optional), got {type(raw_val).__name__} {raw_val!r}")
             return False
     elif ctype in {"str", "enum", "iso3"}:
         if not isinstance(raw_val, str):
@@ -269,7 +462,7 @@ def normalize_cell(val: object, col: dict) -> str:
     return str(val).strip()
 
 
-def validate_cell(errors: list[str], ctx: str, col: dict, val_str: str, enums: dict) -> None:
+def validate_cell(errors: list[str], ctx: str, col: dict, val_str: str, enums: dict, explicit: bool = False) -> None:
     name = col["name"]
     ctype = col["type"]
     req = bool(col.get("required"))
@@ -277,6 +470,8 @@ def validate_cell(errors: list[str], ctx: str, col: dict, val_str: str, enums: d
         errors.append(f"{ctx}.{name}: missing required value")
         return
     if val_str == "NA":
+        if explicit and ctype == "enum" and "NA" not in enums[col["enum"]]:
+            errors.append(f"{ctx}.{name}: invalid explicit enum value 'NA'")
         return
     if ctype == "enum":
         allowed = enums[col["enum"]]
@@ -364,47 +559,24 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
         if text is None:
             continue
         try:
-            doc = json.loads(text)
+            doc = parse_json_strict(text)
         except Exception as exc:
             errors.append(f"extractions/{bn}: JSON parse error ({exc})")
             continue
-        if not isinstance(doc, dict):
-            errors.append(f"extractions/{bn}: root must be an object")
-            continue
-        unknown_top = set(doc.keys()) - EXTRACTION_TOP_KEYS
-        if unknown_top:
-            errors.append(f"extractions/{bn}: unknown top-level keys {sorted(unknown_top)}")
-        if doc.get("schema_version") != spec["schema_version"]:
-            errors.append(f"extractions/{bn}: schema_version {doc.get('schema_version')!r} != {spec['schema_version']!r}")
-        sid = doc.get("source_id", "")
         expected_sid = bn[:-5]
-        if sid != expected_sid:
-            errors.append(f"extractions/{bn}: source_id {sid!r} != filename stem {expected_sid!r}")
+        ok_hdr, sid, pdf_sha, _pc = validate_doc_header(errors, f"extractions/{bn}", doc, spec, expected_sid)
+        if not ok_hdr:
             continue
         if sid not in registry:
             errors.append(f"extractions/{bn}: source_id {sid!r} not in source_registry.csv")
             continue
-        pdf_sha = doc.get("pdf_sha256", "")
-        if not isinstance(pdf_sha, str) or not SHA256_RE.match(pdf_sha):
-            errors.append(f"extractions/{bn}: invalid pdf_sha256 {pdf_sha!r}")
-        pc = doc.get("pdf_page_count")
-        if not isinstance(pc, int) or pc < 1:
-            errors.append(f"extractions/{bn}: invalid pdf_page_count {pc!r}")
         vvis = doc.get("visual_verified")
-        if not isinstance(vvis, bool):
-            errors.append(f"extractions/{bn}: visual_verified must be boolean")
-        else:
+        if isinstance(vvis, bool):
             reg_vis = registry[sid]["visual_verified"].strip().upper() == "TRUE"
             if vvis != reg_vis:
                 errors.append(
                     f"extractions/{bn}: visual_verified={vvis} mismatches source_registry.csv ({reg_vis})"
                 )
-        vm = doc.get("verification_method", "")
-        if not isinstance(vm, str) or not vm.strip():
-            errors.append(f"extractions/{bn}: missing verification_method")
-
-        if "study_settings" not in doc or not isinstance(doc["study_settings"], list) or len(doc["study_settings"]) == 0:
-            errors.append(f"extractions/{bn}: required non-empty study_settings array is missing")
 
         # Verify local PDF SHA-256 when gitignored pdfs/ directory exists on disk
         rel_pdf = registry[sid].get("local_pdf_relpath", "NA").strip()
@@ -433,6 +605,16 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
 
     # Build tables dict
     tables: dict[str, list[dict[str, str]]] = {t: [] for t in tspecs}
+
+    # Verify every registry visual_verified=TRUE source has a matching extraction JSON
+    for r in registry_rows:
+        sid = r["source_id"]
+        if r["visual_verified"].strip().upper() == "TRUE":
+            doc = ext_by_sid.get(sid)
+            if doc is None:
+                errors.append(f"sources.{sid}: visual_verified=TRUE in registry but extractions/{sid}.json is missing")
+            elif doc.get("visual_verified") is not True:
+                errors.append(f"sources.{sid}: visual_verified=TRUE in registry but extraction JSON is not true")
 
     # 1. sources
     for r in registry_rows:
@@ -537,6 +719,8 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
     ordered_tables = ["study_settings"] + [t for t in tspecs if t != "study_settings" and tspecs[t].get("extraction_key")]
 
     for sid, doc in sorted(ext_by_sid.items()):
+        doc_settings: dict[str, dict[str, str]] = {}
+        doc_vis_str = "TRUE" if doc.get("visual_verified") is True else "FALSE"
         for tname in ordered_tables:
             tspec = tspecs[tname]
             ekey = tspec["extraction_key"]
@@ -565,10 +749,14 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                     errors.append(f"{ctx}: unknown keys {sorted(unk)}")
                 setting_row = None
                 if tname != "study_settings" and "setting_id" in item and isinstance(item["setting_id"], str):
-                    setting_row = settings_by_id.get(item["setting_id"].strip())
+                    sref = item["setting_id"].strip()
+                    setting_row = doc_settings.get(sref)
+                    if setting_row is None:
+                        errors.append(f"{ctx}.setting_id: {sref!r} not declared in extractions/{sid}.json.study_settings")
                 row_out: dict[str, str] = {}
                 for col in cols:
                     cname = col["name"]
+                    explicit = cname in item
                     if col.get("injected") and cname == "source_id":
                         row_out[cname] = sid
                     elif cname == "extra_json":
@@ -579,6 +767,8 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                                 ex = {}
                         else:
                             ex = {}
+                        if tname == "study_settings" and isinstance(ex, dict):
+                            validate_digitizable_figures(errors, ctx, ex)
                         row_out[cname] = json.dumps(ex, sort_keys=True, ensure_ascii=False)
                     elif col.get("inherit_from_setting"):
                         if cname in item:
@@ -603,8 +793,13 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                             row_out[cname] = normalize_cell(item[cname], col)
                         else:
                             row_out[cname] = str(col.get("default", "NA"))
-                    validate_cell(errors, ctx, col, row_out[cname], enums)
+                    validate_cell(errors, ctx, col, row_out[cname], enums, explicit=explicit)
                 if tname == "study_settings":
+                    if isinstance(doc.get("visual_verified"), bool) and row_out["visual_verified"] != doc_vis_str:
+                        errors.append(
+                            f"{ctx}.visual_verified: {row_out['visual_verified']!r} mismatches document visual_verified ({doc_vis_str!r})"
+                        )
+                    doc_settings[row_out["setting_id"]] = row_out
                     settings_by_id[row_out["setting_id"]] = row_out
                 elif "setting_id" in row_out and setting_row is not None and setting_row["source_id"] != sid:
                     errors.append(
@@ -650,7 +845,7 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
         rows_by_pk[tname] = {r[pk]: r for r in tables[tname]}
 
     acked_pct_errors = {
-        d["target_row_id"]
+        (d["source_id"], d["target_row_id"])
         for d in tables["source_discrepancies"]
         if d["discrepancy_type"] == "pct_arithmetic_error" and d["target_table"] == "human_clinical_rates"
     }
@@ -686,8 +881,12 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                             f"{ctx}.evidence_unit_id: {r['evidence_unit_id']!r} != {ttbl}.{trow_id}.evidence_unit_id ({target_row['evidence_unit_id']!r})"
                         )
             elif tname == "study_settings":
-                if int(r["year_start"]) > int(r["year_end"]):
-                    errors.append(f"{ctx}: year_start > year_end")
+                try:
+                    ys, ye = int(r["year_start"]), int(r["year_end"])
+                    if ys > ye:
+                        errors.append(f"{ctx}: year_start > year_end")
+                except ValueError:
+                    pass
             elif tname in {"human_clinical_rates", "human_serology", "virological_surveillance_and_shedding", "human_cofactors_and_ve"}:
                 lo, hi = parse_float(r["age_min_yr"]), parse_float(r["age_max_yr"])
                 if lo is not None and hi is not None and lo > hi:
@@ -700,11 +899,15 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                     errors.append(f"{ctx}: deaths_n ({d_n}) > cases_n ({c_n})")
                 if den is not None and r["denominator_type"] == "case_only_no_denom":
                     errors.append(f"{ctx}: denominator_value set with case_only_no_denom")
+                if c_n is not None and den is not None and den > 0 and r["denominator_type"] in PERSON_DENOM_TYPES and c_n > den:
+                    errors.append(
+                        f"{ctx}: cases_n ({c_n}) > denominator_value ({den}) for person-based denominator_type={r['denominator_type']!r}"
+                    )
                 if rpct is not None and r["denominator_type"] == "case_only_no_denom":
                     errors.append(f"{ctx}: reported_pct set with case_only_no_denom (use case_share_pct for case-distribution shares)")
                 elif rpct is not None and c_n is not None and den is not None and den > 0:
                     calc_pct = 100.0 * c_n / den
-                    if abs(rpct - calc_pct) > 1.5 and r["obs_id"] not in acked_pct_errors:
+                    if abs(rpct - calc_pct) > 1.5 and (r["source_id"], r["obs_id"]) not in acked_pct_errors:
                         errors.append(
                             f"{ctx}: reported_pct ({rpct}) disagrees with 100*cases_n/denominator_value ({calc_pct:.2f}); "
                             "use case_share_pct for share-of-cases or log pct_arithmetic_error in source_discrepancies"
@@ -757,9 +960,13 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                     errors.append(
                         f"{ctx}: x_value must be numeric when x_scale={r['x_scale']!r}"
                     )
+                if r["overlay_verified"] != "TRUE":
+                    errors.append(f"{ctx}: overlay_verified must be TRUE for digitized_figure_points")
                 for fld in ("extra_json", "notes", "locator"):
                     if "pdfs/figure_qc" in r[fld]:
                         errors.append(f"{ctx}.{fld}: forbidden local path pdfs/figure_qc detected")
+
+    validate_dfp_series(errors, tables["digitized_figure_points"])
 
     # Hierarchy checks, cycle detection, and partition-aware sum reconciliation on human_clinical_rates
     obs_by_id = {r["obs_id"]: r for r in tables["human_clinical_rates"]}
@@ -791,19 +998,23 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
         errors.append(str(exc))
 
     acked_mismatches = {
-        d["target_row_id"]
+        (d["source_id"], d["target_row_id"])
         for d in tables["source_discrepancies"]
         if d["discrepancy_type"] == "row_sum_mismatch" and d["target_table"] == "human_clinical_rates"
     }
+    canon_axes_by_parent: dict[tuple[str, str], set[str]] = defaultdict(set)
     for (pid, paxis), kids in sorted(children_by_parent_axis.items()):
         parent = obs_by_id.get(pid)
         if not parent:
             continue
+        psrc = parent["source_id"]
+        if any(k["is_canonical_partition"] == "TRUE" and k["is_primary_extract"] == "TRUE" for k in kids):
+            canon_axes_by_parent[(psrc, pid)].add(paxis)
         p_cases = parse_float(parent["cases_n"])
         k_vals = [parse_float(k["cases_n"]) for k in kids]
         if p_cases is not None and all(v is not None for v in k_vals):
             ksum = sum(v for v in k_vals if v is not None)
-            if abs(ksum - p_cases) > 1e-6 and pid not in acked_mismatches:
+            if abs(ksum - p_cases) > 1e-6 and (psrc, pid) not in acked_mismatches:
                 errors.append(
                     f"human_clinical_rates.{pid} (partition_axis={paxis}): atomic child cases_n sum ({ksum}) != parent ({p_cases}) "
                     "and no row_sum_mismatch entry exists in source_discrepancies"
@@ -812,11 +1023,16 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
         kd_vals = [parse_float(k["deaths_n"]) for k in kids]
         if p_deaths is not None and all(v is not None for v in kd_vals):
             kdsum = sum(v for v in kd_vals if v is not None)
-            if abs(kdsum - p_deaths) > 1e-6 and pid not in acked_mismatches:
+            if abs(kdsum - p_deaths) > 1e-6 and (psrc, pid) not in acked_mismatches:
                 errors.append(
                     f"human_clinical_rates.{pid} (partition_axis={paxis}): atomic child deaths_n sum ({kdsum}) != parent ({p_deaths}) "
                     "and no row_sum_mismatch entry exists in source_discrepancies"
                 )
+    for (psrc, pid), axes in sorted(canon_axes_by_parent.items()):
+        if len(axes) > 1:
+            errors.append(
+                f"human_clinical_rates.{pid} ({psrc}): multiple canonical partition axes active simultaneously {sorted(axes)}"
+            )
 
     return tables, errors, ext_by_sid
 
@@ -940,15 +1156,18 @@ def build_sqlite(spec: dict, tables: dict[str, list[dict[str, str]]], sqlite_pat
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Compile and validate Polio Phenotype Atlas kernel (v2.0).")
+    spec = json.load(open(SCHEMA_PATH, "r", encoding="utf-8"))
+    parser = argparse.ArgumentParser(
+        description=f"Compile and validate Polio Phenotype Atlas kernel (v{spec['schema_version']})."
+    )
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--build", action="store_true", help="Write schema/extraction.schema.json, data/*.csv, and SQLite DB.")
     mode.add_argument("--check", action="store_true", help="Read-only check verifying invariants and exact CSV/schema parity.")
-    parser.add_argument("--sqlite-path", default=DEFAULT_SQLITE, help="Output SQLite path (for --build).")
+    parser.add_argument("--sqlite-path", default=DEFAULT_SQLITE, help="Output SQLite path (for --build / --check-sqlite).")
+    parser.add_argument("--check-sqlite", action="store_true", help="With --check, also verify existing SQLite integrity, FKs, and row counts.")
     parser.add_argument("--print-summary", action="store_true", help="Print table counts, SHA-256 prefixes, and SQLite views.")
     args = parser.parse_args()
 
-    spec = json.load(open(SCHEMA_PATH, "r", encoding="utf-8"))
     tables, errors, ext_by_sid = compile_all(spec)
     if errors:
         print(f"VALIDATION FAILED ({len(errors)} errors):", file=sys.stderr)
@@ -987,6 +1206,8 @@ def main() -> int:
             path = os.path.join(DATA_DIR, f"{tname}.csv")
             if not os.path.exists(path) or open(path, "rb").read() != blob:
                 mismatches.append(f"data/{tname}.csv missing or differs from compiled bytes")
+        if args.check_sqlite:
+            mismatches.extend(check_sqlite_parity(spec, tables, args.sqlite_path))
         if mismatches:
             print("CHECK FAILED:", file=sys.stderr)
             for m in mismatches:

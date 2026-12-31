@@ -39,7 +39,7 @@ def load_registry() -> dict[str, dict[str, str]]:
         return {r["source_id"]: r for r in csv.DictReader(f)}
 
 
-def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) -> list[str]:
+def check_one(json_path: str, pdf_path: str | None, require_transcript: bool, require_pdf: bool = False) -> list[str]:
     errors: list[str] = []
     abs_json = os.path.abspath(json_path)
     bn = os.path.basename(abs_json)
@@ -52,12 +52,9 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
         return errors
 
     try:
-        doc = json.loads(text)
+        doc = ba.parse_json_strict(text)
     except Exception as exc:
         return errors + [f"extractions/{bn}: JSON parse error ({exc})"]
-
-    if not isinstance(doc, dict):
-        return errors + [f"extractions/{bn}: root must be an object"]
 
     spec = json.load(open(ba.SCHEMA_PATH, "r", encoding="utf-8"))
     enums = spec["enums"]
@@ -65,38 +62,12 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
     registry = load_registry()
     known_units = load_known_units()
 
-    unk_top = set(doc.keys()) - ba.EXTRACTION_TOP_KEYS
-    if unk_top:
-        errors.append(f"extractions/{bn}: unknown top-level keys {sorted(unk_top)}")
-    if doc.get("schema_version") != spec["schema_version"]:
-        errors.append(
-            f"extractions/{bn}: schema_version {doc.get('schema_version')!r} != {spec['schema_version']!r}"
-        )
-
-    sid = doc.get("source_id", "")
     expected_sid = bn[:-5] if bn.endswith(".json") else bn
-    if sid != expected_sid:
-        errors.append(f"extractions/{bn}: source_id {sid!r} != filename stem {expected_sid!r}")
+    ok_hdr, sid, pdf_sha, pc = ba.validate_doc_header(errors, f"extractions/{bn}", doc, spec, expected_sid)
+    if not ok_hdr:
+        return errors
     if sid not in registry:
         errors.append(f"extractions/{bn}: source_id {sid!r} not in source_registry.csv")
-
-    pdf_sha = doc.get("pdf_sha256", "")
-    if not isinstance(pdf_sha, str) or not ba.SHA256_RE.match(pdf_sha):
-        errors.append(f"extractions/{bn}: invalid pdf_sha256 {pdf_sha!r}")
-
-    pc = doc.get("pdf_page_count")
-    if not isinstance(pc, int) or isinstance(pc, bool) or pc < 1:
-        errors.append(f"extractions/{bn}: invalid pdf_page_count {pc!r}")
-
-    if not isinstance(doc.get("visual_verified"), bool):
-        errors.append(f"extractions/{bn}: visual_verified must be boolean")
-
-    vm = doc.get("verification_method", "")
-    if not isinstance(vm, str) or not vm.strip():
-        errors.append(f"extractions/{bn}: missing verification_method")
-
-    if "study_settings" not in doc or not isinstance(doc["study_settings"], list) or len(doc["study_settings"]) == 0:
-        errors.append(f"extractions/{bn}: required non-empty study_settings array is missing")
 
     # Resolve local PDF path and verify SHA-256
     resolved_pdf: str | None = None
@@ -121,6 +92,8 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
             errors.append(
                 f"extractions/{bn}: pdf_sha256 {pdf_sha[:12]} != local file ({actual_sha[:12]})"
             )
+    elif require_pdf and doc.get("visual_verified") is True:
+        errors.append(f"extractions/{bn}: --require-pdf set and no local PDF found for {sid!r}")
 
     # Secondary evidence units
     sec_eus: set[str] = set()
@@ -184,6 +157,7 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
             row_out: dict[str, str] = {}
             for col in cols:
                 cname = col["name"]
+                explicit = cname in item
                 if col.get("injected") and cname == "source_id":
                     row_out[cname] = sid
                 elif cname == "extra_json":
@@ -191,6 +165,8 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
                     if not isinstance(ex, dict):
                         errors.append(f"{ctx}.extra: expected object")
                         ex = {}
+                    if tname == "study_settings" and isinstance(ex, dict):
+                        ba.validate_digitizable_figures(errors, ctx, ex)
                     row_out[cname] = json.dumps(ex, sort_keys=True, ensure_ascii=False)
                 elif col.get("inherit_from_setting"):
                     if cname in item:
@@ -215,8 +191,13 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
                         row_out[cname] = ba.normalize_cell(item[cname], col)
                     else:
                         row_out[cname] = str(col.get("default", "NA"))
-                ba.validate_cell(errors, ctx, col, row_out[cname], enums)
+                ba.validate_cell(errors, ctx, col, row_out[cname], enums, explicit=explicit)
             if tname == "study_settings":
+                doc_vis_str = "TRUE" if doc.get("visual_verified") is True else "FALSE"
+                if isinstance(doc.get("visual_verified"), bool) and row_out["visual_verified"] != doc_vis_str:
+                    errors.append(
+                        f"{ctx}.visual_verified: {row_out['visual_verified']!r} mismatches document visual_verified ({doc_vis_str!r})"
+                    )
                 settings_by_id[row_out["setting_id"]] = row_out
             tables[tname].append(row_out)
 
@@ -277,6 +258,10 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
                     errors.append(f"{ctx}: deaths_n ({d_n}) > cases_n ({c_n})")
                 if den is not None and r["denominator_type"] == "case_only_no_denom":
                     errors.append(f"{ctx}: denominator_value set with case_only_no_denom")
+                if c_n is not None and den is not None and den > 0 and r["denominator_type"] in ba.PERSON_DENOM_TYPES and c_n > den:
+                    errors.append(
+                        f"{ctx}: cases_n ({c_n}) > denominator_value ({den}) for person-based denominator_type={r['denominator_type']!r}"
+                    )
                 if rpct is not None and r["denominator_type"] == "case_only_no_denom":
                     errors.append(f"{ctx}: reported_pct set with case_only_no_denom (use case_share_pct)")
                 elif rpct is not None and c_n is not None and den is not None and den > 0:
@@ -336,6 +321,8 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
                     if "pdfs/figure_qc" in r[fld]:
                         errors.append(f"{ctx}.{fld}: forbidden local path pdfs/figure_qc detected")
 
+    ba.validate_dfp_series(errors, tables["digitized_figure_points"])
+
     for eid in sorted(sec_eus - used_sec_eus):
         errors.append(f"extractions/{bn}: secondary_evidence_units.{eid} is unreferenced by any row")
 
@@ -370,8 +357,11 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
         for d in tables["source_discrepancies"]
         if d["discrepancy_type"] == "row_sum_mismatch" and d["target_table"] == "human_clinical_rates"
     }
+    canon_axes_by_parent: dict[str, set[str]] = defaultdict(set)
     for (pid, paxis), kids in sorted(children_by_pa.items()):
         parent = obs_by_id[pid]
+        if any(k["is_canonical_partition"] == "TRUE" and k["is_primary_extract"] == "TRUE" for k in kids):
+            canon_axes_by_parent[pid].add(paxis)
         pc_val = ba.parse_float(parent["cases_n"])
         kv = [ba.parse_float(k["cases_n"]) for k in kids]
         if pc_val is not None and all(v is not None for v in kv):
@@ -388,6 +378,11 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
                 errors.append(
                     f"human_clinical_rates.{pid} (partition_axis={paxis}): child deaths_n sum ({kdsum}) != parent ({pd_val})"
                 )
+    for pid, axes in sorted(canon_axes_by_parent.items()):
+        if len(axes) > 1:
+            errors.append(
+                f"human_clinical_rates.{pid}: multiple canonical partition axes active simultaneously {sorted(axes)}"
+            )
 
     # Optional transcript verification
     if require_transcript:
@@ -405,7 +400,9 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool) ->
             except UnicodeDecodeError as exc:
                 errors.append(f"pdfs/transcripts/{sid}.md: invalid UTF-8 ({exc})")
                 ttext = ""
-            if ttext:
+            if not ttext.strip():
+                errors.append(f"pdfs/transcripts/{sid}.md: transcript file is empty")
+            else:
                 if isinstance(pdf_sha, str) and ba.SHA256_RE.match(pdf_sha) and pdf_sha not in ttext:
                     errors.append(f"pdfs/transcripts/{sid}.md: missing pdf_sha256 {pdf_sha[:12]} header")
                 if isinstance(pc, int) and pc >= 1:
@@ -424,9 +421,10 @@ def main() -> int:
     parser.add_argument("json_path", help="Path to extractions/<source_id>.json")
     parser.add_argument("--pdf-path", default=None, help="Explicit local PDF path for SHA-256 verification")
     parser.add_argument("--require-transcript", action="store_true", help="Require matching pdfs/transcripts/<source_id>.md with all page anchors")
+    parser.add_argument("--require-pdf", action="store_true", help="Fail if visual_verified=true and no local PDF is found")
     args = parser.parse_args()
 
-    errs = check_one(args.json_path, args.pdf_path, args.require_transcript)
+    errs = check_one(args.json_path, args.pdf_path, args.require_transcript, args.require_pdf)
     if errs:
         print(f"SINGLE CHECK FAILED ({len(errs)} errors) for {args.json_path}:", file=sys.stderr)
         for e in errs:

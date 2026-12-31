@@ -2,6 +2,8 @@
 
 [Overview](README.md) · [Project status](STATUS.md) · [OA pilot primary audit](oa-pilot-primary-audit.md) · [Multilingual bibliography](age-serotype-exposure-bibliography.md) · [Canonical registry](sources/source_registry.csv) · [Paper-level triage audit](sources/paper_triage_audit.csv) · [Collapsed evidence units](sources/evidence_units.csv) · [Triage validator](scripts/validate_triage_audit.py)
 
+> **Historical `M2a`/`M2b` snapshot note:** Reading-basis counts and SHA-256 digests below reflect the initial `M2a`/`M2b` screening checkpoint (32 visually audited PDFs). For live post-`M6` counts (`225` `visual_verified = TRUE` PDFs, `226` `extractions/*.json`), see [`STATUS.md`](STATUS.md) and [`sources/paper_triage_audit.csv`](sources/paper_triage_audit.csv).
+
 ## Purpose and Scope
 
 This document defines the analytical middle layer between the 837-entry multilingual catalog ([`sources/source_registry.csv`](sources/source_registry.csv)) and Milestone 2 PDF acquisition and structured table digitization into `data/*.csv` (now begun with the 12-paper `M2b` OA pilot in [`oa-pilot-primary-audit.md`](oa-pilot-primary-audit.md)). Zero new PDFs were pulled and zero digitization tables were started during the initial `M2a` screening pass. All 837 entries were screened across 13 disjoint regional batches (`B01` through `B13`) so overlapping outbreaks, national registries, and companion laboratory papers stayed inside a single auditor's scope before cross-batch harmonization.
@@ -161,7 +163,7 @@ Live abstract verification during this audit also caught six factual registry co
 
 ## Held Early Reports and Unverified Queue
 
-Exactly **185 papers** (**48 units**) remain in `keep_verify_early_detail` so no potentially unique archival table, line-list, or rare case report is discarded sight-unseen. By reading basis, 107 are `metadata_only`, 64 are `title_and_secondary_snippet`, and 14 are `abstract_verified`. By provenance role, 61 are `primary_subwindow_or_subregion`, 59 `primary_early_or_preliminary`, 23 `case_report_or_small_series`, 18 `secondary_digest_or_review`, 13 `primary_standalone`, and 11 `primary_complementary`.
+Exactly **185 papers** (**48 units**) remain in `keep_verify_early_detail` so no potentially unique archival table, line-list, or rare case report is discarded sight-unseen. Current live reading-basis breakdown (post-`M6`): `101` `metadata_only`, `55` `title_and_secondary_snippet`, `8` `abstract_verified`, and `21` `full_text_visual_pdf`. By provenance role, 61 are `primary_subwindow_or_subregion`, 59 `primary_early_or_preliminary`, 23 `case_report_or_small_series`, 18 `secondary_digest_or_review`, 13 `primary_standalone`, and 11 `primary_complementary`.
 
 High-leverage early and companion saves already verified or prioritized for inspection include:
 
@@ -177,7 +179,7 @@ High-leverage early and companion saves already verified or prioritized for insp
 
 ## Audit of the Dismissed Bin
 
-The **103** `dismissed_after_screen` papers (**48 dismissed-only units**, plus 55 subsumed/policy papers inside kept units) are itemized below and remain recorded in [`sources/paper_triage_audit.csv`](sources/paper_triage_audit.csv) with explicit rationales.
+The **103** `dismissed_after_screen` papers (**64** papers in **48** dismissed-only units, plus **39** subsumed/policy papers inside kept units) are itemized below and remain recorded in [`sources/paper_triage_audit.csv`](sources/paper_triage_audit.csv) with explicit rationales.
 
 | Dismissal category | Papers | Representative entries |
 | --- | ---: | --- |

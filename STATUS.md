@@ -117,10 +117,10 @@ Resolved in `M2b-v2`–`Wave 0`: per-paper JSON source of truth, many-to-many `s
 
 Still open for future passes:
 - **Scope note from `M3a`:** Keep `erickson_1961_dade_cox_smj` scoped strictly to design/Table 2 serology (versus Flipse et al., PAHO 1960 for Dade County’s 5 paralytic cases and person-year denominators). The initial Step B `kinnunen_1986_finland_pv3` Fig. 1 misreading (`7/16`) and `cabasso_1960_lederle_13yr_nejm` Table 5 header typo (`"No. of"` for `"no"`) are resolved in `extractions/*.json` and [`m0-retrofit-audit.md`](m0-retrofit-audit.md); [`modern-human-genetics.md`](modern-human-genetics.md) (`9/16 = 56.3%` shared) was already accurate.
-- **Gitignored local Markdown transcript cache (`pdfs/transcripts/<source_id>.md`):** Policy defined in [`data/SCHEMA.md`](data/SCHEMA.md); **completed for all `225/225` extracted JSONs** (`0` `g_transcript_issues` across the entire corpus, including all `32` `M0`/`M2b` PDFs backfilled in Wave 7).
+- **Gitignored local Markdown transcript cache (`pdfs/transcripts/<source_id>.md`):** Policy defined in [`data/SCHEMA.md`](data/SCHEMA.md); **completed for all `226/226` extracted JSONs** (`0` `g_transcript_issues` across the entire corpus, including all `32` `M0`/`M2b` PDFs backfilled in Wave 7 and recovered `kew_2002`).
 - **Unstructured `serotypes` column in `sources/source_registry.csv`:** Uses four delimiters (comma 305, semicolon 110, slash 65, single 357) and mixes serotypes with strain labels.
 - **Hand-maintained Markdown index tables and dual triage layers:** Copying mutable CSV fields into Markdown index tables risks drift unless auto-generated from CSVs; Milestone 1 `tier` / `sources/dedup_map.json` `preferred_tier` (e.g., holding `kostrzewski_1962_poland_chat_part2` at `1B`, and leaving `BR_POSEY_1997` typed `1B`/`outbreak_typed_exposure`/`WPV` in `sources/shards/`) sits alongside Milestone 2a's multi-axis `disposition` in `sources/paper_triage_audit.csv`.
-- **Legacy script CLI asymmetry:** `scripts/assemble_and_validate_registry.py` still rewrites `sources/*.csv` in place rather than exposing separate `--build` and read-only `--check` modes like `scripts/build_atlas.py`.
+- **Legacy script CLI asymmetry (resolved):** `scripts/assemble_and_validate_registry.py` now supports read-only `--check` mode with exact queue membership verification alongside `--verify-determinism`.
 
 ## Repository Invariants and Update Protocol
 

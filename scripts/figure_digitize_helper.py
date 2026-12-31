@@ -248,12 +248,20 @@ def main() -> int:
     if high_rms:
         msg = (
             f"RMS calibration residual exceeds {args.max_rms_px:.2f} px "
-            f"(x={rms_x_px:.2f}, y={rms_y_px:.2f}); check axis scale (log vs linear) or tick coordinates!"
+            f"(x={rms_x_px:.2f}, y={rms_y_px:.2f}); check axis scale (log vs linear) or tick coordinates"
         )
         if not args.allow_high_rms:
             print(f"ERROR: {msg}", file=sys.stderr)
             return 2
         print(f"WARNING: {msg}", file=sys.stderr)
+
+    if abs(skew_deg) > 10.0 and not cfg.get("axis_lines_for_skew"):
+        print(
+            f"ERROR: implausible inferred skew ({skew_deg:.2f} deg) without explicit axis_lines_for_skew; "
+            "check for nearly collinear ticks",
+            file=sys.stderr,
+        )
+        return 2
 
     # Optional categorical-series colors for overlay inspection
     palette = ["#E61919", "#D95F02", "#984EA3", "#E7298A", "#1B9E77", "#B8860B"]
@@ -261,7 +269,8 @@ def main() -> int:
 
     rows: list[dict[str, Any]] = []
     overlay_pts: list[dict[str, Any]] = []
-    point_counter_by_series: dict[str, int] = {}
+    point_counter_by_series: dict[tuple[str, str], int] = {}
+    max_round_trip_px = 0.0
 
     def fmt_y(val: float) -> int | float:
         if args.round_y_int:
@@ -288,10 +297,12 @@ def main() -> int:
         px = float(pt["px"])
         py = float(pt["py"])
         slabel = str(pt["series_label"])
+        panel_val = str(pt.get("panel_id", meta.get("panel_id", "NA")))
+        skey = (panel_val, slabel)
         if slabel not in series_colors:
             series_colors[slabel] = str(pt.get("color") or palette[len(series_colors) % len(palette)])
-        porder = int(pt.get("point_order", point_counter_by_series.get(slabel, 0) + 1))
-        point_counter_by_series[slabel] = max(point_counter_by_series.get(slabel, 0), porder)
+        porder = int(pt.get("point_order", point_counter_by_series.get(skey, 0) + 1))
+        point_counter_by_series[skey] = max(point_counter_by_series.get(skey, 0), porder)
 
         # Forward transform
         if x_scale == "categorical_ordered":
@@ -301,7 +312,9 @@ def main() -> int:
             x_val_out = fmt_x(inv_scale(u_raw, x_scale))
 
         raw_y_unclamped = None
-        if args.exact_counts and pt.get("y_value") is not None:
+        if args.exact_counts:
+            if pt.get("y_value") is None:
+                raise ValueError(f"Point {idx} ({slabel}) missing explicit y_value under --exact-counts")
             y_val_out: int | float = int(pt["y_value"]) if float(pt["y_value"]).is_integer() else float(pt["y_value"])
         else:
             v_raw = y_a0 + y_apx * px + y_apy * py
@@ -332,11 +345,14 @@ def main() -> int:
             py_lo_back, py_hi_back = py_hi_back, py_lo_back
 
         # Back-project stored rounded values to verify round-trip overlay accuracy
-        if args.exact_counts and pt.get("y_value") is not None:
+        if args.exact_counts:
             # Counted boxes can be unevenly spaced. Mark the observed top.
             px_back, py_back = px, py
         else:
             px_back, py_back = data_to_px(x_val_out, float(y_val_out), px)
+            rt_px = math.hypot(px_back - px, py_back - py)
+            if rt_px > max_round_trip_px:
+                max_round_trip_px = rt_px
 
         op: dict[str, Any] = {
             "px": round(px_back, 2),
@@ -393,12 +409,26 @@ def main() -> int:
         if y_hi_out is not None:
             row["y_upper"] = y_hi_out
         if pt.get("n_represented") is not None:
-            row["n_represented"] = int(pt["n_represented"])
+            nr = pt["n_represented"]
+            if isinstance(nr, bool) or not isinstance(nr, int) or nr < 0:
+                raise ValueError(f"Point {idx} ({fig_pt_id}): n_represented must be nonnegative integer, got {nr!r}")
+            row["n_represented"] = nr
         elif meta.get("n_represented") is not None:
-            row["n_represented"] = int(meta["n_represented"])
+            nr = meta["n_represented"]
+            if isinstance(nr, bool) or not isinstance(nr, int) or nr < 0:
+                raise ValueError(f"meta.n_represented must be nonnegative integer, got {nr!r}")
+            row["n_represented"] = nr
         if pt.get("notes") is not None:
             row["notes"] = str(pt["notes"])
         rows.append(row)
+
+    if args.verified and not args.exact_counts and not args.round_y_int and not args.round_x_int and max_round_trip_px > 2.0:
+        print(
+            f"ERROR: serialized coordinate round-trip displacement ({max_round_trip_px:.2f} px) exceeds 2.0 px; "
+            "increase --sig-figs before marking --verified",
+            file=sys.stderr,
+        )
+        return 2
 
     axes_spec: dict[str, Any] = {
         "x_ticks": [{"px": float(t["px"]), "py": float(t["py"]), "label": str(t.get("label", t["value"]))} for t in x_ticks],

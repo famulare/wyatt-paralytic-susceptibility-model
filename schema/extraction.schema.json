@@ -358,15 +358,8 @@
           "type": "string"
         },
         "point_order": {
-          "anyOf": [
-            {
-              "minimum": 0,
-              "type": "integer"
-            },
-            {
-              "const": "NA"
-            }
-          ]
+          "minimum": 0,
+          "type": "integer"
         },
         "series_label": {
           "type": "string"
@@ -499,14 +492,7 @@
           ]
         },
         "y_value": {
-          "anyOf": [
-            {
-              "type": "number"
-            },
-            {
-              "const": "NA"
-            }
-          ]
+          "type": "number"
         },
         "y_variable": {
           "type": "string"

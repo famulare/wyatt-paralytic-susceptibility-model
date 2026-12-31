@@ -48,7 +48,7 @@ Each Bucket 3 entry recorded in `study_settings[].extra.digitizable_figures` mus
 - `has_table_equivalent`: Boolean (`false` for queued extraction targets).
 - `needs_pixel_calibration`: Boolean (`true` for Bucket 3 scatter/coordinate plots requiring axis-calibrated triangulation).
 
-Pre-policy extractions completed before Wave 4 (`M0`, `M2b`, and Waves 1–3) will undergo a retroactive sweep under milestone `M6` to capture any unextracted Bucket 2 empirical summary graphs, flag any unrecorded Bucket 3 coordinate plots, and confirm zero Bucket 4 model curves were entered into modality tables.
+- **`M6` backfill status:** Completed (`232/232` active primary empirical figures digitized and Carbon-QC cleared, `0` filter-parked items; see [`STATUS.md`](../STATUS.md)). Future extractions follow the same 4-way policy above.
 
 ## Canonical Tables (13 Tables)
 
@@ -85,6 +85,20 @@ Pre-policy extractions completed before Wave 4 (`M0`, `M2b`, and Waves 1–3) wi
 | `v_animal_nv_ladder` | Primary monkey/Tg-mouse neurovirulence and sequence-reversion records | 556 |
 | `v_open_discrepancies` | Complete source-level errata and cross-paper revision log | 937 |
 | `v_digitized_figures` | Visually verified, overlay-verified primary digitized figure points (`visual_verified = 'TRUE'`, `overlay_verified = 'TRUE'`, `is_primary_extract = 'TRUE'`) joined to setting metadata | 24249 |
+
+## Analytical Contract for SQLite Views and Downstream Modeling
+
+1. **Composite join keys (avoid fan-out):** Joining any modality view to `source_evidence_unit_links` on `source_id` alone multiplies multi-unit papers (for example, `v_atomic_clinical_rates` expands from `850` to `1,104` rows and `v_digitized_figures` from `24,249` to `25,736` rows). Always join using the composite key `(source_id, evidence_unit_id)`.
+2. **Clinical-endpoint and denominator eligibility:** `v_atomic_clinical_rates` retains `12` distinct `clinical_endpoint` classes, including all-cause AFP (`afp_declared_all_causes`). Filtering solely on `clinical_endpoint <> 'unaffected_control'` is insufficient for paralytic attack-rate modeling: filter explicitly on both `clinical_endpoint` (for example, `paralytic_all`, `bulbar_or_bulbospinal`, `afp_confirmed_polio`) and denominator presence/type (`denominator_value > 0` and compatible `denominator_type`).
+3. **Figure aggregation depends on representation and sampling grain:** Simple `SUM` vs. `MAX` rules are insufficient across all figure classes:
+   - Stacked bar segments storing cumulative stack heights in `y_value` (for example, Fiore 1998 Fig. 1a): sum `n_represented`, never `y_value`.
+   - Cumulative/continuous curves repeating total cohort `N` on every vertex (for example, Mirzoev 2022 Fig. 4): take `MAX(n_represented)` per series.
+   - Age-serology or GMT curves with varying stratum denominators (for example, Domok 1962 Fig. 2): preserve stratum-level `n_represented` (do not collapse with `MAX`).
+   - Discrete epidemic-curve count bars where `n_represented` is absent (for example, Kew 2002 Fig. 1): sum `y_value` within disjoint series.
+   - Original `point_order` (`1..N` per raw series) is preserved when filtering `v_digitized_figures` (`is_primary_extract = 'TRUE'`), so filtered subsets may show intentional gaps where duplicate/secondary vertices are excluded.
+4. **`M2d` / `M2e` selection rule:** Select papers strictly by paper-level `disposition` in `sources/paper_triage_audit.csv` (`keep_verify_early_detail` = `185`; `keep_track5_phenotype_atlas` = `137`), never by unit-level `primary_track`, which mixes kept and dismissed members inside multi-paper units. Likewise, derive actionable acquisition worklists by intersecting `sources/acquisition_queue.csv` (`612` rows) with kept dispositions (`510` retained rows; `102` belong to parked `M2c`).
+5. **Discrepancy log semantics:** `v_open_discrepancies` (`937` rows) is the **complete** errata and revision log (including `690` `documented_source_erratum`, `45` `resolved_by_later_paper`, `1` `resolved_by_pdf_replacement`, `177` `open_check_needed`, and `24` `requires_secondary_source`). Filter explicitly on `resolution_status IN ('open_check_needed', 'requires_secondary_source')` for pending checks (`201` rows).
+6. **`M5` completion gate:** Do not use unit-level `best_evidence_basis_read = 'full_text_visual_pdf'` to declare an evidence unit complete; verify that every kept `primary_*` member source in the unit is visually verified and extracted.
 
 ## Commands
 

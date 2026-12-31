@@ -51,8 +51,16 @@ def main() -> int:
         return 1
 
     scope = load_scope(args.since_list)
-    conn = sqlite3.connect(args.sqlite_path)
+    conn = sqlite3.connect(f"file:{args.sqlite_path}?mode=ro", uri=True)
     conn.row_factory = sqlite3.Row
+
+    if scope:
+        known_sids = {r[0] for r in conn.execute("SELECT source_id FROM sources")}
+        unknown_scope = sorted(scope - known_sids)
+        if unknown_scope:
+            print(f"ERROR: unknown source_id(s) in --since-list: {unknown_scope[:20]}", file=sys.stderr)
+            conn.close()
+            return 2
 
     flags: dict[str, list[dict]] = defaultdict(list)
 
@@ -352,6 +360,32 @@ def main() -> int:
             if scope and r["source_id"] not in scope:
                 continue
             flags["n_unverified_figure_points"].append(dict(r))
+
+        # (o) Per-(source_id, evidence_unit_id) primary clinical rows absent from v_atomic_clinical_rates
+        for r in conn.execute("""
+            SELECT h.source_id, h.evidence_unit_id, COUNT(*) AS n_primary
+            FROM human_clinical_rates h
+            WHERE h.is_primary_extract = 'TRUE'
+              AND NOT EXISTS (
+                  SELECT 1 FROM v_atomic_clinical_rates v
+                  WHERE v.source_id = h.source_id AND v.evidence_unit_id = h.evidence_unit_id
+              )
+            GROUP BY h.source_id, h.evidence_unit_id
+            ORDER BY h.source_id, h.evidence_unit_id
+        """):
+            if scope and r["source_id"] not in scope:
+                continue
+            flags["o_primary_clinical_source_absent_from_view"].append(dict(r))
+
+        # (p) Pending discrepancy status summary (open_check_needed / requires_secondary_source)
+        for r in conn.execute("""
+            SELECT resolution_status, COUNT(*) AS n_rows
+            FROM source_discrepancies
+            WHERE resolution_status IN ('open_check_needed', 'requires_secondary_source')
+            GROUP BY resolution_status
+            ORDER BY resolution_status
+        """):
+            flags["p_pending_discrepancies_summary"].append(dict(r))
 
     finally:
         conn.close()

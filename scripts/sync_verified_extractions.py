@@ -74,9 +74,8 @@ def main() -> int:
             continue
         expected_sha = doc["pdf_sha256"]
         rel_existing = reg_row.get("local_pdf_relpath", "NA").strip()
-        if reg_row.get("visual_verified") == "TRUE" and rel_existing not in ("", "NA"):
-            continue
-        # Resolve local PDF path (prefer existing relpath if present, else pdfs/harvest/<sid>.pdf)
+        already_synced = reg_row.get("visual_verified") == "TRUE" and rel_existing not in ("", "NA")
+        # Resolve local PDF path and ALWAYS verify SHA-256 when present locally
         chosen_rel: str | None = None
         candidates = []
         if rel_existing not in ("", "NA"):
@@ -91,6 +90,8 @@ def main() -> int:
                 else:
                     chosen_rel = rel
                 break
+        if already_synced:
+            continue
         if chosen_rel is None:
             errors.append(f"{sid}: missing verified local PDF matching sha256 {expected_sha[:12]}")
             continue
@@ -102,22 +103,15 @@ def main() -> int:
             print(f"  - {e}", file=sys.stderr)
         return 1
 
-    print(f"Verified extraction updates needed: {len(verified_updates)}")
-    for sid, rel in sorted(verified_updates.items()):
-        print(f"  - {sid} -> {rel}")
-
-    if args.dry_run:
-        return 0
-
-    # Update shards
-    shard_changes = 0
+    # Pre-plan shard updates and verify canonical coverage before ANY write
+    shard_plans: list[tuple[str, list[str], list[dict[str, str]], int]] = []
     matched_sids: set[str] = set()
     for sp in sorted(glob.glob(SHARD_GLOB)):
         with open(sp, "r", encoding="utf-8", newline="") as f:
             reader = csv.DictReader(f)
             fnames = list(reader.fieldnames or [])
             rows = list(reader)
-        changed = False
+        changed_n = 0
         for r in rows:
             sid = r["source_id"]
             if sid in verified_updates and sid not in dup_to_canon:
@@ -132,16 +126,42 @@ def main() -> int:
                     r["acquisition_bucket"] = "acquired_in_repo"
                     r["local_pdf_relpath"] = rel
                     r["visual_verified"] = "TRUE"
-                    changed = True
-                    shard_changes += 1
+                    changed_n += 1
                 matched_sids.add(sid)
-        if changed:
-            write_csv(sp, fnames, rows)
+        if changed_n:
+            shard_plans.append((sp, fnames, rows, changed_n))
 
     missing_in_shards = sorted(set(verified_updates.keys()) - matched_sids)
     if missing_in_shards:
         print(f"ERROR: source_id(s) not matched in canonical shards: {missing_in_shards}", file=sys.stderr)
         return 1
+
+    print(f"Verified extraction updates needed: {len(verified_updates)}")
+    for sid, rel in sorted(verified_updates.items()):
+        print(f"  - {sid} -> {rel}")
+
+    if args.dry_run:
+        return 0
+
+    # Backup all files that may be written so downstream failure rolls back cleanly
+    backup_paths = [sp for sp, _, _, _ in shard_plans] + [
+        AUDIT_PATH,
+        REGISTRY_PATH,
+        os.path.join(REPO_ROOT, "sources", "acquisition_queue.csv"),
+        os.path.join(REPO_ROOT, "sources", "evidence_units.csv"),
+    ]
+    backups = {bp: open(bp, "rb").read() for bp in backup_paths if os.path.exists(bp)}
+
+    def _rollback() -> None:
+        for bp, raw_b in backups.items():
+            with open(bp, "wb") as bf:
+                bf.write(raw_b)
+        print("ROLLED BACK shard/registry/triage writes after failure.", file=sys.stderr)
+
+    shard_changes = 0
+    for sp, fnames, rows, changed_n in shard_plans:
+        write_csv(sp, fnames, rows)
+        shard_changes += changed_n
 
     # Update paper_triage_audit.csv
     with open(AUDIT_PATH, "r", encoding="utf-8", newline="") as f:
@@ -170,6 +190,7 @@ def main() -> int:
         cwd=REPO_ROOT,
     )
     if reg_res.returncode != 0:
+        _rollback()
         print("FAILED: assemble_and_validate_registry.py --verify-determinism", file=sys.stderr)
         return reg_res.returncode
 
@@ -198,6 +219,7 @@ def main() -> int:
         print(f"\n>>> {' '.join(cmd)}")
         res = subprocess.run(cmd, cwd=REPO_ROOT)
         if res.returncode != 0:
+            _rollback()
             print(f"FAILED: {' '.join(cmd)}", file=sys.stderr)
             return res.returncode
     return 0
