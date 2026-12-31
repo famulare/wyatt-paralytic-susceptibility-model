@@ -1,0 +1,363 @@
+{
+  "schema_version": "2.5",
+  "source_id": "guerin_2005_france_beh_polio",
+  "pdf_sha256": "bddd52ff09fec2b7d72342f76e782cdaccfd28878e8bf32e547b8ea5bbe9051a",
+  "pdf_page_count": 8,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "evidence_unit_id": "fr_national_1977_2005_vapp",
+      "country_iso3": "FRA",
+      "geography": "France métropolitaine",
+      "year_start": 1951,
+      "year_end": 2005,
+      "locator": "BEH 197–204",
+      "setting_type": "national_surveillance",
+      "viral_regime": "WPV_and_VAPP",
+      "dominant_serotypes": "all_PV_untyped",
+      "visual_verified": "TRUE",
+      "prior_immunity_context": "IPV exclusively since 1986. At 24 months since 1994, 97% three doses, 89% with first booster. Adult survey n=6269 mean age 45 ±15, 92.6% vaccinated and 63.4% up to date.",
+      "extra": {
+        "digitizable_figures": [
+          {
+            "figure_id": "Figure 1",
+            "page": "198 (PDF 2)",
+            "kind": "secular_time_series",
+            "what_is_plotted": "French acute polio incidence and mortality per million, 1951–2004. Lines overlap near baseline.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "esen_1998_negative_pct_over_50": {
+          "PV1": "8–16",
+          "PV2": "6–11",
+          "PV3": "10–21"
+        },
+        "containment_2005": {
+          "laboratories": 7265,
+          "wild": 10,
+          "potential_material": 46,
+          "vaccine": 47,
+          "destroyed": 5,
+          "initial_survey": 5876,
+          "response_pct": 87.4,
+          "negative_pct": 95.9,
+          "virus_holders": 51,
+          "destroyed_virus_pct": 9.8,
+          "potential_holders": 144,
+          "destroyed_material_pct": 44.4
+        }
+      }
+    }
+  ],
+  "human_serology": [
+    {
+      "sero_id": "guerin_2005_france_beh_polio_esenPV1",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 198 ESEN 1998",
+      "is_primary_extract": "FALSE",
+      "serotype_tested": "PV1",
+      "metric_type": "seronegative_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "age_label_raw": "après 50 ans",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "notes": "Secondary European survey range cited in French review. No France-specific point estimate.",
+      "extra": {
+        "low_pct": 8,
+        "high_pct": 16,
+        "scope": "European ESEN"
+      },
+      "obs_year_start": 1998,
+      "obs_year_end": 1998
+    },
+    {
+      "sero_id": "guerin_2005_france_beh_polio_esenPV2",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 198 ESEN 1998",
+      "is_primary_extract": "FALSE",
+      "serotype_tested": "PV2",
+      "metric_type": "seronegative_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "age_label_raw": "après 50 ans",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "notes": "Secondary European survey range cited in French review. No France-specific point estimate.",
+      "extra": {
+        "low_pct": 6,
+        "high_pct": 11,
+        "scope": "European ESEN"
+      },
+      "obs_year_start": 1998,
+      "obs_year_end": 1998
+    },
+    {
+      "sero_id": "guerin_2005_france_beh_polio_esenPV3",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 198 ESEN 1998",
+      "is_primary_extract": "FALSE",
+      "serotype_tested": "PV3",
+      "metric_type": "seronegative_prevalence",
+      "timing_relative_to_outbreak": "cross_sectional_endemic",
+      "age_label_raw": "après 50 ans",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "notes": "Secondary European survey range cited in French review. No France-specific point estimate.",
+      "extra": {
+        "low_pct": 10,
+        "high_pct": 21,
+        "scope": "European ESEN"
+      },
+      "obs_year_start": 1998,
+      "obs_year_end": 1998
+    }
+  ],
+  "case_line_lists": [
+    {
+      "case_id": "guerin_2005_france_beh_polio_import",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 197",
+      "is_primary_extract": "TRUE",
+      "case_label_raw": "Last imported case returning from Côte d’Ivoire",
+      "age_label_raw": "27 ans",
+      "clinical_endpoint": "paralytic_all",
+      "age_yr": 27,
+      "sex_stratum": "male",
+      "vaccine_history": "Very partially vaccinated",
+      "notes": "1995, quadriplegia with respiratory distress. Last indigenous case in 1989."
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "guerin_2005_france_beh_polio_suspected",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 200 Surveillance",
+      "is_primary_extract": "TRUE",
+      "clinical_endpoint": "combined_clinical",
+      "serotype_stratum": "all_PV_untyped",
+      "is_canonical_partition": "TRUE",
+      "age_label_raw": "all ages",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "obs_year_start": 2000,
+      "obs_year_end": 2004,
+      "notes": "No clinically suspected poliomyelitis notified.",
+      "cases_n": 0
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "guerin_2005_france_beh_polio_stools",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "pp. 200–201",
+      "is_primary_extract": "TRUE",
+      "target_agent": "any_PV",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "all ages",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2000,
+      "obs_year_end": 2004,
+      "notes": "Both vaccine strains. No wild isolates.",
+      "extra": {
+        "age_order": [
+          "<1",
+          "1–4",
+          "5–14",
+          "15–24",
+          "25–49",
+          "≥50",
+          "unknown"
+        ],
+        "samples": [
+          14796,
+          9515,
+          4735,
+          1345,
+          1754,
+          2102,
+          11642
+        ],
+        "shares_pct": [
+          32.2,
+          20.8,
+          10.3,
+          2.9,
+          3.8,
+          4.6,
+          25.4
+        ],
+        "wild_positive": 0
+      },
+      "n_tested": 45889,
+      "n_positive": 2
+    },
+    {
+      "viro_id": "guerin_2005_france_beh_polio_child2002",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 201 Poliovirus",
+      "is_primary_extract": "TRUE",
+      "target_agent": "Sabin3",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "4 months",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2002,
+      "obs_year_end": 2002,
+      "notes": "Algeria, diarrheal stool",
+      "n_positive": 1
+    },
+    {
+      "viro_id": "guerin_2005_france_beh_polio_child2003",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 201 Poliovirus",
+      "is_primary_extract": "TRUE",
+      "target_agent": "Sabin1",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "8 days",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2003,
+      "obs_year_end": 2003,
+      "notes": "Morocco, routine testing",
+      "n_positive": 1
+    },
+    {
+      "viro_id": "guerin_2005_france_beh_polio_sludge",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 202",
+      "is_primary_extract": "TRUE",
+      "target_agent": "any_PV",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "specimen_type": "environmental_sewage",
+      "age_label_raw": "not applicable",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2000,
+      "obs_year_end": 2004,
+      "notes": "Paris region, no wild isolates. Approximately 600 environmental isolates submitted for typing.",
+      "n_positive": 5
+    },
+    {
+      "viro_id": "guerin_2005_france_beh_polio_env2000",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 202",
+      "is_primary_extract": "TRUE",
+      "target_agent": "Sabin2",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "specimen_type": "environmental_sewage",
+      "age_label_raw": "not applicable",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2000,
+      "obs_year_end": 2000,
+      "notes": "Sabin-like, Paris region",
+      "n_positive": 1
+    },
+    {
+      "viro_id": "guerin_2005_france_beh_polio_env2001",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 202",
+      "is_primary_extract": "TRUE",
+      "target_agent": "Sabin1",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "specimen_type": "environmental_sewage",
+      "age_label_raw": "not applicable",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "notes": "Sabin-like, Paris region",
+      "n_positive": 1
+    },
+    {
+      "viro_id": "guerin_2005_france_beh_polio_env2003",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 202",
+      "is_primary_extract": "TRUE",
+      "target_agent": "Sabin2",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "specimen_type": "environmental_sewage",
+      "age_label_raw": "not applicable",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2003,
+      "obs_year_end": 2003,
+      "notes": "Sabin-like, Paris region",
+      "n_positive": 1
+    },
+    {
+      "viro_id": "guerin_2005_france_beh_polio_env2004",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 202",
+      "is_primary_extract": "TRUE",
+      "target_agent": "Sabin2",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "specimen_type": "environmental_sewage",
+      "age_label_raw": "not applicable",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2004,
+      "obs_year_end": 2004,
+      "notes": "Sabin-like, Paris region",
+      "n_positive": 1
+    },
+    {
+      "viro_id": "guerin_2005_france_beh_polio_env1996",
+      "setting_id": "guerin_2005_france_beh_polio_s1",
+      "locator": "p. 202",
+      "is_primary_extract": "TRUE",
+      "target_agent": "PV3",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "specimen_type": "environmental_sewage",
+      "age_label_raw": "not applicable",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 1996,
+      "obs_year_end": 1996,
+      "notes": "Wild, close to 3-21267/Morocco 1977",
+      "n_positive": 1
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "guerin_2005_france_beh_polio_d1",
+      "evidence_unit_id": "fr_national_1977_2005_vapp",
+      "target_table": "virological_surveillance_and_shedding",
+      "target_row_id": "guerin_2005_france_beh_polio_sludge",
+      "discrepancy_type": "row_sum_mismatch",
+      "printed_value": "5 detections",
+      "recomputed_or_alt_value": "3 type 2 and 1 type 1 = 4",
+      "resolution_status": "open_check_needed",
+      "locator": "p. 202",
+      "notes": "Fifth detection unassigned."
+    },
+    {
+      "disc_id": "guerin_2005_france_beh_polio_d2",
+      "evidence_unit_id": "fr_national_1977_2005_vapp",
+      "target_table": "study_settings",
+      "target_row_id": "guerin_2005_france_beh_polio_s1",
+      "discrepancy_type": "row_sum_mismatch",
+      "printed_value": "52 European reports",
+      "recomputed_or_alt_value": "30 + 13 + 5 = 48 classified",
+      "resolution_status": "open_check_needed",
+      "locator": "p. 203",
+      "notes": "Remaining four not characterized in summary."
+    }
+  ]
+}

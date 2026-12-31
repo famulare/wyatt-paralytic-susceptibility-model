@@ -57,6 +57,7 @@ y,count,count,count,1,NA,Generic discrete count
 y,deaths,count,deaths,1,NA,Death count
 y,deaths_per_1000_live_births,mortality_rate,deaths_per_1000_live_births,1,live_births_1k,Infant mortality per 1000 live births
 y,deg_C,temperature,deg_C,1,NA,Degrees Celsius (e.g. rct40 assay)
+y,deg_F,temperature,deg_F,1,NA,Degrees Fahrenheit (e.g. clinical fever curve)
 y,doses,vaccine_doses,doses,1,NA,Number of vaccine doses
 y,doses/child,vaccine_coverage,doses_per_child,1,child,Mean doses per child
 y,index,index_ordinal,index,NA,NA,Dimensionless assay or composite index
@@ -67,6 +68,7 @@ y,mean_monthly_cases,count_rate,cases_per_month,1,month,Multi-year mean monthly 
 y,million doses,vaccine_doses,doses,1000000,NA,Vaccine doses in millions
 y,million_doses,vaccine_doses,doses,1000000,NA,Vaccine doses in millions
 y,neg_log10_dilution,viral_load_transformed,neg_log10_dilution,NA,NA,Negative log10 fecal virus dilution endpoint; nonlinear
+y,notifications per 100000 OPV doses,vapp_risk_rate,notifications_per_100k_doses,1,doses_100k,Reported event notifications per 100000 OPV doses
 y,odds_ratio,effect_estimate,odds_ratio,1,NA,Dimensionless odds ratio
 y,ordinal index,index_ordinal,ordinal_index,1,NA,Categorical row ordinal position (e.g. site swimlane)
 y,"per 100,000",incidence_rate,cases_per_100k,1,population_100k,Rate per 100000 population

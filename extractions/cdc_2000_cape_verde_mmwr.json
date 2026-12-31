@@ -1,0 +1,308 @@
+{
+  "schema_version": "2.5",
+  "source_id": "cdc_2000_cape_verde_mmwr",
+  "pdf_sha256": "5b363ca1199e60234a9f6520e1aa1388e393ad9c635624c3f48520314ed10e97",
+  "pdf_page_count": 24,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "evidence_unit_id": "cv_national_2000_wpv1",
+      "country_iso3": "CPV",
+      "geography": "Cape Verde",
+      "year_start": 2000,
+      "year_end": 2000,
+      "locator": "p. 1070",
+      "setting_type": "national_surveillance",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "WPV1",
+      "visual_verified": "TRUE",
+      "population_total": 437500,
+      "prior_immunity_context": "Estimated population. OPV3 below 80% annually since 1995, no earlier mass campaigns.",
+      "ascertainment_note": "No established AFP surveillance. August 16–October 17, 2000."
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_all",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "cases_n": 33,
+      "age_label_raw": "All ages",
+      "sex_stratum": "all",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "deaths_n": 7,
+      "extra": {
+        "cfr_pct": 21,
+        "superseded_or_overlap_with": "CV_WHO_2000"
+      }
+    },
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_age0",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "cases_n": 11,
+      "age_label_raw": "<5",
+      "sex_stratum": "all",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "parent_obs_id": "cdc_2000_cape_verde_mmwr_all",
+      "partition_axis": "age",
+      "age_min_yr": 0,
+      "age_max_yr": 4,
+      "case_share_pct": 33,
+      "deaths_n": 0,
+      "extra": {
+        "cfr_pct": "NA",
+        "superseded_or_overlap_with": "CV_WHO_2000"
+      }
+    },
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_age1",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "cases_n": 15,
+      "age_label_raw": "5–14",
+      "sex_stratum": "all",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "parent_obs_id": "cdc_2000_cape_verde_mmwr_all",
+      "partition_axis": "age",
+      "age_min_yr": 5,
+      "age_max_yr": 14,
+      "case_share_pct": 46,
+      "deaths_n": 3,
+      "extra": {
+        "cfr_pct": 20,
+        "superseded_or_overlap_with": "CV_WHO_2000"
+      }
+    },
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_age2",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "cases_n": 7,
+      "age_label_raw": "15+",
+      "sex_stratum": "all",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "parent_obs_id": "cdc_2000_cape_verde_mmwr_all",
+      "partition_axis": "age",
+      "age_min_yr": 15,
+      "age_max_yr": "NA",
+      "case_share_pct": 21,
+      "deaths_n": 4,
+      "extra": {
+        "cfr_pct": 57,
+        "superseded_or_overlap_with": "CV_WHO_2000"
+      }
+    },
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_island0",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "cases_n": 22,
+      "age_label_raw": "All ages",
+      "sex_stratum": "all",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "parent_obs_id": "cdc_2000_cape_verde_mmwr_all",
+      "partition_axis": "island",
+      "extra": {
+        "island": "Santiago",
+        "superseded_or_overlap_with": "CV_WHO_2000"
+      }
+    },
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_island1",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "cases_n": 1,
+      "age_label_raw": "All ages",
+      "sex_stratum": "all",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "parent_obs_id": "cdc_2000_cape_verde_mmwr_all",
+      "partition_axis": "island",
+      "extra": {
+        "island": "Maio",
+        "superseded_or_overlap_with": "CV_WHO_2000"
+      }
+    },
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_island2",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "cases_n": 7,
+      "age_label_raw": "All ages",
+      "sex_stratum": "all",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "parent_obs_id": "cdc_2000_cape_verde_mmwr_all",
+      "partition_axis": "island",
+      "extra": {
+        "island": "Sal",
+        "superseded_or_overlap_with": "CV_WHO_2000"
+      }
+    },
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_island3",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "cases_n": 3,
+      "age_label_raw": "All ages",
+      "sex_stratum": "all",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "parent_obs_id": "cdc_2000_cape_verde_mmwr_all",
+      "partition_axis": "island",
+      "extra": {
+        "island": "São Vicente",
+        "superseded_or_overlap_with": "CV_WHO_2000"
+      }
+    },
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_wpv1",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "cases_n": 8,
+      "age_label_raw": "All ages",
+      "sex_stratum": "all",
+      "serotype_stratum": "PV1",
+      "denominator_type": "case_only_no_denom",
+      "parent_obs_id": "cdc_2000_cape_verde_mmwr_all",
+      "partition_axis": "laboratory_confirmation",
+      "notes": "Preliminary identification among 33 reports. Number tested and specimen type unspecified.",
+      "extra": {
+        "superseded_or_overlap_with": "CV_WHO_2000"
+      }
+    },
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_known",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "cases_n": 33,
+      "age_label_raw": "All ages",
+      "sex_stratum": "all",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "parent_obs_id": "cdc_2000_cape_verde_mmwr_all",
+      "partition_axis": "history_available",
+      "notes": "Known immunization history"
+    },
+    {
+      "obs_id": "cdc_2000_cape_verde_mmwr_full",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "TRUE",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "cases_n": 13,
+      "age_label_raw": "All ages",
+      "sex_stratum": "all",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "parent_obs_id": "cdc_2000_cape_verde_mmwr_known",
+      "partition_axis": "dose_stratum",
+      "dose_stratum": "Fully immunized",
+      "case_share_pct": 39
+    }
+  ],
+  "case_line_lists": [
+    {
+      "case_id": "cdc_2000_cape_verde_mmwr_index",
+      "setting_id": "cdc_2000_cape_verde_mmwr_s1",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 1070 para 1",
+      "case_label_raw": "First case, Praia",
+      "age_label_raw": "2-year-old",
+      "age_yr": 2,
+      "sex_stratum": "unknown",
+      "vaccine_history": "1 dose OPV",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "extra": {
+        "onset": "2000-08-16"
+      }
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "cdc_2000_cape_verde_mmwr_d1",
+      "evidence_unit_id": "cv_national_2000_wpv1",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "cdc_2000_cape_verde_mmwr_full",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "13/33 fully vaccinated (39%)",
+      "recomputed_or_alt_value": "WHO 6/24 (25%)",
+      "resolution_status": "open_check_needed",
+      "locator": "p. 1070 vs CV_WHO_2000 p. 401",
+      "notes": "Retain printed observations separately."
+    },
+    {
+      "disc_id": "cdc_2000_cape_verde_mmwr_d2",
+      "evidence_unit_id": "cv_national_2000_wpv1",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "cdc_2000_cape_verde_mmwr_age1",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "46%",
+      "recomputed_or_alt_value": "15/33 = 45.45%",
+      "resolution_status": "open_check_needed",
+      "locator": "p. 1070",
+      "notes": "Retain printed observations separately."
+    }
+  ]
+}
