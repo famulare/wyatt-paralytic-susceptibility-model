@@ -273,7 +273,7 @@ def validate_cell(errors: list[str], ctx: str, col: dict, val_str: str, enums: d
     name = col["name"]
     ctype = col["type"]
     req = bool(col.get("required"))
-    if val_str == "" or (req and val_str == "NA" and ctype != "enum"):
+    if val_str == "" or (req and val_str == "NA" and (ctype != "enum" or "NA" not in enums[col["enum"]])):
         errors.append(f"{ctx}.{name}: missing required value")
         return
     if val_str == "NA":
