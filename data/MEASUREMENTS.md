@@ -1,0 +1,60 @@
+# Reading age, denominators and individual values
+
+[Kernel schema](SCHEMA.md) · [Assessment](../inventory/measurement-audit.md) · [Coverage by series](../inventory/measurement-coverage.csv)
+
+This additive SQLite layer compiles the existing v2.5 records. It leaves all paper JSON, canonical CSVs, original numeric bounds and analytical views intact. The [series register](../schema/measurement_series.json) identifies the sources, locators, selection rules and rationale for the reviewed interpretations. These are judgments based on the existing extracts and selected transcripts. They do not certify entire papers.
+
+## Age intervals
+
+**Every resolved interval uses [A, B) in years.** A is included and B is excluded. The interval belongs to the specific observation and population, never to a paper or label in isolation.
+
+| Source group | Printed label | Age support |
+| --- | --- | --- |
+| Melnick Table 11, clinical | <1 | [0, 1) |
+| Melnick Table 11, serology | <1 | [0.5, 1) |
+| Peart Table II and Melnick Table 11, clinical | 5–9 | [5, 10) |
+| Waldman Tables 2–3 | <3 months | [0, 0.25) |
+| Peart Table II | 60– | [60, ∞) |
+
+The [Melnick extraction](../extractions/melnick_1953_winston_salem.json) documents the narrower infant sample in the note for `ws1948_par_lt1` and the bounds of `ws1948_t11_pv1_conv_lt1`. Both rows retain the label <1. Do not equate the two groups or infer common participants from overlapping intervals.
+
+Use `lower_yr` and `upper_exclusive_yr` for numeric comparisons. The upper bound is NULL for an open tail. Only `age_kind='open_upper'` gives NULL that meaning. A total, unknown age, unresolved category or inapplicable age has no interval. An individual age remains an individual value. A reviewed single completed-year category covers one year. The Moscow survey uses that convention. `interval_years` is a display string and may use exact fractions of a year.
+
+`source_age_unit` describes the original group. The native label and bounds remain in `age_label_raw`, `raw_min_yr` and `raw_max_yr`. Unknown age reference time is separate from unknown boundaries. The compiler interprets explicit, unit-bearing inequalities when stored bounds agree or are absent. Other ranges need a reviewed convention. It never applies a blanket plus-one rule, rebins observations or invents an open-tail midpoint. Figure x axes remain in the figure table.
+
+## What the value represents
+
+Join `measurement_context` and `measurement_value` on **both** `source_table` and `row_key`. The row key is the canonical primary key. Add `field` to identify one stored value. Use the source table to recover the original series, stratum, primary flag, analytical eligibility, and other context. Link discrepancies by target table and row ID. Also check source-wide notices. Expanding one row into multiple values does not create independent evidence.
+
+- `stored_value` and `unit` preserve the compiled field as text and identify its scale. `quantity` describes the field and endpoint where available. Fields alone do not establish comparability.
+- `origin` describes that value. `row_provenance` remains available for context. Consult `published_status`, `published_value` and `published_unit` for the separately recorded printed counterpart. `arithmetic` describes a conversion or calculation already present in the extraction. No new rates are computed. Peart's 24.24% and printed 25% coexist. Melnick's printed 1.6 per thousand survives the discrepancy with the quotient of 9 and 6,200.
+- `denominator_basis` describes the population. `denominator_status` and `denominator_size` describe availability of the size. Time basis is independent. Waldman records can have an annual case share with a recorded case total and a rate without a printed population count. Moscow's GMT among antibody-positive children does not inherit the survey denominator.
+- `not_reported` records a reviewed absence, `unknown` an unavailable attribute, `unresolved` a pending interpretation and `not_applicable` a field outside scope. Waldman dashes encoded as zeros carry a separate status. Numeric text preserves the compiled representation, not original typography.
+
+## Coverage and review
+
+The compiler projects 86,993 populated cells from 64,424 rows in six tables. The [field list](../scripts/measurement_semantics.py) covers clinical, serology, surveillance and cofactor measures, line-list ages and onset intervals, and digitized y values and limits. Ancillary fields, animal observations and formulation records remain in their original tables. This is a partial semantic migration. Seven source-specific rules cover 236 rows and 578 values. The extraction supplies figure digitization provenance. Field origin for 55,836 other values remains explicitly unresolved. A missing interpretation does not establish an error.
+
+```sql
+SELECT source_table, row_key, age_label_raw, interval_years, field,
+       published_value, published_unit, denominator_basis, denominator_size
+FROM measurement_context JOIN measurement_value USING (source_table, row_key)
+WHERE row_key IN ('ws1948_par_lt1', 'ws1948_t11_pv1_conv_lt1')
+  AND field IN ('reported_rate_per_100k', 'reported_pct');
+
+SELECT source_id, source_table, locator, count(DISTINCT row_key) AS affected_rows
+FROM v_measurement_review
+WHERE review_age AND source_table = 'human_clinical_rates'
+GROUP BY source_id, source_table, locator ORDER BY affected_rows DESC;
+```
+
+The review view supports separate age, origin, denominator and time queries. Its rows are prompts for adjudication, not exclusions or errors. Use the [audit screens](../inventory/semantics.csv) for specific mismatches. Review original evidence before changing a rule. The compiler rejects changed membership or content via an order-independent fingerprint of the selected rows, and rejects overlapping rules. Update the reviewed interpretation, digest and regression examples together. The digest covers the selected rows, not the entire paper.
+
+```sh
+uv run scripts/build_atlas.py --build
+uv run scripts/build_atlas.py --check --check-sqlite
+uv run scripts/test_measurement_semantics.py
+sqlite3 -readonly build/polio_atlas.sqlite < scripts/measurement_coverage.sql
+```
+
+The [relational constraints](../schema/measurement_semantics.sql) are exercised in memory on ordinary checks. SQLite parity checks compare all compiled context and value rows. The [coverage report](../inventory/measurement-coverage.csv) counts stored cells and printed counterparts separately, so its categories can overlap.

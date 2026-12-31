@@ -1,0 +1,130 @@
+"""Regression tests against the original extraction fields, independent of the local SQLite build."""
+
+import csv
+import json
+import sqlite3
+import unittest
+
+import measurement_semantics as ms
+
+
+class Semantics(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.spec = json.loads((ms.SCHEMA / "atlas_schema.json").read_text())
+        cls.tables = {}
+        for table in ms.FIELDS:
+            with (ms.SCHEMA.parent / "data" / (table + ".csv")).open(encoding="utf8", newline="") as f:
+                cls.tables[table] = list(csv.DictReader(f))
+        cls.layer = ms.compile_layer(cls.spec, cls.tables)
+        cls.db = sqlite3.connect(":memory:")
+        cls.db.execute("pragma foreign_keys=on")
+        ms.install(cls.db, cls.layer)
+        cls.db.row_factory = sqlite3.Row
+        cls.addClassCleanup(cls.db.close)
+
+    def cell(self, key, field):
+        rows = self.db.execute(
+            "SELECT * FROM measurement_value WHERE row_key=? AND field=?", (key, field)
+        ).fetchall()
+        self.assertEqual(len(rows), 1)
+        return rows[0]
+
+    def test_coverage(self):
+        expected = {}
+        for table, fields in ms.FIELDS.items():
+            pk = self.spec["tables"][table]["primary_key"]
+            for row in self.tables[table]:
+                for field in fields:
+                    if row[field] not in ("", "NA"):
+                        expected[table, row[pk], field] = row[field]
+        actual = {
+            tuple(r[:3]): r[3]
+            for r in self.db.execute(
+                "SELECT source_table,row_key,field,stored_value FROM measurement_value"
+            )
+        }
+        self.assertEqual(expected, actual)
+        self.assertEqual(
+            self.db.execute("SELECT count(*) FROM measurement_context").fetchone()[0],
+            sum(map(len, self.tables.values())),
+        )
+
+    def test_ages(self):
+        for key, expected in {
+            "peart_t2_total": None,
+            "peart_t2_60_": "[60, ∞)",
+            "peart_t2_5_9": "[5, 10)",
+            "ws1948_par_5_9": "[5, 10)",
+            "ws1948_par_lt1": "[0, 1)",
+            "ws1948_t11_pv1_conv_lt1": "[0.5, 1)",
+            "thr57_c324": "[30, ∞)",
+            "br_sp_metro_1975_lt3mo": "[0, 0.25)",
+            "voroshilova_1965_moscow_serosurvey_sero_10": "[2, 3)",
+        }.items():
+            self.assertEqual(
+                self.db.execute(
+                    "SELECT interval_years FROM measurement_context WHERE row_key=?", (key,)
+                ).fetchone()[0],
+                expected,
+                key,
+            )
+        for label, expected in [
+            ("5-9", None),
+            (">=6 months", "[0.5, ∞)"),
+            ("<1 mo", "[0, 1/12)"),
+            ("all ages", None),
+            (">60 years", None),
+        ]:
+            self.assertEqual(ms.interval_label(*ms.age({"age_label_raw": label}, None)[-2:]), expected)
+        self.assertIsNone(ms.age({"age_label_raw": "<1 yr", "age_min_yr": "0.5"}, None)[-1])
+
+    def test_origins(self):
+        row = self.cell("peart_t2_10_14", "reported_pct")
+        self.assertEqual((row["stored_value"], row["published_value"]), ("24.24", "25"))
+        self.assertEqual(self.cell("peart_t2_total", "reported_pct")["published_status"], "not_reported")
+        self.assertEqual(self.cell("peart_t2_total", "cases_n")["origin"], "printed")
+        rate = self.cell("ws1948_par_15_19", "reported_rate_per_100k")
+        self.assertEqual(
+            (rate["published_value"], rate["stored_value"], rate["published_unit"]),
+            ("1.6", "160", "per_1000"),
+        )
+        self.assertEqual(self.cell("ao_cvdpv2_2019", "case_share_pct")["origin"], "calculated")
+        self.assertEqual(self.cell("br_sp_metro_1970_ge15y", "cases_n")["published_status"], "dash")
+        self.assertEqual(self.cell("peart_t2_50_54", "cases_n")["published_value"], "0")
+
+    def test_denominators(self):
+        key = "voroshilova_1965_moscow_serosurvey_sero_10"
+        self.assertIsNone(self.cell(key, "gmt")["denominator_size"])
+        self.assertEqual(self.cell(key, "reported_pct")["denominator_size"], "44")
+        self.assertEqual(self.cell("thr57_c319", "case_share_pct")["denominator_size"], "9564")
+        key = "br_sp_metro_1981_1_4y"
+        self.assertEqual(self.cell(key, "case_share_pct")["published_value"], "30")
+        self.assertEqual(self.cell(key, "case_share_pct")["denominator_size"], "4")
+        self.assertEqual(self.cell(key, "reported_rate_per_100k")["denominator_status"], "not_reported")
+        self.assertEqual(
+            self.cell("h64_t7_1962_lt15", "reported_pct")["denominator_basis"], "unresolved"
+        )
+
+    def test_drift(self):
+        rules = json.loads((ms.SCHEMA / "measurement_series.json").read_text())
+        rules["peart"]["sha256"] = "bad"
+        with self.assertRaisesRegex(ValueError, "series changed"):
+            ms.assign(self.spec, self.tables, rules)
+        rules["peart"] = rules["winston"]
+        with self.assertRaisesRegex(ValueError, "overlapping"):
+            ms.assign(self.spec, self.tables, rules)
+
+    def test_sql_constraints(self):
+        with self.assertRaises(sqlite3.IntegrityError):
+            self.db.execute(
+                "UPDATE measurement_context SET upper_exclusive_yr=lower_yr WHERE row_key='thr57_c319'"
+            )
+        with self.assertRaises(sqlite3.IntegrityError):
+            self.db.execute(
+                "UPDATE measurement_value SET published_value='0' WHERE row_key='peart_t2_total' AND field='reported_pct'"
+            )
+
+
+if __name__ == "__main__":
+    unittest.main()

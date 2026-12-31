@@ -1,5 +1,7 @@
 # What can the evidence explorer show?
 
+[Compiled measurement layer](../data/MEASUREMENTS.md) · [Migration coverage](measurement-coverage.csv)
+
 [Pre-prototype assessment of measurement semantics](measurement-audit.md) · [Age encodings](age_encodings.csv) · [Screen results](semantics.csv)
 
 Inventory of the compiled collection at [90d3bc4](https://github.com/famulare/wyatt-paralytic-susceptibility-model/tree/90d3bc4/data), following the [explorer design](../evidence-explorer-design.md). Counts describe this repository's coverage. They do not measure the amount or quality of independent scientific evidence.

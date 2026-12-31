@@ -10,7 +10,7 @@ Single source of truth:
 
 Outputs written only under --build:
   - schema/extraction.schema.json     (JSON Schema Draft 2020-12)
-  - data/<table_name>.csv             (12 canonical flat CSV tables, LC_ALL=C)
+  - data/<table_name>.csv             (13 canonical flat CSV tables, LC_ALL=C)
   - build/polio_atlas.sqlite          (gitignored SQLite DB with FKs & views)
 
 Under --check (strictly read-only), asserts all invariants, byte-identical match
@@ -33,6 +33,11 @@ import re
 import sqlite3
 import sys
 from collections import Counter, defaultdict
+
+if __package__:
+    from . import measurement_semantics
+else:
+    import measurement_semantics
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCHEMA_PATH = os.path.join(REPO_ROOT, "schema", "atlas_schema.json")
@@ -330,6 +335,7 @@ def check_sqlite_parity(
     sqlite_path: str,
     dim_units: list[dict[str, str]] | None = None,
     dim_serotypes: list[dict[str, str]] | None = None,
+    layer=None,
 ) -> list[str]:
     """Read-only parity check of an existing SQLite DB against compiled tables."""
     errs: list[str] = []
@@ -344,6 +350,8 @@ def check_sqlite_parity(
         if integ != [("ok",)]:
             errs.append(f"SQLite integrity_check failed: {integ}")
         fks = conn.execute("PRAGMA foreign_key_check;").fetchall()
+        if layer is not None:
+            errs.extend(measurement_semantics.parity(conn, layer))
         if fks:
             errs.append(f"SQLite foreign_key_check failed: {fks[:10]}")
         for tname in spec["tables"]:
@@ -1255,6 +1263,7 @@ def build_sqlite(
     sqlite_path: str,
     dim_units: list[dict[str, str]] | None = None,
     dim_serotypes: list[dict[str, str]] | None = None,
+    layer=None,
 ) -> None:
     os.makedirs(os.path.dirname(os.path.abspath(sqlite_path)), exist_ok=True)
     tmp_path = sqlite_path + ".tmp"
@@ -1379,6 +1388,9 @@ def build_sqlite(
                 ],
             )
 
+        if layer is None:
+            layer = measurement_semantics.compile_layer(spec, tables)
+        measurement_semantics.install(conn, layer)
         for vname, vsql in spec.get("sqlite_views", {}).items():
             conn.execute(f'CREATE VIEW "{vname}" AS {vsql}')
 
@@ -1411,6 +1423,12 @@ def main() -> int:
     dim_errs: list[str] = []
     dim_units, dim_serotypes = load_dim_tables(dim_errs)
     errors.extend(dim_errs)
+    if not errors:
+        try:
+            layer = measurement_semantics.compile_layer(spec, tables)
+            measurement_semantics.validate(layer)
+        except (ValueError, KeyError, sqlite3.Error) as exc:
+            errors.append(f"Measurement semantics: {exc}")
     if errors:
         print(f"VALIDATION FAILED ({len(errors)} errors):", file=sys.stderr)
         for e in errors:
@@ -1449,7 +1467,7 @@ def main() -> int:
             if not os.path.exists(path) or open(path, "rb").read() != blob:
                 mismatches.append(f"data/{tname}.csv missing or differs from compiled bytes")
         if args.check_sqlite:
-            mismatches.extend(check_sqlite_parity(spec, tables, args.sqlite_path, dim_units, dim_serotypes))
+            mismatches.extend(check_sqlite_parity(spec, tables, args.sqlite_path, dim_units, dim_serotypes, layer))
         if mismatches:
             print("CHECK FAILED:", file=sys.stderr)
             for m in mismatches:
@@ -1462,7 +1480,7 @@ def main() -> int:
         for tname, blob in csv_blobs.items():
             with open(os.path.join(DATA_DIR, f"{tname}.csv"), "wb") as f:
                 f.write(blob)
-        build_sqlite(spec, tables, args.sqlite_path, dim_units, dim_serotypes)
+        build_sqlite(spec, tables, args.sqlite_path, dim_units, dim_serotypes, layer)
 
     total_rows = sum(len(v) for v in tables.values())
     verb = "BUILD" if args.build else "CHECK"

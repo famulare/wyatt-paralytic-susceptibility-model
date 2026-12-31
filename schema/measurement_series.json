@@ -1,0 +1,58 @@
+{
+  "peart": {
+    "table": "human_clinical_rates",
+    "source": "peart_1949_chesterfield",
+    "prefix": "peart_t2_",
+    "locator": "",
+    "basis": "Table II, p.410. Completed years, 60- open. Printed percentages on age rows in extra. Total blank. 5+ is a computed subtotal.",
+    "sha256": "9d9422d36f89825c15b7886dda7aac754df7204c495aee6113b6a074bd3e5fd0"
+  },
+  "winston": {
+    "table": "human_clinical_rates",
+    "source": "melnick_1953_winston_salem",
+    "prefix": "ws1948_par_",
+    "locator": "p.217,Table 11",
+    "basis": "Epidemic, completed years. Published rates per 1,000, including the discrepant 15–19 rate.",
+    "sha256": "bb06d731d13eb5d89bc8d1db03bfd1e22e32c33e41d73b54c28fab8a11036ad3"
+  },
+  "winston_serology": {
+    "table": "human_serology",
+    "source": "melnick_1953_winston_salem",
+    "prefix": "ws1948_t11_",
+    "locator": "p.217,Table 11",
+    "basis": "Table 11 footnote. Separate denominator and infant support per ws1948_par_lt1.",
+    "sha256": "326f134042ad3666a971aff4077f049cb561a2ec49c93efa5981916bb631e78f"
+  },
+  "thrupp": {
+    "table": "human_clinical_rates",
+    "source": "thrupp_1959_us_1957",
+    "prefix": "thr57_c",
+    "locator": "p. 541 Table 3",
+    "basis": "Annual distributions in completed years by clinical endpoint, excluding unspecified status. Coverage varies.",
+    "sha256": "41d7298182af8cce9f1b9d9e7a1cc0cf763c83c4e04003193107cc54eb161a43"
+  },
+  "moscow": {
+    "table": "human_serology",
+    "source": "voroshilova_1965_moscow_serosurvey",
+    "prefix": "",
+    "locator": "p.318 Table 1",
+    "basis": "Survey ages by year. Table 1 footnote a per sero_10. GMT among antibody-positive children only.",
+    "sha256": "8464f5e893cbad4642e2b095b7cd3cd03e29384021da4e52b2b44a21e5f2089b"
+  },
+  "waldman": {
+    "table": "human_clinical_rates",
+    "source": "BR_WALDMAN_1983",
+    "prefix": "br_sp_metro_",
+    "locator": "",
+    "basis": "Tables 1–3, pp.10–13. Nested month groups, completed years. Printed shares of annual cases vs population rates. Zeros encoded from dashes.",
+    "sha256": "87ecc679f99d95903501211df22699daac8b09bb0270f6d0cdfefa3f011aed39"
+  },
+  "morais": {
+    "table": "human_clinical_rates",
+    "source": "AO_MORAIS_2023",
+    "prefix": "ao_cvdpv2_20",
+    "locator": "p.2",
+    "basis": "Page 2. Two annual counts and calculated shares of 141 cases across 2019–20.",
+    "sha256": "824895a4fec662d3520c90241d4983a5833014c275395f487aa553b15dbe8e87"
+  }
+}
