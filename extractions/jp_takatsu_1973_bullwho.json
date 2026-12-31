@@ -2568,7 +2568,7 @@
       "age_label_raw": "all ages",
       "serotype_stratum": "all_PV_untyped",
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "obs_year_start": 1957,
@@ -2587,7 +2587,7 @@
       "age_label_raw": "all ages",
       "serotype_stratum": "all_PV_untyped",
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "obs_year_start": 1958,
@@ -2606,7 +2606,7 @@
       "age_label_raw": "all ages",
       "serotype_stratum": "all_PV_untyped",
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "obs_year_start": 1959,
@@ -2625,7 +2625,7 @@
       "age_label_raw": "all ages",
       "serotype_stratum": "all_PV_untyped",
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "obs_year_start": 1960,
@@ -2644,7 +2644,7 @@
       "age_label_raw": "all ages",
       "serotype_stratum": "all_PV_untyped",
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "obs_year_start": 1961,
@@ -3998,7 +3998,8 @@
       "notes": "temporal A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
       "extra": {
         "antibody_rise_pattern": "1"
-      }
+      },
+      "subcohort_label": "temporal_category_a"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_temporalrise1",
@@ -4015,7 +4016,8 @@
       "notes": "temporal A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
       "extra": {
         "antibody_rise_pattern": "2"
-      }
+      },
+      "subcohort_label": "temporal_category_a"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_temporalrise2",
@@ -4032,7 +4034,8 @@
       "notes": "temporal A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
       "extra": {
         "antibody_rise_pattern": "3"
-      }
+      },
+      "subcohort_label": "temporal_category_a"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_temporalrise3",
@@ -4049,7 +4052,8 @@
       "notes": "temporal A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
       "extra": {
         "antibody_rise_pattern": "1+2"
-      }
+      },
+      "subcohort_label": "temporal_category_a"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_temporalrise4",
@@ -4063,10 +4067,11 @@
       "timing_relative_to_outbreak": "paired_conversion",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "notes": "temporal A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
+      "notes": "temporal A. Diagnostic antibody rise only, threshold and paired denominator unspecified. Dual antibody rise to PV1 and PV3.",
       "extra": {
         "antibody_rise_pattern": "1+3"
-      }
+      },
+      "subcohort_label": "temporal_category_a_pv1_and_pv3_rise"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_temporalrise5",
@@ -4080,10 +4085,11 @@
       "timing_relative_to_outbreak": "paired_conversion",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "notes": "temporal A. Diagnostic antibody rise only, threshold and paired denominator unspecified. Includes two dual infections.",
+      "notes": "temporal A. Diagnostic antibody rise only, threshold and paired denominator unspecified. Includes two dual infections. Dual antibody rise to PV2 and PV3.",
       "extra": {
         "antibody_rise_pattern": "2+3"
-      }
+      },
+      "subcohort_label": "temporal_category_a_pv2_and_pv3_rise"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_temporalrise6",
@@ -4100,7 +4106,8 @@
       "notes": "temporal A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
       "extra": {
         "antibody_rise_pattern": "1+2+3"
-      }
+      },
+      "subcohort_label": "temporal_category_a"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_otherrise0",
@@ -4117,7 +4124,8 @@
       "notes": "other A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
       "extra": {
         "antibody_rise_pattern": "1"
-      }
+      },
+      "subcohort_label": "other_category_a"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_otherrise1",
@@ -4134,7 +4142,8 @@
       "notes": "other A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
       "extra": {
         "antibody_rise_pattern": "2"
-      }
+      },
+      "subcohort_label": "other_category_a"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_otherrise2",
@@ -4151,7 +4160,8 @@
       "notes": "other A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
       "extra": {
         "antibody_rise_pattern": "3"
-      }
+      },
+      "subcohort_label": "other_category_a"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_otherrise3",
@@ -4168,7 +4178,8 @@
       "notes": "other A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
       "extra": {
         "antibody_rise_pattern": "1+2"
-      }
+      },
+      "subcohort_label": "other_category_a"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_otherrise4",
@@ -4182,10 +4193,11 @@
       "timing_relative_to_outbreak": "paired_conversion",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "notes": "other A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
+      "notes": "other A. Diagnostic antibody rise only, threshold and paired denominator unspecified. Dual antibody rise to PV1 and PV3.",
       "extra": {
         "antibody_rise_pattern": "1+3"
-      }
+      },
+      "subcohort_label": "other_category_a_pv1_and_pv3_rise"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_otherrise5",
@@ -4199,10 +4211,11 @@
       "timing_relative_to_outbreak": "paired_conversion",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "notes": "other A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
+      "notes": "other A. Diagnostic antibody rise only, threshold and paired denominator unspecified. Dual antibody rise to PV2 and PV3.",
       "extra": {
         "antibody_rise_pattern": "2+3"
-      }
+      },
+      "subcohort_label": "other_category_a_pv2_and_pv3_rise"
     },
     {
       "sero_id": "jp_takatsu_1973_bullwho_otherrise6",
@@ -4219,7 +4232,8 @@
       "notes": "other A. Diagnostic antibody rise only, threshold and paired denominator unspecified.",
       "extra": {
         "antibody_rise_pattern": "1+2+3"
-      }
+      },
+      "subcohort_label": "other_category_a"
     }
   ],
   "digitized_figure_points": [
