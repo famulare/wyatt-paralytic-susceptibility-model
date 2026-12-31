@@ -1356,7 +1356,7 @@
       "sex_stratum": "all",
       "cases_n": 3,
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
@@ -1378,7 +1378,7 @@
       "sex_stratum": "all",
       "cases_n": 2,
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
@@ -1400,7 +1400,7 @@
       "sex_stratum": "all",
       "cases_n": 21,
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
@@ -1422,7 +1422,7 @@
       "sex_stratum": "all",
       "cases_n": 10,
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
@@ -1444,7 +1444,7 @@
       "sex_stratum": "all",
       "cases_n": 22,
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
@@ -1466,7 +1466,7 @@
       "sex_stratum": "all",
       "cases_n": 3,
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
@@ -1488,7 +1488,7 @@
       "sex_stratum": "all",
       "cases_n": 7,
       "row_granularity": "atomic_stratum",
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
@@ -2382,7 +2382,7 @@
       "age_label_raw": "5-14 and 40-64",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.214 T4",
       "extra": {
         "axis": "town",
@@ -2405,7 +2405,7 @@
       "age_label_raw": "5-14 and 40-64",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.214 T4",
       "extra": {
         "axis": "town",
@@ -2428,7 +2428,7 @@
       "age_label_raw": "5-14 and 40-64",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.214 T4",
       "extra": {
         "axis": "town",
@@ -2451,7 +2451,7 @@
       "age_label_raw": "5-14 and 40-64",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.214 T4",
       "extra": {
         "axis": "town",
@@ -2474,7 +2474,7 @@
       "age_label_raw": "5-14 and 40-64",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.214 T4",
       "extra": {
         "axis": "town",
@@ -2497,7 +2497,7 @@
       "age_label_raw": "5-14 and 40-64",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.214 T4",
       "extra": {
         "axis": "town",
@@ -2520,7 +2520,7 @@
       "age_label_raw": "5-14 and 40-64",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.214 T4",
       "extra": {
         "axis": "town",
@@ -4584,7 +4584,8 @@
       "locator": "pp.203-204,223",
       "age_yr": 14,
       "vaccine_history": "One monovalent OPV1 dose at 2 months in 1978",
-      "notes": "Bilateral leg paralysis reported 17 September 1992. Serum and CSF PV3 IgM positive by 20 September."
+      "notes": "Bilateral leg paralysis reported 17 September 1992. Serum and CSF PV3 IgM positive by 20 September.",
+      "person_cluster_id": "nl_1992_streefkerk_index_14m"
     },
     {
       "case_id": "ib93_old40",
@@ -4618,7 +4619,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.200,202",
       "age_yr": 61,
-      "notes": "Sole exception to religious refusal group, already hospitalized for unrelated reasons. Source of infection unresolved."
+      "notes": "Sole exception to religious refusal group, already hospitalized for unrelated reasons. Source of infection unresolved.",
+      "person_cluster_id": "nl_1992_fatal_nonobjector_61m"
     },
     {
       "case_id": "ib93_second",
@@ -4629,7 +4631,8 @@
       "clinical_endpoint": "combined_clinical",
       "is_primary_extract": "TRUE",
       "locator": "p.224",
-      "notes": "Reported one week after index, PV3 IgM positive within 24 hours."
+      "notes": "Reported one week after index, PV3 IgM positive within 24 hours.",
+      "person_cluster_id": "nl_1992_second_case_23yr"
     }
   ],
   "source_discrepancies": [
@@ -4907,7 +4910,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -4943,7 +4946,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -4979,7 +4982,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5015,7 +5018,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5051,7 +5054,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5087,7 +5090,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5123,7 +5126,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5159,7 +5162,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5195,7 +5198,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5231,7 +5234,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5267,7 +5270,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5303,7 +5306,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5339,7 +5342,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5375,7 +5378,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5411,7 +5414,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5447,7 +5450,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1992,
@@ -5483,7 +5486,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1993,
@@ -5519,7 +5522,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1993,
@@ -5555,7 +5558,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1993,
@@ -5591,7 +5594,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1993,
@@ -5627,7 +5630,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1993,
@@ -5663,7 +5666,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1993,
@@ -5699,7 +5702,7 @@
       "calibration_method": "pixel_grid_affine_2pt",
       "overlay_verified": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
-      "is_primary_extract": "TRUE",
+      "is_primary_extract": "FALSE",
       "locator": "p.200 Fig.1",
       "extra": {
         "year": 1993,

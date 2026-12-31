@@ -627,7 +627,7 @@
       "age_label_raw": "all ages",
       "cases_n": 10,
       "denominator_type": "case_only_no_denom",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "is_canonical_partition": "TRUE",
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
@@ -648,16 +648,20 @@
       "age_label_raw": "all ages",
       "cases_n": 4,
       "denominator_type": "case_only_no_denom",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "is_canonical_partition": "FALSE",
       "is_primary_extract": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
       "locator": "p. 826, Fig. 1",
       "obs_year_start": 2001,
       "obs_year_end": 2001,
-      "parent_obs_id": "afr01_nga_polio2001",
-      "partition_axis": "serotype",
-      "notes": "January–July map tally, subset of 10 confirmed cases."
+      "parent_obs_id": "NA",
+      "partition_axis": "NA",
+      "notes": "January–July map tally, subset of 10 confirmed cases.",
+      "extra": {
+        "parent_obs_id_ref": "afr01_nga_polio2001",
+        "partition_axis_ref": "serotype"
+      }
     },
     {
       "obs_id": "afr01_nga_map_PV3",
@@ -667,16 +671,20 @@
       "age_label_raw": "all ages",
       "cases_n": 6,
       "denominator_type": "case_only_no_denom",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "is_canonical_partition": "FALSE",
       "is_primary_extract": "TRUE",
       "value_provenance": "digitized_from_figure_exact",
       "locator": "p. 826, Fig. 1",
       "obs_year_start": 2001,
       "obs_year_end": 2001,
-      "parent_obs_id": "afr01_nga_polio2001",
-      "partition_axis": "serotype",
-      "notes": "January–July map tally, subset of 10 confirmed cases."
+      "parent_obs_id": "NA",
+      "partition_axis": "NA",
+      "notes": "January–July map tally, subset of 10 confirmed cases.",
+      "extra": {
+        "parent_obs_id_ref": "afr01_nga_polio2001",
+        "partition_axis_ref": "serotype"
+      }
     }
   ],
   "human_serology": [],
@@ -691,7 +699,7 @@
       "n_tested": 3402,
       "specimen_type": "stool_isolation",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 828, Polio Incidence",

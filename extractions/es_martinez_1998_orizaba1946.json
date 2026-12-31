@@ -50,7 +50,7 @@
       "is_canonical_partition": "TRUE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "age_max_yr": 5,
       "notes": "First recognized case died. Total mortality unspecified. Peak age 1–2 years followed by 0–1.",
       "cases_n": 26
@@ -66,12 +66,16 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "case_share_pct": 92.5,
       "age_min_yr": 1,
       "age_max_yr": 4,
-      "parent_obs_id": "es_martinez_1998_orizaba1946_total",
-      "partition_axis": "age"
+      "parent_obs_id": "NA",
+      "partition_axis": "NA",
+      "extra": {
+        "parent_obs_id_ref": "es_martinez_1998_orizaba1946_total",
+        "partition_axis_ref": "age"
+      }
     },
     {
       "setting_id": "es_martinez_1998_orizaba1946_main",
@@ -84,12 +88,14 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "extra": {
-        "category": "hospital"
+        "category": "hospital",
+        "parent_obs_id_ref": "es_martinez_1998_orizaba1946_total",
+        "partition_axis_ref": "disposition"
       },
-      "parent_obs_id": "es_martinez_1998_orizaba1946_total",
-      "partition_axis": "disposition",
+      "parent_obs_id": "NA",
+      "partition_axis": "NA",
       "cases_n": 15
     },
     {
@@ -103,12 +109,14 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "extra": {
-        "category": "home"
+        "category": "home",
+        "parent_obs_id_ref": "es_martinez_1998_orizaba1946_total",
+        "partition_axis_ref": "disposition"
       },
-      "parent_obs_id": "es_martinez_1998_orizaba1946_total",
-      "partition_axis": "disposition",
+      "parent_obs_id": "NA",
+      "partition_axis": "NA",
       "cases_n": 8
     },
     {
@@ -122,12 +130,14 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
-      "row_granularity": "atomic_stratum",
+      "row_granularity": "nested_subwindow",
       "extra": {
-        "category": "transfer_mexico_city"
+        "category": "transfer_mexico_city",
+        "parent_obs_id_ref": "es_martinez_1998_orizaba1946_total",
+        "partition_axis_ref": "disposition"
       },
-      "parent_obs_id": "es_martinez_1998_orizaba1946_total",
-      "partition_axis": "disposition",
+      "parent_obs_id": "NA",
+      "partition_axis": "NA",
       "cases_n": 3
     },
     {

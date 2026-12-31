@@ -252,7 +252,7 @@
       "setting_id": "roure_1991_france_beh_surv_s1",
       "locator": "60",
       "age_label_raw": "all ages",
-      "row_granularity": "nested_subwindow",
+      "row_granularity": "atomic_stratum",
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "obs_year_start": 1989,
@@ -264,14 +264,17 @@
       "serotype_stratum": "all_PV_untyped",
       "is_canonical_partition": "TRUE",
       "denominator_type": "case_only_no_denom",
-      "parent_obs_id": "roure_1991_france_beh_surv_obs1",
-      "partition_axis": "calendar_year"
+      "parent_obs_id": "NA",
+      "partition_axis": "NA",
+      "extra": {
+        "parent_obs_id_ref": "roure_1991_france_beh_surv_obs1"
+      }
     },
     {
       "setting_id": "roure_1991_france_beh_surv_s1",
       "locator": "60",
       "age_label_raw": "all ages",
-      "row_granularity": "nested_subwindow",
+      "row_granularity": "atomic_stratum",
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "obs_year_start": 1990,
@@ -283,8 +286,11 @@
       "serotype_stratum": "all_PV_untyped",
       "is_canonical_partition": "TRUE",
       "denominator_type": "case_only_no_denom",
-      "parent_obs_id": "roure_1991_france_beh_surv_obs1",
-      "partition_axis": "calendar_year"
+      "parent_obs_id": "NA",
+      "partition_axis": "NA",
+      "extra": {
+        "parent_obs_id_ref": "roure_1991_france_beh_surv_obs1"
+      }
     }
   ],
   "case_line_lists": [
@@ -674,7 +680,7 @@
       "setting_id": "roure_1991_france_beh_surv_s2",
       "locator": "61 Fig. 9",
       "age_label_raw": "population desservie",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "viro_id": "roure_1991_france_beh_surv_viro17",

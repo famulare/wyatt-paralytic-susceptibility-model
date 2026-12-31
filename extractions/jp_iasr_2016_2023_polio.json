@@ -229,7 +229,7 @@
       "obs_year_end": 2012,
       "locator": "PDF p. 26",
       "age_label_raw": "All ages",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "obs_id": "jp_iasr_2016_2023_polio_c1",
@@ -257,7 +257,7 @@
       "clinical_endpoint": "combined_clinical",
       "serotype_stratum": "all_PV_untyped",
       "cases_n": 0,
-      "is_canonical_partition": "TRUE",
+      "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
       "extra": {
         "window": "After the 2013 diagnosis through publication",
@@ -763,7 +763,7 @@
       "obs_year_end": 2015,
       "locator": "PDF p. 16–17",
       "age_label_raw": "Children",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "obs_id": "jp_iasr_2016_2023_polio_c12",
@@ -4869,7 +4869,7 @@
       "obs_year_end": 2012,
       "locator": "PDF p. 2",
       "age_label_raw": "0–1歳",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "sero_id": "jp_iasr_2016_2023_polio_s1",
@@ -4881,7 +4881,8 @@
       "reported_pct": 80,
       "age_min_yr": 0,
       "age_max_yr": 1,
-      "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2."
+      "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2.",
+      "subcohort_label": "fy2011_2012_pre_sipv"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_sero11",
@@ -4889,7 +4890,7 @@
       "obs_year_end": 2012,
       "locator": "PDF p. 2",
       "age_label_raw": "0–1歳",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "sero_id": "jp_iasr_2016_2023_polio_s2",
@@ -4901,7 +4902,8 @@
       "reported_pct": 78,
       "age_min_yr": 0,
       "age_max_yr": 1,
-      "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2."
+      "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2.",
+      "subcohort_label": "fy2011_2012_pre_sipv"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_sero11",
@@ -4909,7 +4911,7 @@
       "obs_year_end": 2012,
       "locator": "PDF p. 2",
       "age_label_raw": "0–1歳",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "sero_id": "jp_iasr_2016_2023_polio_s3",
@@ -4921,7 +4923,8 @@
       "reported_pct": 48,
       "age_min_yr": 0,
       "age_max_yr": 1,
-      "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2."
+      "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2.",
+      "subcohort_label": "fy2011_2012_pre_sipv"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_sero11",
@@ -4929,7 +4932,7 @@
       "obs_year_end": 2014,
       "locator": "PDF p. 10",
       "age_label_raw": "0–1歳",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "sero_id": "jp_iasr_2016_2023_polio_s4",
@@ -4941,7 +4944,8 @@
       "reported_pct": 97,
       "age_min_yr": 0,
       "age_max_yr": 1,
-      "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2."
+      "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2.",
+      "subcohort_label": "fy2013_2014_post_sipv"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_sero11",
@@ -4949,7 +4953,7 @@
       "obs_year_end": 2014,
       "locator": "PDF p. 10",
       "age_label_raw": "0–1歳",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "sero_id": "jp_iasr_2016_2023_polio_s5",
@@ -4961,7 +4965,8 @@
       "reported_pct": 98,
       "age_min_yr": 0,
       "age_max_yr": 1,
-      "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2."
+      "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2.",
+      "subcohort_label": "fy2013_2014_post_sipv"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -4971,7 +4976,7 @@
       "obs_year_end": 2013,
       "locator": "PDF p. 11",
       "age_label_raw": "All ages",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "viro_id": "jp_iasr_2016_2023_polio_v1",
@@ -4992,7 +4997,7 @@
       "obs_year_end": 2014,
       "locator": "PDF p. 12–13",
       "age_label_raw": "All ages",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "viro_id": "jp_iasr_2016_2023_polio_v2",

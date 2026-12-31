@@ -708,7 +708,7 @@
       "n_tested": "NA",
       "n_event": "NA",
       "reported_pct": 28.3,
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "metric_type": "seropositive_prevalence",
       "timing_relative_to_outbreak": "pre_campaign",
       "assay_method": "Serum neutralization",
@@ -766,7 +766,7 @@
       "n_tested": 46,
       "n_event": 44,
       "reported_pct": 95.6,
-      "row_granularity": "nested_subcohort",
+      "row_granularity": "atomic_stratum",
       "metric_type": "seroconversion_rate",
       "timing_relative_to_outbreak": "paired_conversion",
       "assay_method": "Serum neutralization",
@@ -787,7 +787,7 @@
       "n_tested": "NA",
       "n_event": "NA",
       "reported_pct": 31,
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "metric_type": "seropositive_prevalence",
       "timing_relative_to_outbreak": "pre_campaign",
       "assay_method": "Serum neutralization",
@@ -845,7 +845,7 @@
       "n_tested": 48,
       "n_event": 38,
       "reported_pct": 79.2,
-      "row_granularity": "nested_subcohort",
+      "row_granularity": "atomic_stratum",
       "metric_type": "seroconversion_rate",
       "timing_relative_to_outbreak": "paired_conversion",
       "assay_method": "Serum neutralization",
@@ -866,7 +866,7 @@
       "n_tested": "NA",
       "n_event": "NA",
       "reported_pct": 31.8,
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "metric_type": "seropositive_prevalence",
       "timing_relative_to_outbreak": "pre_campaign",
       "assay_method": "Serum neutralization",
@@ -924,7 +924,7 @@
       "n_tested": 50,
       "n_event": 37,
       "reported_pct": 74,
-      "row_granularity": "nested_subcohort",
+      "row_granularity": "atomic_stratum",
       "metric_type": "seroconversion_rate",
       "timing_relative_to_outbreak": "paired_conversion",
       "assay_method": "Serum neutralization",
@@ -949,7 +949,8 @@
       "discrepancy_type": "pct_arithmetic_error",
       "resolution_status": "open_check_needed",
       "disc_id": "es_fossaert_1972_venezuela_disc1",
-      "locator": "p.103 Cuadro 4"
+      "locator": "p.103 Cuadro 4",
+      "target_row_id": "es_fossaert_1972_venezuela_sero40"
     },
     {
       "evidence_unit_id": "ve_national_1965_1974_wpv_opv",
@@ -959,7 +960,8 @@
       "discrepancy_type": "text_vs_table_conflict",
       "resolution_status": "open_check_needed",
       "disc_id": "es_fossaert_1972_venezuela_disc2",
-      "locator": "p.104 Cuadro 5"
+      "locator": "p.104 Cuadro 5",
+      "target_row_id": "es_fossaert_1972_venezuela_obs18"
     },
     {
       "evidence_unit_id": "ve_national_1965_1974_wpv_opv",
@@ -969,7 +971,8 @@
       "discrepancy_type": "text_vs_table_conflict",
       "resolution_status": "open_check_needed",
       "disc_id": "es_fossaert_1972_venezuela_disc3",
-      "locator": "p.99 vs p.105"
+      "locator": "p.99 vs p.105",
+      "target_row_id": "ve72national"
     }
   ],
   "human_clinical_rates": [

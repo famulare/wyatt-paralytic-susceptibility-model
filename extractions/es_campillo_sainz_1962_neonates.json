@@ -95,8 +95,8 @@
       "deaths_n": "NA",
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
-      "row_granularity": "marginal_total",
-      "is_canonical_partition": "FALSE",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
       "value_provenance": "printed_verbatim",
       "notes": "Incomplete follow-up. No paralytic cases observed.",
       "locator": "pp. 133,135"
@@ -161,7 +161,8 @@
       "cutoff_titer": "At least 4 times expected passive titer at four months, 37-day half-life",
       "obs_year_start": 1960,
       "obs_year_end": 1960,
-      "locator": "p. 132 Table 1"
+      "locator": "p. 132 Table 1",
+      "subcohort_label": "birth_opv_maternal_ab_low_le128"
     },
     {
       "sero_id": "cs60mx_s4",
@@ -181,7 +182,8 @@
       "cutoff_titer": "At least 4 times expected passive titer at four months, 37-day half-life",
       "obs_year_start": 1960,
       "obs_year_end": 1960,
-      "locator": "p. 132 Table 1"
+      "locator": "p. 132 Table 1",
+      "subcohort_label": "birth_opv_maternal_ab_high_gt128"
     },
     {
       "sero_id": "cs60mx_s5",
@@ -195,11 +197,12 @@
       "sampling_design_note": "first vaccine at four months after placebo",
       "metric_type": "seroconversion_rate",
       "timing_relative_to_outbreak": "paired_conversion",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "assay_method": "Cytopathic neutralization",
       "cutoff_titer": "At least eightfold rise in one month",
-      "locator": "p. 133 Table 2"
+      "locator": "p. 133 Table 2",
+      "subcohort_label": "placebo_at_birth_first_opv_4mo"
     },
     {
       "sero_id": "cs60mx_s6",
@@ -217,7 +220,8 @@
       "value_provenance": "printed_verbatim",
       "assay_method": "Cytopathic neutralization",
       "cutoff_titer": "At least eightfold rise in one month",
-      "locator": "p. 133 Table 3"
+      "locator": "p. 133 Table 3",
+      "subcohort_label": "birth_opv_second_dose_4mo_prior_nonresponders"
     },
     {
       "sero_id": "cs60mx_s7",
@@ -235,7 +239,8 @@
       "value_provenance": "printed_verbatim",
       "assay_method": "Cytopathic neutralization",
       "cutoff_titer": "At least eightfold rise in one month",
-      "locator": "p. 133 Table 3"
+      "locator": "p. 133 Table 3",
+      "subcohort_label": "birth_opv_second_dose_4mo_prior_responders"
     },
     {
       "sero_id": "cs60mx_s8",
@@ -351,7 +356,8 @@
       "cutoff_titer": "At least 4 times expected passive titer at four months, 37-day half-life",
       "obs_year_start": 1960,
       "obs_year_end": 1960,
-      "locator": "p. 132 Table 1"
+      "locator": "p. 132 Table 1",
+      "subcohort_label": "birth_opv_maternal_ab_low_le128"
     },
     {
       "sero_id": "cs60mx_s14",
@@ -371,7 +377,8 @@
       "cutoff_titer": "At least 4 times expected passive titer at four months, 37-day half-life",
       "obs_year_start": 1960,
       "obs_year_end": 1960,
-      "locator": "p. 132 Table 1"
+      "locator": "p. 132 Table 1",
+      "subcohort_label": "birth_opv_maternal_ab_high_gt128"
     },
     {
       "sero_id": "cs60mx_s15",
@@ -385,11 +392,12 @@
       "sampling_design_note": "first vaccine at four months after placebo",
       "metric_type": "seroconversion_rate",
       "timing_relative_to_outbreak": "paired_conversion",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "assay_method": "Cytopathic neutralization",
       "cutoff_titer": "At least eightfold rise in one month",
-      "locator": "p. 133 Table 2"
+      "locator": "p. 133 Table 2",
+      "subcohort_label": "placebo_at_birth_first_opv_4mo"
     },
     {
       "sero_id": "cs60mx_s16",
@@ -407,7 +415,8 @@
       "value_provenance": "printed_verbatim",
       "assay_method": "Cytopathic neutralization",
       "cutoff_titer": "At least eightfold rise in one month",
-      "locator": "p. 133 Table 3"
+      "locator": "p. 133 Table 3",
+      "subcohort_label": "birth_opv_second_dose_4mo_prior_nonresponders"
     },
     {
       "sero_id": "cs60mx_s17",
@@ -425,7 +434,8 @@
       "value_provenance": "printed_verbatim",
       "assay_method": "Cytopathic neutralization",
       "cutoff_titer": "At least eightfold rise in one month",
-      "locator": "p. 133 Table 3"
+      "locator": "p. 133 Table 3",
+      "subcohort_label": "birth_opv_second_dose_4mo_prior_responders"
     },
     {
       "sero_id": "cs60mx_s18",
@@ -541,7 +551,8 @@
       "cutoff_titer": "At least 4 times expected passive titer at four months, 37-day half-life",
       "obs_year_start": 1960,
       "obs_year_end": 1960,
-      "locator": "p. 132 Table 1"
+      "locator": "p. 132 Table 1",
+      "subcohort_label": "birth_opv_maternal_ab_low_le128"
     },
     {
       "sero_id": "cs60mx_s24",
@@ -561,7 +572,8 @@
       "cutoff_titer": "At least 4 times expected passive titer at four months, 37-day half-life",
       "obs_year_start": 1960,
       "obs_year_end": 1960,
-      "locator": "p. 132 Table 1"
+      "locator": "p. 132 Table 1",
+      "subcohort_label": "birth_opv_maternal_ab_high_gt128"
     },
     {
       "sero_id": "cs60mx_s25",
@@ -575,11 +587,12 @@
       "sampling_design_note": "first vaccine at four months after placebo",
       "metric_type": "seroconversion_rate",
       "timing_relative_to_outbreak": "paired_conversion",
-      "row_granularity": "marginal_total",
+      "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "assay_method": "Cytopathic neutralization",
       "cutoff_titer": "At least eightfold rise in one month",
-      "locator": "p. 133 Table 2"
+      "locator": "p. 133 Table 2",
+      "subcohort_label": "placebo_at_birth_first_opv_4mo"
     },
     {
       "sero_id": "cs60mx_s26",
@@ -597,7 +610,8 @@
       "value_provenance": "printed_verbatim",
       "assay_method": "Cytopathic neutralization",
       "cutoff_titer": "At least eightfold rise in one month",
-      "locator": "p. 133 Table 3"
+      "locator": "p. 133 Table 3",
+      "subcohort_label": "birth_opv_second_dose_4mo_prior_nonresponders"
     },
     {
       "sero_id": "cs60mx_s27",
@@ -615,7 +629,8 @@
       "value_provenance": "printed_verbatim",
       "assay_method": "Cytopathic neutralization",
       "cutoff_titer": "At least eightfold rise in one month",
-      "locator": "p. 133 Table 3"
+      "locator": "p. 133 Table 3",
+      "subcohort_label": "birth_opv_second_dose_4mo_prior_responders"
     },
     {
       "sero_id": "cs60mx_s28",
