@@ -1,0 +1,700 @@
+{
+  "schema_version": "2.5",
+  "source_id": "tw_vapp_sun_2003",
+  "pdf_sha256": "9592dc4fee26c2ac65a0340330a7751d8b53b788c0797706dd107e7c4b4c0b77",
+  "pdf_page_count": 17,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "sun03_ilan",
+      "evidence_unit_id": "tw_national_2001_2004_cvid_ivdpv1",
+      "geography": "Ilan County, Taiwan",
+      "country_iso3": "TWN",
+      "year_start": 2001,
+      "year_end": 2002,
+      "setting_type": "pid_cohort",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "iVDPV1",
+      "visual_verified": "TRUE",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "extra": {
+        "report_date": "2001-04-16",
+        "case_search": "15 family members, 14 community members, 1637 school persons including 1554 students, 16 after-school persons including 11 students. No suspected cases.",
+        "school_opv": "Six due for catch-up. Three vaccinated March 6 and two March 8, 2001. One deferred. Two grade peers vaccinated outside index classroom.",
+        "follow_up": "PV1 last positive March 12, 2002. No PV in samples after July 29, 2002, echovirus 7 detected. Repeat monitoring every two months.",
+        "article": "English version, HC Sun et al., Epidemiology Bulletin 19(11), November 25 2003. Byline p.272."
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "setting_id": "sun03_ilan",
+      "obs_id": "sun03_ilan_case",
+      "age_label_raw": "8 years",
+      "serotype_stratum": "iVDPV1",
+      "clinical_endpoint": "bulbar_or_bulbospinal",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "cases_n": 1,
+      "extra": {
+        "superseded_or_overlap_with": "tw_vapp_yang_2005"
+      },
+      "sex_stratum": "male",
+      "vapp_exposure_class": "pid_immunodeficient",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "obs_id": "sun03_ilan_residual",
+      "age_label_raw": "8 years",
+      "serotype_stratum": "iVDPV1",
+      "clinical_endpoint": "residual_paralysis_60d",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.266–267",
+      "cases_n": 1,
+      "extra": {
+        "superseded_or_overlap_with": "tw_vapp_yang_2005"
+      },
+      "sex_stratum": "male",
+      "vapp_exposure_class": "pid_immunodeficient",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001
+    }
+  ],
+  "case_line_lists": [
+    {
+      "setting_id": "sun03_ilan",
+      "case_id": "sun03_ilan_boy",
+      "case_label_raw": "Second-grade boy, born 1993",
+      "person_cluster_id": "tw_yang2005_cvid_ivdpv1",
+      "sex_stratum": "male",
+      "age_label_raw": "8 years",
+      "age_yr": 8,
+      "clinical_endpoint": "bulbar_or_bulbospinal",
+      "vapp_exposure_class": "pid_immunodeficient",
+      "isolated_serotype": "iVDPV1",
+      "vaccine_history": "OPV at 2, 4, 6 and 15 months and 6 years. Last dose September 20, 1999.",
+      "pid_or_cofactor": "Immunodeficiency, IVIG",
+      "residual_outcome": "Unimproved paralysis at 60 days, motor nerve abnormalities",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "extra": {
+        "opv_dates": [
+          "1993-03-25",
+          "1993-05-27",
+          "1993-07-29",
+          "1994-10-13",
+          "1999-09-20"
+        ],
+        "onset": "2001-04-09",
+        "symptom_start": "2001-04-06",
+        "hospitalization": "April 10–13, referred April 13 for dysphagia. Respiratory support.",
+        "fever_c": 38,
+        "csf_wbc": 67,
+        "csf_protein": 125.7,
+        "may_igg_mg_dl": 270,
+        "repeat_igg_six_months": 270,
+        "iga_mg_dl": "<5.88",
+        "igm_mg_dl": 7.78,
+        "cd4_cd8": 0.3
+      }
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_grade_2_class_3",
+      "age_label_raw": "grade 2 class 3",
+      "target_agent": "any_PV",
+      "specimen_type": "stool_isolation",
+      "n_tested": 33,
+      "n_positive": 0,
+      "metric_type": "carriage_prevalence",
+      "timing_relative_to_outbreak": "acute",
+      "locator": "pp.265–266, Table 3",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "polio_negative": 33,
+        "adenovirus": 2
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_after_school",
+      "age_label_raw": "after school",
+      "target_agent": "any_PV",
+      "specimen_type": "stool_isolation",
+      "n_tested": 11,
+      "n_positive": 0,
+      "metric_type": "carriage_prevalence",
+      "timing_relative_to_outbreak": "acute",
+      "locator": "pp.265–266, Table 3",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "polio_negative": 11,
+        "adenovirus": 0
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_community",
+      "age_label_raw": "community",
+      "target_agent": "any_PV",
+      "specimen_type": "stool_isolation",
+      "n_tested": 15,
+      "n_positive": 0,
+      "metric_type": "carriage_prevalence",
+      "timing_relative_to_outbreak": "acute",
+      "locator": "pp.265–266, Table 3",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "polio_negative": 15,
+        "adenovirus": 0
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_siblings",
+      "age_label_raw": "siblings",
+      "target_agent": "any_PV",
+      "specimen_type": "stool_isolation",
+      "n_tested": 3,
+      "n_positive": 0,
+      "metric_type": "carriage_prevalence",
+      "timing_relative_to_outbreak": "acute",
+      "locator": "pp.265–266, Table 3",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "polio_negative": 3,
+        "adenovirus": 1
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_D5",
+      "age_label_raw": "8 years",
+      "target_agent": "iVDPV1",
+      "specimen_type": "throat_swab",
+      "n_tested": 1,
+      "n_positive": 1,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "locator": "p.274 Table 1",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "collection_date": "2001/04/14",
+        "printed_day": 5
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_D17",
+      "age_label_raw": "8 years",
+      "target_agent": "iVDPV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "locator": "p.274 Table 1",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "collection_date": "2001/04/16",
+        "printed_day": 17
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_D18",
+      "age_label_raw": "8 years",
+      "target_agent": "iVDPV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "locator": "p.274 Table 1",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "collection_date": "2001/04/27",
+        "printed_day": 18
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_D52",
+      "age_label_raw": "8 years",
+      "target_agent": "iVDPV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "locator": "p.274 Table 1",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "collection_date": "2001/05/31",
+        "printed_day": 52
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_D54",
+      "age_label_raw": "8 years",
+      "target_agent": "iVDPV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "locator": "p.274 Table 1",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "collection_date": "2001/06/02",
+        "printed_day": 54
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_D179",
+      "age_label_raw": "8 years",
+      "target_agent": "iVDPV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "locator": "p.274 Table 1",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "collection_date": "2001/10/05",
+        "printed_day": 179
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_D224",
+      "age_label_raw": "8 years",
+      "target_agent": "iVDPV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "locator": "p.274 Table 1",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "collection_date": "2001/11/19",
+        "printed_day": 224
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_D261",
+      "age_label_raw": "8 years",
+      "target_agent": "iVDPV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "locator": "p.274 Table 1",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "collection_date": "2001/12/26",
+        "printed_day": 261
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "viro_id": "sun03_ilan_D337",
+      "age_label_raw": "8 years",
+      "target_agent": "iVDPV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "locator": "p.274 Table 1",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 2002,
+      "obs_year_end": 2002,
+      "extra": {
+        "collection_date": "2002/03/12",
+        "printed_day": 337
+      }
+    }
+  ],
+  "animal_and_molecular_phenotypes": [
+    {
+      "setting_id": "sun03_ilan",
+      "assay_id": "sun03_ilan_D5_vp1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Human clinical isolate",
+      "strain_or_isolate_id": "D5",
+      "serotype_stratum": "iVDPV1",
+      "vp1_pct_divergence": 2.76,
+      "marker_summary": "VP1 divergence from vaccine reference",
+      "is_primary_extract": "TRUE",
+      "locator": "p.274 Table 1",
+      "extra": {
+        "collection_date": "2001/04/14",
+        "printed_day": 5,
+        "differing_nt": 25
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "assay_id": "sun03_ilan_D17_vp1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Human clinical isolate",
+      "strain_or_isolate_id": "D17",
+      "serotype_stratum": "iVDPV1",
+      "vp1_pct_divergence": 2.43,
+      "marker_summary": "VP1 divergence from vaccine reference",
+      "is_primary_extract": "TRUE",
+      "locator": "p.274 Table 1",
+      "extra": {
+        "collection_date": "2001/04/16",
+        "printed_day": 17,
+        "differing_nt": 22
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "assay_id": "sun03_ilan_D18_vp1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Human clinical isolate",
+      "strain_or_isolate_id": "D18",
+      "serotype_stratum": "iVDPV1",
+      "vp1_pct_divergence": 2.43,
+      "marker_summary": "VP1 divergence from vaccine reference",
+      "is_primary_extract": "TRUE",
+      "locator": "p.274 Table 1",
+      "extra": {
+        "collection_date": "2001/04/27",
+        "printed_day": 18,
+        "differing_nt": 22
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "assay_id": "sun03_ilan_D52_vp1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Human clinical isolate",
+      "strain_or_isolate_id": "D52",
+      "serotype_stratum": "iVDPV1",
+      "vp1_pct_divergence": 2.76,
+      "marker_summary": "VP1 divergence from vaccine reference",
+      "is_primary_extract": "TRUE",
+      "locator": "p.274 Table 1",
+      "extra": {
+        "collection_date": "2001/05/31",
+        "printed_day": 52,
+        "differing_nt": 25
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "assay_id": "sun03_ilan_D54_vp1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Human clinical isolate",
+      "strain_or_isolate_id": "D54",
+      "serotype_stratum": "iVDPV1",
+      "vp1_pct_divergence": 2.76,
+      "marker_summary": "VP1 divergence from vaccine reference",
+      "is_primary_extract": "TRUE",
+      "locator": "p.274 Table 1",
+      "extra": {
+        "collection_date": "2001/06/02",
+        "printed_day": 54,
+        "differing_nt": 25
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "assay_id": "sun03_ilan_D179_vp1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Human clinical isolate",
+      "strain_or_isolate_id": "D179",
+      "serotype_stratum": "iVDPV1",
+      "vp1_pct_divergence": 2.98,
+      "marker_summary": "VP1 divergence from vaccine reference",
+      "is_primary_extract": "TRUE",
+      "locator": "p.274 Table 1",
+      "extra": {
+        "collection_date": "2001/10/05",
+        "printed_day": 179,
+        "differing_nt": 27
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "assay_id": "sun03_ilan_D224_vp1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Human clinical isolate",
+      "strain_or_isolate_id": "D224",
+      "serotype_stratum": "iVDPV1",
+      "vp1_pct_divergence": 3.2,
+      "marker_summary": "VP1 divergence from vaccine reference",
+      "is_primary_extract": "TRUE",
+      "locator": "p.274 Table 1",
+      "extra": {
+        "collection_date": "2001/11/19",
+        "printed_day": 224,
+        "differing_nt": 29
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "assay_id": "sun03_ilan_D261_vp1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Human clinical isolate",
+      "strain_or_isolate_id": "D261",
+      "serotype_stratum": "iVDPV1",
+      "vp1_pct_divergence": 3.2,
+      "marker_summary": "VP1 divergence from vaccine reference",
+      "is_primary_extract": "TRUE",
+      "locator": "p.274 Table 1",
+      "extra": {
+        "collection_date": "2001/12/26",
+        "printed_day": 261,
+        "differing_nt": 29
+      }
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "assay_id": "sun03_ilan_D337_vp1",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Human clinical isolate",
+      "strain_or_isolate_id": "D337",
+      "serotype_stratum": "iVDPV1",
+      "vp1_pct_divergence": 3.53,
+      "marker_summary": "VP1 divergence from vaccine reference",
+      "is_primary_extract": "TRUE",
+      "locator": "p.274 Table 1",
+      "extra": {
+        "collection_date": "2002/03/12",
+        "printed_day": 337,
+        "differing_nt": 32
+      }
+    }
+  ],
+  "human_serology": [
+    {
+      "setting_id": "sun03_ilan",
+      "sero_id": "sun03_ilan_pair1",
+      "serotype_tested": "PV1",
+      "age_label_raw": "8 years",
+      "metric_type": "fourfold_rise_rate",
+      "timing_relative_to_outbreak": "paired_conversion",
+      "assay_method": "Neutralization",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "day_10_titer": 16,
+        "day_36_titer": 8
+      },
+      "notes": "Individual pair only. No rate assigned because the authors flag IVIG interference.",
+      "locator": "p.267 and Table 4"
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "sero_id": "sun03_ilan_pair2",
+      "serotype_tested": "PV2",
+      "age_label_raw": "8 years",
+      "metric_type": "fourfold_rise_rate",
+      "timing_relative_to_outbreak": "paired_conversion",
+      "assay_method": "Neutralization",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "day_10_titer": 32,
+        "day_36_titer": 8
+      },
+      "notes": "Individual pair only. No rate assigned because the authors flag IVIG interference.",
+      "locator": "p.267 and Table 4"
+    },
+    {
+      "setting_id": "sun03_ilan",
+      "sero_id": "sun03_ilan_pair3",
+      "serotype_tested": "PV3",
+      "age_label_raw": "8 years",
+      "metric_type": "fourfold_rise_rate",
+      "timing_relative_to_outbreak": "paired_conversion",
+      "assay_method": "Neutralization",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "obs_year_start": 2001,
+      "obs_year_end": 2001,
+      "extra": {
+        "day_10_titer": 8,
+        "day_36_titer": "<8"
+      },
+      "notes": "Individual pair only. No rate assigned because the authors flag IVIG interference.",
+      "locator": "p.267 and Table 4"
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "sun03_ilan_d1",
+      "evidence_unit_id": "tw_national_2001_2004_cvid_ivdpv1",
+      "target_table": "case_line_lists",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "printed_value": "p.263 IgG 270 twice, CD4/CD8 0.3",
+      "recomputed_or_alt_value": "p.267 IgG 720 and ratio 8. The ratio is described as low. Retain p.263.",
+      "discrepancy_type": "typographical_error",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "sun03_ilan_d2",
+      "evidence_unit_id": "tw_national_2001_2004_cvid_ivdpv1",
+      "target_table": "case_line_lists",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "printed_value": "p.263 admission on April 12",
+      "recomputed_or_alt_value": "Same sentence gives hospitalization April 10–13.",
+      "discrepancy_type": "typographical_error",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "sun03_ilan_d3",
+      "evidence_unit_id": "tw_national_2001_2004_cvid_ivdpv1",
+      "target_table": "virological_surveillance_and_shedding",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "printed_value": "p.265 three sisters and one brother",
+      "recomputed_or_alt_value": "Family description and Table 3 support two sisters and one brother.",
+      "discrepancy_type": "text_vs_table_conflict",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "sun03_ilan_d4",
+      "evidence_unit_id": "tw_national_2001_2004_cvid_ivdpv1",
+      "target_table": "virological_surveillance_and_shedding",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "printed_value": "Table 1 April 16 is day 17",
+      "recomputed_or_alt_value": "Seven days from April 9. Preserve both printed fields.",
+      "discrepancy_type": "typographical_error",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "sun03_ilan_d5",
+      "evidence_unit_id": "tw_national_2001_2004_cvid_ivdpv1",
+      "target_table": "virological_surveillance_and_shedding",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "printed_value": "p.263 stool day list omits days 18 and 224",
+      "recomputed_or_alt_value": "Table 1 includes both.",
+      "discrepancy_type": "text_vs_table_conflict",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "sun03_ilan_d6",
+      "evidence_unit_id": "tw_national_2001_2004_cvid_ivdpv1",
+      "target_table": "animal_and_molecular_phenotypes",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "printed_value": "Table 1 heading 960 nt",
+      "recomputed_or_alt_value": "p.268 gives 906, consistent with all nine percentages.",
+      "discrepancy_type": "text_vs_table_conflict",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "sun03_ilan_d7",
+      "evidence_unit_id": "tw_national_2001_2004_cvid_ivdpv1",
+      "target_table": "case_line_lists",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "printed_value": "pp.262,269 fourth dose at 15 months, p.269 gives October 13, 1994",
+      "recomputed_or_alt_value": "Yang 2005 reports fourth dose at 21 months and fifth at 6.7 years.",
+      "discrepancy_type": "cross_paper_revision",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "sun03_ilan_d8",
+      "evidence_unit_id": "tw_national_2001_2004_cvid_ivdpv1",
+      "target_table": "case_line_lists",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "printed_value": "p.263 IgM 7.78 mg/dL",
+      "recomputed_or_alt_value": "Yang 2005 reports 6.2 mg/dL. Sampling time may differ.",
+      "discrepancy_type": "cross_paper_revision",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "sun03_ilan_d9",
+      "evidence_unit_id": "tw_national_2001_2004_cvid_ivdpv1",
+      "target_table": "case_line_lists",
+      "locator": "pp.262–269, Tables 1, 3–5",
+      "printed_value": "p.269 cites Fig. 3 for OPV history",
+      "recomputed_or_alt_value": "Article ends at Fig. 2. Five dates given in text.",
+      "discrepancy_type": "citation_omission",
+      "resolution_status": "open_check_needed"
+    }
+  ]
+}

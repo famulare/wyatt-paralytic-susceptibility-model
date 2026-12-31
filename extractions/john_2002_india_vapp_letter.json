@@ -1,0 +1,148 @@
+{
+  "schema_version": "2.5",
+  "source_id": "john_2002_india_vapp_letter",
+  "pdf_sha256": "f4653fa082ba42289b053553f336fcb9d776e9fa5623d013c4eb3950038429b9",
+  "pdf_page_count": 1,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "john_2002_india_vapp_letter_main",
+      "evidence_unit_id": "in_national_1999_2002_vapp",
+      "geography": "India",
+      "country_iso3": "IND",
+      "year_start": 1999,
+      "year_end": 1999,
+      "setting_type": "vapp_campaign",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "Sabin OPV",
+      "case_definition_summary": "Letter reinterpreting Kohler surveillance using annual births as a proxy for cohort size. Age attribution disputed.",
+      "locator": "PDF p. 1, Bulletin WHO 80(11), p. 917",
+      "visual_verified": "TRUE",
+      "extra": {
+        "under_five_population": 125000000,
+        "mean_doses_per_child": 6,
+        "previous_three_years": {
+          "routine": 3,
+          "campaign_per_year": 2,
+          "cumulative_by_age_1_2_3_to_4": [
+            5,
+            7,
+            9
+          ]
+        },
+        "estimated_cumulative_doses_1999": [
+          11,
+          15
+        ],
+        "comparators_immunized_infants_per_case": {
+          "USA": 750000,
+          "Norway": 400000,
+          "England_and_Wales": 400000
+        },
+        "tcg": {
+          "per_million_births": 1,
+          "global_annual": 120,
+          "india_expected": 25,
+          "observed_to_expected_rounded": 7
+        },
+        "author_extrapolations": {
+          "wild_to_vapp_factor": [
+            1000,
+            1500
+          ],
+          "india_historical_annual": 200000,
+          "india_expected": [
+            130,
+            200
+          ],
+          "usa_pre_annual": [
+            10000,
+            12000
+          ],
+          "usa_opv_annual": [
+            8,
+            10
+          ],
+          "developing_countries_pre_annual": [
+            600000,
+            800000
+          ],
+          "developing_countries_expected": [
+            400,
+            800
+          ],
+          "india_share": 0.25,
+          "india_expected_by_share": [
+            100,
+            200
+          ]
+        }
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "john_2002_india_vapp_letter_births",
+      "setting_id": "john_2002_india_vapp_letter_main",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "under 5 years",
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "author_estimated",
+      "denominator_type": "live_births_cohort",
+      "is_primary_extract": "TRUE",
+      "locator": "PDF p. 1, Bulletin WHO 80(11), p. 917",
+      "age_min_yr": 0,
+      "age_max_yr": 4,
+      "denominator_value": 25000000,
+      "extra": {
+        "superseded_or_overlap_with": "kohler_2002_india_vapp_bullwho_all",
+        "case_count_provenance": "printed_verbatim",
+        "primary_source_under_five": 158,
+        "primary_source_all_ages": 181,
+        "per_million_births": 7,
+        "births_per_case": 143000,
+        "assumption": "Similar annual case counts in successive years, no cohort follow-up."
+      },
+      "cases_n": 181
+    },
+    {
+      "obs_id": "john_2002_india_vapp_letter_doses",
+      "setting_id": "john_2002_india_vapp_letter_main",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "under 5 years",
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "author_estimated",
+      "denominator_type": "opv_doses_administered",
+      "is_primary_extract": "FALSE",
+      "locator": "PDF p. 1, Bulletin WHO 80(11), p. 917",
+      "age_min_yr": 0,
+      "age_max_yr": 4,
+      "denominator_value": 733000000,
+      "extra": {
+        "superseded_or_overlap_with": "kohler_2002_india_vapp_bullwho_all",
+        "case_count_provenance": "printed_verbatim",
+        "primary_source_under_five": 158,
+        "primary_source_all_ages": 181
+      },
+      "cases_n": 181
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "john_2002_india_vapp_letter_disc_births",
+      "evidence_unit_id": "in_national_1999_2002_vapp",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "john_2002_india_vapp_letter_births",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "181 under five in both denominator comparisons",
+      "recomputed_or_alt_value": "Kohler et al. report 181 overall and 158 under five. Retain John’s calculation as published.",
+      "resolution_status": "open_check_needed",
+      "locator": "PDF p. 1, Bulletin WHO 80(11), p. 917"
+    }
+  ]
+}

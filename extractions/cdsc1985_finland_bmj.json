@@ -1,0 +1,466 @@
+{
+  "schema_version": "2.5",
+  "source_id": "cdsc1985_finland_bmj",
+  "pdf_sha256": "1d33ada67eda8d40b6357b99b777cd405e1d6364ed9a85f34f9115aa1d119645",
+  "pdf_page_count": 2,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "cdsc85_fi",
+      "evidence_unit_id": "fi_national_1984_1985_wpv3",
+      "country_iso3": "FIN",
+      "geography": "Finland",
+      "year_start": 1984,
+      "year_end": 1985,
+      "setting_type": "post_elimination_importation",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV3",
+      "locator": "BMJ 291 pp.41-42",
+      "visual_verified": "TRUE",
+      "prior_immunity_context": "IPV coverage >90%, 98% under one. Six doses at 5 and 6 months, 2, 6, 11 and 16 years, military booster at 20.",
+      "ascertainment_note": "Interim PHLS CDSC report from Finnish National Public Health Institute. Historical sewage and antibody comparisons predate outbreak.",
+      "case_definition_summary": "One meningitic index patient and five additional paralytic patients positive for PV3. Four suspected paralytic cases under investigation including one August 1984 onset.",
+      "extra": {
+        "non_vaccine_like_isolates_of_six": 6,
+        "previous_case_free_years": 20,
+        "sewage_detection_excreting_pct_approx": 1,
+        "response": "Extra dose under 18, planned Sabin campaign for nearly five million, replacement IPV advanced to 1985.",
+        "lapinleimu_1982_total": 1463,
+        "booster_response_initially_antibody_negative": {
+          "PV1": 14,
+          "PV3": 10
+        }
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "cdsc85_fi_obs1",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.41",
+      "serotype_stratum": "PV3",
+      "clinical_endpoint": "nonparalytic_meningitis",
+      "cases_n": 1,
+      "age_label_raw": "6 years",
+      "is_canonical_partition": "FALSE",
+      "row_granularity": "marginal_total",
+      "denominator_type": "case_only_no_denom",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 1984,
+      "obs_year_end": 1984,
+      "notes": "Mid October index patient",
+      "extra": {
+        "superseded_or_overlap_with": [
+          "hovi_1986_finland_lancet",
+          "kinnunen1986_finland_1984_cases",
+          "kinnunen_1986_finland_pv3"
+        ]
+      }
+    },
+    {
+      "obs_id": "cdsc85_fi_obs2",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.41",
+      "serotype_stratum": "PV3",
+      "clinical_endpoint": "paralytic_all",
+      "cases_n": 5,
+      "age_label_raw": "4-33 years",
+      "is_canonical_partition": "FALSE",
+      "row_granularity": "marginal_total",
+      "denominator_type": "case_only_no_denom",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 1984,
+      "obs_year_end": 1984,
+      "notes": "November-December isolations",
+      "extra": {
+        "superseded_or_overlap_with": [
+          "hovi_1986_finland_lancet",
+          "kinnunen1986_finland_1984_cases",
+          "kinnunen_1986_finland_pv3"
+        ]
+      }
+    },
+    {
+      "obs_id": "cdsc85_fi_obs3",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.41",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "paralytic_all",
+      "cases_n": 4,
+      "age_label_raw": "age unspecified",
+      "is_canonical_partition": "FALSE",
+      "row_granularity": "marginal_total",
+      "denominator_type": "case_only_no_denom",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": "NA",
+      "obs_year_end": "NA",
+      "notes": "Suspected only, investigation pending",
+      "extra": {
+        "superseded_or_overlap_with": [
+          "hovi_1986_finland_lancet",
+          "kinnunen1986_finland_1984_cases",
+          "kinnunen_1986_finland_pv3"
+        ]
+      }
+    }
+  ],
+  "case_line_lists": [
+    {
+      "case_id": "cdsc85_fi_case1",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.41",
+      "case_label_raw": "6 year old",
+      "age_label_raw": "6 years",
+      "age_yr": 6,
+      "sex_stratum": "male",
+      "isolated_serotype": "PV3",
+      "clinical_endpoint": "nonparalytic_meningitis",
+      "vaccine_history": "IPV doses: 3",
+      "pid_or_cofactor": "NA",
+      "residual_outcome": "Mild meningitis",
+      "extra": {
+        "superseded_or_overlap_with": [
+          "hovi_1986_finland_lancet",
+          "kinnunen1986_finland_1984_cases",
+          "kinnunen_1986_finland_pv3"
+        ]
+      }
+    },
+    {
+      "case_id": "cdsc85_fi_case2",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.41",
+      "case_label_raw": "31 year old",
+      "age_label_raw": "31 years",
+      "age_yr": 31,
+      "sex_stratum": "female",
+      "isolated_serotype": "PV3",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "IPV doses: 0",
+      "pid_or_cofactor": "pregnancy",
+      "residual_outcome": "NA",
+      "extra": {
+        "superseded_or_overlap_with": [
+          "hovi_1986_finland_lancet",
+          "kinnunen1986_finland_1984_cases",
+          "kinnunen_1986_finland_pv3"
+        ]
+      }
+    },
+    {
+      "case_id": "cdsc85_fi_case3",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.41",
+      "case_label_raw": "33 year old",
+      "age_label_raw": "33 years",
+      "age_yr": 33,
+      "sex_stratum": "male",
+      "isolated_serotype": "PV3",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "IPV doses: 1 about 20 years earlier",
+      "pid_or_cofactor": "Hodgkin disease",
+      "residual_outcome": "NA",
+      "extra": {
+        "superseded_or_overlap_with": [
+          "hovi_1986_finland_lancet",
+          "kinnunen1986_finland_1984_cases",
+          "kinnunen_1986_finland_pv3"
+        ]
+      }
+    },
+    {
+      "case_id": "cdsc85_fi_case4",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.41",
+      "case_label_raw": "17 year old",
+      "age_label_raw": "17 years",
+      "age_yr": 17,
+      "sex_stratum": "male",
+      "isolated_serotype": "PV3",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "IPV doses: 5",
+      "pid_or_cofactor": "NA",
+      "residual_outcome": "Respiratory paralysis, death attributed to anaesthesia for tracheostomy repair",
+      "extra": {
+        "superseded_or_overlap_with": [
+          "hovi_1986_finland_lancet",
+          "kinnunen1986_finland_1984_cases",
+          "kinnunen_1986_finland_pv3"
+        ]
+      }
+    },
+    {
+      "case_id": "cdsc85_fi_case5",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.41",
+      "case_label_raw": "12 year old",
+      "age_label_raw": "12 years",
+      "age_yr": 12,
+      "sex_stratum": "male",
+      "isolated_serotype": "PV3",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "IPV doses: 5",
+      "pid_or_cofactor": "NA",
+      "residual_outcome": "NA",
+      "extra": {
+        "superseded_or_overlap_with": [
+          "hovi_1986_finland_lancet",
+          "kinnunen1986_finland_1984_cases",
+          "kinnunen_1986_finland_pv3"
+        ]
+      }
+    },
+    {
+      "case_id": "cdsc85_fi_case6",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.41",
+      "case_label_raw": "4 year old",
+      "age_label_raw": "4 years",
+      "age_yr": 4,
+      "sex_stratum": "male",
+      "isolated_serotype": "PV3",
+      "clinical_endpoint": "paralytic_all",
+      "vaccine_history": "IPV doses: 2",
+      "pid_or_cofactor": "NA",
+      "residual_outcome": "Mild encephalitis and paralysis, reported recovered",
+      "extra": {
+        "superseded_or_overlap_with": [
+          "hovi_1986_finland_lancet",
+          "kinnunen1986_finland_1984_cases",
+          "kinnunen_1986_finland_pv3"
+        ]
+      }
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "cdsc85_fi_viro1",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.41",
+      "target_agent": "PV3",
+      "specimen_type": "stool_or_throat_clinical",
+      "n_tested": 700,
+      "n_positive": 100,
+      "sampling_design_note": "Healthy contacts of index or excreters, denominator approximate",
+      "age_label_raw": "mostly children",
+      "timing_relative_to_outbreak": "acute",
+      "metric_type": "carriage_prevalence",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "denominator_approximate": "TRUE"
+      }
+    },
+    {
+      "viro_id": "cdsc85_fi_viro2",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "pp.41-42",
+      "target_agent": "PV3",
+      "specimen_type": "environmental_sewage",
+      "n_tested": 8,
+      "n_positive": 8,
+      "sampling_design_note": "Helsinki district, eight sites",
+      "age_label_raw": "environmental sample",
+      "timing_relative_to_outbreak": "acute",
+      "metric_type": "isolation_yield",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim"
+    },
+    {
+      "viro_id": "cdsc85_fi_viro3",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "pp.41-42",
+      "target_agent": "PV3",
+      "specimen_type": "environmental_sewage",
+      "n_tested": "NA",
+      "n_positive": 12,
+      "sampling_design_note": "Specimens from 21 cities, city count is not a specimen denominator",
+      "age_label_raw": "environmental sample",
+      "timing_relative_to_outbreak": "acute",
+      "metric_type": "isolation_yield",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim"
+    },
+    {
+      "viro_id": "cdsc85_fi_viro4",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "pp.41-42",
+      "target_agent": "any_PV",
+      "specimen_type": "environmental_sewage",
+      "n_tested": 408,
+      "n_positive": 0,
+      "sampling_design_note": "Helsinki 1971-81",
+      "age_label_raw": "environmental sample",
+      "timing_relative_to_outbreak": "pre_outbreak",
+      "metric_type": "isolation_yield",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 1971,
+      "obs_year_end": 1981
+    }
+  ],
+  "human_serology": [
+    {
+      "sero_id": "cdsc85_fi_sero1",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.42 Comment",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "pre_outbreak",
+      "age_label_raw": "1-6 years",
+      "age_min_yr": 1,
+      "age_max_yr": 6,
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "reported_pct_range": [
+          62,
+          67
+        ]
+      },
+      "notes": "Lapinleimu 1982 review, collection dates unspecified. Range across ages, no pooled percentage."
+    },
+    {
+      "sero_id": "cdsc85_fi_sero2",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.42 Comment",
+      "serotype_tested": "PV2",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "pre_outbreak",
+      "age_label_raw": "1-6 years",
+      "age_min_yr": 1,
+      "age_max_yr": 6,
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "reported_pct_range": [
+          83,
+          93
+        ]
+      },
+      "notes": "Lapinleimu 1982 review, collection dates unspecified. Range across ages, no pooled percentage."
+    },
+    {
+      "sero_id": "cdsc85_fi_sero3",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.42 Comment",
+      "serotype_tested": "PV3",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "pre_outbreak",
+      "age_label_raw": "1-6 years",
+      "age_min_yr": 1,
+      "age_max_yr": 6,
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "reported_pct_range": [
+          47,
+          60
+        ]
+      },
+      "notes": "Lapinleimu 1982 review, collection dates unspecified. Range across ages, no pooled percentage."
+    },
+    {
+      "sero_id": "cdsc85_fi_sero4",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.42 Comment",
+      "serotype_tested": "PV1",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "pre_outbreak",
+      "age_label_raw": "7-14 years",
+      "age_min_yr": 7,
+      "age_max_yr": 14,
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "reported_pct_range": [
+          80,
+          88
+        ]
+      },
+      "notes": "Lapinleimu 1982 review, collection dates unspecified. Range across ages, no pooled percentage."
+    },
+    {
+      "sero_id": "cdsc85_fi_sero5",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.42 Comment",
+      "serotype_tested": "PV2",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "pre_outbreak",
+      "age_label_raw": "7-14 years",
+      "age_min_yr": 7,
+      "age_max_yr": 14,
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "reported_pct_range": [
+          95,
+          98
+        ]
+      },
+      "notes": "Lapinleimu 1982 review, collection dates unspecified. Range across ages, no pooled percentage."
+    },
+    {
+      "sero_id": "cdsc85_fi_sero6",
+      "setting_id": "cdsc85_fi",
+      "is_primary_extract": "FALSE",
+      "locator": "p.42 Comment",
+      "serotype_tested": "PV3",
+      "metric_type": "seropositive_prevalence",
+      "timing_relative_to_outbreak": "pre_outbreak",
+      "age_label_raw": "7-14 years",
+      "age_min_yr": 7,
+      "age_max_yr": 14,
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "reported_pct_range": [
+          76,
+          85
+        ]
+      },
+      "notes": "Lapinleimu 1982 review, collection dates unspecified. Range across ages, no pooled percentage."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "cdsc85_fi_d1",
+      "evidence_unit_id": "fi_national_1984_1985_wpv3",
+      "target_table": "case_line_lists",
+      "locator": "p.41",
+      "discrepancy_type": "cross_paper_revision",
+      "printed_value": "Age 4, two doses and fully recovered",
+      "recomputed_or_alt_value": "Kinnunen 1986 case 4 reports three doses and mild left leg weakness at five months.",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "cdsc85_fi_d2",
+      "evidence_unit_id": "fi_national_1984_1985_wpv3",
+      "target_table": "study_settings",
+      "locator": "p.42",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Salk type trivalent oral poliovirus vaccine",
+      "recomputed_or_alt_value": "p.41 specifies inactivated routine vaccine. Sabin campaign described separately.",
+      "resolution_status": "open_check_needed"
+    }
+  ]
+}

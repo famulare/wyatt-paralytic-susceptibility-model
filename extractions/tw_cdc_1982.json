@@ -1,0 +1,181 @@
+{
+  "schema_version": "2.5",
+  "source_id": "tw_cdc_1982",
+  "pdf_sha256": "a60a8e68b835d16ca3a97b7c4dd815fe53a63d082ff7ae256da260c25db7d6b4",
+  "pdf_page_count": 12,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "tw_cdc82_nat",
+      "evidence_unit_id": "tw_national_1982_wpv1",
+      "geography": "Taiwan",
+      "country_iso3": "TWN",
+      "year_start": 1982,
+      "year_end": 1982,
+      "setting_type": "national_surveillance",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV1",
+      "visual_verified": "TRUE",
+      "locator": "p.493",
+      "extra": {
+        "as_of": "1982-09-07",
+        "first_confirmed": "Tai Chung City, 1982-05-29",
+        "age_range": "4 months to 32 years",
+        "prior_reports": "1966: 400 cases. 1975–81: fewer than nine annually.",
+        "campaign": "Trivalent OPV under 5, extended through age 12",
+        "known_history_pct": 71
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "setting_id": "tw_cdc82_nat",
+      "obs_id": "tw_cdc82_nat_early",
+      "age_label_raw": "all ages",
+      "serotype_stratum": "PV1",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "nested_subwindow",
+      "value_provenance": "printed_verbatim",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "locator": "p.493",
+      "cases_n": 388,
+      "extra": {
+        "superseded_or_overlap_with": "kim_farley_1984_taiwan_lancet"
+      }
+    },
+    {
+      "setting_id": "tw_cdc82_nat",
+      "obs_id": "tw_cdc82_nat_age0",
+      "age_label_raw": "<2",
+      "serotype_stratum": "PV1",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "locator": "p.493",
+      "case_share_pct": 56,
+      "extra": {
+        "superseded_or_overlap_with": "kim_farley_1984_taiwan_lancet"
+      },
+      "parent_obs_id": "tw_cdc82_nat_early",
+      "partition_axis": "age"
+    },
+    {
+      "setting_id": "tw_cdc82_nat",
+      "obs_id": "tw_cdc82_nat_age1",
+      "age_label_raw": "2–4",
+      "serotype_stratum": "PV1",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "locator": "p.493",
+      "case_share_pct": 15,
+      "extra": {
+        "superseded_or_overlap_with": "kim_farley_1984_taiwan_lancet"
+      },
+      "parent_obs_id": "tw_cdc82_nat_early",
+      "partition_axis": "age"
+    },
+    {
+      "setting_id": "tw_cdc82_nat",
+      "obs_id": "tw_cdc82_nat_opv0",
+      "age_label_raw": "all ages",
+      "serotype_stratum": "PV1",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "locator": "p.493",
+      "case_share_pct": 56,
+      "extra": {
+        "superseded_or_overlap_with": "kim_farley_1984_taiwan_lancet"
+      },
+      "dose_stratum": "0",
+      "notes": "Among 71% with known vaccination status.",
+      "parent_obs_id": "tw_cdc82_nat_early",
+      "partition_axis": "dose_known_history"
+    },
+    {
+      "setting_id": "tw_cdc82_nat",
+      "obs_id": "tw_cdc82_nat_opv1",
+      "age_label_raw": "all ages",
+      "serotype_stratum": "PV1",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "locator": "p.493",
+      "case_share_pct": 37,
+      "extra": {
+        "superseded_or_overlap_with": "kim_farley_1984_taiwan_lancet"
+      },
+      "dose_stratum": "1–2",
+      "notes": "Among 71% with known vaccination status.",
+      "parent_obs_id": "tw_cdc82_nat_early",
+      "partition_axis": "dose_known_history"
+    },
+    {
+      "setting_id": "tw_cdc82_nat",
+      "obs_id": "tw_cdc82_nat_opv2",
+      "age_label_raw": "all ages",
+      "serotype_stratum": "PV1",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "locator": "p.493",
+      "case_share_pct": 7,
+      "extra": {
+        "superseded_or_overlap_with": "kim_farley_1984_taiwan_lancet"
+      },
+      "dose_stratum": "≥3",
+      "notes": "Among 71% with known vaccination status.",
+      "parent_obs_id": "tw_cdc82_nat_early",
+      "partition_axis": "dose_known_history"
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "setting_id": "tw_cdc82_nat",
+      "viro_id": "tw_cdc82_nat_tested",
+      "age_label_raw": "all ages",
+      "target_agent": "PV1",
+      "specimen_type": "stool_or_throat_clinical",
+      "n_tested": 48,
+      "n_positive": 29,
+      "metric_type": "positive_case_isolates",
+      "timing_relative_to_outbreak": "acute",
+      "locator": "p.493",
+      "is_primary_extract": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "notes": "29 isolates from 48 patients tested. Specimen site unspecified. Numerator counts viruses, not distinct patients."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "tw_cdc82_nat_d1",
+      "evidence_unit_id": "tw_national_1982_wpv1",
+      "target_table": "human_clinical_rates",
+      "locator": "p.493",
+      "printed_value": "Oldest patient 32 years",
+      "recomputed_or_alt_value": "CDC 1983 final report gives 31 years.",
+      "discrepancy_type": "cross_paper_revision",
+      "resolution_status": "open_check_needed"
+    }
+  ]
+}

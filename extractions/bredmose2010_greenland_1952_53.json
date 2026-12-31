@@ -1,0 +1,228 @@
+{
+  "schema_version": "2.5",
+  "source_id": "bredmose2010_greenland_1952_53",
+  "pdf_sha256": "ea24e822b9df99249fa605f7bbfa600160dd55c39a649fc5580cf6006c4b4cf6",
+  "pdf_page_count": 163,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "brgl52",
+      "evidence_unit_id": "gl_west_1952_1953_wpv1",
+      "geography": "West Greenland, Godthåb and coastal settlements",
+      "country_iso3": "GRL",
+      "year_start": 1952,
+      "year_end": 1953,
+      "setting_type": "hospital_series",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "untyped",
+      "locator": "pp. 135-146",
+      "visual_verified": "TRUE",
+      "case_definition_summary": "Contemporaneous letters. Clinical impressions only, with initial diagnostic uncertainty. No antibody results or viral typing.",
+      "extra": {
+        "Godthaab": "Quarantine Nov 21, restrictions lifted by Dec 9. Three children receiving massage Nov 30. No new local case for five days then.",
+        "Kangek": "Four ill reported Nov 26, one with paralysis. Two definite on visit, one admitted.",
+        "Fiskenaesset": "Blood sampling January 11 for poliovirus antibodies. No prior reports, one retrospectively suspected girl with three weeks of left arm weakness.",
+        "response": "Two doctors, four nurses and two respirators requested from Denmark. Two boats delayed Jan 5. Author estimates team and equipment cost a quarter million.",
+        "other_observations": "Gurli had transient right arm weakness and general weakness, diagnosis unstated. Fig. 3 patient on manually operated oxygen mask later died, identity unclear. Neither counted as an additional polio patient.",
+        "travel": "Possible prior spread to Holsteinsborg and Kangek. Three days of sea transport considered impractical for respiratory paralysis."
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "brgl52_c1",
+      "setting_id": "brgl52",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "combined_clinical",
+      "age_label_raw": "All ages",
+      "obs_year_start": 1952,
+      "obs_year_end": 1952,
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 138, Kangek visit",
+      "extra": {
+        "admitted": 1,
+        "locality": "Kangek"
+      },
+      "cases_n": 2
+    },
+    {
+      "obs_id": "brgl52_c2",
+      "setting_id": "brgl52",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "All ages",
+      "obs_year_start": 1952,
+      "obs_year_end": 1952,
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 138, Nov 30",
+      "extra": {
+        "group": "Children in rehabilitation, possible overlap with Kangek admission"
+      },
+      "cases_n": 3
+    },
+    {
+      "obs_id": "brgl52_c3",
+      "setting_id": "brgl52",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "tentative_mild_signs",
+      "age_label_raw": "All ages",
+      "obs_year_start": 1952,
+      "obs_year_end": 1952,
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 136, Nov 22",
+      "extra": {
+        "description": "Two possible mild cases, neither admitted"
+      },
+      "cases_n": 2
+    },
+    {
+      "obs_id": "brgl52_c4",
+      "setting_id": "brgl52",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "nonparalytic_meningitis",
+      "age_label_raw": "All ages",
+      "obs_year_start": 1952,
+      "obs_year_end": 1952,
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 137, Nov 26",
+      "extra": {
+        "locality": "Egedesminde",
+        "description": "Reported without paralysis. Meningitis not specified."
+      },
+      "cases_n": 1
+    }
+  ],
+  "human_cofactors_and_ve": [],
+  "case_line_lists": [
+    {
+      "case_id": "brgl52_k1",
+      "setting_id": "brgl52",
+      "case_label_raw": "Godthåb first boy",
+      "sex_stratum": "male",
+      "age_label_raw": "age not stated",
+      "clinical_endpoint": "cranial_facial",
+      "residual_outcome": "Hemifacial paralysis persisted after general improvement. Neck stiffness and CSF cells.",
+      "locator": "p. 135",
+      "is_primary_extract": "TRUE"
+    },
+    {
+      "case_id": "brgl52_k2",
+      "setting_id": "brgl52",
+      "case_label_raw": "Steffine",
+      "sex_stratum": "female",
+      "age_label_raw": "age not stated",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Arm paralysis after five days of illness, CSF cells. Discharged Jan 6 with activity precautions.",
+      "locator": "pp. 135, 143",
+      "is_primary_extract": "TRUE"
+    },
+    {
+      "case_id": "brgl52_k3",
+      "setting_id": "brgl52",
+      "case_label_raw": "Godthåb respiratory paresis",
+      "sex_stratum": "male",
+      "age_label_raw": "age not stated",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Died overnight Nov 21-22 without respirator. CSF cells.",
+      "locator": "pp. 135-136",
+      "is_primary_extract": "TRUE"
+    },
+    {
+      "case_id": "brgl52_k4",
+      "setting_id": "brgl52",
+      "case_label_raw": "Kangek girl",
+      "sex_stratum": "female",
+      "age_label_raw": "3 år",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "One leg paralyzed, hospitalized.",
+      "locator": "pp. 137-138",
+      "is_primary_extract": "TRUE",
+      "age_yr": 3
+    },
+    {
+      "case_id": "brgl52_k5",
+      "setting_id": "brgl52",
+      "case_label_raw": "Marianne",
+      "sex_stratum": "female",
+      "age_label_raw": "ca. 12 år",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Dec 6 arm weakness, then other arm and respiratory failure. Tracheotomy and assisted breathing for about six weeks. Died Jan 20.",
+      "locator": "pp. 138-139, 143, 145-146",
+      "is_primary_extract": "TRUE",
+      "age_yr": 12
+    },
+    {
+      "case_id": "brgl52_k6",
+      "setting_id": "brgl52",
+      "case_label_raw": "Fiskenæsset girl",
+      "sex_stratum": "female",
+      "age_label_raw": "age not stated",
+      "clinical_endpoint": "tentative_mild_signs",
+      "residual_outcome": "Retrospective left arm weakness after headache and neck and back pain. Suspected only.",
+      "locator": "p. 144",
+      "is_primary_extract": "TRUE"
+    },
+    {
+      "case_id": "brgl52_k7",
+      "setting_id": "brgl52",
+      "case_label_raw": "Atangmik boy",
+      "sex_stratum": "male",
+      "age_label_raw": "age not stated",
+      "clinical_endpoint": "fatal",
+      "residual_outcome": "Death reported Jan 20 after a few days of illness. Clinical form unstated.",
+      "locator": "p. 146",
+      "is_primary_extract": "TRUE"
+    },
+    {
+      "case_id": "brgl52_k8",
+      "setting_id": "brgl52",
+      "case_label_raw": "Sara",
+      "sex_stratum": "female",
+      "age_label_raw": "age not stated",
+      "clinical_endpoint": "tentative_mild_signs",
+      "residual_outcome": "Admitted Sunday evening. Still unwell Nov 30, paralysis described as a future risk.",
+      "locator": "pp. 137-138",
+      "is_primary_extract": "TRUE"
+    },
+    {
+      "case_id": "brgl52_k9",
+      "setting_id": "brgl52",
+      "case_label_raw": "Marine station boarding house employee",
+      "sex_stratum": "unknown",
+      "age_label_raw": "age not stated",
+      "clinical_endpoint": "combined_clinical",
+      "residual_outcome": "Suspected polio on home visit Nov 25. No outcome given.",
+      "locator": "p. 137",
+      "is_primary_extract": "TRUE"
+    },
+    {
+      "case_id": "brgl52_k10",
+      "setting_id": "brgl52",
+      "case_label_raw": "Seminarist",
+      "sex_stratum": "unknown",
+      "age_label_raw": "age not stated",
+      "clinical_endpoint": "combined_clinical",
+      "residual_outcome": "Admitted the Sunday before Dec 6. No individual signs supplied.",
+      "locator": "p. 138",
+      "is_primary_extract": "TRUE"
+    }
+  ],
+  "source_discrepancies": []
+}

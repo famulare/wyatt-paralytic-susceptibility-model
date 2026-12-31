@@ -1,0 +1,262 @@
+{
+  "schema_version": "2.5",
+  "source_id": "lepine_1955_who_prophylaxie",
+  "pdf_sha256": "b1c9ed73c625f6ae5b6c646bb56541bad00c1c50afa3011bbb9c66128c261de4",
+  "pdf_page_count": 26,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s1",
+      "evidence_unit_id": "fr_global_pasteur_1950_1955_wpv",
+      "country_iso3": "USA",
+      "geography": "Utah, Iowa–Nebraska and Texas, then US community campaigns",
+      "year_start": 1952,
+      "year_end": 1953,
+      "locator": "449–451, 466–467",
+      "setting_type": "controlled_vaccine_trial",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "all_PV_untyped",
+      "visual_verified": "TRUE",
+      "extra": {
+        "hammon_1952": {
+          "children": 54772,
+          "gamma_globulin": 27386,
+          "gelatin_control": "other half",
+          "followup_weeks": 14,
+          "secondary_cases_within_week_pct": 90,
+          "estimated_injections_per_paralysis_prevented_high_incidence": "250–300",
+          "estimated_injections_per_paralysis_prevented_US": 2000,
+          "high_incidence_per_100000": 400
+        },
+        "campaign_1953": {
+          "states": 13,
+          "communities": 23,
+          "children_injected": 255000,
+          "counties_in_comparison": 5
+        }
+      },
+      "notes": "Secondary account of passive immunization. The 1953 mass campaign differed from the controlled 1952 trial."
+    },
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s2",
+      "evidence_unit_id": "fr_global_pasteur_1950_1955_wpv",
+      "country_iso3": "NLD",
+      "geography": "Limburg",
+      "year_start": 1952,
+      "year_end": 1952,
+      "locator": "450–451",
+      "setting_type": "multi_site_review",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "all_PV_untyped",
+      "visual_verified": "TRUE",
+      "extra": {
+        "hemmes_scenario": {
+          "children": 53600,
+          "litres": 210,
+          "projected_deaths": "17 or 14–15",
+          "projected_paralyses_with_sequelae": "42–43"
+        }
+      },
+      "notes": "Counterfactual injection cohort is not the observed denominator."
+    },
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s3",
+      "evidence_unit_id": "fr_global_pasteur_1950_1955_wpv",
+      "country_iso3": "FRA",
+      "geography": "France, national estimates reviewed in March 1954",
+      "year_start": 1944,
+      "year_end": 1953,
+      "locator": "454–455",
+      "setting_type": "multi_site_review",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV1",
+      "visual_verified": "TRUE",
+      "extra": {
+        "averaging_period": "preceding ten years, endpoints inferred as ten complete calendar years before March 1954. French typing series undated",
+        "typing_reference_41_pct": [
+          78,
+          6,
+          16
+        ],
+        "type_order": [
+          "PV1",
+          "PV2",
+          "PV3"
+        ],
+        "comparison_1951_pct": [
+          85,
+          12,
+          3
+        ],
+        "pait_1953_pct": [
+          80,
+          6,
+          14
+        ],
+        "global_estimate_pct": [
+          "80",
+          "5–8",
+          "12–15"
+        ],
+        "hypothetical_trial_size": 250000,
+        "expected_cases": "7–8",
+        "human_convalescent_titers": "generally above 1:20, pp. 460–461. Proposed 1:32 benchmark is inferential."
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s1",
+      "locator": "449",
+      "age_label_raw": "enfants",
+      "row_granularity": "marginal_total",
+      "is_primary_extract": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 1952,
+      "obs_year_end": 1952,
+      "obs_id": "lepine_1955_who_prophylaxie_obs1",
+      "cases_n": 104,
+      "notes": "Both comparison arms combined, no arm counts here.",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "all_PV_untyped",
+      "is_canonical_partition": "FALSE",
+      "denominator_type": "surveyed_sample",
+      "denominator_value": 54772
+    },
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s1",
+      "locator": "451",
+      "age_label_raw": "enfants",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 1953,
+      "obs_year_end": 1953,
+      "obs_id": "lepine_1955_who_prophylaxie_obs2",
+      "cases_n": 43,
+      "notes": "Five counties, controls. No group denominators given.",
+      "clinical_endpoint": "combined_clinical",
+      "serotype_stratum": "all_PV_untyped",
+      "is_canonical_partition": "FALSE",
+      "denominator_type": "case_only_no_denom",
+      "extra": {
+        "arm": "controls"
+      }
+    },
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s1",
+      "locator": "451",
+      "age_label_raw": "enfants",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "obs_year_start": 1953,
+      "obs_year_end": 1953,
+      "obs_id": "lepine_1955_who_prophylaxie_obs3",
+      "cases_n": 48,
+      "notes": "Five counties, gamma globulin. No group denominators given.",
+      "clinical_endpoint": "combined_clinical",
+      "serotype_stratum": "all_PV_untyped",
+      "is_canonical_partition": "FALSE",
+      "denominator_type": "case_only_no_denom",
+      "extra": {
+        "arm": "gamma globulin"
+      }
+    },
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s2",
+      "locator": "450",
+      "age_label_raw": "all ages",
+      "row_granularity": "marginal_total",
+      "is_primary_extract": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "obs_id": "lepine_1955_who_prophylaxie_obs4",
+      "cases_n": 18,
+      "notes": "Observed deaths before hypothetical intervention.",
+      "clinical_endpoint": "fatal",
+      "serotype_stratum": "all_PV_untyped",
+      "is_canonical_partition": "FALSE",
+      "denominator_type": "case_only_no_denom"
+    },
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s2",
+      "locator": "450",
+      "age_label_raw": "all ages",
+      "row_granularity": "marginal_total",
+      "is_primary_extract": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "obs_id": "lepine_1955_who_prophylaxie_obs5",
+      "cases_n": 56,
+      "notes": "Observed paralyses avec séquelle, follow-up unspecified.",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "all_PV_untyped",
+      "is_canonical_partition": "FALSE",
+      "denominator_type": "case_only_no_denom"
+    },
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s3",
+      "locator": "455",
+      "age_label_raw": "all ages",
+      "row_granularity": "marginal_total",
+      "is_primary_extract": "FALSE",
+      "value_provenance": "author_estimated",
+      "obs_id": "lepine_1955_who_prophylaxie_obs6",
+      "cases_n": "NA",
+      "notes": "National mean morbidity. No observed numerator or population supplied.",
+      "clinical_endpoint": "combined_clinical",
+      "serotype_stratum": "all_PV_untyped",
+      "is_canonical_partition": "FALSE",
+      "denominator_type": "resident_population",
+      "reported_rate_per_100k": 3.3
+    },
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s3",
+      "locator": "454",
+      "age_label_raw": "all ages",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "obs_id": "lepine_1955_who_prophylaxie_obs7",
+      "cases_n": "NA",
+      "notes": "French type distribution cited from Lépine et al. ref. 41.",
+      "clinical_endpoint": "combined_clinical",
+      "serotype_stratum": "PV1",
+      "is_canonical_partition": "FALSE",
+      "denominator_type": "case_only_no_denom",
+      "case_share_pct": 78
+    },
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s3",
+      "locator": "454",
+      "age_label_raw": "all ages",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "obs_id": "lepine_1955_who_prophylaxie_obs8",
+      "cases_n": "NA",
+      "notes": "French type distribution cited from Lépine et al. ref. 41.",
+      "clinical_endpoint": "combined_clinical",
+      "serotype_stratum": "PV2",
+      "is_canonical_partition": "FALSE",
+      "denominator_type": "case_only_no_denom",
+      "case_share_pct": 6
+    },
+    {
+      "setting_id": "lepine_1955_who_prophylaxie_s3",
+      "locator": "454",
+      "age_label_raw": "all ages",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "obs_id": "lepine_1955_who_prophylaxie_obs9",
+      "cases_n": "NA",
+      "notes": "French type distribution cited from Lépine et al. ref. 41.",
+      "clinical_endpoint": "combined_clinical",
+      "serotype_stratum": "PV3",
+      "is_canonical_partition": "FALSE",
+      "denominator_type": "case_only_no_denom",
+      "case_share_pct": 16
+    }
+  ]
+}

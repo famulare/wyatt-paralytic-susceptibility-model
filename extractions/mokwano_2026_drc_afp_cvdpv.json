@@ -1,0 +1,1720 @@
+{
+  "schema_version": "2.5",
+  "source_id": "mokwano_2026_drc_afp_cvdpv",
+  "pdf_sha256": "69ffbd89ed9e5e308cd54fb7ffae0141c8575b4f2796ea1ce0df76bd83e3b5cb",
+  "pdf_page_count": 22,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "evidence_unit_id": "cd_national_2021_2023_cvdpv",
+      "geography": "République démocratique du Congo",
+      "country_iso3": "COD",
+      "year_start": 2021,
+      "year_end": 2023,
+      "setting_type": "national_surveillance",
+      "viral_regime": "cVDPV",
+      "dominant_serotypes": "cVDPV1; cVDPV2; cVDPV3",
+      "locator": "pp. 3–7, Tables 2–6.1",
+      "visual_verified": "TRUE",
+      "case_definition_summary": "National AFP notifications, cVDPV confirmed by surveillance classification. Non-cVDPV column includes records lacking final classification.",
+      "extra": {
+        "vaccination_card_pct": 7.3,
+        "peak_2022_epi_weeks": [
+          37,
+          45
+        ],
+        "non_polio_afp_annual_per_100000_under15": 5.8,
+        "wpv_cases": 0,
+        "age_months_median_q1_q3": {
+          "afp": [
+            31,
+            21,
+            51
+          ],
+          "other_afp": [
+            32,
+            21,
+            53
+          ],
+          "cvdpv": [
+            24,
+            15,
+            36
+          ]
+        },
+        "figure_2_under15": {
+          "cvdpv_attack_rates": {
+            "Tanganyika": 4.5,
+            "Haut_Lomami": 3.2,
+            "Maniema": 1.4
+          },
+          "cvdpv_0_1_to_0_9": [
+            "Nord-Ubangi",
+            "Bas-Uele",
+            "Mongala",
+            "Tshopo",
+            "Sud-Kivu",
+            "Kasaï-Oriental",
+            "Lualaba",
+            "Haut-Katanga"
+          ],
+          "cvdpv_other_provinces": 0,
+          "non_polio_afp_1_to_1_9": [
+            "Kinshasa",
+            "Kwilu"
+          ],
+          "non_polio_afp_other_provinces": ">=2"
+        },
+        "digitizable_figures": [
+          {
+            "figure_id": "fig1",
+            "page": "21",
+            "kind": "dual_axis_weekly_curve",
+            "what_is_plotted": "Weekly AFP bars and cVDPV line, 2021–2023. Dense overlapping raster marks prevent reliable weekly reads. Peak weeks 37–45 of 2022.",
+            "has_table_equivalent": false,
+            "needs_pixel_calibration": true
+          }
+        ],
+        "table3_no_yes_missing": {
+          "fever": {
+            "cvdpv": [
+              54,
+              699,
+              7
+            ],
+            "other_afp": [
+              911,
+              7631,
+              796
+            ]
+          },
+          "progression_3d": {
+            "cvdpv": [
+              259,
+              487,
+              14
+            ],
+            "other_afp": [
+              1767,
+              6481,
+              1090
+            ]
+          },
+          "im_injection": {
+            "cvdpv": [
+              629,
+              123,
+              8
+            ],
+            "other_afp": [
+              7485,
+              1509,
+              344
+            ]
+          },
+          "asymmetry": {
+            "cvdpv": [
+              528,
+              230,
+              2
+            ],
+            "other_afp": [
+              5649,
+              3642,
+              47
+            ]
+          },
+          "limb_sensitivity": {
+            "cvdpv": [
+              261,
+              496,
+              3
+            ],
+            "other_afp": [
+              2371,
+              6774,
+              193
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "mok26_afp",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 10098,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 15 Table 2",
+      "extra": {
+        "investigation_48h_timely_late_missing": [
+          9646,
+          436,
+          16
+        ],
+        "notification_7d_timely_late_missing": [
+          7035,
+          3041,
+          22
+        ],
+        "collection_14d_timely_late_missing": [
+          8876,
+          1166,
+          56
+        ],
+        "transport_3d_timely_late_missing": [
+          763,
+          9283,
+          52
+        ],
+        "followup_before_at_after_day60": [
+          2,
+          119,
+          1062
+        ],
+        "stool_good_bad_missing": [
+          8809,
+          1286,
+          3
+        ],
+        "excluded": 9099,
+        "unclassified": 177
+      }
+    },
+    {
+      "obs_id": "mok26_confirmed",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 760,
+      "denominator_type": "other",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 6 Results, Table 2",
+      "reported_pct": 7.5,
+      "extra": {
+        "other_afp": 9338,
+        "classified_only_pct": 7.7
+      },
+      "denominator_value": 10098
+    },
+    {
+      "obs_id": "mok26_compatible",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 62,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 20 Table 6.1",
+      "extra": {
+        "classified_only_pct": 0.6
+      }
+    },
+    {
+      "obs_id": "mok26_demo0",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "<12 mois",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 127,
+      "denominator_type": "other",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 15 Table 2",
+      "case_share_pct": 17,
+      "extra": {
+        "other_afp": 732
+      },
+      "denominator_value": 859,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "age"
+    },
+    {
+      "obs_id": "mok26_demo1",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "12-59 mois",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 580,
+      "denominator_type": "other",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 15 Table 2",
+      "case_share_pct": 77,
+      "extra": {
+        "other_afp": 6495
+      },
+      "denominator_value": 7075,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "age"
+    },
+    {
+      "obs_id": "mok26_demo2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "60-108 mois",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 38,
+      "denominator_type": "other",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 15 Table 2",
+      "case_share_pct": 5,
+      "extra": {
+        "other_afp": 1264
+      },
+      "denominator_value": 1302,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "age"
+    },
+    {
+      "obs_id": "mok26_demo3",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "109-168 mois",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 12,
+      "denominator_type": "other",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 15 Table 2",
+      "case_share_pct": 1.6,
+      "extra": {
+        "other_afp": 656
+      },
+      "denominator_value": 668,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "age"
+    },
+    {
+      "obs_id": "mok26_demo4",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": ">168 mois",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 1,
+      "denominator_type": "other",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 15 Table 2",
+      "case_share_pct": 0.1,
+      "extra": {
+        "other_afp": 172
+      },
+      "denominator_value": 173,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "age"
+    },
+    {
+      "obs_id": "mok26_demo5",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Données manquantes",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 2,
+      "denominator_type": "other",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 15 Table 2",
+      "case_share_pct": "NA",
+      "extra": {
+        "other_afp": 19
+      },
+      "denominator_value": 21,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "age"
+    },
+    {
+      "obs_id": "mok26_demo6",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 339,
+      "denominator_type": "other",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 15 Table 2",
+      "case_share_pct": 45,
+      "extra": {
+        "other_afp": 4026
+      },
+      "sex_stratum": "female",
+      "denominator_value": 4365,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "sex"
+    },
+    {
+      "obs_id": "mok26_demo7",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 421,
+      "denominator_type": "other",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 15 Table 2",
+      "case_share_pct": 55,
+      "extra": {
+        "other_afp": 5312
+      },
+      "sex_stratum": "male",
+      "denominator_value": 5733,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "sex"
+    },
+    {
+      "obs_id": "mok26_type1",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "cVDPV1",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 252,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 17 Table 4",
+      "case_share_pct": 33.2,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "serotype"
+    },
+    {
+      "obs_id": "mok26_type2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 507,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 17 Table 4",
+      "case_share_pct": 66.7,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "serotype"
+    },
+    {
+      "obs_id": "mok26_type3",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "cVDPV3",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 1,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 17 Table 4",
+      "case_share_pct": 0.1,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "serotype"
+    },
+    {
+      "obs_id": "mok26_y2021_t2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 1,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 6 Distribution temporelle",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "year_serotype"
+    },
+    {
+      "obs_id": "mok26_y2022_t1",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "cVDPV1",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 144,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 6 Distribution temporelle",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "year_serotype"
+    },
+    {
+      "obs_id": "mok26_y2022_t2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 376,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 6 Distribution temporelle",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "year_serotype"
+    },
+    {
+      "obs_id": "mok26_y2023_t1",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "cVDPV1",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 108,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 6 Distribution temporelle",
+      "obs_year_start": 2023,
+      "obs_year_end": 2023,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "year_serotype"
+    },
+    {
+      "obs_id": "mok26_y2023_t2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "cVDPV2",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 130,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 6 Distribution temporelle",
+      "obs_year_start": 2023,
+      "obs_year_end": 2023,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "year_serotype"
+    },
+    {
+      "obs_id": "mok26_y2023_t3",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "cVDPV3",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 1,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 6 Distribution temporelle",
+      "obs_year_start": 2023,
+      "obs_year_end": 2023,
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "year_serotype"
+    },
+    {
+      "obs_id": "mok26_total_opv0",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 287,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "total_opv 0",
+      "case_share_pct": 45,
+      "extra": {
+        "other_afp": 1341,
+        "all_afp": 1628
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "total_opv"
+    },
+    {
+      "obs_id": "mok26_total_opv1",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 75,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "total_opv 1-2",
+      "case_share_pct": 12,
+      "extra": {
+        "other_afp": 708,
+        "all_afp": 783
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "total_opv"
+    },
+    {
+      "obs_id": "mok26_total_opv2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 174,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "total_opv 3-4",
+      "case_share_pct": 27,
+      "extra": {
+        "other_afp": 2905,
+        "all_afp": 3079
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "total_opv"
+    },
+    {
+      "obs_id": "mok26_total_opv3",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 104,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "total_opv >4",
+      "case_share_pct": 16,
+      "extra": {
+        "other_afp": 2681,
+        "all_afp": 2785
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "total_opv"
+    },
+    {
+      "obs_id": "mok26_total_opv4",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 120,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "total_opv missing",
+      "case_share_pct": "NA",
+      "extra": {
+        "other_afp": 1703,
+        "all_afp": 1823
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "total_opv"
+    },
+    {
+      "obs_id": "mok26_campaign_opv0",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 757,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "campaign_opv 0",
+      "case_share_pct": 99.6,
+      "extra": {
+        "other_afp": 8751,
+        "all_afp": 9508
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "campaign_opv"
+    },
+    {
+      "obs_id": "mok26_campaign_opv1",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 3,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "campaign_opv 1-2",
+      "case_share_pct": 0.4,
+      "extra": {
+        "other_afp": 146,
+        "all_afp": 149
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "campaign_opv"
+    },
+    {
+      "obs_id": "mok26_campaign_opv2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "campaign_opv 3-4",
+      "case_share_pct": 0,
+      "extra": {
+        "other_afp": 109,
+        "all_afp": 109
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "campaign_opv"
+    },
+    {
+      "obs_id": "mok26_campaign_opv3",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "campaign_opv >4",
+      "case_share_pct": 0,
+      "extra": {
+        "other_afp": 37,
+        "all_afp": 37
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "campaign_opv"
+    },
+    {
+      "obs_id": "mok26_campaign_opv4",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "campaign_opv missing",
+      "case_share_pct": "NA",
+      "extra": {
+        "other_afp": 295,
+        "all_afp": 295
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "campaign_opv"
+    },
+    {
+      "obs_id": "mok26_routine_opv0",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 342,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "routine_opv 0",
+      "case_share_pct": 58,
+      "extra": {
+        "other_afp": 1737,
+        "all_afp": 2079
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "routine_opv"
+    },
+    {
+      "obs_id": "mok26_routine_opv1",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 67,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "routine_opv 1-2",
+      "case_share_pct": 11,
+      "extra": {
+        "other_afp": 706,
+        "all_afp": 773
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "routine_opv"
+    },
+    {
+      "obs_id": "mok26_routine_opv2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 182,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "routine_opv 3-4",
+      "case_share_pct": 31,
+      "extra": {
+        "other_afp": 4078,
+        "all_afp": 4260
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "routine_opv"
+    },
+    {
+      "obs_id": "mok26_routine_opv3",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "routine_opv >4",
+      "case_share_pct": 0,
+      "extra": {
+        "other_afp": 74,
+        "all_afp": 74
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "routine_opv"
+    },
+    {
+      "obs_id": "mok26_routine_opv4",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 169,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "routine_opv missing",
+      "case_share_pct": "NA",
+      "extra": {
+        "other_afp": 2743,
+        "all_afp": 2912
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "routine_opv"
+    },
+    {
+      "obs_id": "mok26_ipv0",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 537,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "ipv 0",
+      "case_share_pct": 99,
+      "extra": {
+        "other_afp": 5649,
+        "all_afp": 6186
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "ipv"
+    },
+    {
+      "obs_id": "mok26_ipv1",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 4,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "ipv 1-2",
+      "case_share_pct": 0.7,
+      "extra": {
+        "other_afp": 83,
+        "all_afp": 87
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "ipv"
+    },
+    {
+      "obs_id": "mok26_ipv2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 1,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "ipv >2",
+      "case_share_pct": 0.2,
+      "extra": {
+        "other_afp": 37,
+        "all_afp": 38
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "ipv"
+    },
+    {
+      "obs_id": "mok26_ipv3",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 218,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 18 Table 5",
+      "dose_stratum": "ipv missing",
+      "case_share_pct": "NA",
+      "extra": {
+        "other_afp": 3569,
+        "all_afp": 3787
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "ipv"
+    },
+    {
+      "obs_id": "mok26_afp2021",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 850,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021,
+      "extra": {
+        "investigation_48h_timely_late_missing": [
+          808,
+          42,
+          0
+        ],
+        "notification_7d_timely_late_missing": [
+          616,
+          232,
+          2
+        ],
+        "collection_14d_timely_late_missing": [
+          785,
+          64,
+          1
+        ],
+        "transport_3d_timely_late_missing": [
+          82,
+          767,
+          1
+        ],
+        "followup_before_at_after_day60": [
+          0,
+          9,
+          20
+        ],
+        "stool_good_bad_missing": [
+          796,
+          54,
+          0
+        ],
+        "excluded": 724,
+        "unclassified": 124
+      },
+      "parent_obs_id": "mok26_afp",
+      "partition_axis": "year"
+    },
+    {
+      "obs_id": "mok26_conf2021",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 2,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021,
+      "extra": {
+        "classified_only_pct": 0.3
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "year"
+    },
+    {
+      "obs_id": "mok26_comp2021",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021,
+      "parent_obs_id": "mok26_compatible",
+      "partition_axis": "year"
+    },
+    {
+      "obs_id": "mok26_afp2022",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 4564,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022,
+      "extra": {
+        "investigation_48h_timely_late_missing": [
+          4373,
+          187,
+          4
+        ],
+        "notification_7d_timely_late_missing": [
+          3329,
+          1233,
+          2
+        ],
+        "collection_14d_timely_late_missing": [
+          4089,
+          454,
+          21
+        ],
+        "transport_3d_timely_late_missing": [
+          265,
+          4281,
+          18
+        ],
+        "followup_before_at_after_day60": [
+          1,
+          58,
+          492
+        ],
+        "stool_good_bad_missing": [
+          3981,
+          582,
+          1
+        ],
+        "excluded": 3994,
+        "unclassified": 22
+      },
+      "parent_obs_id": "mok26_afp",
+      "partition_axis": "year"
+    },
+    {
+      "obs_id": "mok26_conf2022",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 519,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022,
+      "extra": {
+        "classified_only_pct": 11
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "year"
+    },
+    {
+      "obs_id": "mok26_comp2022",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 29,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022,
+      "parent_obs_id": "mok26_compatible",
+      "partition_axis": "year"
+    },
+    {
+      "obs_id": "mok26_afp2023",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 4684,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "obs_year_start": 2023,
+      "obs_year_end": 2023,
+      "extra": {
+        "investigation_48h_timely_late_missing": [
+          4465,
+          207,
+          12
+        ],
+        "notification_7d_timely_late_missing": [
+          3090,
+          1576,
+          18
+        ],
+        "collection_14d_timely_late_missing": [
+          4002,
+          648,
+          34
+        ],
+        "transport_3d_timely_late_missing": [
+          416,
+          4235,
+          33
+        ],
+        "followup_before_at_after_day60": [
+          1,
+          52,
+          550
+        ],
+        "stool_good_bad_missing": [
+          4032,
+          650,
+          2
+        ],
+        "excluded": 4381,
+        "unclassified": 31
+      },
+      "parent_obs_id": "mok26_afp",
+      "partition_axis": "year"
+    },
+    {
+      "obs_id": "mok26_conf2023",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 239,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "obs_year_start": 2023,
+      "obs_year_end": 2023,
+      "extra": {
+        "classified_only_pct": 5.1
+      },
+      "parent_obs_id": "mok26_confirmed",
+      "partition_axis": "year"
+    },
+    {
+      "obs_id": "mok26_comp2023",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "all_PV_untyped",
+      "clinical_endpoint": "afp_compatible",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "cases_n": 33,
+      "denominator_type": "case_only_no_denom",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "obs_year_start": 2023,
+      "obs_year_end": 2023,
+      "parent_obs_id": "mok26_compatible",
+      "partition_axis": "year"
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "mok26_v1",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "target_agent": "non_polio_ev",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "assay_method": "Cell culture",
+      "sampling_design_note": "AFP culture category excluding mixed cultures. Suspect PV is presumptive only.",
+      "n_positive": 1153,
+      "reported_pct": 11,
+      "extra": {
+        "mixed_suspect_pv_npent": 40,
+        "negative": 7427,
+        "missing": 64
+      }
+    },
+    {
+      "viro_id": "mok26_v2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "target_agent": "any_PV",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "assay_method": "Cell culture",
+      "sampling_design_note": "AFP culture category excluding mixed cultures. Suspect PV is presumptive only.",
+      "n_positive": 1414,
+      "reported_pct": 14,
+      "extra": {
+        "mixed_suspect_pv_npent": 40,
+        "negative": 7427,
+        "missing": 64
+      }
+    },
+    {
+      "viro_id": "mok26_v3",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "target_agent": "non_polio_ev",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "assay_method": "Cell culture",
+      "sampling_design_note": "AFP culture category excluding mixed cultures. Suspect PV is presumptive only.",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021,
+      "n_positive": 114,
+      "reported_pct": 14,
+      "extra": {
+        "mixed_suspect_pv_npent": 6,
+        "negative": 608,
+        "missing": 59
+      }
+    },
+    {
+      "viro_id": "mok26_v4",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "target_agent": "any_PV",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "assay_method": "Cell culture",
+      "sampling_design_note": "AFP culture category excluding mixed cultures. Suspect PV is presumptive only.",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021,
+      "n_positive": 63,
+      "reported_pct": 8,
+      "extra": {
+        "mixed_suspect_pv_npent": 6,
+        "negative": 608,
+        "missing": 59
+      }
+    },
+    {
+      "viro_id": "mok26_v5",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "target_agent": "non_polio_ev",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "assay_method": "Cell culture",
+      "sampling_design_note": "AFP culture category excluding mixed cultures. Suspect PV is presumptive only.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022,
+      "n_positive": 509,
+      "reported_pct": 11,
+      "extra": {
+        "mixed_suspect_pv_npent": 17,
+        "negative": 3366,
+        "missing": 0
+      }
+    },
+    {
+      "viro_id": "mok26_v6",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "target_agent": "any_PV",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "assay_method": "Cell culture",
+      "sampling_design_note": "AFP culture category excluding mixed cultures. Suspect PV is presumptive only.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022,
+      "n_positive": 672,
+      "reported_pct": 15,
+      "extra": {
+        "mixed_suspect_pv_npent": 17,
+        "negative": 3366,
+        "missing": 0
+      }
+    },
+    {
+      "viro_id": "mok26_v7",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "target_agent": "non_polio_ev",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "assay_method": "Cell culture",
+      "sampling_design_note": "AFP culture category excluding mixed cultures. Suspect PV is presumptive only.",
+      "obs_year_start": 2023,
+      "obs_year_end": 2023,
+      "n_positive": 530,
+      "reported_pct": 11,
+      "extra": {
+        "mixed_suspect_pv_npent": 17,
+        "negative": 3453,
+        "missing": 5
+      }
+    },
+    {
+      "viro_id": "mok26_v8",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "target_agent": "any_PV",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "Tous âges",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 19–20 Tables 6, 6.1",
+      "assay_method": "Cell culture",
+      "sampling_design_note": "AFP culture category excluding mixed cultures. Suspect PV is presumptive only.",
+      "obs_year_start": 2023,
+      "obs_year_end": 2023,
+      "n_positive": 679,
+      "reported_pct": 15,
+      "extra": {
+        "mixed_suspect_pv_npent": 17,
+        "negative": 3453,
+        "missing": 5
+      }
+    }
+  ],
+  "human_cofactors_and_ve": [
+    {
+      "exp_id": "mok26_e1",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "im_injection_provocation",
+      "stratum_label": "IM injection history at onset vs none",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 123,
+      "cases_unexposed": 629,
+      "n_exposed_or_controls": 1509,
+      "n_unexposed_or_controls": 7485,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 16 Table 3",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e2",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "opv_doses",
+      "stratum_label": "total_opv 1-2 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 75,
+      "cases_unexposed": 287,
+      "n_exposed_or_controls": 708,
+      "n_unexposed_or_controls": 1341,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e3",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "opv_doses",
+      "stratum_label": "total_opv 3-4 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 174,
+      "cases_unexposed": 287,
+      "n_exposed_or_controls": 2905,
+      "n_unexposed_or_controls": 1341,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e4",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "opv_doses",
+      "stratum_label": "total_opv >4 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 104,
+      "cases_unexposed": 287,
+      "n_exposed_or_controls": 2681,
+      "n_unexposed_or_controls": 1341,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e5",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "opv_doses",
+      "stratum_label": "campaign_opv 1-2 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 3,
+      "cases_unexposed": 757,
+      "n_exposed_or_controls": 146,
+      "n_unexposed_or_controls": 8751,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e6",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "opv_doses",
+      "stratum_label": "campaign_opv 3-4 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 0,
+      "cases_unexposed": 757,
+      "n_exposed_or_controls": 109,
+      "n_unexposed_or_controls": 8751,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e7",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "opv_doses",
+      "stratum_label": "campaign_opv >4 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 0,
+      "cases_unexposed": 757,
+      "n_exposed_or_controls": 37,
+      "n_unexposed_or_controls": 8751,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e8",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "opv_doses",
+      "stratum_label": "routine_opv 1-2 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 67,
+      "cases_unexposed": 342,
+      "n_exposed_or_controls": 706,
+      "n_unexposed_or_controls": 1737,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e9",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "opv_doses",
+      "stratum_label": "routine_opv 3-4 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 182,
+      "cases_unexposed": 342,
+      "n_exposed_or_controls": 4078,
+      "n_unexposed_or_controls": 1737,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e10",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "opv_doses",
+      "stratum_label": "routine_opv >4 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 0,
+      "cases_unexposed": 342,
+      "n_exposed_or_controls": 74,
+      "n_unexposed_or_controls": 1737,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e11",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "ipv_doses",
+      "stratum_label": "ipv 1-2 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 4,
+      "cases_unexposed": 537,
+      "n_exposed_or_controls": 83,
+      "n_unexposed_or_controls": 5649,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    },
+    {
+      "exp_id": "mok26_e12",
+      "setting_id": "mokwano_2026_drc_afp_cvdpv_national",
+      "serotype_stratum": "mixed_PV",
+      "cofactor_domain": "ipv_doses",
+      "stratum_label": "ipv >2 doses vs zero",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "contrast_design": "case_control_counts",
+      "cases_exposed": 1,
+      "cases_unexposed": 537,
+      "n_exposed_or_controls": 37,
+      "n_unexposed_or_controls": 5649,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 18 Table 5",
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "mok26_d1",
+      "evidence_unit_id": "cd_national_2021_2023_cvdpv",
+      "target_table": "human_clinical_rates",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Annual serotype breakdown gives 1, 520, 239",
+      "recomputed_or_alt_value": "Table 6.1 gives 2, 519, 239. Both total 760.",
+      "resolution_status": "open_check_needed",
+      "locator": "pp. 6, 20"
+    },
+    {
+      "disc_id": "mok26_d2",
+      "evidence_unit_id": "cd_national_2021_2023_cvdpv",
+      "target_table": "human_clinical_rates",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Day 60 follow-up 3.2% overall and 2.7% in 2022",
+      "recomputed_or_alt_value": "Table 6.1 reports 10% and 11% at day 60.",
+      "resolution_status": "open_check_needed",
+      "locator": "pp. 7, 20"
+    },
+    {
+      "disc_id": "mok26_d3",
+      "evidence_unit_id": "cd_national_2021_2023_cvdpv",
+      "target_table": "human_clinical_rates",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "2021 unclassified 6.9%",
+      "recomputed_or_alt_value": "124 of 850 is 14.6%.",
+      "resolution_status": "open_check_needed",
+      "locator": "pp. 7, 20"
+    },
+    {
+      "disc_id": "mok26_d4",
+      "evidence_unit_id": "cd_national_2021_2023_cvdpv",
+      "target_table": "human_clinical_rates",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Age >15 years",
+      "recomputed_or_alt_value": "Table 2 uses >168 months, over 14 years.",
+      "resolution_status": "open_check_needed",
+      "locator": "pp. 6, 15"
+    },
+    {
+      "disc_id": "mok26_d5",
+      "evidence_unit_id": "cd_national_2021_2023_cvdpv",
+      "target_table": "human_clinical_rates",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "43% received more than three OPV doses",
+      "recomputed_or_alt_value": "43% combines 3–4 and >4. Exact number above three unavailable.",
+      "resolution_status": "open_check_needed",
+      "locator": "pp. 6, 18"
+    },
+    {
+      "disc_id": "mok26_d6",
+      "evidence_unit_id": "cd_national_2021_2023_cvdpv",
+      "target_table": "human_clinical_rates",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "Boys reported as 57% in discussion of cVDPV",
+      "recomputed_or_alt_value": "57% of all AFP, 55% of confirmed cVDPV in Table 2.",
+      "resolution_status": "open_check_needed",
+      "locator": "pp. 6–7, 15"
+    },
+    {
+      "disc_id": "mok26_d7",
+      "evidence_unit_id": "cd_national_2021_2023_cvdpv",
+      "target_table": "human_clinical_rates",
+      "discrepancy_type": "abstract_vs_body_conflict",
+      "printed_value": "Abstract reports 66% cVDPV2",
+      "recomputed_or_alt_value": "Table 4 gives 507 of 760, 66.7%.",
+      "resolution_status": "open_check_needed",
+      "locator": "pp. 1, 17"
+    }
+  ]
+}

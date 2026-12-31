@@ -1,0 +1,271 @@
+{
+  "schema_version": "2.5",
+  "source_id": "shishov_2011_russia_adult_wpv1",
+  "pdf_sha256": "0e61c899531dadc4b1f233c1c411f04c6e568619a975b9504e69cfe606c7bcd0",
+  "pdf_page_count": 4,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "shishov11_ru",
+      "evidence_unit_id": "tj_national_2010_wpv1",
+      "country_iso3": "RUS",
+      "geography": "Moscow, arrival from Termez, Uzbekistan",
+      "year_start": 2010,
+      "year_end": 2010,
+      "setting_type": "post_elimination_importation",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV1",
+      "locator": "pp.77-80",
+      "visual_verified": "TRUE",
+      "prior_immunity_context": "History unknown. Authors infer at least two remote trivalent doses and incomplete boosting from paired serum.",
+      "ascertainment_note": "Hospital case report linked by authors to regional outbreak. No individual sequence reported.",
+      "case_definition_summary": "Adult right leg flaccid paralysis with wild type 1 in serial stools.",
+      "extra": {
+        "historical_russia": {
+          "last_local_wpv": 1995,
+          "vapp_per_year": [
+            10,
+            14
+          ],
+          "vapp_1998_2007": 109
+        },
+        "literature_age_pct_ref9": {
+          "under_one": 48,
+          "one_to_three": 46,
+          "three_to_ten": 6
+        },
+        "tajikistan_2010_lab_confirmed": 458,
+        "superseded_or_overlap_with": [
+          "cdc_2010_tajikistan_russia_mmwr",
+          "yakovenko_2014_tajikistan_eurosurveill",
+          "khetsuriani_2013_tajikistan_serosurvey"
+        ]
+      }
+    }
+  ],
+  "case_line_lists": [
+    {
+      "case_id": "shishov11_ru_case1",
+      "setting_id": "shishov11_ru",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.77-80",
+      "case_label_raw": "Больной Т.",
+      "age_label_raw": "23 years",
+      "age_yr": 23,
+      "sex_stratum": "male",
+      "isolated_serotype": "PV1",
+      "clinical_endpoint": "spinal",
+      "vaccine_history": "Unknown, prior vaccination inferred only",
+      "residual_outcome": "Day 36 absent active right hip and knee movement, ankle strength 3, marked atrophy, walks with crutches. Discharged July 14 for rehabilitation.",
+      "extra": {
+        "antibody_assay": "Microneutralization, Sabin types 1-3, reciprocal serum titers in PV1/PV2/PV3 order",
+        "arrival": "2010-06-06",
+        "fever_onset": "2010-06-07",
+        "temperature_c": 39,
+        "weakness_onset": "2010-06-08",
+        "hospitalized": "2010-06-11",
+        "exam": "Proximal right leg plegia, distal weakness, absent knee and ankle reflexes bilaterally, sensation preserved, no bulbar signs.",
+        "csf_days_5_23": [
+          "384/3, 79% lymphocytes",
+          "36/3, protein 0.825 g/L"
+        ],
+        "emg_day9": "L1-S1 motor neuron involvement",
+        "thigh_cm_left_right_day36": [
+          47,
+          41
+        ],
+        "calf_cm_left_right_day36": [
+          31.5,
+          30
+        ],
+        "mri_july7": "No focal cord change, canal enlargement from Th9 interpreted as postinflammatory syringomyelitic syndrome.",
+        "possible_overlap": "Russian outbreak totals in CDC 2010 and Yakovenko 2014",
+        "serum_day_7_pv1_pv2_pv3": [
+          1024,
+          128,
+          32
+        ],
+        "serum_day_23_pv1_pv2_pv3": [
+          1024,
+          355,
+          38
+        ]
+      }
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "shishov11_ru_viro1",
+      "setting_id": "shishov11_ru",
+      "is_primary_extract": "TRUE",
+      "locator": "p.79 laboratory table",
+      "target_agent": "PV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "sampling_design_note": "Serial samples from same adult",
+      "age_label_raw": "23 years",
+      "timing_relative_to_outbreak": "acute",
+      "metric_type": "isolation_yield",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "case_id": "shishov11_ru_case1",
+        "illness_day": 5
+      }
+    },
+    {
+      "viro_id": "shishov11_ru_viro2",
+      "setting_id": "shishov11_ru",
+      "is_primary_extract": "TRUE",
+      "locator": "p.79 laboratory table",
+      "target_agent": "any_PV",
+      "specimen_type": "csf_isolation",
+      "n_tested": 1,
+      "n_positive": 0,
+      "sampling_design_note": "Serial samples from same adult",
+      "age_label_raw": "23 years",
+      "timing_relative_to_outbreak": "acute",
+      "metric_type": "isolation_yield",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "case_id": "shishov11_ru_case1",
+        "illness_day": 5
+      }
+    },
+    {
+      "viro_id": "shishov11_ru_viro3",
+      "setting_id": "shishov11_ru",
+      "is_primary_extract": "TRUE",
+      "locator": "p.79 laboratory table",
+      "target_agent": "PV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "sampling_design_note": "Serial samples from same adult",
+      "age_label_raw": "23 years",
+      "timing_relative_to_outbreak": "acute",
+      "metric_type": "isolation_yield",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "case_id": "shishov11_ru_case1",
+        "illness_day": 7
+      }
+    },
+    {
+      "viro_id": "shishov11_ru_viro4",
+      "setting_id": "shishov11_ru",
+      "is_primary_extract": "TRUE",
+      "locator": "p.79 laboratory table",
+      "target_agent": "any_PV",
+      "specimen_type": "blood_or_serum_viremia",
+      "n_tested": 1,
+      "n_positive": 0,
+      "sampling_design_note": "Serial samples from same adult",
+      "age_label_raw": "23 years",
+      "timing_relative_to_outbreak": "acute",
+      "metric_type": "isolation_yield",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "case_id": "shishov11_ru_case1",
+        "illness_day": 7
+      }
+    },
+    {
+      "viro_id": "shishov11_ru_viro5",
+      "setting_id": "shishov11_ru",
+      "is_primary_extract": "TRUE",
+      "locator": "p.79 laboratory table",
+      "target_agent": "PV1",
+      "specimen_type": "stool_isolation",
+      "n_tested": 1,
+      "n_positive": 1,
+      "sampling_design_note": "Serial samples from same adult",
+      "age_label_raw": "23 years",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "metric_type": "isolation_yield",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "case_id": "shishov11_ru_case1",
+        "illness_day": 17
+      }
+    },
+    {
+      "viro_id": "shishov11_ru_viro6",
+      "setting_id": "shishov11_ru",
+      "is_primary_extract": "TRUE",
+      "locator": "p.79 laboratory table",
+      "target_agent": "any_PV",
+      "specimen_type": "csf_isolation",
+      "n_tested": 1,
+      "n_positive": 0,
+      "sampling_design_note": "Serial samples from same adult",
+      "age_label_raw": "23 years",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "metric_type": "isolation_yield",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "case_id": "shishov11_ru_case1",
+        "illness_day": 23
+      }
+    },
+    {
+      "viro_id": "shishov11_ru_viro7",
+      "setting_id": "shishov11_ru",
+      "is_primary_extract": "TRUE",
+      "locator": "p.79 laboratory table",
+      "target_agent": "any_PV",
+      "specimen_type": "blood_or_serum_viremia",
+      "n_tested": 1,
+      "n_positive": 0,
+      "sampling_design_note": "Serial samples from same adult",
+      "age_label_raw": "23 years",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "metric_type": "isolation_yield",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "extra": {
+        "case_id": "shishov11_ru_case1",
+        "illness_day": 23
+      }
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "shishov11_ru_d1",
+      "evidence_unit_id": "tj_national_2010_wpv1",
+      "target_table": "case_line_lists",
+      "locator": "p.79 discussion and table",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "PV2 increase 2.5-fold",
+      "recomputed_or_alt_value": "128 to 355 gives 2.77-fold",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "shishov11_ru_d2",
+      "evidence_unit_id": "tj_national_2010_wpv1",
+      "target_table": "case_line_lists",
+      "locator": "p.79 discussion and table",
+      "discrepancy_type": "text_vs_table_conflict",
+      "printed_value": "PV3 unchanged",
+      "recomputed_or_alt_value": "32 to 38, small numerical rise",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "shishov11_ru_d3",
+      "evidence_unit_id": "tj_national_2010_wpv1",
+      "target_table": "case_line_lists",
+      "locator": "p.79 table",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Serum I and III",
+      "recomputed_or_alt_value": "Only two serum collections shown, retained days 7 and 23.",
+      "resolution_status": "open_check_needed"
+    }
+  ]
+}

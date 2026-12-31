@@ -1,0 +1,76 @@
+{
+  "schema_version": "2.5",
+  "source_id": "BE_BCFI2000_Folia_PolioVAPP",
+  "pdf_sha256": "f7f81e58469b8e5adaa2d3556f40ad1e3ad0399fd3f678e874ce5932ff73c424",
+  "pdf_page_count": 2,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "bcfi00_be",
+      "evidence_unit_id": "be_national_1966_2000_vapp",
+      "country_iso3": "BEL",
+      "geography": "Belgium",
+      "year_start": 1966,
+      "year_end": 2000,
+      "setting_type": "multi_site_review",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "Sabin tOPV vs IPV",
+      "locator": "Folia Nov 2000 pp.1-2",
+      "visual_verified": "TRUE",
+      "prior_immunity_context": "Three compulsory OPV doses since 1966. IPV for risk groups and boosters from age six.",
+      "ascertainment_note": "Policy review drawing on September 1997 recommendations. Risks are estimates without observed Belgian numerators.",
+      "case_definition_summary": "Postvaccinal poliomyelitis after oral vaccine",
+      "extra": {
+        "annual_births": [
+          110000,
+          120000
+        ],
+        "expected_years_per_case": [
+          6,
+          7
+        ],
+        "seroconversion_both_vaccines": ">90%",
+        "ipv": "No postvaccinal cases described, limited experience acknowledged.",
+        "decision": "March 2000",
+        "planned_change": "IPV from 1 January 2001, first dose at two instead of three months. OPV reserved for outbreaks."
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "bcfi00_be_obs1",
+      "setting_id": "bcfi00_be",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 risico’s",
+      "serotype_stratum": "Sabin_tOPV",
+      "clinical_endpoint": "paralytic_all",
+      "cases_n": 1,
+      "age_label_raw": "age unspecified",
+      "is_canonical_partition": "FALSE",
+      "row_granularity": "marginal_total",
+      "denominator_type": "opv_doses_administered",
+      "value_provenance": "author_estimated",
+      "denominator_value": 2500000,
+      "dose_stratum": "all",
+      "notes": "Estimated VAPP risk per administered dose. First doses included in all doses."
+    },
+    {
+      "obs_id": "bcfi00_be_obs2",
+      "setting_id": "bcfi00_be",
+      "is_primary_extract": "FALSE",
+      "locator": "p.1 risico’s",
+      "serotype_stratum": "Sabin_tOPV",
+      "clinical_endpoint": "paralytic_all",
+      "cases_n": 1,
+      "age_label_raw": "age unspecified",
+      "is_canonical_partition": "FALSE",
+      "row_granularity": "marginal_total",
+      "denominator_type": "opv_first_doses",
+      "value_provenance": "author_estimated",
+      "denominator_value": 750000,
+      "dose_stratum": "first",
+      "notes": "Estimated VAPP risk per administered dose. First doses included in all doses."
+    }
+  ]
+}
