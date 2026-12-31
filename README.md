@@ -8,6 +8,7 @@ This repository reconstructs and evaluates Wyatt’s argument first within the e
 
 | Document | Scope |
 | --- | --- |
+| [Evidence explorer design](evidence-explorer-design.md) | Scientific and visual design for browsing primary observations across studies and within evidence units, with schema questions and a first prototype plan. |
 | [Wyatt’s model and evidence](wyatt-model.md) | Reconstruction and internal evaluation of the 1974–2015 two-allele genetic model, outbreak and household analyses, biological mechanism proposals, and Malta genealogical records. |
 | [Cox–Lederle in West Berlin](berlin-cox.md) | Reproduction of first-month reporting rates from two historical accounts of the 1960 campaign and identification of the clinical and virological gaps blocking a VAPP estimate. |
 | [Cox–Lederle neurovirulence rederivation](cox-lederle-neurovirulence.md) | Primary-source reanalysis of West Berlin (1960), Dade County (1960), Minnesota (1960), Latin American trials, primate/viremia assays, and Cox type 1 (`AJ430385`) molecular determinants relative to Sabin 1 and wild PV1. |
