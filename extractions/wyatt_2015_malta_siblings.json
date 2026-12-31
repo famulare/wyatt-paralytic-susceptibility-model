@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "wyatt_2015_malta_siblings",
   "pdf_sha256": "691c557a9fdb80214564dfd1392a6130a006391f2432f60e27b95ae8926db8cd",
   "pdf_page_count": 4,
@@ -148,7 +148,9 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.29",
-      "notes": "39 Maltese cases 1909-1938 (excludes missing 1918 epidemic records)."
+      "notes": "39 Maltese cases 1909-1938 (excludes missing 1918 epidemic records).",
+      "obs_year_start": 1909,
+      "obs_year_end": 1938
     },
     {
       "obs_id": "mt_1942_1943_maltese",
@@ -174,7 +176,9 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.30",
-      "notes": "Printed: about 430 Maltese cases in 1942-1943 in Malta and Gozo (Seddon report). Separate 58 cases among adult British servicemen cited p.31."
+      "notes": "Printed: about 430 Maltese cases in 1942-1943 in Malta and Gozo (Seddon report). Separate 58 cases among adult British servicemen cited p.31.",
+      "obs_year_start": 1942,
+      "obs_year_end": 1943
     },
     {
       "obs_id": "mt_1942_1943_uk_servicemen",
@@ -200,7 +204,9 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.31",
-      "notes": "Cited from Seddon 1942-1943 report; not part of the 1,072 Maltese case series."
+      "notes": "Cited from Seddon 1942-1943 report; not part of the 1,072 Maltese case series.",
+      "obs_year_start": 1942,
+      "obs_year_end": 1943
     }
   ],
   "human_serology": [],

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "es_trallero_2013_lab",
   "pdf_sha256": "faa095525e0a0286c0e41640ec21e718cab13e9511d8a05ee0b6b92ec8e3833e",
   "pdf_page_count": 9,
@@ -150,7 +150,9 @@
       "locator": "pp.476-477",
       "visual_verified": "TRUE",
       "notes": "Secondary summary of Ref 17 Avellon 2008 EID; 216d contact shedding NOT in Trallero 2013",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "obs_year_start": 2005,
+      "obs_year_end": 2005
     },
     {
       "obs_id": "es_afp_06_12",
@@ -320,7 +322,9 @@
       "locator": "pp.476-477",
       "visual_verified": "TRUE",
       "notes": "16 PV2 (2005) + 3 PV2 (2006) isolates; <99% VP1; 2 Sabin-1 non-structural recomb sites; 216d contact in Ref 17 Avellon 2008",
-      "contrast_design": "case_only_split"
+      "contrast_design": "case_only_split",
+      "obs_year_start": 2005,
+      "obs_year_end": 2005
     }
   ],
   "case_line_lists": [
@@ -430,7 +434,9 @@
       },
       "x_value": 1931,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 483
+      "n_represented": 483,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_002",
@@ -464,7 +470,9 @@
       },
       "x_value": 1932,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 491
+      "n_represented": 491,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_003",
@@ -498,7 +506,9 @@
       },
       "x_value": 1933,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 289
+      "n_represented": 289,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_004",
@@ -532,7 +542,9 @@
       },
       "x_value": 1934,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 196
+      "n_represented": 196,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_005",
@@ -566,7 +578,9 @@
       },
       "x_value": 1935,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 281
+      "n_represented": 281,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_006",
@@ -600,7 +614,9 @@
       },
       "x_value": 1940,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 355
+      "n_represented": 355,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_007",
@@ -634,7 +650,9 @@
       },
       "x_value": 1941,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 239
+      "n_represented": 239,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_008",
@@ -668,7 +686,9 @@
       },
       "x_value": 1942,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 743
+      "n_represented": 743,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_009",
@@ -702,7 +722,9 @@
       },
       "x_value": 1943,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 584
+      "n_represented": 584,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_010",
@@ -736,7 +758,9 @@
       },
       "x_value": 1944,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 526
+      "n_represented": 526,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_011",
@@ -770,7 +794,9 @@
       },
       "x_value": 1945,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 498
+      "n_represented": 498,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_012",
@@ -804,7 +830,9 @@
       },
       "x_value": 1946,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 308
+      "n_represented": 308,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_013",
@@ -838,7 +866,9 @@
       },
       "x_value": 1947,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 483
+      "n_represented": 483,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_014",
@@ -872,7 +902,9 @@
       },
       "x_value": 1948,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 336
+      "n_represented": 336,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_015",
@@ -906,7 +938,9 @@
       },
       "x_value": 1949,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 522
+      "n_represented": 522,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_016",
@@ -940,7 +974,9 @@
       },
       "x_value": 1950,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 1600
+      "n_represented": 1600,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_017",
@@ -974,7 +1010,9 @@
       },
       "x_value": 1951,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 541
+      "n_represented": 541,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_018",
@@ -1008,7 +1046,9 @@
       },
       "x_value": 1952,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 1549
+      "n_represented": 1549,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_019",
@@ -1042,7 +1082,9 @@
       },
       "x_value": 1953,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 929
+      "n_represented": 929,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_020",
@@ -1076,7 +1118,9 @@
       },
       "x_value": 1954,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 875
+      "n_represented": 875,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_021",
@@ -1110,7 +1154,9 @@
       },
       "x_value": 1955,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 1084
+      "n_represented": 1084,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_022",
@@ -1144,7 +1190,9 @@
       },
       "x_value": 1956,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 1247
+      "n_represented": 1247,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_023",
@@ -1178,7 +1226,9 @@
       },
       "x_value": 1957,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 921
+      "n_represented": 921,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_024",
@@ -1212,7 +1262,9 @@
       },
       "x_value": 1958,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 2096
+      "n_represented": 2096,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_025",
@@ -1246,7 +1298,9 @@
       },
       "x_value": 1959,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 2127
+      "n_represented": 2127,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_026",
@@ -1280,7 +1334,9 @@
       },
       "x_value": 1960,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 1635
+      "n_represented": 1635,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_027",
@@ -1314,7 +1370,9 @@
       },
       "x_value": 1961,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 1774
+      "n_represented": 1774,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_028",
@@ -1348,7 +1406,9 @@
       },
       "x_value": 1962,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 1848
+      "n_represented": 1848,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_029",
@@ -1382,7 +1442,9 @@
       },
       "x_value": 1963,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 1953
+      "n_represented": 1953,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_030",
@@ -1416,7 +1478,9 @@
       },
       "x_value": 1964,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 180
+      "n_represented": 180,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_031",
@@ -1450,7 +1514,9 @@
       },
       "x_value": 1965,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 56
+      "n_represented": 56,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_032",
@@ -1484,7 +1550,9 @@
       },
       "x_value": 1966,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 231
+      "n_represented": 231,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_033",
@@ -1518,7 +1586,9 @@
       },
       "x_value": 1967,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 336
+      "n_represented": 336,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_034",
@@ -1552,7 +1622,9 @@
       },
       "x_value": 1968,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 161
+      "n_represented": 161,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_035",
@@ -1586,7 +1658,9 @@
       },
       "x_value": 1969,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 398
+      "n_represented": 398,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_036",
@@ -1620,7 +1694,9 @@
       },
       "x_value": 1970,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 398
+      "n_represented": 398,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_037",
@@ -1654,7 +1730,9 @@
       },
       "x_value": 1971,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 246
+      "n_represented": 246,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_038",
@@ -1688,7 +1766,9 @@
       },
       "x_value": 1972,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 153
+      "n_represented": 153,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_039",
@@ -1722,7 +1802,9 @@
       },
       "x_value": 1973,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 153
+      "n_represented": 153,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_040",
@@ -1756,7 +1838,9 @@
       },
       "x_value": 1974,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 188
+      "n_represented": 188,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_041",
@@ -1790,7 +1874,9 @@
       },
       "x_value": 1975,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 223
+      "n_represented": 223,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_042",
@@ -1824,7 +1910,9 @@
       },
       "x_value": 1976,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 35
+      "n_represented": 35,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_043",
@@ -1858,7 +1946,9 @@
       },
       "x_value": 1977,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 33
+      "n_represented": 33,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_044",
@@ -1892,7 +1982,9 @@
       },
       "x_value": 1978,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases.",
-      "n_represented": 76
+      "n_represented": 76,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_045",
@@ -1926,7 +2018,9 @@
       },
       "x_value": 1979,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 18
+      "n_represented": 18,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_046",
@@ -1960,7 +2054,9 @@
       },
       "x_value": 1980,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 14
+      "n_represented": 14,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_047",
@@ -1994,7 +2090,9 @@
       },
       "x_value": 1981,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 6
+      "n_represented": 6,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_048",
@@ -2028,7 +2126,9 @@
       },
       "x_value": 1982,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 14
+      "n_represented": 14,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_049",
@@ -2062,7 +2162,9 @@
       },
       "x_value": 1983,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 21
+      "n_represented": 21,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_050",
@@ -2097,7 +2199,9 @@
       },
       "x_value": 1984,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_051",
@@ -2131,7 +2235,9 @@
       },
       "x_value": 1985,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 6
+      "n_represented": 6,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_052",
@@ -2166,7 +2272,9 @@
       },
       "x_value": 1986,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_053",
@@ -2200,7 +2308,9 @@
       },
       "x_value": 1987,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 6
+      "n_represented": 6,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_054",
@@ -2235,7 +2345,9 @@
       },
       "x_value": 1988,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_055",
@@ -2270,7 +2382,9 @@
       },
       "x_value": 1989,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_056",
@@ -2305,7 +2419,9 @@
       },
       "x_value": 1990,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_057",
@@ -2340,7 +2456,9 @@
       },
       "x_value": 1991,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_058",
@@ -2375,7 +2493,9 @@
       },
       "x_value": 1992,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_059",
@@ -2410,7 +2530,9 @@
       },
       "x_value": 1993,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_060",
@@ -2445,7 +2567,9 @@
       },
       "x_value": 1994,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_061",
@@ -2480,7 +2604,9 @@
       },
       "x_value": 1995,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_062",
@@ -2515,7 +2641,9 @@
       },
       "x_value": 1996,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_063",
@@ -2550,7 +2678,9 @@
       },
       "x_value": 1997,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_064",
@@ -2585,7 +2715,9 @@
       },
       "x_value": 1998,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_065",
@@ -2620,7 +2752,9 @@
       },
       "x_value": 1999,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_066",
@@ -2655,7 +2789,9 @@
       },
       "x_value": 2000,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_067",
@@ -2690,7 +2826,9 @@
       },
       "x_value": 2001,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_068",
@@ -2725,7 +2863,9 @@
       },
       "x_value": 2002,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_069",
@@ -2760,7 +2900,9 @@
       },
       "x_value": 2003,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_polio_cases_070",
@@ -2795,7 +2937,9 @@
       },
       "x_value": 2004,
       "notes": "Solid left axis. No line in 1936–39. One pixel represents about four cases. Trace merges with baseline. Near-zero readings do not establish exact counts. First annual tick beyond the last labeled year (2003).",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_001",
@@ -2828,7 +2972,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1963,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_002",
@@ -2861,7 +3007,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1964,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_003",
@@ -2896,7 +3044,9 @@
         "dash_support_px": 748
       },
       "x_value": 1965,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_004",
@@ -2929,7 +3079,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1966,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_005",
@@ -2964,7 +3116,9 @@
         "dash_support_px": 782
       },
       "x_value": 1967,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_006",
@@ -2997,7 +3151,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1968,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_007",
@@ -3030,7 +3186,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1969,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_008",
@@ -3063,7 +3221,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1970,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_009",
@@ -3096,7 +3256,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1971,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_010",
@@ -3129,7 +3291,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1972,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_011",
@@ -3162,7 +3326,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1973,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_012",
@@ -3197,7 +3363,9 @@
         "dash_support_px": 898
       },
       "x_value": 1974,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_013",
@@ -3230,7 +3398,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1975,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_014",
@@ -3265,7 +3435,9 @@
         "dash_support_px": 937
       },
       "x_value": 1976,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_015",
@@ -3298,7 +3470,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1977,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_016",
@@ -3331,7 +3505,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1978,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_017",
@@ -3364,7 +3540,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1979,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_018",
@@ -3397,7 +3575,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1980,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_019",
@@ -3430,7 +3610,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1981,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_020",
@@ -3463,7 +3645,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1982,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_021",
@@ -3496,7 +3680,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1983,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_022",
@@ -3529,7 +3715,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1984,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_023",
@@ -3562,7 +3750,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1985,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_024",
@@ -3595,7 +3785,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1986,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_025",
@@ -3628,7 +3820,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1987,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_026",
@@ -3663,7 +3857,9 @@
         "dash_support_px": 1164
       },
       "x_value": 1988,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_027",
@@ -3696,7 +3892,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1989,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_028",
@@ -3729,7 +3927,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1990,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_029",
@@ -3764,7 +3964,9 @@
         "dash_support_px": 1206
       },
       "x_value": 1991,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_030",
@@ -3797,7 +3999,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1992,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_031",
@@ -3832,7 +4036,9 @@
         "dash_support_px": 1253
       },
       "x_value": 1993,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_032",
@@ -3865,7 +4071,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1994,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_033",
@@ -3900,7 +4108,9 @@
         "dash_support_px": 1290
       },
       "x_value": 1995,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_034",
@@ -3933,7 +4143,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1996,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_035",
@@ -3966,7 +4178,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1997,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_036",
@@ -3999,7 +4213,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1998,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_037",
@@ -4032,7 +4248,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1999,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_038",
@@ -4065,7 +4283,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2000,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_039",
@@ -4100,7 +4320,9 @@
         "dash_support_px": 1398
       },
       "x_value": 2001,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_040",
@@ -4133,7 +4355,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2002,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_041",
@@ -4168,7 +4392,9 @@
         "dash_support_px": 1432
       },
       "x_value": 2003,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. Overlay marks adjacent dash ink within the year bin. See annual_spec.json for nominal tick positions.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_1_coverage_042",
@@ -4201,7 +4427,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2004,
-      "notes": "Dashed right axis. Annual position estimated across dash breaks. First annual tick beyond the last labeled year (2003)."
+      "notes": "Dashed right axis. Annual position estimated across dash breaks. First annual tick beyond the last labeled year (2003).",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_001",
@@ -4234,7 +4462,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1998.0,
-      "n_represented": 46
+      "n_represented": 46,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_002",
@@ -4267,7 +4497,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1999.0,
-      "n_represented": 41
+      "n_represented": 41,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_003",
@@ -4300,7 +4532,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2000.0,
-      "n_represented": 48
+      "n_represented": 48,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_004",
@@ -4333,7 +4567,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2001.0,
-      "n_represented": 45
+      "n_represented": 45,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_005",
@@ -4366,7 +4602,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2002.0,
-      "n_represented": 37
+      "n_represented": 37,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_006",
@@ -4399,7 +4637,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2003.0,
-      "n_represented": 44
+      "n_represented": 44,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_007",
@@ -4432,7 +4672,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2004.0,
-      "n_represented": 43
+      "n_represented": 43,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_008",
@@ -4465,7 +4707,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2005.0,
-      "n_represented": 44
+      "n_represented": 44,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_009",
@@ -4498,7 +4742,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2006.0,
-      "n_represented": 41
+      "n_represented": 41,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_010",
@@ -4531,7 +4777,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2007.0,
-      "n_represented": 37
+      "n_represented": 37,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_011",
@@ -4564,7 +4812,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2008.0,
-      "n_represented": 35
+      "n_represented": 35,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_012",
@@ -4597,7 +4847,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2009.0,
-      "n_represented": 21
+      "n_represented": 21,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_013",
@@ -4630,7 +4882,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2010.0,
-      "n_represented": 31
+      "n_represented": 31,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_014",
@@ -4663,7 +4917,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2011.0,
-      "n_represented": 34
+      "n_represented": 34,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "es_trallero_2013_lab_fig_4_declared_AFP_015",
@@ -4696,7 +4952,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2012.0,
-      "n_represented": 23
+      "n_represented": 23,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     }
   ]
 }

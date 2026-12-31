@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "kew_2002_hispaniola_science",
   "pdf_sha256": "17109fd864603faa28e3d5cb520fba738bb3ebd81b88c451ff19c3e2a67a885d",
   "pdf_page_count": 5,
@@ -230,7 +230,9 @@
       "denominator_type": "case_only_no_denom",
       "parent_obs_id": "kew02_ht_confirmed",
       "partition_axis": "onset_year",
-      "notes": "Seven additional cases in 2001."
+      "notes": "Seven additional cases in 2001.",
+      "obs_year_start": 2001,
+      "obs_year_end": 2001
     },
     {
       "setting_id": "kew02_ht",
@@ -876,7 +878,10 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 3.0,
-      "notes": "Aligned to native DR 81-interval bar lattice (1-week shift corrected from shared HT tick snap)."
+      "notes": "Aligned to native DR 81-interval bar lattice (1-week shift corrected from shared HT tick snap).",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_002",
@@ -910,7 +915,10 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 5.0,
-      "notes": "Aligned to native DR 81-interval bar lattice (1-week shift corrected from shared HT tick snap)."
+      "notes": "Aligned to native DR 81-interval bar lattice (1-week shift corrected from shared HT tick snap).",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_003",
@@ -944,7 +952,10 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 7.0,
-      "notes": "Aligned to native DR 81-interval bar lattice (1-week shift corrected from shared HT tick snap)."
+      "notes": "Aligned to native DR 81-interval bar lattice (1-week shift corrected from shared HT tick snap).",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_004",
@@ -978,7 +989,10 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 9.0,
-      "notes": "Aligned to native DR 81-interval bar lattice (1-week shift corrected from shared HT tick snap)."
+      "notes": "Aligned to native DR 81-interval bar lattice (1-week shift corrected from shared HT tick snap).",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_005",
@@ -1012,7 +1026,10 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 16.0,
-      "notes": "Aligned to native DR 81-interval bar lattice (1-week shift corrected from shared HT tick snap)."
+      "notes": "Aligned to native DR 81-interval bar lattice (1-week shift corrected from shared HT tick snap).",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_006",
@@ -1045,7 +1062,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 20.0
+      "x_value": 20.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_007",
@@ -1078,7 +1098,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 21.0
+      "x_value": 21.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_008",
@@ -1111,7 +1134,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 23.0
+      "x_value": 23.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_009",
@@ -1144,7 +1170,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 26.0
+      "x_value": 26.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_010",
@@ -1177,7 +1206,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 28.0
+      "x_value": 28.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_011",
@@ -1210,7 +1242,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 31.0
+      "x_value": 31.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_012",
@@ -1243,7 +1278,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 32.0
+      "x_value": 32.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_013",
@@ -1276,7 +1314,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 32.0
+      "x_value": 32.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_014",
@@ -1309,7 +1350,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 32.0
+      "x_value": 32.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_015",
@@ -1342,7 +1386,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 33.0
+      "x_value": 33.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_016",
@@ -1375,7 +1422,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 35.0
+      "x_value": 35.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_017",
@@ -1408,7 +1458,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 37.0
+      "x_value": 37.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_018",
@@ -1441,7 +1494,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 37.0
+      "x_value": 37.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_019",
@@ -1474,7 +1530,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 38.0
+      "x_value": 38.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_020",
@@ -1507,7 +1566,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 39.0
+      "x_value": 39.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_021",
@@ -1540,7 +1602,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 40.0
+      "x_value": 40.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_022",
@@ -1573,7 +1638,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 40.0
+      "x_value": 40.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_023",
@@ -1606,7 +1674,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 42.0
+      "x_value": 42.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_024",
@@ -1639,7 +1710,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 43.0
+      "x_value": 43.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_025",
@@ -1672,7 +1746,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 44.0
+      "x_value": 44.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 3
     },
     {
       "fig_pt_id": "kew02_do_f1_026",
@@ -1705,7 +1782,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 44.0
+      "x_value": 44.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_027",
@@ -1738,7 +1818,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 45.0
+      "x_value": 45.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_028",
@@ -1771,7 +1854,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 46.0
+      "x_value": 46.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_029",
@@ -1804,7 +1890,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 46.0
+      "x_value": 46.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_030",
@@ -1837,7 +1926,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 47.0
+      "x_value": 47.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_031",
@@ -1870,7 +1962,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 47.0
+      "x_value": 47.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_032",
@@ -1903,7 +1998,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 47.0
+      "x_value": 47.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_033",
@@ -1936,7 +2034,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 48.0
+      "x_value": 48.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 5
     },
     {
       "fig_pt_id": "kew02_do_f1_034",
@@ -1969,7 +2070,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 49.0
+      "x_value": 49.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_035",
@@ -2002,7 +2106,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 49.0
+      "x_value": 49.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 6
     },
     {
       "fig_pt_id": "kew02_do_f1_036",
@@ -2035,7 +2142,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 50.0
+      "x_value": 50.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_037",
@@ -2068,7 +2178,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 50.0
+      "x_value": 50.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 6
     },
     {
       "fig_pt_id": "kew02_do_f1_038",
@@ -2101,7 +2214,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 51.0
+      "x_value": 51.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 3
     },
     {
       "fig_pt_id": "kew02_do_f1_039",
@@ -2134,7 +2250,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 52.0
+      "x_value": 52.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_040",
@@ -2167,7 +2286,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 52.0
+      "x_value": 52.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_041",
@@ -2200,7 +2322,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 53.0
+      "x_value": 53.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_042",
@@ -2233,7 +2358,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 54.0
+      "x_value": 54.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 4
     },
     {
       "fig_pt_id": "kew02_do_f1_043",
@@ -2266,7 +2394,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 55.0
+      "x_value": 55.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_044",
@@ -2299,7 +2430,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 56.0
+      "x_value": 56.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_045",
@@ -2332,7 +2466,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 56.0
+      "x_value": 56.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_046",
@@ -2365,7 +2502,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 57.0
+      "x_value": 57.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 4
     },
     {
       "fig_pt_id": "kew02_do_f1_047",
@@ -2398,7 +2538,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 58.0
+      "x_value": 58.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 4
     },
     {
       "fig_pt_id": "kew02_do_f1_048",
@@ -2431,7 +2574,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 59.0
+      "x_value": 59.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 7
     },
     {
       "fig_pt_id": "kew02_do_f1_049",
@@ -2464,7 +2610,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 60.0
+      "x_value": 60.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_050",
@@ -2497,7 +2646,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 61.0
+      "x_value": 61.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 3
     },
     {
       "fig_pt_id": "kew02_do_f1_051",
@@ -2530,7 +2682,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 62.0
+      "x_value": 62.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 3
     },
     {
       "fig_pt_id": "kew02_do_f1_052",
@@ -2563,7 +2718,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 63.0
+      "x_value": 63.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_053",
@@ -2596,7 +2754,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 64.0
+      "x_value": 64.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_054",
@@ -2629,7 +2790,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 65.0
+      "x_value": 65.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_055",
@@ -2662,7 +2826,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 66.0
+      "x_value": 66.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_056",
@@ -2695,7 +2862,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 71.0
+      "x_value": 71.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_057",
@@ -2728,7 +2898,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 72.0
+      "x_value": 72.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 3
     },
     {
       "fig_pt_id": "kew02_do_f1_058",
@@ -2761,7 +2934,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 73.0
+      "x_value": 73.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_059",
@@ -2794,7 +2970,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 75.0
+      "x_value": 75.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 4
     },
     {
       "fig_pt_id": "kew02_do_f1_060",
@@ -2827,7 +3006,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 76.0
+      "x_value": 76.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_061",
@@ -2860,7 +3042,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 78.0
+      "x_value": 78.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_do_f1_062",
@@ -2893,7 +3078,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 79.0
+      "x_value": 79.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_do_f1_063",
@@ -2926,7 +3114,10 @@
         "n_y_ticks": 9,
         "scan_skew_deg": 0.0
       },
-      "x_value": 80.0
+      "x_value": 80.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 3
     },
     {
       "fig_pt_id": "kew02_ht_f1_001",
@@ -2959,7 +3150,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 19.0
+      "x_value": 19.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_002",
@@ -2992,7 +3186,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 25.0
+      "x_value": 25.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_003",
@@ -3025,7 +3222,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 27.0
+      "x_value": 27.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_004",
@@ -3058,7 +3258,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 31.0
+      "x_value": 31.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_005",
@@ -3091,7 +3294,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 35.0
+      "x_value": 35.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_006",
@@ -3124,7 +3330,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 41.0
+      "x_value": 41.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_ht_f1_007",
@@ -3157,7 +3366,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 42.0
+      "x_value": 42.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_ht_f1_008",
@@ -3190,7 +3402,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 43.0
+      "x_value": 43.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_009",
@@ -3223,7 +3438,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 44.0
+      "x_value": 44.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_010",
@@ -3256,7 +3474,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 49.0
+      "x_value": 49.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_011",
@@ -3289,7 +3510,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 50.0
+      "x_value": 50.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_012",
@@ -3322,7 +3546,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 52.0
+      "x_value": 52.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_013",
@@ -3355,7 +3582,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 57.0
+      "x_value": 57.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 2
     },
     {
       "fig_pt_id": "kew02_ht_f1_014",
@@ -3388,7 +3618,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 57.0
+      "x_value": 57.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_015",
@@ -3421,7 +3654,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 60.0
+      "x_value": 60.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_016",
@@ -3454,7 +3690,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 61.0
+      "x_value": 61.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_017",
@@ -3487,7 +3726,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 62.0
+      "x_value": 62.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_018",
@@ -3520,7 +3762,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 66.0
+      "x_value": 66.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_019",
@@ -3553,7 +3798,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 68.0
+      "x_value": 68.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_020",
@@ -3586,7 +3834,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 69.0
+      "x_value": 69.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_021",
@@ -3619,7 +3870,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 69.0
+      "x_value": 69.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_022",
@@ -3652,7 +3906,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 70.0
+      "x_value": 70.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_023",
@@ -3685,7 +3942,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 71.0
+      "x_value": 71.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_024",
@@ -3718,7 +3978,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 72.0
+      "x_value": 72.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_025",
@@ -3751,7 +4014,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 72.0
+      "x_value": 72.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_026",
@@ -3784,7 +4050,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 74.0
+      "x_value": 74.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_027",
@@ -3817,7 +4086,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 75.0
+      "x_value": 75.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_028",
@@ -3850,7 +4122,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 80.0
+      "x_value": 80.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_029",
@@ -3883,7 +4158,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 81.0
+      "x_value": 81.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     },
     {
       "fig_pt_id": "kew02_ht_f1_030",
@@ -3916,7 +4194,10 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.0
       },
-      "x_value": 82.0
+      "x_value": 82.0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count",
+      "n_represented": 1
     }
   ],
   "source_discrepancies": [

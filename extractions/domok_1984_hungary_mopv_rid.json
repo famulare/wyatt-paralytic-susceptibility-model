@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "domok_1984_hungary_mopv_rid",
   "pdf_sha256": "7988b8dd4a205bcf6723be634e6e5385e5bf947c0de1ccb3fe79597dac4b0706",
   "pdf_page_count": 6,
@@ -439,7 +439,9 @@
       "reported_rate_per_100k": 18.3,
       "is_primary_extract": "TRUE",
       "locator": "p.S413,Fig 1",
-      "notes": "By May 1959, 90% of <18 yr had received >=3 doses of IPV."
+      "notes": "By May 1959, 90% of <18 yr had received >=3 doses of IPV.",
+      "obs_year_start": 1959,
+      "obs_year_end": 1959
     }
   ],
   "human_serology": [
@@ -504,7 +506,9 @@
       "reported_pct": 98.1,
       "sampling_design_note": "Total 1963 survey blood samples n=3,934 (refs 7, 10); percentage reported for >1 yr age group.",
       "is_primary_extract": "TRUE",
-      "locator": "p.S414"
+      "locator": "p.S414",
+      "obs_year_start": 1963,
+      "obs_year_end": 1963
     },
     {
       "sero_id": "d84_pop1963_pv2",
@@ -520,7 +524,9 @@
       "n_tested": 3934,
       "reported_pct": 98.5,
       "is_primary_extract": "TRUE",
-      "locator": "p.S414"
+      "locator": "p.S414",
+      "obs_year_start": 1963,
+      "obs_year_end": 1963
     },
     {
       "sero_id": "d84_pop1963_pv3",
@@ -536,7 +542,9 @@
       "n_tested": 3934,
       "reported_pct": 97.6,
       "is_primary_extract": "TRUE",
-      "locator": "p.S414"
+      "locator": "p.S414",
+      "obs_year_start": 1963,
+      "obs_year_end": 1963
     },
     {
       "sero_id": "d84_pop1972_pv1",
@@ -553,7 +561,9 @@
       "reported_pct": 92.9,
       "sampling_design_note": "Total 1972 survey blood samples n=835 (ref 8); percentage reported for >1 yr age group.",
       "is_primary_extract": "TRUE",
-      "locator": "p.S414"
+      "locator": "p.S414",
+      "obs_year_start": 1972,
+      "obs_year_end": 1972
     },
     {
       "sero_id": "d84_pop1972_pv2",
@@ -569,7 +579,9 @@
       "n_tested": 835,
       "reported_pct": 95.0,
       "is_primary_extract": "TRUE",
-      "locator": "p.S414"
+      "locator": "p.S414",
+      "obs_year_start": 1972,
+      "obs_year_end": 1972
     },
     {
       "sero_id": "d84_pop1972_pv3",
@@ -585,7 +597,9 @@
       "n_tested": 835,
       "reported_pct": 91.1,
       "is_primary_extract": "TRUE",
-      "locator": "p.S414"
+      "locator": "p.S414",
+      "obs_year_start": 1972,
+      "obs_year_end": 1972
     },
     {
       "sero_id": "d84_pop1982_pv1",
@@ -602,7 +616,9 @@
       "reported_pct": 94.4,
       "sampling_design_note": "Total 1982 survey blood samples n=4,298; percentage reported for >1 yr age group.",
       "is_primary_extract": "TRUE",
-      "locator": "p.S414"
+      "locator": "p.S414",
+      "obs_year_start": 1982,
+      "obs_year_end": 1982
     },
     {
       "sero_id": "d84_pop1982_pv2",
@@ -618,7 +634,9 @@
       "n_tested": 4298,
       "reported_pct": 95.4,
       "is_primary_extract": "TRUE",
-      "locator": "p.S414"
+      "locator": "p.S414",
+      "obs_year_start": 1982,
+      "obs_year_end": 1982
     },
     {
       "sero_id": "d84_pop1982_pv3",
@@ -634,7 +652,9 @@
       "n_tested": 4298,
       "reported_pct": 96.8,
       "is_primary_extract": "TRUE",
-      "locator": "p.S414"
+      "locator": "p.S414",
+      "obs_year_start": 1982,
+      "obs_year_end": 1982
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -655,7 +675,9 @@
       "sampling_design_note": "2,017 randomly selected children aged 3-23 mo examined in 1960 after 2 nationwide OPV campaigns.",
       "is_primary_extract": "TRUE",
       "locator": "p.S414",
-      "notes": "No poliovirus circulation detected by fall 1960. Enterovirus excretion rates in vaccinated age groups were higher in fall than winter campaigns (ref 8)."
+      "notes": "No poliovirus circulation detected by fall 1960. Enterovirus excretion rates in vaccinated age groups were higher in fall than winter campaigns (ref 8).",
+      "obs_year_start": 1960,
+      "obs_year_end": 1960
     },
     {
       "viro_id": "d84_viro_coexcrete_echo14_echo11",
@@ -776,7 +798,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 1.0
+      "x_value": 1.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_002",
@@ -808,7 +832,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 2.0
+      "x_value": 2.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_003",
@@ -840,7 +866,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 3.0
+      "x_value": 3.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_004",
@@ -872,7 +900,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 4.0
+      "x_value": 4.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_005",
@@ -904,7 +934,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 5.0
+      "x_value": 5.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_006",
@@ -936,7 +968,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 6.0
+      "x_value": 6.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_007",
@@ -968,7 +1002,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 7.0
+      "x_value": 7.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_008",
@@ -1000,7 +1036,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 8.0
+      "x_value": 8.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_009",
@@ -1032,7 +1070,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 9.0
+      "x_value": 9.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_010",
@@ -1064,7 +1104,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 10.0
+      "x_value": 10.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_011",
@@ -1096,7 +1138,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 11.0
+      "x_value": 11.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3a_monthly_mean_1950_1959_012",
@@ -1128,7 +1172,9 @@
         "n_y_ticks": 22,
         "scan_skew_deg": 0.0
       },
-      "x_value": 12.0
+      "x_value": 12.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_unknown_001",
@@ -1164,7 +1210,9 @@
       },
       "x_value": 1.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV3_001",
@@ -1200,7 +1248,9 @@
       },
       "x_value": 1.0,
       "n_represented": 4,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV1_001",
@@ -1236,7 +1286,9 @@
       },
       "x_value": 2.0,
       "n_represented": 2,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV3_002",
@@ -1272,7 +1324,9 @@
       },
       "x_value": 2.0,
       "n_represented": 13,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_unknown_002",
@@ -1308,7 +1362,9 @@
       },
       "x_value": 3.0,
       "n_represented": 2,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV1_002",
@@ -1344,7 +1400,9 @@
       },
       "x_value": 3.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV3_003",
@@ -1380,7 +1438,9 @@
       },
       "x_value": 3.0,
       "n_represented": 4,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_unknown_003",
@@ -1416,7 +1476,9 @@
       },
       "x_value": 4.0,
       "n_represented": 2,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV3_004",
@@ -1452,7 +1514,9 @@
       },
       "x_value": 4.0,
       "n_represented": 3,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_unknown_004",
@@ -1488,7 +1552,9 @@
       },
       "x_value": 5.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV1_003",
@@ -1524,7 +1590,9 @@
       },
       "x_value": 5.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV2_001",
@@ -1560,7 +1628,9 @@
       },
       "x_value": 5.0,
       "n_represented": 2,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV3_005",
@@ -1596,7 +1666,9 @@
       },
       "x_value": 5.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_unknown_005",
@@ -1632,7 +1704,9 @@
       },
       "x_value": 6.0,
       "n_represented": 2,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV2_002",
@@ -1668,7 +1742,9 @@
       },
       "x_value": 6.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV3_006",
@@ -1704,7 +1780,9 @@
       },
       "x_value": 6.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV1_004",
@@ -1740,7 +1818,9 @@
       },
       "x_value": 7.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV2_003",
@@ -1776,7 +1856,9 @@
       },
       "x_value": 7.0,
       "n_represented": 2,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV1_005",
@@ -1812,7 +1894,9 @@
       },
       "x_value": 8.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_total_001",
@@ -1848,7 +1932,9 @@
       },
       "x_value": 9.0,
       "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_unknown_006",
@@ -1884,7 +1970,9 @@
       },
       "x_value": 10.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_unknown_007",
@@ -1920,7 +2008,9 @@
       },
       "x_value": 11.0,
       "n_represented": 2,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV1_006",
@@ -1956,7 +2046,9 @@
       },
       "x_value": 11.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV3_007",
@@ -1999,7 +2091,9 @@
       },
       "x_value": 11.0,
       "n_represented": 5,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_unknown_008",
@@ -2035,7 +2129,9 @@
       },
       "x_value": 12.0,
       "n_represented": 1,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domok_1984_fig3b_stack_top_PV1_007",
@@ -2071,7 +2167,9 @@
       },
       "x_value": 12.0,
       "n_represented": 2,
-      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases."
+      "notes": "Stack height through indicated segment. Sum segment_cases only. National series overlaps Estivariz 2011 VAPP surveillance but includes non-temporal cases.",
+      "representation_type": "stacked_cumulative_top",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_001",
@@ -2104,7 +2202,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1950.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_002",
@@ -2137,7 +2237,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1951.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_003",
@@ -2170,7 +2272,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1952.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_004",
@@ -2203,7 +2307,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1953.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_005",
@@ -2236,7 +2342,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1954.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_006",
@@ -2269,7 +2377,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1955.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_007",
@@ -2302,7 +2412,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1956.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_008",
@@ -2335,7 +2447,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1957.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_009",
@@ -2368,7 +2482,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1958.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_010",
@@ -2401,7 +2517,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1959.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1a_Hungary_011",
@@ -2434,7 +2552,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1960.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_001",
@@ -2467,7 +2587,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1961.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_002",
@@ -2500,7 +2622,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1962.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_003",
@@ -2533,7 +2657,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1963.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_004",
@@ -2566,7 +2692,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1964.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_005",
@@ -2599,7 +2727,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1965.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_006",
@@ -2632,7 +2762,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1966.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_007",
@@ -2665,7 +2797,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1967.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_008",
@@ -2698,7 +2832,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1968.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_009",
@@ -2731,7 +2867,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1969.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_010",
@@ -2764,7 +2902,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1970.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_011",
@@ -2797,7 +2937,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1971.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_012",
@@ -2830,7 +2972,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1972.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_013",
@@ -2864,7 +3008,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1973.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_014",
@@ -2897,7 +3043,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1974.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_015",
@@ -2930,7 +3078,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1975.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_016",
@@ -2963,7 +3113,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1976.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_017",
@@ -2996,7 +3148,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1977.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_018",
@@ -3029,7 +3183,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1978.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_019",
@@ -3062,7 +3218,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1979.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_020",
@@ -3095,7 +3253,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1980.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_021",
@@ -3128,7 +3288,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1981.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "domo_f1b_Hungary_022",
@@ -3162,7 +3324,9 @@
         "scan_skew_deg": -0.62
       },
       "x_value": 1982.0,
-      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count."
+      "notes": "Secondary national notifications summarized by Dömök. Historical reports include Rudnai and Barsy (ref 3, 1959) and Kátay (ref 4, 1960). No separate citation for the entire curve. Annual rate, not a count.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     }
   ]
 }

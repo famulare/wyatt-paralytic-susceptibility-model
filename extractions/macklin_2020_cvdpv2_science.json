@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "macklin_2020_cvdpv2_science",
   "pdf_sha256": "909c3125a3bfc49d00ec5d007561a22307ba5ee168947b9942e1f1206afc9ce7",
   "pdf_page_count": 6,
@@ -365,7 +365,9 @@
           "Syria": 1
         }
       },
-      "notes": "Year 1 post-Switch: 6 cVDPV2 outbreaks (5 seeded pre-Switch, 1 close to Switch)"
+      "notes": "Year 1 post-Switch: 6 cVDPV2 outbreaks (5 seeded pre-Switch, 1 close to Switch)",
+      "obs_year_start": 2016,
+      "obs_year_end": 2017
     },
     {
       "viro_id": "glb_cvdpv2_yr2_2017_2018",
@@ -390,7 +392,9 @@
         "seeded_before_switch_n": 1,
         "seeded_after_switch_n": 4
       },
-      "notes": "Year 2 post-Switch: 5 cVDPV2 outbreaks (1 seeded pre-Switch, 4 seeded post-Switch)"
+      "notes": "Year 2 post-Switch: 5 cVDPV2 outbreaks (1 seeded pre-Switch, 4 seeded post-Switch)",
+      "obs_year_start": 2017,
+      "obs_year_end": 2018
     },
     {
       "viro_id": "glb_cvdpv2_yr3_2018_2019",
@@ -413,7 +417,9 @@
       "extra": {
         "unit": "independent_cvdpv2_outbreaks"
       },
-      "notes": "Year 3 post-Switch: 10 cVDPV2 outbreaks; all but 1 of the 30 outbreaks in May 2018-Nov 2019 were seeded post-Switch"
+      "notes": "Year 3 post-Switch: 10 cVDPV2 outbreaks; all but 1 of the 30 outbreaks in May 2018-Nov 2019 were seeded post-Switch",
+      "obs_year_start": 2018,
+      "obs_year_end": 2019
     },
     {
       "viro_id": "glb_cvdpv2_yr4_may_nov2019",
@@ -528,7 +534,9 @@
       },
       "x_value": 2016.411,
       "n_represented": 4,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_002",
@@ -562,7 +570,9 @@
       },
       "x_value": 2016.518,
       "n_represented": 4,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_003",
@@ -596,7 +606,9 @@
       },
       "x_value": 2016.624,
       "n_represented": 2,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_004",
@@ -630,7 +642,9 @@
       },
       "x_value": 2016.731,
       "n_represented": 3,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_005",
@@ -664,7 +678,9 @@
       },
       "x_value": 2016.838,
       "n_represented": 3,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_006",
@@ -698,7 +714,9 @@
       },
       "x_value": 2016.944,
       "n_represented": 7,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_007",
@@ -732,7 +750,9 @@
       },
       "x_value": 2017.051,
       "n_represented": 4,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_008",
@@ -766,7 +786,9 @@
       },
       "x_value": 2017.158,
       "n_represented": 10,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_009",
@@ -800,7 +822,9 @@
       },
       "x_value": 2017.264,
       "n_represented": 13,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_010",
@@ -834,7 +858,9 @@
       },
       "x_value": 2017.371,
       "n_represented": 44,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_011",
@@ -868,7 +894,9 @@
       },
       "x_value": 2017.478,
       "n_represented": 27,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_012",
@@ -902,7 +930,9 @@
       },
       "x_value": 2017.584,
       "n_represented": 34,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_013",
@@ -936,7 +966,9 @@
       },
       "x_value": 2017.691,
       "n_represented": 14,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_014",
@@ -970,7 +1002,9 @@
       },
       "x_value": 2017.798,
       "n_represented": 4,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_015",
@@ -1004,7 +1038,9 @@
       },
       "x_value": 2017.905,
       "n_represented": 26,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_016",
@@ -1038,7 +1074,9 @@
       },
       "x_value": 2018.011,
       "n_represented": 16,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_017",
@@ -1072,7 +1110,9 @@
       },
       "x_value": 2018.118,
       "n_represented": 8,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_018",
@@ -1106,7 +1146,9 @@
       },
       "x_value": 2018.225,
       "n_represented": 9,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_019",
@@ -1140,7 +1182,9 @@
       },
       "x_value": 2018.331,
       "n_represented": 20,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_020",
@@ -1174,7 +1218,9 @@
       },
       "x_value": 2018.438,
       "n_represented": 23,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_021",
@@ -1208,7 +1254,9 @@
       },
       "x_value": 2018.545,
       "n_represented": 16,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_022",
@@ -1242,7 +1290,9 @@
       },
       "x_value": 2018.651,
       "n_represented": 51,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_023",
@@ -1276,7 +1326,9 @@
       },
       "x_value": 2018.758,
       "n_represented": 64,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_024",
@@ -1310,7 +1362,9 @@
       },
       "x_value": 2018.865,
       "n_represented": 21,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_025",
@@ -1344,7 +1398,9 @@
       },
       "x_value": 2018.971,
       "n_represented": 17,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_026",
@@ -1378,7 +1434,9 @@
       },
       "x_value": 2019.078,
       "n_represented": 38,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_027",
@@ -1412,7 +1470,9 @@
       },
       "x_value": 2019.185,
       "n_represented": 31,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_028",
@@ -1446,7 +1506,9 @@
       },
       "x_value": 2019.291,
       "n_represented": 28,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_029",
@@ -1480,7 +1542,9 @@
       },
       "x_value": 2019.398,
       "n_represented": 83,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_030",
@@ -1514,7 +1578,9 @@
       },
       "x_value": 2019.505,
       "n_represented": 70,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_031",
@@ -1548,7 +1614,9 @@
       },
       "x_value": 2019.612,
       "n_represented": 77,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_032",
@@ -1582,7 +1650,9 @@
       },
       "x_value": 2019.718,
       "n_represented": 62,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "mac20_f2_VDPV2_all_sequenced_033",
@@ -1616,7 +1686,9 @@
       },
       "x_value": 2019.825,
       "n_represented": 4,
-      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted."
+      "notes": "Panel A total across probability strata, including circulating and ambiguous VDPV2. Approximate bin center from year ticks. No modeled strata extracted.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     }
   ]
 }

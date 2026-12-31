@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "fox_1957_louisiana_part1",
   "pdf_sha256": "aceecc5ec261838460c8e5432e2dbfd18278244968698a712af94352ab3b7a7b",
   "pdf_page_count": 20,
@@ -372,7 +372,9 @@
         "implied_per_100k_from_counts": 132.58,
         "base_study_area_pop_1955_est": 1120000
       },
-      "notes": "Authors applied cohort age-specific infection rates to ~1,120,000 study-area population. See source_discrepancies fox57_disc_p360_ratio_1954: 79,200/105 = 754.3 vs printed 1 in 895."
+      "notes": "Authors applied cohort age-specific infection rates to ~1,120,000 study-area population. See source_discrepancies fox57_disc_p360_ratio_1954: 79,200/105 = 754.3 vs printed 1 in 895.",
+      "obs_year_start": 1954,
+      "obs_year_end": 1954
     },
     {
       "obs_id": "fox57_p360_para_1955_all",
@@ -399,7 +401,9 @@
         "implied_per_100k_from_counts": 130.35,
         "base_study_area_pop_1955_est": 1120000
       },
-      "notes": "Authors applied cohort age-specific infection rates to ~1,120,000 study-area population. See source_discrepancies fox57_disc_p360_ratio_1955: 51,400/67 = 767.2 vs printed 1 in 1,014."
+      "notes": "Authors applied cohort age-specific infection rates to ~1,120,000 study-area population. See source_discrepancies fox57_disc_p360_ratio_1955: 51,400/67 = 767.2 vs printed 1 in 1,014.",
+      "obs_year_start": 1955,
+      "obs_year_end": 1955
     },
     {
       "obs_id": "fox57_p360_para_1954_u30",
@@ -423,7 +427,9 @@
         "printed_ratio_denom": 840,
         "implied_per_100k_from_printed_ratio": 119.05
       },
-      "notes": "Excludes age >=30 yr from both cases and estimated infections (counts not printed separately). Summary p.362 rounds 1954-55 <30 yr ratio to ~1 in 850."
+      "notes": "Excludes age >=30 yr from both cases and estimated infections (counts not printed separately). Summary p.362 rounds 1954-55 <30 yr ratio to ~1 in 850.",
+      "obs_year_start": 1954,
+      "obs_year_end": 1954
     },
     {
       "obs_id": "fox57_p360_para_1955_u30",
@@ -447,7 +453,9 @@
         "printed_ratio_denom": 855,
         "implied_per_100k_from_printed_ratio": 116.96
       },
-      "notes": "Excludes age >=30 yr from both cases and estimated infections (counts not printed separately). Summary p.362 rounds 1954-55 <30 yr ratio to ~1 in 850."
+      "notes": "Excludes age >=30 yr from both cases and estimated infections (counts not printed separately). Summary p.362 rounds 1954-55 <30 yr ratio to ~1 in 850.",
+      "obs_year_start": 1955,
+      "obs_year_end": 1955
     },
     {
       "obs_id": "fox57_p360_para_54_55_age0_4",
@@ -13025,7 +13033,9 @@
         "unit": "household_episodes",
         "predominant_type": "PV3"
       },
-      "notes": "Annual household episode count; non-primary summary referencing Part II (ref 35)."
+      "notes": "Annual household episode count; non-primary summary referencing Part II (ref 35).",
+      "obs_year_start": 1954,
+      "obs_year_end": 1954
     },
     {
       "viro_id": "fox57_ep_1954_pv3",
@@ -13045,7 +13055,9 @@
         "unit": "household_episodes",
         "share_pct_calc": 50.8
       },
-      "notes": "PV3 predominated in 1954 following low baseline PV3 immunity in <4 yr children (Fig. 2)."
+      "notes": "PV3 predominated in 1954 following low baseline PV3 immunity in <4 yr children (Fig. 2).",
+      "obs_year_start": 1954,
+      "obs_year_end": 1954
     },
     {
       "viro_id": "fox57_ep_1955_any",
@@ -13065,7 +13077,9 @@
         "unit": "household_episodes",
         "predominant_type": "PV1"
       },
-      "notes": "Annual household episode count; non-primary summary referencing Part II (ref 35)."
+      "notes": "Annual household episode count; non-primary summary referencing Part II (ref 35).",
+      "obs_year_start": 1955,
+      "obs_year_end": 1955
     },
     {
       "viro_id": "fox57_ep_1955_pv1",
@@ -13085,7 +13099,9 @@
         "unit": "household_episodes",
         "share_pct_calc": 50.0
       },
-      "notes": "PV1 predominated in 1955 following relative PV1 immunity gap by early 1955."
+      "notes": "PV1 predominated in 1955 following relative PV1 immunity gap by early 1955.",
+      "obs_year_start": 1955,
+      "obs_year_end": 1955
     }
   ],
   "human_cofactors_and_ve": [],

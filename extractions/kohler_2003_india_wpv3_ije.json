@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "kohler_2003_india_wpv3_ije",
   "pdf_sha256": "dcd8dd36dec74179cda7202c97768187571fdbfcabb08028669cab8b86e674cf",
   "pdf_page_count": 8,
@@ -113,7 +113,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "FALSE",
       "locator": "p.3 (j.p.274) col 1",
-      "notes": "Total reported AFP cases in India during 1999: 2816 poliomyelitis + 6770 non-polio AFP = 9586."
+      "notes": "Total reported AFP cases in India during 1999: 2816 poliomyelitis + 6770 non-polio AFP = 9586.",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ko03_1999_polio_all",
@@ -132,7 +134,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 1",
-      "notes": "Total classified poliomyelitis cases in India in 1999 (1126 virologically confirmed + 1690 clinically classified). Four states (UP, Bihar, Delhi, West Bengal) accounted for 88% of all 1999 polio cases."
+      "notes": "Total classified poliomyelitis cases in India in 1999 (1126 virologically confirmed + 1690 clinically classified). Four states (UP, Bihar, Delhi, West Bengal) accounted for 88% of all 1999 polio cases.",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ko03_1999_nonpolio_afp",
@@ -151,7 +155,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "FALSE",
       "locator": "p.3 (j.p.274) col 1",
-      "notes": "Non-polio AFP cases reported in India in 1999; non-canonical per QC11."
+      "notes": "Non-polio AFP cases reported in India in 1999; non-canonical per QC11.",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ko03_1999_polio_viro",
@@ -170,7 +176,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1 (j.p.272); p.3 (j.p.274) col 1",
-      "notes": "Virologically confirmed wild poliovirus cases in India in 1999 (40.0% of 2816 total polio). Serotype shares printed as P3 64%, P1 34% (printed typo n = 34%), P2 1%, P1+P3 mixture 1% (12 cases); body col 2 prints P3 total = 730 (65%) including 12 mixtures vs abstract 719 (64%)."
+      "notes": "Virologically confirmed wild poliovirus cases in India in 1999 (40.0% of 2816 total polio). Serotype shares printed as P3 64%, P1 34% (printed typo n = 34%), P2 1%, P1+P3 mixture 1% (12 cases); body col 2 prints P3 total = 730 (65%) including 12 mixtures vs abstract 719 (64%).",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ko03_1999_polio_compat",
@@ -189,7 +197,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 1",
-      "notes": "Clinically classified (compatible) poliomyelitis cases in India in 1999 (60.0% of 2816 total polio)."
+      "notes": "Clinically classified (compatible) poliomyelitis cases in India in 1999 (60.0% of 2816 total polio).",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ko03_1999_wpv3_body",
@@ -228,7 +238,9 @@
         "pct_residual_paralysis_60d": 86,
         "includes_p1_p3_mixtures_n": 12
       },
-      "notes": "Body count of 1999 WPV3 cases including 12 P1+P3 mixtures (730/1126 = 64.8%, printed 65%). Abstract prints 719 (64%) which differs from 730-12=718 by 1 case. Peak occurred in Sep-Oct 1999. Compare WPV1 median age 18 mo (range 1 mo-12 yr)."
+      "notes": "Body count of 1999 WPV3 cases including 12 P1+P3 mixtures (730/1126 = 64.8%, printed 65%). Abstract prints 719 (64%) which differs from 730-12=718 by 1 case. Peak occurred in Sep-Oct 1999. Compare WPV1 median age 18 mo (range 1 mo-12 yr).",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ko03_1999_wpv3_abstract",
@@ -246,7 +258,9 @@
       "case_share_pct": 64.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1 (j.p.272) Abstract",
-      "notes": "Abstract figure 719 (64%) conflicts with body p.3 col 2 count of 730 (65%) incl. 12 P1+P3 mixtures; flagged in ko03_disc_p3_719_vs_730."
+      "notes": "Abstract figure 719 (64%) conflicts with body p.3 col 2 count of 730 (65%) incl. 12 P1+P3 mixtures; flagged in ko03_disc_p3_719_vs_730.",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ko03_1999_p1_p3_mix",
@@ -264,7 +278,9 @@
       "case_share_pct": 1.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 1-2",
-      "notes": "All 12 mixture cases in 1999 were PV1+PV3 in Uttar Pradesh (10 districts); 12/1126 = 1.07%."
+      "notes": "All 12 mixture cases in 1999 were PV1+PV3 in Uttar Pradesh (10 districts); 12/1126 = 1.07%.",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ko03_1999_wpv3_feb_apr",
@@ -282,7 +298,9 @@
       "case_share_pct": 2.0,
       "is_primary_extract": "FALSE",
       "locator": "p.3 (j.p.274) col 2",
-      "notes": "Low-season trough count: 15/730 (2.05%) of 1999 WPV3 cases occurred Feb-Apr."
+      "notes": "Low-season trough count: 15/730 (2.05%) of 1999 WPV3 cases occurred Feb-Apr.",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ko03_1999_wpv3_resid60",
@@ -299,7 +317,9 @@
       "reported_pct": 86.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 2",
-      "notes": "Paper prints 86% with residual paralysis at 60 days without printing integer numerator or exact follow-up denominator (out of 730 WPV3 cases)."
+      "notes": "Paper prints 86% with residual paralysis at 60 days without printing integer numerator or exact follow-up denominator (out of 730 WPV3 cases).",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ko03_1998_viro_all",
@@ -316,7 +336,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 1",
-      "notes": "Total virologically confirmed wild poliovirus cases in India in 1998 (includes 32 mixture cases)."
+      "notes": "Total virologically confirmed wild poliovirus cases in India in 1998 (includes 32 mixture cases).",
+      "obs_year_start": 1998,
+      "obs_year_end": 1998
     },
     {
       "obs_id": "ko03_1998_wpv3",
@@ -336,7 +358,9 @@
       "case_share_pct": 10.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 2",
-      "notes": "190/1934 = 9.82% (printed 10%) of all virologically confirmed cases in 1998."
+      "notes": "190/1934 = 9.82% (printed 10%) of all virologically confirmed cases in 1998.",
+      "obs_year_start": 1998,
+      "obs_year_end": 1998
     },
     {
       "obs_id": "ko03_1998_mixtures",
@@ -355,7 +379,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "FALSE",
       "locator": "p.3 (j.p.274) col 2",
-      "notes": "Printed as 32 mixture cases in 1998 (serotype pairs not specified)."
+      "notes": "Printed as 32 mixture cases in 1998 (serotype pairs not specified).",
+      "obs_year_start": 1998,
+      "obs_year_end": 1998
     },
     {
       "obs_id": "ko03_2000_viro_all",
@@ -372,7 +398,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 1; p.5 (j.p.276) col 2",
-      "notes": "Total virologically confirmed wild poliovirus cases in India in 2000 (reported through 31 Dec 2000)."
+      "notes": "Total virologically confirmed wild poliovirus cases in India in 2000 (reported through 31 Dec 2000).",
+      "obs_year_start": 2000,
+      "obs_year_end": 2000
     },
     {
       "obs_id": "ko03_2000_wpv3",
@@ -392,7 +420,9 @@
       "case_share_pct": 48.0,
       "is_primary_extract": "TRUE",
       "locator": "p.5 (j.p.276) col 2",
-      "notes": "127/265 = 47.92% (printed 48%) of all virologically confirmed cases in 2000 through 31 Dec 2000."
+      "notes": "127/265 = 47.92% (printed 48%) of all virologically confirmed cases in 2000 through 31 Dec 2000.",
+      "obs_year_start": 2000,
+      "obs_year_end": 2000
     },
     {
       "obs_id": "ko03_cc_eligible",
@@ -482,7 +512,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 2",
-      "notes": "Includes 12 PV1+PV3 mixture cases (730/1126 = 64.8%, printed 65%). Abstract prints 719 (64%); body col 1 prints 64%."
+      "notes": "Includes 12 PV1+PV3 mixture cases (730/1126 = 64.8%, printed 65%). Abstract prints 719 (64%); body col 1 prints 64%.",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "viro_id": "ko03_viro_1999_pv1_pct",
@@ -500,7 +532,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 1",
-      "notes": "Paper prints typo type 1 (n = 34%); integer count not printed (~383 of 1126)."
+      "notes": "Paper prints typo type 1 (n = 34%); integer count not printed (~383 of 1126).",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "viro_id": "ko03_viro_1999_pv2_pct",
@@ -518,7 +552,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 1",
-      "notes": "Paper prints 1% without integer count (~11 of 1126)."
+      "notes": "Paper prints 1% without integer count (~11 of 1126).",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "viro_id": "ko03_viro_1999_mixed",
@@ -537,7 +573,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 1-2",
-      "notes": "All 12 mixture cases were PV1+PV3 from 10 districts in Uttar Pradesh; also included in the 730 PV3 total."
+      "notes": "All 12 mixture cases were PV1+PV3 from 10 districts in Uttar Pradesh; also included in the 730 PV3 total.",
+      "obs_year_start": 1999,
+      "obs_year_end": 1999
     },
     {
       "viro_id": "ko03_viro_1998_pv3",
@@ -556,7 +594,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.274) col 2",
-      "notes": "190/1934 = 9.82% (printed 10%); 32 mixture cases also occurred in 1998."
+      "notes": "190/1934 = 9.82% (printed 10%); 32 mixture cases also occurred in 1998.",
+      "obs_year_start": 1998,
+      "obs_year_end": 1998
     },
     {
       "viro_id": "ko03_viro_2000_pv3",
@@ -575,7 +615,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5 (j.p.276) col 2",
-      "notes": "127/265 = 47.92% (printed 48%) through 31 Dec 2000."
+      "notes": "127/265 = 47.92% (printed 48%) through 31 Dec 2000.",
+      "obs_year_start": 2000,
+      "obs_year_end": 2000
     }
   ],
   "human_cofactors_and_ve": [
@@ -1003,7 +1045,9 @@
       },
       "x_value": 1,
       "n_represented": 101,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_002",
@@ -1037,7 +1081,9 @@
       },
       "x_value": 2,
       "n_represented": 28,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_003",
@@ -1071,7 +1117,9 @@
       },
       "x_value": 3,
       "n_represented": 35,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_004",
@@ -1105,7 +1153,9 @@
       },
       "x_value": 4,
       "n_represented": 26,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_005",
@@ -1139,7 +1189,9 @@
       },
       "x_value": 5,
       "n_represented": 45,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_006",
@@ -1173,7 +1225,9 @@
       },
       "x_value": 6,
       "n_represented": 115,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_007",
@@ -1207,7 +1261,9 @@
       },
       "x_value": 7,
       "n_represented": 305,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_008",
@@ -1241,7 +1297,9 @@
       },
       "x_value": 8,
       "n_represented": 393,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_009",
@@ -1275,7 +1333,9 @@
       },
       "x_value": 9,
       "n_represented": 263,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_010",
@@ -1309,7 +1369,9 @@
       },
       "x_value": 10,
       "n_represented": 145,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_011",
@@ -1343,7 +1405,9 @@
       },
       "x_value": 11,
       "n_represented": 200,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_012",
@@ -1377,7 +1441,9 @@
       },
       "x_value": 12,
       "n_represented": 109,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_013",
@@ -1411,7 +1477,9 @@
       },
       "x_value": 13,
       "n_represented": 23,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_014",
@@ -1445,7 +1513,9 @@
       },
       "x_value": 14,
       "n_represented": 10,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_015",
@@ -1479,7 +1549,9 @@
       },
       "x_value": 15,
       "n_represented": 7,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_016",
@@ -1513,7 +1585,9 @@
       },
       "x_value": 16,
       "n_represented": 7,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_017",
@@ -1547,7 +1621,9 @@
       },
       "x_value": 17,
       "n_represented": 17,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_018",
@@ -1581,7 +1657,9 @@
       },
       "x_value": 18,
       "n_represented": 33,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_019",
@@ -1615,7 +1693,9 @@
       },
       "x_value": 19,
       "n_represented": 69,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_020",
@@ -1649,7 +1729,9 @@
       },
       "x_value": 20,
       "n_represented": 80,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_021",
@@ -1683,7 +1765,9 @@
       },
       "x_value": 21,
       "n_represented": 48,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_022",
@@ -1717,7 +1801,9 @@
       },
       "x_value": 22,
       "n_represented": 51,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_023",
@@ -1751,7 +1837,9 @@
       },
       "x_value": 23,
       "n_represented": 33,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_024",
@@ -1785,7 +1873,9 @@
       },
       "x_value": 24,
       "n_represented": 14,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_025",
@@ -1819,7 +1909,9 @@
       },
       "x_value": 25,
       "n_represented": 5,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_026",
@@ -1853,7 +1945,9 @@
       },
       "x_value": 26,
       "n_represented": 1,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_027",
@@ -1888,7 +1982,9 @@
       },
       "x_value": 27,
       "n_represented": 0,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_028",
@@ -1922,7 +2018,9 @@
       },
       "x_value": 28,
       "n_represented": 2,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_029",
@@ -1956,7 +2054,9 @@
       },
       "x_value": 29,
       "n_represented": 4,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_030",
@@ -1990,7 +2090,9 @@
       },
       "x_value": 30,
       "n_represented": 8,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_031",
@@ -2024,7 +2126,9 @@
       },
       "x_value": 31,
       "n_represented": 15,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_032",
@@ -2058,7 +2162,9 @@
       },
       "x_value": 32,
       "n_represented": 24,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_033",
@@ -2092,7 +2198,9 @@
       },
       "x_value": 33,
       "n_represented": 26,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_034",
@@ -2126,7 +2234,9 @@
       },
       "x_value": 34,
       "n_represented": 23,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_035",
@@ -2160,7 +2270,9 @@
       },
       "x_value": 35,
       "n_represented": 23,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV1_036",
@@ -2194,7 +2306,9 @@
       },
       "x_value": 36,
       "n_represented": 8,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_001",
@@ -2228,7 +2342,9 @@
       },
       "x_value": 1,
       "n_represented": 13,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_002",
@@ -2262,7 +2378,9 @@
       },
       "x_value": 2,
       "n_represented": 4,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_003",
@@ -2296,7 +2414,9 @@
       },
       "x_value": 3,
       "n_represented": 5,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_004",
@@ -2330,7 +2450,9 @@
       },
       "x_value": 4,
       "n_represented": 2,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_005",
@@ -2364,7 +2486,9 @@
       },
       "x_value": 5,
       "n_represented": 2,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_006",
@@ -2398,7 +2522,9 @@
       },
       "x_value": 6,
       "n_represented": 2,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_007",
@@ -2432,7 +2558,9 @@
       },
       "x_value": 7,
       "n_represented": 19,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_008",
@@ -2466,7 +2594,9 @@
       },
       "x_value": 8,
       "n_represented": 21,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_009",
@@ -2500,7 +2630,9 @@
       },
       "x_value": 9,
       "n_represented": 35,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_010",
@@ -2534,7 +2666,9 @@
       },
       "x_value": 10,
       "n_represented": 21,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_011",
@@ -2568,7 +2702,9 @@
       },
       "x_value": 11,
       "n_represented": 33,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_012",
@@ -2602,7 +2738,9 @@
       },
       "x_value": 12,
       "n_represented": 35,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_013",
@@ -2636,7 +2774,9 @@
       },
       "x_value": 13,
       "n_represented": 11,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_014",
@@ -2670,7 +2810,9 @@
       },
       "x_value": 14,
       "n_represented": 8,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_015",
@@ -2704,7 +2846,9 @@
       },
       "x_value": 15,
       "n_represented": 8,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_016",
@@ -2738,7 +2882,9 @@
       },
       "x_value": 16,
       "n_represented": 3,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_017",
@@ -2772,7 +2918,9 @@
       },
       "x_value": 17,
       "n_represented": 22,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_018",
@@ -2806,7 +2954,9 @@
       },
       "x_value": 18,
       "n_represented": 37,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_019",
@@ -2840,7 +2990,9 @@
       },
       "x_value": 19,
       "n_represented": 74,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_020",
@@ -2874,7 +3026,9 @@
       },
       "x_value": 20,
       "n_represented": 113,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_021",
@@ -2908,7 +3062,9 @@
       },
       "x_value": 21,
       "n_represented": 144,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_022",
@@ -2942,7 +3098,9 @@
       },
       "x_value": 22,
       "n_represented": 141,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_023",
@@ -2976,7 +3134,9 @@
       },
       "x_value": 23,
       "n_represented": 120,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_024",
@@ -3010,7 +3170,9 @@
       },
       "x_value": 24,
       "n_represented": 55,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_025",
@@ -3044,7 +3206,9 @@
       },
       "x_value": 25,
       "n_represented": 31,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_026",
@@ -3078,7 +3242,9 @@
       },
       "x_value": 26,
       "n_represented": 9,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_027",
@@ -3112,7 +3278,9 @@
       },
       "x_value": 27,
       "n_represented": 11,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_028",
@@ -3146,7 +3314,9 @@
       },
       "x_value": 28,
       "n_represented": 19,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_029",
@@ -3180,7 +3350,9 @@
       },
       "x_value": 29,
       "n_represented": 5,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_030",
@@ -3214,7 +3386,9 @@
       },
       "x_value": 30,
       "n_represented": 3,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_031",
@@ -3248,7 +3422,9 @@
       },
       "x_value": 31,
       "n_represented": 13,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_032",
@@ -3282,7 +3458,9 @@
       },
       "x_value": 32,
       "n_represented": 17,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_033",
@@ -3316,7 +3494,9 @@
       },
       "x_value": 33,
       "n_represented": 5,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_034",
@@ -3350,7 +3530,9 @@
       },
       "x_value": 34,
       "n_represented": 9,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_035",
@@ -3384,7 +3566,9 @@
       },
       "x_value": 35,
       "n_represented": 8,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ko03_f2_WPV3_036",
@@ -3418,7 +3602,9 @@
       },
       "x_value": 36,
       "n_represented": 3,
-      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified."
+      "notes": "Monthly estimate. Dashed P1 vertices in gaps or overlaps interpolated from adjacent strokes. Mixture allocation unspecified.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     }
   ]
 }

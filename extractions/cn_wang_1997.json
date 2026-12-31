@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "cn_wang_1997",
   "pdf_sha256": "bc41b40aa1a9d6e7e67adc81cf6ec581368e75627093564a4ab187a33d8f4f18",
   "pdf_page_count": 8,
@@ -117,7 +117,9 @@
         "year": 1989,
         "reporting_system": "notifiable_diseases"
       },
-      "notes": "Reported polio cases in 1989 nationwide outbreak (canonical headline total)."
+      "notes": "Reported polio cases in 1989 nationwide outbreak (canonical headline total).",
+      "obs_year_start": 1989,
+      "obs_year_end": 1989
     },
     {
       "obs_id": "cn_wang_1997_nat_1990_clin",
@@ -138,7 +140,9 @@
         "year": 1990,
         "reporting_system": "notifiable_diseases"
       },
-      "notes": "Peak reported polio cases in 1989-1990 nationwide outbreak (canonical headline total)."
+      "notes": "Peak reported polio cases in 1989-1990 nationwide outbreak (canonical headline total).",
+      "obs_year_start": 1990,
+      "obs_year_end": 1990
     },
     {
       "obs_id": "cn_wang_1997_nat_1991_clin",
@@ -159,7 +163,9 @@
         "year": 1991,
         "supplemental_imm": "2/3 round"
       },
-      "notes": "Canonical national 1991 total; age breakdown in cn_zhang_1997 Table 2."
+      "notes": "Canonical national 1991 total; age breakdown in cn_zhang_1997 Table 2.",
+      "obs_year_start": 1991,
+      "obs_year_end": 1991
     },
     {
       "obs_id": "cn_wang_1997_nat_1992_clin",
@@ -180,7 +186,9 @@
         "year": 1992,
         "supplemental_imm": "1 round"
       },
-      "notes": "Canonical national 1992 total; age breakdown in cn_zhang_1997 Table 2."
+      "notes": "Canonical national 1992 total; age breakdown in cn_zhang_1997 Table 2.",
+      "obs_year_start": 1992,
+      "obs_year_end": 1992
     },
     {
       "obs_id": "cn_wang_1997_1992_wpv7_excl_hunan",
@@ -203,7 +211,9 @@
         "printed_rate_per_million": 2.9,
         "provinces": "7 provinces with WPV in 1993 excluding Hunan"
       },
-      "notes": "1992 notifiable clinical polio rate before winter 1992-93 provincewide SIA: 449 cases / 154M pop = 2.9/million (0.29/100k)."
+      "notes": "1992 notifiable clinical polio rate before winter 1992-93 provincewide SIA: 449 cases / 154M pop = 2.9/million (0.29/100k).",
+      "obs_year_start": 1992,
+      "obs_year_end": 1992
     },
     {
       "obs_id": "cn_wang_1997_1992_nonwpv22",
@@ -226,7 +236,9 @@
         "printed_rate_per_million": 0.9,
         "provinces": "22 provinces without WPV detected in 1993"
       },
-      "notes": "1992 notifiable clinical polio rate: 923 cases / 980M pop = 0.9/million (0.09/100k). Sum 449+923 = 1,372 (matches Fig. 1)."
+      "notes": "1992 notifiable clinical polio rate: 923 cases / 980M pop = 0.9/million (0.09/100k). Sum 449+923 = 1,372 (matches Fig. 1).",
+      "obs_year_start": 1992,
+      "obs_year_end": 1992
     },
     {
       "obs_id": "cn_wang_1997_nat_1993_raw_notifiable",
@@ -247,7 +259,9 @@
         "reporting_system": "notifiable_diseases",
         "excluded_22_nonwpv_provinces": 206
       },
-      "notes": "Raw 1993 notifiable clinical polio count; includes clinically diagnosed non-WPV cases."
+      "notes": "Raw 1993 notifiable clinical polio count; includes clinically diagnosed non-WPV cases.",
+      "obs_year_start": 1993,
+      "obs_year_end": 1993
     },
     {
       "obs_id": "cn_wang_1997_nat_1993_raw_afp_polio",
@@ -269,7 +283,9 @@
       "extra": {
         "reporting_system": "afp_surveillance_system"
       },
-      "notes": "Raw 1993 AFP-classified polio count (conflicts slightly with cn_zhang_1997 Table 2 value of 656)."
+      "notes": "Raw 1993 AFP-classified polio count (conflicts slightly with cn_zhang_1997 Table 2 value of 656).",
+      "obs_year_start": 1993,
+      "obs_year_end": 1993
     },
     {
       "obs_id": "cn_wang_1997_nat_1993_best_est_total",
@@ -290,7 +306,9 @@
         "year": 1993,
         "wpv_isolated_total": 71
       },
-      "notes": "Canonical 1993 best estimate of true polio cases due to WPV (70 PV1, 1 PV3)."
+      "notes": "Canonical 1993 best estimate of true polio cases due to WPV (70 PV1, 1 PV3).",
+      "obs_year_start": 1993,
+      "obs_year_end": 1993
     },
     {
       "obs_id": "cn_wang_1997_t2_fujian",
@@ -588,7 +606,9 @@
         "pv3_n": 1,
         "year": 1993
       },
-      "notes": "Canonical 1993 national total of AFP cases with WPV isolated (70 type 1, 1 type 3)."
+      "notes": "Canonical 1993 national total of AFP cases with WPV isolated (70 type 1, 1 type 3).",
+      "obs_year_start": 1993,
+      "obs_year_end": 1993
     },
     {
       "obs_id": "cn_wang_1997_t1_fujian",
@@ -788,7 +808,9 @@
         "hubei_under_inv": 1,
         "year": 1994
       },
-      "notes": "Canonical 1994 national WPV-isolated AFP count (6/2,397 children with stool tested). Preliminary evidence suggests 4 Fujian and 1 Hubei isolates may not reflect human circulation (3-5 OPV doses, no residual paralysis, closest to 1989 WPV)."
+      "notes": "Canonical 1994 national WPV-isolated AFP count (6/2,397 children with stool tested). Preliminary evidence suggests 4 Fujian and 1 Hubei isolates may not reflect human circulation (3-5 OPV doses, no residual paralysis, closest to 1989 WPV).",
+      "obs_year_start": 1994,
+      "obs_year_end": 1994
     },
     {
       "obs_id": "cn_wang_1997_nat_1995_wpv",
@@ -810,7 +832,9 @@
         "afp_reported_jan_sep_1995": 3795,
         "year": 1995
       },
-      "notes": "Canonical 1995 indigenous WPV count (0 of 3,435 AFP cases with stool collected in Jan-Sep 1995)."
+      "notes": "Canonical 1995 indigenous WPV count (0 of 3,435 AFP cases with stool collected in Jan-Sep 1995).",
+      "obs_year_start": 1995,
+      "obs_year_end": 1995
     },
     {
       "obs_id": "cn_wang_1997_nat_1995_afp_all",
@@ -835,7 +859,9 @@
         "stool_collected_n": 3435,
         "stool_collected_pct": 91
       },
-      "notes": "Annualized AFP rate 1.6/100k children <15 yr over Jan-Sep 1995; exact person-years denominator unprinted."
+      "notes": "Annualized AFP rate 1.6/100k children <15 yr over Jan-Sep 1995; exact person-years denominator unprinted.",
+      "obs_year_start": 1995,
+      "obs_year_end": 1995
     },
     {
       "obs_id": "cn_wang_1997_nat_1994_afp_u5",
@@ -858,7 +884,9 @@
         "rate_1993": 1.3,
         "rate_2h_1994": 2.5
       },
-      "notes": "1994 AFP case rate <5 yr = 2.0/100k (1.3 in 1993, 2.5 in 2H 1994)."
+      "notes": "1994 AFP case rate <5 yr = 2.0/100k (1.3 in 1993, 2.5 in 2H 1994).",
+      "obs_year_start": 1994,
+      "obs_year_end": 1994
     },
     {
       "obs_id": "cn_wang_1997_nat_1994_afp_u15",
@@ -881,7 +909,9 @@
         "nonpolio_afp_1993": 0.4,
         "rate_2h_1994": 1.2
       },
-      "notes": "All-1994 AFP rate <15 yr = 1.0/100k (conflicts with cn_zhang_1997 Table 9 printed 1.9)."
+      "notes": "All-1994 AFP rate <15 yr = 1.0/100k (conflicts with cn_zhang_1997 Table 9 printed 1.9).",
+      "obs_year_start": 1994,
+      "obs_year_end": 1994
     },
     {
       "obs_id": "cn_wang_1997_kashgar_1991_1993_sum",
@@ -903,7 +933,9 @@
         "annual_rate_range_per_100k": "0.4-1.6",
         "routine_opv3_max_pct_1992": 50
       },
-      "notes": "Cumulative 1991-1993 polio cases in Kashgar Prefecture (annual rate 0.4-1.6/100k; 1993 = 48 cases already in Table 2)."
+      "notes": "Cumulative 1991-1993 polio cases in Kashgar Prefecture (annual rate 0.4-1.6/100k; 1993 = 48 cases already in Table 2).",
+      "obs_year_start": 1991,
+      "obs_year_end": 1993
     },
     {
       "obs_id": "cn_wang_1997_kashgar_1994_wpv",
@@ -928,7 +960,9 @@
         "onset_date": "1994-02-21",
         "residual_paralysis_60d": true
       },
-      "notes": "Subset of the 6 national 1994 WPV-isolated AFP cases; only confirmed circulating indigenous WPV1 case in 1994."
+      "notes": "Subset of the 6 national 1994 WPV-isolated AFP cases; only confirmed circulating indigenous WPV1 case in 1994.",
+      "obs_year_start": 1994,
+      "obs_year_end": 1994
     },
     {
       "obs_id": "cn_wang_1997_kashgar_1994_1995_afp",
@@ -953,7 +987,9 @@
         "stool_collected_pct": 91,
         "wpv_isolated_n": 0
       },
-      "notes": "Post-mopping-up enhanced surveillance in Kashgar Prefecture; annualized AFP rate 2.3/100k <15 yr, 0 WPV."
+      "notes": "Post-mopping-up enhanced surveillance in Kashgar Prefecture; annualized AFP rate 2.3/100k <15 yr, 0 WPV.",
+      "obs_year_start": 1994,
+      "obs_year_end": 1995
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -972,7 +1008,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p. S106 (PDF p. 2); p. S111 (PDF p. 7)",
-      "notes": "70 of 71 1993 WPV isolates were type 1 (1,162 AFP cases with stool collected in 1993 per S111)."
+      "notes": "70 of 71 1993 WPV isolates were type 1 (1,162 AFP cases with stool collected in 1993 per S111).",
+      "obs_year_start": 1993,
+      "obs_year_end": 1993
     },
     {
       "viro_id": "cn_wang_1997_viro_1993_pv3",
@@ -989,7 +1027,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p. S106 (PDF p. 2); p. S111 (PDF p. 7)",
-      "notes": "Only WPV3 isolate in China in 1993 (Urumqi City, Xinjiang, onset May 1993; distantly related to Central Asian WPV3)."
+      "notes": "Only WPV3 isolate in China in 1993 (Urumqi City, Xinjiang, onset May 1993; distantly related to Central Asian WPV3).",
+      "obs_year_start": 1993,
+      "obs_year_end": 1993
     },
     {
       "viro_id": "cn_wang_1997_viro_1994_wpv",
@@ -1011,7 +1051,9 @@
       "extra": {
         "note_p_s111_stool_count": 2393
       },
-      "notes": "6 WPV isolates among 2,397 children with stool specimens tested in 1994 (p. S111 prints 2,393)."
+      "notes": "6 WPV isolates among 2,397 children with stool specimens tested in 1994 (p. S111 prints 2,393).",
+      "obs_year_start": 1994,
+      "obs_year_end": 1994
     },
     {
       "viro_id": "cn_wang_1997_viro_1995_wpv",
@@ -1031,7 +1073,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p. S108 (PDF p. 4)",
-      "notes": "Zero indigenous WPV detected among 3,435 AFP cases with stool collected in Jan-Sep 1995."
+      "notes": "Zero indigenous WPV detected among 3,435 AFP cases with stool collected in Jan-Sep 1995.",
+      "obs_year_start": 1995,
+      "obs_year_end": 1995
     }
   ],
   "case_line_lists": [
@@ -1184,7 +1228,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_002",
@@ -1217,7 +1263,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_003",
@@ -1250,7 +1298,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 3.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_004",
@@ -1283,7 +1333,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 4.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_005",
@@ -1316,7 +1368,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 5.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_006",
@@ -1349,7 +1403,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 6.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_007",
@@ -1382,7 +1438,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 7.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_008",
@@ -1415,7 +1473,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 8.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_009",
@@ -1448,7 +1508,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 9.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_010",
@@ -1481,7 +1543,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 10.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_011",
@@ -1514,7 +1578,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 11.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_012",
@@ -1547,7 +1613,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 12.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_013",
@@ -1580,7 +1648,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 13.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_014",
@@ -1613,7 +1683,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 14.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_015",
@@ -1646,7 +1718,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 15.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_016",
@@ -1679,7 +1753,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 16.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_017",
@@ -1712,7 +1788,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 17.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_018",
@@ -1745,7 +1823,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 18.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_019",
@@ -1778,7 +1858,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 19.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_020",
@@ -1811,7 +1893,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 20.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_021",
@@ -1844,7 +1928,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 21.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_022",
@@ -1877,7 +1963,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 22.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_023",
@@ -1910,7 +1998,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 23.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_024",
@@ -1943,7 +2033,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 24.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_025",
@@ -1976,7 +2068,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 25.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_026",
@@ -2009,7 +2103,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 26.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_027",
@@ -2042,7 +2138,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 27.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_028",
@@ -2075,7 +2173,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 28.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_029",
@@ -2108,7 +2208,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 29.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_030",
@@ -2141,7 +2243,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 30.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_031",
@@ -2174,7 +2278,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 31.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_032",
@@ -2207,7 +2313,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 32.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_at_least_one_stool_033",
@@ -2240,7 +2348,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 33.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_001",
@@ -2273,7 +2383,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_002",
@@ -2306,7 +2418,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_003",
@@ -2339,7 +2453,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 3.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_004",
@@ -2372,7 +2488,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 4.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_005",
@@ -2405,7 +2523,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 5.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_006",
@@ -2438,7 +2558,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 6.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_007",
@@ -2471,7 +2593,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 7.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_008",
@@ -2504,7 +2628,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 8.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_009",
@@ -2537,7 +2663,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 9.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_010",
@@ -2570,7 +2698,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 10.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_011",
@@ -2603,7 +2733,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 11.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_012",
@@ -2636,7 +2768,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 12.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_013",
@@ -2669,7 +2803,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 13.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_014",
@@ -2702,7 +2838,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 14.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_015",
@@ -2735,7 +2873,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 15.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_016",
@@ -2768,7 +2908,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 16.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_017",
@@ -2801,7 +2943,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 17.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_018",
@@ -2834,7 +2978,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 18.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_019",
@@ -2867,7 +3013,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 19.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_020",
@@ -2900,7 +3048,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 20.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_021",
@@ -2933,7 +3083,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 21.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_022",
@@ -2966,7 +3118,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 22.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_023",
@@ -2999,7 +3153,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 23.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_024",
@@ -3032,7 +3188,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 24.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_025",
@@ -3065,7 +3223,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 25.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_026",
@@ -3098,7 +3258,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 26.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_027",
@@ -3131,7 +3293,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 27.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_028",
@@ -3164,7 +3328,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 28.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_029",
@@ -3197,7 +3363,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 29.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_030",
@@ -3230,7 +3398,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 30.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_031",
@@ -3263,7 +3433,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 31.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_032",
@@ -3296,7 +3468,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 32.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "wang97_f4_two_stools_within_0_14_days_033",
@@ -3329,7 +3503,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 33.0,
-      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers."
+      "notes": "China AFP surveillance. Monthly denominators unavailable for weighting. Near-collinear segments sampled at month centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     }
   ]
 }

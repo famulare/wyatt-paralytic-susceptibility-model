@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "BR_CAMPOS_2003",
   "pdf_sha256": "e099742b8a67d3340541de3d37ebe2c642020a2e4e3b1533585272884a190b57",
   "pdf_page_count": 28,
@@ -238,7 +238,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.592 (PDF p.20)",
-      "notes": "Secondary review figure stating 3,400 cases in 1975 alone; differs from BR_RISI_1984 (3,600 cases in 1975). See source_discrepancies campos03_disc_1975_vs_risi84. Population denominator not printed."
+      "notes": "Secondary review figure stating 3,400 cases in 1975 alone; differs from BR_RISI_1984 (3,600 cases in 1975). See source_discrepancies campos03_disc_1975_vs_risi84. Population denominator not printed.",
+      "obs_year_start": 1975,
+      "obs_year_end": 1975
     },
     {
       "obs_id": "campos03_br_1980_all",
@@ -264,7 +266,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.595 (PDF p.23)",
-      "notes": "Annual national total in 1980 (year NVDs launched Jun/Aug 1980). Not printed separately in BR_RISI_1984 (which prints 1975-1980 annual avg 2,330). Population denominator and direct primary citation not printed in this sentence."
+      "notes": "Annual national total in 1980 (year NVDs launched Jun/Aug 1980). Not printed separately in BR_RISI_1984 (which prints 1975-1980 annual avg 2,330). Population denominator and direct primary citation not printed in this sentence.",
+      "obs_year_start": 1980,
+      "obs_year_end": 1980
     },
     {
       "obs_id": "campos03_br_1981_confirmed",
@@ -290,7 +294,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.595 (PDF p.23)",
-      "notes": "Matches BR_RISI_1984 canonical row risi84_br_1981_confirmed (122 cases); kept non-canonical and non-primary here to avoid double-counting."
+      "notes": "Matches BR_RISI_1984 canonical row risi84_br_1981_confirmed (122 cases); kept non-canonical and non-primary here to avoid double-counting.",
+      "obs_year_start": 1981,
+      "obs_year_end": 1981
     },
     {
       "obs_id": "campos03_br_1982_confirmed",
@@ -316,7 +322,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.595 (PDF p.23)",
-      "notes": "Described as lowest number ever recorded nationally (45 confirmed). Updates BR_RISI_1984 provisional ceiling (~70 confirmed); see source_discrepancies campos03_disc_1982_vs_risi84. Kept non-canonical and non-primary because this is a secondary narrative citation without denominator."
+      "notes": "Described as lowest number ever recorded nationally (45 confirmed). Updates BR_RISI_1984 provisional ceiling (~70 confirmed); see source_discrepancies campos03_disc_1982_vs_risi84. Kept non-canonical and non-primary because this is a secondary narrative citation without denominator.",
+      "obs_year_start": 1982,
+      "obs_year_end": 1982
     },
     {
       "obs_id": "campos03_ne_1986_resurgence",
@@ -342,7 +350,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.595 (PDF p.23)",
-      "notes": "Rounded verbal count (seiscentos) for 1986 during the 1984-1986 Northeast PV3 resurgence. Text says most infections were caused by PV3 (exact PV3 share/count not printed). Sentence phrasing leaves minor ambiguity as to Northeast-only vs national Brazil scope; verify against Patriarca et al. (1988)."
+      "notes": "Rounded verbal count (seiscentos) for 1986 during the 1984-1986 Northeast PV3 resurgence. Text says most infections were caused by PV3 (exact PV3 share/count not printed). Sentence phrasing leaves minor ambiguity as to Northeast-only vs national Brazil scope; verify against Patriarca et al. (1988).",
+      "obs_year_start": 1986,
+      "obs_year_end": 1986
     }
   ],
   "human_serology": [],

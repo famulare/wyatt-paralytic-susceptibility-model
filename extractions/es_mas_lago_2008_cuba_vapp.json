@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "es_mas_lago_2008_cuba_vapp",
   "pdf_sha256": "5bd4826665901d898ee872098f974a0481604520305e336be19a3dc43c924d0e",
   "pdf_page_count": 14,
@@ -208,7 +208,9 @@
       "locator": "p.13,Table 3",
       "visual_verified": "TRUE",
       "notes": "1 in 52,140 (11.8x sporadic); 10 Mar-9 Apr 1992, 19-25d post-tOPV",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "obs_year_start": 1992,
+      "obs_year_end": 1992
     },
     {
       "obs_id": "cu_vapp_d1_89_92",
@@ -580,7 +582,9 @@
       "locator": "pp.6-8,Table 3",
       "visual_verified": "TRUE",
       "notes": "10 Mar-9 Apr 1992 (19-25d post-tOPV); 1993-2006 reverted to 1/483,365",
-      "contrast_design": "cohort_denominator"
+      "contrast_design": "cohort_denominator",
+      "obs_year_start": 1992,
+      "obs_year_end": 1992
     },
     {
       "exp_id": "cu_surge_89_92",
@@ -693,7 +697,9 @@
       },
       "x_value": 1963,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1964",
@@ -727,7 +733,9 @@
       },
       "x_value": 1964,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1965",
@@ -761,7 +769,9 @@
       },
       "x_value": 1965,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1966",
@@ -795,7 +805,9 @@
       },
       "x_value": 1966,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1967",
@@ -829,7 +841,9 @@
       },
       "x_value": 1967,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1968",
@@ -863,7 +877,9 @@
       },
       "x_value": 1968,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1969",
@@ -897,7 +913,9 @@
       },
       "x_value": 1969,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1970",
@@ -931,7 +949,9 @@
       },
       "x_value": 1970,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1971",
@@ -965,7 +985,9 @@
       },
       "x_value": 1971,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1972",
@@ -999,7 +1021,9 @@
       },
       "x_value": 1972,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1973",
@@ -1033,7 +1057,9 @@
       },
       "x_value": 1973,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1974",
@@ -1067,7 +1093,9 @@
       },
       "x_value": 1974,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1975",
@@ -1101,7 +1129,9 @@
       },
       "x_value": 1975,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1976",
@@ -1135,7 +1165,9 @@
       },
       "x_value": 1976,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1977",
@@ -1169,7 +1201,9 @@
       },
       "x_value": 1977,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1978",
@@ -1203,7 +1237,9 @@
       },
       "x_value": 1978,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1979",
@@ -1237,7 +1273,9 @@
       },
       "x_value": 1979,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1980",
@@ -1271,7 +1309,9 @@
       },
       "x_value": 1980,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1981",
@@ -1305,7 +1345,9 @@
       },
       "x_value": 1981,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1982",
@@ -1339,7 +1381,9 @@
       },
       "x_value": 1982,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1983",
@@ -1373,7 +1417,9 @@
       },
       "x_value": 1983,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1984",
@@ -1407,7 +1453,9 @@
       },
       "x_value": 1984,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1985",
@@ -1441,7 +1489,9 @@
       },
       "x_value": 1985,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1986",
@@ -1475,7 +1525,9 @@
       },
       "x_value": 1986,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1987",
@@ -1509,7 +1561,9 @@
       },
       "x_value": 1987,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1988",
@@ -1543,7 +1597,9 @@
       },
       "x_value": 1988,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1989",
@@ -1577,7 +1633,9 @@
       },
       "x_value": 1989,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 2
+      "n_represented": 2,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1990",
@@ -1611,7 +1669,9 @@
       },
       "x_value": 1990,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 2
+      "n_represented": 2,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1991",
@@ -1645,7 +1705,9 @@
       },
       "x_value": 1991,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1992",
@@ -1679,7 +1741,9 @@
       },
       "x_value": 1992,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 3
+      "n_represented": 3,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1993",
@@ -1713,7 +1777,9 @@
       },
       "x_value": 1993,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1994",
@@ -1747,7 +1813,9 @@
       },
       "x_value": 1994,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1995",
@@ -1781,7 +1849,9 @@
       },
       "x_value": 1995,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1996",
@@ -1815,7 +1885,9 @@
       },
       "x_value": 1996,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1997",
@@ -1849,7 +1921,9 @@
       },
       "x_value": 1997,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1998",
@@ -1883,7 +1957,9 @@
       },
       "x_value": 1998,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_1999",
@@ -1917,7 +1993,9 @@
       },
       "x_value": 1999,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_2000",
@@ -1951,7 +2029,9 @@
       },
       "x_value": 2000,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_2001",
@@ -1985,7 +2065,9 @@
       },
       "x_value": 2001,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_2002",
@@ -2019,7 +2101,9 @@
       },
       "x_value": 2002,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_2003",
@@ -2053,7 +2137,9 @@
       },
       "x_value": 2003,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_2004",
@@ -2087,7 +2173,9 @@
       },
       "x_value": 2004,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_2005",
@@ -2121,7 +2209,9 @@
       },
       "x_value": 2005,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "cu08_vapp_2006",
@@ -2155,7 +2245,9 @@
       },
       "x_value": 2006,
       "notes": "Year from tick interval. Separate bar positions within year for sporadic and cluster cases. Printed scale skips 1.5. Two grid intervals per case agree with Table 3.",
-      "n_represented": 1
+      "n_represented": 1,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     }
   ]
 }

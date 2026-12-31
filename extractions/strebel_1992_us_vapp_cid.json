@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "strebel_1992_us_vapp_cid",
   "pdf_sha256": "fddb58f286d1533f72f79ded1af3bac3aa3d86b16451d54b2cc18838b3ea9c9e",
   "pdf_page_count": 13,
@@ -872,7 +872,9 @@
       "reported_rate_per_100k": 0.018,
       "is_primary_extract": "TRUE",
       "locator": "p.576,Fig 3",
-      "notes": "Printed 1.8 cases/10M doses distributed for 1980-1984 (same as WHO 13-country comparison 1.7/10M recip, 1.5/10M contact)."
+      "notes": "Printed 1.8 cases/10M doses distributed for 1980-1984 (same as WHO 13-country comparison 1.7/10M recip, 1.5/10M contact).",
+      "obs_year_start": 1980,
+      "obs_year_end": 1984
     },
     {
       "obs_id": "st92_trend_1980_84_contact",
@@ -892,7 +894,9 @@
       "reported_rate_per_100k": 0.018,
       "is_primary_extract": "TRUE",
       "locator": "p.576,Fig 3",
-      "notes": "Printed 1.8 cases/10M doses distributed for 1980-1984."
+      "notes": "Printed 1.8 cases/10M doses distributed for 1980-1984.",
+      "obs_year_start": 1980,
+      "obs_year_end": 1984
     },
     {
       "obs_id": "st92_trend_1975_79_contact",
@@ -932,7 +936,9 @@
       "reported_rate_per_100k": 0.014,
       "is_primary_extract": "TRUE",
       "locator": "p.570,Fig 3",
-      "notes": "Printed 1.4 cases/10M doses distributed."
+      "notes": "Printed 1.4 cases/10M doses distributed.",
+      "obs_year_start": 1985,
+      "obs_year_end": 1989
     },
     {
       "obs_id": "st92_trend_1970_74_pid",
@@ -972,7 +978,9 @@
       "reported_rate_per_100k": 0.0083,
       "is_primary_extract": "TRUE",
       "locator": "p.570,Fig 3",
-      "notes": "Printed 0.83 cases/10M doses distributed."
+      "notes": "Printed 0.83 cases/10M doses distributed.",
+      "obs_year_start": 1985,
+      "obs_year_end": 1989
     }
   ],
   "human_serology": [],
@@ -1406,7 +1414,9 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
       },
-      "notes": "Duplicates printed_verbatim st92_trend_1961_64_total (4.9/10M)."
+      "notes": "Duplicates printed_verbatim st92_trend_1961_64_total (4.9/10M).",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_total_02",
@@ -1437,7 +1447,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_total_03",
@@ -1468,7 +1480,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_total_04",
@@ -1499,7 +1513,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_total_05",
@@ -1530,7 +1546,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_total_06",
@@ -1561,7 +1579,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_contact_01",
@@ -1592,7 +1612,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_contact_02",
@@ -1623,7 +1645,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_contact_03",
@@ -1654,7 +1678,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_contact_04",
@@ -1686,7 +1712,9 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
       },
-      "notes": "Duplicates printed_verbatim st92_trend_1975_79_contact (2.1/10M)."
+      "notes": "Duplicates printed_verbatim st92_trend_1975_79_contact (2.1/10M).",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_contact_05",
@@ -1718,7 +1746,9 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
       },
-      "notes": "Duplicates printed_verbatim st92_trend_1980_84_contact (1.8/10M)."
+      "notes": "Duplicates printed_verbatim st92_trend_1980_84_contact (1.8/10M).",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_contact_06",
@@ -1750,7 +1780,9 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
       },
-      "notes": "Duplicates printed_verbatim st92_trend_1985_89_contact (1.4/10M)."
+      "notes": "Duplicates printed_verbatim st92_trend_1985_89_contact (1.4/10M).",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_recipient_01",
@@ -1781,7 +1813,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_recipient_02",
@@ -1812,7 +1846,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_recipient_03",
@@ -1843,7 +1879,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_recipient_04",
@@ -1874,7 +1912,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_recipient_05",
@@ -1906,7 +1946,9 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
       },
-      "notes": "Duplicates printed_verbatim st92_trend_1980_84_recip (1.8/10M)."
+      "notes": "Duplicates printed_verbatim st92_trend_1980_84_recip (1.8/10M).",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_recipient_06",
@@ -1937,7 +1979,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_pid_01",
@@ -1968,7 +2012,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_pid_02",
@@ -2000,7 +2046,9 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
       },
-      "notes": "Duplicates printed_verbatim st92_trend_1970_74_pid (0.23/10M)."
+      "notes": "Duplicates printed_verbatim st92_trend_1970_74_pid (0.23/10M).",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_pid_03",
@@ -2031,7 +2079,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_pid_04",
@@ -2062,7 +2112,9 @@
         "n_x_ticks": 6,
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f3_pid_05",
@@ -2094,7 +2146,9 @@
         "n_y_ticks": 8,
         "scan_skew_deg": 0.18
       },
-      "notes": "Duplicates printed_verbatim st92_trend_1985_89_pid (0.83/10M)."
+      "notes": "Duplicates printed_verbatim st92_trend_1985_89_pid (0.83/10M).",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f4_recip_01",
@@ -2130,7 +2184,9 @@
         "stacked_y_top": 28,
         "series_total_n": 30
       },
-      "notes": "Stacked bar segment count; sums across ages match Table 1 exactly (Recipient 30, Contact 32, Imm. abnormal 14, Others 4; total 80)."
+      "notes": "Stacked bar segment count; sums across ages match Table 1 exactly (Recipient 30, Contact 32, Imm. abnormal 14, Others 4; total 80).",
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_recip_02",
@@ -2165,7 +2221,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 1,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_recip_03",
@@ -2200,7 +2258,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_recip_04",
@@ -2235,7 +2295,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_recip_05",
@@ -2270,7 +2332,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 1,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_recip_06",
@@ -2305,7 +2369,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_recip_07",
@@ -2340,7 +2406,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_contact_01",
@@ -2375,7 +2443,9 @@
         "stacked_y_bottom": 28,
         "stacked_y_top": 33,
         "series_total_n": 32
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_contact_02",
@@ -2410,7 +2480,9 @@
         "stacked_y_bottom": 1,
         "stacked_y_top": 4,
         "series_total_n": 32
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_contact_03",
@@ -2445,7 +2517,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 0,
         "series_total_n": 32
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_contact_04",
@@ -2480,7 +2554,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 2,
         "series_total_n": 32
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_contact_05",
@@ -2515,7 +2591,9 @@
         "stacked_y_bottom": 1,
         "stacked_y_top": 12,
         "series_total_n": 32
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_contact_06",
@@ -2550,7 +2628,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 7,
         "series_total_n": 32
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_contact_07",
@@ -2585,7 +2665,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 4,
         "series_total_n": 32
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_pid_01",
@@ -2620,7 +2702,9 @@
         "stacked_y_bottom": 33,
         "stacked_y_top": 40,
         "series_total_n": 14
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_pid_02",
@@ -2655,7 +2739,9 @@
         "stacked_y_bottom": 4,
         "stacked_y_top": 6,
         "series_total_n": 14
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_pid_03",
@@ -2690,7 +2776,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 1,
         "series_total_n": 14
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_pid_04",
@@ -2725,7 +2813,9 @@
         "stacked_y_bottom": 2,
         "stacked_y_top": 3,
         "series_total_n": 14
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_pid_05",
@@ -2760,7 +2850,9 @@
         "stacked_y_bottom": 12,
         "stacked_y_top": 12,
         "series_total_n": 14
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_pid_06",
@@ -2795,7 +2887,9 @@
         "stacked_y_bottom": 7,
         "stacked_y_top": 9,
         "series_total_n": 14
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_pid_07",
@@ -2830,7 +2924,9 @@
         "stacked_y_bottom": 4,
         "stacked_y_top": 5,
         "series_total_n": 14
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_others_01",
@@ -2865,7 +2961,9 @@
         "stacked_y_bottom": 40,
         "stacked_y_top": 41,
         "series_total_n": 4
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_others_02",
@@ -2900,7 +2998,9 @@
         "stacked_y_bottom": 6,
         "stacked_y_top": 6,
         "series_total_n": 4
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_others_03",
@@ -2935,7 +3035,9 @@
         "stacked_y_bottom": 1,
         "stacked_y_top": 1,
         "series_total_n": 4
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_others_04",
@@ -2970,7 +3072,9 @@
         "stacked_y_bottom": 3,
         "stacked_y_top": 3,
         "series_total_n": 4
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_others_05",
@@ -3005,7 +3109,9 @@
         "stacked_y_bottom": 12,
         "stacked_y_top": 14,
         "series_total_n": 4
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_others_06",
@@ -3040,7 +3146,9 @@
         "stacked_y_bottom": 9,
         "stacked_y_top": 10,
         "series_total_n": 4
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f4_others_07",
@@ -3075,7 +3183,9 @@
         "stacked_y_bottom": 5,
         "stacked_y_top": 5,
         "series_total_n": 4
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_01",
@@ -3109,7 +3219,9 @@
         "scan_skew_deg": 0.0,
         "series_total_n": 30
       },
-      "notes": "Unit-box histogram; n=30 (median 21 d); 0-5 bin asterisk marks 4-day onset."
+      "notes": "Unit-box histogram; n=30 (median 21 d); 0-5 bin asterisk marks 4-day onset.",
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_02",
@@ -3142,7 +3254,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_03",
@@ -3175,7 +3289,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_04",
@@ -3208,7 +3324,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_05",
@@ -3241,7 +3359,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_06",
@@ -3274,7 +3394,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_07",
@@ -3307,7 +3429,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_08",
@@ -3340,7 +3464,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_09",
@@ -3373,7 +3499,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_10",
@@ -3406,7 +3534,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_11",
@@ -3439,7 +3569,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_12",
@@ -3472,7 +3604,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_13",
@@ -3505,7 +3639,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_14",
@@ -3538,7 +3674,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_recip_15",
@@ -3571,7 +3709,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 30
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_01",
@@ -3605,7 +3745,9 @@
         "scan_skew_deg": 0.0,
         "series_total_n": 19
       },
-      "notes": "Unit-box stacked histogram bottom white layer; n=19 matching Table 1."
+      "notes": "Unit-box stacked histogram bottom white layer; n=19 matching Table 1.",
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_02",
@@ -3638,7 +3780,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_03",
@@ -3671,7 +3815,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_04",
@@ -3704,7 +3850,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_05",
@@ -3737,7 +3885,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_06",
@@ -3770,7 +3920,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_07",
@@ -3803,7 +3955,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_08",
@@ -3836,7 +3990,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_09",
@@ -3869,7 +4025,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_10",
@@ -3902,7 +4060,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_11",
@@ -3935,7 +4095,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_12",
@@ -3968,7 +4130,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_13",
@@ -4001,7 +4165,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_14",
@@ -4034,7 +4200,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_hh_15",
@@ -4067,7 +4235,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 19
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_01",
@@ -4103,7 +4273,9 @@
         "stacked_y_top": 0,
         "series_total_n": 12
       },
-      "notes": "Unit-box stacked histogram top hatched layer; n=12 plotted vs 13 in Table 1 (total 31 contacts plotted; 14 <=30 d, 4 in 30-35 d, median 31 d)."
+      "notes": "Unit-box stacked histogram top hatched layer; n=12 plotted vs 13 in Table 1 (total 31 contacts plotted; 14 <=30 d, 4 in 30-35 d, median 31 d).",
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_02",
@@ -4138,7 +4310,9 @@
         "stacked_y_bottom": 1,
         "stacked_y_top": 1,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_03",
@@ -4173,7 +4347,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 0,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_04",
@@ -4208,7 +4384,9 @@
         "stacked_y_bottom": 3,
         "stacked_y_top": 5,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_05",
@@ -4243,7 +4421,9 @@
         "stacked_y_bottom": 3,
         "stacked_y_top": 6,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_06",
@@ -4278,7 +4458,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 2,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_07",
@@ -4313,7 +4495,9 @@
         "stacked_y_bottom": 3,
         "stacked_y_top": 4,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_08",
@@ -4348,7 +4532,9 @@
         "stacked_y_bottom": 1,
         "stacked_y_top": 3,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_09",
@@ -4383,7 +4569,9 @@
         "stacked_y_bottom": 3,
         "stacked_y_top": 4,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_10",
@@ -4418,7 +4606,9 @@
         "stacked_y_bottom": 2,
         "stacked_y_top": 2,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_11",
@@ -4453,7 +4643,9 @@
         "stacked_y_bottom": 1,
         "stacked_y_top": 1,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_12",
@@ -4488,7 +4680,9 @@
         "stacked_y_bottom": 1,
         "stacked_y_top": 2,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_13",
@@ -4523,7 +4717,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 0,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_14",
@@ -4558,7 +4754,9 @@
         "stacked_y_bottom": 1,
         "stacked_y_top": 1,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_nonhh_15",
@@ -4593,7 +4791,9 @@
         "stacked_y_bottom": 0,
         "stacked_y_top": 0,
         "series_total_n": 12
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_01",
@@ -4627,7 +4827,9 @@
         "scan_skew_deg": 0.0,
         "series_total_n": 13
       },
-      "notes": "Unit-box histogram; n=13 plotted (14 PID in Table 1 minus 1 community-acquired without recent OPV exposure; median 42 d)."
+      "notes": "Unit-box histogram; n=13 plotted (14 PID in Table 1 minus 1 community-acquired without recent OPV exposure; median 42 d).",
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_02",
@@ -4660,7 +4862,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_03",
@@ -4693,7 +4897,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_04",
@@ -4726,7 +4932,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_05",
@@ -4759,7 +4967,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_06",
@@ -4792,7 +5002,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_07",
@@ -4825,7 +5037,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_08",
@@ -4858,7 +5072,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_09",
@@ -4891,7 +5107,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_10",
@@ -4924,7 +5142,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_11",
@@ -4957,7 +5177,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_12",
@@ -4990,7 +5212,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_13",
@@ -5023,7 +5247,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_14",
@@ -5056,7 +5282,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f5_pid_15",
@@ -5089,7 +5317,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.0,
         "series_total_n": 13
-      }
+      },
+      "representation_type": "dot_or_tally_strip",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f1_cases_001",
@@ -5124,7 +5354,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1932,
-      "notes": "US total incidence also plotted by Langmuir et al. Fig. 1."
+      "notes": "US total incidence also plotted by Langmuir et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_002",
@@ -5159,7 +5391,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1933,
-      "notes": "US total incidence also plotted by Langmuir et al. Fig. 1."
+      "notes": "US total incidence also plotted by Langmuir et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_003",
@@ -5194,7 +5428,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1934,
-      "notes": "US total incidence also plotted by Langmuir et al. Fig. 1."
+      "notes": "US total incidence also plotted by Langmuir et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_004",
@@ -5229,7 +5465,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1935,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_005",
@@ -5264,7 +5502,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1936,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_006",
@@ -5299,7 +5539,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1937,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_007",
@@ -5334,7 +5576,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1938,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_008",
@@ -5369,7 +5613,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1939,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_009",
@@ -5404,7 +5650,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1940,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_010",
@@ -5439,7 +5687,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1941,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_011",
@@ -5474,7 +5724,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1942,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_012",
@@ -5509,7 +5761,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1943,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_013",
@@ -5544,7 +5798,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1944,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_014",
@@ -5579,7 +5835,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1945,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_015",
@@ -5614,7 +5872,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1946,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_016",
@@ -5649,7 +5909,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1947,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_017",
@@ -5684,7 +5946,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1948,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_018",
@@ -5719,7 +5983,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1949,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_019",
@@ -5754,7 +6020,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1950,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_020",
@@ -5789,7 +6057,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1951,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_021",
@@ -5824,7 +6094,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1952,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_022",
@@ -5859,7 +6131,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1953,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_023",
@@ -5894,7 +6168,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1954,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_024",
@@ -5929,7 +6205,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1955,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_025",
@@ -5964,7 +6242,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1956,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_026",
@@ -5999,7 +6279,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1957,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_027",
@@ -6034,7 +6316,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1958,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_028",
@@ -6069,7 +6353,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1959,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_029",
@@ -6104,7 +6390,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1960,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_030",
@@ -6139,7 +6427,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1961,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_031",
@@ -6174,7 +6464,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1962,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_032",
@@ -6209,7 +6501,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1963,
-      "notes": "US total incidence also plotted by Henderson et al. Fig. 1."
+      "notes": "US total incidence also plotted by Henderson et al. Fig. 1.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_033",
@@ -6243,7 +6537,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1964
+      "x_value": 1964,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_034",
@@ -6277,7 +6573,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1965
+      "x_value": 1965,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_035",
@@ -6311,7 +6609,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1966
+      "x_value": 1966,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_036",
@@ -6345,7 +6645,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1967
+      "x_value": 1967,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_037",
@@ -6379,7 +6681,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1968
+      "x_value": 1968,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_038",
@@ -6413,7 +6717,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1969
+      "x_value": 1969,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_039",
@@ -6447,7 +6753,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1970
+      "x_value": 1970,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_040",
@@ -6481,7 +6789,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1971
+      "x_value": 1971,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_041",
@@ -6515,7 +6825,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1972
+      "x_value": 1972,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_042",
@@ -6549,7 +6861,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1973
+      "x_value": 1973,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_043",
@@ -6583,7 +6897,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1974
+      "x_value": 1974,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_044",
@@ -6617,7 +6933,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1975
+      "x_value": 1975,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_045",
@@ -6651,7 +6969,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1976
+      "x_value": 1976,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_046",
@@ -6685,7 +7005,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1977
+      "x_value": 1977,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_047",
@@ -6719,7 +7041,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1978
+      "x_value": 1978,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_048",
@@ -6753,7 +7077,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1979
+      "x_value": 1979,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_049",
@@ -6787,7 +7113,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1980
+      "x_value": 1980,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_050",
@@ -6821,7 +7149,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1981
+      "x_value": 1981,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_051",
@@ -6855,7 +7185,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1982
+      "x_value": 1982,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_052",
@@ -6889,7 +7221,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1983
+      "x_value": 1983,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_053",
@@ -6923,7 +7257,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1984
+      "x_value": 1984,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_054",
@@ -6957,7 +7293,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1985
+      "x_value": 1985,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_055",
@@ -6991,7 +7329,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1986
+      "x_value": 1986,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_056",
@@ -7025,7 +7365,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1987
+      "x_value": 1987,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_057",
@@ -7059,7 +7401,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1988
+      "x_value": 1988,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_cases_058",
@@ -7093,7 +7437,9 @@
         "n_y_ticks": 6,
         "scan_skew_deg": 0.2
       },
-      "x_value": 1989
+      "x_value": 1989,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_001",
@@ -7128,7 +7474,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1932,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_002",
@@ -7163,7 +7511,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1933,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_003",
@@ -7198,7 +7548,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1934,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_004",
@@ -7233,7 +7585,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1935,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_005",
@@ -7268,7 +7622,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1936,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_006",
@@ -7303,7 +7659,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1937,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_007",
@@ -7338,7 +7696,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1938,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_008",
@@ -7373,7 +7733,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1939,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_009",
@@ -7408,7 +7770,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1940,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_010",
@@ -7443,7 +7807,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1941,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_011",
@@ -7478,7 +7844,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1942,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_012",
@@ -7513,7 +7881,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1943,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_013",
@@ -7548,7 +7918,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1944,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_014",
@@ -7583,7 +7955,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1945,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_015",
@@ -7618,7 +7992,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1946,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_016",
@@ -7653,7 +8029,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1947,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_017",
@@ -7688,7 +8066,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1948,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_018",
@@ -7723,7 +8103,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1949,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_019",
@@ -7758,7 +8140,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1950,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_020",
@@ -7793,7 +8177,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1951,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_021",
@@ -7828,7 +8214,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1952,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_022",
@@ -7863,7 +8251,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1953,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_023",
@@ -7898,7 +8288,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1954,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_024",
@@ -7933,7 +8325,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1955,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_025",
@@ -7968,7 +8362,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1956,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_026",
@@ -8003,7 +8399,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1957,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_027",
@@ -8038,7 +8436,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1958,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_028",
@@ -8073,7 +8473,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1959,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_029",
@@ -8108,7 +8510,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1960,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_030",
@@ -8143,7 +8547,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1961,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_031",
@@ -8178,7 +8584,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1962,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_032",
@@ -8213,7 +8621,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1963,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_033",
@@ -8248,7 +8658,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1964,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_034",
@@ -8283,7 +8695,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1965,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_035",
@@ -8318,7 +8732,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1966,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_036",
@@ -8353,7 +8769,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1967,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_037",
@@ -8388,7 +8806,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1968,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_038",
@@ -8423,7 +8843,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1969,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f1_deaths_039",
@@ -8458,7 +8880,9 @@
         "scan_skew_deg": 0.2
       },
       "x_value": 1970,
-      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes."
+      "notes": "Dashed line, annual ordinate interpolated across short gaps between dashes.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_001",
@@ -8494,7 +8918,9 @@
       },
       "x_value": 1960,
       "n_represented": 2534,
-      "notes": "Broken axis, two printed levels only in this segment. Upper and middle estimates use the 2500 and 1000 label centers where tick strokes are indistinct."
+      "notes": "Broken axis, two printed levels only in this segment. Upper and middle estimates use the 2500 and 1000 label centers where tick strokes are indistinct.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_002",
@@ -8530,7 +8956,9 @@
       },
       "x_value": 1961,
       "n_represented": 992,
-      "notes": "Broken axis, two printed levels only in this segment. Upper and middle estimates use the 2500 and 1000 label centers where tick strokes are indistinct."
+      "notes": "Broken axis, two printed levels only in this segment. Upper and middle estimates use the 2500 and 1000 label centers where tick strokes are indistinct.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_003",
@@ -8566,7 +8994,9 @@
       },
       "x_value": 1962,
       "n_represented": 778,
-      "notes": "Broken axis, two printed levels only in this segment. Upper and middle estimates use the 2500 and 1000 label centers where tick strokes are indistinct."
+      "notes": "Broken axis, two printed levels only in this segment. Upper and middle estimates use the 2500 and 1000 label centers where tick strokes are indistinct.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_004",
@@ -8602,7 +9032,9 @@
       },
       "x_value": 1963,
       "n_represented": 420,
-      "notes": "Broken axis, two printed levels only in this segment. Upper and middle estimates use the 2500 and 1000 label centers where tick strokes are indistinct."
+      "notes": "Broken axis, two printed levels only in this segment. Upper and middle estimates use the 2500 and 1000 label centers where tick strokes are indistinct.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_005",
@@ -8638,7 +9070,9 @@
       },
       "x_value": 1964,
       "n_represented": 92,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_006",
@@ -8674,7 +9108,9 @@
       },
       "x_value": 1965,
       "n_represented": 61,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_007",
@@ -8710,7 +9146,9 @@
       },
       "x_value": 1966,
       "n_represented": 102,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_008",
@@ -8746,7 +9184,9 @@
       },
       "x_value": 1967,
       "n_represented": 41,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_009",
@@ -8782,7 +9222,9 @@
       },
       "x_value": 1968,
       "n_represented": 48,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_010",
@@ -8818,7 +9260,9 @@
       },
       "x_value": 1969,
       "n_represented": 19,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_011",
@@ -8854,7 +9298,9 @@
       },
       "x_value": 1970,
       "n_represented": 32,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_012",
@@ -8890,7 +9336,9 @@
       },
       "x_value": 1971,
       "n_represented": 19,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_013",
@@ -8926,7 +9374,9 @@
       },
       "x_value": 1972,
       "n_represented": 22,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_014",
@@ -8962,7 +9412,9 @@
       },
       "x_value": 1973,
       "n_represented": 14,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_015",
@@ -8998,7 +9450,9 @@
       },
       "x_value": 1974,
       "n_represented": 5,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_016",
@@ -9034,7 +9488,9 @@
       },
       "x_value": 1975,
       "n_represented": 9,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_017",
@@ -9070,7 +9526,9 @@
       },
       "x_value": 1976,
       "n_represented": 8,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_018",
@@ -9106,7 +9564,9 @@
       },
       "x_value": 1977,
       "n_represented": 18,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_019",
@@ -9142,7 +9602,9 @@
       },
       "x_value": 1978,
       "n_represented": 8,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_020",
@@ -9178,7 +9640,9 @@
       },
       "x_value": 1979,
       "n_represented": 22,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_021",
@@ -9214,7 +9678,9 @@
       },
       "x_value": 1980,
       "n_represented": 8,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_022",
@@ -9250,7 +9716,9 @@
       },
       "x_value": 1981,
       "n_represented": 9,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_023",
@@ -9286,7 +9754,9 @@
       },
       "x_value": 1982,
       "n_represented": 11,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_024",
@@ -9322,7 +9792,9 @@
       },
       "x_value": 1983,
       "n_represented": 12,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_025",
@@ -9358,7 +9830,9 @@
       },
       "x_value": 1984,
       "n_represented": 8,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_026",
@@ -9394,7 +9868,9 @@
       },
       "x_value": 1985,
       "n_represented": 7,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_027",
@@ -9430,7 +9906,9 @@
       },
       "x_value": 1986,
       "n_represented": 7,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_028",
@@ -9466,7 +9944,9 @@
       },
       "x_value": 1987,
       "n_represented": 6,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_029",
@@ -9502,7 +9982,9 @@
       },
       "x_value": 1988,
       "n_represented": 9,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_total_excluding_imports_030",
@@ -9538,7 +10020,9 @@
       },
       "x_value": 1989,
       "n_represented": 5,
-      "notes": "Total excludes imported cases. Line overlaps bars in later years."
+      "notes": "Total excludes imported cases. Line overlaps bars in later years.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_001",
@@ -9574,7 +10058,9 @@
       },
       "x_value": 1960,
       "n_represented": 0,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_002",
@@ -9610,7 +10096,9 @@
       },
       "x_value": 1961,
       "n_represented": 2,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_003",
@@ -9646,7 +10134,9 @@
       },
       "x_value": 1962,
       "n_represented": 25,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_004",
@@ -9682,7 +10172,9 @@
       },
       "x_value": 1963,
       "n_represented": 18,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_005",
@@ -9718,7 +10210,9 @@
       },
       "x_value": 1964,
       "n_represented": 12,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_006",
@@ -9754,7 +10248,9 @@
       },
       "x_value": 1965,
       "n_represented": 7,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_007",
@@ -9790,7 +10286,9 @@
       },
       "x_value": 1966,
       "n_represented": 9,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_008",
@@ -9826,7 +10324,9 @@
       },
       "x_value": 1967,
       "n_represented": 7,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_009",
@@ -9862,7 +10362,9 @@
       },
       "x_value": 1968,
       "n_represented": 6,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_010",
@@ -9898,7 +10400,9 @@
       },
       "x_value": 1969,
       "n_represented": 5,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_011",
@@ -9934,7 +10438,9 @@
       },
       "x_value": 1970,
       "n_represented": 1,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_012",
@@ -9970,7 +10476,9 @@
       },
       "x_value": 1971,
       "n_represented": 11,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_013",
@@ -10006,7 +10514,9 @@
       },
       "x_value": 1972,
       "n_represented": 10,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_014",
@@ -10042,7 +10552,9 @@
       },
       "x_value": 1973,
       "n_represented": 9,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_015",
@@ -10078,7 +10590,9 @@
       },
       "x_value": 1974,
       "n_represented": 4,
-      "notes": "Annual vaccine-associated bar, baseline in 1960."
+      "notes": "Annual vaccine-associated bar, baseline in 1960.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_016",
@@ -10114,7 +10628,9 @@
       },
       "x_value": 1975,
       "n_represented": 9,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_017",
@@ -10150,7 +10666,9 @@
       },
       "x_value": 1976,
       "n_represented": 7,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_018",
@@ -10186,7 +10704,9 @@
       },
       "x_value": 1977,
       "n_represented": 15,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_019",
@@ -10222,7 +10742,9 @@
       },
       "x_value": 1978,
       "n_represented": 7,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_020",
@@ -10258,7 +10780,9 @@
       },
       "x_value": 1979,
       "n_represented": 12,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_021",
@@ -10294,7 +10818,9 @@
       },
       "x_value": 1980,
       "n_represented": 7,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_022",
@@ -10330,7 +10856,9 @@
       },
       "x_value": 1981,
       "n_represented": 9,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_023",
@@ -10366,7 +10894,9 @@
       },
       "x_value": 1982,
       "n_represented": 11,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_024",
@@ -10402,7 +10932,9 @@
       },
       "x_value": 1983,
       "n_represented": 12,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_025",
@@ -10438,7 +10970,9 @@
       },
       "x_value": 1984,
       "n_represented": 8,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_026",
@@ -10474,7 +11008,9 @@
       },
       "x_value": 1985,
       "n_represented": 7,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_027",
@@ -10510,7 +11046,9 @@
       },
       "x_value": 1986,
       "n_represented": 7,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_028",
@@ -10546,7 +11084,9 @@
       },
       "x_value": 1987,
       "n_represented": 6,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_029",
@@ -10582,7 +11122,9 @@
       },
       "x_value": 1988,
       "n_represented": 9,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f2_VAPP_030",
@@ -10618,7 +11160,9 @@
       },
       "x_value": 1989,
       "n_represented": 5,
-      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case. Annual estimates sum to 257 for 1961-89 (text 260), 223 for 1961-84 (introduction 229) and 81 for 1980-89 (Table 1 VAPP 80, domestic total 81). Superposed line obscures bar heights. Differences are unresolved at this resolution."
+      "notes": "Annual bar top partly or wholly covered by total line. Approximate to one case. Annual estimates sum to 257 for 1961-89 (text 260), 223 for 1961-84 (introduction 229) and 81 for 1980-89 (Table 1 VAPP 80, domestic total 81). Superposed line obscures bar heights. Differences are unresolved at this resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Washington_001",
@@ -10654,7 +11198,9 @@
       },
       "x_value": 1980,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 5 cases."
+      "notes": "Unit squares. State map and inset both show 5 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Washington_002",
@@ -10690,7 +11236,9 @@
       },
       "x_value": 1981,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 5 cases."
+      "notes": "Unit squares. State map and inset both show 5 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Washington_003",
@@ -10726,7 +11274,9 @@
       },
       "x_value": 1982,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 5 cases."
+      "notes": "Unit squares. State map and inset both show 5 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Washington_004",
@@ -10762,7 +11312,9 @@
       },
       "x_value": 1983,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 5 cases."
+      "notes": "Unit squares. State map and inset both show 5 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Washington_005",
@@ -10798,7 +11350,9 @@
       },
       "x_value": 1984,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 5 cases."
+      "notes": "Unit squares. State map and inset both show 5 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Washington_006",
@@ -10834,7 +11388,9 @@
       },
       "x_value": 1985,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 5 cases."
+      "notes": "Unit squares. State map and inset both show 5 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Washington_007",
@@ -10870,7 +11426,9 @@
       },
       "x_value": 1986,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 5 cases."
+      "notes": "Unit squares. State map and inset both show 5 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Washington_008",
@@ -10906,7 +11464,9 @@
       },
       "x_value": 1987,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 5 cases."
+      "notes": "Unit squares. State map and inset both show 5 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Washington_009",
@@ -10942,7 +11502,9 @@
       },
       "x_value": 1988,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 5 cases."
+      "notes": "Unit squares. State map and inset both show 5 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Washington_010",
@@ -10978,7 +11540,9 @@
       },
       "x_value": 1989,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 5 cases."
+      "notes": "Unit squares. State map and inset both show 5 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Indiana_001",
@@ -11014,7 +11578,9 @@
       },
       "x_value": 1980,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Indiana_002",
@@ -11050,7 +11616,9 @@
       },
       "x_value": 1981,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Indiana_003",
@@ -11086,7 +11654,9 @@
       },
       "x_value": 1982,
       "n_represented": 3,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Indiana_004",
@@ -11122,7 +11692,9 @@
       },
       "x_value": 1983,
       "n_represented": 3,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Indiana_005",
@@ -11158,7 +11730,9 @@
       },
       "x_value": 1984,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Indiana_006",
@@ -11194,7 +11768,9 @@
       },
       "x_value": 1985,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Indiana_007",
@@ -11230,7 +11806,9 @@
       },
       "x_value": 1986,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Indiana_008",
@@ -11266,7 +11844,9 @@
       },
       "x_value": 1987,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Indiana_009",
@@ -11302,7 +11882,9 @@
       },
       "x_value": 1988,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Indiana_010",
@@ -11338,7 +11920,9 @@
       },
       "x_value": 1989,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_California_001",
@@ -11374,7 +11958,9 @@
       },
       "x_value": 1980,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_California_002",
@@ -11410,7 +11996,9 @@
       },
       "x_value": 1981,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_California_003",
@@ -11446,7 +12034,9 @@
       },
       "x_value": 1982,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_California_004",
@@ -11482,7 +12072,9 @@
       },
       "x_value": 1983,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_California_005",
@@ -11518,7 +12110,9 @@
       },
       "x_value": 1984,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_California_006",
@@ -11554,7 +12148,9 @@
       },
       "x_value": 1985,
       "n_represented": 2,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_California_007",
@@ -11590,7 +12186,9 @@
       },
       "x_value": 1986,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_California_008",
@@ -11626,7 +12224,9 @@
       },
       "x_value": 1987,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_California_009",
@@ -11662,7 +12262,9 @@
       },
       "x_value": 1988,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_California_010",
@@ -11698,7 +12300,9 @@
       },
       "x_value": 1989,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 8 cases."
+      "notes": "Unit squares. State map and inset both show 8 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Missouri_001",
@@ -11734,7 +12338,9 @@
       },
       "x_value": 1980,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 6 cases."
+      "notes": "Unit squares. State map and inset both show 6 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Missouri_002",
@@ -11770,7 +12376,9 @@
       },
       "x_value": 1981,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 6 cases."
+      "notes": "Unit squares. State map and inset both show 6 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Missouri_003",
@@ -11806,7 +12414,9 @@
       },
       "x_value": 1982,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 6 cases."
+      "notes": "Unit squares. State map and inset both show 6 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Missouri_004",
@@ -11842,7 +12452,9 @@
       },
       "x_value": 1983,
       "n_represented": 2,
-      "notes": "Unit squares. State map and inset both show 6 cases."
+      "notes": "Unit squares. State map and inset both show 6 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Missouri_005",
@@ -11878,7 +12490,9 @@
       },
       "x_value": 1984,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 6 cases."
+      "notes": "Unit squares. State map and inset both show 6 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Missouri_006",
@@ -11914,7 +12528,9 @@
       },
       "x_value": 1985,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 6 cases."
+      "notes": "Unit squares. State map and inset both show 6 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Missouri_007",
@@ -11950,7 +12566,9 @@
       },
       "x_value": 1986,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 6 cases."
+      "notes": "Unit squares. State map and inset both show 6 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Missouri_008",
@@ -11986,7 +12604,9 @@
       },
       "x_value": 1987,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 6 cases."
+      "notes": "Unit squares. State map and inset both show 6 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Missouri_009",
@@ -12022,7 +12642,9 @@
       },
       "x_value": 1988,
       "n_represented": 1,
-      "notes": "Unit squares. State map and inset both show 6 cases."
+      "notes": "Unit squares. State map and inset both show 6 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "st92_f6_Missouri_010",
@@ -12058,7 +12680,9 @@
       },
       "x_value": 1989,
       "n_represented": 0,
-      "notes": "Unit squares. State map and inset both show 6 cases."
+      "notes": "Unit squares. State map and inset both show 6 cases.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     }
   ]
 }

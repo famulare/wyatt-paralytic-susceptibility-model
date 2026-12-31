@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fail-closed validator for a single per-paper extraction JSON and optional
-local transcript cache (Polio Phenotype Atlas v2.4).
+local transcript cache (Polio Phenotype Atlas v2.5).
 
 Reuses validation primitives from scripts/build_atlas.py so subagent pre-checks
 match the full compiler identically without rebuilding CSVs or SQLite.
@@ -253,6 +253,9 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool, re
                 lo, hi = ba.parse_float(r["age_min_yr"]), ba.parse_float(r["age_max_yr"])
                 if lo is not None and hi is not None and lo > hi:
                     errors.append(f"{ctx}: age_min_yr ({lo}) > age_max_yr ({hi})")
+                oys, oye = ba.parse_float(r.get("obs_year_start", "NA")), ba.parse_float(r.get("obs_year_end", "NA"))
+                if oys is not None and oye is not None and oys > oye:
+                    errors.append(f"{ctx}: obs_year_start ({int(oys)}) > obs_year_end ({int(oye)})")
             if tname == "human_clinical_rates":
                 c_n, d_n = ba.parse_float(r["cases_n"]), ba.parse_float(r["deaths_n"])
                 den = ba.parse_float(r["denominator_value"])

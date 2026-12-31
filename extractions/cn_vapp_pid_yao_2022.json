@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "cn_vapp_pid_yao_2022",
   "pdf_sha256": "a26a9f55d300b203ca43b67dbc6f27f074fe757414fbee6d8ea75ad24e0215c7",
   "pdf_page_count": 3,
@@ -85,7 +85,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.2 (MMWR p.1149)",
-      "notes": "Patient never developed paralysis; coded as unaffected_control with is_canonical_partition=FALSE per QC11. Terminal death on 2022-05-03 (age 13 mo) was due to non-polio respiratory failure with Klebsiella pneumoniae and Pneumocystis pneumonia, so deaths_n is set to 0 for polio mortality."
+      "notes": "Patient never developed paralysis; coded as unaffected_control with is_canonical_partition=FALSE per QC11. Terminal death on 2022-05-03 (age 13 mo) was due to non-polio respiratory failure with Klebsiella pneumoniae and Pneumocystis pneumonia, so deaths_n is set to 0 for polio mortality.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -108,7 +110,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.2 (MMWR p.1149)",
-      "notes": "VP1 divergence from Sabin 3 was 22, 23, 22, and 24 nt (2.4%-2.7%, i.e., 2.44%-2.67% of 900 nt); 15 shared nt substitutions across all 4 isolates."
+      "notes": "VP1 divergence from Sabin 3 was 22, 23, 22, and 24 nt (2.4%-2.7%, i.e., 2.44%-2.67% of 900 nt); 15 shared nt substitutions across all 4 isolates.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "viro_id": "cn_cq_2022_ivdpv3_shed_min",
@@ -127,7 +131,9 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "p.2 (MMWR p.1149)",
-      "notes": "Exact calendar interval 2021-07-29 to 2022-02-28 is 214 days and to 2022-03-01 is 215 days (~7.1 mo); right-censored at death (278 d post-bOPV1)."
+      "notes": "Exact calendar interval 2021-07-29 to 2022-02-28 is 214 days and to 2022-03-01 is 215 days (~7.1 mo); right-censored at death (278 d post-bOPV1).",
+      "obs_year_start": 2021,
+      "obs_year_end": 2022
     }
   ],
   "case_line_lists": [
@@ -164,7 +170,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2 (MMWR p.1149)",
       "extra": {
-        "vp1_nt_diffs_by_isolate": [22, 23, 22, 24],
+        "vp1_nt_diffs_by_isolate": [
+          22,
+          23,
+          22,
+          24
+        ],
         "vp1_pct_range_printed": "2.4%-2.7%",
         "shared_nt_substitutions": 15
       },

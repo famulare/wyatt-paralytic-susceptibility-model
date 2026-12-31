@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "ivanova_2024_migrants_cvdpv2_vaccines",
   "pdf_sha256": "b1caa65a934d82b43f11fd9cd4873219dc4a416b69a148c79a253b478e70e6a0",
   "pdf_page_count": 12,
@@ -363,7 +363,9 @@
       "sampling_design_note": "Routine Russian AFP surveillance in 2021; zero nOPV2-derived isolates",
       "is_primary_extract": "TRUE",
       "locator": "p.8",
-      "notes": "Reported in Discussion as evidence of limited spillover beyond migrant community."
+      "notes": "Reported in Discussion as evidence of limited spillover beyond migrant community.",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021
     },
     {
       "viro_id": "ivanova24_ru_afp_2022_nopv2",
@@ -383,7 +385,9 @@
       "sampling_design_note": "Routine Russian AFP surveillance in 2022; zero nOPV2-derived isolates",
       "is_primary_extract": "TRUE",
       "locator": "p.8",
-      "notes": "Reported in Discussion."
+      "notes": "Reported in Discussion.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "viro_id": "ivanova24_ru_contacts_2021_nopv2",
@@ -403,7 +407,9 @@
       "sampling_design_note": "Routine Russian AFP contact surveillance in 2021",
       "is_primary_extract": "TRUE",
       "locator": "p.8",
-      "notes": "Zero nOPV2-derived isolates."
+      "notes": "Zero nOPV2-derived isolates.",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021
     },
     {
       "viro_id": "ivanova24_ru_contacts_2022_nopv2",
@@ -423,7 +429,9 @@
       "sampling_design_note": "Routine Russian AFP contact surveillance in 2022",
       "is_primary_extract": "TRUE",
       "locator": "p.8",
-      "notes": "Zero nOPV2-derived isolates."
+      "notes": "Zero nOPV2-derived isolates.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "viro_id": "ivanova24_ru_env_2021_2022_nopv2",
@@ -810,7 +818,9 @@
       },
       "x_value": 49,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_002",
@@ -847,7 +857,9 @@
       },
       "x_value": 64,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_003",
@@ -884,7 +896,9 @@
       },
       "x_value": 65,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_004",
@@ -921,7 +935,9 @@
       },
       "x_value": 76,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_001",
@@ -958,7 +974,9 @@
       },
       "x_value": 86,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_005",
@@ -995,7 +1013,9 @@
       },
       "x_value": 49,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_006",
@@ -1032,7 +1052,9 @@
       },
       "x_value": 64,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_002",
@@ -1069,7 +1091,9 @@
       },
       "x_value": 65,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_003",
@@ -1106,7 +1130,9 @@
       },
       "x_value": 76,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_004",
@@ -1143,7 +1169,9 @@
       },
       "x_value": 86,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_007",
@@ -1180,7 +1208,9 @@
       },
       "x_value": 42,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_008",
@@ -1217,7 +1247,9 @@
       },
       "x_value": 66,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_009",
@@ -1254,7 +1286,9 @@
       },
       "x_value": 76,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_005",
@@ -1291,7 +1325,9 @@
       },
       "x_value": 127,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_006",
@@ -1328,7 +1364,9 @@
       },
       "x_value": 146,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_010",
@@ -1365,7 +1403,9 @@
       },
       "x_value": 73,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_011",
@@ -1402,7 +1442,9 @@
       },
       "x_value": 87,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_007",
@@ -1439,7 +1481,9 @@
       },
       "x_value": 95,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_008",
@@ -1476,7 +1520,9 @@
       },
       "x_value": 105,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_009",
@@ -1513,7 +1559,9 @@
       },
       "x_value": 109,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_012",
@@ -1550,7 +1598,9 @@
       },
       "x_value": 46,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_013",
@@ -1587,7 +1637,9 @@
       },
       "x_value": 71,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_014",
@@ -1624,7 +1676,9 @@
       },
       "x_value": 18,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_015",
@@ -1661,7 +1715,9 @@
       },
       "x_value": 36,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_016",
@@ -1698,7 +1754,9 @@
       },
       "x_value": 43,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_017",
@@ -1735,7 +1793,9 @@
       },
       "x_value": 53,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_010",
@@ -1772,7 +1832,9 @@
       },
       "x_value": 84,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_018",
@@ -1809,7 +1871,9 @@
       },
       "x_value": 24,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_011",
@@ -1846,7 +1910,9 @@
       },
       "x_value": 44,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_019",
@@ -1883,7 +1949,9 @@
       },
       "x_value": 66,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_020",
@@ -1920,7 +1988,9 @@
       },
       "x_value": 94,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_012",
@@ -1957,7 +2027,9 @@
       },
       "x_value": 151,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_021",
@@ -1994,7 +2066,9 @@
       },
       "x_value": 93,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_013",
@@ -2031,7 +2105,9 @@
       },
       "x_value": 101,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_014",
@@ -2068,7 +2144,9 @@
       },
       "x_value": 108,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_022",
@@ -2105,7 +2183,9 @@
       },
       "x_value": 21,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_023",
@@ -2142,7 +2222,9 @@
       },
       "x_value": 39,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_024",
@@ -2179,7 +2261,9 @@
       },
       "x_value": 54,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_025",
@@ -2216,7 +2300,9 @@
       },
       "x_value": 118,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_015",
@@ -2253,7 +2339,9 @@
       },
       "x_value": 143,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_016",
@@ -2290,7 +2378,9 @@
       },
       "x_value": 149,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_017",
@@ -2327,7 +2417,9 @@
       },
       "x_value": 169,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_018",
@@ -2364,7 +2456,9 @@
       },
       "x_value": 174,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_019",
@@ -2401,7 +2495,9 @@
       },
       "x_value": 181,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive. Grid-equivalent day only. Ellipsis to 208 after 180 prevents exact dating."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive. Grid-equivalent day only. Ellipsis to 208 after 180 prevents exact dating.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_020",
@@ -2438,7 +2534,9 @@
       },
       "x_value": 187,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive. Grid-equivalent day only. Ellipsis to 208 after 180 prevents exact dating."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive. Grid-equivalent day only. Ellipsis to 208 after 180 prevents exact dating.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_026",
@@ -2475,7 +2573,9 @@
       },
       "x_value": 98,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_027",
@@ -2512,7 +2612,9 @@
       },
       "x_value": 119,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_021",
@@ -2549,7 +2651,9 @@
       },
       "x_value": 147,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_028",
@@ -2586,7 +2690,9 @@
       },
       "x_value": 35,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_022",
@@ -2623,7 +2729,9 @@
       },
       "x_value": 57,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_029",
@@ -2660,7 +2768,9 @@
       },
       "x_value": 35,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_023",
@@ -2697,7 +2807,9 @@
       },
       "x_value": 57,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_030",
@@ -2734,7 +2846,9 @@
       },
       "x_value": 123,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_024",
@@ -2771,7 +2885,9 @@
       },
       "x_value": 149,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_025",
@@ -2808,7 +2924,9 @@
       },
       "x_value": 163,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_026",
@@ -2845,7 +2963,9 @@
       },
       "x_value": 172,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_031",
@@ -2882,7 +3002,9 @@
       },
       "x_value": 86,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_027",
@@ -2919,7 +3041,9 @@
       },
       "x_value": 115,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_028",
@@ -2956,7 +3080,9 @@
       },
       "x_value": 122,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_029",
@@ -2993,7 +3119,9 @@
       },
       "x_value": 129,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_030",
@@ -3030,7 +3158,9 @@
       },
       "x_value": 136,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_032",
@@ -3067,7 +3197,9 @@
       },
       "x_value": 120,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_031",
@@ -3104,7 +3236,9 @@
       },
       "x_value": 169,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_033",
@@ -3141,7 +3275,9 @@
       },
       "x_value": 118,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_032",
@@ -3178,7 +3314,9 @@
       },
       "x_value": 142,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_033",
@@ -3215,7 +3353,9 @@
       },
       "x_value": 173,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_034",
@@ -3252,7 +3392,9 @@
       },
       "x_value": 180,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_035",
@@ -3289,7 +3431,9 @@
       },
       "x_value": 187,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive. Grid-equivalent day only. Ellipsis to 208 after 180 prevents exact dating."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive. Grid-equivalent day only. Ellipsis to 208 after 180 prevents exact dating.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_036",
@@ -3326,7 +3470,9 @@
       },
       "x_value": 189,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive. Grid-equivalent day only. Ellipsis to 208 after 180 prevents exact dating."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive. Grid-equivalent day only. Ellipsis to 208 after 180 prevents exact dating.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_034",
@@ -3363,7 +3509,9 @@
       },
       "x_value": 124,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_037",
@@ -3400,7 +3548,9 @@
       },
       "x_value": 149,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_038",
@@ -3437,7 +3587,9 @@
       },
       "x_value": 155,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_039",
@@ -3474,7 +3626,9 @@
       },
       "x_value": 162,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_040",
@@ -3511,7 +3665,9 @@
       },
       "x_value": 170,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_035",
@@ -3548,7 +3704,9 @@
       },
       "x_value": 46,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_041",
@@ -3585,7 +3743,9 @@
       },
       "x_value": 75,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_042",
@@ -3622,7 +3782,9 @@
       },
       "x_value": 82,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_036",
@@ -3659,7 +3821,9 @@
       },
       "x_value": 121,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_043",
@@ -3696,7 +3860,9 @@
       },
       "x_value": 160,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_044",
@@ -3733,7 +3899,9 @@
       },
       "x_value": 167,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_045",
@@ -3770,7 +3938,9 @@
       },
       "x_value": 175,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_046",
@@ -3807,7 +3977,9 @@
       },
       "x_value": 181,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive. Grid-equivalent day only. Ellipsis to 208 after 180 prevents exact dating."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive. Grid-equivalent day only. Ellipsis to 208 after 180 prevents exact dating.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_positive_037",
@@ -3844,7 +4016,9 @@
       },
       "x_value": 53,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_047",
@@ -3881,7 +4055,9 @@
       },
       "x_value": 90,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ivanova_2024_migrants_cvdpv2_vaccines_fig1_negative_048",
@@ -3918,7 +4094,9 @@
       },
       "x_value": 101,
       "n_represented": 1,
-      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive."
+      "notes": "One child per horizontal lane. Pink interval from day 0 to last positive.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "segment_or_cell_count"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "BR_SCHATZMAYR_1972",
   "pdf_sha256": "35f2b36604e8dff31821e8c24c7c2d1c41b9356c7784cd99d89164486f93ae97",
   "pdf_page_count": 14,
@@ -205,7 +205,9 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "FALSE",
       "locator": "p.209 Table 1 (PDF p.3)",
-      "notes": "Arithmetic sum of 1961-1970 annual totals in Table 1 (matches Table 4 printed Total=3,793). Deaths sum to 289 (overall CFR 7.62%)."
+      "notes": "Arithmetic sum of 1961-1970 annual totals in Table 1 (matches Table 4 printed Total=3,793). Deaths sum to 289 (overall CFR 7.62%).",
+      "obs_year_start": 1961,
+      "obs_year_end": 1970
     },
     {
       "obs_id": "BS72_CFR_1961_1970",
@@ -231,7 +233,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.209 Table 1 (PDF p.3)",
-      "notes": "Pooled 10-year in-hospital case fatality proportion computed from Table 1 annual fatal and total counts (289/3,793 = 7.62%)."
+      "notes": "Pooled 10-year in-hospital case fatality proportion computed from Table 1 annual fatal and total counts (289/3,793 = 7.62%).",
+      "obs_year_start": 1961,
+      "obs_year_end": 1970
     },
     {
       "obs_id": "BS72_U4_1961_1970",
@@ -257,7 +261,9 @@
       "case_share_pct": 93.1,
       "is_primary_extract": "FALSE",
       "locator": "p.208 text; p.209 Table 1 (PDF pp.2-3)",
-      "notes": "Text p.208 states 'About 93,1% of paralytic cases have occured in children under four years of age'; exact sum from Table 1 is 3,532/3,793 = 93.12% (93.37% of 3,783 known-age cases)."
+      "notes": "Text p.208 states 'About 93,1% of paralytic cases have occured in children under four years of age'; exact sum from Table 1 is 3,532/3,793 = 93.12% (93.37% of 3,783 known-age cases).",
+      "obs_year_start": 1961,
+      "obs_year_end": 1970
     },
     {
       "obs_id": "BS72_POOL_u1",
@@ -3730,7 +3736,9 @@
         "year": 1961,
         "months_covered": "Apr/Dec"
       },
-      "notes": "Table 2 overall poliovirus isolation yield for 1961 (Apr/Dec): 58/135 (43.0%). 1963 has no data printed (...)."
+      "notes": "Table 2 overall poliovirus isolation yield for 1961 (Apr/Dec): 58/135 (43.0%). 1963 has no data printed (...).",
+      "obs_year_start": 1961,
+      "obs_year_end": 1961
     },
     {
       "viro_id": "BS72_VIRO_1961_PV1",
@@ -3757,7 +3765,9 @@
         "months_covered": "Apr/Dec",
         "specimens_studied_total": 135
       },
-      "notes": "Table 2 PV1 isolates for 1961 (Apr/Dec): 1/58 (1.7%)."
+      "notes": "Table 2 PV1 isolates for 1961 (Apr/Dec): 1/58 (1.7%).",
+      "obs_year_start": 1961,
+      "obs_year_end": 1961
     },
     {
       "viro_id": "BS72_VIRO_1961_PV2",
@@ -3784,7 +3794,9 @@
         "months_covered": "Apr/Dec",
         "specimens_studied_total": 135
       },
-      "notes": "Table 2 PV2 isolates for 1961 (Apr/Dec): 51/58 (87.9%)."
+      "notes": "Table 2 PV2 isolates for 1961 (Apr/Dec): 51/58 (87.9%).",
+      "obs_year_start": 1961,
+      "obs_year_end": 1961
     },
     {
       "viro_id": "BS72_VIRO_1961_PV3",
@@ -3811,7 +3823,9 @@
         "months_covered": "Apr/Dec",
         "specimens_studied_total": 135
       },
-      "notes": "Table 2 PV3 isolates for 1961 (Apr/Dec): 6/58 (10.3%)."
+      "notes": "Table 2 PV3 isolates for 1961 (Apr/Dec): 6/58 (10.3%).",
+      "obs_year_start": 1961,
+      "obs_year_end": 1961
     },
     {
       "viro_id": "BS72_VIRO_1962_ANY",
@@ -3837,7 +3851,9 @@
         "year": 1962,
         "months_covered": "Jan/Feb"
       },
-      "notes": "Table 2 overall poliovirus isolation yield for 1962 (Jan/Feb): 2/7 (28.6%). 1963 has no data printed (...)."
+      "notes": "Table 2 overall poliovirus isolation yield for 1962 (Jan/Feb): 2/7 (28.6%). 1963 has no data printed (...).",
+      "obs_year_start": 1962,
+      "obs_year_end": 1962
     },
     {
       "viro_id": "BS72_VIRO_1962_PV1",
@@ -3864,7 +3880,9 @@
         "months_covered": "Jan/Feb",
         "specimens_studied_total": 7
       },
-      "notes": "Table 2 PV1 isolates for 1962 (Jan/Feb): 0/2 (0.0%). Printed as dash (—) in Table 2."
+      "notes": "Table 2 PV1 isolates for 1962 (Jan/Feb): 0/2 (0.0%). Printed as dash (—) in Table 2.",
+      "obs_year_start": 1962,
+      "obs_year_end": 1962
     },
     {
       "viro_id": "BS72_VIRO_1962_PV2",
@@ -3891,7 +3909,9 @@
         "months_covered": "Jan/Feb",
         "specimens_studied_total": 7
       },
-      "notes": "Table 2 PV2 isolates for 1962 (Jan/Feb): 2/2 (100.0%)."
+      "notes": "Table 2 PV2 isolates for 1962 (Jan/Feb): 2/2 (100.0%).",
+      "obs_year_start": 1962,
+      "obs_year_end": 1962
     },
     {
       "viro_id": "BS72_VIRO_1962_PV3",
@@ -3918,7 +3938,9 @@
         "months_covered": "Jan/Feb",
         "specimens_studied_total": 7
       },
-      "notes": "Table 2 PV3 isolates for 1962 (Jan/Feb): 0/2 (0.0%). Printed as dash (—) in Table 2."
+      "notes": "Table 2 PV3 isolates for 1962 (Jan/Feb): 0/2 (0.0%). Printed as dash (—) in Table 2.",
+      "obs_year_start": 1962,
+      "obs_year_end": 1962
     },
     {
       "viro_id": "BS72_VIRO_1964_ANY",
@@ -3944,7 +3966,9 @@
         "year": 1964,
         "months_covered": "Jul/Dec"
       },
-      "notes": "Table 2 overall poliovirus isolation yield for 1964 (Jul/Dec): 111/173 (64.2%). 1963 has no data printed (...)."
+      "notes": "Table 2 overall poliovirus isolation yield for 1964 (Jul/Dec): 111/173 (64.2%). 1963 has no data printed (...).",
+      "obs_year_start": 1964,
+      "obs_year_end": 1964
     },
     {
       "viro_id": "BS72_VIRO_1964_PV1",
@@ -3971,7 +3995,9 @@
         "months_covered": "Jul/Dec",
         "specimens_studied_total": 173
       },
-      "notes": "Table 2 PV1 isolates for 1964 (Jul/Dec): 23/111 (20.7%)."
+      "notes": "Table 2 PV1 isolates for 1964 (Jul/Dec): 23/111 (20.7%).",
+      "obs_year_start": 1964,
+      "obs_year_end": 1964
     },
     {
       "viro_id": "BS72_VIRO_1964_PV2",
@@ -3998,7 +4024,9 @@
         "months_covered": "Jul/Dec",
         "specimens_studied_total": 173
       },
-      "notes": "Table 2 PV2 isolates for 1964 (Jul/Dec): 87/111 (78.4%)."
+      "notes": "Table 2 PV2 isolates for 1964 (Jul/Dec): 87/111 (78.4%).",
+      "obs_year_start": 1964,
+      "obs_year_end": 1964
     },
     {
       "viro_id": "BS72_VIRO_1964_PV3",
@@ -4025,7 +4053,9 @@
         "months_covered": "Jul/Dec",
         "specimens_studied_total": 173
       },
-      "notes": "Table 2 PV3 isolates for 1964 (Jul/Dec): 1/111 (0.9%)."
+      "notes": "Table 2 PV3 isolates for 1964 (Jul/Dec): 1/111 (0.9%).",
+      "obs_year_start": 1964,
+      "obs_year_end": 1964
     },
     {
       "viro_id": "BS72_VIRO_1965_ANY",
@@ -4051,7 +4081,9 @@
         "year": 1965,
         "months_covered": "Aug/Oct"
       },
-      "notes": "Table 2 overall poliovirus isolation yield for 1965 (Aug/Oct): 18/76 (23.7%). 1963 has no data printed (...)."
+      "notes": "Table 2 overall poliovirus isolation yield for 1965 (Aug/Oct): 18/76 (23.7%). 1963 has no data printed (...).",
+      "obs_year_start": 1965,
+      "obs_year_end": 1965
     },
     {
       "viro_id": "BS72_VIRO_1965_PV1",
@@ -4078,7 +4110,9 @@
         "months_covered": "Aug/Oct",
         "specimens_studied_total": 76
       },
-      "notes": "Table 2 PV1 isolates for 1965 (Aug/Oct): 18/18 (100.0%)."
+      "notes": "Table 2 PV1 isolates for 1965 (Aug/Oct): 18/18 (100.0%).",
+      "obs_year_start": 1965,
+      "obs_year_end": 1965
     },
     {
       "viro_id": "BS72_VIRO_1965_PV2",
@@ -4105,7 +4139,9 @@
         "months_covered": "Aug/Oct",
         "specimens_studied_total": 76
       },
-      "notes": "Table 2 PV2 isolates for 1965 (Aug/Oct): 0/18 (0.0%). Printed as dash (—) in Table 2."
+      "notes": "Table 2 PV2 isolates for 1965 (Aug/Oct): 0/18 (0.0%). Printed as dash (—) in Table 2.",
+      "obs_year_start": 1965,
+      "obs_year_end": 1965
     },
     {
       "viro_id": "BS72_VIRO_1965_PV3",
@@ -4132,7 +4168,9 @@
         "months_covered": "Aug/Oct",
         "specimens_studied_total": 76
       },
-      "notes": "Table 2 PV3 isolates for 1965 (Aug/Oct): 0/18 (0.0%). Printed as dash (—) in Table 2."
+      "notes": "Table 2 PV3 isolates for 1965 (Aug/Oct): 0/18 (0.0%). Printed as dash (—) in Table 2.",
+      "obs_year_start": 1965,
+      "obs_year_end": 1965
     },
     {
       "viro_id": "BS72_VIRO_1966_ANY",
@@ -4158,7 +4196,9 @@
         "year": 1966,
         "months_covered": "Jul/Dec"
       },
-      "notes": "Table 2 overall poliovirus isolation yield for 1966 (Jul/Dec): 5/21 (23.8%). 1963 has no data printed (...)."
+      "notes": "Table 2 overall poliovirus isolation yield for 1966 (Jul/Dec): 5/21 (23.8%). 1963 has no data printed (...).",
+      "obs_year_start": 1966,
+      "obs_year_end": 1966
     },
     {
       "viro_id": "BS72_VIRO_1966_PV1",
@@ -4185,7 +4225,9 @@
         "months_covered": "Jul/Dec",
         "specimens_studied_total": 21
       },
-      "notes": "Table 2 PV1 isolates for 1966 (Jul/Dec): 4/5 (80.0%)."
+      "notes": "Table 2 PV1 isolates for 1966 (Jul/Dec): 4/5 (80.0%).",
+      "obs_year_start": 1966,
+      "obs_year_end": 1966
     },
     {
       "viro_id": "BS72_VIRO_1966_PV2",
@@ -4212,7 +4254,9 @@
         "months_covered": "Jul/Dec",
         "specimens_studied_total": 21
       },
-      "notes": "Table 2 PV2 isolates for 1966 (Jul/Dec): 0/5 (0.0%). Printed as dash (—) in Table 2."
+      "notes": "Table 2 PV2 isolates for 1966 (Jul/Dec): 0/5 (0.0%). Printed as dash (—) in Table 2.",
+      "obs_year_start": 1966,
+      "obs_year_end": 1966
     },
     {
       "viro_id": "BS72_VIRO_1966_PV3",
@@ -4239,7 +4283,9 @@
         "months_covered": "Jul/Dec",
         "specimens_studied_total": 21
       },
-      "notes": "Table 2 PV3 isolates for 1966 (Jul/Dec): 1/5 (20.0%)."
+      "notes": "Table 2 PV3 isolates for 1966 (Jul/Dec): 1/5 (20.0%).",
+      "obs_year_start": 1966,
+      "obs_year_end": 1966
     },
     {
       "viro_id": "BS72_VIRO_1967_ANY",
@@ -4265,7 +4311,9 @@
         "year": 1967,
         "months_covered": "Jan/Dec"
       },
-      "notes": "Table 2 overall poliovirus isolation yield for 1967 (Jan/Dec): 35/116 (30.2%). 1963 has no data printed (...)."
+      "notes": "Table 2 overall poliovirus isolation yield for 1967 (Jan/Dec): 35/116 (30.2%). 1963 has no data printed (...).",
+      "obs_year_start": 1967,
+      "obs_year_end": 1967
     },
     {
       "viro_id": "BS72_VIRO_1967_PV1",
@@ -4292,7 +4340,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 116
       },
-      "notes": "Table 2 PV1 isolates for 1967 (Jan/Dec): 22/35 (62.9%)."
+      "notes": "Table 2 PV1 isolates for 1967 (Jan/Dec): 22/35 (62.9%).",
+      "obs_year_start": 1967,
+      "obs_year_end": 1967
     },
     {
       "viro_id": "BS72_VIRO_1967_PV2",
@@ -4319,7 +4369,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 116
       },
-      "notes": "Table 2 PV2 isolates for 1967 (Jan/Dec): 12/35 (34.3%)."
+      "notes": "Table 2 PV2 isolates for 1967 (Jan/Dec): 12/35 (34.3%).",
+      "obs_year_start": 1967,
+      "obs_year_end": 1967
     },
     {
       "viro_id": "BS72_VIRO_1967_PV3",
@@ -4346,7 +4398,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 116
       },
-      "notes": "Table 2 PV3 isolates for 1967 (Jan/Dec): 1/35 (2.8%)."
+      "notes": "Table 2 PV3 isolates for 1967 (Jan/Dec): 1/35 (2.8%).",
+      "obs_year_start": 1967,
+      "obs_year_end": 1967
     },
     {
       "viro_id": "BS72_VIRO_1968_ANY",
@@ -4372,7 +4426,9 @@
         "year": 1968,
         "months_covered": "Jan/Dec"
       },
-      "notes": "Table 2 overall poliovirus isolation yield for 1968 (Jan/Dec): 104/192 (54.2%). 1963 has no data printed (...)."
+      "notes": "Table 2 overall poliovirus isolation yield for 1968 (Jan/Dec): 104/192 (54.2%). 1963 has no data printed (...).",
+      "obs_year_start": 1968,
+      "obs_year_end": 1968
     },
     {
       "viro_id": "BS72_VIRO_1968_PV1",
@@ -4399,7 +4455,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 192
       },
-      "notes": "Table 2 PV1 isolates for 1968 (Jan/Dec): 82/104 (78.8%)."
+      "notes": "Table 2 PV1 isolates for 1968 (Jan/Dec): 82/104 (78.8%).",
+      "obs_year_start": 1968,
+      "obs_year_end": 1968
     },
     {
       "viro_id": "BS72_VIRO_1968_PV2",
@@ -4426,7 +4484,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 192
       },
-      "notes": "Table 2 PV2 isolates for 1968 (Jan/Dec): 22/104 (21.2%)."
+      "notes": "Table 2 PV2 isolates for 1968 (Jan/Dec): 22/104 (21.2%).",
+      "obs_year_start": 1968,
+      "obs_year_end": 1968
     },
     {
       "viro_id": "BS72_VIRO_1968_PV3",
@@ -4453,7 +4513,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 192
       },
-      "notes": "Table 2 PV3 isolates for 1968 (Jan/Dec): 0/104 (0.0%). Printed as dash (—) in Table 2."
+      "notes": "Table 2 PV3 isolates for 1968 (Jan/Dec): 0/104 (0.0%). Printed as dash (—) in Table 2.",
+      "obs_year_start": 1968,
+      "obs_year_end": 1968
     },
     {
       "viro_id": "BS72_VIRO_1969_ANY",
@@ -4479,7 +4541,9 @@
         "year": 1969,
         "months_covered": "Jan/Dec"
       },
-      "notes": "Table 2 overall poliovirus isolation yield for 1969 (Jan/Dec): 52/73 (71.2%). 1963 has no data printed (...)."
+      "notes": "Table 2 overall poliovirus isolation yield for 1969 (Jan/Dec): 52/73 (71.2%). 1963 has no data printed (...).",
+      "obs_year_start": 1969,
+      "obs_year_end": 1969
     },
     {
       "viro_id": "BS72_VIRO_1969_PV1",
@@ -4506,7 +4570,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 73
       },
-      "notes": "Table 2 PV1 isolates for 1969 (Jan/Dec): 9/52 (17.3%)."
+      "notes": "Table 2 PV1 isolates for 1969 (Jan/Dec): 9/52 (17.3%).",
+      "obs_year_start": 1969,
+      "obs_year_end": 1969
     },
     {
       "viro_id": "BS72_VIRO_1969_PV2",
@@ -4533,7 +4599,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 73
       },
-      "notes": "Table 2 PV2 isolates for 1969 (Jan/Dec): 6/52 (11.5%)."
+      "notes": "Table 2 PV2 isolates for 1969 (Jan/Dec): 6/52 (11.5%).",
+      "obs_year_start": 1969,
+      "obs_year_end": 1969
     },
     {
       "viro_id": "BS72_VIRO_1969_PV3",
@@ -4560,7 +4628,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 73
       },
-      "notes": "Table 2 PV3 isolates for 1969 (Jan/Dec): 37/52 (71.2%). Ten 1969 PV3 isolates verified wild (WPV3) by T-marker and immunologic studies at CDC Atlanta (p.212)."
+      "notes": "Table 2 PV3 isolates for 1969 (Jan/Dec): 37/52 (71.2%). Ten 1969 PV3 isolates verified wild (WPV3) by T-marker and immunologic studies at CDC Atlanta (p.212).",
+      "obs_year_start": 1969,
+      "obs_year_end": 1969
     },
     {
       "viro_id": "BS72_VIRO_1970_ANY",
@@ -4586,7 +4656,9 @@
         "year": 1970,
         "months_covered": "Jan/Dec"
       },
-      "notes": "Table 2 overall poliovirus isolation yield for 1970 (Jan/Dec): 171/286 (59.8%). 1963 has no data printed (...)."
+      "notes": "Table 2 overall poliovirus isolation yield for 1970 (Jan/Dec): 171/286 (59.8%). 1963 has no data printed (...).",
+      "obs_year_start": 1970,
+      "obs_year_end": 1970
     },
     {
       "viro_id": "BS72_VIRO_1970_PV1",
@@ -4613,7 +4685,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 286
       },
-      "notes": "Table 2 PV1 isolates for 1970 (Jan/Dec): 155/171 (90.6%)."
+      "notes": "Table 2 PV1 isolates for 1970 (Jan/Dec): 155/171 (90.6%).",
+      "obs_year_start": 1970,
+      "obs_year_end": 1970
     },
     {
       "viro_id": "BS72_VIRO_1970_PV2",
@@ -4640,7 +4714,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 286
       },
-      "notes": "Table 2 PV2 isolates for 1970 (Jan/Dec): 14/171 (8.2%)."
+      "notes": "Table 2 PV2 isolates for 1970 (Jan/Dec): 14/171 (8.2%).",
+      "obs_year_start": 1970,
+      "obs_year_end": 1970
     },
     {
       "viro_id": "BS72_VIRO_1970_PV3",
@@ -4667,7 +4743,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 286
       },
-      "notes": "Table 2 PV3 isolates for 1970 (Jan/Dec): 2/171 (1.2%)."
+      "notes": "Table 2 PV3 isolates for 1970 (Jan/Dec): 2/171 (1.2%).",
+      "obs_year_start": 1970,
+      "obs_year_end": 1970
     },
     {
       "viro_id": "BS72_VIRO_1971_ANY",
@@ -4693,7 +4771,9 @@
         "year": 1971,
         "months_covered": "Jan/Dec"
       },
-      "notes": "Table 2 overall poliovirus isolation yield for 1971 (Jan/Dec): 113/202 (55.9%). 1963 has no data printed (...)."
+      "notes": "Table 2 overall poliovirus isolation yield for 1971 (Jan/Dec): 113/202 (55.9%). 1963 has no data printed (...).",
+      "obs_year_start": 1971,
+      "obs_year_end": 1971
     },
     {
       "viro_id": "BS72_VIRO_1971_PV1",
@@ -4720,7 +4800,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 202
       },
-      "notes": "Table 2 PV1 isolates for 1971 (Jan/Dec): 113/113 (100.0%)."
+      "notes": "Table 2 PV1 isolates for 1971 (Jan/Dec): 113/113 (100.0%).",
+      "obs_year_start": 1971,
+      "obs_year_end": 1971
     },
     {
       "viro_id": "BS72_VIRO_1971_PV2",
@@ -4747,7 +4829,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 202
       },
-      "notes": "Table 2 PV2 isolates for 1971 (Jan/Dec): 0/113 (0.0%). Printed as dash (—) in Table 2."
+      "notes": "Table 2 PV2 isolates for 1971 (Jan/Dec): 0/113 (0.0%). Printed as dash (—) in Table 2.",
+      "obs_year_start": 1971,
+      "obs_year_end": 1971
     },
     {
       "viro_id": "BS72_VIRO_1971_PV3",
@@ -4774,7 +4858,9 @@
         "months_covered": "Jan/Dec",
         "specimens_studied_total": 202
       },
-      "notes": "Table 2 PV3 isolates for 1971 (Jan/Dec): 0/113 (0.0%). Printed as dash (—) in Table 2."
+      "notes": "Table 2 PV3 isolates for 1971 (Jan/Dec): 0/113 (0.0%). Printed as dash (—) in Table 2.",
+      "obs_year_start": 1971,
+      "obs_year_end": 1971
     },
     {
       "viro_id": "BS72_VIRO_POOL_1961_1971_ANY",
@@ -5153,7 +5239,9 @@
         "doses_3": 28,
         "doses_4": 1
       },
-      "notes": "Pooled 1961-1970 Table 4 summary: 385/3,793 (10.2%) reported >=1 OPV dose; 3,408 (89.9%) had 0 doses or unknown history (not distinguished)."
+      "notes": "Pooled 1961-1970 Table 4 summary: 385/3,793 (10.2%) reported >=1 OPV dose; 3,408 (89.9%) had 0 doses or unknown history (not distinguished).",
+      "obs_year_start": 1961,
+      "obs_year_end": 1970
     },
     {
       "exp_id": "BS72_OPV_1961_1970_GE3",
@@ -5181,7 +5269,9 @@
         "doses_3": 28,
         "doses_4": 1
       },
-      "notes": "Pooled 1961-1970 Table 4 breakthrough share: 29/3,793 (0.76%) reported >=3 OPV doses (28 with 3 doses, 1 with 4 doses in 1966)."
+      "notes": "Pooled 1961-1970 Table 4 breakthrough share: 29/3,793 (0.76%) reported >=3 OPV doses (28 with 3 doses, 1 with 4 doses in 1966).",
+      "obs_year_start": 1961,
+      "obs_year_end": 1970
     },
     {
       "exp_id": "BS72_OPV_1961_1970_D1",
@@ -5207,7 +5297,9 @@
       "extra": {
         "total_cases": 3793
       },
-      "notes": "Printed Table 4 Total row count for 1 dose(s) (236/3,793 = 6.22%). Unexposed set NA because this isolates a single dose bin."
+      "notes": "Printed Table 4 Total row count for 1 dose(s) (236/3,793 = 6.22%). Unexposed set NA because this isolates a single dose bin.",
+      "obs_year_start": 1961,
+      "obs_year_end": 1970
     },
     {
       "exp_id": "BS72_OPV_1961_1970_D2",
@@ -5233,7 +5325,9 @@
       "extra": {
         "total_cases": 3793
       },
-      "notes": "Printed Table 4 Total row count for 2 dose(s) (120/3,793 = 3.16%). Unexposed set NA because this isolates a single dose bin."
+      "notes": "Printed Table 4 Total row count for 2 dose(s) (120/3,793 = 3.16%). Unexposed set NA because this isolates a single dose bin.",
+      "obs_year_start": 1961,
+      "obs_year_end": 1970
     },
     {
       "exp_id": "BS72_OPV_1961_1970_D3",
@@ -5259,7 +5353,9 @@
       "extra": {
         "total_cases": 3793
       },
-      "notes": "Printed Table 4 Total row count for 3 dose(s) (28/3,793 = 0.74%). Unexposed set NA because this isolates a single dose bin."
+      "notes": "Printed Table 4 Total row count for 3 dose(s) (28/3,793 = 0.74%). Unexposed set NA because this isolates a single dose bin.",
+      "obs_year_start": 1961,
+      "obs_year_end": 1970
     },
     {
       "exp_id": "BS72_OPV_1961_1970_D4",
@@ -5285,7 +5381,9 @@
       "extra": {
         "total_cases": 3793
       },
-      "notes": "Printed Table 4 Total row count for 4 dose(s) (1/3,793 = 0.03%). Unexposed set NA because this isolates a single dose bin."
+      "notes": "Printed Table 4 Total row count for 4 dose(s) (1/3,793 = 0.03%). Unexposed set NA because this isolates a single dose bin.",
+      "obs_year_start": 1961,
+      "obs_year_end": 1970
     }
   ],
   "case_line_lists": [],
@@ -5393,7 +5491,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1961.0
+      "x_value": 1961.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Adjacent_areas_002",
@@ -5425,7 +5525,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1962.0
+      "x_value": 1962.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Adjacent_areas_003",
@@ -5457,7 +5559,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1963.0
+      "x_value": 1963.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Adjacent_areas_004",
@@ -5489,7 +5593,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1964.0
+      "x_value": 1964.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Adjacent_areas_005",
@@ -5521,7 +5627,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1965.0
+      "x_value": 1965.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Adjacent_areas_006",
@@ -5553,7 +5661,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1966.0
+      "x_value": 1966.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Adjacent_areas_007",
@@ -5585,7 +5695,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1967.0
+      "x_value": 1967.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Adjacent_areas_008",
@@ -5617,7 +5729,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1968.0
+      "x_value": 1968.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Adjacent_areas_009",
@@ -5649,7 +5763,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1969.0
+      "x_value": 1969.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Adjacent_areas_010",
@@ -5681,7 +5797,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1970.0
+      "x_value": 1970.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Guanabara_001",
@@ -5713,7 +5831,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1961.0
+      "x_value": 1961.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Guanabara_002",
@@ -5745,7 +5865,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1962.0
+      "x_value": 1962.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Guanabara_003",
@@ -5777,7 +5899,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1963.0
+      "x_value": 1963.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Guanabara_004",
@@ -5809,7 +5933,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1964.0
+      "x_value": 1964.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Guanabara_005",
@@ -5841,7 +5967,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1965.0
+      "x_value": 1965.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Guanabara_006",
@@ -5873,7 +6001,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1966.0
+      "x_value": 1966.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Guanabara_007",
@@ -5905,7 +6035,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1967.0
+      "x_value": 1967.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Guanabara_008",
@@ -5937,7 +6069,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1968.0
+      "x_value": 1968.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Guanabara_009",
@@ -5969,7 +6103,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1969.0
+      "x_value": 1969.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f3_Guanabara_010",
@@ -6001,7 +6137,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.55
       },
-      "x_value": 1970.0
+      "x_value": 1970.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_001",
@@ -6036,7 +6174,9 @@
       },
       "x_value": 1.0,
       "n_represented": 10,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_002",
@@ -6071,7 +6211,9 @@
       },
       "x_value": 2.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_003",
@@ -6106,7 +6248,9 @@
       },
       "x_value": 3.0,
       "n_represented": 15,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_004",
@@ -6141,7 +6285,9 @@
       },
       "x_value": 4.0,
       "n_represented": 16,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_005",
@@ -6176,7 +6322,9 @@
       },
       "x_value": 5.0,
       "n_represented": 45,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_006",
@@ -6211,7 +6359,9 @@
       },
       "x_value": 6.0,
       "n_represented": 45,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_007",
@@ -6246,7 +6396,9 @@
       },
       "x_value": 7.0,
       "n_represented": 30,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_008",
@@ -6281,7 +6433,9 @@
       },
       "x_value": 8.0,
       "n_represented": 29,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_009",
@@ -6316,7 +6470,9 @@
       },
       "x_value": 9.0,
       "n_represented": 22,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_010",
@@ -6351,7 +6507,9 @@
       },
       "x_value": 10.0,
       "n_represented": 9,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_011",
@@ -6386,7 +6544,9 @@
       },
       "x_value": 11.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_012",
@@ -6421,7 +6581,9 @@
       },
       "x_value": 12.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_013",
@@ -6456,7 +6618,9 @@
       },
       "x_value": 13.0,
       "n_represented": 2,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_014",
@@ -6491,7 +6655,9 @@
       },
       "x_value": 14.0,
       "n_represented": 2,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_015",
@@ -6526,7 +6692,9 @@
       },
       "x_value": 15.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_016",
@@ -6561,7 +6729,9 @@
       },
       "x_value": 16.0,
       "n_represented": 0,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_017",
@@ -6596,7 +6766,9 @@
       },
       "x_value": 17.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_018",
@@ -6631,7 +6803,9 @@
       },
       "x_value": 18.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_019",
@@ -6666,7 +6840,9 @@
       },
       "x_value": 19.0,
       "n_represented": 8,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_020",
@@ -6701,7 +6877,9 @@
       },
       "x_value": 20.0,
       "n_represented": 14,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_021",
@@ -6736,7 +6914,9 @@
       },
       "x_value": 21.0,
       "n_represented": 23,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_022",
@@ -6771,7 +6951,9 @@
       },
       "x_value": 22.0,
       "n_represented": 42,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_023",
@@ -6806,7 +6988,9 @@
       },
       "x_value": 23.0,
       "n_represented": 48,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_024",
@@ -6841,7 +7025,9 @@
       },
       "x_value": 24.0,
       "n_represented": 45,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_025",
@@ -6876,7 +7062,9 @@
       },
       "x_value": 25.0,
       "n_represented": 16,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_026",
@@ -6911,7 +7099,9 @@
       },
       "x_value": 26.0,
       "n_represented": 22,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_027",
@@ -6946,7 +7136,9 @@
       },
       "x_value": 27.0,
       "n_represented": 28,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_028",
@@ -6981,7 +7173,9 @@
       },
       "x_value": 28.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_029",
@@ -7016,7 +7210,9 @@
       },
       "x_value": 29.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_030",
@@ -7051,7 +7247,9 @@
       },
       "x_value": 30.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_031",
@@ -7086,7 +7284,9 @@
       },
       "x_value": 31.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_032",
@@ -7121,7 +7321,9 @@
       },
       "x_value": 32.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_033",
@@ -7156,7 +7358,9 @@
       },
       "x_value": 33.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_034",
@@ -7191,7 +7395,9 @@
       },
       "x_value": 34.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_035",
@@ -7226,7 +7432,9 @@
       },
       "x_value": 35.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_036",
@@ -7261,7 +7469,9 @@
       },
       "x_value": 36.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_037",
@@ -7296,7 +7506,9 @@
       },
       "x_value": 37.0,
       "n_represented": 6,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_038",
@@ -7331,7 +7543,9 @@
       },
       "x_value": 38.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_039",
@@ -7366,7 +7580,9 @@
       },
       "x_value": 39.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_040",
@@ -7401,7 +7617,9 @@
       },
       "x_value": 40.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_041",
@@ -7436,7 +7654,9 @@
       },
       "x_value": 41.0,
       "n_represented": 16,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_042",
@@ -7471,7 +7691,9 @@
       },
       "x_value": 42.0,
       "n_represented": 27,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_043",
@@ -7506,7 +7728,9 @@
       },
       "x_value": 43.0,
       "n_represented": 27,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_044",
@@ -7541,7 +7765,9 @@
       },
       "x_value": 44.0,
       "n_represented": 49,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_045",
@@ -7576,7 +7802,9 @@
       },
       "x_value": 45.0,
       "n_represented": 37,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_046",
@@ -7611,7 +7839,9 @@
       },
       "x_value": 46.0,
       "n_represented": 21,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_047",
@@ -7646,7 +7876,9 @@
       },
       "x_value": 47.0,
       "n_represented": 21,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_048",
@@ -7681,7 +7913,9 @@
       },
       "x_value": 48.0,
       "n_represented": 14,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_049",
@@ -7716,7 +7950,9 @@
       },
       "x_value": 49.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_050",
@@ -7751,7 +7987,9 @@
       },
       "x_value": 50.0,
       "n_represented": 16,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_051",
@@ -7786,7 +8024,9 @@
       },
       "x_value": 51.0,
       "n_represented": 6,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_052",
@@ -7821,7 +8061,9 @@
       },
       "x_value": 52.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_053",
@@ -7856,7 +8098,9 @@
       },
       "x_value": 53.0,
       "n_represented": 8,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_054",
@@ -7891,7 +8135,9 @@
       },
       "x_value": 54.0,
       "n_represented": 13,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_055",
@@ -7926,7 +8172,9 @@
       },
       "x_value": 55.0,
       "n_represented": 19,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_056",
@@ -7961,7 +8209,9 @@
       },
       "x_value": 56.0,
       "n_represented": 21,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_057",
@@ -7996,7 +8246,9 @@
       },
       "x_value": 57.0,
       "n_represented": 25,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_058",
@@ -8031,7 +8283,9 @@
       },
       "x_value": 58.0,
       "n_represented": 36,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_059",
@@ -8066,7 +8320,9 @@
       },
       "x_value": 59.0,
       "n_represented": 47,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_060",
@@ -8101,7 +8357,9 @@
       },
       "x_value": 60.0,
       "n_represented": 51,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_061",
@@ -8136,7 +8394,9 @@
       },
       "x_value": 61.0,
       "n_represented": 49,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_062",
@@ -8171,7 +8431,9 @@
       },
       "x_value": 62.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_063",
@@ -8206,7 +8468,9 @@
       },
       "x_value": 63.0,
       "n_represented": 20,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_064",
@@ -8241,7 +8505,9 @@
       },
       "x_value": 64.0,
       "n_represented": 9,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_065",
@@ -8276,7 +8542,9 @@
       },
       "x_value": 65.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_066",
@@ -8311,7 +8579,9 @@
       },
       "x_value": 66.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_067",
@@ -8346,7 +8616,9 @@
       },
       "x_value": 67.0,
       "n_represented": 18,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_068",
@@ -8381,7 +8653,9 @@
       },
       "x_value": 68.0,
       "n_represented": 14,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_069",
@@ -8416,7 +8690,9 @@
       },
       "x_value": 69.0,
       "n_represented": 9,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_070",
@@ -8451,7 +8727,9 @@
       },
       "x_value": 70.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_071",
@@ -8486,7 +8764,9 @@
       },
       "x_value": 71.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_072",
@@ -8521,7 +8801,9 @@
       },
       "x_value": 72.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_073",
@@ -8556,7 +8838,9 @@
       },
       "x_value": 73.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_074",
@@ -8591,7 +8875,9 @@
       },
       "x_value": 74.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_075",
@@ -8626,7 +8912,9 @@
       },
       "x_value": 75.0,
       "n_represented": 1,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_076",
@@ -8661,7 +8949,9 @@
       },
       "x_value": 76.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_077",
@@ -8696,7 +8986,9 @@
       },
       "x_value": 77.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_078",
@@ -8731,7 +9023,9 @@
       },
       "x_value": 78.0,
       "n_represented": 1,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_079",
@@ -8766,7 +9060,9 @@
       },
       "x_value": 79.0,
       "n_represented": 2,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_080",
@@ -8801,7 +9097,9 @@
       },
       "x_value": 80.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_081",
@@ -8836,7 +9134,9 @@
       },
       "x_value": 81.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_082",
@@ -8871,7 +9171,9 @@
       },
       "x_value": 82.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_083",
@@ -8906,7 +9208,9 @@
       },
       "x_value": 83.0,
       "n_represented": 19,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_084",
@@ -8941,7 +9245,9 @@
       },
       "x_value": 84.0,
       "n_represented": 14,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_085",
@@ -8976,7 +9282,9 @@
       },
       "x_value": 85.0,
       "n_represented": 24,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_086",
@@ -9011,7 +9319,9 @@
       },
       "x_value": 86.0,
       "n_represented": 39,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_087",
@@ -9046,7 +9356,9 @@
       },
       "x_value": 87.0,
       "n_represented": 30,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_088",
@@ -9081,7 +9393,9 @@
       },
       "x_value": 88.0,
       "n_represented": 23,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_089",
@@ -9116,7 +9430,9 @@
       },
       "x_value": 89.0,
       "n_represented": 24,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_090",
@@ -9151,7 +9467,9 @@
       },
       "x_value": 90.0,
       "n_represented": 19,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_091",
@@ -9186,7 +9504,9 @@
       },
       "x_value": 91.0,
       "n_represented": 17,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_092",
@@ -9221,7 +9541,9 @@
       },
       "x_value": 92.0,
       "n_represented": 6,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_093",
@@ -9256,7 +9578,9 @@
       },
       "x_value": 93.0,
       "n_represented": 9,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_094",
@@ -9291,7 +9615,9 @@
       },
       "x_value": 94.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_095",
@@ -9326,7 +9652,9 @@
       },
       "x_value": 95.0,
       "n_represented": 1,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_096",
@@ -9361,7 +9689,9 @@
       },
       "x_value": 96.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_097",
@@ -9396,7 +9726,9 @@
       },
       "x_value": 97.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_098",
@@ -9431,7 +9763,9 @@
       },
       "x_value": 98.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_099",
@@ -9466,7 +9800,9 @@
       },
       "x_value": 99.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_100",
@@ -9501,7 +9837,9 @@
       },
       "x_value": 100.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_101",
@@ -9536,7 +9874,9 @@
       },
       "x_value": 101.0,
       "n_represented": 2,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_102",
@@ -9571,7 +9911,9 @@
       },
       "x_value": 102.0,
       "n_represented": 6,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_103",
@@ -9606,7 +9948,9 @@
       },
       "x_value": 103.0,
       "n_represented": 12,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_104",
@@ -9641,7 +9985,9 @@
       },
       "x_value": 104.0,
       "n_represented": 10,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_105",
@@ -9676,7 +10022,9 @@
       },
       "x_value": 105.0,
       "n_represented": 10,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_106",
@@ -9711,7 +10059,9 @@
       },
       "x_value": 106.0,
       "n_represented": 8,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_107",
@@ -9746,7 +10096,9 @@
       },
       "x_value": 107.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_108",
@@ -9781,7 +10133,9 @@
       },
       "x_value": 108.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_109",
@@ -9816,7 +10170,9 @@
       },
       "x_value": 109.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_110",
@@ -9851,7 +10207,9 @@
       },
       "x_value": 110.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_111",
@@ -9886,7 +10244,9 @@
       },
       "x_value": 111.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_112",
@@ -9921,7 +10281,9 @@
       },
       "x_value": 112.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_113",
@@ -9956,7 +10318,9 @@
       },
       "x_value": 113.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_114",
@@ -9991,7 +10355,9 @@
       },
       "x_value": 114.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_115",
@@ -10026,7 +10392,9 @@
       },
       "x_value": 115.0,
       "n_represented": 17,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_116",
@@ -10061,7 +10429,9 @@
       },
       "x_value": 116.0,
       "n_represented": 19,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_117",
@@ -10096,7 +10466,9 @@
       },
       "x_value": 117.0,
       "n_represented": 28,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_118",
@@ -10131,7 +10503,9 @@
       },
       "x_value": 118.0,
       "n_represented": 50,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_119",
@@ -10166,7 +10540,9 @@
       },
       "x_value": 119.0,
       "n_represented": 53,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_120",
@@ -10201,7 +10577,9 @@
       },
       "x_value": 120.0,
       "n_represented": 78,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_121",
@@ -10236,7 +10614,9 @@
       },
       "x_value": 121.0,
       "n_represented": 65,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_122",
@@ -10271,7 +10651,9 @@
       },
       "x_value": 122.0,
       "n_represented": 50,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_123",
@@ -10306,7 +10688,9 @@
       },
       "x_value": 123.0,
       "n_represented": 29,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_124",
@@ -10341,7 +10725,9 @@
       },
       "x_value": 124.0,
       "n_represented": 33,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_125",
@@ -10376,7 +10762,9 @@
       },
       "x_value": 125.0,
       "n_represented": 30,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Adjacent_areas_126",
@@ -10411,7 +10799,9 @@
       },
       "x_value": 126.0,
       "n_represented": 13,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_001",
@@ -10446,7 +10836,9 @@
       },
       "x_value": 1.0,
       "n_represented": 12,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_002",
@@ -10481,7 +10873,9 @@
       },
       "x_value": 2.0,
       "n_represented": 8,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_003",
@@ -10516,7 +10910,9 @@
       },
       "x_value": 3.0,
       "n_represented": 19,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_004",
@@ -10551,7 +10947,9 @@
       },
       "x_value": 4.0,
       "n_represented": 22,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_005",
@@ -10586,7 +10984,9 @@
       },
       "x_value": 5.0,
       "n_represented": 26,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_006",
@@ -10621,7 +11021,9 @@
       },
       "x_value": 6.0,
       "n_represented": 34,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_007",
@@ -10656,7 +11058,9 @@
       },
       "x_value": 7.0,
       "n_represented": 32,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_008",
@@ -10691,7 +11095,9 @@
       },
       "x_value": 8.0,
       "n_represented": 33,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_009",
@@ -10726,7 +11132,9 @@
       },
       "x_value": 9.0,
       "n_represented": 23,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_010",
@@ -10761,7 +11169,9 @@
       },
       "x_value": 10.0,
       "n_represented": 17,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_011",
@@ -10796,7 +11206,9 @@
       },
       "x_value": 11.0,
       "n_represented": 6,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_012",
@@ -10831,7 +11243,9 @@
       },
       "x_value": 12.0,
       "n_represented": 2,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_013",
@@ -10866,7 +11280,9 @@
       },
       "x_value": 13.0,
       "n_represented": 2,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_014",
@@ -10901,7 +11317,9 @@
       },
       "x_value": 14.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_015",
@@ -10936,7 +11354,9 @@
       },
       "x_value": 15.0,
       "n_represented": 0,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_016",
@@ -10971,7 +11391,9 @@
       },
       "x_value": 16.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_017",
@@ -11006,7 +11428,9 @@
       },
       "x_value": 17.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_018",
@@ -11041,7 +11465,9 @@
       },
       "x_value": 18.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_019",
@@ -11076,7 +11502,9 @@
       },
       "x_value": 19.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_020",
@@ -11111,7 +11539,9 @@
       },
       "x_value": 20.0,
       "n_represented": 23,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_021",
@@ -11146,7 +11576,9 @@
       },
       "x_value": 21.0,
       "n_represented": 27,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_022",
@@ -11181,7 +11613,9 @@
       },
       "x_value": 22.0,
       "n_represented": 60,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_023",
@@ -11216,7 +11650,9 @@
       },
       "x_value": 23.0,
       "n_represented": 74,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_024",
@@ -11251,7 +11687,9 @@
       },
       "x_value": 24.0,
       "n_represented": 59,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_025",
@@ -11286,7 +11724,9 @@
       },
       "x_value": 25.0,
       "n_represented": 32,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_026",
@@ -11321,7 +11761,9 @@
       },
       "x_value": 26.0,
       "n_represented": 29,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_027",
@@ -11356,7 +11798,9 @@
       },
       "x_value": 27.0,
       "n_represented": 20,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_028",
@@ -11391,7 +11835,9 @@
       },
       "x_value": 28.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_029",
@@ -11426,7 +11872,9 @@
       },
       "x_value": 29.0,
       "n_represented": 14,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_030",
@@ -11461,7 +11909,9 @@
       },
       "x_value": 30.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_031",
@@ -11496,7 +11946,9 @@
       },
       "x_value": 31.0,
       "n_represented": 9,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_032",
@@ -11531,7 +11983,9 @@
       },
       "x_value": 32.0,
       "n_represented": 9,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_033",
@@ -11566,7 +12020,9 @@
       },
       "x_value": 33.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_034",
@@ -11601,7 +12057,9 @@
       },
       "x_value": 34.0,
       "n_represented": 15,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_035",
@@ -11636,7 +12094,9 @@
       },
       "x_value": 35.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_036",
@@ -11671,7 +12131,9 @@
       },
       "x_value": 36.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_037",
@@ -11706,7 +12168,9 @@
       },
       "x_value": 37.0,
       "n_represented": 6,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_038",
@@ -11741,7 +12205,9 @@
       },
       "x_value": 38.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_039",
@@ -11776,7 +12242,9 @@
       },
       "x_value": 39.0,
       "n_represented": 6,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_040",
@@ -11811,7 +12279,9 @@
       },
       "x_value": 40.0,
       "n_represented": 6,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_041",
@@ -11846,7 +12316,9 @@
       },
       "x_value": 41.0,
       "n_represented": 24,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_042",
@@ -11881,7 +12353,9 @@
       },
       "x_value": 42.0,
       "n_represented": 23,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_043",
@@ -11916,7 +12390,9 @@
       },
       "x_value": 43.0,
       "n_represented": 45,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_044",
@@ -11951,7 +12427,9 @@
       },
       "x_value": 44.0,
       "n_represented": 49,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_045",
@@ -11986,7 +12464,9 @@
       },
       "x_value": 45.0,
       "n_represented": 33,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_046",
@@ -12021,7 +12501,9 @@
       },
       "x_value": 46.0,
       "n_represented": 32,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_047",
@@ -12056,7 +12538,9 @@
       },
       "x_value": 47.0,
       "n_represented": 21,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_048",
@@ -12091,7 +12575,9 @@
       },
       "x_value": 48.0,
       "n_represented": 13,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_049",
@@ -12126,7 +12612,9 @@
       },
       "x_value": 49.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_050",
@@ -12161,7 +12649,9 @@
       },
       "x_value": 50.0,
       "n_represented": 15,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_051",
@@ -12196,7 +12686,9 @@
       },
       "x_value": 51.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_052",
@@ -12231,7 +12723,9 @@
       },
       "x_value": 52.0,
       "n_represented": 13,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_053",
@@ -12266,7 +12760,9 @@
       },
       "x_value": 53.0,
       "n_represented": 28,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_054",
@@ -12301,7 +12797,9 @@
       },
       "x_value": 54.0,
       "n_represented": 43,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_055",
@@ -12336,7 +12834,9 @@
       },
       "x_value": 55.0,
       "n_represented": 63,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_056",
@@ -12371,7 +12871,9 @@
       },
       "x_value": 56.0,
       "n_represented": 82,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_057",
@@ -12406,7 +12908,9 @@
       },
       "x_value": 57.0,
       "n_represented": 62,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_058",
@@ -12441,7 +12945,9 @@
       },
       "x_value": 58.0,
       "n_represented": 59,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_059",
@@ -12476,7 +12982,9 @@
       },
       "x_value": 59.0,
       "n_represented": 39,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_060",
@@ -12511,7 +13019,9 @@
       },
       "x_value": 60.0,
       "n_represented": 32,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_061",
@@ -12546,7 +13056,9 @@
       },
       "x_value": 61.0,
       "n_represented": 18,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_062",
@@ -12581,7 +13093,9 @@
       },
       "x_value": 62.0,
       "n_represented": 15,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_063",
@@ -12616,7 +13130,9 @@
       },
       "x_value": 63.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_064",
@@ -12651,7 +13167,9 @@
       },
       "x_value": 64.0,
       "n_represented": 17,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_065",
@@ -12686,7 +13204,9 @@
       },
       "x_value": 65.0,
       "n_represented": 19,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_066",
@@ -12721,7 +13241,9 @@
       },
       "x_value": 66.0,
       "n_represented": 15,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_067",
@@ -12756,7 +13278,9 @@
       },
       "x_value": 67.0,
       "n_represented": 13,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_068",
@@ -12791,7 +13315,9 @@
       },
       "x_value": 68.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_069",
@@ -12826,7 +13352,9 @@
       },
       "x_value": 69.0,
       "n_represented": 10,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_070",
@@ -12861,7 +13389,9 @@
       },
       "x_value": 70.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_071",
@@ -12896,7 +13426,9 @@
       },
       "x_value": 71.0,
       "n_represented": 14,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_072",
@@ -12931,7 +13463,9 @@
       },
       "x_value": 72.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_073",
@@ -12966,7 +13500,9 @@
       },
       "x_value": 73.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_074",
@@ -13001,7 +13537,9 @@
       },
       "x_value": 74.0,
       "n_represented": 0,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_075",
@@ -13036,7 +13574,9 @@
       },
       "x_value": 75.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_076",
@@ -13071,7 +13611,9 @@
       },
       "x_value": 76.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_077",
@@ -13106,7 +13648,9 @@
       },
       "x_value": 77.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_078",
@@ -13141,7 +13685,9 @@
       },
       "x_value": 78.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_079",
@@ -13176,7 +13722,9 @@
       },
       "x_value": 79.0,
       "n_represented": 1,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_080",
@@ -13211,7 +13759,9 @@
       },
       "x_value": 80.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_081",
@@ -13246,7 +13796,9 @@
       },
       "x_value": 81.0,
       "n_represented": 8,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_082",
@@ -13281,7 +13833,9 @@
       },
       "x_value": 82.0,
       "n_represented": 0,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_083",
@@ -13316,7 +13870,9 @@
       },
       "x_value": 83.0,
       "n_represented": 6,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_084",
@@ -13351,7 +13907,9 @@
       },
       "x_value": 84.0,
       "n_represented": 11,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_085",
@@ -13386,7 +13944,9 @@
       },
       "x_value": 85.0,
       "n_represented": 27,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_086",
@@ -13421,7 +13981,9 @@
       },
       "x_value": 86.0,
       "n_represented": 40,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_087",
@@ -13456,7 +14018,9 @@
       },
       "x_value": 87.0,
       "n_represented": 23,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_088",
@@ -13491,7 +14055,9 @@
       },
       "x_value": 88.0,
       "n_represented": 29,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_089",
@@ -13526,7 +14092,9 @@
       },
       "x_value": 89.0,
       "n_represented": 27,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_090",
@@ -13561,7 +14129,9 @@
       },
       "x_value": 90.0,
       "n_represented": 13,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_091",
@@ -13596,7 +14166,9 @@
       },
       "x_value": 91.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_092",
@@ -13631,7 +14203,9 @@
       },
       "x_value": 92.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_093",
@@ -13666,7 +14240,9 @@
       },
       "x_value": 93.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_094",
@@ -13701,7 +14277,9 @@
       },
       "x_value": 94.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_095",
@@ -13736,7 +14314,9 @@
       },
       "x_value": 95.0,
       "n_represented": 1,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_096",
@@ -13771,7 +14351,9 @@
       },
       "x_value": 96.0,
       "n_represented": 0,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_097",
@@ -13806,7 +14388,9 @@
       },
       "x_value": 97.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_098",
@@ -13841,7 +14425,9 @@
       },
       "x_value": 98.0,
       "n_represented": 0,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_099",
@@ -13876,7 +14462,9 @@
       },
       "x_value": 99.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_100",
@@ -13911,7 +14499,9 @@
       },
       "x_value": 100.0,
       "n_represented": 2,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_101",
@@ -13946,7 +14536,9 @@
       },
       "x_value": 101.0,
       "n_represented": 5,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_102",
@@ -13981,7 +14573,9 @@
       },
       "x_value": 102.0,
       "n_represented": 8,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_103",
@@ -14016,7 +14610,9 @@
       },
       "x_value": 103.0,
       "n_represented": 8,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_104",
@@ -14051,7 +14647,9 @@
       },
       "x_value": 104.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_105",
@@ -14086,7 +14684,9 @@
       },
       "x_value": 105.0,
       "n_represented": 4,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_106",
@@ -14121,7 +14721,9 @@
       },
       "x_value": 106.0,
       "n_represented": 0,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_107",
@@ -14156,7 +14758,9 @@
       },
       "x_value": 107.0,
       "n_represented": 1,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_108",
@@ -14191,7 +14795,9 @@
       },
       "x_value": 108.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_109",
@@ -14226,7 +14832,9 @@
       },
       "x_value": 109.0,
       "n_represented": 0,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_110",
@@ -14261,7 +14869,9 @@
       },
       "x_value": 110.0,
       "n_represented": 3,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_111",
@@ -14296,7 +14906,9 @@
       },
       "x_value": 111.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_112",
@@ -14331,7 +14943,9 @@
       },
       "x_value": 112.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_113",
@@ -14366,7 +14980,9 @@
       },
       "x_value": 113.0,
       "n_represented": 10,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_114",
@@ -14401,7 +15017,9 @@
       },
       "x_value": 114.0,
       "n_represented": 10,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_115",
@@ -14436,7 +15054,9 @@
       },
       "x_value": 115.0,
       "n_represented": 15,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_116",
@@ -14471,7 +15091,9 @@
       },
       "x_value": 116.0,
       "n_represented": 14,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_117",
@@ -14506,7 +15128,9 @@
       },
       "x_value": 117.0,
       "n_represented": 30,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_118",
@@ -14541,7 +15165,9 @@
       },
       "x_value": 118.0,
       "n_represented": 34,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_119",
@@ -14576,7 +15202,9 @@
       },
       "x_value": 119.0,
       "n_represented": 42,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_120",
@@ -14611,7 +15239,9 @@
       },
       "x_value": 120.0,
       "n_represented": 36,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_121",
@@ -14646,7 +15276,9 @@
       },
       "x_value": 121.0,
       "n_represented": 26,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_122",
@@ -14681,7 +15313,9 @@
       },
       "x_value": 122.0,
       "n_represented": 22,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_123",
@@ -14716,7 +15350,9 @@
       },
       "x_value": 123.0,
       "n_represented": 26,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_124",
@@ -14751,7 +15387,9 @@
       },
       "x_value": 124.0,
       "n_represented": 29,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_125",
@@ -14786,7 +15424,9 @@
       },
       "x_value": 125.0,
       "n_represented": 8,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f4_Guanabara_126",
@@ -14821,7 +15461,9 @@
       },
       "x_value": 126.0,
       "n_represented": 7,
-      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971."
+      "notes": "Approximate monthly count from hand-drawn line, ordered by printed month ticks. Faint and steep segments have uncertain timing. Trace ends June 1971.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "bs72_f5_Morbidity_001",
@@ -14853,7 +15495,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1961.0
+      "x_value": 1961.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_Morbidity_002",
@@ -14885,7 +15529,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1962.0
+      "x_value": 1962.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_Morbidity_003",
@@ -14917,7 +15563,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1963.0
+      "x_value": 1963.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_Morbidity_004",
@@ -14949,7 +15597,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1964.0
+      "x_value": 1964.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_Morbidity_005",
@@ -14981,7 +15631,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1965.0
+      "x_value": 1965.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_Morbidity_006",
@@ -15013,7 +15665,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1966.0
+      "x_value": 1966.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_Morbidity_007",
@@ -15045,7 +15699,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1967.0
+      "x_value": 1967.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_Morbidity_008",
@@ -15077,7 +15733,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1968.0
+      "x_value": 1968.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_Morbidity_009",
@@ -15109,7 +15767,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1969.0
+      "x_value": 1969.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_Morbidity_010",
@@ -15141,7 +15801,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1970.0
+      "x_value": 1970.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_OPV_001",
@@ -15173,7 +15835,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1961.0
+      "x_value": 1961.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_OPV_002",
@@ -15205,7 +15869,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1962.0
+      "x_value": 1962.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_OPV_003",
@@ -15237,7 +15903,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1963.0
+      "x_value": 1963.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_OPV_004",
@@ -15269,7 +15937,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1964.0
+      "x_value": 1964.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_OPV_005",
@@ -15301,7 +15971,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1965.0
+      "x_value": 1965.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_OPV_006",
@@ -15333,7 +16005,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1966.0
+      "x_value": 1966.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_OPV_007",
@@ -15365,7 +16039,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1967.0
+      "x_value": 1967.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_OPV_008",
@@ -15397,7 +16073,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1968.0
+      "x_value": 1968.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_OPV_009",
@@ -15429,7 +16107,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1969.0
+      "x_value": 1969.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "bs72_f5_OPV_010",
@@ -15461,7 +16141,9 @@
         "n_y_ticks": 2,
         "scan_skew_deg": 0.29
       },
-      "x_value": 1970.0
+      "x_value": 1970.0,
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     }
   ]
 }

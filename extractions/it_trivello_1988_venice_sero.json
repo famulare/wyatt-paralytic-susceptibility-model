@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "it_trivello_1988_venice_sero",
   "pdf_sha256": "354fbadd82b77b6f329fa13c60ffb48dc789bb4f640bc6264fd7004eb0d7b474",
   "pdf_page_count": 5,
@@ -46,16 +46,46 @@
           "military_1983_post_opv_yr": "16"
         },
         "table2_median_titers_ge4": {
-          "PV1": {"2yr": 16, "3yr": 16, "4yr": 16, "9_11yr": 16, "16yr": 8},
-          "PV2": {"2yr": 32, "3yr": 32, "4yr": 32, "9_11yr": 16, "16yr": 8},
-          "PV3": {"2yr": 16, "3yr": 8, "4yr": 8, "9_11yr": 8, "16yr": 4}
+          "PV1": {
+            "2yr": 16,
+            "3yr": 16,
+            "4yr": 16,
+            "9_11yr": 16,
+            "16yr": 8
+          },
+          "PV2": {
+            "2yr": 32,
+            "3yr": 32,
+            "4yr": 32,
+            "9_11yr": 16,
+            "16yr": 8
+          },
+          "PV3": {
+            "2yr": 16,
+            "3yr": 8,
+            "4yr": 8,
+            "9_11yr": 8,
+            "16yr": 4
+          }
         },
         "longitudinal_ge2fold_titer_rise_1976_to_1983": {
           "denominator_n": 197,
           "threshold": "twofold_or_more",
-          "PV1": {"n": 21, "printed_pct": 10.6, "exact_pct": 10.66},
-          "PV2": {"n": 13, "printed_pct": 6.5, "exact_pct": 6.60},
-          "PV3": {"n": 9, "printed_pct": 4.5, "exact_pct": 4.57}
+          "PV1": {
+            "n": 21,
+            "printed_pct": 10.6,
+            "exact_pct": 10.66
+          },
+          "PV2": {
+            "n": 13,
+            "printed_pct": 6.5,
+            "exact_pct": 6.6
+          },
+          "PV3": {
+            "n": 9,
+            "printed_pct": 4.5,
+            "exact_pct": 4.57
+          }
         },
         "cited_background_studies": {
           "moschen_1985_venice_women": {
@@ -102,8 +132,12 @@
       "reported_pct": 3.8,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 16},
-      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed."
+      "extra": {
+        "median_titer_ge4": 16
+      },
+      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed.",
+      "obs_year_start": 1976,
+      "obs_year_end": 1976
     },
     {
       "sero_id": "it_triv88_pv1_3yr",
@@ -120,8 +154,12 @@
       "reported_pct": 5.6,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 16},
-      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed."
+      "extra": {
+        "median_titer_ge4": 16
+      },
+      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed.",
+      "obs_year_start": 1976,
+      "obs_year_end": 1976
     },
     {
       "sero_id": "it_triv88_pv1_4yr",
@@ -138,8 +176,12 @@
       "reported_pct": 2.2,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 16},
-      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed."
+      "extra": {
+        "median_titer_ge4": 16
+      },
+      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed.",
+      "obs_year_start": 1976,
+      "obs_year_end": 1976
     },
     {
       "sero_id": "it_triv88_pv1_9_11yr",
@@ -158,8 +200,14 @@
       "reported_pct": 9.6,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 16, "ge2fold_rise_n": 21, "ge2fold_rise_printed_pct": 10.6},
-      "notes": "19/197 = 9.64%, truncated to 9.6%."
+      "extra": {
+        "median_titer_ge4": 16,
+        "ge2fold_rise_n": 21,
+        "ge2fold_rise_printed_pct": 10.6
+      },
+      "notes": "19/197 = 9.64%, truncated to 9.6%.",
+      "obs_year_start": 1983,
+      "obs_year_end": 1983
     },
     {
       "sero_id": "it_triv88_pv1_16yr",
@@ -177,8 +225,14 @@
       "reported_pct": 11.1,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 8, "approx_n_event_rounded": 106, "approx_n_event_truncated": 107},
-      "notes": "n_event left NA because 106/958=11.06% (rounds to 11.1%) vs 107/958=11.17% (truncates to 11.1%)."
+      "extra": {
+        "median_titer_ge4": 8,
+        "approx_n_event_rounded": 106,
+        "approx_n_event_truncated": 107
+      },
+      "notes": "n_event left NA because 106/958=11.06% (rounds to 11.1%) vs 107/958=11.17% (truncates to 11.1%).",
+      "obs_year_start": 1983,
+      "obs_year_end": 1983
     },
     {
       "sero_id": "it_triv88_pv2_2yr",
@@ -195,8 +249,12 @@
       "reported_pct": 6.4,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 32},
-      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed."
+      "extra": {
+        "median_titer_ge4": 32
+      },
+      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed.",
+      "obs_year_start": 1976,
+      "obs_year_end": 1976
     },
     {
       "sero_id": "it_triv88_pv2_3yr",
@@ -213,8 +271,12 @@
       "reported_pct": 1.8,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 32},
-      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed."
+      "extra": {
+        "median_titer_ge4": 32
+      },
+      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed.",
+      "obs_year_start": 1976,
+      "obs_year_end": 1976
     },
     {
       "sero_id": "it_triv88_pv2_4yr",
@@ -231,8 +293,12 @@
       "reported_pct": 3.3,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 32},
-      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed."
+      "extra": {
+        "median_titer_ge4": 32
+      },
+      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed.",
+      "obs_year_start": 1976,
+      "obs_year_end": 1976
     },
     {
       "sero_id": "it_triv88_pv2_9_11yr",
@@ -251,8 +317,14 @@
       "reported_pct": 4.5,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 16, "ge2fold_rise_n": 13, "ge2fold_rise_printed_pct": 6.5},
-      "notes": "9/197 = 4.57%, truncated to 4.5%."
+      "extra": {
+        "median_titer_ge4": 16,
+        "ge2fold_rise_n": 13,
+        "ge2fold_rise_printed_pct": 6.5
+      },
+      "notes": "9/197 = 4.57%, truncated to 4.5%.",
+      "obs_year_start": 1983,
+      "obs_year_end": 1983
     },
     {
       "sero_id": "it_triv88_pv2_16yr",
@@ -270,8 +342,14 @@
       "reported_pct": 11.8,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 8, "approx_n_event_rounded": 113, "approx_n_event_truncated": 114},
-      "notes": "n_event left NA because 113/958=11.80% vs 114/958=11.90%."
+      "extra": {
+        "median_titer_ge4": 8,
+        "approx_n_event_rounded": 113,
+        "approx_n_event_truncated": 114
+      },
+      "notes": "n_event left NA because 113/958=11.80% vs 114/958=11.90%.",
+      "obs_year_start": 1983,
+      "obs_year_end": 1983
     },
     {
       "sero_id": "it_triv88_pv3_2yr",
@@ -288,8 +366,12 @@
       "reported_pct": 14.1,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 16},
-      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed."
+      "extra": {
+        "median_titer_ge4": 16
+      },
+      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed.",
+      "obs_year_start": 1976,
+      "obs_year_end": 1976
     },
     {
       "sero_id": "it_triv88_pv3_3yr",
@@ -306,8 +388,12 @@
       "reported_pct": 17.9,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 8},
-      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed."
+      "extra": {
+        "median_titer_ge4": 8
+      },
+      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed.",
+      "obs_year_start": 1976,
+      "obs_year_end": 1976
     },
     {
       "sero_id": "it_triv88_pv3_4yr",
@@ -324,8 +410,12 @@
       "reported_pct": 24.4,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 8},
-      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed."
+      "extra": {
+        "median_titer_ge4": 8
+      },
+      "notes": "Per-column n_tested within 1976 cohort (n=276) not printed.",
+      "obs_year_start": 1976,
+      "obs_year_end": 1976
     },
     {
       "sero_id": "it_triv88_pv3_9_11yr",
@@ -344,8 +434,14 @@
       "reported_pct": 28.4,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 8, "ge2fold_rise_n": 9, "ge2fold_rise_printed_pct": 4.5},
-      "notes": "56/197 = 28.43%, truncated to 28.4%."
+      "extra": {
+        "median_titer_ge4": 8,
+        "ge2fold_rise_n": 9,
+        "ge2fold_rise_printed_pct": 4.5
+      },
+      "notes": "56/197 = 28.43%, truncated to 28.4%.",
+      "obs_year_start": 1983,
+      "obs_year_end": 1983
     },
     {
       "sero_id": "it_triv88_pv3_16yr",
@@ -363,8 +459,14 @@
       "reported_pct": 29.1,
       "is_primary_extract": "TRUE",
       "locator": "p.607 Table 1 (PDF p.3)",
-      "extra": {"median_titer_ge4": 4, "approx_n_event_rounded": 279, "approx_n_event_truncated": 279},
-      "notes": "n_event left NA for consistency with PV1/PV2 16-yr rows; 279/958 = 29.12%."
+      "extra": {
+        "median_titer_ge4": 4,
+        "approx_n_event_rounded": 279,
+        "approx_n_event_truncated": 279
+      },
+      "notes": "n_event left NA for consistency with PV1/PV2 16-yr rows; 279/958 = 29.12%.",
+      "obs_year_start": 1983,
+      "obs_year_end": 1983
     }
   ],
   "virological_surveillance_and_shedding": [],

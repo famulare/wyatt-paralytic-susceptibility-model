@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "khetsuriani_2017_ukraine_cvdpv1",
   "pdf_sha256": "3a6cc97f95fe2dcb2fc04a9376943acdbcee3e0088e03e83693eeb34a296fab8",
   "pdf_page_count": 8,
@@ -232,7 +232,9 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.4774,Table 3",
-      "notes": "Table 3 confirmed polio cases in 2015: 3 (cVDPV1-2, VAPP-1)"
+      "notes": "Table 3 confirmed polio cases in 2015: 3 (cVDPV1-2, VAPP-1)",
+      "obs_year_start": 2015,
+      "obs_year_end": 2015
     },
     {
       "obs_id": "ua_2015_cvdpv1",
@@ -259,7 +261,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.4770,4774,Table 3",
-      "notes": "Two unrelated unvaccinated children in different districts of Zakarpattya province; onset Jun 30 and Jul 7, 2015"
+      "notes": "Two unrelated unvaccinated children in different districts of Zakarpattya province; onset Jun 30 and Jul 7, 2015",
+      "obs_year_start": 2015,
+      "obs_year_end": 2015
     },
     {
       "obs_id": "ua_2015_vapp",
@@ -286,7 +290,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4774,Table 3",
-      "notes": "Listed in Table 3 only as VAPP-1 in 2015; no clinical or age detail in text"
+      "notes": "Listed in Table 3 only as VAPP-1 in 2015; no clinical or age detail in text",
+      "obs_year_start": 2015,
+      "obs_year_end": 2015
     },
     {
       "obs_id": "ua_2015_afp_all",
@@ -318,7 +324,9 @@
         "adequate_stool_pct_printed": 86.3,
         "surveillance_index": 0.84
       },
-      "notes": "Table 3 reported AFP cases in 2015 (incl. 3 confirmed polio); NPAFP rate 2.67/100k <15y printed separately (population denom not printed)"
+      "notes": "Table 3 reported AFP cases in 2015 (incl. 3 confirmed polio); NPAFP rate 2.67/100k <15y printed separately (population denom not printed)",
+      "obs_year_start": 2015,
+      "obs_year_end": 2015
     }
   ],
   "human_serology": [],
@@ -341,7 +349,9 @@
       "sampling_design_note": "Combined 2015 specimens: printed total 11,062 (breakdown printed as 316 AFP + 6,933 human + 3,777 environmental = 11,026; diff = 36)",
       "is_primary_extract": "TRUE",
       "locator": "p.4773",
-      "notes": "229/11,062 = 2.07% (printed 2.1%); mixed specimen types combined in text; see disc_ua_specimen_sum"
+      "notes": "229/11,062 = 2.07% (printed 2.1%); mixed specimen types combined in text; see disc_ua_specimen_sum",
+      "obs_year_start": 2015,
+      "obs_year_end": 2015
     },
     {
       "viro_id": "ua_2015_viro_npev",
@@ -361,7 +371,9 @@
       "sampling_design_note": "Combined 2015 specimens: printed total 11,062 (see disc_ua_specimen_sum)",
       "is_primary_extract": "TRUE",
       "locator": "p.4773",
-      "notes": "130/11,062 = 1.18% (printed 1.2%); lower than expected yield"
+      "notes": "130/11,062 = 1.18% (printed 1.2%); lower than expected yield",
+      "obs_year_start": 2015,
+      "obs_year_end": 2015
     }
   ],
   "human_cofactors_and_ve": [],
@@ -551,7 +563,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_002",
@@ -582,7 +596,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_003",
@@ -613,7 +629,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_004",
@@ -644,7 +662,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_005",
@@ -675,7 +695,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_006",
@@ -706,7 +728,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_007",
@@ -737,7 +761,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_008",
@@ -768,7 +794,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_009",
@@ -799,7 +827,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_010",
@@ -830,7 +860,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_011",
@@ -861,7 +893,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_012",
@@ -892,7 +926,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_013",
@@ -924,7 +960,9 @@
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
       },
-      "notes": "No Round 2 bar visible for Luhansk. Missing value left unassigned."
+      "notes": "No Round 2 bar visible for Luhansk. Missing value left unassigned.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_014",
@@ -955,7 +993,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_015",
@@ -986,7 +1026,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_016",
@@ -1017,7 +1059,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_017",
@@ -1048,7 +1092,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_018",
@@ -1079,7 +1125,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_019",
@@ -1110,7 +1158,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_020",
@@ -1141,7 +1191,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_021",
@@ -1172,7 +1224,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_022",
@@ -1203,7 +1257,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_023",
@@ -1234,7 +1290,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_024",
@@ -1265,7 +1323,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_1_025",
@@ -1296,7 +1356,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_001",
@@ -1327,7 +1389,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_002",
@@ -1358,7 +1422,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_003",
@@ -1389,7 +1455,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_004",
@@ -1420,7 +1488,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_005",
@@ -1451,7 +1521,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_006",
@@ -1482,7 +1554,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_007",
@@ -1513,7 +1587,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_008",
@@ -1544,7 +1620,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_009",
@@ -1575,7 +1653,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_010",
@@ -1606,7 +1686,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_011",
@@ -1637,7 +1719,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_012",
@@ -1668,7 +1752,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_013",
@@ -1699,7 +1785,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_014",
@@ -1730,7 +1818,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_015",
@@ -1761,7 +1851,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_016",
@@ -1792,7 +1884,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_017",
@@ -1823,7 +1917,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_018",
@@ -1854,7 +1950,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_019",
@@ -1885,7 +1983,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_020",
@@ -1916,7 +2016,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_021",
@@ -1947,7 +2049,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_022",
@@ -1978,7 +2082,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_023",
@@ -2009,7 +2115,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_2_024",
@@ -2040,7 +2148,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_001",
@@ -2071,7 +2181,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_002",
@@ -2102,7 +2214,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_003",
@@ -2133,7 +2247,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_004",
@@ -2164,7 +2280,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_005",
@@ -2195,7 +2313,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_006",
@@ -2226,7 +2346,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_007",
@@ -2258,7 +2380,9 @@
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
       },
-      "notes": "Bar top partly obscured by the 95% reference line."
+      "notes": "Bar top partly obscured by the 95% reference line.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_008",
@@ -2289,7 +2413,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_009",
@@ -2321,7 +2447,9 @@
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
       },
-      "notes": "Bar top partly obscured by the 95% reference line."
+      "notes": "Bar top partly obscured by the 95% reference line.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_010",
@@ -2352,7 +2480,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_011",
@@ -2383,7 +2513,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_012",
@@ -2414,7 +2546,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_013",
@@ -2446,7 +2580,9 @@
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
       },
-      "notes": "No Round 2 bar visible for Luhansk. Missing value left unassigned."
+      "notes": "No Round 2 bar visible for Luhansk. Missing value left unassigned.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_014",
@@ -2477,7 +2613,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_015",
@@ -2509,7 +2647,9 @@
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
       },
-      "notes": "Bar top partly obscured by the 95% reference line."
+      "notes": "Bar top partly obscured by the 95% reference line.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_016",
@@ -2540,7 +2680,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_017",
@@ -2571,7 +2713,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_018",
@@ -2602,7 +2746,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_019",
@@ -2633,7 +2779,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_020",
@@ -2664,7 +2812,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_021",
@@ -2695,7 +2845,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_022",
@@ -2726,7 +2878,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_023",
@@ -2757,7 +2911,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_024",
@@ -2788,7 +2944,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f3_round_3_025",
@@ -2819,7 +2977,9 @@
         "n_x_ticks": 0,
         "n_y_ticks": 11,
         "scan_skew_deg": 0.0
-      }
+      },
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_001",
@@ -2852,7 +3012,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2003,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_002",
@@ -2885,7 +3047,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2004,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_003",
@@ -2918,7 +3082,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2005,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_004",
@@ -2951,7 +3117,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2006,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_005",
@@ -2984,7 +3152,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2007,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_006",
@@ -3017,7 +3187,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2008,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_007",
@@ -3050,7 +3222,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2009,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_008",
@@ -3083,7 +3257,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2010,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_009",
@@ -3116,7 +3292,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2011,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_010",
@@ -3149,7 +3327,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2012,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_011",
@@ -3182,7 +3362,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2013,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_012",
@@ -3215,7 +3397,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2014,
-      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers."
+      "notes": "Ukraine Pol3, WHO annual report. Red diamonds partially obscured by other countries. X anchors are printed year label centers.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "kh17f1_Ukraine_013",
@@ -3248,7 +3432,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2015,
-      "notes": "Preliminary Ukraine MOH coverage, June 2015, labeled 15%."
+      "notes": "Preliminary Ukraine MOH coverage, June 2015, labeled 15%.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     }
   ]
 }

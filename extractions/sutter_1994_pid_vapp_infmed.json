@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "sutter_1994_pid_vapp_infmed",
   "pdf_sha256": "6fd3caf27fb8937a639c249309e38953d0b84b8ac49d9ef791deaca8b021fcbb",
   "pdf_page_count": 7,
@@ -52,10 +52,30 @@
         "median_age_contact_nvapp_yr": 36.0,
         "range_age_contact_nvapp": "<1 to 69 yr",
         "table3_opv_dose_ratios_per_1m": {
-          "recipient_competent": {"overall": "1:6.9", "first_dose": "1:1.6", "subsequent": "1:32.8", "rr_1st_vs_subseq": 20.8},
-          "recipient_deficient": {"overall": "1:16.2", "first_dose": "1:11.6", "subsequent": "1:17.9", "rr_1st_vs_subseq": 1.5},
-          "contact_competent": {"overall": "1:6.9", "first_dose": "1:2.1", "subsequent": "1:15.2", "rr_1st_vs_subseq": 7.3},
-          "contact_deficient": {"overall": "1:40.5", "first_dose": "1:11.6", "subsequent": "1:197", "rr_1st_vs_subseq": 17.0}
+          "recipient_competent": {
+            "overall": "1:6.9",
+            "first_dose": "1:1.6",
+            "subsequent": "1:32.8",
+            "rr_1st_vs_subseq": 20.8
+          },
+          "recipient_deficient": {
+            "overall": "1:16.2",
+            "first_dose": "1:11.6",
+            "subsequent": "1:17.9",
+            "rr_1st_vs_subseq": 1.5
+          },
+          "contact_competent": {
+            "overall": "1:6.9",
+            "first_dose": "1:2.1",
+            "subsequent": "1:15.2",
+            "rr_1st_vs_subseq": 7.3
+          },
+          "contact_deficient": {
+            "overall": "1:40.5",
+            "first_dose": "1:11.6",
+            "subsequent": "1:197",
+            "rr_1st_vs_subseq": 17.0
+          }
         },
         "table4_birth_cohort_per_yr": 3847000,
         "table4_pid_births_per_yr": 385,
@@ -102,7 +122,12 @@
       "case_share_pct": 22.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1, p.3 (j.p.430), Table I",
-      "extra": {"share_1980_85": "7/54 (13%)", "share_1986_91": "15/44 (34%)", "share_1986_89_pct": 29, "share_1990_91_pct": 50},
+      "extra": {
+        "share_1980_85": "7/54 (13%)",
+        "share_1986_91": "15/44 (34%)",
+        "share_1986_89_pct": 29,
+        "share_1990_91_pct": 50
+      },
       "notes": "22/98 (22.4%, printed 22%); includes 1 iatrogenic steroid case. Non-primary overlapping review."
     },
     {
@@ -140,7 +165,14 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "FALSE",
       "locator": "p.3 (j.p.430)",
-      "extra": {"ivapp_n": 7, "ivapp_pct": 13, "ivapp_recip_n": 4, "ivapp_contact_n": 2, "nvapp_recip_n": 21, "nvapp_contact_n": 22},
+      "extra": {
+        "ivapp_n": 7,
+        "ivapp_pct": 13,
+        "ivapp_recip_n": 4,
+        "ivapp_contact_n": 2,
+        "nvapp_recip_n": 21,
+        "nvapp_contact_n": 22
+      },
       "notes": "1980-1985 sub-window; overlaps nkowane_1987 and strebel_1992."
     },
     {
@@ -159,7 +191,14 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "FALSE",
       "locator": "p.3 (j.p.430)",
-      "extra": {"ivapp_n": 15, "ivapp_pct": 34, "ivapp_recip_n": 11, "ivapp_contact_n": 4, "nvapp_recip_n": 14, "nvapp_contact_n": 13},
+      "extra": {
+        "ivapp_n": 15,
+        "ivapp_pct": 34,
+        "ivapp_recip_n": 11,
+        "ivapp_contact_n": 4,
+        "nvapp_recip_n": 14,
+        "nvapp_contact_n": 13
+      },
       "notes": "1986-1991 sub-window; overlaps strebel_1992 and alexander_2004."
     },
     {
@@ -389,7 +428,11 @@
       "reported_rate_per_100k": 221.33,
       "is_primary_extract": "FALSE",
       "locator": "p.4 (j.p.435), Table IV",
-      "extra": {"avg_cases_per_yr": 0.83, "incidence_per_10m_yr": 22133, "rr_vs_all_infant_recip": 3208},
+      "extra": {
+        "avg_cases_per_yr": 0.83,
+        "incidence_per_10m_yr": 22133,
+        "rr_vs_all_infant_recip": 3208
+      },
       "notes": "Multi-year average rate (22,133 per 10M = 221.33 per 100k); non-canonical per QC11 (secondary review and multi-year average)."
     },
     {
@@ -411,7 +454,11 @@
       "reported_rate_per_100k": 0.069,
       "is_primary_extract": "FALSE",
       "locator": "p.4 (j.p.435), Table IV",
-      "extra": {"avg_cases_per_yr": 2.6, "incidence_per_10m_yr": 6.9, "rr_ref": 1},
+      "extra": {
+        "avg_cases_per_yr": 2.6,
+        "incidence_per_10m_yr": 6.9,
+        "rr_ref": 1
+      },
       "notes": "Multi-year average rate (6.9 per 10M = 0.069 per 100k); non-canonical per QC11."
     }
   ],
@@ -536,7 +583,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.4 (j.p.435), Table IV",
-      "notes": "9,157 vs 9.1 per 10M/yr (ratio 1006, printed 1000). Overlapping secondary review."
+      "notes": "9,157 vs 9.1 per 10M/yr (ratio 1006, printed 1000). Overlapping secondary review.",
+      "obs_year_start": 1980,
+      "obs_year_end": 1985
     },
     {
       "exp_id": "su94_rr_pid_1986_1991",
@@ -553,7 +602,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.4 (j.p.435), Table IV",
-      "notes": "34,667 vs 5.1 per 10M/yr (ratio 6797.5, printed 6797). Overlapping secondary review."
+      "notes": "34,667 vs 5.1 per 10M/yr (ratio 6797.5, printed 6797). Overlapping secondary review.",
+      "obs_year_start": 1986,
+      "obs_year_end": 1991
     },
     {
       "exp_id": "su94_rr_pid_1980_1991",

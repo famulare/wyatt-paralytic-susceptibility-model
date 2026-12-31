@@ -1,0 +1,90 @@
+axis,raw_unit,dimension,canonical_unit,scale_factor,denominator_basis,notes
+x,10-day interval,time_interval,day,10,NA,10-day onset/surveillance interval
+x,4 weeks,time_interval,week,4,NA,4-week epi period
+x,age_group,category_age,age_group,NA,NA,Categorical age band
+x,age_group_index,category_age,age_group_index,NA,NA,Ordered categorical age-group index
+x,birth_cohort_category,category_cohort,birth_cohort_category,NA,NA,Categorical birth cohort
+x,calendar_period,time_calendar,calendar_period,NA,NA,Categorical calendar period
+x,category,category,category,NA,NA,Nominal or ordered category
+x,day,time_interval,day,1,NA,Elapsed days
+x,days,time_interval,day,1,NA,Elapsed days
+x,days since 2019-01-01,time_calendar,days_since_2019_01_01,1,NA,Calendar day offset from 2019-01-01
+x,decimal year,time_calendar,year,1,NA,Continuous decimal calendar year
+x,decimal_year,time_calendar,year,1,NA,Continuous decimal calendar year
+x,doses,vaccine_doses,doses,1,NA,Number of vaccine doses
+x,four_weeks,time_interval,week,4,NA,4-week epi period
+x,group_category,category,group_category,NA,NA,Study or exposure group category
+x,log2_reciprocal_dilution,antibody_titer,log2_reciprocal_dilution,NA,NA,Log2-transformed reciprocal dilution titer; nonlinear
+x,log2_titer,antibody_titer,log2_titer,NA,NA,Log2-transformed neutralization titer; nonlinear
+x,month,time_interval,month,1,NA,Month index or duration
+x,month from January 1961 (1-based),time_calendar,months_since_1961_01,1,NA,1-based month offset from Jan 1961
+x,months,time_interval_or_age_months,month,1,NA,Elapsed months or age in months (see x_variable)
+x,nt,sequence_position,nucleotide,1,NA,Nucleotide position or divergence count
+x,per_100000,incidence_rate,cases_per_100k,1,population_100k,Rate per 100000 population
+x,percent,fraction,percent,1,NA,Percentage 0-100
+x,period,time_interval,period,NA,NA,Ordered surveillance period (e.g. 4-week or monthly; see figure)
+x,reciprocal dilution,antibody_titer,reciprocal_dilution,1,NA,Reciprocal serum dilution titer
+x,reciprocal_dilution,antibody_titer,reciprocal_dilution,1,NA,Reciprocal serum dilution titer
+x,reciprocal_titer,antibody_titer,reciprocal_dilution,1,NA,Reciprocal neutralization titer
+x,region,category_geo,region,NA,NA,Geographic region category
+x,semester,time_interval,month,6,NA,Half-year (6-month) semester
+x,serum_dot_index,index_ordinal,subject_index,1,NA,Ordered individual serum dot index
+x,subject_rank_left_to_right,index_ordinal,subject_index,1,NA,Ordered subject rank
+x,substitutions_per_site,genetic_distance,substitutions_per_site,1,NA,Nucleotide substitutions per site
+x,typing_cell,category,typing_cell,NA,NA,Ordered typing/assay cell index
+x,visit,time_ordinal,visit,1,NA,Sequential study visit number
+x,week,time_interval,week,1,NA,Epidemiological week index or duration
+x,weeks,time_interval,week,1,NA,Epidemiological weeks
+x,year,time_calendar,year,1,NA,Calendar year or age in years (see x_variable)
+x,year_since_1900,time_calendar,year_since_1900,1,NA,Calendar year minus 1900
+x,years,time_age_or_duration_years,year,1,NA,"Age, elapsed duration, or calendar year (see x_variable)"
+x,years except <6m.,age_years,year,1,NA,Age in years with <6m bin at origin
+x,yr,age_years,year,1,NA,Age in years (gate x_value*scale_factor on x_scale='linear')
+y,100000 doses,vaccine_doses,doses,100000,NA,Vaccine doses in units of 100000
+y,10^5 doses,vaccine_doses,doses,100000,NA,Vaccine doses in units of 10^5
+y,50-Ct/ml/10,viral_load_transformed,50_minus_ct_per_ml_div10,NA,NA,qRT-PCR sewage signal transform (50-Ct/ml/10); nonlinear
+y,cases,count,cases,1,NA,Case count
+y,cases per 100000 population,incidence_rate,cases_per_100k,1,population_100k,Incidence per 100000 population
+y,cases_per_100000,incidence_rate,cases_per_100k,1,population_100k,Incidence per 100000 population
+y,cases_per_100k,incidence_rate,cases_per_100k,1,population_100k,Incidence per 100000 population
+y,cases_per_10m_doses,vapp_risk_rate,cases_per_1m_doses,0.1,doses_1m,Cases per 10 million vaccine doses
+y,cases_per_day,count_rate,cases_per_day,1,day,Cases per day
+y,cases_per_million,incidence_rate,cases_per_100k,0.1,population_100k,Cases per 1 million population
+y,cell,count,cell_count,1,NA,Binary or integer heatmap matrix cell value
+y,children,count,persons,1,NA,Count of children
+y,count,count,count,1,NA,Generic discrete count
+y,deaths,count,deaths,1,NA,Death count
+y,deaths_per_1000_live_births,mortality_rate,deaths_per_1000_live_births,1,live_births_1k,Infant mortality per 1000 live births
+y,deg_C,temperature,deg_C,1,NA,Degrees Celsius (e.g. rct40 assay)
+y,doses,vaccine_doses,doses,1,NA,Number of vaccine doses
+y,doses/child,vaccine_coverage,doses_per_child,1,child,Mean doses per child
+y,index,index_ordinal,index,NA,NA,Dimensionless assay or composite index
+y,log10 PFU/L,viral_load_transformed,log10_pfu_per_l,NA,NA,Log10 plaque-forming units per liter; nonlinear
+y,log10_reciprocal_titer,antibody_titer,log10_reciprocal_titer,NA,NA,Log10 reciprocal neutralization titer; nonlinear
+y,log2_titer,antibody_titer,log2_titer,NA,NA,Log2 neutralization titer; nonlinear
+y,mean_monthly_cases,count_rate,cases_per_month,1,month,Multi-year mean monthly case count (non-integer)
+y,million doses,vaccine_doses,doses,1000000,NA,Vaccine doses in millions
+y,million_doses,vaccine_doses,doses,1000000,NA,Vaccine doses in millions
+y,neg_log10_dilution,viral_load_transformed,neg_log10_dilution,NA,NA,Negative log10 fecal virus dilution endpoint; nonlinear
+y,odds_ratio,effect_estimate,odds_ratio,1,NA,Dimensionless odds ratio
+y,ordinal index,index_ordinal,ordinal_index,1,NA,Categorical row ordinal position (e.g. site swimlane)
+y,"per 100,000",incidence_rate,cases_per_100k,1,population_100k,Rate per 100000 population
+y,per 10000 children under five,incidence_rate,cases_per_100k_u5,10,children_under_5_100k,Rate per 10000 children under 5
+y,per 100000,incidence_rate,cases_per_100k,1,population_100k,Rate per 100000 population
+y,per 100000 children,incidence_rate,cases_per_100k_children,1,children_100k,Rate per 100000 children
+y,per 100000 children under 5,incidence_rate,cases_per_100k_u5,1,children_under_5_100k,Rate per 100000 children under 5
+y,per_10000,incidence_rate,cases_per_100k,10,population_100k,Rate per 10000 population (check y_variable for incidence vs age-specific mortality)
+y,per_100000,incidence_rate,cases_per_100k,1,population_100k,Rate per 100000 population (check y_variable for incidence vs mortality)
+y,per_100000_population,incidence_rate,cases_per_100k,1,population_100k,Rate per 100000 population
+y,percent,fraction,percent,1,NA,Percentage 0-100
+y,percent_srr,relative_response,percent_srr,1,NA,Percent specific relative response (MLC assay; can exceed 100)
+y,proportion,fraction,percent,100,NA,Fraction 0-1 scaled by 100 to percent
+y,ratio,ratio,ratio,1,NA,Dimensionless ratio
+y,reciprocal_dilution,antibody_titer,reciprocal_dilution,1,NA,Reciprocal serum dilution titer
+y,reciprocal_titer,antibody_titer,reciprocal_dilution,1,NA,Reciprocal neutralization titer
+y,specimens,count,specimens,1,NA,Count of specimens
+y,states,count,jurisdictions,1,NA,Count of states/jurisdictions
+y,substitutions_per_site,genetic_distance,substitutions_per_site,1,NA,Nucleotide substitutions per site
+y,synonymous_substitutions_per_synonymous_site,genetic_distance,ds_per_site,1,NA,Synonymous substitutions per synonymous site (dS)
+y,thousands,count,count,1000,NA,Count in thousands
+y,titer_steps,antibody_titer,titer_step,NA,NA,Log dilution steps (2-fold or 4-fold; nonlinear)

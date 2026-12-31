@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "NL_Oostvogel1993_NTvG_ViroSero1992",
   "pdf_sha256": "aee49a8070e15649275a1b47b88ef080b0169c351c6b71bfd1174a5e4d17c015",
   "pdf_page_count": 3,
@@ -82,7 +82,9 @@
       "sampling_design_note": "Rotterdam 1989 routine immunization seroevaluation; text states 54 in one sentence and 28 in another; Table totals n=28.",
       "is_primary_extract": "TRUE",
       "locator": "p.1405 (PDF p.2); p.1406 (PDF p.3),Table",
-      "notes": "All 28/28 sera had log2 titer >= 4 (range 4 to 14) against PV3/16260/NET 92."
+      "notes": "All 28/28 sera had log2 titer >= 4 (range 4 to 14) against PV3/16260/NET 92.",
+      "obs_year_start": 1989,
+      "obs_year_end": 1989
     },
     {
       "sero_id": "nl92o93_14m_epi_gmt",
@@ -105,7 +107,9 @@
       "extra": {
         "mean_log2_titer": 10.357
       },
-      "notes": "Computed from exact printed Table column marginals (2^10.357 = 1311.6). Demoted to nested_subcohort to avoid double-counting n=28."
+      "notes": "Computed from exact printed Table column marginals (2^10.357 = 1311.6). Demoted to nested_subcohort to avoid double-counting n=28.",
+      "obs_year_start": 1989,
+      "obs_year_end": 1989
     },
     {
       "sero_id": "nl92o93_14m_saukett_ge8",
@@ -126,7 +130,9 @@
       "sampling_design_note": "Paired Saukett antigen test on same 28 sera as nl92o93_14m_epi_ge8.",
       "is_primary_extract": "FALSE",
       "locator": "p.1406 (PDF p.3),Table",
-      "notes": "Paired vaccine-strain comparator; demoted per multi-antigen rule. Range log2 5 to 14."
+      "notes": "Paired vaccine-strain comparator; demoted per multi-antigen rule. Range log2 5 to 14.",
+      "obs_year_start": 1989,
+      "obs_year_end": 1989
     },
     {
       "sero_id": "nl92o93_14m_saukett_gmt",
@@ -149,7 +155,9 @@
       "extra": {
         "mean_log2_titer": 9.714
       },
-      "notes": "Computed from exact printed Table row marginals (2^9.714 = 840.0)."
+      "notes": "Computed from exact printed Table row marginals (2^9.714 = 840.0).",
+      "obs_year_start": 1989,
+      "obs_year_end": 1989
     },
     {
       "sero_id": "nl92o93_9y_epi_ge8",
@@ -170,7 +178,9 @@
       "sampling_design_note": "Rotterdam 1989 routine immunization seroevaluation; text states 243 sera in one sentence and 214 in another; Table totals n=214.",
       "is_primary_extract": "TRUE",
       "locator": "p.1405 (PDF p.2); p.1406 (PDF p.3),Table",
-      "notes": "Column marginals log2>=3 sum to 208/214 (97.2%); 6/214 (2.8%) were <1:8 (3 at log2=0, 0 at log2=1, 3 at log2=2). See discrepancy nl92o93_disc_9yr_lt8."
+      "notes": "Column marginals log2>=3 sum to 208/214 (97.2%); 6/214 (2.8%) were <1:8 (3 at log2=0, 0 at log2=1, 3 at log2=2). See discrepancy nl92o93_disc_9yr_lt8.",
+      "obs_year_start": 1989,
+      "obs_year_end": 1989
     },
     {
       "sero_id": "nl92o93_9y_epi_lt8",
@@ -190,7 +200,9 @@
       "n_tested": 214,
       "is_primary_extract": "FALSE",
       "locator": "p.1406 (PDF p.3),Table",
-      "notes": "Complement of nl92o93_9y_epi_ge8: 3 sera at log2=0 and 3 sera at log2=2. Text erroneously states 3/214."
+      "notes": "Complement of nl92o93_9y_epi_ge8: 3 sera at log2=0 and 3 sera at log2=2. Text erroneously states 3/214.",
+      "obs_year_start": 1989,
+      "obs_year_end": 1989
     },
     {
       "sero_id": "nl92o93_9y_epi_gmt",
@@ -213,7 +225,9 @@
       "extra": {
         "mean_log2_titer": 7.916
       },
-      "notes": "Computed from exact printed Table column marginals (2^7.916 = 241.5)."
+      "notes": "Computed from exact printed Table column marginals (2^7.916 = 241.5).",
+      "obs_year_start": 1989,
+      "obs_year_end": 1989
     },
     {
       "sero_id": "nl92o93_9y_saukett_ge8",
@@ -234,7 +248,9 @@
       "sampling_design_note": "Paired Saukett antigen test on same 214 sera as nl92o93_9y_epi_ge8.",
       "is_primary_extract": "FALSE",
       "locator": "p.1406 (PDF p.3),Table",
-      "notes": "Paired vaccine-strain comparator; demoted per multi-antigen rule. 2/214 (0.9%) at log2=0."
+      "notes": "Paired vaccine-strain comparator; demoted per multi-antigen rule. 2/214 (0.9%) at log2=0.",
+      "obs_year_start": 1989,
+      "obs_year_end": 1989
     },
     {
       "sero_id": "nl92o93_9y_saukett_gmt",
@@ -257,7 +273,9 @@
       "extra": {
         "mean_log2_titer": 7.673
       },
-      "notes": "Computed from exact printed Table row marginals (2^7.673 = 204.1)."
+      "notes": "Computed from exact printed Table row marginals (2^7.673 = 204.1).",
+      "obs_year_start": 1989,
+      "obs_year_end": 1989
     }
   ],
   "virological_surveillance_and_shedding": [

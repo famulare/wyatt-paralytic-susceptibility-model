@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "alexander_2004_us_policy_jama",
   "pdf_sha256": "3814c6d1122e86bdd31d96048ad25a256e44d55486126d6ec51355b5b99d74fd",
   "pdf_page_count": 6,
@@ -585,7 +585,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1700,Table 4",
-      "notes": "Mean 6.6/yr. Sporadic 32 (18 recip, 11 contact, 3 comm-acq); PID 14 (12 recip, 2 contact). Fig 2 annual: 1990=8, 1991=9, 1992=6, 1993=4, 1994=8, 1995=7, 1996=4 (sum 46)."
+      "notes": "Mean 6.6/yr. Sporadic 32 (18 recip, 11 contact, 3 comm-acq); PID 14 (12 recip, 2 contact). Fig 2 annual: 1990=8, 1991=9, 1992=6, 1993=4, 1994=8, 1995=7, 1996=4 (sum 46).",
+      "obs_year_start": 1990,
+      "obs_year_end": 1996
     },
     {
       "obs_id": "ax04_t4_1997",
@@ -605,7 +607,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.1699-1700,Table 4",
-      "notes": "Sporadic 5 (4 recip, 1 contact); PID 2 (text p.1699 says 2 PID recipients, Table 4 places 2 in PID contact row; see disc_ax04_t4_pid_1997)."
+      "notes": "Sporadic 5 (4 recip, 1 contact); PID 2 (text p.1699 says 2 PID recipients, Table 4 places 2 in PID contact row; see disc_ax04_t4_pid_1997).",
+      "obs_year_start": 1997,
+      "obs_year_end": 1997
     },
     {
       "obs_id": "ax04_t4_1998_99",
@@ -625,7 +629,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.1699-1700,Table 4",
-      "notes": "Mean 3.0/yr (1998=3, 1999=3); 54.3% reduction vs 1990-1996. Sporadic 6 (5 recip, 1 contact, 0 comm-acq); PID 0. Zero cases followed IPV-OPV or all-IPV schedule."
+      "notes": "Mean 3.0/yr (1998=3, 1999=3); 54.3% reduction vs 1990-1996. Sporadic 6 (5 recip, 1 contact, 0 comm-acq); PID 0. Zero cases followed IPV-OPV or all-IPV schedule.",
+      "obs_year_start": 1998,
+      "obs_year_end": 1999
     },
     {
       "obs_id": "ax04_t3_spor_contact_all",
@@ -1066,7 +1072,9 @@
       },
       "x_value": 1961,
       "n_represented": 2,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_002",
@@ -1100,7 +1108,9 @@
       },
       "x_value": 1962,
       "n_represented": 25,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_003",
@@ -1134,7 +1144,9 @@
       },
       "x_value": 1963,
       "n_represented": 18,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_004",
@@ -1168,7 +1180,9 @@
       },
       "x_value": 1964,
       "n_represented": 12,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_005",
@@ -1202,7 +1216,9 @@
       },
       "x_value": 1965,
       "n_represented": 7,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_006",
@@ -1236,7 +1252,9 @@
       },
       "x_value": 1966,
       "n_represented": 9,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_007",
@@ -1270,7 +1288,9 @@
       },
       "x_value": 1967,
       "n_represented": 7,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_008",
@@ -1304,7 +1324,9 @@
       },
       "x_value": 1968,
       "n_represented": 6,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_009",
@@ -1338,7 +1360,9 @@
       },
       "x_value": 1969,
       "n_represented": 5,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_010",
@@ -1372,7 +1396,9 @@
       },
       "x_value": 1970,
       "n_represented": 1,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_011",
@@ -1406,7 +1432,9 @@
       },
       "x_value": 1971,
       "n_represented": 11,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_012",
@@ -1440,7 +1468,9 @@
       },
       "x_value": 1972,
       "n_represented": 10,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_013",
@@ -1474,7 +1504,9 @@
       },
       "x_value": 1973,
       "n_represented": 9,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_014",
@@ -1508,7 +1540,9 @@
       },
       "x_value": 1974,
       "n_represented": 4,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_015",
@@ -1542,7 +1576,9 @@
       },
       "x_value": 1975,
       "n_represented": 8,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_016",
@@ -1576,7 +1612,9 @@
       },
       "x_value": 1976,
       "n_represented": 7,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_017",
@@ -1610,7 +1648,9 @@
       },
       "x_value": 1977,
       "n_represented": 15,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_018",
@@ -1644,7 +1684,9 @@
       },
       "x_value": 1978,
       "n_represented": 7,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_019",
@@ -1678,7 +1720,9 @@
       },
       "x_value": 1979,
       "n_represented": 12,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_020",
@@ -1712,7 +1756,9 @@
       },
       "x_value": 1980,
       "n_represented": 6,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_021",
@@ -1746,7 +1792,9 @@
       },
       "x_value": 1981,
       "n_represented": 10,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_022",
@@ -1780,7 +1828,9 @@
       },
       "x_value": 1982,
       "n_represented": 12,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_023",
@@ -1814,7 +1864,9 @@
       },
       "x_value": 1983,
       "n_represented": 13,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_024",
@@ -1848,7 +1900,9 @@
       },
       "x_value": 1984,
       "n_represented": 8,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_025",
@@ -1882,7 +1936,9 @@
       },
       "x_value": 1985,
       "n_represented": 7,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_026",
@@ -1916,7 +1972,9 @@
       },
       "x_value": 1986,
       "n_represented": 9,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_027",
@@ -1950,7 +2008,9 @@
       },
       "x_value": 1987,
       "n_represented": 9,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_028",
@@ -1984,7 +2044,9 @@
       },
       "x_value": 1988,
       "n_represented": 9,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_029",
@@ -2018,7 +2080,9 @@
       },
       "x_value": 1989,
       "n_represented": 11,
-      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages."
+      "notes": "Annual national aggregate. Earlier reports include exposure strata and earlier surveillance vintages.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_030",
@@ -2052,7 +2116,9 @@
       },
       "x_value": 1990,
       "n_represented": 6,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_031",
@@ -2086,7 +2152,9 @@
       },
       "x_value": 1991,
       "n_represented": 9,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_032",
@@ -2120,7 +2188,9 @@
       },
       "x_value": 1992,
       "n_represented": 6,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_033",
@@ -2154,7 +2224,9 @@
       },
       "x_value": 1993,
       "n_represented": 3,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_034",
@@ -2188,7 +2260,9 @@
       },
       "x_value": 1994,
       "n_represented": 8,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_035",
@@ -2222,7 +2296,9 @@
       },
       "x_value": 1995,
       "n_represented": 7,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_036",
@@ -2256,7 +2332,9 @@
       },
       "x_value": 1996,
       "n_represented": 7,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_037",
@@ -2290,7 +2368,9 @@
       },
       "x_value": 1997,
       "n_represented": 7,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_038",
@@ -2324,7 +2404,9 @@
       },
       "x_value": 1998,
       "n_represented": 3,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_039",
@@ -2358,7 +2440,9 @@
       },
       "x_value": 1999,
       "n_represented": 3,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_040",
@@ -2393,7 +2477,9 @@
       },
       "x_value": 2000,
       "n_represented": 0,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_041",
@@ -2428,7 +2514,9 @@
       },
       "x_value": 2001,
       "n_represented": 0,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_042",
@@ -2463,7 +2551,9 @@
       },
       "x_value": 2002,
       "n_represented": 0,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_VAPP_043",
@@ -2498,7 +2588,9 @@
       },
       "x_value": 2003,
       "n_represented": 0,
-      "notes": "Repeated in Fig. 2 at higher resolution."
+      "notes": "Repeated in Fig. 2 at higher resolution.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_001",
@@ -2531,7 +2623,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1964,
-      "n_represented": 104
+      "n_represented": 104,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_002",
@@ -2564,7 +2658,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1965,
-      "n_represented": 61
+      "n_represented": 61,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_003",
@@ -2597,7 +2693,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1966,
-      "n_represented": 102
+      "n_represented": 102,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_004",
@@ -2630,7 +2728,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1967,
-      "n_represented": 41
+      "n_represented": 41,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_005",
@@ -2663,7 +2763,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1968,
-      "n_represented": 48
+      "n_represented": 48,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_006",
@@ -2696,7 +2798,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1969,
-      "n_represented": 19
+      "n_represented": 19,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_007",
@@ -2729,7 +2833,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1970,
-      "n_represented": 32
+      "n_represented": 32,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_008",
@@ -2762,7 +2868,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1971,
-      "n_represented": 19
+      "n_represented": 19,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_009",
@@ -2795,7 +2903,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1972,
-      "n_represented": 22
+      "n_represented": 22,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_010",
@@ -2828,7 +2938,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1973,
-      "n_represented": 13
+      "n_represented": 13,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_011",
@@ -2861,7 +2973,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1974,
-      "n_represented": 5
+      "n_represented": 5,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_012",
@@ -2894,7 +3008,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1975,
-      "n_represented": 9
+      "n_represented": 9,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_013",
@@ -2927,7 +3043,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1976,
-      "n_represented": 8
+      "n_represented": 8,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_014",
@@ -2960,7 +3078,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1977,
-      "n_represented": 18
+      "n_represented": 18,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_015",
@@ -2993,7 +3113,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1978,
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_016",
@@ -3026,7 +3148,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1979,
-      "n_represented": 22
+      "n_represented": 22,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_017",
@@ -3059,7 +3183,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1980,
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_018",
@@ -3092,7 +3218,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1981,
-      "n_represented": 10
+      "n_represented": 10,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_019",
@@ -3125,7 +3253,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1982,
-      "n_represented": 12
+      "n_represented": 12,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_020",
@@ -3158,7 +3288,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1983,
-      "n_represented": 13
+      "n_represented": 13,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_021",
@@ -3191,7 +3323,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1984,
-      "n_represented": 8
+      "n_represented": 8,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_022",
@@ -3224,7 +3358,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1985,
-      "n_represented": 8
+      "n_represented": 8,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_023",
@@ -3257,7 +3393,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1986,
-      "n_represented": 10
+      "n_represented": 10,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_024",
@@ -3290,7 +3428,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1987,
-      "n_represented": 9
+      "n_represented": 9,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_025",
@@ -3323,7 +3463,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1988,
-      "n_represented": 9
+      "n_represented": 9,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_026",
@@ -3356,7 +3498,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1989,
-      "n_represented": 11
+      "n_represented": 11,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_027",
@@ -3389,7 +3533,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1990,
-      "n_represented": 6
+      "n_represented": 6,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_028",
@@ -3422,7 +3568,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1991,
-      "n_represented": 9
+      "n_represented": 9,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_029",
@@ -3455,7 +3603,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1992,
-      "n_represented": 6
+      "n_represented": 6,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_030",
@@ -3488,7 +3638,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1993,
-      "n_represented": 4
+      "n_represented": 4,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_031",
@@ -3521,7 +3673,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1994,
-      "n_represented": 8
+      "n_represented": 8,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_032",
@@ -3554,7 +3708,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1995,
-      "n_represented": 6
+      "n_represented": 6,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_033",
@@ -3587,7 +3743,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1996,
-      "n_represented": 5
+      "n_represented": 5,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_034",
@@ -3620,7 +3778,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1997,
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_035",
@@ -3653,7 +3813,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1998,
-      "n_represented": 3
+      "n_represented": 3,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_036",
@@ -3686,7 +3848,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1999,
-      "n_represented": 3
+      "n_represented": 3,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_037",
@@ -3720,7 +3884,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2000,
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_038",
@@ -3754,7 +3920,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2001,
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_039",
@@ -3788,7 +3956,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2002,
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_total_paralytic_040",
@@ -3822,7 +3992,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2003,
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_001",
@@ -3856,7 +4028,9 @@
       },
       "x_value": 1953,
       "n_represented": 18613,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_002",
@@ -3890,7 +4064,9 @@
       },
       "x_value": 1954,
       "n_represented": 18613,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_003",
@@ -3924,7 +4100,9 @@
       },
       "x_value": 1955,
       "n_represented": 14816,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_004",
@@ -3958,7 +4136,9 @@
       },
       "x_value": 1956,
       "n_represented": 7740,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_005",
@@ -3992,7 +4172,9 @@
       },
       "x_value": 1957,
       "n_represented": 3000,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_006",
@@ -4026,7 +4208,9 @@
       },
       "x_value": 1958,
       "n_represented": 3836,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_007",
@@ -4060,7 +4244,9 @@
       },
       "x_value": 1959,
       "n_represented": 6726,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_008",
@@ -4094,7 +4280,9 @@
       },
       "x_value": 1960,
       "n_represented": 3000,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_009",
@@ -4128,7 +4316,9 @@
       },
       "x_value": 1961,
       "n_represented": 1065,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_010",
@@ -4162,7 +4352,9 @@
       },
       "x_value": 1962,
       "n_represented": 848,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_011",
@@ -4196,7 +4388,9 @@
       },
       "x_value": 1963,
       "n_represented": 378,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_012",
@@ -4230,7 +4424,9 @@
       },
       "x_value": 1964,
       "n_represented": 111,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_013",
@@ -4264,7 +4460,9 @@
       },
       "x_value": 1965,
       "n_represented": 63,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_014",
@@ -4298,7 +4496,9 @@
       },
       "x_value": 1966,
       "n_represented": 111,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_015",
@@ -4332,7 +4532,9 @@
       },
       "x_value": 1967,
       "n_represented": 41,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_016",
@@ -4366,7 +4568,9 @@
       },
       "x_value": 1968,
       "n_represented": 63,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_017",
@@ -4400,7 +4604,9 @@
       },
       "x_value": 1969,
       "n_represented": 18,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_018",
@@ -4434,7 +4640,9 @@
       },
       "x_value": 1970,
       "n_represented": 34,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_019",
@@ -4468,7 +4676,9 @@
       },
       "x_value": 1971,
       "n_represented": 18,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_020",
@@ -4502,7 +4712,9 @@
       },
       "x_value": 1972,
       "n_represented": 34,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_021",
@@ -4536,7 +4748,9 @@
       },
       "x_value": 1973,
       "n_represented": 8,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_022",
@@ -4570,7 +4784,9 @@
       },
       "x_value": 1974,
       "n_represented": 8,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_023",
@@ -4604,7 +4820,9 @@
       },
       "x_value": 1975,
       "n_represented": 8,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_024",
@@ -4638,7 +4856,9 @@
       },
       "x_value": 1976,
       "n_represented": 12,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_025",
@@ -4672,7 +4892,9 @@
       },
       "x_value": 1977,
       "n_represented": 18,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_026",
@@ -4706,7 +4928,9 @@
       },
       "x_value": 1978,
       "n_represented": 10,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_027",
@@ -4740,7 +4964,9 @@
       },
       "x_value": 1979,
       "n_represented": 26,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_028",
@@ -4774,7 +5000,9 @@
       },
       "x_value": 1980,
       "n_represented": 8,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_029",
@@ -4808,7 +5036,9 @@
       },
       "x_value": 1981,
       "n_represented": 10,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_030",
@@ -4842,7 +5072,9 @@
       },
       "x_value": 1982,
       "n_represented": 12,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_031",
@@ -4876,7 +5108,9 @@
       },
       "x_value": 1983,
       "n_represented": 15,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_032",
@@ -4910,7 +5144,9 @@
       },
       "x_value": 1984,
       "n_represented": 10,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_033",
@@ -4944,7 +5180,9 @@
       },
       "x_value": 1985,
       "n_represented": 8,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_034",
@@ -4978,7 +5216,9 @@
       },
       "x_value": 1986,
       "n_represented": 10,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_035",
@@ -5012,7 +5252,9 @@
       },
       "x_value": 1987,
       "n_represented": 10,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_036",
@@ -5046,7 +5288,9 @@
       },
       "x_value": 1988,
       "n_represented": 10,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_037",
@@ -5080,7 +5324,9 @@
       },
       "x_value": 1989,
       "n_represented": 12,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_038",
@@ -5114,7 +5360,9 @@
       },
       "x_value": 1990,
       "n_represented": 7,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_039",
@@ -5148,7 +5396,9 @@
       },
       "x_value": 1991,
       "n_represented": 10,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_040",
@@ -5182,7 +5432,9 @@
       },
       "x_value": 1992,
       "n_represented": 6,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_041",
@@ -5216,7 +5468,9 @@
       },
       "x_value": 1993,
       "n_represented": 3,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_042",
@@ -5250,7 +5504,9 @@
       },
       "x_value": 1994,
       "n_represented": 8,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_043",
@@ -5284,7 +5540,9 @@
       },
       "x_value": 1995,
       "n_represented": 8,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_044",
@@ -5318,7 +5576,9 @@
       },
       "x_value": 1996,
       "n_represented": 8,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_045",
@@ -5352,7 +5612,9 @@
       },
       "x_value": 1997,
       "n_represented": 8,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_046",
@@ -5386,7 +5648,9 @@
       },
       "x_value": 1998,
       "n_represented": 3,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_047",
@@ -5420,7 +5684,9 @@
       },
       "x_value": 1999,
       "n_represented": 3,
-      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text."
+      "notes": "Log inset. 1955 excludes IPV-associated VAPP. Main panel preferred from 1964. Log floor for 2000-03 represents zero per text.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_048",
@@ -5455,7 +5721,9 @@
       },
       "x_value": 2000,
       "n_represented": 0,
-      "notes": "Zero confirmed in text and main panel. Inset draws these years at the log-axis floor (1), which cannot encode zero."
+      "notes": "Zero confirmed in text and main panel. Inset draws these years at the log-axis floor (1), which cannot encode zero.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_049",
@@ -5490,7 +5758,9 @@
       },
       "x_value": 2001,
       "n_represented": 0,
-      "notes": "Zero confirmed in text and main panel. Inset draws these years at the log-axis floor (1), which cannot encode zero."
+      "notes": "Zero confirmed in text and main panel. Inset draws these years at the log-axis floor (1), which cannot encode zero.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_050",
@@ -5525,7 +5795,9 @@
       },
       "x_value": 2002,
       "n_represented": 0,
-      "notes": "Zero confirmed in text and main panel. Inset draws these years at the log-axis floor (1), which cannot encode zero."
+      "notes": "Zero confirmed in text and main panel. Inset draws these years at the log-axis floor (1), which cannot encode zero.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f1_inset_total_paralytic_051",
@@ -5560,7 +5832,9 @@
       },
       "x_value": 2003,
       "n_represented": 0,
-      "notes": "Zero confirmed in text and main panel. Inset draws these years at the log-axis floor (1), which cannot encode zero."
+      "notes": "Zero confirmed in text and main panel. Inset draws these years at the log-axis floor (1), which cannot encode zero.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_001",
@@ -5593,7 +5867,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1990,
-      "n_represented": 6
+      "n_represented": 6,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_002",
@@ -5626,7 +5902,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1991,
-      "n_represented": 9
+      "n_represented": 9,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_003",
@@ -5659,7 +5937,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1992,
-      "n_represented": 6
+      "n_represented": 6,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_004",
@@ -5692,7 +5972,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1993,
-      "n_represented": 3
+      "n_represented": 3,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_005",
@@ -5725,7 +6007,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1994,
-      "n_represented": 8
+      "n_represented": 8,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_006",
@@ -5758,7 +6042,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1995,
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_007",
@@ -5791,7 +6077,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1996,
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_008",
@@ -5824,7 +6112,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1997,
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_009",
@@ -5857,7 +6147,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1998,
-      "n_represented": 3
+      "n_represented": 3,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_010",
@@ -5890,7 +6182,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1999,
-      "n_represented": 3
+      "n_represented": 3,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_011",
@@ -5924,7 +6218,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2000,
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_012",
@@ -5958,7 +6254,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2001,
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_013",
@@ -5992,7 +6290,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2002,
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_VAPP_014",
@@ -6026,7 +6326,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2003,
-      "n_represented": 0
+      "n_represented": 0,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_001",
@@ -6059,7 +6361,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1990,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_002",
@@ -6092,7 +6396,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1991,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_003",
@@ -6125,7 +6431,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1992,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_004",
@@ -6158,7 +6466,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1993,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_005",
@@ -6191,7 +6501,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1994,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_006",
@@ -6224,7 +6536,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1995,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_007",
@@ -6257,7 +6571,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1996,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_008",
@@ -6290,7 +6606,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1997,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_009",
@@ -6323,7 +6641,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1998,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_010",
@@ -6356,7 +6676,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1999,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_011",
@@ -6390,7 +6712,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2000,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_012",
@@ -6424,7 +6748,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2001,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_013",
@@ -6458,7 +6784,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2002,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "ax04_f2_OPV_distributed_014",
@@ -6492,7 +6820,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2003,
-      "notes": "Right axis."
+      "notes": "Right axis.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     }
   ]
 }

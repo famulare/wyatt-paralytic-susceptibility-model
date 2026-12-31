@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "rantala1989_finland_opv_csf",
   "pdf_sha256": "0f529d81de62a4c56267bd67c9abd41e3376a52285322b177f88c8eb9ae67249",
   "pdf_page_count": 4,
@@ -85,7 +85,9 @@
       "reported_rate_per_100k": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "p.175 (PDF p.3)",
-      "notes": "Zero vaccine-associated paralytic poliomyelitis cases reported during campaign covering ~5 million persons (citing Hovi et al. 1986 ref 2)."
+      "notes": "Zero vaccine-associated paralytic poliomyelitis cases reported during campaign covering ~5 million persons (citing Hovi et al. 1986 ref 2).",
+      "obs_year_start": 1985,
+      "obs_year_end": 1985
     },
     {
       "obs_id": "rant89_1985_opv_nonparalytic_csf",
@@ -107,7 +109,9 @@
       "denominator_type": "opv_recipients_vaccinated",
       "is_primary_extract": "TRUE",
       "locator": "p.175 (PDF p.3)",
-      "notes": "Only reported complication of the ~5 million-person campaign; exact case rate ~0.02 per 100,000 recipients (not printed). Non-paralytic meningitis-like presentation with CSF PV3 isolation."
+      "notes": "Only reported complication of the ~5 million-person campaign; exact case rate ~0.02 per 100,000 recipients (not printed). Non-paralytic meningitis-like presentation with CSF PV3 isolation.",
+      "obs_year_start": 1985,
+      "obs_year_end": 1985
     },
     {
       "obs_id": "rant89_1984_wpv3_paralytic_cited",
@@ -126,7 +130,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "FALSE",
       "locator": "p.173 (PDF p.1)",
-      "notes": "Non-canonical secondary citation from Hovi et al. 1986 (Lancet 1986;1:1427-32)."
+      "notes": "Non-canonical secondary citation from Hovi et al. 1986 (Lancet 1986;1:1427-32).",
+      "obs_year_start": 1984,
+      "obs_year_end": 1984
     },
     {
       "obs_id": "rant89_1984_wpv3_nonparalytic_cited",
@@ -145,7 +151,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "FALSE",
       "locator": "p.173 (PDF p.1)",
-      "notes": "Non-canonical secondary citation from Hovi et al. 1986 (Lancet 1986;1:1427-32)."
+      "notes": "Non-canonical secondary citation from Hovi et al. 1986 (Lancet 1986;1:1427-32).",
+      "obs_year_start": 1984,
+      "obs_year_end": 1984
     }
   ],
   "human_serology": [

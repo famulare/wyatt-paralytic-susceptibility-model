@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "jenkins_2010_nigeria_nejm",
   "pdf_sha256": "af389050471d619ebe5b232a00149f3bede27d34b0c6ed6200c0b06cee7ba31b",
   "pdf_page_count": 10,
@@ -795,7 +795,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.8",
-      "notes": "Text p.8 reports 138 cVDPV2 cases Jan to Jun 2009 (vs 10 cases Jul to Dec 2009 after May and Aug 2009 tOPV SIAs)."
+      "notes": "Text p.8 reports 138 cVDPV2 cases Jan to Jun 2009 (vs 10 cases Jul to Dec 2009 after May and Aug 2009 tOPV SIAs).",
+      "obs_year_start": 2009,
+      "obs_year_end": 2009
     },
     {
       "obs_id": "jk_cvdpv2_2009_h2",
@@ -816,7 +818,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.8",
-      "notes": "Post-study-window count noted in Discussion p.8: 10 cVDPV2 cases Jul to Dec 2009 (vs 138 Jan to Jun 2009)."
+      "notes": "Post-study-window count noted in Discussion p.8: 10 cVDPV2 cases Jul to Dec 2009 (vs 138 Jan to Jun 2009).",
+      "obs_year_start": 2009,
+      "obs_year_end": 2009
     }
   ],
   "human_serology": [],

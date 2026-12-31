@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Deterministic compiler and fail-closed validator for the Polio Phenotype Atlas
-kernel (v2.0).
+kernel (v2.5).
 
 Single source of truth:
   - schema/atlas_schema.json          (declarative relational spec)
@@ -37,6 +37,10 @@ from collections import Counter, defaultdict
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCHEMA_PATH = os.path.join(REPO_ROOT, "schema", "atlas_schema.json")
 JSON_SCHEMA_OUT = os.path.join(REPO_ROOT, "schema", "extraction.schema.json")
+UNIT_NORM_PATH = os.path.join(REPO_ROOT, "schema", "unit_normalization.csv")
+SEROTYPE_NORM_PATH = os.path.join(REPO_ROOT, "schema", "serotype_normalization.csv")
+UNIT_NORM_COLS = ["axis", "raw_unit", "dimension", "canonical_unit", "scale_factor", "denominator_basis", "notes"]
+SEROTYPE_NORM_COLS = ["raw_serotype", "pv1", "pv2", "pv3", "regime_tags", "is_untyped_or_mixed", "context_note"]
 REGISTRY_PATH = os.path.join(REPO_ROOT, "sources", "source_registry.csv")
 UNITS_PATH = os.path.join(REPO_ROOT, "sources", "evidence_units.csv")
 AUDIT_PATH = os.path.join(REPO_ROOT, "sources", "paper_triage_audit.csv")
@@ -257,7 +261,76 @@ def validate_dfp_series(errors: list[str], rows: list[dict[str, str]]) -> None:
             )
 
 
-def check_sqlite_parity(spec: dict, tables: dict[str, list[dict[str, str]]], sqlite_path: str) -> list[str]:
+def load_dim_tables(errors: list[str]) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
+    """Load and validate schema/unit_normalization.csv and schema/serotype_normalization.csv."""
+    unit_rows: list[dict[str, str]] = []
+    sero_rows: list[dict[str, str]] = []
+
+    if not os.path.exists(UNIT_NORM_PATH):
+        errors.append("schema/unit_normalization.csv: missing required mapping file")
+    else:
+        raw = open(UNIT_NORM_PATH, "rb").read()
+        text = check_hygiene_text(errors, "schema/unit_normalization.csv", raw)
+        if text is not None:
+            reader = csv.DictReader(io.StringIO(text))
+            if list(reader.fieldnames or []) != UNIT_NORM_COLS:
+                errors.append(f"schema/unit_normalization.csv: header mismatch {reader.fieldnames} != {UNIT_NORM_COLS}")
+            seen_u: set[tuple[str, str]] = set()
+            for i, r in enumerate(reader, 2):
+                axis, ru = r["axis"].strip(), r["raw_unit"].strip()
+                if axis not in {"x", "y"} or not ru:
+                    errors.append(f"schema/unit_normalization.csv:{i}: invalid axis/raw_unit ({axis!r}, {ru!r})")
+                    continue
+                if (axis, ru) in seen_u:
+                    errors.append(f"schema/unit_normalization.csv:{i}: duplicate key ({axis!r}, {ru!r})")
+                    continue
+                seen_u.add((axis, ru))
+                sf = r["scale_factor"].strip()
+                if sf != "NA":
+                    try:
+                        sfv = float(sf)
+                        if not math.isfinite(sfv) or sfv <= 0:
+                            errors.append(f"schema/unit_normalization.csv:{i}: scale_factor must be positive finite or NA, got {sf!r}")
+                    except ValueError:
+                        errors.append(f"schema/unit_normalization.csv:{i}: invalid scale_factor {sf!r}")
+                unit_rows.append({k: r[k] for k in UNIT_NORM_COLS})
+
+    if not os.path.exists(SEROTYPE_NORM_PATH):
+        errors.append("schema/serotype_normalization.csv: missing required mapping file")
+    else:
+        raw = open(SEROTYPE_NORM_PATH, "rb").read()
+        text = check_hygiene_text(errors, "schema/serotype_normalization.csv", raw)
+        if text is not None:
+            reader = csv.DictReader(io.StringIO(text))
+            if list(reader.fieldnames or []) != SEROTYPE_NORM_COLS:
+                errors.append(f"schema/serotype_normalization.csv: header mismatch {reader.fieldnames} != {SEROTYPE_NORM_COLS}")
+            seen_s: set[str] = set()
+            for i, r in enumerate(reader, 2):
+                rs = r["raw_serotype"]
+                if not rs.strip():
+                    errors.append(f"schema/serotype_normalization.csv:{i}: empty raw_serotype")
+                    continue
+                if rs in seen_s:
+                    errors.append(f"schema/serotype_normalization.csv:{i}: duplicate raw_serotype {rs!r}")
+                    continue
+                seen_s.add(rs)
+                for bcol in ("pv1", "pv2", "pv3"):
+                    if r[bcol] not in {"0", "1"}:
+                        errors.append(f"schema/serotype_normalization.csv:{i}: {bcol} must be 0 or 1, got {r[bcol]!r}")
+                if r["is_untyped_or_mixed"] not in {"TRUE", "FALSE"}:
+                    errors.append(f"schema/serotype_normalization.csv:{i}: invalid is_untyped_or_mixed {r['is_untyped_or_mixed']!r}")
+                sero_rows.append({k: r[k] for k in SEROTYPE_NORM_COLS})
+
+    return unit_rows, sero_rows
+
+
+def check_sqlite_parity(
+    spec: dict,
+    tables: dict[str, list[dict[str, str]]],
+    sqlite_path: str,
+    dim_units: list[dict[str, str]] | None = None,
+    dim_serotypes: list[dict[str, str]] | None = None,
+) -> list[str]:
     """Read-only parity check of an existing SQLite DB against compiled tables."""
     errs: list[str] = []
     if not os.path.exists(sqlite_path):
@@ -278,6 +351,14 @@ def check_sqlite_parity(spec: dict, tables: dict[str, list[dict[str, str]]], sql
             actual = conn.execute(f'SELECT COUNT(*) FROM "{tname}"').fetchone()[0]
             if actual != expected:
                 errs.append(f"SQLite table {tname}: row count {actual} != compiled {expected}")
+        if dim_units is not None:
+            actual_u = conn.execute('SELECT COUNT(*) FROM "dim_units"').fetchone()[0]
+            if actual_u != len(dim_units):
+                errs.append(f"SQLite table dim_units: row count {actual_u} != {len(dim_units)}")
+        if dim_serotypes is not None:
+            actual_s = conn.execute('SELECT COUNT(*) FROM "dim_serotypes"').fetchone()[0]
+            if actual_s != len(dim_serotypes):
+                errs.append(f"SQLite table dim_serotypes: row count {actual_s} != {len(dim_serotypes)}")
         for vname in spec.get("sqlite_views", {}):
             try:
                 conn.execute(f'SELECT COUNT(*) FROM "{vname}"').fetchone()
@@ -337,7 +418,9 @@ def generate_json_schema(spec: dict) -> bytes:
         if ctype == "iso3":
             return {"type": "string", "pattern": "^[A-Z]{3}$"}
         if ctype == "int_year":
-            return {"type": "integer", "minimum": 1850, "maximum": 2030}
+            if req:
+                return {"type": "integer", "minimum": 1850, "maximum": 2030}
+            return {"anyOf": [{"type": "integer", "minimum": 1850, "maximum": 2030}, {"const": "NA"}]}
         if ctype == "int_nonneg":
             if req:
                 return {"type": "integer", "minimum": 0}
@@ -932,6 +1015,9 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                 lo, hi = parse_float(r["age_min_yr"]), parse_float(r["age_max_yr"])
                 if lo is not None and hi is not None and lo > hi:
                     errors.append(f"{ctx}: age_min_yr ({lo}) > age_max_yr ({hi})")
+                oys, oye = parse_float(r.get("obs_year_start", "NA")), parse_float(r.get("obs_year_end", "NA"))
+                if oys is not None and oye is not None and oys > oye:
+                    errors.append(f"{ctx}: obs_year_start ({int(oys)}) > obs_year_end ({int(oye)})")
             if tname == "human_clinical_rates":
                 c_n, d_n = parse_float(r["cases_n"]), parse_float(r["deaths_n"])
                 den = parse_float(r["denominator_value"])
@@ -1008,6 +1094,24 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                         errors.append(f"{ctx}.{fld}: forbidden local path pdfs/figure_qc detected")
 
     validate_dfp_series(errors, tables["digitized_figure_points"])
+
+    dim_units, dim_serotypes = load_dim_tables(errors)
+    unit_keys = {(u["axis"], u["raw_unit"]) for u in dim_units}
+    sero_keys = {s["raw_serotype"] for s in dim_serotypes}
+    if unit_keys:
+        missing_xu = sorted({r["x_unit"] for r in tables["digitized_figure_points"] if r["x_unit"] != "NA" and ("x", r["x_unit"]) not in unit_keys})
+        missing_yu = sorted({r["y_unit"] for r in tables["digitized_figure_points"] if r["y_unit"] != "NA" and ("y", r["y_unit"]) not in unit_keys})
+        if missing_xu:
+            errors.append(f"schema/unit_normalization.csv: missing x_unit mapping(s): {missing_xu[:20]}")
+        if missing_yu:
+            errors.append(f"schema/unit_normalization.csv: missing y_unit mapping(s): {missing_yu[:20]}")
+    if sero_keys:
+        missing_ds = sorted({r["dominant_serotypes"] for r in tables["study_settings"] if r["dominant_serotypes"] != "NA" and r["dominant_serotypes"] not in sero_keys})
+        missing_rs = sorted({r["serotypes"].strip() for r in registry_rows if r["serotypes"].strip() not in ("", "NA") and r["serotypes"].strip() not in sero_keys})
+        if missing_ds:
+            errors.append(f"schema/serotype_normalization.csv: missing dominant_serotypes mapping(s): {missing_ds[:20]}")
+        if missing_rs:
+            errors.append(f"schema/serotype_normalization.csv: missing registry serotypes mapping(s): {missing_rs[:20]}")
 
     # Hierarchy checks, cycle detection, and partition-aware sum reconciliation on human_clinical_rates
     obs_by_id = {r["obs_id"]: r for r in tables["human_clinical_rates"]}
@@ -1114,7 +1218,13 @@ def sqlite_type_for(col: dict) -> str:
     return "TEXT"
 
 
-def build_sqlite(spec: dict, tables: dict[str, list[dict[str, str]]], sqlite_path: str) -> None:
+def build_sqlite(
+    spec: dict,
+    tables: dict[str, list[dict[str, str]]],
+    sqlite_path: str,
+    dim_units: list[dict[str, str]] | None = None,
+    dim_serotypes: list[dict[str, str]] | None = None,
+) -> None:
     os.makedirs(os.path.dirname(os.path.abspath(sqlite_path)), exist_ok=True)
     tmp_path = sqlite_path + ".tmp"
     if os.path.exists(tmp_path):
@@ -1181,6 +1291,63 @@ def build_sqlite(spec: dict, tables: dict[str, list[dict[str, str]]], sqlite_pat
         ]:
             conn.execute(idx_sql)
 
+        # Dimension lookup tables (schema/*_normalization.csv)
+        conn.execute(
+            'CREATE TABLE "dim_units" ('
+            '"axis" TEXT NOT NULL, '
+            '"raw_unit" TEXT NOT NULL, '
+            '"dimension" TEXT NOT NULL, '
+            '"canonical_unit" TEXT NOT NULL, '
+            '"scale_factor" REAL, '
+            '"denominator_basis" TEXT, '
+            '"notes" TEXT, '
+            'PRIMARY KEY ("axis", "raw_unit")'
+            ');'
+        )
+        if dim_units:
+            conn.executemany(
+                'INSERT INTO "dim_units" VALUES (?, ?, ?, ?, ?, ?, ?)',
+                [
+                    (
+                        u["axis"],
+                        u["raw_unit"],
+                        u["dimension"],
+                        u["canonical_unit"],
+                        None if u["scale_factor"] == "NA" else float(u["scale_factor"]),
+                        None if u["denominator_basis"] == "NA" else u["denominator_basis"],
+                        None if u["notes"] == "NA" else u["notes"],
+                    )
+                    for u in dim_units
+                ],
+            )
+        conn.execute(
+            'CREATE TABLE "dim_serotypes" ('
+            '"raw_serotype" TEXT PRIMARY KEY, '
+            '"pv1" INTEGER NOT NULL, '
+            '"pv2" INTEGER NOT NULL, '
+            '"pv3" INTEGER NOT NULL, '
+            '"regime_tags" TEXT, '
+            '"is_untyped_or_mixed" TEXT NOT NULL, '
+            '"context_note" TEXT'
+            ');'
+        )
+        if dim_serotypes:
+            conn.executemany(
+                'INSERT INTO "dim_serotypes" VALUES (?, ?, ?, ?, ?, ?, ?)',
+                [
+                    (
+                        s["raw_serotype"],
+                        int(s["pv1"]),
+                        int(s["pv2"]),
+                        int(s["pv3"]),
+                        None if s["regime_tags"] == "NA" else s["regime_tags"],
+                        s["is_untyped_or_mixed"],
+                        None if s["context_note"] == "NA" else s["context_note"],
+                    )
+                    for s in dim_serotypes
+                ],
+            )
+
         for vname, vsql in spec.get("sqlite_views", {}).items():
             conn.execute(f'CREATE VIEW "{vname}" AS {vsql}')
 
@@ -1210,6 +1377,9 @@ def main() -> int:
     args = parser.parse_args()
 
     tables, errors, ext_by_sid = compile_all(spec)
+    dim_errs: list[str] = []
+    dim_units, dim_serotypes = load_dim_tables(dim_errs)
+    errors.extend(dim_errs)
     if errors:
         print(f"VALIDATION FAILED ({len(errors)} errors):", file=sys.stderr)
         for e in errors:
@@ -1248,7 +1418,7 @@ def main() -> int:
             if not os.path.exists(path) or open(path, "rb").read() != blob:
                 mismatches.append(f"data/{tname}.csv missing or differs from compiled bytes")
         if args.check_sqlite:
-            mismatches.extend(check_sqlite_parity(spec, tables, args.sqlite_path))
+            mismatches.extend(check_sqlite_parity(spec, tables, args.sqlite_path, dim_units, dim_serotypes))
         if mismatches:
             print("CHECK FAILED:", file=sys.stderr)
             for m in mismatches:
@@ -1261,7 +1431,7 @@ def main() -> int:
         for tname, blob in csv_blobs.items():
             with open(os.path.join(DATA_DIR, f"{tname}.csv"), "wb") as f:
                 f.write(blob)
-        build_sqlite(spec, tables, args.sqlite_path)
+        build_sqlite(spec, tables, args.sqlite_path, dim_units, dim_serotypes)
 
     total_rows = sum(len(v) for v in tables.values())
     verb = "BUILD" if args.build else "CHECK"

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "cn_vapp_pid_xiao_2022",
   "pdf_sha256": "666b47ddcf0609ae6872aa9e4e75a4d7bbbb1fb2920e7fad49e5703cc60faaef",
   "pdf_page_count": 7,
@@ -97,7 +97,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.5-6 (Sec. 3.1-3.2)",
-      "notes": "Methods report bilateral lower limb hypotonia on admission without explicit classic asymmetric AFP or confirmed paralytic polio diagnosis; coded as tentative_mild_signs with is_canonical_partition=FALSE per QC11. Child died 7 mo after 2019-01-07 (~Aug 2019), cause of death not attributed to polio."
+      "notes": "Methods report bilateral lower limb hypotonia on admission without explicit classic asymmetric AFP or confirmed paralytic polio diagnosis; coded as tentative_mild_signs with is_canonical_partition=FALSE per QC11. Child died 7 mo after 2019-01-07 (~Aug 2019), cause of death not attributed to polio.",
+      "obs_year_start": 2018,
+      "obs_year_end": 2018
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -120,7 +122,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.2,5-6",
-      "notes": "All 5 Jiangsu isolates (GenBank OK042928-OK042932) were Sabin 3/Sabin 1 recombinants."
+      "notes": "All 5 Jiangsu isolates (GenBank OK042928-OK042932) were Sabin 3/Sabin 1 recombinants.",
+      "obs_year_start": 2018,
+      "obs_year_end": 2019
     },
     {
       "viro_id": "cn_js_2018_shed_duration",
@@ -139,7 +143,9 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2,5-6",
-      "notes": "Paper describes excretion window as 'almost 6 months' (p.5) and 'following 7 months' (Abstract p.1, counting from Jun 2018)."
+      "notes": "Paper describes excretion window as 'almost 6 months' (p.5) and 'following 7 months' (Abstract p.1, counting from Jun 2018).",
+      "obs_year_start": 2018,
+      "obs_year_end": 2019
     },
     {
       "viro_id": "cn_js_2018_contacts_zero",
@@ -160,7 +166,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2,6",
-      "notes": "Zero secondary transmission detected among 24 close contacts tested."
+      "notes": "Zero secondary transmission detected among 24 close contacts tested.",
+      "obs_year_start": 2018,
+      "obs_year_end": 2018
     }
   ],
   "case_line_lists": [

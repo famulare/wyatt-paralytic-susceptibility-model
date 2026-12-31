@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "BR_RISI_1984",
   "pdf_sha256": "cb5aac5f30be43242a27fdaa7a1f431fa8061c16a9c53915d1f8559d6342ec4b",
   "pdf_page_count": 5,
@@ -168,7 +168,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S400 (PDF p.2)",
-      "notes": "Single reported year cited in Background; population denominator not printed."
+      "notes": "Single reported year cited in Background; population denominator not printed.",
+      "obs_year_start": 1970,
+      "obs_year_end": 1970
     },
     {
       "obs_id": "risi84_br_1975_all",
@@ -194,7 +196,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "p.S400 (PDF p.2)",
-      "notes": "Highest annual incidence ever recorded in Brazil (overlaps 1975-1980 mean); population denominator not printed."
+      "notes": "Highest annual incidence ever recorded in Brazil (overlaps 1975-1980 mean); population denominator not printed.",
+      "obs_year_start": 1975,
+      "obs_year_end": 1975
     },
     {
       "obs_id": "risi84_br_1975_1980_avg",
@@ -220,7 +224,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "Abstract p.S400, Results p.S401 (PDF pp.2-3)",
-      "notes": "Printed annual average over 1975-1980 (annualized rate 2.1 per 100,000 person-years; population unprinted). Geographically nests Sao Paulo city/metro."
+      "notes": "Printed annual average over 1975-1980 (annualized rate 2.1 per 100,000 person-years; population unprinted). Geographically nests Sao Paulo city/metro.",
+      "obs_year_start": 1975,
+      "obs_year_end": 1980
     },
     {
       "obs_id": "risi84_br_1975_1980_0_4y_share",
@@ -246,7 +252,9 @@
       "case_share_pct": 91.5,
       "is_primary_extract": "FALSE",
       "locator": "p.S400 (PDF p.2)",
-      "notes": "Secondary summary of 1975-1980 national investigations (Ref.1, Bol Epidemiol 1982;14:137-52); numerator and denominator counts not printed in this paper."
+      "notes": "Secondary summary of 1975-1980 national investigations (Ref.1, Bol Epidemiol 1982;14:137-52); numerator and denominator counts not printed in this paper.",
+      "obs_year_start": 1975,
+      "obs_year_end": 1980
     },
     {
       "obs_id": "risi84_br_1981_confirmed",
@@ -272,7 +280,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "Abstract p.S400, Results p.S401 (PDF pp.2-3)",
-      "notes": "National confirmed cases in 1981 (post-1980 NVDs). Population denominator not printed."
+      "notes": "National confirmed cases in 1981 (post-1980 NVDs). Population denominator not printed.",
+      "obs_year_start": 1981,
+      "obs_year_end": 1981
     },
     {
       "obs_id": "risi84_br_1982_provisional",
@@ -298,7 +308,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "FALSE",
       "locator": "Abstract p.S400, Results p.S402 (PDF pp.2,4)",
-      "notes": "Provisional ceiling/estimate: abstract says 'close to 70'; p.S402 says 'will not exceed 70 confirmed cases'."
+      "notes": "Provisional ceiling/estimate: abstract says 'close to 70'; p.S402 says 'will not exceed 70 confirmed cases'.",
+      "obs_year_start": 1982,
+      "obs_year_end": 1982
     },
     {
       "obs_id": "risi84_fortaleza_1981_pv1",
@@ -375,7 +387,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.S400 (PDF p.2)",
-      "notes": "Text states 87% of investigated paralytic cases (1975-1980) were caused by PV1."
+      "notes": "Text states 87% of investigated paralytic cases (1975-1980) were caused by PV1.",
+      "obs_year_start": 1975,
+      "obs_year_end": 1980
     },
     {
       "viro_id": "risi84_viro_1981_pv3",
@@ -397,7 +411,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.S402 (PDF p.4)",
-      "notes": "Remaining 27/60 lab-confirmed cases in 1981 not itemized by serotype; text notes PV1 returned as predominant serotype in provisional 1982 data."
+      "notes": "Remaining 27/60 lab-confirmed cases in 1981 not itemized by serotype; text notes PV1 returned as predominant serotype in provisional 1982 data.",
+      "obs_year_start": 1981,
+      "obs_year_end": 1981
     }
   ],
   "human_cofactors_and_ve": [
@@ -422,7 +438,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.S400 (PDF p.2)",
-      "notes": "Secondary summary from Ref.1 (no counts printed)."
+      "notes": "Secondary summary from Ref.1 (no counts printed).",
+      "obs_year_start": 1975,
+      "obs_year_end": 1980
     },
     {
       "exp_id": "risi84_opv_1981_1982_3plus",
@@ -445,7 +463,9 @@
       "value_provenance": "author_estimated",
       "is_primary_extract": "FALSE",
       "locator": "p.S402 (PDF p.4)",
-      "notes": "Text states children receiving >=3 OPV doses account for 'as many as 20%' of cases due to high population coverage (no counts printed)."
+      "notes": "Text states children receiving >=3 OPV doses account for 'as many as 20%' of cases due to high population coverage (no counts printed).",
+      "obs_year_start": 1981,
+      "obs_year_end": 1982
     }
   ],
   "case_line_lists": [],
@@ -484,7 +504,9 @@
       },
       "x_value": 1.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 132
+      "n_represented": 132,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_002",
@@ -518,7 +540,9 @@
       },
       "x_value": 2.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 190
+      "n_represented": 190,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_003",
@@ -552,7 +576,9 @@
       },
       "x_value": 3.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 254
+      "n_represented": 254,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_004",
@@ -586,7 +612,9 @@
       },
       "x_value": 4.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 204
+      "n_represented": 204,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_005",
@@ -620,7 +648,9 @@
       },
       "x_value": 5.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 256
+      "n_represented": 256,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_006",
@@ -654,7 +684,9 @@
       },
       "x_value": 6.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 257
+      "n_represented": 257,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_007",
@@ -688,7 +720,9 @@
       },
       "x_value": 7.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 264
+      "n_represented": 264,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_008",
@@ -722,7 +756,9 @@
       },
       "x_value": 8.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 258
+      "n_represented": 258,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_009",
@@ -756,7 +792,9 @@
       },
       "x_value": 9.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 396
+      "n_represented": 396,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_010",
@@ -790,7 +828,9 @@
       },
       "x_value": 10.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 173
+      "n_represented": 173,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_011",
@@ -824,7 +864,9 @@
       },
       "x_value": 11.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 274
+      "n_represented": 274,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_012",
@@ -858,7 +900,9 @@
       },
       "x_value": 12.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 422
+      "n_represented": 422,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_013",
@@ -892,7 +936,9 @@
       },
       "x_value": 13.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 485
+      "n_represented": 485,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_014",
@@ -926,7 +972,9 @@
       },
       "x_value": 14.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 417
+      "n_represented": 417,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_015",
@@ -960,7 +1008,9 @@
       },
       "x_value": 15.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 341
+      "n_represented": 341,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_016",
@@ -994,7 +1044,9 @@
       },
       "x_value": 16.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 296
+      "n_represented": 296,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_017",
@@ -1028,7 +1080,9 @@
       },
       "x_value": 17.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 249
+      "n_represented": 249,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_018",
@@ -1062,7 +1116,9 @@
       },
       "x_value": 18.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 242
+      "n_represented": 242,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_019",
@@ -1096,7 +1152,9 @@
       },
       "x_value": 19.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 197
+      "n_represented": 197,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_020",
@@ -1130,7 +1188,9 @@
       },
       "x_value": 20.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 217
+      "n_represented": 217,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_021",
@@ -1164,7 +1224,9 @@
       },
       "x_value": 21.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 165
+      "n_represented": 165,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_022",
@@ -1198,7 +1260,9 @@
       },
       "x_value": 22.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 128
+      "n_represented": 128,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_023",
@@ -1232,7 +1296,9 @@
       },
       "x_value": 23.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 147
+      "n_represented": 147,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_024",
@@ -1266,7 +1332,9 @@
       },
       "x_value": 24.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 108
+      "n_represented": 108,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_025",
@@ -1300,7 +1368,9 @@
       },
       "x_value": 25.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 123
+      "n_represented": 123,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_026",
@@ -1334,7 +1404,9 @@
       },
       "x_value": 26.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 127
+      "n_represented": 127,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_027",
@@ -1368,7 +1440,9 @@
       },
       "x_value": 27.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 119
+      "n_represented": 119,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_028",
@@ -1402,7 +1476,9 @@
       },
       "x_value": 28.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 152
+      "n_represented": 152,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_029",
@@ -1436,7 +1512,9 @@
       },
       "x_value": 29.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 183
+      "n_represented": 183,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_030",
@@ -1470,7 +1548,9 @@
       },
       "x_value": 30.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 183
+      "n_represented": 183,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_031",
@@ -1504,7 +1584,9 @@
       },
       "x_value": 31.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 166
+      "n_represented": 166,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_032",
@@ -1538,7 +1620,9 @@
       },
       "x_value": 32.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 195
+      "n_represented": 195,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_033",
@@ -1572,7 +1656,9 @@
       },
       "x_value": 33.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 209
+      "n_represented": 209,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_034",
@@ -1606,7 +1692,9 @@
       },
       "x_value": 34.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 225
+      "n_represented": 225,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_035",
@@ -1640,7 +1728,9 @@
       },
       "x_value": 35.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 246
+      "n_represented": 246,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_036",
@@ -1674,7 +1764,9 @@
       },
       "x_value": 36.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 204
+      "n_represented": 204,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_037",
@@ -1708,7 +1800,9 @@
       },
       "x_value": 37.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 205
+      "n_represented": 205,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_038",
@@ -1742,7 +1836,9 @@
       },
       "x_value": 38.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 148
+      "n_represented": 148,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_039",
@@ -1776,7 +1872,9 @@
       },
       "x_value": 39.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 150
+      "n_represented": 150,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_040",
@@ -1810,7 +1908,9 @@
       },
       "x_value": 40.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 126
+      "n_represented": 126,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_041",
@@ -1844,7 +1944,9 @@
       },
       "x_value": 41.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 127
+      "n_represented": 127,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_042",
@@ -1878,7 +1980,9 @@
       },
       "x_value": 42.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 117
+      "n_represented": 117,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_043",
@@ -1912,7 +2016,9 @@
       },
       "x_value": 43.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 128
+      "n_represented": 128,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_044",
@@ -1946,7 +2052,9 @@
       },
       "x_value": 44.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 138
+      "n_represented": 138,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_045",
@@ -1980,7 +2088,9 @@
       },
       "x_value": 45.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 140
+      "n_represented": 140,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_046",
@@ -2014,7 +2124,9 @@
       },
       "x_value": 46.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 120
+      "n_represented": 120,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_047",
@@ -2048,7 +2160,9 @@
       },
       "x_value": 47.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 96
+      "n_represented": 96,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_048",
@@ -2082,7 +2196,9 @@
       },
       "x_value": 48.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 95
+      "n_represented": 95,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_049",
@@ -2116,7 +2232,9 @@
       },
       "x_value": 49.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 134
+      "n_represented": 134,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_050",
@@ -2150,7 +2268,9 @@
       },
       "x_value": 50.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 116
+      "n_represented": 116,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_051",
@@ -2184,7 +2304,9 @@
       },
       "x_value": 51.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 145
+      "n_represented": 145,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_052",
@@ -2218,7 +2340,9 @@
       },
       "x_value": 52.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 171
+      "n_represented": 171,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_053",
@@ -2252,7 +2376,9 @@
       },
       "x_value": 53.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 202
+      "n_represented": 202,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_054",
@@ -2286,7 +2412,9 @@
       },
       "x_value": 54.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 191
+      "n_represented": 191,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_055",
@@ -2320,7 +2448,9 @@
       },
       "x_value": 55.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 232
+      "n_represented": 232,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_056",
@@ -2354,7 +2484,9 @@
       },
       "x_value": 56.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 230
+      "n_represented": 230,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_057",
@@ -2388,7 +2520,9 @@
       },
       "x_value": 57.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 250
+      "n_represented": 250,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_058",
@@ -2422,7 +2556,9 @@
       },
       "x_value": 58.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 229
+      "n_represented": 229,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_059",
@@ -2456,7 +2592,9 @@
       },
       "x_value": 59.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 241
+      "n_represented": 241,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_060",
@@ -2490,7 +2628,9 @@
       },
       "x_value": 60.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 194
+      "n_represented": 194,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_061",
@@ -2524,7 +2664,9 @@
       },
       "x_value": 61.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 201
+      "n_represented": 201,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_062",
@@ -2558,7 +2700,9 @@
       },
       "x_value": 62.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 143
+      "n_represented": 143,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_063",
@@ -2592,7 +2736,9 @@
       },
       "x_value": 63.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 156
+      "n_represented": 156,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_064",
@@ -2626,7 +2772,9 @@
       },
       "x_value": 64.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 142
+      "n_represented": 142,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_065",
@@ -2660,7 +2808,9 @@
       },
       "x_value": 65.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 186
+      "n_represented": 186,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_066",
@@ -2694,7 +2844,9 @@
       },
       "x_value": 66.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 178
+      "n_represented": 178,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_067",
@@ -2728,7 +2880,9 @@
       },
       "x_value": 67.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 270
+      "n_represented": 270,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_068",
@@ -2762,7 +2916,9 @@
       },
       "x_value": 68.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 223
+      "n_represented": 223,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_069",
@@ -2796,7 +2952,9 @@
       },
       "x_value": 69.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 167
+      "n_represented": 167,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_070",
@@ -2830,7 +2988,9 @@
       },
       "x_value": 70.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 158
+      "n_represented": 158,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_071",
@@ -2864,7 +3024,9 @@
       },
       "x_value": 71.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 115
+      "n_represented": 115,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_072",
@@ -2898,7 +3060,9 @@
       },
       "x_value": 72.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 109
+      "n_represented": 109,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_073",
@@ -2932,7 +3096,9 @@
       },
       "x_value": 73.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 73
+      "n_represented": 73,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_074",
@@ -2966,7 +3132,9 @@
       },
       "x_value": 74.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 64
+      "n_represented": 64,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_075",
@@ -3000,7 +3168,9 @@
       },
       "x_value": 75.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 54
+      "n_represented": 54,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_076",
@@ -3034,7 +3204,9 @@
       },
       "x_value": 76.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 38
+      "n_represented": 38,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_077",
@@ -3068,7 +3240,9 @@
       },
       "x_value": 77.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 15
+      "n_represented": 15,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_078",
@@ -3102,7 +3276,9 @@
       },
       "x_value": 78.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 17
+      "n_represented": 17,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_079",
@@ -3136,7 +3312,9 @@
       },
       "x_value": 79.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 9
+      "n_represented": 9,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_080",
@@ -3170,7 +3348,9 @@
       },
       "x_value": 80.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 15
+      "n_represented": 15,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_081",
@@ -3204,7 +3384,9 @@
       },
       "x_value": 81.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 9
+      "n_represented": 9,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_082",
@@ -3238,7 +3420,9 @@
       },
       "x_value": 82.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_083",
@@ -3272,7 +3456,9 @@
       },
       "x_value": 83.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_084",
@@ -3306,7 +3492,9 @@
       },
       "x_value": 84.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 13
+      "n_represented": 13,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_085",
@@ -3340,7 +3528,9 @@
       },
       "x_value": 85.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 16
+      "n_represented": 16,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_086",
@@ -3374,7 +3564,9 @@
       },
       "x_value": 86.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 8
+      "n_represented": 8,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_087",
@@ -3408,7 +3600,9 @@
       },
       "x_value": 87.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 15
+      "n_represented": 15,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_088",
@@ -3442,7 +3636,9 @@
       },
       "x_value": 88.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 17
+      "n_represented": 17,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_089",
@@ -3476,7 +3672,9 @@
       },
       "x_value": 89.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 8
+      "n_represented": 8,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_090",
@@ -3510,7 +3708,9 @@
       },
       "x_value": 90.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 12
+      "n_represented": 12,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_091",
@@ -3544,7 +3744,9 @@
       },
       "x_value": 91.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_092",
@@ -3578,7 +3780,9 @@
       },
       "x_value": 92.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 4
+      "n_represented": 4,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_093",
@@ -3612,7 +3816,9 @@
       },
       "x_value": 93.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 2
+      "n_represented": 2,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_094",
@@ -3646,7 +3852,9 @@
       },
       "x_value": 94.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 4
+      "n_represented": 4,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_095",
@@ -3680,7 +3888,9 @@
       },
       "x_value": 95.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 6
+      "n_represented": 6,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_096",
@@ -3714,7 +3924,9 @@
       },
       "x_value": 96.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_097",
@@ -3748,7 +3960,9 @@
       },
       "x_value": 97.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 9
+      "n_represented": 9,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_098",
@@ -3782,7 +3996,9 @@
       },
       "x_value": 98.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 9
+      "n_represented": 9,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_099",
@@ -3816,7 +4032,9 @@
       },
       "x_value": 99.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 11
+      "n_represented": 11,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_100",
@@ -3850,7 +4068,9 @@
       },
       "x_value": 100.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 6
+      "n_represented": 6,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_101",
@@ -3884,7 +4104,9 @@
       },
       "x_value": 101.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 7
+      "n_represented": 7,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "risi84_f1_four_week_cases_102",
@@ -3918,7 +4140,9 @@
       },
       "x_value": 102.0,
       "notes": "Approximate four-week sequence by year divisions and bends, including readings along straight slopes. No period ticks. Opening axis contact excluded. Final year ends at last ink.",
-      "n_represented": 9
+      "n_represented": 9,
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     }
   ]
 }

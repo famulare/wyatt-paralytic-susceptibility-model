@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "bottiger1984_sweden_ipv_rid",
   "pdf_sha256": "a9b49aee055a25692f1a7fbe6b5e3d7570e305bfa31c8f8101379d11d6bc1162",
   "pdf_page_count": 4,
@@ -54,7 +54,9 @@
       "n_tested": 705,
       "is_primary_extract": "TRUE",
       "locator": "p.S550 (PDF p.3),Results",
-      "notes": "6/705 (0.85%) seronegative <1:4 to PV1; 5 of 6 were in oldest cohorts born <=1947 (n=87). Unique <1:4 threshold vs bottiger1987 (<1:8)."
+      "notes": "6/705 (0.85%) seronegative <1:4 to PV1; 5 of 6 were in oldest cohorts born <=1947 (n=87). Unique <1:4 threshold vs bottiger1987 (<1:8).",
+      "obs_year_start": 1978,
+      "obs_year_end": 1978
     },
     {
       "sero_id": "se84_1978_all_pv2_neg4",
@@ -72,7 +74,9 @@
       "n_tested": 705,
       "is_primary_extract": "TRUE",
       "locator": "p.S550 (PDF p.3),Results",
-      "notes": "All 705 subjects possessed PV2 neutralizing antibodies >=1:4."
+      "notes": "All 705 subjects possessed PV2 neutralizing antibodies >=1:4.",
+      "obs_year_start": 1978,
+      "obs_year_end": 1978
     },
     {
       "sero_id": "se84_1978_all_pv3_neg4",
@@ -90,7 +94,9 @@
       "n_tested": 705,
       "is_primary_extract": "TRUE",
       "locator": "p.S550 (PDF p.3),Results",
-      "notes": "5/705 (0.71%) seronegative <1:4 to PV3."
+      "notes": "5/705 (0.71%) seronegative <1:4 to PV3.",
+      "obs_year_start": 1978,
+      "obs_year_end": 1978
     },
     {
       "sero_id": "se84_1978_le1947_pv1_neg4",
@@ -109,7 +115,9 @@
       "n_tested": 87,
       "is_primary_extract": "TRUE",
       "locator": "p.S549 Table 1; p.S550 Results (PDF pp.2-3)",
-      "notes": "Text states 5 of the 6 PV1-seronegative vaccinees belonged to cohorts born 1947 or earlier; Table 1 n = 37 (<=1928) + 50 (1929-1947) = 87."
+      "notes": "Text states 5 of the 6 PV1-seronegative vaccinees belonged to cohorts born 1947 or earlier; Table 1 n = 37 (<=1928) + 50 (1929-1947) = 87.",
+      "obs_year_start": 1978,
+      "obs_year_end": 1978
     },
     {
       "sero_id": "se84_1978_all_pv1_gmt",
@@ -132,7 +140,9 @@
         "printed_log10_sd": 0.4,
         "printed_ratio_text": "1:500"
       },
-      "notes": "Text prints 'in the range of 1:500 (2.3 log10 +/- 0.4)'; 10^2.3 = 199.5, disagreeing with 1:500 (see discrepancy)."
+      "notes": "Text prints 'in the range of 1:500 (2.3 log10 +/- 0.4)'; 10^2.3 = 199.5, disagreeing with 1:500 (see discrepancy).",
+      "obs_year_start": 1978,
+      "obs_year_end": 1978
     },
     {
       "sero_id": "se84_1978_all_pv2_gmt",
@@ -154,7 +164,9 @@
         "printed_log10_mean": 2.6,
         "printed_ratio_text": "1:800"
       },
-      "notes": "Text prints '1:800 (2.6 log10)'; 10^2.6 = 398.1, disagreeing with 1:800 (see discrepancy)."
+      "notes": "Text prints '1:800 (2.6 log10)'; 10^2.6 = 398.1, disagreeing with 1:800 (see discrepancy).",
+      "obs_year_start": 1978,
+      "obs_year_end": 1978
     },
     {
       "sero_id": "se84_1978_all_pv3_gmt",
@@ -177,7 +189,9 @@
         "printed_log10_sd": 0.5,
         "printed_ratio_text": "1:100"
       },
-      "notes": "Text prints '1:100 (2.0 +/- 0.5)'; 10^2.0 = 100.0 exact match."
+      "notes": "Text prints '1:100 (2.0 +/- 0.5)'; 10^2.0 = 100.0 exact match.",
+      "obs_year_start": 1978,
+      "obs_year_end": 1978
     }
   ],
   "virological_surveillance_and_shedding": [],

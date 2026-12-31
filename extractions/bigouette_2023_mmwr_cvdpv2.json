@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "bigouette_2023_mmwr_cvdpv2",
   "pdf_sha256": "90b3263a79a8d41c544fbc2145eb3f9b64a3bf477d5ec883778e05f4adfdf449",
   "pdf_page_count": 6,
@@ -947,7 +947,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.1 (j.p.366)",
-      "notes": "Text p.366: 16 cVDPV1 paralytic cases in 2021 (2022 count 127 represents a 694% increase). Non-canonical to avoid overlap with national outbreak units."
+      "notes": "Text p.366: 16 cVDPV1 paralytic cases in 2021 (2022 count 127 represents a 694% increase). Non-canonical to avoid overlap with national outbreak units.",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021
     },
     {
       "obs_id": "b23_2021_global_cvdpv2",
@@ -974,7 +976,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.368)",
-      "notes": "Text p.368: 682 cVDPV2 paralytic cases in 2021. Non-canonical: overlaps oconnor_2022_tajikistan_cvdpv2 and national outbreak units."
+      "notes": "Text p.368: 682 cVDPV2 paralytic cases in 2021. Non-canonical: overlaps oconnor_2022_tajikistan_cvdpv2 and national outbreak units.",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021
     },
     {
       "obs_id": "b23_2022_global_total",
@@ -1001,7 +1005,9 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "FALSE",
       "locator": "p.1 (j.p.366)",
-      "notes": "Global paralytic cVDPV cases in 2022 (36% decline from 1117 in 2020; as of Feb 14, 2023). Sum of serotype children: 127+587+1=715."
+      "notes": "Global paralytic cVDPV cases in 2022 (36% decline from 1117 in 2020; as of Feb 14, 2023). Sum of serotype children: 127+587+1=715.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "obs_id": "b23_2022_global_cvdpv1",
@@ -1028,7 +1034,9 @@
       "case_share_pct": 18,
       "is_primary_extract": "TRUE",
       "locator": "p.1 (j.p.366)",
-      "notes": "Unique global 2022 cVDPV1 count (18% of 715 total; DRC accounted for 91/127 = 72%)."
+      "notes": "Unique global 2022 cVDPV1 count (18% of 715 total; DRC accounted for 91/127 = 72%).",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "obs_id": "b23_2022_global_cvdpv2",
@@ -1055,7 +1063,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.368)",
-      "notes": "Unique global 2022 cVDPV2 count (14% decrease from 682 in 2021; 46% decrease from 1082 in 2020; DRC 283 + Yemen 160 = 75%). Note data as of Feb 14, 2023; authors caution late-2022 processing could push final total higher."
+      "notes": "Unique global 2022 cVDPV2 count (14% decrease from 682 in 2021; 46% decrease from 1082 in 2020; DRC 283 + Yemen 160 = 75%). Note data as of Feb 14, 2023; authors caution late-2022 processing could push final total higher.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "obs_id": "b23_2022_global_cvdpv3",
@@ -1082,7 +1092,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3,5 (j.pp.366,368,370)",
-      "notes": "Israel cVDPV3-ISR single paralytic case (residual 715 - 127 - 587 = 1; matches Table 1 p.368 and text p.370)."
+      "notes": "Israel cVDPV3-ISR single paralytic case (residual 715 - 127 - 587 = 1; matches Table 1 p.368 and text p.370).",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "obs_id": "b23_2021_drc_cvdpv2",
@@ -1109,7 +1121,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.369)",
-      "notes": "Subset of global 2021 cVDPV2 (682); overlaps DRC outbreak units (cd_national_2017_2021_cvdpv2, cd_national_2021_2023_cvdpv)."
+      "notes": "Subset of global 2021 cVDPV2 (682); overlaps DRC outbreak units (cd_national_2017_2021_cvdpv2, cd_national_2021_2023_cvdpv).",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021
     },
     {
       "obs_id": "b23_2022_drc_cvdpv2",
@@ -1136,7 +1150,9 @@
       "case_share_pct": 48,
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.369)",
-      "notes": "Subset of global 2022 cVDPV2 (587; 911% increase from 28 in 2021); overlaps cd_national_2021_2023_cvdpv. Combined 2021-2022 text total 311 vs Table 1 DRC cVDPV2 sum 299 (see disc_b23_drc_cvdpv2_311_vs_299)."
+      "notes": "Subset of global 2022 cVDPV2 (587; 911% increase from 28 in 2021); overlaps cd_national_2021_2023_cvdpv. Combined 2021-2022 text total 311 vs Table 1 DRC cVDPV2 sum 299 (see disc_b23_drc_cvdpv2_311_vs_299).",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "obs_id": "b23_2021_yemen_cvdpv2",
@@ -1163,7 +1179,9 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.369)",
-      "notes": "Subset of global 2021 cVDPV2 (682); overlaps ye_national_2021_2022_cvdpv2."
+      "notes": "Subset of global 2021 cVDPV2 (682); overlaps ye_national_2021_2022_cvdpv2.",
+      "obs_year_start": 2021,
+      "obs_year_end": 2021
     },
     {
       "obs_id": "b23_2022_yemen_cvdpv2",
@@ -1190,7 +1208,9 @@
       "case_share_pct": 27,
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.369)",
-      "notes": "Subset of global 2022 cVDPV2 (587; 142% increase from 66 in 2021); overlaps ye_national_2021_2022_cvdpv2. Combined 2021-2022 text total 226 vs Table 1 Yemen cVDPV2 sum 225 (see disc_b23_yemen_cvdpv2_226_vs_225)."
+      "notes": "Subset of global 2022 cVDPV2 (587; 142% increase from 66 in 2021); overlaps ye_national_2021_2022_cvdpv2. Combined 2021-2022 text total 226 vs Table 1 Yemen cVDPV2 sum 225 (see disc_b23_yemen_cvdpv2_226_vs_225).",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "obs_id": "b23_2021_2022_madagascar_cvdpv1_text",
@@ -2574,7 +2594,9 @@
         "outbreak_confirmation_date": "2022-09-12",
         "most_recent_detection_date": "2022-09-22"
       },
-      "notes": "Table 1 ongoing outbreak (Jan 2021-Dec 2022 detections, cutoff Feb 14, 2023). Non-canonical: subset of 2021-2022 global totals and may overlap national outbreak units."
+      "notes": "Table 1 ongoing outbreak (Jan 2021-Dec 2022 detections, cutoff Feb 14, 2023). Non-canonical: subset of 2021-2022 global totals and may overlap national outbreak units.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "obs_id": "b23_t1_36_djibouti_yem_tai_1",
@@ -2954,7 +2976,9 @@
         "outbreak_confirmation_date": "2022-08-08",
         "most_recent_detection_date": "2022-06-16"
       },
-      "notes": "Table 1 ongoing outbreak (Jan 2021-Dec 2022 detections, cutoff Feb 14, 2023). Non-canonical: subset of 2021-2022 global totals and may overlap national outbreak units."
+      "notes": "Table 1 ongoing outbreak (Jan 2021-Dec 2022 detections, cutoff Feb 14, 2023). Non-canonical: subset of 2021-2022 global totals and may overlap national outbreak units.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "obs_id": "b23_t1_46_uk_iuuc_2022",
@@ -2992,7 +3016,9 @@
         "outbreak_confirmation_date": "2022-09-05",
         "most_recent_detection_date": "2022-08-08"
       },
-      "notes": "Table 1 ongoing outbreak (Jan 2021-Dec 2022 detections, cutoff Feb 14, 2023). Non-canonical: subset of 2021-2022 global totals and may overlap national outbreak units."
+      "notes": "Table 1 ongoing outbreak (Jan 2021-Dec 2022 detections, cutoff Feb 14, 2023). Non-canonical: subset of 2021-2022 global totals and may overlap national outbreak units.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "obs_id": "b23_t1_47_ukraine_pak_gb_1",
@@ -4225,7 +4251,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table 1 (j.pp.367-368)",
-      "notes": "Most recent sample 2022-09-22. Total ES samples tested not reported."
+      "notes": "Most recent sample 2022-09-22. Total ES samples tested not reported.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "viro_id": "b23_es_36_djibouti_yem_tai_1",
@@ -4511,7 +4539,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table 1 (j.pp.367-368)",
-      "notes": "Most recent sample 2022-06-16. Total ES samples tested not reported."
+      "notes": "Most recent sample 2022-06-16. Total ES samples tested not reported.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "viro_id": "b23_es_46_uk_iuuc_2022",
@@ -4533,7 +4563,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table 1 (j.pp.367-368)",
-      "notes": "Most recent sample 2022-08-08. Total ES samples tested not reported."
+      "notes": "Most recent sample 2022-08-08. Total ES samples tested not reported.",
+      "obs_year_start": 2022,
+      "obs_year_end": 2022
     },
     {
       "viro_id": "b23_nonafp_47_ukraine_pak_gb_1",

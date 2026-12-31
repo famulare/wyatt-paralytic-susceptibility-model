@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "BR_OLIVEIRA_2000A",
   "pdf_sha256": "cab9a04d47feb0b43bbcd442ca5ef4524ddc60f130889784e880a33ea269337c",
   "pdf_page_count": 6,
@@ -34,24 +34,80 @@
         "accepted_date": "1999-08-27",
         "overlap_note": "Same authors and same 1989-1995 Brazil AFP/VAPP cohort (3,656 AFP, 30 VAPP) as canonical de_oliveira_2000_brazil_ije. All overlapping clinical totals and crude OPV 4-40d RR kept non-canonical/non-primary. Unique tables retained primary: Table 1 dose history, Table 2 serotype/limb/IM profile, Table 3 age summary, Table 4 NIDs and IM RRs, Tables 5-6 multivariate ORs with IM injection.",
         "table2_vapp_profile_n30": {
-          "opv_4_40d": { "n": 14, "pct": 46.7 },
-          "nids_4_40d": { "n": 14, "pct": 46.7 },
-          "male": { "n": 13, "pct": 43.3 },
-          "fever": { "n": 26, "pct": 86.7 },
-          "gi_symptoms": { "n": 20, "pct": 66.7 },
-          "respiratory_1992_on": { "n": 3, "pct": 27.3, "implied_denom": 11 },
-          "im_injections_1992_on": { "n": 5, "pct": 45.5, "implied_denom": 11 },
-          "pv1_only": { "n": 2, "pct": 6.7 },
-          "pv2_only": { "n": 11, "pct": 36.7 },
-          "pv3_only": { "n": 8, "pct": 26.7 },
-          "pv1_3": { "n": 1, "pct": 3.3 },
-          "pv2_3": { "n": 3, "pct": 10.0 },
-          "pv1_2_3": { "n": 5, "pct": 16.7 },
-          "lower_extremity_one": { "n": 16, "pct": 53.3 },
-          "lower_extremities_both": { "n": 3, "pct": 10.0 },
-          "triplegia": { "n": 2, "pct": 6.7 },
-          "quadriplegia": { "n": 4, "pct": 13.3 },
-          "other_paralysis": { "n": 5, "pct": 16.7 }
+          "opv_4_40d": {
+            "n": 14,
+            "pct": 46.7
+          },
+          "nids_4_40d": {
+            "n": 14,
+            "pct": 46.7
+          },
+          "male": {
+            "n": 13,
+            "pct": 43.3
+          },
+          "fever": {
+            "n": 26,
+            "pct": 86.7
+          },
+          "gi_symptoms": {
+            "n": 20,
+            "pct": 66.7
+          },
+          "respiratory_1992_on": {
+            "n": 3,
+            "pct": 27.3,
+            "implied_denom": 11
+          },
+          "im_injections_1992_on": {
+            "n": 5,
+            "pct": 45.5,
+            "implied_denom": 11
+          },
+          "pv1_only": {
+            "n": 2,
+            "pct": 6.7
+          },
+          "pv2_only": {
+            "n": 11,
+            "pct": 36.7
+          },
+          "pv3_only": {
+            "n": 8,
+            "pct": 26.7
+          },
+          "pv1_3": {
+            "n": 1,
+            "pct": 3.3
+          },
+          "pv2_3": {
+            "n": 3,
+            "pct": 10.0
+          },
+          "pv1_2_3": {
+            "n": 5,
+            "pct": 16.7
+          },
+          "lower_extremity_one": {
+            "n": 16,
+            "pct": 53.3
+          },
+          "lower_extremities_both": {
+            "n": 3,
+            "pct": 10.0
+          },
+          "triplegia": {
+            "n": 2,
+            "pct": 6.7
+          },
+          "quadriplegia": {
+            "n": 4,
+            "pct": 13.3
+          },
+          "other_paralysis": {
+            "n": 5,
+            "pct": 16.7
+          }
         },
         "table3_age_years": {
           "vapp_mean": 1.07,
@@ -300,7 +356,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.221,Table 2 (PDF p.3)",
-      "extra": { "serotype_combination": "Sabin1+Sabin3" },
+      "extra": {
+        "serotype_combination": "Sabin1+Sabin3"
+      },
       "notes": "Sums with other 5 Table 2 serotype rows to 30/30."
     },
     {
@@ -323,7 +381,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.221,Table 2 (PDF p.3)",
-      "extra": { "serotype_combination": "Sabin2+Sabin3" },
+      "extra": {
+        "serotype_combination": "Sabin2+Sabin3"
+      },
       "notes": "Sums with other 5 Table 2 serotype rows to 30/30."
     },
     {
@@ -346,7 +406,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.221,Table 2 (PDF p.3)",
-      "extra": { "serotype_combination": "Sabin1+Sabin2+Sabin3" },
+      "extra": {
+        "serotype_combination": "Sabin1+Sabin2+Sabin3"
+      },
       "notes": "Sums with other 5 Table 2 serotype rows to 30/30."
     },
     {
@@ -486,7 +548,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "pp.219,221-222,Tables 2,4 (PDF pp.1,3-4)",
-      "extra": { "p_value": "<0.01" },
+      "extra": {
+        "p_value": "<0.01"
+      },
       "notes": "Duplicate of de_oliveira_2000_brazil_ije br_crude_opv_4_40d; kept non-primary."
     },
     {
@@ -510,7 +574,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.219,221-222,Tables 2,4 (PDF pp.1,3-4)",
-      "extra": { "p_value": "<0.01" },
+      "extra": {
+        "p_value": "<0.01"
+      },
       "notes": "Unique to BR_OLIVEIRA_2000A (not in IJE companion)."
     },
     {
@@ -534,7 +600,11 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.220-222,Tables 2,4 (PDF pp.2-4)",
-      "extra": { "p_value": "<0.01", "subset_years": "1992-1995", "implied_vapp_n": 11 },
+      "extra": {
+        "p_value": "<0.01",
+        "subset_years": "1992-1995",
+        "implied_vapp_n": 11
+      },
       "notes": "Unique to BR_OLIVEIRA_2000A. IM injection dates, substance, and count not recorded (p.223 caveat)."
     },
     {
@@ -558,7 +628,12 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.222,Table 5 (PDF p.4)",
-      "extra": { "coef": 1.88, "se": 0.62, "p_value": "<0.01", "model": "Table 5 (OPV + IM)" },
+      "extra": {
+        "coef": 1.88,
+        "se": 0.62,
+        "p_value": "<0.01",
+        "model": "Table 5 (OPV + IM)"
+      },
       "notes": "Unique multivariate model (not in IJE companion)."
     },
     {
@@ -582,7 +657,12 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.222,Table 5 (PDF p.4)",
-      "extra": { "coef": 1.63, "se": 0.62, "p_value": "<0.01", "model": "Table 5 (OPV + IM)" },
+      "extra": {
+        "coef": 1.63,
+        "se": 0.62,
+        "p_value": "<0.01",
+        "model": "Table 5 (OPV + IM)"
+      },
       "notes": "Unique multivariate model; caveat on p.223 that timing/substance/number of IM injections were unknown."
     },
     {
@@ -606,7 +686,12 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.222,Table 6 (PDF p.4)",
-      "extra": { "coef": 0.71, "se": 0.63, "p_value": 0.26, "model": "Table 6 (NIDs + IM)" },
+      "extra": {
+        "coef": 0.71,
+        "se": 0.63,
+        "p_value": 0.26,
+        "model": "Table 6 (NIDs + IM)"
+      },
       "notes": "NIDs lose statistical significance after adjusting for IM injection."
     },
     {
@@ -630,7 +715,12 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.222,Table 6 (PDF p.4)",
-      "extra": { "coef": 1.86, "se": 0.61, "p_value": "<0.01", "model": "Table 6 (NIDs + IM)" },
+      "extra": {
+        "coef": 1.86,
+        "se": 0.61,
+        "p_value": "<0.01",
+        "model": "Table 6 (NIDs + IM)"
+      },
       "notes": "Unique multivariate model (not in IJE companion)."
     }
   ],

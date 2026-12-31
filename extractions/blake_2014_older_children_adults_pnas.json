@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "blake_2014_older_children_adults_pnas",
   "pdf_sha256": "c46f91c55bd2b79fddb673466df53c820f81b353d962ae92b190086fcb7d2571",
   "pdf_page_count": 15,
@@ -615,7 +615,9 @@
         "polio_compatible_n": 58,
         "gt5_yr_pct": 32
       },
-      "notes": "Overlapping Tajikistan 2010 clinical total (460 lab-confirmed + 58 compatible); non-canonical vs khetsuriani_2013_tajikistan_serosurvey (461 lab-confirmed)."
+      "notes": "Overlapping Tajikistan 2010 clinical total (460 lab-confirmed + 58 compatible); non-canonical vs khetsuriani_2013_tajikistan_serosurvey (461 lab-confirmed).",
+      "obs_year_start": 2009,
+      "obs_year_end": 2010
     },
     {
       "obs_id": "blake_cg_2010_total_overlap",
@@ -651,7 +653,9 @@
         "gt14_yr_pct": 76,
         "gt5_yr_pct": 86
       },
-      "notes": "Overlapping ROC 2010-2011 clinical total (non-canonical; gregory_2012_congo_cid is canonical for Pointe-Noire clinical cases)."
+      "notes": "Overlapping ROC 2010-2011 clinical total (non-canonical; gregory_2012_congo_cid is canonical for Pointe-Noire clinical cases).",
+      "obs_year_start": 2010,
+      "obs_year_end": 2011
     }
   ],
   "human_serology": [
@@ -973,7 +977,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 0,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_001",
@@ -1009,7 +1015,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 0,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_001",
@@ -1045,7 +1053,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 0,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_002",
@@ -1081,7 +1091,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_002",
@@ -1117,7 +1129,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_002",
@@ -1153,7 +1167,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_003",
@@ -1189,7 +1205,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 3,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_003",
@@ -1225,7 +1243,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 3,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_003",
@@ -1261,7 +1281,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 3,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_004",
@@ -1296,7 +1318,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 4,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_004",
@@ -1331,7 +1355,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 4,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_004",
@@ -1367,7 +1393,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 4,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_005",
@@ -1403,7 +1431,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 5,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_005",
@@ -1439,7 +1469,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 5,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_005",
@@ -1475,7 +1507,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 5,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_006",
@@ -1511,7 +1545,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 6,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_006",
@@ -1547,7 +1583,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 6,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_006",
@@ -1583,7 +1621,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 6,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_007",
@@ -1619,7 +1659,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 7,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_007",
@@ -1655,7 +1697,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 7,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_007",
@@ -1691,7 +1735,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 7,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_008",
@@ -1727,7 +1773,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 8,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_008",
@@ -1763,7 +1811,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 8,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_008",
@@ -1799,7 +1849,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 8,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_009",
@@ -1834,7 +1886,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 9,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_009",
@@ -1869,7 +1923,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 9,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_009",
@@ -1905,7 +1961,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 9,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_010",
@@ -1940,7 +1998,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 10,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_010",
@@ -1975,7 +2035,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 10,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_010",
@@ -2010,7 +2072,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 10,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_011",
@@ -2045,7 +2109,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 11,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_011",
@@ -2080,7 +2146,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 11,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_011",
@@ -2115,7 +2183,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 11,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_012",
@@ -2150,7 +2220,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 12,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_012",
@@ -2185,7 +2257,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 12,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_012",
@@ -2220,7 +2294,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 12,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_013",
@@ -2255,7 +2331,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 13,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_013",
@@ -2290,7 +2368,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 13,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_013",
@@ -2325,7 +2405,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 13,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_014",
@@ -2360,7 +2442,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 14,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_014",
@@ -2395,7 +2479,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 14,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_014",
@@ -2430,7 +2516,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 14,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_015",
@@ -2465,7 +2553,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 15,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_015",
@@ -2500,7 +2590,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 15,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_015",
@@ -2535,7 +2627,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 15,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_016",
@@ -2570,7 +2664,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 16,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_016",
@@ -2605,7 +2701,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 16,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_016",
@@ -2640,7 +2738,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 16,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_017",
@@ -2675,7 +2775,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 17,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_017",
@@ -2710,7 +2812,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 17,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_017",
@@ -2745,7 +2849,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 17,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_018",
@@ -2780,7 +2886,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 18,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_018",
@@ -2815,7 +2923,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 18,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_018",
@@ -2850,7 +2960,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 18,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_019",
@@ -2886,7 +2998,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 19,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_019",
@@ -2922,7 +3036,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 19,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_019",
@@ -2958,7 +3074,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 19,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_020",
@@ -2994,7 +3112,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 20,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_020",
@@ -3030,7 +3150,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 20,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_020",
@@ -3066,7 +3188,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 20,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_0_5_021",
@@ -3102,7 +3226,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 22,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_6_14_021",
@@ -3138,7 +3264,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 22,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1b_age_ge15_021",
@@ -3174,7 +3302,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 22,
-      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted."
+      "notes": "Segment height as percent. Week 0 = 28/01/2010. Dates interpolated at weekly spacing except labeled dates. Overlaps Khetsuriani 2013 and CDC 2010 Tajikistan surveillance. Blank weeks omitted.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_001",
@@ -3209,7 +3339,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 0.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_001",
@@ -3245,7 +3377,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 0.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_001",
@@ -3280,7 +3414,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 0.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_002",
@@ -3315,7 +3451,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_002",
@@ -3351,7 +3489,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_002",
@@ -3386,7 +3526,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 1.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_003",
@@ -3422,7 +3564,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_003",
@@ -3458,7 +3602,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_003",
@@ -3493,7 +3639,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 2.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_004",
@@ -3528,7 +3676,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 3.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_004",
@@ -3564,7 +3714,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 3.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_004",
@@ -3599,7 +3751,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 3.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_005",
@@ -3634,7 +3788,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 4.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_005",
@@ -3669,7 +3825,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 4.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_005",
@@ -3704,7 +3862,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 4.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_006",
@@ -3739,7 +3899,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 5.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_006",
@@ -3774,7 +3936,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 5.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_006",
@@ -3809,7 +3973,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 5.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_007",
@@ -3844,7 +4010,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 6.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_007",
@@ -3879,7 +4047,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 6.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_007",
@@ -3914,7 +4084,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 6.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_008",
@@ -3949,7 +4121,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 7.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_008",
@@ -3984,7 +4158,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 7.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_008",
@@ -4019,7 +4195,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 7.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_009",
@@ -4054,7 +4232,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 8.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_009",
@@ -4089,7 +4269,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 8.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_009",
@@ -4124,7 +4306,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 8.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_010",
@@ -4159,7 +4343,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 9.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_010",
@@ -4194,7 +4380,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 9.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_010",
@@ -4229,7 +4417,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 9.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_011",
@@ -4264,7 +4454,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 10.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_011",
@@ -4299,7 +4491,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 10.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_011",
@@ -4334,7 +4528,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 10.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_012",
@@ -4369,7 +4565,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 11.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_012",
@@ -4404,7 +4602,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 11.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_012",
@@ -4439,7 +4639,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 11.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_013",
@@ -4474,7 +4676,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 12.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_013",
@@ -4509,7 +4713,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 12.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_013",
@@ -4544,7 +4750,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 12.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_014",
@@ -4579,7 +4787,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 13.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_014",
@@ -4614,7 +4824,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 13.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_014",
@@ -4650,7 +4862,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 13.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_0_5_015",
@@ -4686,7 +4900,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 18.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_6_14_015",
@@ -4722,7 +4938,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 18.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f2b_age_ge15_015",
@@ -4757,7 +4975,9 @@
         "scan_skew_deg": 0.0
       },
       "x_value": 18.0,
-      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance."
+      "notes": "Segment height as percent. Week 0 = 18/09/2010. Dates interpolated at weekly spacing except labeled dates. Axis break before 22/01/2011. Overlaps Le Menach 2011 and CDC MMWR 2011 Congo surveillance.",
+      "representation_type": "line_or_point_curve",
+      "n_represented_role": "not_applicable"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_001",
@@ -4792,7 +5012,9 @@
       },
       "x_value": 0,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_002",
@@ -4827,7 +5049,9 @@
       },
       "x_value": 2,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_003",
@@ -4862,7 +5086,9 @@
       },
       "x_value": 3,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_004",
@@ -4897,7 +5123,9 @@
       },
       "x_value": 4,
       "n_represented": 2,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_005",
@@ -4932,7 +5160,9 @@
       },
       "x_value": 5,
       "n_represented": 2,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_006",
@@ -4967,7 +5197,9 @@
       },
       "x_value": 6,
       "n_represented": 5,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_007",
@@ -5002,7 +5234,9 @@
       },
       "x_value": 7,
       "n_represented": 6,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_008",
@@ -5037,7 +5271,9 @@
       },
       "x_value": 8,
       "n_represented": 9,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_009",
@@ -5072,7 +5308,9 @@
       },
       "x_value": 9,
       "n_represented": 16,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_010",
@@ -5107,7 +5345,9 @@
       },
       "x_value": 10,
       "n_represented": 44,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_011",
@@ -5142,7 +5382,9 @@
       },
       "x_value": 11,
       "n_represented": 50,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_012",
@@ -5177,7 +5419,9 @@
       },
       "x_value": 12,
       "n_represented": 47,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_013",
@@ -5212,7 +5456,9 @@
       },
       "x_value": 13,
       "n_represented": 52,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_014",
@@ -5247,7 +5493,9 @@
       },
       "x_value": 14,
       "n_represented": 54,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_015",
@@ -5282,7 +5530,9 @@
       },
       "x_value": 15,
       "n_represented": 41,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_016",
@@ -5317,7 +5567,9 @@
       },
       "x_value": 16,
       "n_represented": 11,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_017",
@@ -5352,7 +5604,9 @@
       },
       "x_value": 17,
       "n_represented": 7,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_0_5_018",
@@ -5387,7 +5641,9 @@
       },
       "x_value": 18,
       "n_represented": 2,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_001",
@@ -5422,7 +5678,9 @@
       },
       "x_value": 4,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_002",
@@ -5457,7 +5715,9 @@
       },
       "x_value": 9,
       "n_represented": 2,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_003",
@@ -5492,7 +5752,9 @@
       },
       "x_value": 10,
       "n_represented": 3,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_004",
@@ -5527,7 +5789,9 @@
       },
       "x_value": 11,
       "n_represented": 9,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_005",
@@ -5562,7 +5826,9 @@
       },
       "x_value": 12,
       "n_represented": 14,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_006",
@@ -5597,7 +5863,9 @@
       },
       "x_value": 13,
       "n_represented": 13,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_007",
@@ -5632,7 +5900,9 @@
       },
       "x_value": 14,
       "n_represented": 13,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_008",
@@ -5667,7 +5937,9 @@
       },
       "x_value": 15,
       "n_represented": 26,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_009",
@@ -5702,7 +5974,9 @@
       },
       "x_value": 16,
       "n_represented": 14,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_010",
@@ -5737,7 +6011,9 @@
       },
       "x_value": 17,
       "n_represented": 2,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_6_14_011",
@@ -5772,7 +6048,9 @@
       },
       "x_value": 18,
       "n_represented": 6,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_001",
@@ -5807,7 +6085,9 @@
       },
       "x_value": 10,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_002",
@@ -5842,7 +6122,9 @@
       },
       "x_value": 11,
       "n_represented": 4,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_003",
@@ -5877,7 +6159,9 @@
       },
       "x_value": 12,
       "n_represented": 3,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_004",
@@ -5912,7 +6196,9 @@
       },
       "x_value": 13,
       "n_represented": 13,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_005",
@@ -5947,7 +6233,9 @@
       },
       "x_value": 14,
       "n_represented": 5,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_006",
@@ -5982,7 +6270,9 @@
       },
       "x_value": 15,
       "n_represented": 14,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_007",
@@ -6017,7 +6307,9 @@
       },
       "x_value": 16,
       "n_represented": 8,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_008",
@@ -6052,7 +6344,9 @@
       },
       "x_value": 17,
       "n_represented": 11,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_009",
@@ -6087,7 +6381,9 @@
       },
       "x_value": 18,
       "n_represented": 2,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_010",
@@ -6122,7 +6418,9 @@
       },
       "x_value": 19,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_011",
@@ -6157,7 +6455,9 @@
       },
       "x_value": 20,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f1c_age_15_plus_012",
@@ -6192,7 +6492,9 @@
       },
       "x_value": 22,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only."
+      "notes": "Black bars only. Week 0 = 2010-01-28 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Includes compatible cases. Khetsuriani reports confirmed cases only.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_001",
@@ -6227,7 +6529,9 @@
       },
       "x_value": 0,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_002",
@@ -6262,7 +6566,9 @@
       },
       "x_value": 1,
       "n_represented": 2,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_003",
@@ -6297,7 +6603,9 @@
       },
       "x_value": 3,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_004",
@@ -6332,7 +6640,9 @@
       },
       "x_value": 5,
       "n_represented": 10,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_005",
@@ -6367,7 +6677,9 @@
       },
       "x_value": 6,
       "n_represented": 17,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_006",
@@ -6402,7 +6714,9 @@
       },
       "x_value": 7,
       "n_represented": 6,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_007",
@@ -6437,7 +6751,9 @@
       },
       "x_value": 8,
       "n_represented": 9,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_008",
@@ -6472,7 +6788,9 @@
       },
       "x_value": 9,
       "n_represented": 4,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_009",
@@ -6507,7 +6825,9 @@
       },
       "x_value": 10,
       "n_represented": 4,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_010",
@@ -6542,7 +6862,9 @@
       },
       "x_value": 11,
       "n_represented": 6,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_011",
@@ -6577,7 +6899,9 @@
       },
       "x_value": 12,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_0_5_012",
@@ -6612,7 +6936,9 @@
       },
       "x_value": 13,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_6_14_001",
@@ -6647,7 +6973,9 @@
       },
       "x_value": 4,
       "n_represented": 2,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_6_14_002",
@@ -6682,7 +7010,9 @@
       },
       "x_value": 5,
       "n_represented": 7,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_6_14_003",
@@ -6717,7 +7047,9 @@
       },
       "x_value": 6,
       "n_represented": 6,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_6_14_004",
@@ -6752,7 +7084,9 @@
       },
       "x_value": 7,
       "n_represented": 5,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_6_14_005",
@@ -6787,7 +7121,9 @@
       },
       "x_value": 8,
       "n_represented": 5,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_6_14_006",
@@ -6822,7 +7158,9 @@
       },
       "x_value": 9,
       "n_represented": 7,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_6_14_007",
@@ -6857,7 +7195,9 @@
       },
       "x_value": 10,
       "n_represented": 4,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_6_14_008",
@@ -6892,7 +7232,9 @@
       },
       "x_value": 11,
       "n_represented": 3,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_6_14_009",
@@ -6927,7 +7269,9 @@
       },
       "x_value": 12,
       "n_represented": 3,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_6_14_010",
@@ -6962,7 +7306,9 @@
       },
       "x_value": 13,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_001",
@@ -6997,7 +7343,9 @@
       },
       "x_value": 0,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_002",
@@ -7032,7 +7380,9 @@
       },
       "x_value": 1,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_003",
@@ -7067,7 +7417,9 @@
       },
       "x_value": 2,
       "n_represented": 3,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_004",
@@ -7102,7 +7454,9 @@
       },
       "x_value": 3,
       "n_represented": 3,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_005",
@@ -7137,7 +7491,9 @@
       },
       "x_value": 4,
       "n_represented": 13,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_006",
@@ -7172,7 +7528,9 @@
       },
       "x_value": 5,
       "n_represented": 44,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_007",
@@ -7207,7 +7565,9 @@
       },
       "x_value": 6,
       "n_represented": 60,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_008",
@@ -7242,7 +7602,9 @@
       },
       "x_value": 7,
       "n_represented": 80,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_009",
@@ -7277,7 +7639,9 @@
       },
       "x_value": 8,
       "n_represented": 54,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_010",
@@ -7312,7 +7676,9 @@
       },
       "x_value": 9,
       "n_represented": 39,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_011",
@@ -7347,7 +7713,9 @@
       },
       "x_value": 10,
       "n_represented": 18,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_012",
@@ -7382,7 +7750,9 @@
       },
       "x_value": 11,
       "n_represented": 8,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_013",
@@ -7417,7 +7787,9 @@
       },
       "x_value": 12,
       "n_represented": 6,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     },
     {
       "fig_pt_id": "blake2014_f2c_age_15_plus_014",
@@ -7452,7 +7824,9 @@
       },
       "x_value": 18,
       "n_represented": 1,
-      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series."
+      "notes": "Black bars only. Week 0 = 2010-09-18 from panel B. Dates inferred at weekly intervals. Blank weeks omitted. Six cases without age excluded. Le Menach and CDC MMWR report a broader AFP series.",
+      "representation_type": "discrete_count_bar",
+      "n_represented_role": "segment_or_cell_count"
     }
   ]
 }

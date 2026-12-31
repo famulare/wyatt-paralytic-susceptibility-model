@@ -1,6 +1,6 @@
 {
-  "schema_version": "2.4",
-  "title": "Polio Phenotype Atlas Kernel Schema (v2.4)",
+  "schema_version": "2.5",
+  "title": "Polio Phenotype Atlas Kernel Schema (v2.5)",
   "description": "Single declarative schema driving per-paper extraction JSON validation (schema/extraction.schema.json), canonical flat CSV compilation (data/*.csv), and relational SQLite compilation (build/polio_atlas.sqlite). Optional columns default deterministically to NA so older extraction JSON files remain valid when new columns are added; new semantic modalities are added as new optional sub-tables.",
   "enums": {
     "unit_type": [
@@ -408,6 +408,21 @@
       "pixel_grid_affine_2pt",
       "pixel_grid_multi_tick_ols",
       "exact_bar_count_verified"
+    ],
+    "representation_type": [
+      "discrete_count_bar",
+      "stacked_cumulative_top",
+      "line_or_point_curve",
+      "step_cdf_or_rcdc",
+      "scatter_point",
+      "heatmap_cell",
+      "dot_or_tally_strip"
+    ],
+    "n_represented_role": [
+      "segment_or_cell_count",
+      "stratum_denominator",
+      "repeated_arm_total",
+      "not_applicable"
     ]
   },
   "tables": {
@@ -532,6 +547,8 @@
         {"name": "age_label_raw", "type": "str", "required": true},
         {"name": "age_min_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "age_max_yr", "type": "num_nonneg", "required": false, "default": "NA"},
+        {"name": "obs_year_start", "type": "int_year", "required": false, "default": "NA"},
+        {"name": "obs_year_end", "type": "int_year", "required": false, "default": "NA"},
         {"name": "sex_stratum", "type": "enum", "enum": "sex_stratum", "required": false, "default": "all"},
         {"name": "dose_stratum", "type": "str", "required": false, "default": "NA"},
         {"name": "row_granularity", "type": "enum", "enum": "row_granularity", "required": true},
@@ -569,6 +586,8 @@
         {"name": "age_label_raw", "type": "str", "required": true},
         {"name": "age_min_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "age_max_yr", "type": "num_nonneg", "required": false, "default": "NA"},
+        {"name": "obs_year_start", "type": "int_year", "required": false, "default": "NA"},
+        {"name": "obs_year_end", "type": "int_year", "required": false, "default": "NA"},
         {"name": "row_granularity", "type": "enum", "enum": "sero_row_granularity", "required": false, "default": "atomic_stratum"},
         {"name": "subcohort_label", "type": "str", "required": false, "default": "NA"},
         {"name": "value_provenance", "type": "enum", "enum": "value_provenance", "required": false, "default": "printed_verbatim"},
@@ -601,6 +620,8 @@
         {"name": "age_label_raw", "type": "str", "required": true},
         {"name": "age_min_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "age_max_yr", "type": "num_nonneg", "required": false, "default": "NA"},
+        {"name": "obs_year_start", "type": "int_year", "required": false, "default": "NA"},
+        {"name": "obs_year_end", "type": "int_year", "required": false, "default": "NA"},
         {"name": "n_positive", "type": "int_nonneg", "required": false, "default": "NA"},
         {"name": "n_tested", "type": "int_nonneg", "required": false, "default": "NA"},
         {"name": "reported_pct", "type": "num_pct", "required": false, "default": "NA"},
@@ -627,6 +648,8 @@
         {"name": "serotype_stratum", "type": "enum", "enum": "serotype_stratum", "required": true},
         {"name": "cofactor_domain", "type": "enum", "enum": "cofactor_domain", "required": true},
         {"name": "stratum_label", "type": "str", "required": true},
+        {"name": "obs_year_start", "type": "int_year", "required": false, "default": "NA"},
+        {"name": "obs_year_end", "type": "int_year", "required": false, "default": "NA"},
         {"name": "age_min_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "age_max_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "clinical_endpoint", "type": "enum", "enum": "cofactor_outcome_endpoint", "required": true},
@@ -734,6 +757,8 @@
         {"name": "y_upper", "type": "num_any", "required": false, "default": "NA"},
         {"name": "y_unit", "type": "str", "required": true},
         {"name": "n_represented", "type": "int_nonneg", "required": false, "default": "NA"},
+        {"name": "representation_type", "type": "enum", "enum": "representation_type", "required": false, "default": "NA"},
+        {"name": "n_represented_role", "type": "enum", "enum": "n_represented_role", "required": false, "default": "NA"},
         {"name": "calibration_method", "type": "enum", "enum": "calibration_method", "required": true},
         {"name": "overlay_verified", "type": "enum", "enum": "bool_str", "required": true},
         {"name": "value_provenance", "type": "enum", "enum": "value_provenance", "required": true},
@@ -764,11 +789,11 @@
     }
   },
   "sqlite_views": {
-    "v_atomic_clinical_rates": "SELECT h.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime, s.endemicity_class FROM human_clinical_rates h JOIN study_settings s ON h.setting_id = s.setting_id WHERE h.row_granularity = 'atomic_stratum' AND h.is_primary_extract = 'TRUE' AND h.is_canonical_partition = 'TRUE';",
-    "v_verified_serology": "SELECT hs.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime FROM human_serology hs JOIN study_settings s ON hs.setting_id = s.setting_id WHERE hs.visual_verified = 'TRUE' AND hs.is_primary_extract = 'TRUE' AND hs.row_granularity = 'atomic_stratum';",
-    "v_virological_surveillance": "SELECT v.*, s.geography, s.country_iso3, s.year_start, s.year_end FROM virological_surveillance_and_shedding v JOIN study_settings s ON v.setting_id = s.setting_id WHERE v.is_primary_extract = 'TRUE' AND v.row_granularity = 'atomic_stratum';",
+    "v_atomic_clinical_rates": "SELECT h.*, s.geography, s.country_iso3, s.year_start, s.year_end, COALESCE(h.obs_year_start, s.year_start) AS effective_year_start, COALESCE(h.obs_year_end, s.year_end) AS effective_year_end, s.viral_regime, s.endemicity_class FROM human_clinical_rates h JOIN study_settings s ON h.setting_id = s.setting_id WHERE h.row_granularity = 'atomic_stratum' AND h.is_primary_extract = 'TRUE' AND h.is_canonical_partition = 'TRUE';",
+    "v_verified_serology": "SELECT hs.*, s.geography, s.country_iso3, s.year_start, s.year_end, COALESCE(hs.obs_year_start, s.year_start) AS effective_year_start, COALESCE(hs.obs_year_end, s.year_end) AS effective_year_end, s.viral_regime FROM human_serology hs JOIN study_settings s ON hs.setting_id = s.setting_id WHERE hs.visual_verified = 'TRUE' AND hs.is_primary_extract = 'TRUE' AND hs.row_granularity = 'atomic_stratum';",
+    "v_virological_surveillance": "SELECT v.*, s.geography, s.country_iso3, s.year_start, s.year_end, COALESCE(v.obs_year_start, s.year_start) AS effective_year_start, COALESCE(v.obs_year_end, s.year_end) AS effective_year_end FROM virological_surveillance_and_shedding v JOIN study_settings s ON v.setting_id = s.setting_id WHERE v.is_primary_extract = 'TRUE' AND v.row_granularity = 'atomic_stratum';",
     "v_animal_nv_ladder": "SELECT a.assay_id, a.source_id, a.evidence_unit_id, a.strain_or_isolate_id, a.serotype_stratum, a.assay_category, a.species_or_system, a.route, a.dose_or_titer_raw, a.n_paralyzed, a.n_lesions, a.n_tested, a.pd50_log10_pfu, a.genbank_accession, a.vp1_pct_divergence, a.key_substitutions, a.marker_summary, a.locator FROM animal_and_molecular_phenotypes a WHERE a.is_primary_extract = 'TRUE';",
-    "v_open_discrepancies": "SELECT d.disc_id, d.source_id, d.evidence_unit_id, d.target_table, d.target_row_id, d.discrepancy_type, d.printed_value, d.recomputed_or_alt_value, d.resolution_status, d.locator, d.notes FROM source_discrepancies d ORDER BY d.source_id, d.disc_id;",
-    "v_digitized_figures": "SELECT d.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime FROM digitized_figure_points d JOIN study_settings s ON d.setting_id = s.setting_id WHERE d.visual_verified = 'TRUE' AND d.overlay_verified = 'TRUE' AND d.is_primary_extract = 'TRUE';"
+    "v_all_discrepancies": "SELECT d.disc_id, d.source_id, d.evidence_unit_id, d.target_table, d.target_row_id, d.discrepancy_type, d.printed_value, d.recomputed_or_alt_value, d.resolution_status, d.locator, d.notes FROM source_discrepancies d ORDER BY d.source_id, d.disc_id;",
+    "v_digitized_figures": "SELECT d.*, s.geography, s.country_iso3, s.year_start, s.year_end, s.viral_regime, ux.dimension AS x_dimension, ux.canonical_unit AS x_canonical_unit, ux.scale_factor AS x_scale_factor, uy.dimension AS y_dimension, uy.canonical_unit AS y_canonical_unit, uy.scale_factor AS y_scale_factor, uy.denominator_basis AS y_denominator_basis FROM digitized_figure_points d JOIN study_settings s ON d.setting_id = s.setting_id LEFT JOIN dim_units ux ON ux.axis = 'x' AND ux.raw_unit = d.x_unit LEFT JOIN dim_units uy ON uy.axis = 'y' AND uy.raw_unit = d.y_unit WHERE d.visual_verified = 'TRUE' AND d.overlay_verified = 'TRUE' AND d.is_primary_extract = 'TRUE';"
   }
 }

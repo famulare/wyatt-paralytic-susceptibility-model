@@ -344,6 +344,15 @@
             }
           ]
         },
+        "n_represented_role": {
+          "enum": [
+            "segment_or_cell_count",
+            "stratum_denominator",
+            "repeated_arm_total",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
         "notes": {
           "type": "string"
         },
@@ -356,6 +365,18 @@
         "point_order": {
           "minimum": 1,
           "type": "integer"
+        },
+        "representation_type": {
+          "enum": [
+            "discrete_count_bar",
+            "stacked_cumulative_top",
+            "line_or_point_curve",
+            "step_cdf_or_rcdc",
+            "scatter_point",
+            "heatmap_cell",
+            "dot_or_tally_strip"
+          ],
+          "type": "string"
         },
         "series_label": {
           "type": "string"
@@ -663,6 +684,30 @@
         "obs_id": {
           "type": "string"
         },
+        "obs_year_end": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1850,
+              "type": "integer"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "obs_year_start": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1850,
+              "type": "integer"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
         "parent_obs_id": {
           "type": "string"
         },
@@ -963,6 +1008,30 @@
         "notes": {
           "type": "string"
         },
+        "obs_year_end": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1850,
+              "type": "integer"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "obs_year_start": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1850,
+              "type": "integer"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
         "reported_effect_measure": {
           "type": "string"
         },
@@ -1145,6 +1214,30 @@
         },
         "notes": {
           "type": "string"
+        },
+        "obs_year_end": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1850,
+              "type": "integer"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "obs_year_start": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1850,
+              "type": "integer"
+            },
+            {
+              "const": "NA"
+            }
+          ]
         },
         "reported_pct": {
           "anyOf": [
@@ -1645,6 +1738,30 @@
         "notes": {
           "type": "string"
         },
+        "obs_year_end": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1850,
+              "type": "integer"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "obs_year_start": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1850,
+              "type": "integer"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
         "reported_pct": {
           "anyOf": [
             {
@@ -1835,7 +1952,7 @@
       "type": "string"
     },
     "schema_version": {
-      "const": "2.4"
+      "const": "2.5"
     },
     "secondary_evidence_units": {
       "items": {
@@ -1915,6 +2032,6 @@
     "verification_method",
     "study_settings"
   ],
-  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.4)",
+  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.5)",
   "type": "object"
 }

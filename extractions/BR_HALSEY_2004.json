@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.4",
+  "schema_version": "2.5",
   "source_id": "BR_HALSEY_2004",
   "pdf_sha256": "fcc0d03c18e344d0992209e28cb25a4e92176611e908c4866e66533e8834d48e",
   "pdf_page_count": 6,
@@ -65,7 +65,13 @@
       "ascertainment_note": "212/529 IDF members responded, 88 submitted stools + 37 direct immunologist referrals = 125",
       "locator": "pp.2-3, Tables 1-2",
       "visual_verified": "TRUE",
-      "extra": {"adenovirus_table2_n": 3, "adenovirus_text_p5": "2 CVID + 1 selective IgA", "opv_ge1_pct": 73, "opv_3d_pct": 50, "hh_opv_post_dx_pct": 29},
+      "extra": {
+        "adenovirus_table2_n": 3,
+        "adenovirus_text_p5": "2 CVID + 1 selective IgA",
+        "opv_ge1_pct": 73,
+        "opv_3d_pct": 50,
+        "hh_opv_post_dx_pct": 29
+      },
       "notes": "Discrepancy between Table 2 (3 adeno in US IgG row) and text p.5 (2 CVID + 1 IgA) logged in source_discrepancies."
     },
     {
@@ -89,7 +95,9 @@
       "ascertainment_note": "Routine care recruitment",
       "locator": "pp.2-4, Tables 1-2",
       "visual_verified": "TRUE",
-      "extra": {"note_pv_exposure": "1 PV-positive participant had no recent OPV (likely contact acquisition); cleared on follow-up"},
+      "extra": {
+        "note_pv_exposure": "1 PV-positive participant had no recent OPV (likely contact acquisition); cleared on follow-up"
+      },
       "notes": "4/33 NPEV isolated (not further typed)."
     },
     {
@@ -113,7 +121,9 @@
       "ascertainment_note": "Routine care recruitment",
       "locator": "pp.2-4, Tables 1-2",
       "visual_verified": "TRUE",
-      "extra": {"note_pv_exposure": "3 PV-positive participants had no recent OPV (likely contact acquisition); all negative by 2-6 mo follow-up"},
+      "extra": {
+        "note_pv_exposure": "3 PV-positive participants had no recent OPV (likely contact acquisition); all negative by 2-6 mo follow-up"
+      },
       "notes": "15/95 NPEV isolated (not further typed). Across MX+BR combined (4 PV+), 3/4 cleared at 2-4 mo and 1/4 cleared 2 mo later."
     },
     {
@@ -137,7 +147,12 @@
       "ascertainment_note": "Routine care recruitment",
       "locator": "pp.2-3, Tables 1-2",
       "visual_verified": "TRUE",
-      "extra": {"age_range_yr": "5-75", "two_stools_n": 74, "one_stool_n": 20, "documented_opv_n": 24},
+      "extra": {
+        "age_range_yr": "5-75",
+        "two_stools_n": 74,
+        "one_stool_n": 20,
+        "documented_opv_n": 24
+      },
       "notes": "Zero PV, adenovirus, or NPEV isolated on culture and PCR."
     }
   ],
@@ -165,7 +180,11 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1, p.3-4, Table 2",
-      "extra": {"upper_95ci_printed_pct": 1.0, "one_sided_95ci_exact_pct": 0.97, "two_sided_95ci_exact_pct": 1.2},
+      "extra": {
+        "upper_95ci_printed_pct": 1.0,
+        "one_sided_95ci_exact_pct": 0.97,
+        "two_sided_95ci_exact_pct": 1.2
+      },
       "notes": "Primary upper-bound result: 0/306 persistent iVDPV excretors."
     },
     {
@@ -518,7 +537,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "FALSE",
       "locator": "p.4 (Discussion, Ref 19)",
-      "extra": {"shedding_range_weeks": "1-7", "secondary_source": "Triki et al. 2003 J Clin Microbiol 41:1203-11"},
+      "extra": {
+        "shedding_range_weeks": "1-7",
+        "secondary_source": "Triki et al. 2003 J Clin Microbiol 41:1203-11"
+      },
       "notes": "Secondary citation only; marked non-primary."
     }
   ],
