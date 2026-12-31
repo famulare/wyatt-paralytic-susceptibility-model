@@ -1,0 +1,239 @@
+{
+  "schema_version": "2.5",
+  "source_id": "AO_CDC_1999",
+  "pdf_sha256": "d16cb20a00b4f224bf099009610662cd8f53a3bad26d0ffe6dc435f11cf4b844",
+  "pdf_page_count": 24,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "secondary_evidence_units": [],
+  "study_settings": [
+    {
+      "setting_id": "ao99cdc_early",
+      "evidence_unit_id": "ao_luanda_1999_wpv3",
+      "geography": "Luanda and Bengo, with Benguela field reports",
+      "country_iso3": "AGO",
+      "year_start": 1999,
+      "year_end": 1999,
+      "setting_type": "conflict_outbreak",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV3",
+      "case_definition_summary": "Interim cumulative AFP notifications, not all virologically confirmed.",
+      "locator": "pp. 327–329",
+      "visual_verified": "TRUE",
+      "serotype_typing_method": "Stool isolation, South African National Institute of Virology",
+      "ascertainment_note": "Surveillance intensified after the pediatric hospital alert. Catchment changed as investigations expanded.",
+      "prior_immunity_context": "Displacement intensified late 1998. SNIDs in capitals in 1996. Coverage ≥90% per NID round in government-controlled areas.",
+      "extra": {
+        "nid_districts_1997": "147/165 (89%)",
+        "nid_districts_1998": "121/165 (73%)",
+        "estimated_1998_coverage_below_50_pct_provinces": "3/18",
+        "april_17_18_target": 526036,
+        "luanda_province_under5_vaccinated": 634368,
+        "nid_rounds_planned_july_september": 3
+      }
+    }
+  ],
+  "vaccine_formulations": [],
+  "human_clinical_rates": [
+    {
+      "obs_id": "ao99cdc_early_0323",
+      "setting_id": "ao99cdc_early",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "serotype_stratum": "all_PV_untyped",
+      "age_label_raw": "not specified",
+      "cases_n": 21,
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 327",
+      "deaths_n": 3,
+      "extra": {
+        "superseded_or_overlap_with": "AO_VALENTE_2000",
+        "report": "Luanda Pediatric Hospital",
+        "as_of": "1999-03-23"
+      }
+    },
+    {
+      "obs_id": "ao99cdc_early_0403",
+      "setting_id": "ao99cdc_early",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "serotype_stratum": "all_PV_untyped",
+      "age_label_raw": "predominantly <5 years",
+      "cases_n": 102,
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "marginal_total",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 327",
+      "deaths_n": "NA",
+      "extra": {
+        "superseded_or_overlap_with": "AO_VALENTE_2000",
+        "report": "Luanda and neighboring Bengo",
+        "as_of": "1999-04-03"
+      }
+    },
+    {
+      "obs_id": "ao99cdc_early_0411",
+      "setting_id": "ao99cdc_early",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "serotype_stratum": "all_PV_untyped",
+      "age_label_raw": "not specified",
+      "cases_n": 276,
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 328",
+      "deaths_n": 19,
+      "extra": {
+        "superseded_or_overlap_with": "AO_VALENTE_2000",
+        "report": "outbreak update",
+        "as_of": "1999-04-11"
+      }
+    },
+    {
+      "obs_id": "ao99cdc_early_0425",
+      "setting_id": "ao99cdc_early",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "serotype_stratum": "all_PV_untyped",
+      "age_label_raw": "not specified",
+      "cases_n": 634,
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 328",
+      "deaths_n": 39,
+      "extra": {
+        "superseded_or_overlap_with": "AO_VALENTE_2000",
+        "report": "outbreak update",
+        "as_of": "1999-04-25"
+      }
+    },
+    {
+      "obs_id": "ao99cdc_early_benguela",
+      "setting_id": "ao99cdc_early",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "serotype_stratum": "all_PV_untyped",
+      "age_label_raw": "<5 years",
+      "cases_n": 2,
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "nested_subwindow",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 328",
+      "deaths_n": "NA",
+      "extra": {
+        "superseded_or_overlap_with": "AO_VALENTE_2000",
+        "report": "Benguela field investigation, approximately 480 km south of Luanda",
+        "as_of": "NA"
+      }
+    },
+    {
+      "obs_id": "ao99cdc_early_dose_le2",
+      "setting_id": "ao99cdc_early",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "serotype_stratum": "all_PV_untyped",
+      "age_label_raw": "predominantly <5 years",
+      "cases_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "pp. 327–328",
+      "parent_obs_id": "ao99cdc_early_0403",
+      "partition_axis": "dose_stratum",
+      "dose_stratum": "≤2 OPV doses",
+      "case_share_pct": 90,
+      "extra": {
+        "superseded_or_overlap_with": "AO_VALENTE_2000"
+      }
+    },
+    {
+      "obs_id": "ao99cdc_early_dose_3",
+      "setting_id": "ao99cdc_early",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "serotype_stratum": "all_PV_untyped",
+      "age_label_raw": "predominantly <5 years",
+      "cases_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "pp. 327–328",
+      "parent_obs_id": "ao99cdc_early_0403",
+      "partition_axis": "dose_stratum",
+      "dose_stratum": "3 OPV doses",
+      "case_share_pct": 4,
+      "extra": {
+        "superseded_or_overlap_with": "AO_VALENTE_2000"
+      }
+    },
+    {
+      "obs_id": "ao99cdc_early_dose_4",
+      "setting_id": "ao99cdc_early",
+      "clinical_endpoint": "afp_declared_all_causes",
+      "serotype_stratum": "all_PV_untyped",
+      "age_label_raw": "predominantly <5 years",
+      "cases_n": "NA",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "pp. 327–328",
+      "parent_obs_id": "ao99cdc_early_0403",
+      "partition_axis": "dose_stratum",
+      "dose_stratum": "4 OPV doses",
+      "case_share_pct": 6,
+      "extra": {
+        "superseded_or_overlap_with": "AO_VALENTE_2000"
+      }
+    }
+  ],
+  "human_serology": [],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "ao99cdc_early_apr08",
+      "setting_id": "ao99cdc_early",
+      "target_agent": "PV3",
+      "metric_type": "isolation_yield",
+      "age_label_raw": "not specified",
+      "n_positive": 11,
+      "n_tested": 22,
+      "specimen_type": "stool_isolation",
+      "timing_relative_to_outbreak": "acute",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 328",
+      "reported_pct": 50,
+      "sampling_design_note": "AFP stool specimens submitted by MOH, preliminary results April 8. Unit is specimens."
+    }
+  ],
+  "human_cofactors_and_ve": [],
+  "case_line_lists": [],
+  "animal_and_molecular_phenotypes": [],
+  "source_discrepancies": [
+    {
+      "disc_id": "ao99cdc_d1",
+      "evidence_unit_id": "ao_luanda_1999_wpv3",
+      "target_table": "human_clinical_rates",
+      "target_row_id": "ao99cdc_early_0403",
+      "locator": "pp. 327–328",
+      "discrepancy_type": "pct_arithmetic_error",
+      "printed_value": "Preliminary investigation gives 90% ≤2 doses, 4% three and 6% four.",
+      "recomputed_or_alt_value": "Editorial gives approximately 90% ≤3 doses. Detailed categories imply 94% ≤3.",
+      "resolution_status": "open_check_needed"
+    }
+  ],
+  "digitized_figure_points": []
+}

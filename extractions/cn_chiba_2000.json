@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.5",
+  "source_id": "cn_chiba_2000",
+  "pdf_sha256": "d68feba3a42d228074de622cd151e1dce0263b7d2e68ad15808eb45afe81715f",
+  "pdf_page_count": 2,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "cn_chiba_2000_s1",
+      "evidence_unit_id": "cn_qinghai_1999_wpv1",
+      "country_iso3": "CHN",
+      "geography": "Xunhua, Qinghai",
+      "year_start": 1999,
+      "year_end": 1999,
+      "locator": "135–136",
+      "setting_type": "post_elimination_importation",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV1",
+      "visual_verified": "TRUE",
+      "prior_immunity_context": "Post-detection survey estimated OPV3 coverage 60%.",
+      "extra": {
+        "county_Muslim_pct_approx": 60,
+        "followup": "No continued circulation detected in three provinces. OPV Dec 1999 and Jan 2000 in three provinces, March in 12."
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "cn_chiba_2000_obs1",
+      "setting_id": "cn_chiba_2000_s1",
+      "locator": "135",
+      "is_primary_extract": "TRUE",
+      "cases_n": 1,
+      "age_label_raw": "16 months",
+      "clinical_endpoint": "paralytic_all",
+      "is_canonical_partition": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "serotype_stratum": "PV1",
+      "denominator_type": "case_only_no_denom",
+      "value_provenance": "printed_verbatim",
+      "sex_stratum": "male",
+      "dose_stratum": "0 OPV"
+    }
+  ],
+  "case_line_lists": [
+    {
+      "case_id": "cn_chiba_2000_case1",
+      "setting_id": "cn_chiba_2000_s1",
+      "locator": "135–136",
+      "is_primary_extract": "TRUE",
+      "case_label_raw": "Xunhua, 11 October 1999",
+      "age_label_raw": "16 months",
+      "clinical_endpoint": "paralytic_all",
+      "sex_stratum": "male",
+      "isolated_serotype": "PV1",
+      "vaccine_history": "No OPV",
+      "notes": "Fever, right leg flaccid paralysis. Festival two weeks earlier, no family travel to endemic neighbors.",
+      "marker_or_seq_summary": "South Asia genotype. 92% identity in 300 nt VP1 comparison, 98% at VP1/2A with 1998 Indian isolates (personal communication)."
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "cn_chiba_2000_viro1",
+      "setting_id": "cn_chiba_2000_s1",
+      "locator": "135",
+      "is_primary_extract": "TRUE",
+      "n_positive": 1,
+      "target_agent": "PV1",
+      "age_label_raw": "16 months",
+      "notes": "Index child, wild",
+      "row_granularity": "atomic_stratum",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1
+    },
+    {
+      "viro_id": "cn_chiba_2000_viro2",
+      "setting_id": "cn_chiba_2000_s1",
+      "locator": "135",
+      "is_primary_extract": "TRUE",
+      "n_positive": 1,
+      "target_agent": "PV1",
+      "age_label_raw": "unspecified",
+      "notes": "Positive contact, total number screened unstated",
+      "row_granularity": "atomic_stratum",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "value_provenance": "printed_verbatim"
+    }
+  ]
+}

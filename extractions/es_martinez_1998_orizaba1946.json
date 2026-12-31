@@ -1,0 +1,220 @@
+{
+  "schema_version": "2.5",
+  "source_id": "es_martinez_1998_orizaba1946",
+  "pdf_sha256": "a7616fe5908689ff77fc0696a037900072d03122faa4d506964460b88c8a2f6f",
+  "pdf_page_count": 10,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "es_martinez_1998_orizaba1946_main",
+      "evidence_unit_id": "mx_orizaba_1946_pre1949",
+      "visual_verified": "TRUE",
+      "country_iso3": "MEX",
+      "geography": "Orizaba, Veracruz",
+      "year_start": 1946,
+      "year_end": 1946,
+      "setting_type": "historical_pre1949",
+      "viral_regime": "unknown_pre1949",
+      "dominant_serotypes": "unknown_pre1949",
+      "locator": "pp. 231–237",
+      "population_total": 51044,
+      "case_definition_summary": "Paralytic presentations only. No laboratory typing. All hospitalized patients described as spinal.",
+      "extra": {
+        "census_1940": 48334,
+        "population_basis": "May 1946 municipal estimate. Rural cases included, catchment uncertain.",
+        "veracruz_1938_cases": 12,
+        "orizaba_1938_reported": 2,
+        "first_notification": "1946-05-03",
+        "through": "early August",
+        "report_date": "1946-08-20",
+        "family_secondary_symptomatic_observed": 0,
+        "csf_protein_mg_dl_range": [
+          40,
+          56
+        ],
+        "csf_glucose": "normal",
+        "sex": "slight male predominance"
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "setting_id": "es_martinez_1998_orizaba1946_main",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 231–234, 236",
+      "obs_id": "es_martinez_1998_orizaba1946_total",
+      "age_label_raw": "hasta 5 años",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "unknown_pre1949",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "marginal_total",
+      "age_max_yr": 5,
+      "notes": "First recognized case died. Total mortality unspecified. Peak age 1–2 years followed by 0–1.",
+      "cases_n": 26
+    },
+    {
+      "setting_id": "es_martinez_1998_orizaba1946_main",
+      "is_primary_extract": "TRUE",
+      "locator": "p. 233 §II d",
+      "obs_id": "es_martinez_1998_orizaba1946_age14",
+      "age_label_raw": "uno a cuatro años",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "unknown_pre1949",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "case_share_pct": 92.5,
+      "age_min_yr": 1,
+      "age_max_yr": 4,
+      "parent_obs_id": "es_martinez_1998_orizaba1946_total",
+      "partition_axis": "age"
+    },
+    {
+      "setting_id": "es_martinez_1998_orizaba1946_main",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 236–237 §IV",
+      "obs_id": "es_martinez_1998_orizaba1946_hospital",
+      "age_label_raw": "hasta 5 años",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "unknown_pre1949",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "extra": {
+        "category": "hospital"
+      },
+      "parent_obs_id": "es_martinez_1998_orizaba1946_total",
+      "partition_axis": "disposition",
+      "cases_n": 15
+    },
+    {
+      "setting_id": "es_martinez_1998_orizaba1946_main",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 236–237 §IV",
+      "obs_id": "es_martinez_1998_orizaba1946_home",
+      "age_label_raw": "hasta 5 años",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "unknown_pre1949",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "extra": {
+        "category": "home"
+      },
+      "parent_obs_id": "es_martinez_1998_orizaba1946_total",
+      "partition_axis": "disposition",
+      "cases_n": 8
+    },
+    {
+      "setting_id": "es_martinez_1998_orizaba1946_main",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 236–237 §IV",
+      "obs_id": "es_martinez_1998_orizaba1946_transfer_mexico_city",
+      "age_label_raw": "hasta 5 años",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "unknown_pre1949",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "extra": {
+        "category": "transfer_mexico_city"
+      },
+      "parent_obs_id": "es_martinez_1998_orizaba1946_total",
+      "partition_axis": "disposition",
+      "cases_n": 3
+    },
+    {
+      "setting_id": "es_martinez_1998_orizaba1946_main",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 236–237 §IV",
+      "obs_id": "es_martinez_1998_orizaba1946_favorable",
+      "age_label_raw": "hasta 5 años",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "unknown_pre1949",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "nested_subwindow",
+      "extra": {
+        "category": "favorable"
+      },
+      "case_share_pct": 15.4,
+      "cases_n": 4
+    },
+    {
+      "setting_id": "es_martinez_1998_orizaba1946_main",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 236–237 §IV",
+      "obs_id": "es_martinez_1998_orizaba1946_stationary",
+      "age_label_raw": "hasta 5 años",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "unknown_pre1949",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "nested_subwindow",
+      "extra": {
+        "category": "stationary"
+      },
+      "case_share_pct": 34.6,
+      "cases_n": 9
+    },
+    {
+      "setting_id": "es_martinez_1998_orizaba1946_main",
+      "is_primary_extract": "TRUE",
+      "locator": "pp. 236–237 §IV",
+      "obs_id": "es_martinez_1998_orizaba1946_limited_active_movement",
+      "age_label_raw": "hasta 5 años",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "unknown_pre1949",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "nested_subwindow",
+      "extra": {
+        "category": "limited_active_movement"
+      },
+      "case_share_pct": 26.9,
+      "cases_n": 7
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "es_martinez_1998_orizaba1946_disc1",
+      "evidence_unit_id": "mx_orizaba_1946_pre1949",
+      "locator": "p. 233",
+      "printed_value": "92.5% aged 1–4",
+      "recomputed_or_alt_value": "24/26 would be 92.31%. No exact numerator printed.",
+      "discrepancy_type": "pct_arithmetic_error",
+      "target_table": "human_clinical_rates",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "es_martinez_1998_orizaba1946_disc2",
+      "evidence_unit_id": "mx_orizaba_1946_pre1949",
+      "locator": "pp. 236–237",
+      "printed_value": "Favorable 15.4% then 15.3%",
+      "recomputed_or_alt_value": "4/26 = 15.38%",
+      "discrepancy_type": "pct_arithmetic_error",
+      "target_table": "human_clinical_rates",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "es_martinez_1998_orizaba1946_disc3",
+      "evidence_unit_id": "mx_orizaba_1946_pre1949",
+      "locator": "pp. 231, 236",
+      "printed_value": "15 hospitalized, 8 home and 3 transferred, also a fatal first case",
+      "recomputed_or_alt_value": "Disposition totals 26 with no separate death slot. Inclusion unclear.",
+      "discrepancy_type": "row_sum_mismatch",
+      "target_table": "human_clinical_rates",
+      "resolution_status": "open_check_needed"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "schema_version": "2.5",
+  "source_id": "desai_2014_canada_vapp_case",
+  "pdf_sha256": "ac6a9f2fee2e195ac612ce4f1b87bea37fba5fb9cdd6b5f1d3463185b31f8d6a",
+  "pdf_page_count": 2,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "evidence_unit_id": "ca_canada_2014_vapp",
+      "country_iso3": "CAN",
+      "geography": "Canada, vaccinated and became ill in China",
+      "year_start": 2014,
+      "year_end": 2014,
+      "locator": "227–228",
+      "setting_type": "hospital_series",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "Sabin3",
+      "visual_verified": "TRUE",
+      "notes": "Publication year proxy. Clinical dates not specified.",
+      "extra": {
+        "literature_only": "First OPV 1/750000, all doses 1/2.4 million. Two IPV doses >90% protection types 1 and 2, 75% type 3."
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "desai_2014_canada_vapp_case_obs1",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227–228",
+      "is_primary_extract": "TRUE",
+      "cases_n": 1,
+      "age_label_raw": "6 months plus approximately 3 weeks",
+      "clinical_endpoint": "paralytic_all",
+      "is_canonical_partition": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "serotype_stratum": "Sabin3",
+      "denominator_type": "case_only_no_denom",
+      "value_provenance": "printed_verbatim",
+      "vapp_exposure_class": "recipient",
+      "dose_stratum": "2 IPV then first OPV",
+      "notes": "ACCA probable"
+    }
+  ],
+  "case_line_lists": [
+    {
+      "case_id": "desai_2014_canada_vapp_case_case1",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227–228",
+      "is_primary_extract": "TRUE",
+      "case_label_raw": "ACCA probable VAPP",
+      "age_label_raw": "6 months plus approximately 3 weeks",
+      "clinical_endpoint": "paralytic_all",
+      "sex_stratum": "male",
+      "isolated_serotype": "Sabin3",
+      "vapp_exposure_class": "recipient",
+      "onset_interval_days": "approximately 21",
+      "vaccine_history": "IPV x2 Canada, OPV with DTP China at 6 months, hepatitis B one week later",
+      "pid_or_cofactor": "Apparently immunocompetent, normal Ig subclasses, HIV negative",
+      "residual_outcome": "Persistent left leg weakness, denervation, anterior horn signal C2–5 and T10–12",
+      "marker_or_seq_summary": "99.7% homology with parent OPV",
+      "extra": {
+        "initial_diagnosis": "GBS",
+        "CSF_WBC_per_L": "12 × 10^6",
+        "protein_g_L": 1.43,
+        "Canadian_titers": [
+          "<1:8",
+          "1:32",
+          "1:128"
+        ],
+        "PV3_seven_months_later": "1:8"
+      }
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "desai_2014_canada_vapp_case_viro1",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227–228",
+      "is_primary_extract": "TRUE",
+      "n_positive": 0,
+      "target_agent": "PV1",
+      "age_label_raw": "6 months plus approximately 3 weeks",
+      "notes": "China at onset. NPEV denominator cultures, PV denominator child.",
+      "row_granularity": "atomic_stratum",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1
+    },
+    {
+      "viro_id": "desai_2014_canada_vapp_case_viro2",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227–228",
+      "is_primary_extract": "TRUE",
+      "n_positive": 0,
+      "target_agent": "PV2",
+      "age_label_raw": "6 months plus approximately 3 weeks",
+      "notes": "China at onset. NPEV denominator cultures, PV denominator child.",
+      "row_granularity": "atomic_stratum",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1
+    },
+    {
+      "viro_id": "desai_2014_canada_vapp_case_viro3",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227–228",
+      "is_primary_extract": "TRUE",
+      "n_positive": 1,
+      "target_agent": "Sabin3",
+      "age_label_raw": "6 months plus approximately 3 weeks",
+      "notes": "China at onset. NPEV denominator cultures, PV denominator child.",
+      "row_granularity": "atomic_stratum",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1
+    },
+    {
+      "viro_id": "desai_2014_canada_vapp_case_viro4",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227–228",
+      "is_primary_extract": "TRUE",
+      "n_positive": 0,
+      "target_agent": "non_polio_ev",
+      "age_label_raw": "6 months plus approximately 3 weeks",
+      "notes": "China at onset. NPEV denominator cultures, PV denominator child.",
+      "row_granularity": "atomic_stratum",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 2
+    },
+    {
+      "viro_id": "desai_2014_canada_vapp_case_viro5",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227",
+      "is_primary_extract": "TRUE",
+      "n_positive": 0,
+      "target_agent": "any_PV",
+      "age_label_raw": "almost one year",
+      "notes": "Canada repeat",
+      "row_granularity": "atomic_stratum",
+      "timing_relative_to_outbreak": "convalescent_post_outbreak",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1
+    },
+    {
+      "viro_id": "desai_2014_canada_vapp_case_viro6",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227",
+      "is_primary_extract": "TRUE",
+      "n_positive": 0,
+      "target_agent": "any_PV",
+      "age_label_raw": "almost one year",
+      "notes": "Canada repeat",
+      "row_granularity": "atomic_stratum",
+      "timing_relative_to_outbreak": "convalescent_post_outbreak",
+      "specimen_type": "throat_swab",
+      "metric_type": "isolation_yield",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1
+    }
+  ],
+  "human_serology": [
+    {
+      "sero_id": "desai_2014_canada_vapp_case_sero1",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227–228",
+      "is_primary_extract": "TRUE",
+      "age_label_raw": "almost one year",
+      "metric_type": "seronegative_prevalence",
+      "serotype_tested": "PV1",
+      "timing_relative_to_outbreak": "convalescent_post_outbreak",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "notes": "Single child after IVIG. Descriptive classification uses 1:8 reporting limit. No study cutoff or prevalence estimate.",
+      "extra": {
+        "reciprocal_titer": "<8"
+      }
+    },
+    {
+      "sero_id": "desai_2014_canada_vapp_case_sero2",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227–228",
+      "is_primary_extract": "TRUE",
+      "age_label_raw": "almost one year",
+      "metric_type": "seropositive_prevalence",
+      "serotype_tested": "PV2",
+      "timing_relative_to_outbreak": "convalescent_post_outbreak",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "notes": "Single child after IVIG. Descriptive classification uses 1:8 reporting limit. No study cutoff or prevalence estimate.",
+      "extra": {
+        "reciprocal_titer": "32"
+      }
+    },
+    {
+      "sero_id": "desai_2014_canada_vapp_case_sero3",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227–228",
+      "is_primary_extract": "TRUE",
+      "age_label_raw": "almost one year",
+      "metric_type": "seropositive_prevalence",
+      "serotype_tested": "PV3",
+      "timing_relative_to_outbreak": "convalescent_post_outbreak",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "notes": "Single child after IVIG. Descriptive classification uses 1:8 reporting limit. No study cutoff or prevalence estimate.",
+      "extra": {
+        "reciprocal_titer": "128"
+      }
+    },
+    {
+      "sero_id": "desai_2014_canada_vapp_case_sero4",
+      "setting_id": "desai_2014_canada_vapp_case_s1",
+      "locator": "227–228",
+      "is_primary_extract": "TRUE",
+      "age_label_raw": "seven months after initial serology",
+      "metric_type": "seropositive_prevalence",
+      "serotype_tested": "PV3",
+      "timing_relative_to_outbreak": "longitudinal_followup",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "notes": "Single child after IVIG. Descriptive classification uses 1:8 reporting limit. No study cutoff or prevalence estimate.",
+      "extra": {
+        "reciprocal_titer": "8"
+      }
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "desai_2014_canada_vapp_case_disc1",
+      "locator": "227 IVIG",
+      "evidence_unit_id": "ca_canada_2014_vapp",
+      "target_table": "case_line_lists",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Three additional days",
+      "recomputed_or_alt_value": "Parenthesis says five days",
+      "resolution_status": "open_check_needed"
+    },
+    {
+      "disc_id": "desai_2014_canada_vapp_case_disc2",
+      "locator": "227 citation vs footer",
+      "evidence_unit_id": "ca_canada_2014_vapp",
+      "target_table": "study_settings",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "Article citation 25(4)",
+      "recomputed_or_alt_value": "Footer 24(4)",
+      "resolution_status": "open_check_needed"
+    }
+  ]
+}

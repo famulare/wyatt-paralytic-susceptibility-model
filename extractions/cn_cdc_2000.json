@@ -1,0 +1,133 @@
+{
+  "schema_version": "2.5",
+  "source_id": "cn_cdc_2000",
+  "pdf_sha256": "1a2c9a6ef4872f1665981cb93119cd3ac49388000a0d8fc98c9d1cfca543903a",
+  "pdf_page_count": 22,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "secondary_evidence_units": [],
+  "study_settings": [
+    {
+      "setting_id": "qh99_xunhua",
+      "evidence_unit_id": "cn_qinghai_1999_wpv1",
+      "geography": "Xunhua Autonomous County, Haidong Prefecture, Qinghai, China",
+      "country_iso3": "CHN",
+      "year_start": 1999,
+      "year_end": 1999,
+      "setting_type": "post_elimination_importation",
+      "viral_regime": "WPV",
+      "dominant_serotypes": "PV1",
+      "case_definition_summary": "One paralytic AFP case confirmed as imported WPV1. Active searches identified no further cases.",
+      "locator": "pp. 113–114",
+      "visual_verified": "TRUE",
+      "endemicity_class": "post_elimination",
+      "serotype_typing_method": "Qinghai provincial stool isolation and national laboratory differentiation in Beijing.",
+      "ascertainment_note": "Retrospective hospital records and active facility and village searches. Since 1996 annual nonpolio AFP >1.5/100000 population and two adequate specimens in 70–90%.",
+      "extra": {
+        "last_indigenous_isolation": 1994,
+        "approx_sala_population": 80000,
+        "background_only": "Typical paralytic case to infection ratio 1:200 in fully susceptible populations, not measured here.",
+        "november_1999": "Planned Qinghai and Tibet OPV ages 0–3 plus local Xunhua response.",
+        "december_1999": "Round 1 ages 0–9 in 6 of 8 prefectures.",
+        "january_2000": "Round 2 targeted 7.1 million in Qinghai, Ningxia, most of Gansu and parts of Tibet. Additional SNIDs January 5–6 aged 0–3.",
+        "march_april_2000": "Two further rounds planned, approximately 26 million targeted."
+      }
+    }
+  ],
+  "vaccine_formulations": [],
+  "human_clinical_rates": [
+    {
+      "obs_id": "qh99_xunhua_index",
+      "setting_id": "qh99_xunhua",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "serotype_stratum": "PV1",
+      "age_label_raw": "16 months",
+      "cases_n": 1,
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 113",
+      "sex_stratum": "male",
+      "age_min_yr": 1.33333,
+      "age_max_yr": 1.33333
+    },
+    {
+      "obs_id": "qh99_xunhua_additional",
+      "setting_id": "qh99_xunhua",
+      "clinical_endpoint": "paralytic_all",
+      "serotype_stratum": "all_PV_untyped",
+      "age_label_raw": "all ages",
+      "cases_n": 0,
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "FALSE",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "pp. 113–114",
+      "notes": "Additional polio cases in active searches and retrospective review, excluding index."
+    }
+  ],
+  "human_serology": [],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "qh99_xunhua_index",
+      "setting_id": "qh99_xunhua",
+      "target_agent": "PV1",
+      "metric_type": "isolation_yield",
+      "age_label_raw": "16 months",
+      "n_positive": 2,
+      "n_tested": 2,
+      "specimen_type": "stool_isolation",
+      "timing_relative_to_outbreak": "acute",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 113",
+      "sampling_design_note": "Two specimens from one boy within 14 days of onset, both yielded poliovirus."
+    },
+    {
+      "viro_id": "qh99_xunhua_contacts",
+      "setting_id": "qh99_xunhua",
+      "target_agent": "PV1",
+      "metric_type": "carriage_prevalence",
+      "age_label_raw": "children",
+      "n_positive": 1,
+      "n_tested": 5,
+      "specimen_type": "stool_isolation",
+      "timing_relative_to_outbreak": "acute",
+      "row_granularity": "atomic_stratum",
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "locator": "p. 113",
+      "sampling_design_note": "Denominator is child contacts, not specimens. No additional paralytic cases detected."
+    }
+  ],
+  "human_cofactors_and_ve": [],
+  "case_line_lists": [
+    {
+      "case_id": "qh99_index_boy",
+      "setting_id": "qh99_xunhua",
+      "case_label_raw": "16-month-old boy",
+      "age_label_raw": "16 months",
+      "age_yr": 1.33333,
+      "sex_stratum": "male",
+      "clinical_endpoint": "afp_confirmed_polio",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "98% related to central and northern Indian isolates of 1998–1999, unrelated to Chinese strains circulating until 1994.",
+      "locator": "p. 113",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "onset": "1999-10-12",
+        "reported": "1999-10-13",
+        "presentation": "Unable to stand or walk",
+        "travel": "No reported travel outside Xunhua by boy or immediate family in preceding two months.",
+        "group": "Sala"
+      }
+    }
+  ],
+  "animal_and_molecular_phenotypes": [],
+  "source_discrepancies": [],
+  "digitized_figure_points": []
+}

@@ -1,0 +1,216 @@
+{
+  "schema_version": "2.5",
+  "source_id": "jp_iasr_2001_miyazaki",
+  "pdf_sha256": "3566fd783059802b5219e5b519949662c780f39c0d1e27ba0a9f2bd4e74420a3",
+  "pdf_page_count": 28,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "jp_iasr_2001_miyazaki_household",
+      "evidence_unit_id": "jp_miyazaki_2000_vapp_contact",
+      "geography": "Miyazaki, Japan",
+      "country_iso3": "JPN",
+      "year_start": 2000,
+      "year_end": 2000,
+      "setting_type": "household_contact_study",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "Sabin3",
+      "locator": "IASR 22(3) p. 63 (PDF 9)",
+      "visual_verified": "TRUE",
+      "ascertainment_note": "AFP notified to Miyazaki City Health Center on 25 May 2000. Neither the patient nor contacts reported travel to polio-endemic areas. No local hand, foot and mouth disease outbreak.",
+      "case_definition_summary": "Progressive flaccid paralysis attributed to contact with a vaccinated daughter on clinical, epidemiological and virological evidence.",
+      "serotype_typing_method": "Neutralization, PCR-RFLP and partial sequencing",
+      "extra": {
+        "source_contact": "Second daughter",
+        "source_dose_number": 2,
+        "source_dose_date": "2000-04-26",
+        "exposure": "Father cared for daughter during toileting."
+      }
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "jp_iasr_2001_miyazaki_vapp",
+      "setting_id": "jp_iasr_2001_miyazaki_household",
+      "is_primary_extract": "TRUE",
+      "locator": "IASR 22(3) p. 63 (PDF 9)",
+      "serotype_stratum": "Sabin3",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "37歳",
+      "age_min_yr": 37,
+      "age_max_yr": 37,
+      "sex_stratum": "male",
+      "vapp_exposure_class": "contact",
+      "cases_n": 1,
+      "denominator_type": "case_only_no_denom",
+      "row_granularity": "atomic_stratum",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "notes": "Same patient as the case line list. The contact screen supplies no denominator for paralysis risk."
+    }
+  ],
+  "case_line_lists": [
+    {
+      "case_id": "jp_iasr_2001_miyazaki_father",
+      "setting_id": "jp_iasr_2001_miyazaki_household",
+      "is_primary_extract": "TRUE",
+      "locator": "IASR 22(3) p. 63 (PDF 9)",
+      "case_label_raw": "患者（ワクチン歴不明、37歳、男性）",
+      "age_yr": 37,
+      "age_label_raw": "37歳",
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "vapp_exposure_class": "contact",
+      "vaccine_history": "Unknown",
+      "isolated_serotype": "PV3",
+      "marker_or_seq_summary": "Vaccine-related recombinant type 3 in father and daughter with matching sequences in two reported regions.",
+      "notes": "Left leg first, then right leg and both arms. Clinical findings, MRI and CSF favored polio over Guillain-Barré syndrome.",
+      "extra": {
+        "fever_date": "2000-05-17",
+        "temperature_c": 38.9,
+        "paralysis_date": "2000-05-19",
+        "csf_cells_per_3_mm3": 2508,
+        "csf_protein_mg_dl": 78,
+        "reported_days_before_fever": 11,
+        "interval_note": "Possibly refers to stool care. See timing discrepancy."
+      }
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "jp_iasr_2001_miyazaki_father_stool",
+      "setting_id": "jp_iasr_2001_miyazaki_household",
+      "is_primary_extract": "TRUE",
+      "locator": "IASR 22(3) p. 63 (PDF 9)",
+      "target_agent": "Sabin3",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "37歳",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "n_positive": 1,
+      "assay_method": "Virus isolation",
+      "sampling_design_note": "Father. Counts are persons per specimen type. Collection dates unspecified.",
+      "extra": {
+        "person_group": "father"
+      }
+    },
+    {
+      "viro_id": "jp_iasr_2001_miyazaki_father_throat",
+      "setting_id": "jp_iasr_2001_miyazaki_household",
+      "is_primary_extract": "TRUE",
+      "locator": "IASR 22(3) p. 63 (PDF 9)",
+      "target_agent": "Sabin3",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "throat_swab",
+      "age_label_raw": "37歳",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "n_positive": 1,
+      "assay_method": "Virus isolation",
+      "sampling_design_note": "Father. Counts are persons per specimen type. Collection dates unspecified.",
+      "extra": {
+        "person_group": "father"
+      }
+    },
+    {
+      "viro_id": "jp_iasr_2001_miyazaki_father_csf",
+      "setting_id": "jp_iasr_2001_miyazaki_household",
+      "is_primary_extract": "TRUE",
+      "locator": "IASR 22(3) p. 63 (PDF 9)",
+      "target_agent": "any_PV",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "csf_isolation",
+      "age_label_raw": "37歳",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "n_positive": 0,
+      "assay_method": "Virus isolation",
+      "sampling_design_note": "Father. Counts are persons per specimen type. Collection dates unspecified.",
+      "extra": {
+        "person_group": "father"
+      }
+    },
+    {
+      "viro_id": "jp_iasr_2001_miyazaki_daughter",
+      "setting_id": "jp_iasr_2001_miyazaki_household",
+      "is_primary_extract": "TRUE",
+      "locator": "IASR 22(3) p. 63 (PDF 9)",
+      "target_agent": "Sabin3",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "子供（次女） (age unspecified)",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 1,
+      "n_positive": 1,
+      "assay_method": "Virus isolation",
+      "sampling_design_note": "Vaccinated second daughter. Counts are persons per specimen type. Collection dates unspecified.",
+      "extra": {
+        "person_group": "daughter"
+      }
+    },
+    {
+      "viro_id": "jp_iasr_2001_miyazaki_staff",
+      "setting_id": "jp_iasr_2001_miyazaki_household",
+      "is_primary_extract": "TRUE",
+      "locator": "IASR 22(3) p. 63 (PDF 9)",
+      "target_agent": "any_PV",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "医療従事者 (age unspecified)",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 63,
+      "n_positive": 0,
+      "assay_method": "Virus isolation",
+      "sampling_design_note": "Healthcare workers. Counts are persons per specimen type. Collection dates unspecified.",
+      "extra": {
+        "person_group": "staff"
+      }
+    },
+    {
+      "viro_id": "jp_iasr_2001_miyazaki_family",
+      "setting_id": "jp_iasr_2001_miyazaki_household",
+      "is_primary_extract": "TRUE",
+      "locator": "IASR 22(3) p. 63 (PDF 9)",
+      "target_agent": "any_PV",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "specimen_type": "stool_isolation",
+      "age_label_raw": "家族等（次女以外） (age unspecified)",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "n_tested": 9,
+      "n_positive": 0,
+      "assay_method": "Virus isolation",
+      "sampling_design_note": "Family and others excluding second daughter. Counts are persons per specimen type. Collection dates unspecified.",
+      "extra": {
+        "person_group": "family"
+      }
+    }
+  ],
+  "source_discrepancies": [
+    {
+      "disc_id": "jp_iasr_2001_miyazaki_timing",
+      "evidence_unit_id": "jp_miyazaki_2000_vapp_contact",
+      "target_table": "case_line_lists",
+      "target_row_id": "jp_iasr_2001_miyazaki_father",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "April 26 dose 2, May 17 fever, May 19 paralysis. Conclusion mentions 11 days before fever.",
+      "recomputed_or_alt_value": "21 days from vaccination to fever, 23 to paralysis.",
+      "resolution_status": "open_check_needed",
+      "locator": "IASR 22(3) p. 63 (PDF 9)",
+      "notes": "Possible error only if 11 days modifies vaccination. It may date the toileting exposure instead. No onset interval assigned."
+    }
+  ]
+}
