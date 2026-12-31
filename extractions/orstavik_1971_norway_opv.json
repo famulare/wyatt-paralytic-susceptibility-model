@@ -1,0 +1,1044 @@
+{
+  "schema_version": "2.5",
+  "source_id": "orstavik_1971_norway_opv",
+  "pdf_sha256": "0926f33f65747b9972bd3f0f6990d794545bf102f00846406140b73df89ab3bb",
+  "pdf_page_count": 7,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "evidence_unit_id": "no_national_1965_1979_vapp",
+      "visual_verified": "TRUE",
+      "geography": "Norway, including Troms outbreak",
+      "country_iso3": "NOR",
+      "year_start": 1965,
+      "year_end": 1970,
+      "setting_type": "national_surveillance",
+      "viral_regime": "WPV_and_VAPP",
+      "dominant_serotypes": "WPV1/2/3 & Sabin OPV",
+      "locator": "pp.733–738",
+      "population_total": 3800000,
+      "case_definition_summary": "Lower motor neuron paralysis lasting over 60 days. Association defined by OPV in previous 30 days or family vaccination within 60 days, after separating outbreak cases.",
+      "ascertainment_note": "All notifications from autumn 1965 OPV introduction through 1970. Excludes three paralytic and one nonparalytic pre-campaign outbreak cases.",
+      "prior_immunity_context": "IPV since 1957, replaced by tOPV in autumn 1965.",
+      "serotype_typing_method": "Isolation and intratypic marker tests. Wild-like and vaccine-like are phenotypes, not definitive origins.",
+      "notes": "Subset of 1965–1979 evidence unit. Cases 12 and 13 have uncertain attribution despite qualifying contact intervals."
+    }
+  ],
+  "vaccine_formulations": [
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "formulation_id": "orstavik_1971_norway_opv_topv",
+      "strain_name": "Sabin trivalent",
+      "manufacturer": "Glaxo Laboratories Ltd.",
+      "serotype_stratum": "Sabin_tOPV",
+      "schedule_note": "Three infant doses starting at 6–7 months, school entry series and booster at 16. Expanded programme in 1967.",
+      "notes": "17 batches distributed.",
+      "locator": "pp.733–734,737"
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "obs_id": "orstavik_1971_norway_opv_total",
+      "cases_n": 17,
+      "age_label_raw": "all ages",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "serotype_stratum": "mixed_PV",
+      "is_primary_extract": "TRUE",
+      "is_canonical_partition": "FALSE",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "locator": "p.733 Patients"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "obs_id": "orstavik_1971_norway_opv_epidemic",
+      "cases_n": 7,
+      "age_label_raw": "all ages",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "serotype_stratum": "mixed_PV",
+      "is_primary_extract": "TRUE",
+      "is_canonical_partition": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "parent_obs_id": "orstavik_1971_norway_opv_total",
+      "partition_axis": "epidemiologic_group_x_exposure",
+      "obs_year_start": 1965,
+      "obs_year_end": 1965,
+      "notes": "Years span observed onsets in this group.",
+      "locator": "pp.734–735, Table 1, epidemic"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "obs_id": "orstavik_1971_norway_opv_sporadic",
+      "cases_n": 4,
+      "age_label_raw": "all ages",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "serotype_stratum": "mixed_PV",
+      "is_primary_extract": "TRUE",
+      "is_canonical_partition": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "parent_obs_id": "orstavik_1971_norway_opv_total",
+      "partition_axis": "epidemiologic_group_x_exposure",
+      "obs_year_start": 1966,
+      "obs_year_end": 1969,
+      "notes": "Years span observed onsets in this group.",
+      "locator": "pp.734–735, Table 1, sporadic"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "obs_id": "orstavik_1971_norway_opv_associated",
+      "cases_n": 6,
+      "age_label_raw": "all ages",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "serotype_stratum": "mixed_PV",
+      "is_primary_extract": "TRUE",
+      "is_canonical_partition": "FALSE",
+      "row_granularity": "marginal_total",
+      "value_provenance": "printed_verbatim",
+      "parent_obs_id": "NA",
+      "partition_axis": "NA",
+      "obs_year_start": 1965,
+      "obs_year_end": 1969,
+      "notes": "Years span observed onsets in this group.",
+      "locator": "pp.734–735, Table 1, associated"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "obs_id": "orstavik_1971_norway_opv_recipient",
+      "cases_n": 2,
+      "age_label_raw": "all ages",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "serotype_stratum": "mixed_PV",
+      "is_primary_extract": "TRUE",
+      "is_canonical_partition": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "parent_obs_id": "orstavik_1971_norway_opv_total",
+      "partition_axis": "epidemiologic_group_x_exposure",
+      "vapp_exposure_class": "recipient",
+      "obs_year_start": 1968,
+      "obs_year_end": 1968,
+      "locator": "p.736 vaccine-associated cases"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "obs_id": "orstavik_1971_norway_opv_contact",
+      "cases_n": 4,
+      "age_label_raw": "all ages",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "case_only_no_denom",
+      "serotype_stratum": "mixed_PV",
+      "is_primary_extract": "TRUE",
+      "is_canonical_partition": "TRUE",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "parent_obs_id": "orstavik_1971_norway_opv_total",
+      "partition_axis": "epidemiologic_group_x_exposure",
+      "vapp_exposure_class": "contact",
+      "obs_year_start": 1965,
+      "obs_year_end": 1969,
+      "locator": "p.736 vaccine-associated cases"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "obs_id": "orstavik_1971_norway_opv_doses",
+      "cases_n": 6,
+      "age_label_raw": "all ages",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "opv_doses_distributed",
+      "serotype_stratum": "mixed_PV",
+      "is_primary_extract": "TRUE",
+      "is_canonical_partition": "FALSE",
+      "row_granularity": "marginal_total",
+      "value_provenance": "author_estimated",
+      "denominator_value": 5000000,
+      "reported_rate_per_100k": 0.12,
+      "extra": {
+        "printed_rate_per_million": 1.2
+      },
+      "notes": "Same six temporally associated cases including four contacts. Approximate denominator over full surveillance period.",
+      "locator": "p.738 Discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "obs_id": "orstavik_1971_norway_opv_persons",
+      "cases_n": 6,
+      "age_label_raw": "all ages",
+      "clinical_endpoint": "paralytic_all",
+      "denominator_type": "opv_recipients_vaccinated",
+      "serotype_stratum": "mixed_PV",
+      "is_primary_extract": "TRUE",
+      "is_canonical_partition": "FALSE",
+      "row_granularity": "marginal_total",
+      "value_provenance": "author_estimated",
+      "denominator_value": 1400000,
+      "reported_rate_per_100k": 0.43,
+      "extra": {
+        "printed_rate_per_million": 4.3
+      },
+      "notes": "Same six temporally associated cases including four contacts. Approximate denominator over full surveillance period.",
+      "locator": "p.738 Discussion"
+    }
+  ],
+  "case_line_lists": [
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case1",
+      "case_label_raw": "1",
+      "age_label_raw": "9",
+      "age_yr": 9,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "2 × IPV 8 years before, OPV 4 days after",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "NA",
+      "isolated_serotype": "PV1, PV3",
+      "marker_or_seq_summary": "P1 W and P3 V",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1965,
+        "group": "epidemic",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 7,
+            "PV1": "40",
+            "PV2": "<5",
+            "PV3": "<5"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 1, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case2",
+      "case_label_raw": "2",
+      "age_label_raw": "15",
+      "age_yr": 15,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "4 × IPV at least 4 years before",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "NA",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "P1 W",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1965,
+        "group": "epidemic",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 2,
+            "PV1": "80",
+            "PV2": "5",
+            "PV3": "160"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 2, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case3",
+      "case_label_raw": "3",
+      "age_label_raw": "24",
+      "age_yr": 24,
+      "sex_stratum": "female",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "none",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "NA",
+      "isolated_serotype": "none detected",
+      "marker_or_seq_summary": "none detected",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1965,
+        "group": "epidemic",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 6,
+            "PV1": "10",
+            "PV2": "<5",
+            "PV3": "320"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 3, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case4",
+      "case_label_raw": "4",
+      "age_label_raw": "12",
+      "age_yr": 12,
+      "sex_stratum": "female",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "4 × IPV 6–8 years before, OPV 2 days before",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "2",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "P1 W",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1965,
+        "group": "epidemic",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 3,
+            "PV1": "20",
+            "PV2": "<5",
+            "PV3": "320"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 4, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case5",
+      "case_label_raw": "5",
+      "age_label_raw": "1",
+      "age_yr": 1,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "none",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "NA",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "P1 W",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1965,
+        "group": "epidemic"
+      },
+      "locator": "p.735 Table 1 case 5, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case6",
+      "case_label_raw": "6",
+      "age_label_raw": "15",
+      "age_yr": 15,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "4 × IPV 6–8 years before, OPV 10 days before",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "10",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "P1 W",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1965,
+        "group": "epidemic",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 4,
+            "PV1": "80",
+            "PV2": "20",
+            "PV3": "<5"
+          },
+          {
+            "day_after_onset": 37,
+            "PV1": "40",
+            "PV2": "20",
+            "PV3": "<5"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 6, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case7",
+      "case_label_raw": "7",
+      "age_label_raw": "26",
+      "age_yr": 26,
+      "sex_stratum": "female",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "4 × IPV at least 4 years before",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "NA",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "P1 W",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1965,
+        "group": "epidemic",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 6,
+            "PV1": "10",
+            "PV2": "160",
+            "PV3": "<5"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 7, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case8",
+      "case_label_raw": "8",
+      "age_label_raw": "18",
+      "age_yr": 18,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "3 × IPV 8 years before",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "NA",
+      "isolated_serotype": "PV3",
+      "marker_or_seq_summary": "P3 V ?",
+      "notes": "Intermediate rct, vaccine-like serodifferentiation. Origin uncertain.",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1966,
+        "group": "sporadic",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 7,
+            "PV1": "<5",
+            "PV2": "40",
+            "PV3": "160"
+          },
+          {
+            "day_after_onset": 33,
+            "PV1": "<5",
+            "PV2": "40",
+            "PV3": "80"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 8, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case9",
+      "case_label_raw": "9",
+      "age_label_raw": "53",
+      "age_yr": 53,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "none",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "NA",
+      "isolated_serotype": "none detected",
+      "marker_or_seq_summary": "none detected",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1966,
+        "group": "sporadic"
+      },
+      "locator": "p.735 Table 1 case 9, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case10",
+      "case_label_raw": "10",
+      "age_label_raw": "46",
+      "age_yr": 46,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "none",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "NA",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "P1 W",
+      "notes": "Discordant markers. Classified wild-like on dextran sulfate result.",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1966,
+        "group": "sporadic",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 6,
+            "PV1": "40",
+            "PV2": "5",
+            "PV3": "<5"
+          },
+          {
+            "day_after_onset": 13,
+            "PV1": "40",
+            "PV2": "<5",
+            "PV3": "<5"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 10, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case11",
+      "case_label_raw": "11",
+      "age_label_raw": "38",
+      "age_yr": 38,
+      "sex_stratum": "female",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "none",
+      "vapp_exposure_class": "NA",
+      "onset_interval_days": "NA",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "P1 W",
+      "notes": "Wild-like in both tests. Possible importation.",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1969,
+        "group": "sporadic",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 4,
+            "PV1": "16",
+            "PV2": "8",
+            "PV3": "128"
+          },
+          {
+            "day_after_onset": 13,
+            "PV1": "256",
+            "PV2": "16",
+            "PV3": "1024"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 11, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case12",
+      "case_label_raw": "12",
+      "age_label_raw": "49",
+      "age_yr": 49,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "none: niece, OPV 59 and 13 days before",
+      "vapp_exposure_class": "contact",
+      "onset_interval_days": "59 and 13",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "P1 W",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1965,
+        "group": "vaccine-associated"
+      },
+      "locator": "p.735 Table 1 case 12, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case13",
+      "case_label_raw": "13",
+      "age_label_raw": "41",
+      "age_yr": 41,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "none: son, OPV 23 days before",
+      "vapp_exposure_class": "contact",
+      "onset_interval_days": "23",
+      "isolated_serotype": "PV1",
+      "marker_or_seq_summary": "P1 W",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1965,
+        "group": "vaccine-associated",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 5,
+            "PV1": "10",
+            "PV2": "<5",
+            "PV3": "<5"
+          },
+          {
+            "day_after_onset": 20,
+            "PV1": "40",
+            "PV2": "<5",
+            "PV3": "<5"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 13, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case14",
+      "case_label_raw": "14",
+      "age_label_raw": "29",
+      "age_yr": 29,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "none: daughter, OPV 20 days before",
+      "vapp_exposure_class": "contact",
+      "onset_interval_days": "20",
+      "isolated_serotype": "PV2",
+      "marker_or_seq_summary": "P2 V",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1968,
+        "group": "vaccine-associated",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 1,
+            "PV1": "320",
+            "PV2": "80",
+            "PV3": "20"
+          },
+          {
+            "day_after_onset": 8,
+            "PV1": "320",
+            "PV2": "160",
+            "PV3": "40"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 14, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case15",
+      "case_label_raw": "15",
+      "age_label_raw": "38",
+      "age_yr": 38,
+      "sex_stratum": "female",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "OPV 20 days before",
+      "vapp_exposure_class": "recipient",
+      "onset_interval_days": "20",
+      "isolated_serotype": "PV2",
+      "marker_or_seq_summary": "P2 V",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1968,
+        "group": "vaccine-associated",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 11,
+            "PV1": "1280",
+            "PV2": "320",
+            "PV3": "640"
+          },
+          {
+            "day_after_onset": 26,
+            "PV1": "1280",
+            "PV2": "320",
+            "PV3": "640"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 15, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case16",
+      "case_label_raw": "16",
+      "age_label_raw": "1",
+      "age_yr": 1,
+      "sex_stratum": "female",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "OPV 18 days before and 10 days after",
+      "vapp_exposure_class": "recipient",
+      "onset_interval_days": "18",
+      "isolated_serotype": "PV2, PV1",
+      "marker_or_seq_summary": "P2 V and P1 V",
+      "notes": "Authors favor PV2 for acute illness.",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1968,
+        "group": "vaccine-associated",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 12,
+            "PV1": "<10",
+            "PV2": "20",
+            "PV3": "<10"
+          },
+          {
+            "day_after_onset": 25,
+            "PV1": "20",
+            "PV2": "40",
+            "PV3": "<10"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 16, p.736 Table 2 and text"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "case_id": "orstavik_1971_norway_opv_case17",
+      "case_label_raw": "17",
+      "age_label_raw": "3",
+      "age_yr": 3,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "residual_outcome": "Paralysis >60 days",
+      "vaccine_history": "none: brother, OPV 59 and 29 days before",
+      "vapp_exposure_class": "contact",
+      "onset_interval_days": "59 and 29",
+      "isolated_serotype": "PV3",
+      "marker_or_seq_summary": "P3 V",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "extra": {
+        "year": 1969,
+        "group": "vaccine-associated",
+        "neutralization_titers": [
+          {
+            "day_after_onset": 19,
+            "PV1": "<5",
+            "PV2": "320",
+            "PV3": "40"
+          },
+          {
+            "day_after_onset": 25,
+            "PV1": "<5",
+            "PV2": "160",
+            "PV3": "40"
+          }
+        ]
+      },
+      "locator": "p.735 Table 1 case 17, p.736 Table 2 and text"
+    }
+  ],
+  "animal_and_molecular_phenotypes": [
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case1_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case1_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "wild-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 1 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case1_P3",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case1_P3",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV3",
+      "marker_summary": "vaccine-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 1 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case2_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case2_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "wild-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 2 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case4_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case4_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "wild-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 4 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case5_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case5_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "wild-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 5 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case6_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case6_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "wild-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 6 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case7_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case7_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "wild-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 7 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case8_P3",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case8_P3",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV3",
+      "marker_summary": "possibly vaccine-like",
+      "notes": "Intermediate rct, vaccine-like serodifferentiation. Origin uncertain.",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 8 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case10_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case10_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "wild-like",
+      "notes": "Discordant markers. Classified wild-like on dextran sulfate result.",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 10 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case11_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case11_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "wild-like",
+      "notes": "Wild-like in both tests. Possible importation.",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 11 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case12_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case12_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "wild-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 12 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case13_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case13_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "wild-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 13 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case14_P2",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case14_P2",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV2",
+      "marker_summary": "vaccine-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 14 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case15_P2",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case15_P2",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV2",
+      "marker_summary": "vaccine-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 15 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case16_P2",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case16_P2",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV2",
+      "marker_summary": "vaccine-like",
+      "notes": "Authors favor PV2 for acute illness.",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 16 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case16_P1",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case16_P1",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV1",
+      "marker_summary": "vaccine-like",
+      "notes": "Authors favor PV2 for acute illness.",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 16 and discussion"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "assay_id": "orstavik_1971_norway_opv_case17_P3",
+      "assay_category": "in_vitro_marker",
+      "strain_or_isolate_id": "orstavik_1971_norway_opv_case17_P3",
+      "species_or_system": "Clinical stool isolate, intratypic markers",
+      "serotype_stratum": "PV3",
+      "marker_summary": "vaccine-like",
+      "notes": "NA",
+      "is_primary_extract": "TRUE",
+      "locator": "pp.735–737 Table 1 case 17 and discussion"
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "viro_id": "orstavik_1971_norway_opv_v_stool",
+      "age_label_raw": "all ages",
+      "target_agent": "any_PV",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "n_tested": 17,
+      "n_positive": 15,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total",
+      "sampling_design_note": "Patients, stool. Multiple types count once per patient.",
+      "locator": "pp.735–736 Table 1 and group results"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "viro_id": "orstavik_1971_norway_opv_v_csf",
+      "age_label_raw": "all ages",
+      "target_agent": "any_PV",
+      "specimen_type": "csf_isolation",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "n_tested": 12,
+      "n_positive": 0,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort",
+      "sampling_design_note": "Patients, csf. Multiple types count once per patient.",
+      "locator": "pp.735–736 Table 1 and group results"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "viro_id": "orstavik_1971_norway_opv_v_throat",
+      "age_label_raw": "all ages",
+      "target_agent": "any_PV",
+      "specimen_type": "throat_swab",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "n_tested": 3,
+      "n_positive": 0,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "nested_subcohort",
+      "sampling_design_note": "Patients, throat garglings. Multiple types count once per patient.",
+      "locator": "pp.735–736 Table 1 and group results"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "viro_id": "orstavik_1971_norway_opv_v_epidemic",
+      "age_label_raw": "all ages",
+      "target_agent": "any_PV",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "n_tested": 7,
+      "n_positive": 6,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "sampling_design_note": "Patients, epidemic. Multiple types count once per patient.",
+      "obs_year_start": 1965,
+      "obs_year_end": 1965,
+      "locator": "pp.735–736 Table 1 and group results"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "viro_id": "orstavik_1971_norway_opv_v_sporadic",
+      "age_label_raw": "all ages",
+      "target_agent": "any_PV",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "n_tested": 4,
+      "n_positive": 3,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "sampling_design_note": "Patients, sporadic. Multiple types count once per patient.",
+      "obs_year_start": 1966,
+      "obs_year_end": 1969,
+      "locator": "pp.735–736 Table 1 and group results"
+    },
+    {
+      "setting_id": "orstavik_1971_norway_opv_national",
+      "viro_id": "orstavik_1971_norway_opv_v_associated",
+      "age_label_raw": "all ages",
+      "target_agent": "any_PV",
+      "specimen_type": "stool_isolation",
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "n_tested": 6,
+      "n_positive": 6,
+      "is_primary_extract": "TRUE",
+      "value_provenance": "arithmetic_sum_of_printed",
+      "row_granularity": "atomic_stratum",
+      "sampling_design_note": "Patients, associated. Multiple types count once per patient.",
+      "obs_year_start": 1965,
+      "obs_year_end": 1969,
+      "locator": "pp.735–736 Table 1 and group results"
+    }
+  ]
+}

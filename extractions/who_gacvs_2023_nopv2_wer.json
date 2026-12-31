@@ -1,0 +1,56 @@
+{
+  "schema_version": "2.5",
+  "source_id": "who_gacvs_2023_nopv2_wer",
+  "pdf_sha256": "f19781a3d99039b32e8094e1ee8ac6c5f99a10ad139251d90972ebdf0af62388",
+  "pdf_page_count": 10,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "who_gacvs_2023_nopv2_wer_eul",
+      "evidence_unit_id": "global_nopv2_eul_2021_2023",
+      "visual_verified": "TRUE",
+      "geography": "Global nOPV2 emergency use, 28 countries",
+      "country_iso3": "GLB",
+      "year_start": 2021,
+      "year_end": 2023,
+      "setting_type": "multi_site_review",
+      "viral_regime": "cVDPV_and_VAPP",
+      "dominant_serotypes": "nOPV2; cVDPV2",
+      "locator": "WER pp.346–348",
+      "ascertainment_note": "National causality reviews in 13 countries. Some classifications pending reassessment. AFP/VAPP grouped, no separate counts or numerical rates.",
+      "notes": "Two emergences are clusters with AFP, not individual VAPP cases. Overlap with Martin 2022 and Davlantes 2023 possible.",
+      "extra": {
+        "approximate_administered_doses": 600000000,
+        "countries": 28,
+        "approximate_pct_countries_without_breakthrough_after_two_rounds": 70,
+        "approximate_research_participants": 12000,
+        "research_countries": 7,
+        "safety_review": {
+          "start": "2021-03-13",
+          "end": "2022-10-31",
+          "approximate_administered_doses_as_printed": 3700000,
+          "countries": 21,
+          "causality_review_countries": 13
+        },
+        "afp_clusters": [
+          "South Kivu, DRC, September 2022, also detected in Burundi",
+          "Tanganyika, DRC, November 2022"
+        ]
+      }
+    }
+  ],
+  "animal_and_molecular_phenotypes": [
+    {
+      "setting_id": "who_gacvs_2023_nopv2_wer_eul",
+      "assay_id": "who_gacvs_2023_nopv2_wer_wgs",
+      "assay_category": "sequence_reversion",
+      "species_or_system": "Field surveillance, whole genome sequencing",
+      "serotype_stratum": "nOPV2",
+      "strain_or_isolate_id": "nOPV2 field strains",
+      "marker_summary": "Greater reported genetic stability than mOPV2. No sequence counts or mutations supplied.",
+      "is_primary_extract": "FALSE",
+      "locator": "pp.347–348, GPEI field monitoring"
+    }
+  ]
+}

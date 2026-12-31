@@ -5,6 +5,7 @@ x,age_group,category_age,age_group,NA,NA,Categorical age band
 x,age_group_index,category_age,age_group_index,NA,NA,Ordered categorical age-group index
 x,birth_cohort_category,category_cohort,birth_cohort_category,NA,NA,Categorical birth cohort
 x,calendar_period,time_calendar,calendar_period,NA,NA,Categorical calendar period
+x,cases,count,cases,1,NA,Case count
 x,category,category,category,NA,NA,Nominal or ordered category
 x,day,time_interval,day,1,NA,Elapsed days
 x,days,time_interval,day,1,NA,Elapsed days
@@ -88,3 +89,4 @@ y,substitutions_per_site,genetic_distance,substitutions_per_site,1,NA,Nucleotide
 y,synonymous_substitutions_per_synonymous_site,genetic_distance,ds_per_site,1,NA,Synonymous substitutions per synonymous site (dS)
 y,thousands,count,count,1000,NA,Count in thousands
 y,titer_steps,antibody_titer,titer_step,NA,NA,Log dilution steps (2-fold or 4-fold; nonlinear)
+y,years,time_age_or_duration_years,year,1,NA,"Age, elapsed duration, or calendar year (see y_variable)"
