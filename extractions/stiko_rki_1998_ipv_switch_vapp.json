@@ -1,0 +1,236 @@
+{
+  "schema_version": "2.5",
+  "source_id": "stiko_rki_1998_ipv_switch_vapp",
+  "pdf_sha256": "4264344fb082bde138d24ac4e756a50b2bb11332dcb7885bfabd5d3ba252d20b",
+  "pdf_page_count": 20,
+  "visual_verified": true,
+  "verification_method": "full_text_visual_pdf_page_images_160dpi",
+  "study_settings": [
+    {
+      "setting_id": "stiko98_notifications",
+      "evidence_unit_id": "de_frg_1962_1998_vapp",
+      "geography": "Germany",
+      "country_iso3": "DEU",
+      "year_start": 1991,
+      "year_end": 1998,
+      "locator": "4/98 p. 21 (PDF p. 3)",
+      "setting_type": "national_surveillance",
+      "viral_regime": "WPV_and_VAPP",
+      "dominant_serotypes": "all_PV_untyped",
+      "visual_verified": "TRUE",
+      "endemicity_class": "post_elimination",
+      "notes": "Since 1991 as reported January 30, 1998. Exact cutoff unspecified. April onset below is later.",
+      "extra": {
+        "decision": "21 January 1998. Routine IPV replaces OPV. Sequential use would leave unvaccinated contacts at risk.",
+        "schedule_locator": "15/98 pp. 101, 104 Fig. 1, 106, 108–109 Table 1, 113 (PDF pp. 4, 7, 9, 11–12, 16)",
+        "schedule": "Adopted March 25. IPV in months of life 3, 5 and 12–15. Two doses with IPV-Virelon. Pertussis combinations generally follow months 3, 4, 5, 12–15. Booster in years of life 11–18, may omit if last dose <12 months earlier.",
+        "catch_up": "Three documented OPV doses recognized. Complete with IPV, minimum four weeks between doses. No routine booster after 18. Risk groups if documentation incomplete or >10 years since last primary or booster dose. OPV reserved for officially ordered outbreak containment."
+      }
+    },
+    {
+      "setting_id": "stiko98_risk",
+      "evidence_unit_id": "de_frg_1962_1998_vapp",
+      "geography": "Germany, historical OPV use",
+      "country_iso3": "DEU",
+      "year_start": 1962,
+      "year_end": 1998,
+      "locator": "26/98 p. 189 (PDF p. 20)",
+      "setting_type": "vapp_registry",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "all_PV_untyped",
+      "visual_verified": "TRUE",
+      "notes": "Time bounds follow the assigned evidence unit. The cited historical rates have no explicit accrual dates.",
+      "extra": {
+        "expected_vapp_per_year": [
+          1,
+          2
+        ],
+        "citation": "Quast, Thilo and Fescharek 1997 p. 108. Repeat dose rate lower. Annual expectation also in 4/98 p. 21."
+      }
+    },
+    {
+      "setting_id": "stiko98_case",
+      "evidence_unit_id": "de_frg_1962_1998_vapp",
+      "geography": "Lower Franconia, Germany",
+      "country_iso3": "DEU",
+      "year_start": 1998,
+      "year_end": 1998,
+      "locator": "26/98 p. 189 (PDF p. 20)",
+      "setting_type": "vapp_registry",
+      "viral_regime": "VAPP",
+      "dominant_serotypes": "Sabin3",
+      "visual_verified": "TRUE",
+      "notes": "Single recipient case, late April onset. RKI reference centre contributors E. Schreier and S. Diedrich acknowledged."
+    }
+  ],
+  "human_clinical_rates": [
+    {
+      "obs_id": "stiko98_total",
+      "setting_id": "stiko98_notifications",
+      "locator": "4/98 p. 21 (PDF p. 3)",
+      "is_primary_extract": "TRUE",
+      "clinical_endpoint": "combined_clinical",
+      "age_label_raw": "all ages",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "marginal_total",
+      "cases_n": 14
+    },
+    {
+      "obs_id": "stiko98_import",
+      "setting_id": "stiko98_notifications",
+      "locator": "4/98 p. 21 (PDF p. 3)",
+      "is_primary_extract": "TRUE",
+      "clinical_endpoint": "combined_clinical",
+      "age_label_raw": "all ages",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "cases_n": 2,
+      "parent_obs_id": "stiko98_total",
+      "partition_axis": "reported_origin",
+      "notes": "India and Egypt. Paralysis status unspecified."
+    },
+    {
+      "obs_id": "stiko98_vapp",
+      "setting_id": "stiko98_notifications",
+      "locator": "4/98 p. 21 (PDF p. 3)",
+      "is_primary_extract": "TRUE",
+      "clinical_endpoint": "paralytic_all",
+      "age_label_raw": "all ages",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "case_only_no_denom",
+      "is_canonical_partition": "TRUE",
+      "value_provenance": "printed_verbatim",
+      "row_granularity": "atomic_stratum",
+      "cases_n": 12,
+      "parent_obs_id": "stiko98_total",
+      "partition_axis": "reported_origin",
+      "notes": "Reported VAPP, recipient and contact split unavailable."
+    },
+    {
+      "obs_id": "stiko98_risk_all",
+      "setting_id": "stiko98_risk",
+      "locator": "26/98 p. 189 (PDF p. 20)",
+      "is_primary_extract": "FALSE",
+      "clinical_endpoint": "spinal",
+      "age_label_raw": "all ages",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "opv_doses_administered",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "author_estimated",
+      "row_granularity": "marginal_total",
+      "dose_stratum": "all",
+      "extra": {
+        "persistent_spinal_paresis_per_doses": 4500000,
+        "rate_numerator": 1,
+        "qualifier": "historical rate"
+      },
+      "notes": "Rate basis only. No raw event count or cohort size."
+    },
+    {
+      "obs_id": "stiko98_risk_first",
+      "setting_id": "stiko98_risk",
+      "locator": "26/98 p. 189 (PDF p. 20)",
+      "is_primary_extract": "FALSE",
+      "clinical_endpoint": "spinal",
+      "age_label_raw": "all ages",
+      "serotype_stratum": "all_PV_untyped",
+      "denominator_type": "opv_first_doses",
+      "is_canonical_partition": "FALSE",
+      "value_provenance": "author_estimated",
+      "row_granularity": "marginal_total",
+      "dose_stratum": "first",
+      "extra": {
+        "persistent_spinal_paresis_per_doses": 1000000,
+        "rate_numerator": 1,
+        "qualifier": "approximately"
+      },
+      "notes": "Rate basis only. No raw event count or cohort size."
+    }
+  ],
+  "case_line_lists": [
+    {
+      "case_id": "stiko98_recipient",
+      "setting_id": "stiko98_case",
+      "locator": "26/98 p. 189 (PDF p. 20)",
+      "is_primary_extract": "TRUE",
+      "age_label_raw": "58jähriger Mann",
+      "age_yr": 58,
+      "sex_stratum": "male",
+      "clinical_endpoint": "paralytic_all",
+      "case_label_raw": "58jähriger Mann aus Unterfranken",
+      "vapp_exposure_class": "recipient",
+      "vaccine_history": "First known trivalent OPV before planned travel to Turkey. No earlier vaccination traceable.",
+      "onset_interval_days": "15",
+      "pid_or_cofactor": "Ulcerative colitis treated since 1971, most recently sulfasalazine. No PID specified.",
+      "isolated_serotype": "Sabin3",
+      "marker_or_seq_summary": "Sabin-like PV3 in stool",
+      "residual_outcome": "Walker required after discharge, starting rehabilitation. No 60-day assessment.",
+      "extra": {
+        "days_to_full_paresis": 20,
+        "diagnostic_interval_days": [
+          7,
+          30
+        ],
+        "course": "Lower limb pain and weakness. Physician after three days, proximal flaccid paralysis and admission on illness day five. Transfer two days later, polio investigation one week after admission."
+      }
+    }
+  ],
+  "virological_surveillance_and_shedding": [
+    {
+      "viro_id": "stiko98_stool",
+      "setting_id": "stiko98_case",
+      "locator": "26/98 p. 189 (PDF p. 20)",
+      "is_primary_extract": "TRUE",
+      "age_label_raw": "58",
+      "specimen_type": "stool_isolation",
+      "target_agent": "Sabin3",
+      "n_tested": 3,
+      "n_positive": 3,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "notes": "Three specimens from one man in one week, first 30 days after OPV."
+    },
+    {
+      "viro_id": "stiko98_csf",
+      "setting_id": "stiko98_case",
+      "locator": "26/98 p. 189 (PDF p. 20)",
+      "is_primary_extract": "TRUE",
+      "age_label_raw": "58",
+      "specimen_type": "csf_isolation",
+      "target_agent": "any_PV",
+      "n_tested": "NA",
+      "n_positive": 0,
+      "metric_type": "isolation_yield",
+      "timing_relative_to_outbreak": "acute",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "notes": "No virus detected. Sample count unspecified."
+    }
+  ],
+  "human_serology": [
+    {
+      "sero_id": "stiko98_serum",
+      "setting_id": "stiko98_case",
+      "locator": "26/98 p. 189 (PDF p. 20)",
+      "is_primary_extract": "TRUE",
+      "age_label_raw": "58",
+      "serotype_tested": "triple_positive",
+      "metric_type": "triple_positive_prevalence",
+      "n_tested": 1,
+      "n_event": 1,
+      "assay_method": "Neutralization",
+      "timing_relative_to_outbreak": "acute",
+      "row_granularity": "atomic_stratum",
+      "value_provenance": "printed_verbatim",
+      "notes": "One diagnostic serum protective against all three types. No pre-vaccination sample."
+    }
+  ]
+}
