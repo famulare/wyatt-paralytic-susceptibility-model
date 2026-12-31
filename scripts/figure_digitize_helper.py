@@ -255,9 +255,9 @@ def main() -> int:
             return 2
         print(f"WARNING: {msg}", file=sys.stderr)
 
-    if abs(skew_deg) > 10.0 and not cfg.get("axis_lines_for_skew"):
+    if abs(skew_deg) > 10.0 and (not cfg.get("axis_lines_for_skew") or abs(skew_deg - axis_skew_deg) > 10.0):
         print(
-            f"ERROR: implausible inferred skew ({skew_deg:.2f} deg) without explicit axis_lines_for_skew; "
+            f"ERROR: implausible inferred skew ({skew_deg:.2f} deg); "
             "check for nearly collinear ticks",
             file=sys.stderr,
         )
@@ -270,6 +270,7 @@ def main() -> int:
     rows: list[dict[str, Any]] = []
     overlay_pts: list[dict[str, Any]] = []
     point_counter_by_series: dict[tuple[str, str], int] = {}
+    seen_fig_pt_ids: set[str] = set()
     max_round_trip_px = 0.0
 
     def fmt_y(val: float) -> int | float:
@@ -313,9 +314,10 @@ def main() -> int:
 
         raw_y_unclamped = None
         if args.exact_counts:
-            if pt.get("y_value") is None:
-                raise ValueError(f"Point {idx} ({slabel}) missing explicit y_value under --exact-counts")
-            y_val_out: int | float = int(pt["y_value"]) if float(pt["y_value"]).is_integer() else float(pt["y_value"])
+            raw_yv = pt.get("y_value")
+            if raw_yv is None or isinstance(raw_yv, bool) or not isinstance(raw_yv, (int, float)):
+                raise ValueError(f"Point {idx} ({slabel}) requires numeric non-boolean y_value under --exact-counts")
+            y_val_out: int | float = int(raw_yv) if float(raw_yv).is_integer() else float(raw_yv)
         else:
             v_raw = y_a0 + y_apx * px + y_apy * py
             yv_tmp = inv_scale(v_raw, y_scale)
@@ -333,24 +335,38 @@ def main() -> int:
         py_hi_back: float | None = None
         if pt.get("py_lo") is not None:
             v_lo = y_a0 + y_apx * px + y_apy * float(pt["py_lo"])
-            y_lo_out = fmt_y(inv_scale(v_lo, y_scale))
+            lo_tmp = inv_scale(v_lo, y_scale)
+            if args.clamp_y_min is not None and lo_tmp < args.clamp_y_min:
+                lo_tmp = args.clamp_y_min
+            if args.clamp_y_max is not None and lo_tmp > args.clamp_y_max:
+                lo_tmp = args.clamp_y_max
+            y_lo_out = fmt_y(lo_tmp)
             _, py_lo_back = data_to_px(x_val_out, float(y_lo_out), px)
         if pt.get("py_hi") is not None:
             v_hi = y_a0 + y_apx * px + y_apy * float(pt["py_hi"])
-            y_hi_out = fmt_y(inv_scale(v_hi, y_scale))
+            hi_tmp = inv_scale(v_hi, y_scale)
+            if args.clamp_y_min is not None and hi_tmp < args.clamp_y_min:
+                hi_tmp = args.clamp_y_min
+            if args.clamp_y_max is not None and hi_tmp > args.clamp_y_max:
+                hi_tmp = args.clamp_y_max
+            y_hi_out = fmt_y(hi_tmp)
             _, py_hi_back = data_to_px(x_val_out, float(y_hi_out), px)
         # Ensure lower <= value <= upper even if user passed top/bottom reversed
         if y_lo_out is not None and y_hi_out is not None and float(y_lo_out) > float(y_hi_out):
             y_lo_out, y_hi_out = y_hi_out, y_lo_out
             py_lo_back, py_hi_back = py_hi_back, py_lo_back
 
-        # Back-project stored rounded values to verify round-trip overlay accuracy
+        # Back-project stored rounded values to verify round-trip overlay accuracy independently per axis
         if args.exact_counts:
-            # Counted boxes can be unevenly spaced. Mark the observed top.
+            if x_scale != "categorical_ordered" and not args.round_x_int:
+                px_b_chk, _ = data_to_px(x_val_out, float(y_val_out), px)
+                max_round_trip_px = max(max_round_trip_px, abs(px_b_chk - px))
             px_back, py_back = px, py
         else:
             px_back, py_back = data_to_px(x_val_out, float(y_val_out), px)
-            rt_px = math.hypot(px_back - px, py_back - py)
+            dx_rt = abs(px_back - px) if (x_scale != "categorical_ordered" and not args.round_x_int) else 0.0
+            dy_rt = abs(py_back - py) if not args.round_y_int else 0.0
+            rt_px = math.hypot(dx_rt, dy_rt)
             if rt_px > max_round_trip_px:
                 max_round_trip_px = rt_px
 
@@ -365,7 +381,15 @@ def main() -> int:
             op["py_hi"] = round(py_hi_back, 2)
         overlay_pts.append(op)
 
-        fig_pt_id = str(pt.get("fig_pt_id") or f"{meta['id_prefix']}_{slabel}_{porder:03d}")
+        default_id = (
+            f"{meta['id_prefix']}_{panel_val}_{slabel}_{porder:03d}"
+            if panel_val != "NA"
+            else f"{meta['id_prefix']}_{slabel}_{porder:03d}"
+        )
+        fig_pt_id = str(pt.get("fig_pt_id") or default_id)
+        if fig_pt_id in seen_fig_pt_ids:
+            raise ValueError(f"Duplicate fig_pt_id generated: {fig_pt_id!r}")
+        seen_fig_pt_ids.add(fig_pt_id)
         extra_dict = dict(pt.get("extra", {}))
         if raw_y_unclamped is not None:
             extra_dict["y_unclamped"] = raw_y_unclamped
@@ -397,7 +421,15 @@ def main() -> int:
             "y_unit": str(pt.get("y_unit", meta["y_unit"])),
             "calibration_method": str(pt.get("calibration_method", calib_method_default)),
             "overlay_verified": "TRUE" if args.verified else "FALSE",
-            "value_provenance": str(pt.get("value_provenance", meta.get("value_provenance", "digitized_from_figure_approx"))),
+            "value_provenance": str(
+                pt.get(
+                    "value_provenance",
+                    meta.get(
+                        "value_provenance",
+                        "digitized_from_figure_exact" if args.exact_counts else "digitized_from_figure_approx",
+                    ),
+                )
+            ),
             "is_primary_extract": str(pt.get("is_primary_extract", meta.get("is_primary_extract", "TRUE"))),
             "locator": str(pt.get("locator", meta["locator"])),
             "extra": extra_dict,
@@ -422,7 +454,7 @@ def main() -> int:
             row["notes"] = str(pt["notes"])
         rows.append(row)
 
-    if args.verified and not args.exact_counts and not args.round_y_int and not args.round_x_int and max_round_trip_px > 2.0:
+    if args.verified and max_round_trip_px > 2.0:
         print(
             f"ERROR: serialized coordinate round-trip displacement ({max_round_trip_px:.2f} px) exceeds 2.0 px; "
             "increase --sig-figs before marking --verified",

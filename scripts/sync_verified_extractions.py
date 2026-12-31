@@ -50,18 +50,24 @@ def main() -> int:
     with open(REGISTRY_PATH, "r", encoding="utf-8", newline="") as f:
         reg_by_sid = {r["source_id"]: r for r in csv.DictReader(f)}
 
-    # Load dedup map so updates target canonical shard entries cleanly
-    dup_to_canon: dict[str, str] = {}
+    # Load dedup map using (source_id, discovery_stream) so updates target canonical shard entries only
+    dup_by_pair: set[tuple[str, str]] = set()
+    dup_by_id: set[str] = set()
     if os.path.exists(DEDUP_PATH):
         dedup = json.load(open(DEDUP_PATH, "r", encoding="utf-8"))
         for m in dedup.get("merges", []):
             cid = m["canonical_id"]
+            streams = m.get("duplicate_streams", [])
             for did in m.get("duplicate_ids", []):
-                if did != cid:
-                    dup_to_canon[did] = cid
+                if did == cid:
+                    for st in streams:
+                        dup_by_pair.add((did, st))
+                else:
+                    dup_by_id.add(did)
 
     verified_updates: dict[str, str] = {}
     errors: list[str] = []
+    pdfs_dir_exists = os.path.isdir(os.path.join(REPO_ROOT, "pdfs"))
 
     for ep in sorted(glob.glob(os.path.join(EXTRACTIONS_DIR, "*.json"))):
         doc = json.load(open(ep, "r", encoding="utf-8"))
@@ -91,6 +97,8 @@ def main() -> int:
                     chosen_rel = rel
                 break
         if already_synced:
+            if pdfs_dir_exists and chosen_rel is None:
+                errors.append(f"{sid}: already synced but missing local PDF matching sha256 {expected_sha[:12]}")
             continue
         if chosen_rel is None:
             errors.append(f"{sid}: missing verified local PDF matching sha256 {expected_sha[:12]}")
@@ -114,7 +122,8 @@ def main() -> int:
         changed_n = 0
         for r in rows:
             sid = r["source_id"]
-            if sid in verified_updates and sid not in dup_to_canon:
+            st = r.get("discovery_stream", "")
+            if sid in verified_updates and sid not in dup_by_id and (sid, st) not in dup_by_pair:
                 rel = verified_updates[sid]
                 if (
                     r["availability_status"] != "held_in_repo_pdfs"
@@ -143,86 +152,105 @@ def main() -> int:
     if args.dry_run:
         return 0
 
-    # Backup all files that may be written so downstream failure rolls back cleanly
-    backup_paths = [sp for sp, _, _, _ in shard_plans] + [
-        AUDIT_PATH,
-        REGISTRY_PATH,
-        os.path.join(REPO_ROOT, "sources", "acquisition_queue.csv"),
-        os.path.join(REPO_ROOT, "sources", "evidence_units.csv"),
-    ]
-    backups = {bp: open(bp, "rb").read() for bp in backup_paths if os.path.exists(bp)}
+    # Backup all files that may be written (including compiled outputs & SQLite) so ANY failure rolls back cleanly
+    data_csvs = sorted(glob.glob(os.path.join(REPO_ROOT, "data", "*.csv")))
+    backup_paths = (
+        [sp for sp, _, _, _ in shard_plans]
+        + [
+            AUDIT_PATH,
+            REGISTRY_PATH,
+            os.path.join(REPO_ROOT, "sources", "acquisition_queue.csv"),
+            os.path.join(REPO_ROOT, "sources", "evidence_units.csv"),
+            os.path.join(REPO_ROOT, "schema", "extraction.schema.json"),
+            os.path.join(REPO_ROOT, "build", "polio_atlas.sqlite"),
+        ]
+        + data_csvs
+    )
+    backups: dict[str, bytes | None] = {
+        bp: (open(bp, "rb").read() if os.path.exists(bp) else None)
+        for bp in backup_paths
+    }
 
     def _rollback() -> None:
         for bp, raw_b in backups.items():
-            with open(bp, "wb") as bf:
-                bf.write(raw_b)
-        print("ROLLED BACK shard/registry/triage writes after failure.", file=sys.stderr)
+            if raw_b is None:
+                if os.path.exists(bp):
+                    os.remove(bp)
+            else:
+                with open(bp, "wb") as bf:
+                    bf.write(raw_b)
+        print("ROLLED BACK shard/registry/triage/Atlas writes after failure.", file=sys.stderr)
 
-    shard_changes = 0
-    for sp, fnames, rows, changed_n in shard_plans:
-        write_csv(sp, fnames, rows)
-        shard_changes += changed_n
+    try:
+        shard_changes = 0
+        for sp, fnames, rows, changed_n in shard_plans:
+            write_csv(sp, fnames, rows)
+            shard_changes += changed_n
 
-    # Update paper_triage_audit.csv
-    with open(AUDIT_PATH, "r", encoding="utf-8", newline="") as f:
-        reader = csv.DictReader(f)
-        afnames = list(reader.fieldnames or [])
-        arows = list(reader)
-    all_vis_sids = {
-        json.load(open(ep, "r", encoding="utf-8"))["source_id"]
-        for ep in glob.glob(os.path.join(EXTRACTIONS_DIR, "*.json"))
-        if json.load(open(ep, "r", encoding="utf-8")).get("visual_verified") is True
-    }
-    audit_changes = 0
-    for r in arows:
-        if r["source_id"] in all_vis_sids and r["evidence_basis_read"] != "full_text_visual_pdf":
-            r["evidence_basis_read"] = "full_text_visual_pdf"
-            audit_changes += 1
-    if audit_changes:
-        write_csv(AUDIT_PATH, afnames, arows)
+        # Update paper_triage_audit.csv
+        with open(AUDIT_PATH, "r", encoding="utf-8", newline="") as f:
+            reader = csv.DictReader(f)
+            afnames = list(reader.fieldnames or [])
+            arows = list(reader)
+        all_vis_sids = {
+            json.load(open(ep, "r", encoding="utf-8"))["source_id"]
+            for ep in glob.glob(os.path.join(EXTRACTIONS_DIR, "*.json"))
+            if json.load(open(ep, "r", encoding="utf-8")).get("visual_verified") is True
+        }
+        audit_changes = 0
+        for r in arows:
+            if r["source_id"] in all_vis_sids and r["evidence_basis_read"] != "full_text_visual_pdf":
+                r["evidence_basis_read"] = "full_text_visual_pdf"
+                audit_changes += 1
+        if audit_changes:
+            write_csv(AUDIT_PATH, afnames, arows)
 
-    print(f"Updated {shard_changes} shard row(s) and {audit_changes} triage audit row(s).")
+        print(f"Updated {shard_changes} shard row(s) and {audit_changes} triage audit row(s).")
 
-    # Re-assemble sources/source_registry.csv & sources/acquisition_queue.csv first
-    # so evidence_units.csv recomputes against the updated registry.
-    reg_res = subprocess.run(
-        [sys.executable, "scripts/assemble_and_validate_registry.py", "--verify-determinism"],
-        cwd=REPO_ROOT,
-    )
-    if reg_res.returncode != 0:
-        _rollback()
-        print("FAILED: assemble_and_validate_registry.py --verify-determinism", file=sys.stderr)
-        return reg_res.returncode
-
-    # Recompute and write sources/evidence_units.csv deterministically
-    script_dir = os.path.dirname(os.path.abspath(__file__))
-    if script_dir not in sys.path:
-        sys.path.insert(0, script_dir)
-    import validate_triage_audit as vta  # noqa: E402
-    with open(REGISTRY_PATH, "r", encoding="utf-8", newline="") as f:
-        updated_reg = {r["source_id"]: r for r in csv.DictReader(f)}
-    expected_units = vta.recompute_units(arows, updated_reg)
-    units_path = os.path.join(REPO_ROOT, "sources", "evidence_units.csv")
-    write_csv(units_path, vta.UNITS_COLS, expected_units)
-    print(f"Recomputed sources/evidence_units.csv ({len(expected_units)} rows).")
-
-    if args.skip_validators:
-        return 0
-
-    cmds = [
-        [sys.executable, "scripts/validate_triage_audit.py", "--verify-determinism"],
-        [sys.executable, "scripts/build_atlas.py", "--build", "--print-summary"],
-        [sys.executable, "scripts/build_atlas.py", "--check"],
-        [sys.executable, "scripts/validate_dataset.py"],
-    ]
-    for cmd in cmds:
-        print(f"\n>>> {' '.join(cmd)}")
-        res = subprocess.run(cmd, cwd=REPO_ROOT)
-        if res.returncode != 0:
+        # Re-assemble sources/source_registry.csv & sources/acquisition_queue.csv first
+        # so evidence_units.csv recomputes against the updated registry.
+        reg_res = subprocess.run(
+            [sys.executable, "scripts/assemble_and_validate_registry.py", "--verify-determinism"],
+            cwd=REPO_ROOT,
+        )
+        if reg_res.returncode != 0:
             _rollback()
-            print(f"FAILED: {' '.join(cmd)}", file=sys.stderr)
-            return res.returncode
-    return 0
+            print("FAILED: assemble_and_validate_registry.py --verify-determinism", file=sys.stderr)
+            return reg_res.returncode
+
+        # Recompute and write sources/evidence_units.csv deterministically
+        script_dir = os.path.dirname(os.path.abspath(__file__))
+        if script_dir not in sys.path:
+            sys.path.insert(0, script_dir)
+        import validate_triage_audit as vta  # noqa: E402
+        with open(REGISTRY_PATH, "r", encoding="utf-8", newline="") as f:
+            updated_reg = {r["source_id"]: r for r in csv.DictReader(f)}
+        expected_units = vta.recompute_units(arows, updated_reg)
+        units_path = os.path.join(REPO_ROOT, "sources", "evidence_units.csv")
+        write_csv(units_path, vta.UNITS_COLS, expected_units)
+        print(f"Recomputed sources/evidence_units.csv ({len(expected_units)} rows).")
+
+        if args.skip_validators:
+            return 0
+
+        cmds = [
+            [sys.executable, "scripts/validate_triage_audit.py", "--verify-determinism"],
+            [sys.executable, "scripts/build_atlas.py", "--build", "--print-summary"],
+            [sys.executable, "scripts/build_atlas.py", "--check"],
+            [sys.executable, "scripts/validate_dataset.py"],
+        ]
+        for cmd in cmds:
+            print(f"\n>>> {' '.join(cmd)}")
+            res = subprocess.run(cmd, cwd=REPO_ROOT)
+            if res.returncode != 0:
+                _rollback()
+                print(f"FAILED: {' '.join(cmd)}", file=sys.stderr)
+                return res.returncode
+        return 0
+    except Exception as exc:
+        _rollback()
+        print(f"SYNC EXCEPTION: {exc}", file=sys.stderr)
+        return 1
 
 
 if __name__ == "__main__":

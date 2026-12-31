@@ -13,6 +13,7 @@ import argparse
 import glob
 import json
 import os
+from pathlib import Path
 import re
 import sqlite3
 import sys
@@ -51,7 +52,11 @@ def main() -> int:
         return 1
 
     scope = load_scope(args.since_list)
-    conn = sqlite3.connect(f"file:{args.sqlite_path}?mode=ro", uri=True)
+    try:
+        conn = sqlite3.connect(f"{Path(args.sqlite_path).resolve().as_uri()}?mode=ro", uri=True)
+    except sqlite3.Error as exc:
+        print(f"ERROR: could not open SQLite DB {args.sqlite_path}: {exc}", file=sys.stderr)
+        return 1
     conn.row_factory = sqlite3.Row
 
     if scope:
@@ -377,15 +382,21 @@ def main() -> int:
                 continue
             flags["o_primary_clinical_source_absent_from_view"].append(dict(r))
 
-        # (p) Pending discrepancy status summary (open_check_needed / requires_secondary_source)
+        # (p) Pending discrepancy status summary (scoped when --since-list is set)
+        pending_counts: dict[str, int] = defaultdict(int)
         for r in conn.execute("""
-            SELECT resolution_status, COUNT(*) AS n_rows
+            SELECT source_id, resolution_status
             FROM source_discrepancies
             WHERE resolution_status IN ('open_check_needed', 'requires_secondary_source')
-            GROUP BY resolution_status
-            ORDER BY resolution_status
+            ORDER BY source_id, resolution_status
         """):
-            flags["p_pending_discrepancies_summary"].append(dict(r))
+            if scope and r["source_id"] not in scope:
+                continue
+            pending_counts[r["resolution_status"]] += 1
+        pending_summary = [
+            {"resolution_status": st, "n_rows": cnt}
+            for st, cnt in sorted(pending_counts.items())
+        ]
 
     finally:
         conn.close()
@@ -399,6 +410,10 @@ def main() -> int:
             print(f"  - {it}")
         if len(items) > 25:
             print(f"  ... ({len(items) - 25} more)")
+    if pending_summary:
+        print(f"\n[summary_pending_discrepancies] ({sum(x['n_rows'] for x in pending_summary)} rows)")
+        for it in pending_summary:
+            print(f"  - {it}")
 
     if args.json_out:
         with open(args.json_out, "w", encoding="utf-8", newline="\n") as f:

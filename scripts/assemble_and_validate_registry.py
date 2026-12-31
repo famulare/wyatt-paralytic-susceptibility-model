@@ -410,9 +410,9 @@ def main() -> int:
 
     if args.check:
         mismatches = []
-        if not os.path.exists(OUT_REGISTRY) or open(OUT_REGISTRY, "r", encoding="utf-8").read() != s_reg1:
+        if not os.path.exists(OUT_REGISTRY) or open(OUT_REGISTRY, "rb").read() != s_reg1.encode("utf-8"):
             mismatches.append("sources/source_registry.csv differs from assembled bytes")
-        if not os.path.exists(OUT_QUEUE) or open(OUT_QUEUE, "r", encoding="utf-8").read() != s_q1:
+        if not os.path.exists(OUT_QUEUE) or open(OUT_QUEUE, "rb").read() != s_q1.encode("utf-8"):
             mismatches.append("sources/acquisition_queue.csv differs from assembled bytes")
         if mismatches:
             print("CHECK FAILED:", file=sys.stderr)

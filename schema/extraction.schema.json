@@ -348,17 +348,13 @@
           "type": "string"
         },
         "overlay_verified": {
-          "enum": [
-            "TRUE",
-            "FALSE"
-          ],
-          "type": "string"
+          "const": "TRUE"
         },
         "panel_id": {
           "type": "string"
         },
         "point_order": {
-          "minimum": 0,
+          "minimum": 1,
           "type": "integer"
         },
         "series_label": {
@@ -1887,6 +1883,7 @@
       "items": {
         "$ref": "#/$defs/row_study_settings"
       },
+      "minItems": 1,
       "type": "array"
     },
     "vaccine_formulations": {

@@ -97,16 +97,19 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool, re
 
     # Secondary evidence units
     sec_eus: set[str] = set()
-    for item in doc.get("secondary_evidence_units", []) or []:
+    raw_secs = doc.get("secondary_evidence_units")
+    for item in (raw_secs if isinstance(raw_secs, list) else []):
         if not isinstance(item, dict):
             errors.append(f"extractions/{bn}: secondary_evidence_units entry must be object")
             continue
         unk = set(item.keys()) - ba.SECONDARY_EU_KEYS
         if unk:
             errors.append(f"extractions/{bn}: unknown keys in secondary_evidence_units: {sorted(unk)}")
-        eid = str(item.get("evidence_unit_id", "")).strip()
-        utype = str(item.get("unit_type", "")).strip()
-        desc = str(item.get("description", "")).strip()
+        raw_eid, raw_ut, raw_desc = item.get("evidence_unit_id"), item.get("unit_type"), item.get("description")
+        if not isinstance(raw_eid, str) or not isinstance(raw_ut, str) or not isinstance(raw_desc, str):
+            errors.append(f"extractions/{bn}: secondary_evidence_units fields must all be strings")
+            continue
+        eid, utype, desc = raw_eid.strip(), raw_ut.strip(), raw_desc.strip()
         if not eid or not ba.ID_RE.match(eid):
             errors.append(f"extractions/{bn}: invalid secondary evidence_unit_id {eid!r}")
             continue
@@ -258,7 +261,7 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool, re
                     errors.append(f"{ctx}: deaths_n ({d_n}) > cases_n ({c_n})")
                 if den is not None and r["denominator_type"] == "case_only_no_denom":
                     errors.append(f"{ctx}: denominator_value set with case_only_no_denom")
-                if c_n is not None and den is not None and den > 0 and r["denominator_type"] in ba.PERSON_DENOM_TYPES and c_n > den:
+                if c_n is not None and den is not None and r["denominator_type"] in ba.PERSON_DENOM_TYPES and c_n > den:
                     errors.append(
                         f"{ctx}: cases_n ({c_n}) > denominator_value ({den}) for person-based denominator_type={r['denominator_type']!r}"
                     )

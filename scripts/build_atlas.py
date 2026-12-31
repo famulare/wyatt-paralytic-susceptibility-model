@@ -28,6 +28,7 @@ import io
 import json
 import math
 import os
+from pathlib import Path
 import re
 import sqlite3
 import sys
@@ -109,6 +110,8 @@ def parse_json_strict(text: str) -> object:
         val = float(tok)
         if not math.isfinite(val):
             raise ValueError(f"non-finite JSON float literal {tok!r} is forbidden")
+        if val == 0.0 and any(ch in tok for ch in "123456789"):
+            raise ValueError(f"underflowing non-zero JSON float literal {tok!r} is forbidden")
         return val
 
     return json.loads(
@@ -126,6 +129,8 @@ def check_recursive_local_paths(errors: list[str], label: str, obj: object, path
             errors.append(f"{label}{path}: forbidden local path pdfs/figure_qc detected")
     elif isinstance(obj, dict):
         for k, v in obj.items():
+            if isinstance(k, str) and "pdfs/figure_qc" in k:
+                errors.append(f"{label}{path}.<key:{k}>: forbidden local path pdfs/figure_qc detected")
             check_recursive_local_paths(errors, label, v, f"{path}.{k}")
     elif isinstance(obj, list):
         for i, v in enumerate(obj):
@@ -174,7 +179,7 @@ def validate_doc_header(errors: list[str], label: str, doc: object, spec: dict, 
     if not isinstance(pdf_sha, str) or not SHA256_RE.match(pdf_sha):
         errors.append(f"{label}: invalid pdf_sha256 {pdf_sha!r}")
     pc = doc.get("pdf_page_count")
-    if not isinstance(pc, int) or isinstance(pc, bool) or pc < 1:
+    if not isinstance(pc, int) or isinstance(pc, bool) or pc < 1 or pc > (2**63 - 1):
         errors.append(f"{label}: invalid pdf_page_count {pc!r}")
         pc_int = 0
     else:
@@ -192,7 +197,9 @@ def validate_doc_header(errors: list[str], label: str, doc: object, spec: dict, 
     if "study_settings" not in doc or not isinstance(doc["study_settings"], list) or len(doc["study_settings"]) == 0:
         errors.append(f"{label}: required non-empty study_settings array is missing")
     check_recursive_local_paths(errors, label, doc)
-    return True, sid, (pdf_sha if isinstance(pdf_sha, str) else ""), pc_int
+    if pc_int == 0 or not isinstance(vvis, bool) or not isinstance(pdf_sha, str) or not SHA256_RE.match(pdf_sha):
+        return False, sid, "", 0
+    return True, sid, pdf_sha, pc_int
 
 
 def validate_digitizable_figures(errors: list[str], ctx: str, extra: dict) -> None:
@@ -211,6 +218,13 @@ def validate_digitizable_figures(errors: list[str], ctx: str, extra: dict) -> No
             errors.append(
                 f"{ctx}.extra.digitizable_figures[{i}]: keys {sorted(keys)} != {sorted(DIGITIZABLE_FIG_KEYS)}"
             )
+            continue
+        for sk in ("figure_id", "page", "kind", "what_is_plotted"):
+            if not isinstance(df[sk], str) or not df[sk].strip():
+                errors.append(f"{ctx}.extra.digitizable_figures[{i}].{sk}: expected non-empty string")
+        for bk in ("has_table_equivalent", "needs_pixel_calibration"):
+            if not isinstance(df[bk], bool):
+                errors.append(f"{ctx}.extra.digitizable_figures[{i}].{bk}: expected boolean")
 
 
 def validate_dfp_series(errors: list[str], rows: list[dict[str, str]]) -> None:
@@ -248,7 +262,10 @@ def check_sqlite_parity(spec: dict, tables: dict[str, list[dict[str, str]]], sql
     errs: list[str] = []
     if not os.path.exists(sqlite_path):
         return [f"SQLite file not found: {sqlite_path}"]
-    conn = sqlite3.connect(f"file:{sqlite_path}?mode=ro", uri=True)
+    try:
+        conn = sqlite3.connect(f"{Path(sqlite_path).resolve().as_uri()}?mode=ro", uri=True)
+    except sqlite3.Error as exc:
+        return [f"SQLite open failed ({sqlite_path}): {exc}"]
     try:
         integ = conn.execute("PRAGMA integrity_check;").fetchall()
         if integ != [("ok",)]:
@@ -384,10 +401,21 @@ def generate_json_schema(spec: dict) -> bytes:
             "required": req,
             "properties": tprops,
         }
-        props[tspec["extraction_key"]] = {
-            "type": "array",
-            "items": {"$ref": f"#/$defs/{def_name}"},
-        }
+        if tspec["extraction_key"] == "study_settings":
+            arr_schema: dict[str, object] = {
+                "type": "array",
+                "minItems": 1,
+                "items": {"$ref": f"#/$defs/{def_name}"},
+            }
+        else:
+            arr_schema = {
+                "type": "array",
+                "items": {"$ref": f"#/$defs/{def_name}"},
+            }
+        if tname == "digitized_figure_points":
+            tprops["overlay_verified"] = {"const": "TRUE"}
+            tprops["point_order"] = {"type": "integer", "minimum": 1}
+        props[tspec["extraction_key"]] = arr_schema
 
     schema_obj = {
         "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -438,7 +466,15 @@ def validate_raw_json_value(errors: list[str], ctx: str, col: dict, raw_val: obj
     if ctype in {"num_nonneg", "num_pct", "num_any"}:
         if raw_val == "NA" and not req:
             return True
-        if not isinstance(raw_val, (int, float)) or not math.isfinite(float(raw_val)):
+        if isinstance(raw_val, bool) or not isinstance(raw_val, (int, float)):
+            errors.append(f"{ctx}.{name}: expected finite number (or \"NA\" if optional), got {type(raw_val).__name__} {raw_val!r}")
+            return False
+        try:
+            fv = float(raw_val)
+        except OverflowError:
+            errors.append(f"{ctx}.{name}: number overflows IEEE-754 float {raw_val!r}")
+            return False
+        if not math.isfinite(fv):
             errors.append(f"{ctx}.{name}: expected finite number (or \"NA\" if optional), got {type(raw_val).__name__} {raw_val!r}")
             return False
     elif ctype in {"str", "enum", "iso3"}:
@@ -662,16 +698,21 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
 
     sec_eu_decls: dict[str, list[tuple[str, str, str]]] = defaultdict(list)
     for sid, doc in sorted(ext_by_sid.items()):
-        for item in doc.get("secondary_evidence_units", []) or []:
+        raw_secs = doc.get("secondary_evidence_units")
+        if raw_secs is None or not isinstance(raw_secs, list):
+            continue
+        for item in raw_secs:
             if not isinstance(item, dict):
                 errors.append(f"extractions/{sid}.json: secondary_evidence_units entry must be object")
                 continue
             unk = set(item.keys()) - SECONDARY_EU_KEYS
             if unk:
                 errors.append(f"extractions/{sid}.json: unknown keys in secondary_evidence_units: {sorted(unk)}")
-            eid = str(item.get("evidence_unit_id", "")).strip()
-            utype = str(item.get("unit_type", "")).strip()
-            desc = str(item.get("description", "")).strip()
+            raw_eid, raw_ut, raw_desc = item.get("evidence_unit_id"), item.get("unit_type"), item.get("description")
+            if not isinstance(raw_eid, str) or not isinstance(raw_ut, str) or not isinstance(raw_desc, str):
+                errors.append(f"extractions/{sid}.json: secondary_evidence_units fields must all be strings")
+                continue
+            eid, utype, desc = raw_eid.strip(), raw_ut.strip(), raw_desc.strip()
             if not eid or not ID_RE.match(eid):
                 errors.append(f"extractions/{sid}.json: invalid secondary evidence_unit_id {eid!r}")
                 continue
@@ -899,7 +940,7 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                     errors.append(f"{ctx}: deaths_n ({d_n}) > cases_n ({c_n})")
                 if den is not None and r["denominator_type"] == "case_only_no_denom":
                     errors.append(f"{ctx}: denominator_value set with case_only_no_denom")
-                if c_n is not None and den is not None and den > 0 and r["denominator_type"] in PERSON_DENOM_TYPES and c_n > den:
+                if c_n is not None and den is not None and r["denominator_type"] in PERSON_DENOM_TYPES and c_n > den:
                     errors.append(
                         f"{ctx}: cases_n ({c_n}) > denominator_value ({den}) for person-based denominator_type={r['denominator_type']!r}"
                     )
