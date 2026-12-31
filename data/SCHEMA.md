@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Project status](../STATUS.md) · [Step B (`M3a`) retrofit audit](../m0-retrofit-audit.md) · [OA pilot primary audit](../oa-pilot-primary-audit.md) · [Multilingual bibliography](../age-serotype-exposure-bibliography.md) · [Declarative spec](../schema/atlas_schema.json) · [JSON Schema](../schema/extraction.schema.json) · [Compiler](../scripts/build_atlas.py)
 
-> **Status:** Active v2.4 kernel schema (additive upgrade adding the 13th canonical table `digitized_figure_points` and 6th SQLite view `v_digitized_figures`, plus 4 enums — `axis_scale`, `figure_class`, `figure_target`, and `calibration_method` — backed by the native macOS Swift renderer/overlay tool `scripts/render_figure_overlay.swift` and pure-stdlib calibration helper `scripts/figure_digitize_helper.py`). All **224** visually audited papers (`225` `extractions/*.json`, incl. reverted `Slonim_1994_CZ_history_Pt2` wrong-PDF record: `12` `M2b` pilot + `20` `M0` Step B retrofit + `39` Wave 1 Track 1 + `2` recovered Wave 1 Track 1A + `27` Wave 2 Track 3 + `21` Wave 3 Track 2 + `49` Wave 4 Track 4 + `22` Wave 5 `M2d` early-detail + `33` Wave 6 Track 5) compile deterministically via [`scripts/build_atlas.py`](../scripts/build_atlas.py) into **13 canonical plain-text CSV tables** (`data/*.csv`, **41,057 total rows**) and a gitignored **SQLite database** (`build/polio_atlas.sqlite`, `PRAGMA foreign_keys = ON`, 6 prebuilt views), paired with **225/225** local epi-only Markdown transcripts (`pdfs/transcripts/`).
+> **Status:** Active v2.4 kernel schema (additive upgrade adding the 13th canonical table `digitized_figure_points` and 6th SQLite view `v_digitized_figures`, plus 4 enums — `axis_scale`, `figure_class`, `figure_target`, and `calibration_method` — backed by the native macOS Swift renderer/overlay tool `scripts/render_figure_overlay.swift` and pure-stdlib calibration helper `scripts/figure_digitize_helper.py`). All **224** visually audited papers (`225` `extractions/*.json`, incl. reverted `Slonim_1994_CZ_history_Pt2` wrong-PDF record: `12` `M2b` pilot + `20` `M0` Step B retrofit + `39` Wave 1 Track 1 + `2` recovered Wave 1 Track 1A + `27` Wave 2 Track 3 + `21` Wave 3 Track 2 + `49` Wave 4 Track 4 + `22` Wave 5 `M2d` early-detail + `33` Wave 6 Track 5) plus **230/231** active primary figures (`M6` complete; `1` filter-parked) compile deterministically via [`scripts/build_atlas.py`](../scripts/build_atlas.py) into **13 canonical plain-text CSV tables** (`data/*.csv`, **41,059 total rows**) and a gitignored **SQLite database** (`build/polio_atlas.sqlite`, `PRAGMA foreign_keys = ON`, 6 prebuilt views), paired with **225/225** local epi-only Markdown transcripts (`pdfs/transcripts/`).
 
 ## Architecture and Source of Truth
 
@@ -27,6 +27,7 @@ The Atlas separates empirical observations and crude empirical data summaries fr
 - **`point_order`:** Always reset `point_order` to contiguous `1..N` within each `(source_id, figure_id, panel_id, series_label)`.
 - **Horizontal / rotated / 2D-matrix figures:** Map the domain/category/time axis to `x_*` and the measured response to `y_*` (pre-rotating 90° CCW page rasters if needed for overlay QC). For true 2D categorical/timeline matrices, encode each row/facility/emergence in `series_label`.
 - **Secondary / overlapping figures:** Secondary review figures and cross-paper reprints/overlaps set `is_primary_extract = "FALSE"` so `v_digitized_figures` remains deduplicated (partially overlapping multi-year surveillance windows, such as `nkowane_1987` 1973–1984 vs. `strebel_1992` 1980–1989, remain `is_primary_extract = "TRUE"` when each contributes unique years).
+- **`log10` axis floor rows:** Queries computing `LOG10(y_value)` on `y_scale = 'log10'` rows (for example, `alexander_2004_us_policy_jama` inset 2000–2003 zeros plotted on the `10^0 = 1` axis floor) must filter `y_value > 0`.
 - **`figure_target`:** Union of `serotype_stratum`, `virology_target_agent`, `serology_target`, `"non_polio_afp"`, and `"other"`.
 
 | Bucket | Examples | Action during wave extraction | Provenance / metadata |
@@ -72,7 +73,7 @@ Pre-policy extractions completed before Wave 4 (`M0`, `M2b`, and Waves 1–3) wi
 | [`data/case_line_lists.csv`](case_line_lists.csv) | `case_id` | 762 | Individual-level cases and twin/family records with cross-paper `person_cluster_id`, `family_or_pair_id`, onset interval, serotype, marker/sequence summary, and outcome |
 | [`data/animal_and_molecular_phenotypes.csv`](animal_and_molecular_phenotypes.csv) | `assay_id` | 608 | Primate and transgenic-mouse neurovirulence assays (`IC`/`IS`/`IM`/`IP`, `PD50`), in vitro markers, `GenBank`, VP1 divergence, and substitutions |
 | [`data/digitized_figure_points.csv`](digitized_figure_points.csv) | `fig_pt_id` | 25896 | Calibrated, overlay-verified empirical data points extracted from primary figures (paired titer scatters, RCDCs, age serology/GMT/PAR curves, interval histograms, epidemic curves, secular time series) |
-| [`data/source_discrepancies.csv`](source_discrepancies.csv) | `disc_id` | 930 | Queryable errata log covering printed vs. recomputed values, row-sum mismatches, text/abstract conflicts, cross-paper revisions, and replaced PDFs |
+| [`data/source_discrepancies.csv`](source_discrepancies.csv) | `disc_id` | 932 | Queryable errata log covering printed vs. recomputed values, row-sum mismatches, text/abstract conflicts, cross-paper revisions, and replaced PDFs |
 
 ## SQLite Views (`build/polio_atlas.sqlite`)
 
@@ -82,8 +83,8 @@ Pre-policy extractions completed before Wave 4 (`M0`, `M2b`, and Waves 1–3) wi
 | `v_verified_serology` | Visually verified atomic primary antibody serology (`row_granularity = 'atomic_stratum'`) joined to setting metadata | 1662 |
 | `v_virological_surveillance` | Primary atomic isolation yields, carriage, and shedding records (`is_primary_extract = 'TRUE'`, `row_granularity = 'atomic_stratum'`) joined to setting metadata | 970 |
 | `v_animal_nv_ladder` | Primary monkey/Tg-mouse neurovirulence and sequence-reversion records | 551 |
-| `v_open_discrepancies` | Complete source-level errata and cross-paper revision log | 930 |
-| `v_digitized_figures` | Visually verified, overlay-verified primary digitized figure points (`visual_verified = 'TRUE'`, `overlay_verified = 'TRUE'`, `is_primary_extract = 'TRUE'`) joined to setting metadata | 24231 |
+| `v_open_discrepancies` | Complete source-level errata and cross-paper revision log | 932 |
+| `v_digitized_figures` | Visually verified, overlay-verified primary digitized figure points (`visual_verified = 'TRUE'`, `overlay_verified = 'TRUE'`, `is_primary_extract = 'TRUE'`) joined to setting metadata | 24130 |
 
 ## Commands
 

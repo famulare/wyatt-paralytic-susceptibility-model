@@ -897,6 +897,18 @@
       "resolution_status": "open_check_needed",
       "locator": "Fig. 1A p. 493, Table 1 p. 492, Results p. 495",
       "notes": "572 printed dots in A versus 573 each in B–D. A has a gap near late 2010. Cause unresolved. No imputation. B–D sums match 173, 216 and 56."
+    },
+    {
+      "disc_id": "disc_o12_fig3_inverted_cis",
+      "evidence_unit_id": "pk_af_national_2001_2011_wpv",
+      "target_table": "digitized_figure_points",
+      "target_row_id": "orei_f3d_Punjab_plus_003",
+      "discrepancy_type": "typographical_error",
+      "printed_value": "In Lancet PDF Fig. 3 vector artwork (Stream 28), 11 of 42 black (>3 OPV doses) points have lower 95 percent CI whisker endpoints drawn above the circle center (KP 2007/2010/2011; Punjab+ 2006-2011; Sindh 2010; Rest of Afghanistan 2008; max +7.43 px at Punjab+ 2008).",
+      "recomputed_or_alt_value": "y_lower and y_upper set to null on those 11 rows; printed whisker bounds preserved in extra.printed_ci_y_lower and extra.printed_ci_y_upper.",
+      "resolution_status": "documented_source_erratum",
+      "locator": "p.5 (journal p.495), Fig. 3 panels C, D, E, G",
+      "notes": "Verified directly against PDF vector circle centers and vertical whisker strokes at 300 dpi. Nearby high-coverage points show a similar ~1 pp offset without crossing center; zero red modeled-immunity dots are inverted."
     }
   ],
   "digitized_figure_points": [
