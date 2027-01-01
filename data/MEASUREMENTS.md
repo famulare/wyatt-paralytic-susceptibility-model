@@ -24,6 +24,8 @@ Use `lower_yr` and `upper_exclusive_yr` for numeric comparisons. The upper bound
 
 ## What the value represents
 
+The [field-origin register](../schema/origin_reviews.jsonl) adds individual decisions across series boundaries. See the [review scope and maintenance guide](../inventory/origin-pass.md). The original row provenance remains separate. For converted estimates, consult both the retained original value and row provenance.
+
 Join `measurement_context` and `measurement_value` on **both** `source_table` and `row_key`. The row key is the canonical primary key. Add `field` to identify one stored value. Use the source table to recover the original series, stratum, primary flag, analytical eligibility, and other context. Link discrepancies by target table and row ID. Also check source-wide notices. Expanding one row into multiple values does not create independent evidence.
 
 - `stored_value` and `unit` preserve the compiled field as text and identify its scale. `quantity` describes the field and endpoint where available. Fields alone do not establish comparability.

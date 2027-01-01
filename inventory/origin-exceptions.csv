@@ -1,0 +1,610 @@
+batch,group,source,locator,field,cells,reason
+b00,13,who_1982_enquiry_10yr,p. 237 Table 5,cases_n,6,PDF p237 Table 5 prints recipient counts including 0. Estimated exposure denominators do not establish author-estimated case counts.
+b00,14,who_1982_enquiry_10yr,p. 237 Table 5,cases_n,1,PDF p237 Table 5 prints recipient counts including 0. Estimated exposure denominators do not establish author-estimated case counts.
+b00,34,assaad_1976_who_enquiry_5yr,p. 323,cases_n,1,PDF p323 says no case was included on clinical findings alone. No numeric zero glyph.
+b00,35,assaad_1976_who_enquiry_5yr,p. 324,cases_n,5,PDF p324 prints type 3 count 10 but its stated components give 5+2+1=8.
+b00,40,assaad_1976_who_enquiry_5yr,p. 327 Table 7,cases_n,6,PDF p327 Table 7 prints observed cohort case counts. Acceptance-based exposure estimates concern the denominator.
+b00,59,ivanova_2018_russia_vapp_ijid,pp.66-67 Tables 1-2,reported_rate_per_100k,2,Check conversion and rounding. PDF p67 Table 2 printed rates per million newborns retained in per_million_births. Divide by 10 for per 100000.
+b00,66,wen_2020_china_8plads_ccdcw,p960 Table 3,cases_n,12,PDF p960 Table 3 prints first- and second-dose counts including 0 separately from author-estimated incidence. cases_provenance confirms printed counts.
+b00,67,wen_2020_china_8plads_ccdcw,p960 Table 3,cases_n,6,PDF p960 Table 3 prints first- and second-dose counts including 0 separately from author-estimated incidence. cases_provenance confirms printed counts.
+b00,106,cn_vapp_wen_2020_afp,p966 Table 3,cases_n,4,"PDF p966 Table 3 prints component counts but subgroup totals 1269,989,1346,4327 are printed in p963 Table 1. Mixed locators."
+b01,173,nissen_1947_st_helena_prsm,16 Table 1,deaths_n,7,PDF p. 16 Tables 1–2 deaths equal the Fatal column alone. No second printed death summand supports arithmetic_sum_of_printed.
+b01,174,nissen_1947_st_helena_prsm,16 Table 1,deaths_n,5,PDF p. 16 Tables 1–2 deaths equal the Fatal column alone. No second printed death summand supports arithmetic_sum_of_printed.
+b01,181,nissen_1947_st_helena_prsm,16 Table 2,deaths_n,7,PDF p. 16 Tables 1–2 deaths equal the Fatal column alone. No second printed death summand supports arithmetic_sum_of_printed.
+b01,182,nissen_1947_st_helena_prsm,16 Table 2,deaths_n,5,PDF p. 16 Tables 1–2 deaths equal the Fatal column alone. No second printed death summand supports arithmetic_sum_of_printed.
+b01,206,moses_1948_nicobar_img,p. 359,deaths_n,1,"PDF p. 359 says no death in the locality. Zero is verbal, with no numeric glyph or dash."
+b01,208,moses_1948_nicobar_img,p. 360,deaths_n,3,PDF p. 360 prints 30 and 29 deaths within approximate case accounts but does not separately qualify the death counts as estimates.
+b01,209,moses_1948_nicobar_img,p. 361,cases_n,1,"PDF p. 361 says none developed disease. About 50 qualifies the population, with no printed zero or estimated case count."
+b02,238,smorodintsev_1960_ussr_bullwho,p716 Table 9,cases_n,1,"PDF p716 Table 9 prints monthly counts and totals, but Byelorussia uncovered 1957 total glyph is unclear (stored 283, months sum to 286)."
+b02,244,smorodintsev_1960_ussr_bullwho,p719 Table 10 and p721 Table 12,cases_n,3,PDF p721 Table 12 external unvaccinated ages 7–14 prints November 1 and December 1 but total 1.
+b02,271,vonmagnus1955_denmark_ipv,"pp.227,230-231,233 (PDF pp.2,5-6,8)",cases_n,1,"PDF pp230–231,233 (PDF 5–6,8) state no verified cases among 425,000 vaccinated children. Neither numeric zero nor rate per 100,000 is printed."
+b02,272,vonmagnus1955_denmark_ipv,"pp.227,230-231,233 (PDF pp.2,5-6,8)",reported_rate_per_100k,1,"PDF pp230–231,233 (PDF 5–6,8) state no verified cases among 425,000 vaccinated children. Neither numeric zero nor rate per 100,000 is printed."
+b02,277,bottiger1990_sweden_18yr,"p.444 (PDF p.2),Table 1",gmt,9,PDF p444 Table 1 mixes stored back-transforms of printed_log10_mean with prose ratio denominators. Stored 912 and 446.7 conflict with prose 730 and 470.
+b02,278,bottiger1990_sweden_18yr,pp.443-444 (PDF pp.1-2),reported_pct,6,"PDF pp443–444 state all children had antibodies, without six explicit subgroup-specific 100% values."
+b02,280,PT_MIRANDA_2007,pp.133-134 (PDF pp.1-2),gmt,3,"Verify original unit or conversion. PDF p134 Results prints GMAC 2.96, 5.03 and 0.53 in IU/mL retained under extras key units, distinct from reciprocal titres."
+b03,316,davies_1960_israel_1952_59,"p.64 (PDF p.12), Table 13",cases_n,1,"PDF p. 12 (p. 64) Table 13: <1 yr non-Jew bulbar (6) and bulbospinal (8) omit parentheticals (no printed 0 or dash despite transcript); zero inferred from omitted cells/totals, not summed from printed zeros."
+b03,317,davies_1960_israel_1952_59,"p.64 (PDF p.12), Table 13",deaths_n,6,"PDF p. 12 (p. 64) Table 13: deaths_n=0 on non-fatal bulbar+bulbospinal (317) and spinal (320) rows is structurally inferred because deaths occupy a separate mutually exclusive column, neither printed nor summed."
+b03,320,davies_1960_israel_1952_59,"p.64 (PDF p.12), Table 13",deaths_n,6,"PDF p. 12 (p. 64) Table 13: deaths_n=0 on non-fatal bulbar+bulbospinal (317) and spinal (320) rows is structurally inferred because deaths occupy a separate mutually exclusive column, neither printed nor summed."
+b03,337,yekutiel_1955_israel_1950_51,p. 661 Table III,reported_rate_per_100k,1,"PDF p. 11 (p. 661) Table III: transcription discrepancy in yek_rate1951_11 (15-19, 1951) printed 0.9 per 10,000 vs stored 5.0 (printed_per_10000=0.5); other 24 rows are valid x10 conversions from printed_per_10000."
+b03,357,yekutiel_1955_israel_1950_51,p. 672,cases_n,1,"PDF p. 22 (p. 672) text: explicitly prints observed count 19 cases, not estimated; row provenance author_estimated reflects approximate denominator (~3,400), blocking printed."
+b03,358,yekutiel_1955_israel_1950_51,p. 672,reported_rate_per_100k,1,"PDF p. 22 (p. 672) text: rate 55 per 10,000 is author-estimated from approx denominator (~3,400) and unit-converted x10 to 550.0 (retained key printed_per_10000); combines estimated and convert."
+b03,377,adamson_1949_chesterfield_cmaj,pp.340-342 Table I,cases_n,2,"PDF p. 3 (p. 341) Table I: Total row explicitly prints 60, 18, 7.7%, and 2.3% verbatim (7.7/2.3 are not arithmetic sums; 60=21+39 and 18=4+14 are printed totals); row provenance arithmetic_sum_of_printed reflects summed denominator 500+275."
+b03,378,adamson_1949_chesterfield_cmaj,pp.340-342 Table I,reported_pct,2,"PDF p. 3 (p. 341) Table I: Total row explicitly prints 60, 18, 7.7%, and 2.3% verbatim (7.7/2.3 are not arithmetic sums; 60=21+39 and 18=4+14 are printed totals); row provenance arithmetic_sum_of_printed reflects summed denominator 500+275."
+b03,393,BR_SCHATZMAYR_1972,p.209 Table 1 (PDF p.3),case_share_pct,10,"PDF p. 3 (p. 209) Table 1: prints no age case_share_pct column; 392 are derived 100*cases/total and 393 are 0.0 derived from printed dash (—) count cells, conflicting with printed_verbatim."
+b04,403,desai_2014_canada_vapp_case,227–228,cases_n,1,PDF pp.227–228 describes a single probable case without an explicit numerical case count.
+b04,413,jp_kitaoka_1951_nihoneisei,I p. 24 Table 3,reported_rate_per_100k,5,"PDF p.24 Table 3 prints 10.9 per 100000 for Shirogane despite 9 cases among 8194, a denominator discrepancy."
+b04,420,jp_kitaoka_1951_nihoneisei,II pp. 12–13 Table 2,reported_pct,4,"PDF II pp.12–13 Table 2 and prose explicitly print pooled percentages 8,29,28,28. These are percentages of pooled counts, not arithmetic sums of percentages."
+b04,422,jp_kono_1957_uirusu,"p. 226 (PDF p. 4), Table 2",reported_pct,3,"PDF p.226 Table 2 prints the undiluted percentages but ages 15–19 show 20 sera against 19/90.5%,19/90.5%,18/85.7%, implying 21."
+b04,423,NL_Kalwij1959_UvA_TNO_EpidemNL,"PDF 37, Table 10, 1939",cases_n,5,PDF p.37 Table 10 shows dashes in all five selected 1939 older-age cells. Outstanding margin discrepancies documented in inventory/series-pass.md.
+b04,445,NL_Kalwij1959_UvA_TNO_EpidemNL,"PDF 149, Appendix III, 1929, Noord-Holland",cases_n,7,PDF pp.149–151 Appendix III shows dashes in selected Noord-Holland 1929 and Noord-Brabant 1930 and 1939 age-sex cells. Outstanding margin discrepancies documented in inventory/series-pass.md.
+b04,446,NL_Kalwij1959_UvA_TNO_EpidemNL,"PDF 150, Appendix III, 1930, Noord-Brabant",cases_n,6,PDF pp.149–151 Appendix III shows dashes in selected Noord-Holland 1929 and Noord-Brabant 1930 and 1939 age-sex cells. Outstanding margin discrepancies documented in inventory/series-pass.md.
+b04,447,NL_Kalwij1959_UvA_TNO_EpidemNL,"PDF 151, Appendix III, 1939, Noord-Brabant",cases_n,7,PDF pp.149–151 Appendix III shows dashes in selected Noord-Holland 1929 and Noord-Brabant 1930 and 1939 age-sex cells. Outstanding margin discrepancies documented in inventory/series-pass.md.
+b04,462,NL_Bijkerk1979_NTvG_1978Outbreak,p.1704 Tabel 4,deaths_n,12,PDF p.1704 Table 4 marks one death by footnote. No numerical death columns support the twelve zero sums.
+b04,466,NL_Bijkerk1979_NTvG_1978Outbreak,p.1704 Tabel 4,deaths_n,22,PDF p.1704 Table 4 has no death-count column. Absence of a death footnote does not establish printed zero glyphs.
+b04,469,NL_Bijkerk1979_NTvG_1978Outbreak,p.1708 Tabel 8,cases_n,6,"PDF p.1708 Table 8 prints six absolute case counts without estimate markers. The estimate footnotes apply to denominators and rates, conflicting with row provenance."
+b04,471,NL_Bijkerk1979_NTvG_1978Outbreak,p.1710 Beschouwing,cases_n,1,"PDF p.1710 prose estimates 435000 people and states no cases verbally. No explicit numerical zero cases, deaths or rate are printed."
+b04,472,NL_Bijkerk1979_NTvG_1978Outbreak,p.1710 Beschouwing,deaths_n,1,"PDF p.1710 prose estimates 435000 people and states no cases verbally. No explicit numerical zero cases, deaths or rate are printed."
+b04,473,NL_Bijkerk1979_NTvG_1978Outbreak,p.1710 Beschouwing,reported_rate_per_100k,1,"PDF p.1710 prose estimates 435000 people and states no cases verbally. No explicit numerical zero cases, deaths or rate are printed."
+b04,474,NL_Bijkerk1979_NTvG_1978Outbreak,p.1713 Tabel 10,cases_n,1,PDF p.1713 Table 10 prints 80 paralytic cases and one death. Stored cases_n of 1 represents the death numerator.
+b05,477,wiesener_lennartz_enders_ruckle_1961_dmw,p.1087,cases_n,1,"PDF p.1087: prints 15 vaccinated child cases and 11 home without deficits; 4 is unprinted subtraction (15-11) upper bound <=4, not confirmed residual count."
+b05,478,wiesener_lennartz_enders_ruckle_1961_dmw,p.1087,reported_pct,1,"PDF pp.1085,1087: 0.0014% and 0.0061% not printed; derived ratios dividing 4 (pediatric upper bound) and 17 by 279,914 all-age vaccinees."
+b05,480,wiesener_lennartz_enders_ruckle_1961_dmw,p.1087,cases_n,1,"PDF p.1087: prose states no side effect or vaccine disturbance (keine Nebenwirkung oder gar Impfstoerung) in ~400 children; no printed 0 glyph, death count, pct, or rate/100k."
+b05,481,wiesener_lennartz_enders_ruckle_1961_dmw,p.1087,deaths_n,1,"PDF p.1087: prose states no side effect or vaccine disturbance (keine Nebenwirkung oder gar Impfstoerung) in ~400 children; no printed 0 glyph, death count, pct, or rate/100k."
+b05,482,wiesener_lennartz_enders_ruckle_1961_dmw,p.1087,reported_pct,1,"PDF pp.1085,1087: 0.0014% and 0.0061% not printed; derived ratios dividing 4 (pediatric upper bound) and 17 by 279,914 all-age vaccinees."
+b05,483,wiesener_lennartz_enders_ruckle_1961_dmw,p.1087,reported_pct,1,"PDF p.1087: prose states no side effect or vaccine disturbance (keine Nebenwirkung oder gar Impfstoerung) in ~400 children; no printed 0 glyph, death count, pct, or rate/100k."
+b05,484,wiesener_lennartz_enders_ruckle_1961_dmw,p.1087,reported_rate_per_100k,1,"PDF p.1087: prose states no side effect or vaccine disturbance (keine Nebenwirkung oder gar Impfstoerung) in ~400 children; no printed 0 glyph, death count, pct, or rate/100k."
+b05,485,wiesener_lennartz_enders_ruckle_1961_dmw,"p.1085,Table 2",reported_pct,7,"PDF pp.1085-1086 Tables 2-3: mixed groups; seroconversion pcts (88,40,100; 80,68,96%) printed verbatim, but pre-neg and triple-neg pcts (80.0,94.5,90.9,72.7; 19.2,48.7,28.2,10.3%) unprinted derived ratios."
+b05,486,wiesener_lennartz_enders_ruckle_1961_dmw,"p.1086,Abb.1",reported_pct,3,"PDF p.1086 Abb.1: prints only bar fractions 51/59, 47/90, 71/72; 86.4%, 52.2%, 98.6% are derived from fractions, not printed."
+b05,487,wiesener_lennartz_enders_ruckle_1961_dmw,"p.1086,Table 3",reported_pct,7,"PDF pp.1085-1086 Tables 2-3: mixed groups; seroconversion pcts (88,40,100; 80,68,96%) printed verbatim, but pre-neg and triple-neg pcts (80.0,94.5,90.9,72.7; 19.2,48.7,28.2,10.3%) unprinted derived ratios."
+b05,488,wiesener_lennartz_enders_ruckle_1961_dmw,"p.1086,Table 4",reported_pct,3,"PDF p.1086 Table 4: prints counts only (16,27,1,3,1 of 48 Null-Kinder), no percentages; 89.6%, 35.4%, 97.9% are derived ratios of summed counts/48."
+b05,489,raettig_1962_west_berlin_zblbakt,p.144,case_share_pct,3,"PDF p.144: prints counts 4, 4, 16 of 24 and prose zwei Drittel for adults; 16.7% and 66.7% are derived, not printed."
+b05,493,raettig_1962_west_berlin_zblbakt,p.146,reported_pct,1,"PDF pp.142-148 Table 1: crude pcts 0.0021, 0.0004, 0.0061, 0.0004, 0.0057% not printed (derived as cases/279,914*100); Table 1 prints annualized rates/10k, not crude pct."
+b05,495,raettig_1962_west_berlin_zblbakt,p.147,reported_pct,1,"PDF pp.142-148 Table 1: crude pcts 0.0021, 0.0004, 0.0061, 0.0004, 0.0057% not printed (derived as cases/279,914*100); Table 1 prints annualized rates/10k, not crude pct."
+b05,497,raettig_1962_west_berlin_zblbakt,"pp.142,144,Table 1",reported_pct,1,"PDF pp.142-148 Table 1: crude pcts 0.0021, 0.0004, 0.0061, 0.0004, 0.0057% not printed (derived as cases/279,914*100); Table 1 prints annualized rates/10k, not crude pct."
+b05,499,raettig_1962_west_berlin_zblbakt,"pp.143-144,Table 1",reported_pct,1,"PDF pp.142-148 Table 1: crude pcts 0.0021, 0.0004, 0.0061, 0.0004, 0.0057% not printed (derived as cases/279,914*100); Table 1 prints annualized rates/10k, not crude pct."
+b05,502,raettig_1962_west_berlin_zblbakt,"pp.146-148,Abb.5",reported_pct,1,"PDF pp.142-148 Table 1: crude pcts 0.0021, 0.0004, 0.0061, 0.0004, 0.0057% not printed (derived as cases/279,914*100); Table 1 prints annualized rates/10k, not crude pct."
+b05,503,lennartz_valenciano_1961_west_berlin_dmw,"p.1501,Tables 13-14",cases_n,1,"PDF p.1501 Tables 13-14: individual 19-isolate line list with no printed case/death sums; Nr.591 has keine Angaben and blank Klinik (wrapped erkranktem Kontakt belongs to Nr.423, no ditto mark), so 16 symptomatic and 1 fatal are unverified line-list tallies."
+b05,504,lennartz_valenciano_1961_west_berlin_dmw,"p.1501,Tables 13-14",deaths_n,1,"PDF p.1501 Tables 13-14: individual 19-isolate line list with no printed case/death sums; Nr.591 has keine Angaben and blank Klinik (wrapped erkranktem Kontakt belongs to Nr.423, no ditto mark), so 16 symptomatic and 1 fatal are unverified line-list tallies."
+b05,505,lennartz_valenciano_1961_west_berlin_dmw,"p.1497,Table 1",reported_pct,1,"PDF p.1497 Table 1 & text, p.1500: prints only counts (15,19,2 of 36 Nullkinder; 34/36; 119 paired sera), no percentages (transcript echoes derived pcts); 100.0%, 94.4%, 41.7%, 30.3% are derived."
+b05,506,lennartz_valenciano_1961_west_berlin_dmw,"p.1497,Table 1",reported_pct,2,"PDF p.1497 Table 1 & text, p.1500: prints only counts (15,19,2 of 36 Nullkinder; 34/36; 119 paired sera), no percentages (transcript echoes derived pcts); 100.0%, 94.4%, 41.7%, 30.3% are derived."
+b05,507,lennartz_valenciano_1961_west_berlin_dmw,"p.1497,Table 1,Abb.1-3",reported_pct,1,"PDF p.1497 Table 1 & text, p.1500: prints only counts (15,19,2 of 36 Nullkinder; 34/36; 119 paired sera), no percentages (transcript echoes derived pcts); 100.0%, 94.4%, 41.7%, 30.3% are derived."
+b05,538,paffenbarger_1955_tonsillectomy_pregnancy,Table 3 p. 860,case_share_pct,1,"PDF pp.856-857,860 Table 3: case shares 47.9%, 30.7%, 21.4% not printed anywhere; derived from 103/215, 66/215, 46/215 (p.856 only states nonparalytic is one fifth)."
+b05,540,paffenbarger_1955_tonsillectomy_pregnancy,Table 3 p. 860; p. 856,case_share_pct,1,"PDF pp.856-857,860 Table 3: case shares 47.9%, 30.7%, 21.4% not printed anywhere; derived from 103/215, 66/215, 46/215 (p.856 only states nonparalytic is one fifth)."
+b05,542,paffenbarger_1955_tonsillectomy_pregnancy,Table 3 p. 860; p. 856,deaths_n,1,"PDF pp.856-867: 14 total deaths/fatal cases not printed anywhere in Paffenbarger 1955 (p.856 says bulbar includes all fatal cases, p.859 prints 4 fatal 0-14 yr, p.861 prints 7 fatal tonsillectomized; 14 appears imported from Bodian 1954)."
+b05,543,paffenbarger_1955_tonsillectomy_pregnancy,Table 3 p. 860; p. 857,case_share_pct,1,"PDF pp.856-857,860 Table 3: case shares 47.9%, 30.7%, 21.4% not printed anywhere; derived from 103/215, 66/215, 46/215 (p.856 only states nonparalytic is one fifth)."
+b05,548,paffenbarger_1955_tonsillectomy_pregnancy,p. 856; Table 1 p. 859,deaths_n,1,"PDF pp.856-867: 14 total deaths/fatal cases not printed anywhere in Paffenbarger 1955 (p.856 says bulbar includes all fatal cases, p.859 prints 4 fatal 0-14 yr, p.861 prints 7 fatal tonsillectomized; 14 appears imported from Bodian 1954)."
+b05,550,paffenbarger_1955_tonsillectomy_pregnancy,p. 856; Table 3,cases_n,1,"PDF pp.856-867: 14 total deaths/fatal cases not printed anywhere in Paffenbarger 1955 (p.856 says bulbar includes all fatal cases, p.859 prints 4 fatal 0-14 yr, p.861 prints 7 fatal tonsillectomized; 14 appears imported from Bodian 1954)."
+b05,551,paffenbarger_1955_tonsillectomy_pregnancy,p. 856; Table 3,deaths_n,1,"PDF pp.856-867: 14 total deaths/fatal cases not printed anywhere in Paffenbarger 1955 (p.856 says bulbar includes all fatal cases, p.859 prints 4 fatal 0-14 yr, p.861 prints 7 fatal tonsillectomized; 14 appears imported from Bodian 1954)."
+b06,558,es_sabin_1962_conosur,p.501 T5,cases_n,1,"PDF p.501 T5 and prose report 550 notified cases, not an author estimate."
+b06,565,es_sabin_1962_conosur,p.503,cases_n,1,"PDF p.503 says no cases among approximately 300,000 recipients, without numeric zero or estimated case count."
+b06,585,es_vilchis_1970_mexico,p.18,case_share_pct,2,"PDF p.18 prints 56.9% and 3.9%, but 32 of 850 disagrees with 3.9%."
+b06,591,es_beldarrain_2015_cuba,p.16 (j.p.976),deaths_n,1,PDF p.976 reports no deaths from May 1962 onward without a printed numeric zero.
+b06,592,es_beldarrain_2015_cuba,"p.6 (j.p.966), Table 1",cases_n,6,PDF p.966 T1 mixes case counts with six death counts stored as cases on fatality rows.
+b06,593,es_beldarrain_2015_cuba,"p.6 (j.p.966), Table 1",deaths_n,13,"PDF pp.966–967 T1 prints death counts and total 238, conflicting with 430 in subsequent prose."
+b06,594,es_beldarrain_2015_cuba,"p.6 (j.p.966), Table 1",reported_rate_per_100k,6,"PDF p.966 T1 mixes incidence and author-calculated mortality rates, both per 100,000."
+b06,597,es_martinez_navarro_2013_prevac,p.431,reported_rate_per_100k,4,"PDF p.431 mixes incidence and mortality rates per 100,000 for 1958 and 1964."
+b06,603,es_cardenas_ayala_1985_colima,p. 56 III,case_share_pct,6,"PDF p.56 TIII mixes known-age shares with 40.9% of all cases, and printed 5% conflicts with 2 of 26."
+b06,604,es_cardenas_ayala_1985_colima,p. 56 III,case_share_pct,2,PDF p.56 TIII prints zero counts without separate percentage glyphs for 60–71 and 72–83 months.
+b07,609,shulman_2014_israel_silent_wpv1_jid,p. 1 abstract (S304); p. 4 (S307),cases_n,1,"PDF pp. 1,4 (S304,S307) describe absence of cases in prose, no printed zero glyph."
+b07,613,es_puffer_1955_americas,"PDF p. 2, Cuadro 1",reported_rate_per_100k,1,"PDF p. 2 Cuadro 1 mixes dashes with Haiti 1947 printed 0,0 meaning below 0.05 per 100,000."
+b07,621,es_campillo_sainz_1962_neonates,"pp. 133,135",cases_n,1,"PDF pp. 4,6 (133,135) report no paralytic cases in prose without a numeric zero."
+b08,723,es_echezuria_1976_venezuela,"PDF p. 5, Cuadro 7 and p. 6 footnote",reported_pct,15,"PDF pp.5–6 T7 percentages printed for 567/333/900 children, but 570/900 is printed 64.4% versus 63.3% in prose, and 23/333 conflicts with 0.9%."
+b08,733,es_alcocer_1961_nicaragua,"p.200,Cuadro 5",deaths_n,7,PDF p.200 T5 contains case counts only. Seven age-specific vaccinated death zeros are not printed.
+b08,734,es_alcocer_1961_nicaragua,"p.206,addendum",case_share_pct,1,"PDF p.206 addendum prints 272 total and 12% vaccinated, without an explicit 100% overall share."
+b08,745,es_pelon_1967_honduras,p. 33 discussion,reported_pct,1,"PDF pp.32–33 T1 and discussion explicitly print 62%, consistent with 100×8/(18−5). Percentage itself is not an arithmetic sum."
+b08,746,es_pelon_1967_honduras,pp. 32–33 Table 2,reported_pct,3,"PDF pp.32–33 T2 and prose explicitly print 94%, 23%, 40%. Only inclusive counts are summed, respectively (16+3+10+4), (1+3+0+4), (0+10+0+4), each over 35."
+b09,748,chumakov_1961_ussr_bullwho,p. 83 Safety of live vaccine,cases_n,1,"PDF p.83 says no attributable cases on record, without a numeric zero."
+b09,762,eklund_1956_st_paul,"p.119,Table 6",deaths_n,3,PDF Table 6 p.119 has no death column. Three fatalities require attribution from Table 1 p.117.
+b09,763,eklund_1956_st_paul,"p.119,Table 6",deaths_n,16,"PDF Tables 1,6 pp.117,119 contain no explicit zero death counts for these strata."
+b09,764,eklund_1956_st_paul,"p.119,Table 6",reported_pct,14,"PDF Table 6 p.119 stored percentages recomputed from counts differ from printed values, including 1.85 versus 1.9."
+b09,765,eklund_1956_st_paul,"p.119,Table 6",reported_pct,5,PDF Table 6 p.119 prints bare zero counts without parenthesized percentages.
+b09,766,eklund_1956_st_paul,pp.115-116,cases_n,1,"PDF pp.115–116 give populations 20 and 6 without explicit zero cases, deaths or percentages for their combination."
+b09,767,eklund_1956_st_paul,pp.115-116,deaths_n,1,"PDF pp.115–116 give populations 20 and 6 without explicit zero cases, deaths or percentages for their combination."
+b09,768,eklund_1956_st_paul,pp.115-116,reported_pct,1,"PDF pp.115–116 give populations 20 and 6 without explicit zero cases, deaths or percentages for their combination."
+b09,770,eklund_1956_st_paul,"pp.117,119,125,Tables 1,6",cases_n,8,"PDF pp.117–119,125 restrict four bulbar cases to ages 12–14. Other strata are inferred empty rather than printed summands."
+b09,772,eklund_1956_st_paul,"pp.117,119,125,Tables 1,6",deaths_n,8,"PDF pp.117–119,125 restrict four bulbar cases to ages 12–14. Other strata are inferred empty rather than printed summands."
+b09,774,eklund_1956_st_paul,"pp.117,119,125,Tables 1,6",reported_pct,8,"PDF pp.117–119,125 restrict four bulbar cases to ages 12–14. Other strata are inferred empty rather than printed summands."
+b09,777,eklund_1956_st_paul,"pp.117,119,Table 6",reported_pct,1,"PDF Table 6 p.119 prints 9.9%, stored 9.94% is recomputed from 32/322."
+b09,779,eklund_1956_st_paul,"pp.117,119,Tables 1,6",cases_n,7,"PDF Tables 1,6 pp.117–119 lack explicit zero summands for empty age strata and nonfatal death counts."
+b09,780,eklund_1956_st_paul,"pp.117,119,Tables 1,6",deaths_n,9,"PDF Tables 1,6 pp.117–119 lack explicit zero summands for empty age strata and nonfatal death counts."
+b09,782,eklund_1956_st_paul,"pp.117,119,Tables 1,6",reported_pct,7,"PDF Tables 1,6 pp.117–119 lack explicit zero summands for empty age strata and nonfatal death counts."
+b09,784,eklund_1956_st_paul,"pp.117,119,Tables 2,6",cases_n,3,"PDF Tables 2,6 pp.117,119 lack explicit zero summands for absent age strata and deaths."
+b09,785,eklund_1956_st_paul,"pp.117,119,Tables 2,6",deaths_n,9,"PDF Tables 2,6 pp.117,119 lack explicit zero summands for absent age strata and deaths."
+b09,787,eklund_1956_st_paul,"pp.117,119,Tables 2,6",reported_pct,3,"PDF Tables 2,6 pp.117,119 lack explicit zero summands for absent age strata and deaths."
+b09,789,eklund_1956_st_paul,"pp.118-119,Tables 3,4,6",cases_n,3,"PDF Tables 3,4,6 pp.118–119 lack explicit zero summands for absent age strata and deaths."
+b09,790,eklund_1956_st_paul,"pp.118-119,Tables 3,4,6",deaths_n,9,"PDF Tables 3,4,6 pp.118–119 lack explicit zero summands for absent age strata and deaths."
+b09,792,eklund_1956_st_paul,"pp.118-119,Tables 3,4,6",reported_pct,3,"PDF Tables 3,4,6 pp.118–119 lack explicit zero summands for absent age strata and deaths."
+b09,793,eklund_1956_st_paul,p.120,reported_pct,1,PDF p.120 states no type 2 antibodies under 20 without printing a zero percentage.
+b09,795,eklund_1956_st_paul,"pp.117-118,Table 1",reported_pct,1,"PDF Tables 1–4 pp.117–119 show positive results for 3/3,10/10,4/4,7/7 tested respectively, without printed 100% values."
+b09,796,eklund_1956_st_paul,"pp.117-118,Table 2",reported_pct,1,"PDF Tables 1–4 pp.117–119 show positive results for 3/3,10/10,4/4,7/7 tested respectively, without printed 100% values."
+b09,797,eklund_1956_st_paul,"pp.118-119,Table 3",reported_pct,1,"PDF Tables 1–4 pp.117–119 show positive results for 3/3,10/10,4/4,7/7 tested respectively, without printed 100% values."
+b09,798,eklund_1956_st_paul,"pp.118-119,Table 4",reported_pct,1,"PDF Tables 1–4 pp.117–119 show positive results for 3/3,10/10,4/4,7/7 tested respectively, without printed 100% values."
+b09,800,eklund_1956_st_paul,"pp.120-121,124,Table 8",reported_pct,1,"PDF Table 8 pp.120–121 and p.124 imply an empty positive stratum aged 20–32 with denominator 37−21=16, without an explicit numerator."
+b09,801,eklund_1956_st_paul,"pp.120-121,126",reported_pct,1,PDF pp.120–121 state none detected without printing a zero percentage.
+b09,802,eklund_1956_st_paul,"pp.120-121,Table 8",reported_pct,1,"PDF Table 8 pp.120–121 gives 15/21 and prints 71%, stored 71.43% is recalculated."
+b09,805,oostvogel_1994_netherlands_lancet,p.666,case_share_pct,5,"PDF p.666 prints 17%,41%,59% but 5.08% and 11.86% derive from 3/59 and 7/59."
+b09,807,oostvogel_1994_netherlands_lancet,p.666,deaths_n,1,PDF p.666 reports two deaths overall without a numeric zero for meningitis deaths.
+b09,808,oostvogel_1994_netherlands_lancet,"p.666,Fig.2",case_share_pct,19,PDF Figure 2 p.666 plots counts only. Shares including zero are calculated as 100×bar count/71.
+b09,809,oostvogel_1994_netherlands_lancet,"p.666,Fig.2",case_share_pct,1,PDF Figure 2 p.666 plots counts only. Shares including zero are calculated as 100×bar count/71.
+b09,812,oostvogel_1994_netherlands_lancet,pp.665-666,case_share_pct,1,PDF pp.665–666 report 59 of 71 without printing 83.1%.
+b09,814,oostvogel_1994_netherlands_lancet,pp.665-666,deaths_n,2,PDF pp.665–666 explicitly report two overall deaths but do not explicitly assign both to the paralytic subgroup.
+b09,815,oostvogel_1994_netherlands_lancet,pp.665-666,reported_pct,1,"PDF pp.665–666 give two deaths among 71, without printing the calculated 2.82%."
+b09,821,luo_2013_xinjiang_nejm,"Table 1, p. 1987",case_share_pct,9,"PDF Table 1 p.1987 gives age counts and population rates only. Shares derive from counts divided by 23 or 21, including 0/21."
+b09,822,luo_2013_xinjiang_nejm,"Table 1, p. 1987",case_share_pct,1,"PDF Table 1 p.1987 gives age counts and population rates only. Shares derive from counts divided by 23 or 21, including 0/21."
+b09,827,luo_2013_xinjiang_nejm,p. 1986,case_share_pct,2,PDF p.1986 gives 288 adults and 122 children of 410 without printing 70.2% or 29.8%.
+b10,880,freyche_1955_polio_1953_bullwho,p. 620 Stockholm,cases_n,7,"PDF p.620 identifies all seven Stockholm figures as deaths, with no corresponding case counts."
+b10,893,freyche_1955_polio_1953_bullwho,p. 631,cases_n,1,PDF p.631 describes Merionethshire as unaffected without printing a numeric zero or dash.
+b11,969,celers_1986_france_beh,106 II,cases_n,14,PDF p.106 Table II mixes explicit annual and age-group totals with individual ages listed without numeric case counts of 1.
+b11,979,roure_1991_france_beh_surv,60,cases_n,1,"PDF p.60 states no cases were declared in 1990 in words, without an explicit numeric zero for that year."
+b12,983,bertelsen1943_greenland_nosografi,PDF 152,deaths_n,2,PDF p.152 prints five deaths in the report but register total six requires adding five boys and one girl.
+b12,989,bertelsen1943_greenland_nosografi,PDF 154–155,deaths_n,1,"PDF pp.154–155 explicitly describes one death, with no separate printed zero summands."
+b12,1000,bertelsen1943_greenland_nosografi,PDF 158,deaths_n,20,"PDF p.158 zero deaths inferred from absent parentheses, without printed death zeros or dashes."
+b12,1004,bertelsen1943_greenland_nosografi,PDF 159,deaths_n,13,PDF p.159 absent death parentheses provide no explicit zero glyphs.
+b12,1016,bertelsen1943_greenland_nosografi,PDF 166,deaths_n,1,"PDF pp.166–167 prints unqualified death counts 7 and 28, whereas author-estimated provenance applies to approximate case counts."
+b12,1020,bertelsen1943_greenland_nosografi,PDF 166–167,deaths_n,1,"PDF pp.166–167 prints unqualified death counts 7 and 28, whereas author-estimated provenance applies to approximate case counts."
+b12,1034,fogpoulsen1960_greenland_1952_53,p. 112 age and sex table,deaths_n,43,PDF p.112 age-sex death zeros combine absent parentheses beside positive cases and dashed case cells.
+b12,1044,wickman_1907_heine_medin,"PDF 132, 297",cases_n,1,"PDF pp.132,297 prints exact 49 cases on author-estimated row, with approximation applying to population and morbidity."
+b12,1061,wickman_1907_heine_medin,PDF 311–312,reported_pct,2,"PDF p.312 prints 12.2 and 16.7 percent, but 145/1025 gives 14.1 percent while 145/868 agrees with 16.7."
+b12,1067,wickman_1907_heine_medin,PDF 313,reported_pct,1,"PDF p.313 prints brace rate 19.2 percent directly for 5/26, conflicting with arithmetic-sum provenance."
+b12,1075,wickman_1907_heine_medin,PDF 314,reported_pct,2,"PDF p.314 prints average rates 27.9 and 12.2 percent, differing from aggregate fractions 69/250 and 71/592."
+b12,1081,enders_ruckle_siegert_1961_part1_dmw,"p.2004,Table 4",deaths_n,1,PDF p.2004 Table 4 has no explicit death totals or printed zero-death summands for either subset.
+b12,1083,enders_ruckle_siegert_1961_part1_dmw,"p.2004,Table 4",deaths_n,1,PDF p.2004 Table 4 has no explicit death totals or printed zero-death summands for either subset.
+b12,1085,enders_ruckle_siegert_1961_part1_dmw,"p.2005,Table 5",deaths_n,1,"PDF p.2005 Table 5 marks one fatality with a dagger beside age 33, without a printed numeric death count."
+b12,1086,enders_ruckle_siegert_1961_part1_dmw,p.2000,reported_pct,4,"PDF p.2000 prints 96.4 and 32.4 percent but gives 19/28 rather than 67.9 percent, and 9/28 disagrees with 32.4."
+b12,1088,enders_ruckle_siegert_1961_part1_dmw,"p.2000,Table 2",reported_pct,1,"PDF pp.2000,2003 states none triple-negative in words, without an explicit 0 percent glyph."
+b12,1089,enders_ruckle_siegert_1961_part1_dmw,p.2001,reported_pct,3,"Separate reported values from estimated context. PDF p.2001 prints author-reported 100,15,100 percent for 20 participants on estimated rows, with event counts back-calculated."
+b12,1090,enders_ruckle_siegert_1961_part1_dmw,p.2001,reported_pct,2,"PDF p.2001 prints 97.2 and 100 percent directly, while figure-derived provenance concerns reconstructed denominators."
+b12,1091,enders_ruckle_siegert_1961_part1_dmw,p.2001,reported_pct,9,"PDF p.2001 mixes printed percentages with derived 1/14 and 5/14 percentages, and several printed rates disagree with counts."
+b12,1094,enders_ruckle_siegert_1961_part1_dmw,"pp.2000,2003,Table 2,Abb.2",reported_pct,1,"PDF pp.2000,2003 gives one exception among 19 and Table 2 row 21, with 5.3 percent calculated rather than printed."
+b13,1101,es_perez_gallardo_1965_campaign,p.531 Tabla 4,cases_n,13,"PDF p.531 Tabla 4 prints vaccinated type II as 8, conflicting with prose 4 and row total 5 including one unvaccinated."
+b13,1134,es_abad_gomez_1959_andes,"pp.190-191,195,199",cases_n,3,"PDF pp.195,199 describe no cases among recipients or contacts in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1135,es_abad_gomez_1959_andes,"pp.190-191,195,199",deaths_n,3,"PDF pp.195,199 describe no cases among recipients or contacts in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1136,es_abad_gomez_1959_andes,"pp.190-191,195,199",reported_pct,3,"PDF pp.195,199 describe no cases among recipients or contacts in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1137,es_abad_gomez_1959_andes,"pp.190-191,195,199",reported_rate_per_100k,3,"PDF pp.195,199 describe no cases among recipients or contacts in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1140,es_abad_gomez_1959_andes,"pp.195,197",cases_n,1,"PDF pp.195,199 describe no cases among recipients or contacts in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1141,es_abad_gomez_1959_andes,"pp.195,197",deaths_n,1,"PDF pp.195,199 describe no cases among recipients or contacts in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1142,es_abad_gomez_1959_andes,"pp.195,197",reported_pct,1,"PDF pp.195,199 describe no cases among recipients or contacts in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1143,es_abad_gomez_1959_andes,"pp.195,197",reported_rate_per_100k,1,"PDF pp.195,199 describe no cases among recipients or contacts in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1150,es_martins_dasilva_1959_managua,"pp.202-203,Cuadro 1,3",case_share_pct,2,PDF pp.202–203 Cuadros 1 and 3 print case totals but neither stored 100% share.
+b13,1154,es_martins_dasilva_1959_managua,"pp.206,213",cases_n,3,"PDF pp.206,213 describe absence of cases among recipients in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1155,es_martins_dasilva_1959_managua,"pp.206,213",deaths_n,3,"PDF pp.206,213 describe absence of cases among recipients in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1156,es_martins_dasilva_1959_managua,"pp.206,213",reported_pct,3,"PDF pp.206,213 describe absence of cases among recipients in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1157,es_martins_dasilva_1959_managua,"pp.206,213",reported_rate_per_100k,3,"PDF pp.206,213 describe absence of cases among recipients in prose. No numeric zero glyphs or separately printed death counts, percentages or rates."
+b13,1158,es_martins_dasilva_1959_managua,pp.211-212,cases_n,1,"Separate reported values from estimated context. PDF pp.211–212 explicitly print 91 cases in the authors' reconstruction using approximately 7,700 susceptibles and 4,081 estimated infections."
+b13,1160,es_martins_dasilva_1959_managua,"pp.208-209,Cuadro 4,6",reported_pct,4,"PDF pp.208–209 Cuadros 4 and 6 print negative percentages 21, 8 and 19 and triple-negative count 15/505. Stored 79%, 92%, 81% and 3% are derived."
+b14,1168,jp_takatsu_1973_bullwho,p.132 Table 3,case_share_pct,1,"PDF p.132 Table 3 prints 16 (3.2%) for category A aged 15–19, inconsistent with denominator 185 and age totals. Footnote confirms one unspecified age."
+b14,1169,jp_takatsu_1973_bullwho,p.132 Table 3,cases_n,1,"PDF p.132 Table 3 prints 16 (3.2%) for category A aged 15–19, inconsistent with denominator 185 and age totals. Footnote confirms one unspecified age."
+b14,1184,esteves_1988_opv_safety_enquiry,p. 740 Table 1,case_share_pct,1,"PDF p.741 prints 77% of 395, but p.744 prints 78% for the same 305 cases."
+b14,1191,esteves_1988_opv_safety_enquiry,p. 742,cases_n,3,"PDF p.742 mixes explicit counts with individual ages 8, 14 and 16 listed collectively as three children, without separate printed counts of one."
+b14,1192,esteves_1988_opv_safety_enquiry,p. 743 Table 3,cases_n,5,"PDF p.743 Table 3 prints 7,1,15,15 and total 28 despite component sum 38. Estimated population denominators do not resolve the discrepancy."
+b14,1193,esteves_1988_opv_safety_enquiry,p. 743 Table 3,cases_n,2,Separate reported values from estimated context. PDF p.743 Table 3 prints explicit 0 cases for Nos. 7 and 9 in the author-estimated population-at-risk calculation.
+b14,1194,esteves_1988_opv_safety_enquiry,p. 744,cases_n,2,Separate reported values from estimated context. PDF p.744 prints 42 recipients and 49 contacts with author-assumed attribution to trivalent vaccine.
+b14,1200,jp_shimojo_1984_revinfdis,"p.S428,Table 2",case_share_pct,38,PDF p.S428 Table 2 prints counts only. Stored percentages derive from different denominators including 231 overall and subgroup isolation totals.
+b14,1212,terry_1962_us_type3_report,PDF p. 21,cases_n,1,"PDF p.21 states all but three of eleven were over 30. Eight is derived by subtraction, not explicitly printed."
+b14,1213,terry_1962_us_type3_report,"PDF p. 21, discussion",cases_n,1,"Separate reported values from estimated context. PDF p.21 explicitly prints one case classified by committee judgment as compatible, with coincidence considered plausible."
+b14,1219,terry_1962_us_type3_report,"PDF pp. 19–22, 26",cases_n,1,Separate reported values from estimated context. PDF p.21 explicitly prints eleven cases judged possibly related by the committee.
+b14,1220,terry_1962_us_type3_report,"PDF pp. 19–22, 26",deaths_n,1,Separate reported values from estimated context. PDF p.21 explicitly states no deaths occurred among the eleven committee-classified possible cases.
+b16,1264,oconnor_2022_tajikistan_cvdpv2,p.361,case_share_pct,1,PDF p.361 reports the total count but no explicit 100% case share.
+b16,1379,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV1 12–24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1380,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV1 6–12 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1381,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV1 <6 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1382,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV1 >24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1383,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV2 12–24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1384,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV2 6–12 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1385,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV2 <6 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1386,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV2 >24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1387,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV3 12–24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1388,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV3 6–12 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1389,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV3 <6 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1390,BR_BRITOBASTOS_1974,p.58 Table 2 Cachoeiro de Itapemirim PV3 >24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1391,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV1 12–24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1392,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV1 6–12 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1393,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV1 <6 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1394,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV1 >24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1395,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV2 12–24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1396,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV2 6–12 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1397,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV2 <6 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1398,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV2 >24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1399,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV3 12–24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1400,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV3 6–12 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1401,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV3 <6 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1402,BR_BRITOBASTOS_1974,p.58 Table 2 Colatina PV3 >24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1403,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV1 12–24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1404,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV1 6–12 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1405,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV1 <6 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1406,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV1 >24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1407,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV2 12–24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1408,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV2 6–12 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1409,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV2 <6 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1410,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV2 >24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1411,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV3 12–24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1412,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV3 6–12 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1413,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV3 <6 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1414,BR_BRITOBASTOS_1974,p.58 Table 2 Vitória PV3 >24 months,reported_pct,1,"PDF p.58 Table 2 prints all 36 susceptible percentages directly. Arithmetic-sum provenance applies to denominators, not these percentages."
+b16,1415,BR_BRITOBASTOS_1974,p.58 Table 3 Vitória PV1 3 months–4 years,reported_pct,4,PDF p.58 Table 3 mixes baseline immune percentages with ambiguously headed follow-up percentages. Unvaccinated PV2 prints 54.4 despite net gain 87/118.
+b16,1416,BR_BRITOBASTOS_1974,p.58 Table 3 Vitória PV2 3 months–4 years,reported_pct,4,PDF p.58 Table 3 mixes baseline immune percentages with ambiguously headed follow-up percentages. Unvaccinated PV2 prints 54.4 despite net gain 87/118.
+b16,1417,BR_BRITOBASTOS_1974,p.58 Table 3 Vitória PV3 3 months–4 years,reported_pct,4,PDF p.58 Table 3 mixes baseline immune percentages with ambiguously headed follow-up percentages. Unvaccinated PV2 prints 54.4 despite net gain 87/118.
+b16,1418,BR_BRITOBASTOS_1974,p.59 Table 4 Cachoeiro de Itapemirim PV1 3 months–4 years,reported_pct,1,PDF p.59 Tables 4–5 print baseline immune percentages directly. Only the denominators require summing negative and positive counts.
+b16,1420,BR_BRITOBASTOS_1974,p.59 Table 4 Cachoeiro de Itapemirim PV2 3 months–4 years,reported_pct,1,PDF p.59 Tables 4–5 print baseline immune percentages directly. Only the denominators require summing negative and positive counts.
+b16,1422,BR_BRITOBASTOS_1974,p.59 Table 4 Cachoeiro de Itapemirim PV3 3 months–4 years,reported_pct,1,PDF p.59 Tables 4–5 print baseline immune percentages directly. Only the denominators require summing negative and positive counts.
+b16,1424,BR_BRITOBASTOS_1974,p.59 Table 5 Colatina PV1 3 months–4 years,reported_pct,2,PDF p.59 Tables 4–5 print baseline immune percentages directly. Only the denominators require summing negative and positive counts.
+b16,1426,BR_BRITOBASTOS_1974,p.59 Table 5 Colatina PV2 3 months–4 years,reported_pct,2,PDF p.59 Tables 4–5 print baseline immune percentages directly. Only the denominators require summing negative and positive counts.
+b16,1428,BR_BRITOBASTOS_1974,p.59 Table 5 Colatina PV3 3 months–4 years,reported_pct,2,PDF p.59 Tables 4–5 print baseline immune percentages directly. Only the denominators require summing negative and positive counts.
+b16,1435,BR_BRITOBASTOS_1974,p.60 Table 6 Vitória PV2 ≥12 months,reported_pct,1,PDF p.60 Table 6 prints 76.8% but corresponding counts give 48/63=76.2%.
+b16,1440,BR_BRITOBASTOS_1974,p.60 Table 7 Cachoeiro de Itapemirim PV1 ≤6 months,reported_pct,1,PDF p.60 Table 7 prints 86.3% with 23 baseline negatives but only 3+19=22 follow-up observations.
+b16,1483,voroshilova_1965_moscow_serosurvey,p.322 Table 4,reported_pct,1,PDF p.322 Table 4 footnote states no triple-negative children among 631 without printing numeric 0%.
+b16,1485,voroshilova_1965_moscow_serosurvey,p.324 Discussion,reported_pct,1,PDF p.324 states no triple-positive children in 1959 without printing numeric 0%.
+b16,1490,voroshilova_1965_moscow_serosurvey,p.328 Table 7 and p.324,reported_pct,1,PDF p.324 says none triple-negative. Table 7 p.328 has no corresponding numeric percentage cell.
+b18,1548,kostrzewski_1962_poland_chat_part2,"p.754,Table 12",reported_pct,2,"PDF p.754 Table 12 stored percentages equal 100×52/74 and 100×38/63 rounded, whereas printed percentages sum to 71 and 61."
+b18,1550,kostrzewski_1962_poland_chat_part2,"p.754,Table 12",reported_pct,12,"PDF p.754 Table 12 unvaccinated minor limitations prints 32%, stored 25.7% calculated from 19/74. Other percentages match."
+b18,1560,jp_jlprc2_1966_jjmsb,"p. 287 (PDF p. 11), Clinical Observations para 1",cases_n,2,"PDF p.287 Clinical Observations states none among contacts and vaccinees, without numerical zero counts."
+b18,1565,plotkin_1960_leopoldville_chat_part2,p.219,cases_n,1,"PDF pp.219–220 Tables 6–7 and accompanying prose state none of 2,527 illnesses were either condition. No numerical zero cases, deaths, percentages or rates printed."
+b18,1566,plotkin_1960_leopoldville_chat_part2,p.219,deaths_n,1,"PDF pp.219–220 Tables 6–7 and accompanying prose state none of 2,527 illnesses were either condition. No numerical zero cases, deaths, percentages or rates printed."
+b18,1567,plotkin_1960_leopoldville_chat_part2,p.219,reported_pct,1,"PDF pp.219–220 Tables 6–7 and accompanying prose state none of 2,527 illnesses were either condition. No numerical zero cases, deaths, percentages or rates printed."
+b18,1568,plotkin_1960_leopoldville_chat_part2,p.219,reported_rate_per_100k,1,"PDF pp.219–220 Tables 6–7 and accompanying prose state none of 2,527 illnesses were either condition. No numerical zero cases, deaths, percentages or rates printed."
+b18,1571,plotkin_1960_leopoldville_chat_part2,"p.221,Table 11",cases_n,2,"PDF p.221 Table 11 prints bulbar 2 and 2%, but spinal 94 and 97% aggregate 52+32+10 and 54+33+10. Known-site total 96."
+b18,1572,plotkin_1960_leopoldville_chat_part2,"p.221,Table 11",reported_pct,2,"PDF p.221 Table 11 prints bulbar 2 and 2%, but spinal 94 and 97% aggregate 52+32+10 and 54+33+10. Known-site total 96."
+b18,1573,plotkin_1960_leopoldville_chat_part2,"pp.216,222,Table 1,10",case_share_pct,1,PDF pp.221–222 Table 10 and prose give 98 under five among 99 cases. The 99% share is derived.
+b18,1576,plotkin_1960_leopoldville_chat_part2,"pp.219-220,230,Table 6",cases_n,1,"PDF pp.219–220 Tables 6–7 and accompanying prose state none of 2,527 illnesses were either condition. No numerical zero cases, deaths, percentages or rates printed."
+b18,1577,plotkin_1960_leopoldville_chat_part2,"pp.219-220,230,Table 6",deaths_n,1,"PDF pp.219–220 Tables 6–7 and accompanying prose state none of 2,527 illnesses were either condition. No numerical zero cases, deaths, percentages or rates printed."
+b18,1578,plotkin_1960_leopoldville_chat_part2,"pp.219-220,230,Table 6",reported_pct,1,"PDF pp.219–220 Tables 6–7 and accompanying prose state none of 2,527 illnesses were either condition. No numerical zero cases, deaths, percentages or rates printed."
+b18,1579,plotkin_1960_leopoldville_chat_part2,"pp.219-220,230,Table 6",reported_rate_per_100k,1,"PDF pp.219–220 Tables 6–7 and accompanying prose state none of 2,527 illnesses were either condition. No numerical zero cases, deaths, percentages or rates printed."
+b18,1594,barr_1959_minnesota_cox_jama,"pp.893,894,898,904,Table 1",cases_n,1,"PDF pp.893–894,898,904 Table 1 and prose lack numerical zero outcomes or subgroup rates. Prose gives 550 participants versus 551 table total."
+b18,1595,barr_1959_minnesota_cox_jama,"pp.893,894,898,904,Table 1",deaths_n,1,"PDF pp.893–894,898,904 Table 1 and prose lack numerical zero outcomes or subgroup rates. Prose gives 550 participants versus 551 table total."
+b18,1596,barr_1959_minnesota_cox_jama,"pp.893,894,898,904,Table 1",reported_pct,1,"PDF pp.893–894,898,904 Table 1 and prose lack numerical zero outcomes or subgroup rates. Prose gives 550 participants versus 551 table total."
+b18,1597,barr_1959_minnesota_cox_jama,"pp.893,894,898,904,Table 1",reported_rate_per_100k,1,"PDF pp.893–894,898,904 Table 1 and prose lack numerical zero outcomes or subgroup rates. Prose gives 550 participants versus 551 table total."
+b18,1598,barr_1959_minnesota_cox_jama,"pp.894,898,Table 1",cases_n,2,"PDF pp.893–894,898,904 Table 1 and prose lack numerical zero outcomes or subgroup rates. Prose gives 550 participants versus 551 table total."
+b18,1599,barr_1959_minnesota_cox_jama,"pp.894,898,Table 1",deaths_n,2,"PDF pp.893–894,898,904 Table 1 and prose lack numerical zero outcomes or subgroup rates. Prose gives 550 participants versus 551 table total."
+b18,1600,barr_1959_minnesota_cox_jama,"pp.894,898,Table 1",reported_pct,2,"PDF pp.893–894,898,904 Table 1 and prose lack numerical zero outcomes or subgroup rates. Prose gives 550 participants versus 551 table total."
+b18,1601,barr_1959_minnesota_cox_jama,"pp.894,898,Table 1",reported_rate_per_100k,2,"PDF pp.893–894,898,904 Table 1 and prose lack numerical zero outcomes or subgroup rates. Prose gives 550 participants versus 551 table total."
+b18,1602,barr_1959_minnesota_cox_jama,"p.900,Fig 1",reported_pct,3,"PDF pp.900,902 Figs 1,3 print baseline counts only. Percentages calculated from 175,104,207 over 255 and 70/282,57/282,114/281."
+b18,1603,barr_1959_minnesota_cox_jama,"p.902,Fig 3",reported_pct,6,"PDF pp.900–903 Figs 1–4 explicitly print stored percentages in gross or ≥16-fold response columns. Arithmetic provenance applies to event counts, not percentages."
+b18,1604,barr_1959_minnesota_cox_jama,"p.902,Fig 3",reported_pct,3,"PDF pp.900,902 Figs 1,3 print baseline counts only. Percentages calculated from 175,104,207 over 255 and 70/282,57/282,114/281."
+b18,1605,barr_1959_minnesota_cox_jama,"p.903,Fig 4",reported_pct,3,"PDF pp.900–903 Figs 1–4 explicitly print stored percentages in gross or ≥16-fold response columns. Arithmetic provenance applies to event counts, not percentages."
+b18,1607,barr_1959_minnesota_cox_jama,"pp.899,901,Fig 2",reported_pct,3,"PDF pp.900–903 Figs 1–4 explicitly print stored percentages in gross or ≥16-fold response columns. Arithmetic provenance applies to event counts, not percentages."
+b18,1608,barr_1959_minnesota_cox_jama,"pp.899-900,Fig 1",reported_pct,6,"PDF pp.900–903 Figs 1–4 explicitly print stored percentages in gross or ≥16-fold response columns. Arithmetic provenance applies to event counts, not percentages."
+b18,1615,erickson_1961_dade_cox_smj,"p.1217,Table 2",reported_pct,5,"PDF p.1217 Table 2 mixes sums 24+17+10=51 and 11+3+2=16 with complements 100−88=12, 100−86=14, 100−77=23. Corresponding gap sums are 12.5,13.9,23.8."
+b19,1623,andrus_1995_latin_america_bullwho,p. 36 Table 1,cases_n,15,"Separate reported values from estimated context. PDF pp.34,36 Table 1 prints author-estimated risks using 30% wastage. Footnote b confirms all 15 parenthetical case counts are printed separately."
+b19,1633,Zacek_1962_CS_Sabin_BMJ,"Table III, p. 1092; p. 1094",reported_pct,2,"PDF pp.1092,1094 Table III prints 92.7% and 93.4%, inconsistent with 476/507 and 257/286 respectively."
+b19,1635,Zacek_1962_CS_Sabin_BMJ,"Table IV, p. 1093; p. 1094",reported_pct,1,PDF p.1093 Table IV prints 249/333 (74.9%) but p.1094 prose gives 74.8%.
+b19,1638,GW_HANSEN_2014,"p.36 (PDF p.4),Table 1",gmt,4,"PDF p.36 Table 1 prints GMT and percentages directly. Only denominators are sums 81+38, 77+36, 103+44, 99+41 per footnote c."
+b19,1639,GW_HANSEN_2014,"p.36 (PDF p.4),Table 1",reported_pct,4,"PDF p.36 Table 1 prints GMT and percentages directly. Only denominators are sums 81+38, 77+36, 103+44, 99+41 per footnote c."
+b19,1661,varughese_1989_canada_cjph,"p.5,Table III (j.p.367)",cases_n,1,"PDF p.367 Table III gives separate totals 4+12=16 across 38 million doses. Combined 16 appears in Table I p.366, absent from cited Table III."
+b19,1669,macklin_2017_who_ivdpv_registry,"p.1, p.3, p.5 Table 1",case_share_pct,2,"PDF pp.1,3,5 Table 1 confirms 73/101 (72%) but total 101 has no printed 100% share."
+b19,1673,macklin_2017_who_ivdpv_registry,"p.3, Fig. 1",case_share_pct,6,"PDF p.3 Fig.1 plots counts only. Stored percentages are calculated as 100 × decade count / 101, rounded to two decimals."
+b19,1679,macklin_2017_who_ivdpv_registry,"p.5, Table 1",case_share_pct,5,PDF p.5 Table 1 prints category percentages but omits the four stored 100% subgroup totals. Antibody disorders 31/92 (33.7%) also differs from p.3 prose.
+b20,1685,magoffin_1961_california_jama,"p. 273 (PDF p. 5), Table 3",cases_n,8,"PDF p.5 Table 3 uses paired dots in all eight cells, neither numeric zeros nor dashes."
+b20,1691,schaap_1984_netherlands_1978,p.135 Table V,reported_pct,4,PDF p.14 Table V shows dashes in corresponding count cells but leaves percentage cells blank.
+b20,1693,schaap_1984_netherlands_1978,p.135 Table V; p.133 Table IV,reported_pct,1,PDF p.14 Table V shows dashes in corresponding count cells but leaves percentage cells blank.
+b20,1694,schaap_1984_netherlands_1978,p.136 Table VI; p.133 Table IV,reported_pct,8,"PDF pp.12,15 Tables IV,VI give counts and denominators 48,25,42,31. Stored percentages are calculated."
+b20,1703,burns_2013_nigeria_cvdpv2_jvi,"pp.2,9-10",cases_n,1,"PDF pp.2,9–10 confirm printed author estimate of approximately 700,000 infections. Stored 403 is the reported case input."
+b20,1704,burns_2013_nigeria_cvdpv2_jvi,"pp.4-5,Fig 1",case_share_pct,1,PDF pp.4–5 Fig.1 and text give two southern isolates but 0.5% is derived from 2/403.
+b21,1745,vandeputte_1960_leopoldville_ent,"p.314 Results, p.318 summary",cases_n,1,"PDF pp.314,318 describe absence of type 3 paralytic cases verbally, without a printed zero."
+b21,1747,guerin_2005_france_beh_polio,p. 200 Surveillance,cases_n,1,"PDF p.200 Surveillance says aucun cas clinique suspect during 2000–2004, without a printed zero."
+b21,1748,who_wer_2012_chad_wpv,p. 416,case_share_pct,4,"PDF p.416 prints all four percentages, but 91/132 contradicts 66.4%, which fits 91/137. Dose percentages use 91."
+b21,1749,who_wer_2012_chad_wpv,p. 416,cases_n,8,"PDF p.416 prints all eight counts, but 91 has conflicting denominator and 48 has inconsistent English >4 versus French ≥4 dose categories."
+b22,1769,melnick_1957_charleston_part2,"pp.31-33,Tables 2,4,5 (PDF pp.3-5)",reported_pct,8,"PDF p.3 Table 2 prints conversion counts only with denominators 11,2,4. Stored percentages are calculated, including 0/2."
+b22,1770,melnick_1957_charleston_part2,"pp.31-33,Tables 2,4,5 (PDF pp.3-5)",reported_pct,1,"PDF p.3 Table 2 prints conversion counts only with denominators 11,2,4. Stored percentages are calculated, including 0/2."
+b22,1774,bodian_1954_households,"Table 1, p. 88",reported_pct,2,"PDF p.6 Table 1 prints counts only. Percentages derive from 1/34, 53/98 and 0/98 with aggregated denominators."
+b22,1775,bodian_1954_households,"Table 1, p. 88",reported_pct,1,"PDF p.6 Table 1 prints counts only. Percentages derive from 1/34, 53/98 and 0/98 with aggregated denominators."
+b22,1776,bodian_1954_households,"Table 1, p. 88",case_share_pct,22,"PDF p.6 Table 1 prints age counts only. Case shares use city-specific totals 6,13,19,34, including calculated zero percentages."
+b22,1777,bodian_1954_households,"Table 1, p. 88",case_share_pct,10,"PDF p.6 Table 1 prints age counts only. Case shares use city-specific totals 6,13,19,34, including calculated zero percentages."
+b22,1782,bodian_1954_households,"Table 1, p. 88",reported_pct,2,"PDF p.6 Table 1 prints converter counts only. Percentages derive from 1/2, 7/28, 8/17, 3/15, 8/56 and 6/14."
+b22,1783,bodian_1954_households,"Table 1, p. 88",reported_pct,4,"PDF p.6 Table 1 prints converter counts only. Percentages derive from 1/2, 7/28, 8/17, 3/15, 8/56 and 6/14."
+b22,1784,bodian_1954_households,"Table 2, p. 89",reported_pct,14,PDF p.7 Table 2 prints converter percentages 35 and 21 only. Immune and no-infection percentages derive from counts over 34 or 98.
+b22,1786,fox_1957_louisiana_part1,p.360 (PDF p.17),cases_n,2,"PDF p.17 journal p.360 identifies 105 and 67 as reported paralytic cases. Author estimates concern infections, conflicting with row provenance."
+b22,1791,gelfand_1959_louisiana_part4,"p.321,Table 8 (PDF p.10)",reported_pct,9,PDF p.10 Table 8 pre-titer 20 shows 19/20 with ambiguous final percentage digit resembling 95 rather than transcribed 99. Other percentages match.
+b22,1793,BR_POSEY_1997,"pp.S259,S261,Table 2 (PDF pp.2,4)",reported_pct,6,"PDF pp.2,4 prose explicitly prints all six cumulative percentages. Table 2 pooled counts yield rounded percentages over 728, not sums of printed percentages."
+b22,1794,BR_POSEY_1997,"pp.S261-S262,Table 2 (PDF pp.4-5)",reported_pct,6,"PDF pp.4-5 Table 2 pooled dose-specific counts yield rounded ratios, not percentage sums. Prose labels first three percentages OPV1 while stored rows specify OPV2."
+b25,1870,bottiger1972_sweden_seroimmunity,p.145 Table 3,reported_pct,8,"PDF p.145 Table 3 prints all eight percentages, but unvaccinated adults are 43% in the table versus 45% in prose."
+b25,1874,bottiger1987_sweden_25yr,p.598 (PDF p.5),gmt,3,"PDF p.598 prints 500,800,100, but the first two conflict with accompanying log10 means 2.3 and 2.6."
+b25,1877,bottiger1987_sweden_25yr,"pp.596-597 (PDF pp.3-4),Tables I-III",reported_pct,4,"PDF p.597 Tables II–III print all four percentages, but 0.7% is incompatible with the printed denominator 72."
+b25,1881,al_it_squarcione_1992_albania_sero,"Table 3, p.854",reported_pct,5,"PDF p.854 Table 3 prints 85.4% for age >30, but 61/71 gives 85.9%."
+b25,1883,al_it_squarcione_1992_albania_sero,"Table 4, p.854; Results p.855",reported_pct,5,"PDF pp.854–855 Table 4 and Results print only overall 4.5%. Age-specific percentages derive from 3/83,8/122,6/121,1/71."
+b25,1884,mirzoev_2022_tajikistan_cvdpv2_serosurvey,p.7 (e1813),cases_n,1,"PDF p.7 e1813 reports no cases in words, without numeric zero, death count or percentage."
+b25,1885,mirzoev_2022_tajikistan_cvdpv2_serosurvey,p.7 (e1813),deaths_n,1,"PDF p.7 e1813 reports no cases in words, without numeric zero, death count or percentage."
+b25,1886,mirzoev_2022_tajikistan_cvdpv2_serosurvey,p.7 (e1813),reported_pct,1,"PDF p.7 e1813 reports no cases in words, without numeric zero, death count or percentage."
+b26,1908,jp_iasr_2016_2023_polio,PDF p. 26,cases_n,1,"PDF p.26 states no subsequent confirmed notifications in prose, without a printed numeric zero or dash."
+b26,1913,jp_iasr_2001_miyazaki,IASR 22(3) p. 63 (PDF 9),cases_n,1,PDF p.9 (63) describes a single 37-year-old patient but gives no explicit numeric case count of 1.
+b27,1914,schonberger_1976_us_vapp_aje,"p.204,Table 1",case_share_pct,10,"PDF Tables 1–2 pp.204,206 print counts only. Percentages derived using totals 63,16 and 42."
+b27,1916,schonberger_1976_us_vapp_aje,"p.206,Table 2",case_share_pct,6,"PDF Tables 1–2 pp.204,206 print counts only. Percentages derived using totals 63,16 and 42."
+b27,1921,schonberger_1976_us_vapp_aje,"p.208,Table 4",reported_rate_per_100k,4,"PDF Table 4 p.208 prints four explicit rate zeros per million doses, but original-unit key absent."
+b27,1927,strebel_1992_us_vapp_cid,"p.570,Fig 3",reported_rate_per_100k,5,"PDF pp.570,576 Fig 3 discussion prints rates per 10 million doses, divided by 100. Originals retained only in notes."
+b27,1931,strebel_1992_us_vapp_cid,"p.575,Table 5",reported_rate_per_100k,11,Verify original unit or conversion. PDF Table 5 p.575 prints one case per specified million doses. Rate equals 0.1 divided by printed_ratio_1_per_m_doses.
+b27,1932,strebel_1992_us_vapp_cid,"p.576,Fig 3",reported_rate_per_100k,2,"PDF pp.570,576 Fig 3 discussion prints rates per 10 million doses, divided by 100. Originals retained only in notes."
+b27,1935,strebel_1992_us_vapp_cid,"pp.571,575,Tables 1,5",reported_rate_per_100k,2,Verify original unit or conversion. PDF Table 5 p.575 prints one case per specified million doses. Rate equals 0.1 divided by printed_ratio_1_per_m_doses.
+b27,1942,strebel_1992_us_vapp_cid,"pp.572,575,Table 5",reported_rate_per_100k,1,Verify original unit or conversion. PDF Table 5 p.575 prints one case per specified million doses. Rate equals 0.1 divided by printed_ratio_1_per_m_doses.
+b27,1943,strebel_1992_us_vapp_cid,"pp.574,576,Table 6",cases_n,5,"PDF Table 6 p.576 prints annual averages 2.7,1.9,2.8,0.6,8.0. Stored counts multiply averages by ten years."
+b27,1948,henderson_1964_us_vapp_jama,p.47,reported_rate_per_100k,1,"PDF p.47 Table 9 and text support 3/88,954,000 × 100,000 = 0.00337, a derived rate using recipient doses."
+b27,1949,henderson_1964_us_vapp_jama,"p.47,Table 9",cases_n,22,PDF Table 9 p.47 mixes printed individual age counts with derived pooled counts. Only rates are printed for pooled ages.
+b27,1950,henderson_1964_us_vapp_jama,"p.47,Table 9",reported_rate_per_100k,8,"PDF Table 9 p.47 prints estimated rates per million doses. Only two of eight rows retain printed_per_million, six retain originals in notes."
+b27,1960,henderson_1964_us_vapp_jama,"pp.44,46-48,Tables 4,8",deaths_n,1,PDF p.43 assigns both deaths to other vaccine types. Table 4 p.44 has no death column or explicit death zeros.
+b27,1963,henderson_1964_us_vapp_jama,"pp.44,47,Tables 4,9",deaths_n,1,PDF p.43 assigns both deaths to other vaccine types. Table 4 p.44 has no death column or explicit death zeros.
+b27,1971,domok_1984_hungary_mopv_rid,"p.S415,Table 1",deaths_n,1,PDF Table 1 p.S415 has no death column. Text p.S417 assigns all fatalities to type 3 without printing other death zeros.
+b27,1976,domok_1984_hungary_mopv_rid,"pp.S415,S417,Tables 1-2",deaths_n,3,PDF Table 1 p.S415 has no death column. Text p.S417 assigns all fatalities to type 3 without printing other death zeros.
+b28,1984,es_nunez_1961_costarica_opv,"p.117,Cuadro 9",deaths_n,1,"PDF p.117 Cuadro 9 reports isolates, no death column or explicit zero deaths."
+b28,1987,es_nunez_1961_costarica_opv,"pp.110,119,Cuadro 2",cases_n,1,"PDF p.117 implies 26−13=13 vaccinated metropolitan cases, p.119 prints 13 for a different subset."
+b28,1991,es_nunez_1961_costarica_opv,"pp.116-117,Cuadro 8-9",case_share_pct,1,PDF pp.116–117 Cuadros 8–9 give 59 cases without an explicit 100% share.
+b28,1993,es_nunez_1961_costarica_opv,"p.113,Cuadro 6",reported_pct,9,PDF p.113 Cuadro 6 mixes matching printed percentages with calculated monovalent type 3 value 91.2% versus printed 92%.
+b28,2008,es_esteves_2012_mexico_vapp,p. 195,cases_n,1,"PDF p.195 explicitly reports 2 confirmed cases among 5099, an observed count rather than an author estimate. Printed 0.021% also disagrees with 2/5099."
+b28,2018,es_mas_lago_2008_cuba_vapp,"p.13,Table 3",reported_rate_per_100k,7,"Verify original unit or conversion. PDF p.13 Tabla 3 Indicador retains original 1-in-N dose ratios in notes, N=741886,52140,84670,83202,483365,379888,612864. All equal 100000/N to four decimals."
+b28,2020,es_mas_lago_2008_cuba_vapp,"pp.5,7",cases_n,4,"PDF pp.5,7 explicitly report 14/20 and two single cases, but type 3 count 4 is inferred from 20% of 20."
+b28,2021,es_mas_lago_2008_cuba_vapp,p.6,reported_pct,1,"PDF p.6 states all 10 paired-serum cases converted, without printing the numerical percentage 100%."
+b29,2031,cn_wang_1997,p. S108 (PDF p. 4),reported_rate_per_100k,2,"PDF p.4 prints 1994 rate 1.0/100,00 with malformed denominator, 1995 rate 1.6/100,000 is explicit."
+b29,2033,cn_wang_1997,p. S108 (PDF p. 4); p. S109 (PDF p. 5),cases_n,1,"PDF pp.4–5 describes a single Kashgar patient but numeral 1 denotes age, no explicit case-count numeral."
+b29,2040,melnick_1962_israel_1961,"p.227 (PDF p.3), Table 3",cases_n,2,"PDF p.3 Table 3 rendered non-Jewish cells at 4 and 9+ years are blank, neither zero nor dash."
+b29,2042,melnick_1962_israel_1961,"p.227 (PDF p.3), Table 3",deaths_n,8,"PDF p.3 Table 3 omits death parentheses for these cells, no explicit zero or dash."
+b29,2053,jenkins_2010_nigeria_nejm,"p.5,Table 1",cases_n,3,"PDF p.5 Table 1 prints 1,4,6 deaths directly. Only denominators are sums 129+33+1=163, 541+98+4=643, 370+60+6=436."
+b29,2054,jenkins_2010_nigeria_nejm,"p.5,Table 1",deaths_n,3,"PDF p.5 Table 1 prints 1,4,6 deaths directly. Only denominators are sums 129+33+1=163, 541+98+4=643, 370+60+6=436."
+b29,2059,jenkins_2010_nigeria_nejm,"p.6,Table 2",cases_n,3,"PDF p.6 Table 2 prints 211,1075,508 as observed under-five case counts in common districts, author estimates apply to rates."
+b29,2062,jenkins_2010_nigeria_nejm,"pp.1,4,6,Table 2",cases_n,3,"PDF p.6 Table 2 prints 211,1075,508 as observed under-five case counts in common districts, author estimates apply to rates."
+b29,2068,al_qassimi_2022_yemen_cvdpv1,pp.4-5 Table 2,case_share_pct,3,"PDF pp.4–5 prints 73%,53%,75% but 20/30 and 21/30 disagree with 73% and 75%, respectively."
+b29,2069,al_qassimi_2022_yemen_cvdpv1,pp.4-5 Table 2,cases_n,5,"PDF pp.4–5 prints 114,20,30,16,21 but under-five prose count 21 conflicts with 23 aged under 60 months in Table 2."
+b29,2072,al_qassimi_2022_yemen_cvdpv1,pp.4-5 Table 2 and Results,cases_n,6,"PDF pp.4–5 Results explicitly counts March 5, April 8, June 6 and July 5, January and May singles derive from individual cases 1 and 15."
+b30,2077,BR_BARBOSA_1968,"p.79,Tabela 5",case_share_pct,2,"PDF p.12 (p.79) Tabela 5 prints annual counts only, neither 100% appears."
+b30,2093,CV_WHO_2000,p. 401 paras 1–2,deaths_n,1,PDF p.1 (p.401) para 2 explicitly says no deaths under five but prints no numeric zero.
+b30,2095,BR_BARBOSA_1978,"p.329,Tabela 2 (PDF p.4)",reported_pct,6,PDF p.4 (p.329) Tabela 2 prints 80% for two-dose type 3 despite 3/10 and prose stating 30%. Other five percentages match.
+b31,2100,alleman_2023_drc_cvdpv2_vaccine,p. 16 Fig. 1 caption,cases_n,2,PDF p.16 Fig.1 caption states no cases in 2006 and 2013 without numeric zero glyphs.
+b31,2124,slater_1990_israel_1988_lancet,"p.2,Table I;p.3,Table III",deaths_n,1,PDF p.1194 Table II marks Hadera case 7 as died. Death count 1 requires tallying and is absent from cited Tables I and III.
+b31,2127,slater_1990_israel_1988_lancet,"p.4,Table VI",gmt,3,"PDF p.1195 Table VI epidemic-strain GMTs 459, 37 and 36 are printed directly despite arithmetic_sum_of_printed provenance."
+b31,2130,sutter_1991_oman_lancet,"p.718,Table IV",reported_rate_per_100k,1,"PDF p.718 prose prints 57/100,000 directly. Table IV gives 41/71,999×100,000 rounded to 57, a rate rather than a sum."
+b31,2139,sutter_1991_oman_lancet,p.718,gmt,1,PDF p.718 Serology prints late GMT 243 directly despite arithmetic_sum_of_printed provenance.
+b31,2146,mbaeyi_2017_middle_east_syria_mmwr,"p.227,Fig.1",case_share_pct,1,PDF p.227 reports 38 total cases without explicitly printing a 100% case share.
+b31,2150,mbaeyi_2017_middle_east_syria_mmwr,"p.228,Fig.1",cases_n,1,PDF p.228 states 35 of 36 occurred in 2013 and identifies the last case in January 2014. January count 1 is implicit and visible in Fig.1.
+b32,2160,hao_2008_japan_vapp_jjid,"p101 Results, Tables 1–2",case_share_pct,2,"PDF p101 Results and Table 1 print observed 33, 18 (55%) and 15 (45%). Author-estimated provenance applies to risk estimates, not these fields."
+b32,2161,hao_2008_japan_vapp_jjid,"p101 Results, Tables 1–2",cases_n,3,"PDF p101 Results and Table 1 print observed 33, 18 (55%) and 15 (45%). Author-estimated provenance applies to risk estimates, not these fields."
+b32,2168,nkowane_1987_us_vapp_jama,p.1337,case_share_pct,1,"PDF pp1336–1337 Table 2 and Results give ten remaining endemic cases. Their 7.2% is derived from 10/138, not printed for this subgroup."
+b32,2171,nkowane_1987_us_vapp_jama,"p.1339,Table 5",reported_rate_per_100k,13,"Verify original unit or conversion. PDF p1339 Table 5 prints one case per million-dose denominator retained in printed_ratio_1_per_m_doses. Per 100,000 equals 0.1 divided by that key."
+b32,2173,nkowane_1987_us_vapp_jama,p.1340,reported_rate_per_100k,1,"Verify original unit or conversion. PDF p1340 prints one per 391,000 persons born. Original denominator retained in notes only, no extras key. 100000/391000 rounds to 0.2558."
+b32,2176,nkowane_1987_us_vapp_jama,"pp.1336,1338-1339,Tables 2,5",reported_rate_per_100k,1,"Verify original unit or conversion. PDF p1339 Table 5 prints one case per million-dose denominator retained in printed_ratio_1_per_m_doses. Per 100,000 equals 0.1 divided by that key."
+b32,2179,nkowane_1987_us_vapp_jama,"pp.1336-1339,Tables 2,5",case_share_pct,2,"PDF p1336 Table 2 prints recipient 25.4%, but Other VA 4.3% is derived from six of 138, not printed in Tables 2 or 5."
+b32,2181,nkowane_1987_us_vapp_jama,"pp.1336-1339,Tables 2,5",reported_rate_per_100k,2,"Verify original unit or conversion. PDF p1339 Table 5 prints one case per million-dose denominator retained in printed_ratio_1_per_m_doses. Per 100,000 equals 0.1 divided by that key."
+b32,2188,alexander_2004_us_policy_jama,"p.1698,Table 1",case_share_pct,7,"PDF p1698 Table 1 prints counts only. Stored percentages are calculated against 61 confirmed cases, whereas Results uses 59 VAPP cases."
+b32,2191,alexander_2004_us_policy_jama,"pp.1698,1700,Tables 1,3",case_share_pct,1,"PDF p1698 Table 1 prints counts only. Stored percentages are calculated against 61 confirmed cases, whereas Results uses 59 VAPP cases."
+b32,2193,alexander_2004_us_policy_jama,"pp.1698,1700,Tables 1,3",reported_rate_per_100k,1,"Verify original unit or conversion. PDF p1700 Table 3 prints millions of doses per case retained in opv_millions_per_case. Per 100,000 equals 0.1 divided by that key, including 2.9 overall."
+b32,2194,alexander_2004_us_policy_jama,"pp.1698-1700,Table 4",cases_n,1,"PDF pp1698–1700 Table 4 prints 12 immunodeficient recipients for 1990–1996, without confirming 12 as the under-one birth-cohort numerator."
+b32,2196,alexander_2004_us_policy_jama,"pp.1698-1700,Tables 1,3",case_share_pct,2,"PDF p1698 Table 1 prints counts only. Stored percentages are calculated against 61 confirmed cases, whereas Results uses 59 VAPP cases."
+b32,2198,alexander_2004_us_policy_jama,"pp.1698-1700,Tables 1,3",reported_rate_per_100k,2,"Verify original unit or conversion. PDF p1700 Table 3 prints millions of doses per case retained in opv_millions_per_case. Per 100,000 equals 0.1 divided by that key, including 2.9 overall."
+b32,2201,alexander_2004_us_policy_jama,"pp.1699-1700,Table 3",reported_rate_per_100k,1,"Check conversion and rounding. PDF p1700 Table 3 prints millions of doses per case retained in opv_millions_per_case. Per 100,000 equals 0.1 divided by that key, including 2.9 overall."
+b32,2204,alexander_2004_us_policy_jama,"pp.1699-1700,Tables 2-3",reported_rate_per_100k,8,"Verify original unit or conversion. PDF p1700 Table 3 prints millions of doses per case retained in opv_millions_per_case. Per 100,000 equals 0.1 divided by that key, including 2.9 overall."
+b33,2208,BR_SILVA_2025,"pp3,5",cases_n,1,"PDF pp.3,5 describes first and second cases dated August 2022 and January 2023, without explicit annual counts of 1."
+b33,2209,BR_SILVA_2025,pp5-6,cases_n,1,"PDF pp.3,5 describes first and second cases dated August 2022 and January 2023, without explicit annual counts of 1."
+b33,2215,romanenkova_2011_silent_regions_iimmun,p.163 (PDF p.3),reported_pct,1,"PDF p.3 text states none among 209, without a numerical zero percentage or dash."
+b33,2218,romanenkova_2011_silent_regions_iimmun,"p.163,Tab.2 (PDF p.3)",gmt,6,PDF pp.3-4 Table 2 prints six GMTs but age 3–4 type III is 20 versus 1:11 in prose.
+b33,2219,romanenkova_2011_silent_regions_iimmun,"p.163,Tab.2 (PDF p.3)",reported_pct,6,PDF pp.3-4 Table 2 prints 97.9% twice with impossible 93/81 counts and conflicting 2.4% negative in prose.
+b33,2220,romanenkova_2011_silent_regions_iimmun,p.164 (PDF p.4),reported_pct,2,"PDF p.4 prose reports none without numerical zeros or dashes, and Table 3 totals 266 versus 267 in prose."
+b33,2223,ivanova_2016_russia_vapp_voprvirusol,"p.3,Table 1 (j.p.11)",case_share_pct,2,"PDF p.3 Table 1 prints age counts 11 and 19, prose prints 63.3% only, 36.7% derives from 11/30."
+b33,2225,ivanova_2016_russia_vapp_voprvirusol,"p.3,Table 1 (j.p.11)",deaths_n,2,"PDF p.3 prose states no deaths among all 30, without numerical subgroup zeros or death columns in Tables 1 and 3 pp.3,5."
+b33,2227,ivanova_2016_russia_vapp_voprvirusol,"p.5,Table 3 (j.p.13)",deaths_n,4,"PDF p.3 prose states no deaths among all 30, without numerical subgroup zeros or death columns in Tables 1 and 3 pp.3,5."
+b33,2228,ivanova_2016_russia_vapp_voprvirusol,"p.5,Table 3 (j.p.13)",reported_rate_per_100k,3,"Verify original unit or conversion. PDF p.5 Table 3 prints rates per million newborns, retained in notes as per 1M newborns, divided by 10 for reported_rate_per_100k."
+b33,2230,ivanova_2016_russia_vapp_voprvirusol,"pp.3,5,Fig.,Table 3 (j.pp.11,13)",deaths_n,4,"PDF p.3 prose states no deaths among all 30, without numerical subgroup zeros or death columns in Tables 1 and 3 pp.3,5."
+b33,2231,ivanova_2016_russia_vapp_voprvirusol,"pp.3,5,Fig.,Table 3 (j.pp.11,13)",reported_rate_per_100k,4,"Verify original unit or conversion. PDF p.5 Table 3 prints rates per million newborns, retained in notes as per 1M newborns, divided by 10 for reported_rate_per_100k."
+b33,2232,ivanova_2016_russia_vapp_voprvirusol,"pp.3,5,Tables 1,3 (j.pp.11,13)",cases_n,3,"PDF pp.3,5 Table 1 prints 15,15,13 but first-dose recipient count 13 conflicts with 11 in p.5 prose."
+b33,2233,ivanova_2016_russia_vapp_voprvirusol,"pp.3,5,Tables 1,3 (j.pp.11,13)",deaths_n,3,"PDF p.3 prose states no deaths among all 30, without numerical subgroup zeros or death columns in Tables 1 and 3 pp.3,5."
+b33,2234,ivanova_2016_russia_vapp_voprvirusol,"pp.3,5,Tables 1,3 (j.pp.11,13)",reported_rate_per_100k,3,"PDF p.5 Table 3 prints 1.1,1.1,0.8 per million newborns, contact prose gives 2.2 and first-dose rate uses 11 versus Table 1 count 13."
+b33,2237,ivanova_2016_russia_vapp_voprvirusol,"pp.3-4,Table 1 (j.pp.11-12)",deaths_n,1,"PDF p.3 prose states no deaths among all 30, without numerical subgroup zeros or death columns in Tables 1 and 3 pp.3,5."
+b33,2240,ivanova_2016_russia_vapp_voprvirusol,"pp.3-4,Table 1 (j.pp.11-12)",deaths_n,2,"PDF p.3 prose states no deaths among all 30, without numerical subgroup zeros or death columns in Tables 1 and 3 pp.3,5."
+b33,2242,ivanova_2016_russia_vapp_voprvirusol,"pp.4-5,Table 3 (j.pp.12-13)",deaths_n,2,"PDF p.3 prose states no deaths among all 30, without numerical subgroup zeros or death columns in Tables 1 and 3 pp.3,5."
+b34,2252,al_it_diamanti_1998_albania_vapp,"pp.5,8,Table 1 (j.pp.944,947)",reported_rate_per_100k,1,"Verify original unit or conversion. PDF p.8 prints 1 per 240000 newborns and 1 per million doses respectively, retained in notes, yielding 0.417 and 0.1 per 100000."
+b34,2254,al_it_diamanti_1998_albania_vapp,"pp.6,8,Table 1 (j.pp.945,947)",reported_rate_per_100k,1,"Verify original unit or conversion. PDF p.8 prints 1 per 240000 newborns and 1 per million doses respectively, retained in notes, yielding 0.417 and 0.1 per 100000."
+b34,2266,joce_1992_uk_1985_91_bmj,"p.2,Table II",deaths_n,3,PDF p.2 Table II has no death column. Dose-specific zero deaths are inferred from narrative.
+b34,2268,joce_1992_uk_1985_91_bmj,"p.2,Table II",reported_rate_per_100k,2,PDF p.2 Table II risk cells blank for doses three and four. Text explicitly says zero per million but original-unit key absent.
+b34,2270,joce_1992_uk_1985_91_bmj,"p.3,Table III",deaths_n,3,"PDF p.3 Table III lists no death outcomes for cases 10-13, so no printed death summands."
+b34,2272,joce_1992_uk_1985_91_bmj,"pp.1-2,Table I",deaths_n,2,"PDF pp.1-2 Table I has no deaths. Total three derived from one acute plus two later deaths, unknown-source death described individually."
+b34,2273,joce_1992_uk_1985_91_bmj,"pp.1-2,Table I",deaths_n,2,PDF pp.1-2 Table I has no death column or explicit zero deaths for imported and contact categories.
+b34,2285,kohler_2002_india_vapp_bullwho,"pp. 212–214 Tables 2, 4",cases_n,4,"PDF pp.3,5 (212,214) Tables 2,4 explicitly print case counts 181, 9, 60, 51. Author estimates concern risk denominators, conflicting with row provenance for cases_n."
+b35,2297,AO_VALENTE_2000,"pp.1-3,Fig. 1 (j.pp.339-341)",case_share_pct,1,PDF pp.339–341 report 1093 cases without an explicit 100% outbreak share.
+b35,2304,al_it_fiore_1998_albania_jcm,"p.4,Table 1 (j.p.1914)",case_share_pct,1,PDF p.1914 Table 1 footnote prints 145 subjects without a 100% share.
+b35,2305,al_it_fiore_1998_albania_jcm,"p.4,Table 1 (j.p.1914)",cases_n,9,PDF p.1914 Table 1 prints totals including 89 residual cases but cases_n also contains death numerators 16 and 3. Abstract p.1912 reports 87 residual cases.
+b35,2311,al_it_fiore_1998_albania_jcm,"pp.3,5 (j.pp.1913,1915)",gmt,1,PDF p.1915 explicitly prints 1.63 log10 for controls against epidemic strain. Arithmetic-sum provenance conflicts with direct reporting.
+b35,2316,prevots_1998_albania_cid,p.5 (j.p.422),cases_n,1,"PDF p.422 prints only the pooled rate. Table 2 p.423 gives 5+8=13 cases, inconsistent with printed_verbatim."
+b35,2318,prevots_1998_albania_cid,p.6 (j.p.423),cases_n,4,PDF p.423 mixes sex-specific case totals 40 and 98 with death numerators 11 and 5 among successive groups of 69.
+b35,2321,prevots_1998_albania_cid,"p.6,Table 2 (j.p.423)",cases_n,5,"PDF p.423 Table 2 prints 5 and 8 age-specific cases. Remaining 5, 7 and 4 are death numerators in prose."
+b35,2322,prevots_1998_albania_cid,"p.6,Table 2 (j.p.423)",cases_n,1,PDF p.423 says no deaths under age 10 without numeric zero or percentage. Table 2 includes age 10 and prints vaccination zeros only.
+b35,2324,prevots_1998_albania_cid,"p.6,Table 2 (j.p.423)",deaths_n,1,PDF p.423 says no deaths under age 10 without numeric zero or percentage. Table 2 includes age 10 and prints vaccination zeros only.
+b35,2325,prevots_1998_albania_cid,"p.6,Table 2 (j.p.423)",reported_pct,3,"PDF p.423 prints 15%, 18% and 9% but reports 7 of 33 for ages 19–25 versus Table 2 denominator 38."
+b35,2326,prevots_1998_albania_cid,"p.6,Table 2 (j.p.423)",reported_pct,1,PDF p.423 says no deaths under age 10 without numeric zero or percentage. Table 2 includes age 10 and prints vaccination zeros only.
+b35,2332,yang_2003_egypt_cvdpv2_jvi,"PDF pp. 8, 10 (J. Virol. pp. 8372, 8374)",cases_n,1,"PDF pp.8,10 describe nondetection after 1993 without a printed numeric zero."
+b35,2333,yang_2003_egypt_cvdpv2_jvi,"PDF pp. 8, 10 (J. Virol. pp. 8372, 8374)",deaths_n,1,"PDF pp.8,10 describe nondetection without reporting a death count."
+b36,2344,soedarmo_2009_indonesia_wpv1,"p.4,Table 2 (j.p.237)",cases_n,1,"PDF p.237 Table 2 explicitly reports two deaths among 23 other AFP cases, no arithmetic sum or confirmed case total of two."
+b36,2345,soedarmo_2009_indonesia_wpv1,"p.4,Table 2 (j.p.237)",deaths_n,1,"PDF p.237 Table 2 explicitly reports two deaths among 23 other AFP cases, no arithmetic sum or confirmed case total of two."
+b36,2350,soedarmo_2009_indonesia_wpv1,"pp.1,5,8,Figs. 3-4,6 (j.pp.234,238,241)",case_share_pct,1,"PDF p.238 Fig.3 prints totals 305 and 46, respective 100% shares are implicit."
+b36,2352,soedarmo_2009_indonesia_wpv1,"pp.1,5-7,Figs. 3,5 (j.pp.234,238-240)",case_share_pct,1,"PDF p.238 Fig.3 prints totals 305 and 46, respective 100% shares are implicit."
+b36,2355,reichler_1997_jordan_jid,p.S63,case_share_pct,2,"PDF p.S63 prints 33 (89%) and 33 (92%), latter inconsistent with 37 total and no alternate denominator specified."
+b36,2359,reichler_1997_jordan_jid,"p.S65,Fig.2",case_share_pct,1,"PDF p.S65 Fig.2 gives 37 total and 27 in or near valley, 27.03% is calculated as (37−27)/37×100."
+b36,2361,reichler_1997_jordan_jid,pp.S62-S63,case_share_pct,1,"PDF pp.S62–63 first and two subsequent cases imply 3/37×100=8.11%, percentage unprinted."
+b36,2362,reichler_1997_jordan_jid,pp.S62-S63,cases_n,1,"PDF pp.S62–63 gives first and two subsequent cases, 1+2=3 derived despite printed_verbatim provenance."
+b36,2365,reichler_1997_jordan_jid,"pp.S62-S63,S65",case_share_pct,1,"PDF pp.S63,S65 Fig.2 explicitly prints 75%, but 27/37=72.97%."
+b36,2367,reichler_1997_jordan_jid,"pp.S63,S65,Fig.2",case_share_pct,2,"PDF pp.S63,S65 Fig.2 prints counts only, 18/37×100=48.65% and 9/37×100=24.32%."
+b36,2371,reichler_1997_jordan_jid,"pp.S63-S64,S66,Fig.3",gmt,1,"PDF p.S64 explicitly prints outside-valley GMT 616 and 97%, conflicting with digitized provenance for these fields."
+b36,2372,reichler_1997_jordan_jid,"pp.S63-S64,S66,Fig.3",reported_pct,1,"PDF p.S64 explicitly prints outside-valley GMT 616 and 97%, conflicting with digitized provenance for these fields."
+b37,2393,southcott_1953_tonsillectomy_mja,"Table XV(a), p. 286",cases_n,6,"PDF p.286 XV(a) prints 48 and 55 but subtype totals require 6+13,2+27,10+11,2+32. All six appear separately in XXVI p.289."
+b37,2395,southcott_1953_tonsillectomy_mja,"Table XV(b), p. 286",case_share_pct,4,PDF p.286 XV(b) text prints 39% of 103 cases and 80% of 20 deaths. Corresponding 61% and 20% are calculated complements.
+b37,2405,cn_vapp_jiangsu_gao_2021,"pp.5-6,Table 4",case_share_pct,1,PDF pp.5–6 section 3.4 and Table 4 identify both cases as type 3. The 100% share is calculated from 2/2.
+b37,2407,cn_vapp_jiangsu_gao_2021,"pp.5-6,Table 4",deaths_n,1,"PDF pp.4–6 Tables 2–3 print death 0 and 0.02 per 100,000 doses for overall VAPP. Table 4 gives neither separately for type 3."
+b37,2408,cn_vapp_jiangsu_gao_2021,"pp.5-6,Table 4",reported_rate_per_100k,1,"PDF pp.4–6 Tables 2–3 print death 0 and 0.02 per 100,000 doses for overall VAPP. Table 4 gives neither separately for type 3."
+b37,2410,jp_higashigawa_2010_jic,"pp.356-357,Fig 1b-d",cases_n,1,PDF pp.356–358 describe a single patient at onset and follow-up. Table 1 on p.358 lists the presented case without a numerical case-count field.
+b37,2411,jp_higashigawa_2010_jic,"pp.356-357,Fig 1b-d",deaths_n,1,PDF pp.356–358 Fig.1 and Table 1 document follow-up but no explicit zero deaths at either endpoint.
+b37,2412,jp_higashigawa_2010_jic,"pp.356-357,Table 1",cases_n,1,PDF pp.356–358 describe a single patient at onset and follow-up. Table 1 on p.358 lists the presented case without a numerical case-count field.
+b37,2413,jp_higashigawa_2010_jic,"pp.356-357,Table 1",deaths_n,1,PDF pp.356–358 Fig.1 and Table 1 document follow-up but no explicit zero deaths at either endpoint.
+b37,2414,ivanova_2022_fast_vdpv_vapp_ijid,pp. 36-38 (PDF pp. 2-4),cases_n,1,"PDF pp.36,38 describe and classify one individual case. Count 1 is implicit in the narrative without an explicit numerical tally."
+b38,2417,horstmann_1991_ussr_estonia1958,p. 510 (PDF p. 12),cases_n,1,"PDF p.12 prints 528 cases and 88 per 100,000 together, consistent with Riga's 600,000 but inconsistent with Latvia's 2,000,000. Geographic denominator unresolved."
+b38,2418,horstmann_1991_ussr_estonia1958,p. 510 (PDF p. 12),reported_rate_per_100k,1,"PDF p.12 prints 528 cases and 88 per 100,000 together, consistent with Riga's 600,000 but inconsistent with Latvia's 2,000,000. Geographic denominator unresolved."
+b38,2422,horstmann_1991_ussr_estonia1958,p. 506 (PDF p. 8),reported_pct,4,"PDF p.8 prints 44%, 25%, 51% individually but qualifies the under-ten triple-negative figure as close to 50%. Mixed precision and populations."
+b38,2425,oblapenko_1997_fsu_cis_wpv,p.2 (j.p.S77),case_share_pct,4,"PDF p.2 S77 prints age numerators 180,15,8 totaling 203 against denominator 201, with 8/201 labeled 3%. NID-country subset also differs from stored endemic-seven designation. Other counts and shares explicit."
+b38,2426,oblapenko_1997_fsu_cis_wpv,p.2 (j.p.S77),cases_n,14,"PDF p.2 S77 prints age numerators 180,15,8 totaling 203 against denominator 201, with 8/201 labeled 3%. NID-country subset also differs from stored endemic-seven designation. Other counts and shares explicit."
+b38,2435,cdc_2010_tajikistan_russia_mmwr,p.1393 (PDF p.1),cases_n,8,"PDF p.1 journal p.1393 prints age case counts 90,208,107,53 but remaining cases_n entries 15,8,3,26 are deaths. Mixed measures."
+b38,2438,cdc_2010_tajikistan_russia_mmwr,"pp.1393,1395,1397 (PDF pp.1,3,5),Table 1",case_share_pct,1,"PDF pp.1,5 journal pp.1393,1397 Table 1 prints country case counts and virus types without 100% case shares. Coverage percentages are separate measures."
+b38,2439,cdc_2010_tajikistan_russia_mmwr,"pp.1393,1395,1397 (PDF pp.1,3,5),Table 1",cases_n,3,"PDF pp.1,3,5 explicitly report 215,26,1 cases, but p.3 attributes 26 to four African countries while Table 1 lists five totaling 2+2+1+2+18+1=26."
+b38,2440,cdc_2010_tajikistan_russia_mmwr,"pp.1393,1397 (PDF pp.1,5),Table 1",case_share_pct,2,"PDF pp.1,5 journal pp.1393,1397 Table 1 prints country case counts and virus types without 100% case shares. Coverage percentages are separate measures."
+b38,2450,cdc_2006_namibia_mmwr,"pp.1,3",cases_n,1,PDF p.1 explicitly identifies six as deaths among 19 confirmed cases. Stored cases_n duplicates the fatal numerator.
+b39,2455,estivariz_2011_hungary_mopv_bopv,"p.318,Table 1",reported_rate_per_100k,6,"PDF p.318 Table 1 rates per million divided by 10 match, but bOPV recipient and tOPV contact lack printed_per_million and use total-column rates."
+b39,2479,it_derrico_2008_marche_afp,p.4 final diagnoses,cases_n,1,PDF p.4 final diagnoses states “No case” verbally without a numeric zero or dash.
+b40,2485,Domok_1961_HU_excretion_BMJ,p.1413,reported_pct,10,"PDF pp.1413–1414 Fornosi prints negative/tested fractions only. Stored percentages are calculated from denominators 10,17,18,13 and 14,36,49,23."
+b40,2486,Domok_1961_HU_excretion_BMJ,p.1413,reported_pct,5,"PDF p.1413 confirms 0/18, 0/13 and three 0/8 glyphs. Zero percentages are derived from printed fractions."
+b40,2487,Domok_1961_HU_excretion_BMJ,p.1414,reported_pct,12,"PDF pp.1413–1414 Fornosi prints negative/tested fractions only. Stored percentages are calculated from denominators 10,17,18,13 and 14,36,49,23."
+b40,2488,przesmycki_1962_poland_chat_part1,p.733,cases_n,1,"PDF p.733 Wyszkow narrative reports no symptoms among 2888 recipients. No numeric zero cases, deaths, percentages or rates printed."
+b40,2489,przesmycki_1962_poland_chat_part1,p.733,deaths_n,1,"PDF p.733 Wyszkow narrative reports no symptoms among 2888 recipients. No numeric zero cases, deaths, percentages or rates printed."
+b40,2490,przesmycki_1962_poland_chat_part1,p.733,reported_pct,1,"PDF p.733 Wyszkow narrative reports no symptoms among 2888 recipients. No numeric zero cases, deaths, percentages or rates printed."
+b40,2491,przesmycki_1962_poland_chat_part1,p.733,reported_rate_per_100k,1,"PDF p.733 Wyszkow narrative reports no symptoms among 2888 recipients. No numeric zero cases, deaths, percentages or rates printed."
+b40,2493,przesmycki_1962_poland_chat_part1,"p.739,Table 7",reported_pct,3,"PDF p.739 Table 7 prints 119,113,122 of 125 and pooled 94%. Transcript adds calculated type-specific percentages."
+b40,2496,kochs_1962_west_berlin_cox_ajph,p.611,cases_n,1,"PDF p.611 reports no illnesses among 400 orphanage children. Transcript renders zero, but original prints no numeric cases, deaths, percentages or rates."
+b40,2497,kochs_1962_west_berlin_cox_ajph,p.611,deaths_n,1,"PDF p.611 reports no illnesses among 400 orphanage children. Transcript renders zero, but original prints no numeric cases, deaths, percentages or rates."
+b40,2498,kochs_1962_west_berlin_cox_ajph,p.611,reported_pct,1,"PDF p.611 reports no illnesses among 400 orphanage children. Transcript renders zero, but original prints no numeric cases, deaths, percentages or rates."
+b40,2499,kochs_1962_west_berlin_cox_ajph,p.611,reported_rate_per_100k,1,"PDF p.611 reports no illnesses among 400 orphanage children. Transcript renders zero, but original prints no numeric cases, deaths, percentages or rates."
+b40,2501,kochs_1962_west_berlin_cox_ajph,p.612,reported_pct,1,"PDF pp.611–612 percentages calculated as 100×(2,5,16)/approximately 290000. Table 2 percentages describe vaccination coverage, not case rates."
+b40,2503,kochs_1962_west_berlin_cox_ajph,"p.612,Table 2",reported_pct,2,"PDF pp.611–612 percentages calculated as 100×(2,5,16)/approximately 290000. Table 2 percentages describe vaccination coverage, not case rates."
+b40,2505,kochs_1962_west_berlin_cox_ajph,"pp.611-612,Table 2",reported_pct,2,"PDF pp.611–612 Table 2 percentages derived as 100×2/(290000−251000) and 100×14/251000. Adult denominator approximate, neither percentage printed."
+b40,2514,plotkin_1961_leopoldville_chat_part3,"pp.789-790,Table 11",cases_n,1,"PDF pp.789–790 Table 11 and narrative identify a single woman associated with isolate 525, but no explicit numeric case count is printed."
+b41,2517,kew_2002_hispaniola_science,"PDF p. 2 (356), abstract",deaths_n,1,"PDF p.2 abstract prints 2 Haitian fatalities but no Dominican death zero, so 0+2 lacks a printed summand."
+b41,2520,kew_2002_hispaniola_science,"PDF p. 2 (356), abstract",deaths_n,1,"PDF p.2 abstract prints 2 Haitian fatalities but no Dominican death zero, so 0+2 lacks a printed summand."
+b41,2525,banda_2014_namibia_jid,p.3 (j.p.S355),case_share_pct,2,PDF p.3 prints 90% aged 15–29 but female 10.5% is calculated from 2/19.
+b41,2528,banda_2014_namibia_jid,"pp.1,3 (j.pp.S353,S355)",case_share_pct,1,"PDF p.1 abstract prints 89% male directly, conflicting with arithmetic_sum_of_printed provenance."
+b41,2530,banda_2014_namibia_jid,"pp.1,3 (j.pp.S353,S355)",cases_n,1,"PDF pp.1,3 give 11 deaths among 45 cases, so cases_n=11 duplicates the death numerator."
+b41,2540,AO_MORAIS_2023,p.7,case_share_pct,1,"PDF p.7 prints 75 (54%), whereas stored 53.2% is recalculated from 75/141."
+b41,2542,AO_MORAIS_2023,"pp.1,3",case_share_pct,1,"PDF pp.1,3 print 15 peak cases but 10.6% is calculated from 15/141."
+b41,2548,cn_vdpv_wang_2017,"p.3,Table 1",case_share_pct,10,PDF p.3 Table 1 prints nine subgroup percentages in the VDPVs case column but no total 100% cell.
+b41,2550,cn_vdpv_wang_2017,"p.3,Table 1",deaths_n,1,PDF p.3 Table 1 has no deaths field. Two individual deaths appear on p.5 without a printed aggregate.
+b41,2551,cn_vdpv_wang_2017,"pp.3,5-6",case_share_pct,1,"PDF pp.3,6 give subtype counts only. Shares 26.7% and 33.3% derive from 4/15 and 5/15."
+b41,2553,cn_vdpv_wang_2017,"pp.3,5-6",deaths_n,1,PDF p.5 describes two individual deaths separately without printing an aggregate death count.
+b41,2554,cn_vdpv_wang_2017,"pp.3,6",case_share_pct,1,"PDF pp.3,6 give subtype counts only. Shares 26.7% and 33.3% derive from 4/15 and 5/15."
+b41,2556,cooper_2022_africa_cvdpv2_lancet_id,"p.5,Fig.1A",cases_n,10,"PDF p.5 Fig.1A mixes exact half-year bar readings with derived total 709, which is absent as a plotted bar."
+b42,2559,BR_KIFFER_2002,"p.236,Table 1a (PDF p.5)",reported_pct,9,"Verify original unit or conversion. PDF pp.5-6 Tables 1a-3a print proportions, all 27 percentages equal printed_proportion × 100, respective N=1040,1039,1038."
+b42,2560,BR_KIFFER_2002,"p.237,Table 2a (PDF p.6)",reported_pct,9,"Verify original unit or conversion. PDF pp.5-6 Tables 1a-3a print proportions, all 27 percentages equal printed_proportion × 100, respective N=1040,1039,1038."
+b42,2561,BR_KIFFER_2002,"p.237,Table 3a (PDF p.6)",reported_pct,9,"Verify original unit or conversion. PDF pp.5-6 Tables 1a-3a print proportions, all 27 percentages equal printed_proportion × 100, respective N=1040,1039,1038."
+b42,2562,BR_KIFFER_2002,p.238 (PDF p.7),reported_pct,3,PDF p.7 mixes printed proportions 0.971 and 0.981 with explicit 100% (n=88). Under-18 proportion differs from Table 1a.
+b42,2567,BR_KIFFER_2002,"pp.238,240 (PDF pp.7,9)",reported_pct,1,"Verify original unit or conversion. PDF pp.7,9 print age 18-49 proportion 0.919, retained as printed_proportion × 100 = 91.9%."
+b42,2568,jp_abo_1979_eurjpediatr,"pp.11-12,14-15 (PDF pp.1-2,4-5)",cases_n,1,"PDF pp.1-2,4 describe individual K.W. and discharge with follow-up. Case count 1 and deaths 0 are inferred, neither explicitly enumerated."
+b42,2569,jp_abo_1979_eurjpediatr,"pp.11-12,14-15 (PDF pp.1-2,4-5)",deaths_n,1,"PDF pp.1-2,4 describe individual K.W. and discharge with follow-up. Case count 1 and deaths 0 are inferred, neither explicitly enumerated."
+b42,2570,tw_vapp_yang_2005,p.2-3 (j.pp.12624-12625),cases_n,1,PDF pp.2-3 describe an individual boy born in 1993. Stored case count 1 inferred from narrative without explicit numeric enumeration.
+b42,2571,sigurdsson1958_iceland_ipv,"Fig. 1, p.370",reported_pct,7,"PDF p.1 (370) Fig.1 prints fractions 2/15,13/19,13/26,19/28,2/18,8/10,18/19 and 0/25. Percentages derived, original fractions absent from extras."
+b42,2572,sigurdsson1958_iceland_ipv,"Fig. 1, p.370",reported_pct,1,"PDF p.1 (370) Fig.1 prints fractions 2/15,13/19,13/26,19/28,2/18,8/10,18/19 and 0/25. Percentages derived, original fractions absent from extras."
+b42,2575,sigurdsson1958_iceland_ipv,"Table II, p.370",reported_pct,4,"PDF p.1 (370) Table II prints counts 2,0,6 of 25 and 0,1,5 of 22. Both zero glyphs confirmed as counts, percentages derived and extras empty."
+b42,2576,sigurdsson1958_iceland_ipv,"Table II, p.370",reported_pct,2,"PDF p.1 (370) Table II prints counts 2,0,6 of 25 and 0,1,5 of 22. Both zero glyphs confirmed as counts, percentages derived and extras empty."
+b42,2577,john_2002_india_vapp_letter,"PDF p. 1, Bulletin WHO 80(11), p. 917",cases_n,1,"PDF p.1 (917) explicitly calls 181 observed cases. Author estimate is 7 per million (181/25), not the count. Notes flag conflicting under-five count 158."
+b42,2578,jp_okuda_2006_internmed,pp.1-2,cases_n,1,PDF pp.1-2 describe an individual adult with two-year follow-up. Case count 1 and deaths 0 inferred without explicit numeric enumeration.
+b42,2579,jp_okuda_2006_internmed,pp.1-2,deaths_n,1,PDF pp.1-2 describe an individual adult with two-year follow-up. Case count 1 and deaths 0 inferred without explicit numeric enumeration.
+b43,2597,cdc_2000_cape_verde_mmwr,p. 1070 para 1,deaths_n,1,PDF p.1070 says “No deaths” among children under five. Neither numeric zero nor dash printed.
+b43,2603,alleman_2018_drc_cvdpv2_mmwr,p.4 (j.p.303),case_share_pct,1,"PDF pp.300,303 derived 35% = (1+6)/20 × 100, not a sum of printed percentages."
+b43,2605,alleman_2018_drc_cvdpv2_mmwr,p.4 (j.p.303),case_share_pct,1,"PDF pp.300,303 derived 65% = 13/20 × 100, percentage not printed."
+b43,2607,alleman_2018_drc_cvdpv2_mmwr,"pp.1,4,Fig. (j.pp.300,302-303)",case_share_pct,1,"PDF pp.300–301,303–304 Table 1 and text give counts only. Shares 4%, 8%, 80%, 100%, 32% and 60% derived using 25 total."
+b43,2609,alleman_2018_drc_cvdpv2_mmwr,"pp.1,4-5,Fig. (j.pp.300,302-304)",case_share_pct,1,"PDF pp.300–301,303–304 Table 1 and text give counts only. Shares 4%, 8%, 80%, 100%, 32% and 60% derived using 25 total."
+b43,2611,alleman_2018_drc_cvdpv2_mmwr,"pp.1,4-5,Fig. (j.pp.300,303-304)",case_share_pct,1,"PDF pp.300–301,303–304 Table 1 and text give counts only. Shares 4%, 8%, 80%, 100%, 32% and 60% derived using 25 total."
+b43,2613,alleman_2018_drc_cvdpv2_mmwr,"pp.1-2,5,Table 1 (j.pp.300-301,304)",case_share_pct,1,"PDF pp.300–301,303–304 Table 1 and text give counts only. Shares 4%, 8%, 80%, 100%, 32% and 60% derived using 25 total."
+b43,2615,alleman_2018_drc_cvdpv2_mmwr,"pp.1-2,Fig. (j.pp.300-302)",case_share_pct,2,"PDF pp.300–301,303–304 Table 1 and text give counts only. Shares 4%, 8%, 80%, 100%, 32% and 60% derived using 25 total."
+b43,2617,alleman_2018_drc_cvdpv2_mmwr,"pp.2,4,Table 1 (j.pp.301,303)",case_share_pct,2,"PDF pp.300–301,303–304 Table 1 and text give counts only. Shares 4%, 8%, 80%, 100%, 32% and 60% derived using 25 total."
+b44,2624,macklin_2020_ivdpv_mmwr,"p.2, Table 1",case_share_pct,7,"PDF p.2 Table 1 prints all seven percentages, but sex percentages 40.6 and 59.4 conflict with 64/149 and 85/149."
+b44,2628,macklin_2020_ivdpv_mmwr,"p.3, Figure",case_share_pct,1,PDF p.3 Figure has no printed 100% or percentage summands.
+b44,2629,macklin_2020_ivdpv_mmwr,"p.3, Figure",cases_n,1,"PDF p.3 Figure supports 7+14+7=28 from bar heights, but annual totals are digitized rather than printed."
+b44,2634,li_2014_pid_7country_jid,"p.1, p.3 Table 1",case_share_pct,1,PDF p.3 Table 1 prints 17 excretors without a 100% share.
+b44,2648,BR_AGHAMOHAMMADI_2017,"p.4, Table 2",reported_pct,2,"PDF p.4 Table 2 prints zero counts and Results says none, without explicit 0% values for either subgroup."
+b44,2650,shahmahmoodi_2010_iran_ivapp_eid,"p.1,col.2;p.2,Table 1",deaths_n,1,"PDF p.2 Table 1 shows five death intervals and one survivor, without a printed aggregate death count."
+b44,2653,shahmahmoodi_2010_iran_ivapp_eid,"p.2,Table 1",cases_n,2,"PDF p.2 Table 1 identifies patients 4 and 5 individually with death intervals, without explicit subgroup case or death counts of 1."
+b44,2654,shahmahmoodi_2010_iran_ivapp_eid,"p.2,Table 1",deaths_n,2,"PDF p.2 Table 1 identifies patients 4 and 5 individually with death intervals, without explicit subgroup case or death counts of 1."
+b44,2655,it_buttinelli_2003_ivapp_sabin2,p.1216,cases_n,2,PDF p.2 journal p.1216 describes one child at presentation and follow-up without printed numeric case counts.
+b44,2656,it_buttinelli_2003_ivapp_sabin2,p.1216,deaths_n,2,PDF p.2 journal p.1216 documents follow-up but prints no zero death counts.
+b44,2657,it_buttinelli_2003_ivapp_sabin2,p.1216,reported_pct,1,"PDF p.2 journal p.1216 reports antibody titres less than 1:4, not a printed 0% serology result."
+b45,2683,cn_vapp_beijing_zhao_2017,pp. 1357–58,cases_n,1,"PDF pp.1357–1358 states no VAPP cases during 2014–2016, without a numeric zero glyph."
+b45,2693,vonmagnus1984_denmark_ipv_opv,p.S472,cases_n,1,PDF p.S472 describes 2.7 million vaccinated without adverse reactions. Neither numeric zero nor a rate is printed.
+b45,2694,vonmagnus1984_denmark_ipv_opv,p.S472,reported_rate_per_100k,1,PDF p.S472 describes 2.7 million vaccinated without adverse reactions. Neither numeric zero nor a rate is printed.
+b45,2695,vonmagnus1984_denmark_ipv_opv,p.S473,cases_n,1,PDF p.S473 describes 2.7 million vaccinated with no adverse reactions. Neither numeric zero nor a rate is printed.
+b45,2696,vonmagnus1984_denmark_ipv_opv,p.S473,reported_rate_per_100k,1,PDF p.S473 describes 2.7 million vaccinated with no adverse reactions. Neither numeric zero nor a rate is printed.
+b46,2700,peart_1949_chesterfield,p.406,cases_n,1,"PDF p.406 prints 4 children and 1 adult among 25, not the derived 5 or 20%."
+b46,2701,peart_1949_chesterfield,p.406,cases_n,1,"PDF p.406 says none of 25 became paralyzed. No numeric zero, death count or percentage printed."
+b46,2702,peart_1949_chesterfield,p.406,deaths_n,1,"PDF p.406 says none of 25 became paralyzed. No numeric zero, death count or percentage printed."
+b46,2703,peart_1949_chesterfield,p.406,reported_pct,1,"PDF p.406 prints 4 children and 1 adult among 25, not the derived 5 or 20%."
+b46,2704,peart_1949_chesterfield,p.406,reported_pct,1,"PDF p.406 says none of 25 became paralyzed. No numeric zero, death count or percentage printed."
+b46,2712,peart_1949_chesterfield,"pp.405,413,416",reported_pct,1,"PDF pp.405,413,416 give approximate population 800 and 45+22 cases. 67/800×100=8.38% rounded, a derived ratio."
+b46,2713,peart_1949_chesterfield,"pp.405,413,416",reported_rate_per_100k,1,"Verify original unit or conversion. PDF pp.413,416 print 84 per 1000, retained as printed_rate_per_1000. Multiply by 100 for 8400 per 100000."
+b46,2716,peart_1949_chesterfield,"pp.409-411,Table II",reported_pct,1,"PDF pp.410–411 Table II gives 14 deaths among 57 cases. 14/57×100=24.56% rounded, a derived ratio."
+b46,2719,kamadjeu_2014_somalia_jid,"pp.1,3 (j.pp.S181,S183)",case_share_pct,3,"PDF pp.S181,S183 print 93%,38%,60% in Results but abstract gives 42% for Banadir and 70/189 differs from 38%."
+b46,2725,jorba_2016_mmwr_ukraine_cvdpv1,"pp.2-3,Table (j.pp.764-765)",case_share_pct,1,"PDF pp.764–765 print 35 total and 23 (66%) type 1. Global 100% is implicit, not printed."
+b47,2734,khetsuriani_2013_tajikistan_serosurvey,"p.4915,Fig.1",case_share_pct,3,"PDF p.4915 Fig.1 gives within-region age shares, not national shares. Stored percentages derive from regional counts/461 or 461/461."
+b47,2735,khetsuriani_2013_tajikistan_serosurvey,"p.4915,Fig.1",case_share_pct,1,"PDF p.4915 Fig.1 gives within-region age shares, not national shares. Stored percentages derive from regional counts/461 or 461/461."
+b47,2737,khetsuriani_2013_tajikistan_serosurvey,"p.4915,Fig.1",cases_n,1,"PDF p.4915 Fig.1 footnote says GBAO had no cases, without a printed zero glyph."
+b47,2738,khetsuriani_2013_tajikistan_serosurvey,"pp.4911,4912,4915,Fig.1",case_share_pct,1,"PDF p.4915 Fig.1 gives within-region age shares, not national shares. Stored percentages derive from regional counts/461 or 461/461."
+b47,2740,khetsuriani_2013_tajikistan_serosurvey,"pp.4913-4915,Fig.1",case_share_pct,2,"PDF p.4915 Fig.1 gives within-region age shares, not national shares. Stored percentages derive from regional counts/461 or 461/461."
+b47,2756,hovi_1986_finland_lancet,"p.1428,Table I",cases_n,1,PDF p.1428 Table I and text identify patient 4 as fatal and describe nine survivors. No explicit numerical fatal-case or death total.
+b47,2757,hovi_1986_finland_lancet,"p.1428,Table I",deaths_n,1,PDF p.1428 Table I and text identify patient 4 as fatal and describe nine survivors. No explicit numerical fatal-case or death total.
+b47,2758,hovi_1986_finland_lancet,"p.1428,Table I",reported_pct,1,"PDF pp.1428,1432 fatal share 1/10×100=10% is calculated, not printed."
+b47,2760,hovi_1986_finland_lancet,"pp.1427-1428,Table I",deaths_n,1,PDF p.1428 Table I and text identify patient 4 as fatal and describe nine survivors. No explicit numerical fatal-case or death total.
+b47,2761,hovi_1986_finland_lancet,"pp.1427-1428,Table I",deaths_n,1,PDF p.1428 patient 3 recovered fully. No printed zero or dash for meningitis deaths.
+b47,2762,hovi_1986_finland_lancet,"pp.1427-1428,Table I",reported_rate_per_100k,2,"PDF pp.1427,1429,1432 report at least 100,000 estimated infections. Rates 1,9,10 per 100,000 are derived upper bounds, not printed rates."
+b47,2764,hovi_1986_finland_lancet,"pp.1427-1429,1432,Table I",deaths_n,1,PDF p.1428 Table I and text identify patient 4 as fatal and describe nine survivors. No explicit numerical fatal-case or death total.
+b47,2765,hovi_1986_finland_lancet,"pp.1427-1429,1432,Table I",reported_rate_per_100k,1,"PDF pp.1427,1429,1432 report at least 100,000 estimated infections. Rates 1,9,10 per 100,000 are derived upper bounds, not printed rates."
+b47,2770,bottiger1979_sweden_wpv2_who,"p99 index, p102 Discussion",cases_n,1,"PDF pp.99,102 describe a single index case and no further paralytic case, without an explicit numerical case total."
+b48,2777,rakoto_andrianarivelo_2008_madagascar_jid,p. 1429 (PDF p. 3),cases_n,1,"PDF p.1429 identifies only the Beloha patient with residual paralysis at 60 days, without an explicit numerical count."
+b48,2779,rakoto_andrianarivelo_2008_madagascar_jid,"p. 1429, Table 1 and text (PDF p. 3)",cases_n,3,"PDF p.1429 Table 1 lists individual patients V2-Sak, V2-Bel and V3-Tul without explicit subgroup counts of 1."
+b48,2782,rakoto_andrianarivelo_2008_madagascar_jid,"pp. 1429-1430, Table 1 (PDF pp. 3-4)",cases_n,1,"PDF pp.1429–1430 Table 1 identifies V3-Tul alone. Explicit one counts a virus isolate, not a patient subtotal."
+b48,2784,furesz_1978_canada_netherlands_lancet,"p.1248 (PDF p.1),col.1",cases_n,2,PDF p.1248 col.1 explicitly reports six paralytic cases but describes the meningitis patient individually without a numerical count.
+b48,2785,furesz_1978_canada_netherlands_lancet,"p.1248 (PDF p.1),col.1",deaths_n,1,"PDF p.1248 col.1 reports patients improving slowly. No death count, printed zero or dash appears."
+b48,2786,furesz_1978_canada_netherlands_lancet,"p.1248 (PDF p.1),col.1,Table",cases_n,4,PDF p.1248 col.1 explicitly gives four Ontario and one each Alberta and BC paralytic cases. Ontario nonparalytic count derives from an individual description and table row.
+b49,2787,gregory_2012_congo_cid,"p.1301,Table 1",case_share_pct,5,"PDF p.1301 Table 1 prints counts, not age shares 79.1/20.9% of 369 or 83.9/16.1% of 186. Both 100% totals are implicit."
+b49,2791,gregory_2012_congo_cid,"pp.1299-1301,Table 1",case_share_pct,1,"PDF p.1301 Table 1 prints counts, not age shares 79.1/20.9% of 369 or 83.9/16.1% of 186. Both 100% totals are implicit."
+b49,2796,kinnunen1986_finland_1984_cases,"pp.16-18 (PDF pp.3-5),Table I",reported_pct,1,PDF p.18 (PDF p.5) reports increased ratio in all five tested patients. 100% is derived and the stored reduction criterion is unsupported.
+b49,2797,shimizu_2004_philippines_cvdpv1_jvi,"p.5,Table 1",case_share_pct,3,"PDF pp.3,5 Table 1 lists three AFP patients and one separate contact. All 33.3% values derive from 1/3 and are unprinted."
+b49,2798,shimizu_2004_philippines_cvdpv1_jvi,"p.5,Table 1",cases_n,4,"PDF p.5 Table 1 lists individual ages and one residual Yes. Counts of one are inferred from records, with no printed count column."
+b49,2799,shimizu_2004_philippines_cvdpv1_jvi,"p.5,Table 1",reported_pct,1,"PDF pp.3,5 Table 1 lists three AFP patients and one separate contact. All 33.3% values derive from 1/3 and are unprinted."
+b49,2800,shimizu_2004_philippines_cvdpv1_jvi,"pp.3,5,Table 1",cases_n,2,"PDF pp.3,5 Table 1 and narrative explicitly report three AFP cases. One meningitis case is inferred from the individual patient description."
+b49,2801,shimizu_2004_philippines_cvdpv1_jvi,"pp.3,5,Table 1",reported_pct,1,"PDF pp.3,5 Table 1 lists three AFP patients and one separate contact. All 33.3% values derive from 1/3 and are unprinted."
+b50,2807,Kapusinszky_2010_HU_mOPV3_VAPP,"pp.211,215 (PDF pp.1,5)",cases_n,1,"PDF pp.211,215 describes prevention among 1.4 million primovaccinees, without numeric zero cases or rate."
+b50,2808,Kapusinszky_2010_HU_mOPV3_VAPP,"pp.211,215 (PDF pp.1,5)",reported_rate_per_100k,1,"PDF pp.211,215 describes prevention among 1.4 million primovaccinees, without numeric zero cases or rate."
+b50,2814,de_oliveira_2000_brazil_ije,"pp.2-3,Table 1 (j.pp.758-759)",reported_rate_per_100k,1,"Verify original unit or conversion. PDF p.758 prints 0.71 per million infants, equivalent to 0.071 per 100k. Original retained in notes."
+b50,2816,Jarzabek_1992_PL_1981_90_VAPP,p.328 Risk of vaccine-associated disease,cases_n,2,"PDF pp.328-329 prints 4 infant recipients but 8 infant contacts requires counting Table 1 cases 9,11-15,17,18. Author estimates concern rates, not counts."
+b50,2818,strebel_1995_romania_im_nejm,p.500,reported_rate_per_100k,2,"Verify original unit or conversion. PDF p.500 prints 1 per 178000 and 196000 doses distributed, respectively. printed_rate_text retains originals, 100000/denominator gives 0.562 and 0.510."
+b50,2822,strebel_1995_romania_im_nejm,pp.500-501,deaths_n,1,"PDF p.501 mortality statement concerns enrolled children only, leaving deaths among all 51 eligible unverified."
+b50,2824,strebel_1995_romania_im_nejm,"pp.500-501,Table 1",deaths_n,1,"PDF p.501 states none had died among enrolled children, without a printed zero glyph."
+b51,2829,kinnunen_1986_finland_pv3,p.190,case_share_pct,1,PDF p.190 gives all 10 CNS cases without printing 100%.
+b51,2833,MZ_DAVLANTES_2023,"p.1,Fig. 1 (j.pp.391,393)",case_share_pct,1,"PDF pp.391,393 Fig.1 gives 9 total cases without printing 100%."
+b51,2854,khetsuriani_2017_ukraine_cvdpv1,"p.4774,Table 3",case_share_pct,1,PDF p.4774 Table 3 gives 3 confirmed cases without printing a 100% case share.
+b52,2860,rantala1989_finland_opv_csf,p.175 (PDF p.3),cases_n,1,"PDF p.3 (175), describes the only reported complication but gives no explicit numeric case count."
+b52,2861,rantala1989_finland_opv_csf,p.175 (PDF p.3),cases_n,1,"PDF p.3 (175), says paralytic disease was not seen. Neither numeric zero nor rate per 100,000 is printed."
+b52,2862,rantala1989_finland_opv_csf,p.175 (PDF p.3),reported_rate_per_100k,1,"PDF p.3 (175), says paralytic disease was not seen. Neither numeric zero nor rate per 100,000 is printed."
+b52,2864,martin_samoilovich_2002_belarus_jvirol,p.2 (j.p.10922),cases_n,1,"PDF p.2 (10922), single patient narrative with subsequent follow-up. Neither numeric case count nor zero deaths is printed."
+b52,2865,martin_samoilovich_2002_belarus_jvirol,p.2 (j.p.10922),deaths_n,1,"PDF p.2 (10922), single patient narrative with subsequent follow-up. Neither numeric case count nor zero deaths is printed."
+b52,2866,martin_samoilovich_2002_belarus_jvirol,"pp.5-6,Fig.3B",gmt,1,"PDF p.6 Fig.3B prints log2 GMT 4.17 ± 0.13 directly, inconsistent with arithmetic_sum_of_printed provenance."
+b52,2868,jp_miyoshi_2010_jjid,p. 216 (PDF p. 1),cases_n,2,"PDF p.1 (216), same infant described at presentation and residual paralysis follow-up without explicit numeric counts."
+b52,2869,BR_CASSEMIRO_2016,p.1 (j.p.1545),cases_n,1,"PDF p.1 (1545), describes an 8-month-old boy with AFP without an explicit numeric case count."
+b53,2871,pietsch_1974_victoria_hla,p.51,case_share_pct,1,PDF p.51 prints 111 patients but no 100% case share.
+b53,2876,wyatt_2015_malta_siblings,"pp.29,31",case_share_pct,1,"PDF pp.29,31 prints 1,072 cases but no 100% case share."
+b53,2879,it_kindberg_2009_cd155_vapp_wpv,"pp.934-935,Table II",case_share_pct,1,"PDF p.935 Table II prints n=15 and genotype frequency 13.3%, no 100% case share."
+b53,2881,zander_1979_munich_hla,p.310,case_share_pct,1,PDF p.310 prints 62 patients but no 100% case share.
+b53,2883,anis_2013_israel_silent_wpv1,p. 3 (Enhanced surveillance of AFP),cases_n,1,PDF p.3 AFP surveillance states “No case of paralytic polio” without a printed zero glyph.
+b54,2888,sutter_1997_samarkand_wpv3,"p.S84,Table 1",case_share_pct,3,"PDF p.S84 Table 1 prints counts only for reported cases; 47.3%, 37.8%, 14.9% and 100% are derived shares of 74."
+b54,2890,sutter_1997_samarkand_wpv3,"pp.S82-S84,Table 1",case_share_pct,1,"PDF p.S84 Table 1 prints counts only for reported cases; 47.3%, 37.8%, 14.9% and 100% are derived shares of 74."
+b54,2893,cn_guizhou_liang_2006,"p.4,Table 1",case_share_pct,1,PDF p.3 Table 1 and p.4 narrative support 2/3 and 1/3 cases; 66.67% and 33.33% are unprinted calculations.
+b54,2894,cn_guizhou_liang_2006,"p.4,Table 1",cases_n,1,PDF p.3 Table 1 lists individual patients; p.4 identifies second and third cases in Yaoshang. Village counts 2 and 1 require enumeration.
+b54,2895,cn_guizhou_liang_2006,"p.4,Table 1",deaths_n,1,PDF pp.3-4 Table 1 zeros denote OPV doses. No death counts or printed zero summands.
+b54,2897,cn_guizhou_liang_2006,"pp.3-4,Table 1",deaths_n,1,PDF pp.3-4 Table 1 zeros denote OPV doses. No death counts or printed zero summands.
+b54,2898,cn_guizhou_liang_2006,"pp.3-4,Table 1",case_share_pct,1,PDF p.3 Table 1 and p.4 narrative support 2/3 and 1/3 cases; 66.67% and 33.33% are unprinted calculations.
+b54,2899,cn_guizhou_liang_2006,"pp.3-4,Table 1",cases_n,1,PDF p.3 Table 1 lists individual patients; p.4 identifies second and third cases in Yaoshang. Village counts 2 and 1 require enumeration.
+b54,2900,cn_guizhou_liang_2006,"pp.3-4,Table 1",deaths_n,1,PDF pp.3-4 Table 1 zeros denote OPV doses. No death counts or printed zero summands.
+b54,2901,cn_sichuan_yang_2026,p.13 (dup p.38),cases_n,2,"PDF pp.13,38 states no cases among 9.01 million records or 190,000 households. Neither result prints a numeric zero."
+b54,2902,cn_sichuan_yang_2026,p.13 (dup p.38),reported_pct,2,"PDF pp.13,38 reports negative searches in words only. Neither denominator has a printed 0.0% result."
+b54,2903,cn_sichuan_yang_2026,"pp.2-3,8-11,Fig.2",cases_n,1,"PDF pp.2-3,8-11 and Fig.2 p.9 describe a single infant without an explicit numeric case count."
+b54,2904,cn_sichuan_yang_2026,"pp.2-3,8-11,Fig.2",deaths_n,1,PDF pp.8-11 and Fig.2 p.9 document follow-up without a printed death count.
+b54,2905,cn_sichuan_yan_2014,"p.2(1013),Table 1",case_share_pct,2,"PDF pp.1012-1013 Table 1 identifies four AFP patients. Shares 25%, 75% and 100% are derived from 1/4, 3/4 and 4/4."
+b54,2906,cn_sichuan_yan_2014,"p.2(1013),Table 1",cases_n,2,PDF p.1013 Table 1 and narrative explicitly report 3 other AFP patients but identify the first patient individually without a numeric subgroup count.
+b54,2907,cn_sichuan_yan_2014,"pp.1-2(1012-1013),Table 1",case_share_pct,1,"PDF pp.1012-1013 Table 1 identifies four AFP patients. Shares 25%, 75% and 100% are derived from 1/4, 3/4 and 4/4."
+b54,2909,cn_sichuan_yan_2014,"pp.1-2(1012-1013),Table 1",deaths_n,1,PDF p.1013 Table 1 zeros denote OPV doses. No explicit zero deaths reported.
+b54,2910,van_eden_1983_staphorst_hla,p.422,case_share_pct,1,PDF p.422 reports 39 neurologic cases without a printed 100% share.
+b55,2914,cn_guangxi_yan_2010,p.6,deaths_n,1,"PDF pp.3,5–6 Table 1 reports discharge and residual paralysis, no explicit death count or zero glyph."
+b55,2915,cn_guangxi_yan_2010,"pp.3,5,Table 1",cases_n,1,"PDF pp.3,5 Table 1 confirms one case directly. Only population denominator is summed (2374+1948=4322)."
+b55,2916,cn_guangxi_yan_2010,"pp.3,5,Table 1",deaths_n,1,"PDF pp.3,5–6 Table 1 reports discharge and residual paralysis, no explicit death count or zero glyph."
+b55,2917,cn_cdc_2000,p. 113,cases_n,1,PDF p.113 describes a single 16-month-old index patient in prose without an explicit numerical case count.
+b55,2918,cn_cdc_2000,pp. 113–114,cases_n,1,PDF pp.113–114 states “no additional polio cases” in prose without a printed zero or dash.
+b55,2919,cn_chiba_2000,135,cases_n,1,PDF p.135 describes a single 16-month-old patient in prose without an explicit numerical case count.
+b55,2920,cn_cvdpv2_zhao_2021,"pp.2-3,Table 1",case_share_pct,1,PDF pp.2–3 Table 1 identifies one AFP case among five isolates. No printed 100% case share or corresponding percentage denominator.
+b55,2922,cn_cvdpv2_zhao_2021,"pp.2-3,Table 1",deaths_n,1,PDF pp.2–3 Table 1 contains no death count or explicit zero glyph.
+b56,2925,it_fiore_2004_xla_cohort,pp.2-3,deaths_n,1,"PDF p.3 gives surviving patients’ ages of 20 and 22 years, no printed death count."
+b56,2926,it_fiore_2004_xla_cohort,"p.3,Fig.2",reported_pct,1,PDF p.3 Fig.2 and text report all 37 sera above 1:8 for PV2. 100% is derived from 37/37.
+b56,2927,al_it_foiadelli_2016_ivdpv_sabin3,pp.1-3,cases_n,1,"PDF pp.1–2 describe an individual case. First case is ordinal, no explicit case count."
+b56,2928,al_it_foiadelli_2016_ivdpv_sabin3,pp.1-3,deaths_n,1,"PDF p.3 reports recovery at 13 months, no printed zero deaths."
+b56,2930,es_hidalgo_2003_arg_ivdpv,pp.1-2 (j.pp.570-571),deaths_n,1,"PDF p.2 (571) describes three-year follow-up, no printed zero deaths."
+b56,2931,cn_vapp_pid_yao_2022,pp.2 (MMWR p.1149),cases_n,1,"PDF p.2 (1149) describes an individual infant without paralysis, no explicit current case count."
+b56,2932,cn_vapp_pid_yao_2022,pp.2 (MMWR p.1149),deaths_n,1,PDF p.2 (1149) reports death from respiratory failure. Zero polio deaths is a coding inference.
+b56,2933,cn_vapp_pid_xiao_2022,pp.5-6 (Sec. 3.1-3.2),cases_n,1,"PDF pp.5–6 §§3.1–3.2 describe an individual child, no explicit current case count."
+b56,2934,cn_vapp_pid_xiao_2022,pp.5-6 (Sec. 3.1-3.2),deaths_n,1,PDF p.6 §3.2 reports death seven months later without specifying cause. Zero polio deaths is unsupported.
+b57,2935,savin_totolian_2020_pid_vapp_rij,pp. 501-502 (PDF pp. 3-4),cases_n,1,"PDF pp. 3–4 (501–502) describe a single infant with contact VAPP and PID. Count 1 is implicit, not printed numerically."
+b57,2936,tw_vapp_sun_2003,"pp.262–269, Tables 1, 3–5",cases_n,1,"PDF pp. 2–3, 6–7 (262–263, 266–267) describe one boy and persistent paralysis at 60 days. Tables 1, 3–5 (PDF pp. 14–15) give no explicit case or residual count of 1."
+b57,2937,tw_vapp_sun_2003,pp.266–267,cases_n,1,"PDF pp. 2–3, 6–7 (262–263, 266–267) describe one boy and persistent paralysis at 60 days. Tables 1, 3–5 (PDF pp. 14–15) give no explicit case or residual count of 1."

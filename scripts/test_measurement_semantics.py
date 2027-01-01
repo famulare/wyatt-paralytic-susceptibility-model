@@ -179,6 +179,42 @@ class Semantics(unittest.TestCase):
             25,
         )
 
+    def test_origin_pass(self):
+        reviews = ms.reviewed_origins(self.tables)
+        self.assertEqual(len(reviews), 20494)
+        self.assertEqual(len({key[:2] for key in reviews}), 15789)
+        for t, k, f in reviews:
+            value = self.db.execute(
+                "SELECT origin FROM measurement_value WHERE source_table=? AND row_key=? AND field=?",
+                (t, k, f),
+            ).fetchone()
+            self.assertEqual(value[0] == ms.UN, reviews[t, k, f]["decision"] == "hold", (k, f))
+        key = "wen_2020_china_8plads_ccdcw_rate0_Guangdong_all"
+        self.assertEqual(self.cell(key, "cases_n")["origin"], "printed")
+        rate = self.cell(key, "reported_rate_per_100k")
+        self.assertEqual((rate["origin"], rate["published_value"]), ("converted", "1.63"))
+        self.assertEqual(self.cell("yek_rate1951_11", "reported_rate_per_100k")["origin"], ms.UN)
+        self.assertEqual(self.cell("BS72_Y1961_1_2", "case_share_pct")["origin"], "calculated")
+        self.assertEqual(self.cell("nl92_o2001_t1_all_igm", "reported_pct")["origin"], "calculated")
+
+    def test_reject_invalid_review(self):
+        import tempfile
+        from pathlib import Path
+
+        with (ms.SCHEMA / "origin_reviews.jsonl").open() as stream:
+            review = json.loads(next(stream))
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "fixture.jsonl"
+            path.write_text((json.dumps(review) + "\n") * 2)
+            with self.assertRaisesRegex(ValueError, "Invalid reviewed cell"):
+                ms.reviewed_origins(self.tables, path)
+            path.write_text(json.dumps(dict(review, sha256="invalid")))
+            with self.assertRaisesRegex(ValueError, "Origin review changed"):
+                ms.reviewed_origins(self.tables, path)
+            path.write_text(json.dumps(dict(review, zero_glyph="dash")))
+            with self.assertRaisesRegex(ValueError, "zero glyph"):
+                ms.reviewed_origins(self.tables, path)
+
     def test_invalid_annotations(self):
         rule = ms.load_rules()["hill"]
         rows = ms.selected(self.tables[ms.CLIN], rule, "obs_id")

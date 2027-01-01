@@ -2,7 +2,11 @@
 
 [Coverage report](graphical-coverage.md) · [Source breakdown](graphical-coverage.csv) · [Series work](series-pass.md)
 
-## Gallery expansion
+## Field-origin review
+
+The [source pass](origin-pass.md) added 216 charted records to existing study views, bringing coverage to 29,368 records and 1,687 study series. Of the 23,811 primary clinical and serology records outside the curated comparisons, 1,493 still have at least one unresolved outcome origin. Only 756 have value origin as their primary obstacle. The two largest current annotation categories are base, time or unit (7,823) and age support (6,587). A printed dash has no numeric outcome to plot.
+
+## Gallery expansion before the field-origin review
 
 The previous release covered 20,906 records from 91 studies. The gallery release adds 8,246 records and 37 studies. Of the 128 studies with figures, 124 supply individual series. Four appear only in curated comparisons. A record counts once across both routes. Multiple fields and overlapping age or period summaries can appear in different plots.
 
@@ -14,15 +18,9 @@ The previous release covered 20,906 records from 91 studies. The gallery release
 | Ratio plots | 17 | Source-defined contrasts with printed positive 95% limits |
 | Heatmaps | 3 | The original grids and cell records |
 
-The largest remaining annotation task is field provenance. Candidate counts describe screening results, so a remaining clinical candidate can be a single usable observation in a stratum. Twelve such rows remain in Kalwij and Chin. Among the figure candidates are estimated daily incidence, molecular measurements, individual trajectories and quantities that require more context than their current axes provide. No remaining candidate is treated as an observed zero. A separate view would be needed for stacked boundaries. Sampling windows and denominators still limit the surveillance tables.
-
 Checks covered all gallery renders, links from points to the compiled record fields, and 1,065 points in 43 switchable views. Checks against the original publications concentrated on the new axis assignments. This was not a second extraction of the collection. See the [generated report](graphical-coverage.md) for the current totals.
 
 ## What the coverage review tells us
-
-**The biggest limitation for clinical and antibody tables is knowing what each value represents.** Of the 23,811 primary rows outside the original comparison charts, 15,793 have at least one selected outcome with unresolved origin. A printed count, a percentage calculated during extraction and a published estimate can coexist on one row. Recover the provenance of each field before assigning new figures. The existing measurement layer can already record much of this. An unmatched rule or an unresolved flag is a prompt to check the extraction and source, not evidence that the paper omitted the information.
-
-The [second annotation pass](series-pass.md) reduced the clinical records assigned to value origin in three sources from 4,049 to 1,543. Kalwij and Freyche and Nielsen each have 595 remaining. Freyche’s 1953 report has 353. A known origin can still leave the time window or denominator open. In particular a printed dash has a known origin but does not independently establish a measured zero.
 
 **A clinical row and a figure point can describe the same observation.** The atlas now checks [explicitly reviewed links](../schema/observation_links.json) between representations. It verifies 40 pairs in Ivanova 2018 Fig. 1. The explorer links both from one point. This covers one specific equivalence, with other possible duplicates still unreviewed. A different problem occurs when several measurements share one row. For example, 503 serology records contain a GMT under a different main metric. The titer index includes them.
 

@@ -72,12 +72,12 @@ def check(page):
       }
       return ids.size;
     }""")
-    assert result == 1666
+    assert result == 1687
 
     page.goto(URL + "#coverage")
-    expect(page.locator(".coverage")).to_contain_text("29,152")
+    expect(page.locator(".coverage")).to_contain_text("29,368")
     page.goto(URL + "#figures")
-    expect(page.locator("main")).to_contain_text("1,666 study series")
+    expect(page.locator("main")).to_contain_text("1,687 study series")
     page.locator('a[href*="il_national_2013_2014_silent_wpv1/series-"]').first.tap()
     grid = page.locator("canvas")
     grid.focus()

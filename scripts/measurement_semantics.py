@@ -551,6 +551,130 @@ def grid_cells(rows):
             raise ValueError(f"Changed grid dimensions or scope for {source}")
 
 
+# Source reviews are orthogonal to the age/denominator series. Membership is
+# explicit so newly extracted cells can never inherit an earlier decision.
+RATE_BASES = {
+    "per_million_births": 1000000,
+    "printed_rate_per_1000_lt27_unvacc": 1000,
+    "projected_per_million": 1000000,
+    "printed_avg_annual_rate_per_million": 1000000,
+    "printed_avg_annual_rate_per_million_pop": 1000000,
+    "printed_per_10m_per_yr": 10000000,
+    "rate_per_million_table_iii": 1000000,
+    "printed_per_million_per_yr": 1000000,
+    "per_million": 1000000,
+    "rate_per_10k_printed": 10000,
+    "rate_per_10000": 10000,
+    "printed_rate_per_10k": 10000,
+    "printed_per_10000": 10000,
+    "printed_rate_per_10000": 10000,
+    "printed_per_million": 1000000,
+    "printed_rate_per_million": 1000000,
+}
+REVIEW_FIELDS = {
+    CLIN: {"cases_n", "deaths_n", "reported_rate_per_100k", "reported_pct", "case_share_pct"},
+    SERO: {"reported_pct", "gmt"},
+}
+
+
+def reviewed_origins(tables, path=SCHEMA / "origin_reviews.jsonl"):
+    cells = {}
+    keys = {CLIN: "obs_id", SERO: "sero_id"}
+    index = {t: {r[k]: r for r in tables[t]} for t, k in keys.items()}
+    with path.open(encoding="utf8") as stream:
+        for line in stream:
+            review = json.loads(line, object_pairs_hook=unique)
+            t, field = review["table"], review["field"]
+            rows = [index[t][key] for key in review["rows"]]
+            if not rows or not review["basis"].strip() or field not in REVIEW_FIELDS[t]:
+                raise ValueError("Invalid field review")
+            if fingerprint(rows, keys[t]) != review["sha256"]:
+                raise ValueError(f"Origin review changed: {review['source']} {field}")
+            for row in rows:
+                key = t, row[keys[t]], field
+                if (
+                    key in cells or not present(row[field])
+                    or row["source_id"] != review["source"]
+                    or row["locator"] != review["locator"]
+                    or row["value_provenance"] != review["provenance"]
+                ):
+                    raise ValueError(f"Invalid reviewed cell: {key}")
+                glyph = None
+                if Decimal(row[field]) == 0:
+                    if review["decision"] == "encoded_dash":
+                        glyph = "dash"
+                    elif review["decision"] == "printed" or review["decision"] in RATE_BASES:
+                        glyph = "0"
+                if review["zero_glyph"] != glyph:
+                    raise ValueError(f"Missing or contradictory zero glyph: {key}")
+                cells[key] = review
+    return cells
+
+
+def apply_review(cell, row, review, clinical):
+    decision = review["decision"]
+    if decision == "hold":
+        return cell
+    v, unit, _, origin = cell[:4]
+    if origin != UN:
+        raise ValueError("Overlapping origin annotations")
+    provenance = row["value_provenance"]
+    original = original_unit = arithmetic = None
+    status = NA
+    if decision in ("ratio_parent", "ratio_tested"):
+        if decision == "ratio_parent":
+            parent = clinical[row["parent_obs_id"]]
+            if (review["field"] != "case_share_pct" or parent["source_id"] != row["source_id"]
+                    or parent["value_provenance"] != "printed_verbatim"
+                    or parent["locator"] != row["locator"]):
+                raise ValueError("Invalid case share parent")
+            numerator, divisor = row["cases_n"], parent["cases_n"]
+            formula = "100 * cases_n / parent.cases_n"
+        else:
+            if review["table"] != SERO or review["field"] != "reported_pct":
+                raise ValueError("Invalid tested percentage")
+            numerator, divisor = row["n_event"], row["n_tested"]
+            formula = "100 * n_event / n_tested"
+        if Decimal(divisor) <= 0 or round(100 * Decimal(numerator) / Decimal(divisor), 2) != Decimal(v):
+            raise ValueError("Review ratio mismatch")
+        return (*cell[:3], "calculated", "not_reported", None, None, *cell[7:11], formula)
+    if decision in RATE_BASES:
+        if review["field"] != "reported_rate_per_100k" or provenance not in ("printed_verbatim", "author_estimated"):
+            raise ValueError("Invalid rate conversion")
+        base = RATE_BASES[decision]
+        original = str(json.loads(row["extra_json"])[decision])
+        if Decimal(original) * 100000 != Decimal(v) * base:
+            raise ValueError("Rate conversion mismatch")
+        original_unit = f"per_{base}"
+        origin, status = "converted", "numeric"
+        arithmetic = f"100000 * {decision} / {base}"
+    elif decision in ("printed", "encoded_dash"):
+        if provenance != "printed_verbatim" and not (
+            decision == "printed" and review["field"] == "cases_n"
+            and json.loads(row["extra_json"]).get("cases_provenance") == "printed_verbatim"
+        ):
+            raise ValueError("Incompatible printed origin")
+        origin = decision
+        if decision == "printed":
+            status, original, original_unit = "numeric", v, unit
+        elif Decimal(v) == 0:
+            status = "dash"
+        else:
+            raise ValueError("Dash on a nonzero value")
+    elif decision == provenance and decision in {
+        "digitized_from_figure_exact", "digitized_from_figure_approx",
+        "author_estimated", "arithmetic_sum_of_printed",
+    }:
+        origin = decision
+        if decision == "author_estimated":
+            status = UN
+        if decision == "arithmetic_sum_of_printed":
+            origin, status, arithmetic = "calculated", "not_reported", review["basis"]
+    else:
+        raise ValueError(f"Unsupported review decision {decision}")
+    return (*cell[:3], origin, status, original, original_unit, *cell[7:11], arithmetic)
+
+
 def compile_layer(spec, tables):
     """Build from the same validated rows used for CSV/SQLite, never a stale database."""
     rules = load_rules()
@@ -569,6 +693,8 @@ def compile_layer(spec, tables):
             if key in totals or not present(r["cases_n"]):
                 raise ValueError(f"Invalid total for {key}")
             totals[key] = r["cases_n"]
+    clinical = {r["obs_id"]: r for r in tables[CLIN]}
+    reviews = reviewed_origins(tables)
     contexts, values = [], []
     links = observation_links(tables)
     linked = {(t, k, f) for _, k, _, _, _, _, t, f in links}
@@ -609,6 +735,8 @@ def compile_layer(spec, tables):
                             "year",
                             cell[11],
                         )
+                    if review := reviews.get((*pair, field)):
+                        cell = apply_review(cell, r, review, clinical)
                     values.append((*pair, field, *cell))
     return tuple(sorted(rows) for rows in (contexts, values, links, grid_cells(tables[FIG])))
 

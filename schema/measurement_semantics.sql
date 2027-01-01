@@ -36,7 +36,7 @@ CREATE TABLE measurement_value (
     unit TEXT NOT NULL,
     quantity TEXT NOT NULL,
     origin TEXT NOT NULL CHECK(origin IN ('unresolved','printed','converted','calculated',
-        'digitized_from_figure_exact','digitized_from_figure_approx','encoded_dash')),
+        'digitized_from_figure_exact','digitized_from_figure_approx','encoded_dash','author_estimated')),
     published_status TEXT NOT NULL CHECK(published_status IN
         ('unresolved','numeric','not_reported','dash','not_applicable')),
     published_value TEXT,
