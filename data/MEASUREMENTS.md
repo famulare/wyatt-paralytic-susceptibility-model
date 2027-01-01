@@ -4,6 +4,8 @@
 
 This additive SQLite layer compiles the existing v2.5 records. It leaves all paper JSON, canonical CSVs, original numeric bounds and analytical views intact. The [source register](../schema/series/) identifies the sources, locators, selection rules and rationale for the reviewed interpretations. These are judgments based on the existing extracts and selected transcripts. They do not certify entire papers.
 
+The [support register](../schema/support_reviews.jsonl) adds source-reviewed age bands, observation periods, denominator metadata and GMT scales. See [scope, examples and open questions](../inventory/support-pass.md). A period or denominator can differ between fields on the same row. The original dates and numeric values remain unchanged.
+
 ## Age intervals
 
 **Every resolved interval uses [A, B) in years.** A is included and B is excluded. The interval belongs to the specific observation and population, never to a paper or label in isolation.

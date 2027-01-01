@@ -75,7 +75,7 @@ def check(page):
     assert result == 1687
 
     page.goto(URL + "#coverage")
-    expect(page.locator(".coverage")).to_contain_text("29,368")
+    expect(page.locator(".coverage")).to_contain_text("29,399")
     page.goto(URL + "#figures")
     expect(page.locator("main")).to_contain_text("1,687 study series")
     page.locator('a[href*="il_national_2013_2014_silent_wpv1/series-"]').first.tap()

@@ -2,7 +2,7 @@
   "series": {
     "maass": {
       "table": "human_serology",
-      "basis": "Tables 2a–c, 3 and 4. German age columns use completed years. >40 left unresolved. Printed summaries mix institute means and percentages.",
+      "basis": "Tables 2a–c, 3 and 4. German age columns use completed years. The support register covers the >40 band. Printed summaries mix institute means and percentages.",
       "time": "survey",
       "reference": "sampling",
       "ages": {
@@ -20,5 +20,5 @@
       }
     }
   },
-  "deferred": "No universal denominator for institute summaries. Exact lower edge of >40 deferred."
+  "deferred": "No universal denominator for institute summaries. Completed ages over 40 are recorded as [41, ∞) in the support register."
 }

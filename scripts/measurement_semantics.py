@@ -675,6 +675,126 @@ def apply_review(cell, row, review, clinical):
     return (*cell[:3], origin, status, original, original_unit, *cell[7:11], arithmetic)
 
 
+# Age applies to a record. Period and denominator reviews apply only to
+# the listed outcome fields, never to auxiliary counts or other outcomes.
+TIME_BASES = {
+    "year", "annual_average", "month", "week", "day", "period", "survey",
+    "epidemic", "person_time", "follow_up", "event",
+}
+BASES = {
+    "cases", "deaths", "clinical_cases", "paralytic_cases", "population",
+    "person_years", "doses", "recipients", "births", "tested", "positive",
+    "specimens", "contacts", "participants", "infections", "exposures", "residual_paralysis_cases", "weighted_population", "initially_negative",
+}
+TITER_UNITS = {"reciprocal_titer", "log2_titer", "log10_titer", "IU_per_ml"}
+
+
+def support_reviews(tables, path=SCHEMA / "support_reviews.jsonl"):
+    keys = {CLIN: "obs_id", SERO: "sero_id"}
+    index = {t: {r[k]: r for r in tables[t]} for t, k in keys.items()}
+    result = {}
+    with path.open(encoding="utf8") as stream:
+        for line in stream:
+            entry = json.loads(line, object_pairs_hook=unique)
+            t, axis, fields = entry["table"], entry["axis"], entry["fields"]
+            rows = [index[t][k] for k in entry["rows"]]
+            if not rows or not entry["evidence"].strip() or not fields:
+                raise ValueError("Empty support review")
+            if fingerprint(rows, keys[t]) != entry["sha256"]:
+                raise ValueError(f"Support review changed: {entry['source']} group {entry['group']}")
+            op = entry["decision"]
+            if axis == "age":
+                if fields != ["age"] or not isinstance(op, str):
+                    raise ValueError("Invalid age review")
+                if any(r["age_label_raw"] != entry["label"] for r in rows):
+                    raise ValueError("Mixed raw ages in support review")
+            elif axis == "time":
+                if op != "hold" and op not in TIME_BASES:
+                    raise ValueError("Invalid observation period")
+            elif axis == "denominator":
+                if len(fields) != 1 or fields[0] not in {"gmt", "reported_pct", "reported_rate_per_100k", "case_share_pct"}:
+                    raise ValueError("Invalid denominator review")
+            else:
+                raise ValueError("Unknown review axis")
+            for r in rows:
+                if r["source_id"] != entry["source"] or r["is_primary_extract"] != "TRUE":
+                    raise ValueError("Incorrect support scope")
+                for field in fields:
+                    key = t, r[keys[t]], axis, field
+                    if key in result or (axis != "age" and (field not in REVIEW_FIELDS[t] or not present(r[field]))):
+                        raise ValueError(f"Duplicate or absent reviewed field: {key}")
+                    result[key] = op
+    return result
+
+
+def reviewed_age(row, support, decision, rule=None):
+    if decision == "hold":
+        return support
+    if support[0] != UN:
+        raise ValueError("Age review conflicts with existing age interpretation")
+    value = age(row, {
+        "ages": {row["age_label_raw"]: decision},
+        "reference": (rule or {}).get("reference", "unknown"),
+    })
+    if value[0] not in ("total", "single_age", "interval", "open_upper"):
+        raise ValueError("Invalid reviewed age support")
+    return value
+
+
+def reviewed_value(row, field, cell, period, denominator):
+    if period == denominator == "hold":
+        return cell
+    value = list(cell)
+    if period != "hold":
+        start, end = row.get("obs_year_start"), row.get("obs_year_end")
+        if present(start) and present(end):
+            if (period == "year" and start != end) or (period == "annual_average" and start == end):
+                raise ValueError("Observation period conflicts with year span")
+        if value[10] != "unknown":
+            raise ValueError("Period already assigned")
+        value[10] = period
+    if denominator == "hold":
+        return tuple(value)
+    if not denominator or set(denominator) - {"basis", "size", "unit"}:
+        raise ValueError("Invalid denominator directive")
+    if "unit" in denominator:
+        unit = denominator["unit"]
+        if field != "gmt" or unit not in TITER_UNITS or value[1] != "titer_scale_unresolved":
+            raise ValueError("Conflicting titer unit")
+        if value[11] is not None or (value[5] is not None and value[5] != value[0]):
+            raise ValueError("Titer transformation requires separate unit review")
+        value[1] = unit
+        if value[6] == "titer_scale_unresolved":
+            value[6] = unit
+    if "basis" in denominator:
+        if value[7] != UN or denominator["basis"] not in BASES:
+            raise ValueError("Conflicting denominator basis")
+        value[7] = denominator["basis"]
+    if "size" in denominator:
+        if value[7] == UN or value[8] not in (UN, "unknown"):
+            raise ValueError("Denominator size lacks a base or conflicts with recorded data")
+        size = denominator["size"]
+        if size in ("unknown", "not_reported"):
+            value[8] = size
+        else:
+            if size in ("n_tested", "denominator_value"):
+                valid = {
+                    ("n_tested", "reported_pct"): {"tested", "initially_negative", "participants"},
+                    ("n_tested", "gmt"): {"tested", "positive"},
+                    ("denominator_value", "reported_pct"): {"clinical_cases", "cases", "residual_paralysis_cases"},
+                    ("denominator_value", "reported_rate_per_100k"): {"population", "contacts"},
+                }
+                if value[7] not in valid.get((size, field), set()):
+                    raise ValueError("Denominator column does not match field and basis")
+                size = row[size]
+            elif type(size) is not int:
+                raise ValueError("Invalid denominator size")
+            if not present(size) or not Decimal(size).is_finite() or Decimal(size) <= 0:
+                raise ValueError("Missing or nonpositive denominator")
+            value[8:10] = ["recorded", str(size)]
+    return tuple(value)
+
+
 def compile_layer(spec, tables):
     """Build from the same validated rows used for CSV/SQLite, never a stale database."""
     rules = load_rules()
@@ -695,6 +815,7 @@ def compile_layer(spec, tables):
             totals[key] = r["cases_n"]
     clinical = {r["obs_id"]: r for r in tables[CLIN]}
     reviews = reviewed_origins(tables)
+    metadata = support_reviews(tables)
     contexts, values = [], []
     links = observation_links(tables)
     linked = {(t, k, f) for _, k, _, _, _, _, t, f in links}
@@ -704,7 +825,7 @@ def compile_layer(spec, tables):
             pair = table, r[pk]
             name = matched.get(pair)
             rule = rules.get(name)
-            support = age(r, rule)
+            support = reviewed_age(r, age(r, rule), metadata.get((*pair, "age", "age"), "hold"), rule)
             contexts.append(
                 (
                     *pair,
@@ -737,6 +858,11 @@ def compile_layer(spec, tables):
                         )
                     if review := reviews.get((*pair, field)):
                         cell = apply_review(cell, r, review, clinical)
+                    cell = reviewed_value(
+                        r, field, cell,
+                        metadata.get((*pair, "time", field), "hold"),
+                        metadata.get((*pair, "denominator", field), "hold"),
+                    )
                     values.append((*pair, field, *cell))
     return tuple(sorted(rows) for rows in (contexts, values, links, grid_cells(tables[FIG])))
 

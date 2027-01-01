@@ -102,9 +102,11 @@ class Semantics(unittest.TestCase):
         self.assertEqual(self.cell(key, "case_share_pct")["published_value"], "30")
         self.assertEqual(self.cell(key, "case_share_pct")["denominator_size"], "4")
         self.assertEqual(self.cell(key, "reported_rate_per_100k")["denominator_status"], "not_reported")
-        self.assertEqual(
-            self.cell("h64_t7_1962_lt15", "reported_pct")["denominator_basis"], "unresolved"
-        )
+        share = self.cell("h64_t7_1962_lt15", "reported_pct")
+        self.assertEqual(share["denominator_basis"], "residual_paralysis_cases")
+        self.assertEqual(share["denominator_size"], "274")
+        self.assertEqual(share["time_basis"], "year")
+        self.assertEqual(self.cell("h64_t7_1964_lt15", "reported_pct")["time_basis"], "period")
 
     def test_drift(self):
         rules = ms.load_rules()
@@ -214,6 +216,68 @@ class Semantics(unittest.TestCase):
             path.write_text(json.dumps(dict(review, zero_glyph="dash")))
             with self.assertRaisesRegex(ValueError, "zero glyph"):
                 ms.reviewed_origins(self.tables, path)
+
+    def test_support_register(self):
+        reviews = ms.support_reviews(self.tables)
+        self.assertEqual(len({k[:2] for k in reviews}), 14410)
+        for (table, key, axis, field), op in reviews.items():
+            if op == "hold":
+                continue
+            if axis == "age":
+                row = self.db.execute(
+                    "SELECT age_kind FROM measurement_context WHERE source_table=? AND row_key=?", (table, key)
+                ).fetchone()
+                self.assertNotIn(row[0], (ms.UN, "unknown"), key)
+                continue
+            value = self.db.execute(
+                "SELECT * FROM measurement_value WHERE source_table=? AND row_key=? AND field=?",
+                (table, key, field),
+            ).fetchone()
+            if axis == "time":
+                self.assertEqual(value["time_basis"], op, key)
+            else:
+                if "basis" in op:
+                    self.assertEqual(value["denominator_basis"], op["basis"], key)
+                if "unit" in op:
+                    self.assertEqual(value["unit"], op["unit"], key)
+                if "size" in op:
+                    status = op["size"] if op["size"] in ("unknown", "not_reported") else "recorded"
+                    self.assertEqual(value["denominator_status"], status, key)
+
+    def test_source_exceptions(self):
+        age = self.db.execute(
+            "SELECT interval_years FROM measurement_context WHERE row_key='d62_fig2_pv1_0_1y_neg'"
+        ).fetchone()
+        self.assertEqual(age[0], "[11/12, 2)")
+        for rule, lower, limit, count in [("maass", 41, None, 16), ("xinjiang", 40, 61, 15)]:
+            n = self.db.execute(
+                """SELECT count(*) FROM measurement_context WHERE series_rule=?
+                AND age_reference='sampling' AND lower_yr=? AND upper_exclusive_yr IS ?""",
+                (rule, lower, limit),
+            ).fetchone()[0]
+            self.assertEqual(n, count, rule)
+        self.assertEqual(self.cell("fr55_c80", "cases_n")["time_basis"], "period")
+        self.assertEqual(self.cell("fr55_c119", "deaths_n")["time_basis"], "unknown")
+        self.assertEqual(self.cell("fr55_c119", "cases_n")["time_basis"], "period")
+        self.assertEqual(self.cell("fr55_c79", "cases_n")["time_basis"], "year")
+        self.assertEqual(self.cell("it_gia18_gmt_pv1_0_14", "gmt")["denominator_size"], "67")
+        weighted = self.cell("ptinsa_t5_11", "reported_pct")
+        self.assertEqual(weighted["denominator_basis"], "weighted_population")
+        self.assertIsNone(weighted["denominator_size"])
+        self.assertEqual(self.cell("cg_pn_2010_fatal_age_ge15", "case_share_pct")["denominator_size"], "186")
+        self.assertEqual(self.cell("cg_pn_2010_fatal_age_ge15", "reported_pct")["denominator_size"], "292")
+
+    def test_reject_support_conflicts(self):
+        with self.assertRaisesRegex(ValueError, "existing age"):
+            ms.reviewed_age({}, ("unknown",), "total")
+        with self.assertRaisesRegex(ValueError, "empty age interval"):
+            ms.reviewed_age({"age_label_raw": "4"}, (ms.UN,), "[4, 4)")
+        cell = ("50", "percent", "share", "printed", "numeric", "50", "percent",
+                "cases", ms.UN, None, "year", None)
+        with self.assertRaisesRegex(ValueError, "Period already"):
+            ms.reviewed_value({}, "case_share_pct", cell, "survey", "hold")
+        with self.assertRaisesRegex(ValueError, "column does not match"):
+            ms.reviewed_value({}, "case_share_pct", cell, "hold", {"size": "denominator_value"})
 
     def test_invalid_annotations(self):
         rule = ms.load_rules()["hill"]

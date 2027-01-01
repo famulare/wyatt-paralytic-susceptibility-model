@@ -1,5 +1,7 @@
 # Series interpretation tracker
 
+**Age, period and denominator pass** · [Results and method](support-pass.md) · [275 sources](support-status.csv) · [Open questions](support-exceptions.csv)
+
 **Field-origin pass** · [Results and method](origin-pass.md) · [301 sources](origin-status.csv) · [Open questions](origin-exceptions.csv)
 
 **First pass complete.** The pass added 33 series rules across 25 sources, including extensions to Melnick and Voroshilova. Together with the seven migrated rules, 40 rules now reach 9,223 rows and 13,858 populated fields across 29 sources. The clinical and serology tables contain 27,554 rows across 340 sources. A match means a rule supplies at least one interpretation. A series may have only age annotations.

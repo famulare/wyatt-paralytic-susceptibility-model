@@ -2,9 +2,13 @@
 
 [Coverage report](graphical-coverage.md) · [Source breakdown](graphical-coverage.csv) · [Series work](series-pass.md)
 
-## Field-origin review
+## Age, period and denominator review
 
-The [source pass](origin-pass.md) added 216 charted records to existing study views, bringing coverage to 29,368 records and 1,687 study series. Of the 23,811 primary clinical and serology records outside the curated comparisons, 1,493 still have at least one unresolved outcome origin. Only 756 have value origin as their primary obstacle. The two largest current annotation categories are base, time or unit (7,823) and age support (6,587). A printed dash has no numeric outcome to plot.
+The [support pass](support-pass.md) added 31 observations to existing Xinjiang and Maass plots. The explorer now charts 29,399 records in 128 studies. The largest annotation queue is series identity, with 10,344 records. Another 1,017 table records are candidates for review. These counts describe individual records, not proposed plots.
+
+## Earlier field-origin review
+
+The [source pass](origin-pass.md) added 216 charted records to existing study views, bringing coverage to 29,368 records and 1,687 study series. Of the 23,811 primary clinical and serology records outside the curated comparisons, 1,493 still have at least one unresolved outcome origin. Only 756 have value origin as their primary obstacle. At that stage the two largest annotation categories were base, time or unit (7,823) and age support (6,587). A printed dash has no numeric outcome to plot.
 
 ## Gallery expansion before the field-origin review
 
