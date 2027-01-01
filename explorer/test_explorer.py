@@ -1,6 +1,8 @@
 """Checks for the selected historical tables in the local atlas build."""
 
+import csv
 import gzip
+from pathlib import Path
 import json
 import sqlite3
 import unittest
@@ -140,11 +142,31 @@ class Prototype(unittest.TestCase):
                 key = (k, p["source"], group["panel"], group["cohort"])
                 self.assertNotIn(key, cohorts)
                 cohorts.add(key)
+                if "page" in group:
+                    panel = self.data["comparisons"]["panels"][group["panel"]]
+                    if panel["x"] == "age":
+                        self.assertEqual(len(p["points"]), len(p["ends"]))
+                    elif panel["x"] != "strip":
+                        self.assertEqual(len(p["points"]), len(group["positions"]))
+                    continue
                 counts[p["field"]] += 1
                 points[p["field"]] += len(p["points"])
                 self.assertEqual(len(p["points"]), len(p["ends"]))
         self.assertEqual(counts, {"reported_pct": 234, "reported_rate_per_100k": 79})
         self.assertEqual(points, {"reported_pct": 1166, "reported_rate_per_100k": 819})
+
+    def test_comparison_inventory(self):
+        with (Path(__file__).resolve().parents[1] / "inventory/comparison-review.csv").open() as f:
+            decisions = list(csv.DictReader(f))
+        plots = {p["id"]: (k, p) for k, study in self.data["studies"].items()
+                 for p in study.get("plots", []) if "cloud" not in p or "page" in p["cloud"]}
+        self.assertEqual(len(decisions), len(plots))
+        for row in decisions:
+            k, p = plots.pop(row["plot_id"])
+            self.assertEqual((k, p["source"]), (row["study"], row["source_id"]))
+            self.assertEqual(p.get("cloud", {}).get("panel", ""), row["comparison_panel"])
+            self.assertEqual("cloud" in p, not row["reason_if_separate"])
+        self.assertFalse(plots)
 
     def test_reviewed_axes(self):
         with self.assertRaises(ValueError):

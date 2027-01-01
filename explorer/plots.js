@@ -90,7 +90,7 @@ function mountPlots(k, t, s) {
  <div class="plotX">${p.marks === "forest" ? "Ratio · log₂" : unit(axis, p.xscale)}</div>
  <div class="readout"><button aria-label="Previous observation">−</button><output></output><button aria-label="Next observation">+</button></div>
  <div class="links"><button id="pointRecord">View record</button><a class="seriesLink" href="#study/${enc(k)}/${p.id}">Series link</a>
- ${p.cloud ? '<a class="toCloud">Compare across studies →</a>' : ""}
+ ${p.cloud || pivot ? '<a class="toCloud">Compare across studies →</a>' : ""}
  ${p.tags.map(topicLink).join("")}</div><div id="sourceRow"></div><div class="byline">${paperLink(p.source)}</div>`;
     if (p.marks === "matrix") drawMatrix(box, p, k);
     else
@@ -198,7 +198,13 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     box.querySelector("output").textContent = summary;
     box.querySelector(".seriesLink").href =
       "#study/" + enc(k) + "/" + (p.links?.[i] ?? p.id + "/" + (i + 1));
-    if (p.cloud) box.querySelector(".toCloud").href = cloudLink(p, i);
+    const link = box.querySelector(".toCloud");
+    if (link) {
+      const [peer, point] = p.links?.[i]?.split("/") || [];
+      const original = peer ? studies[k].plots.find(q => q.id === peer) : p;
+      link.hidden = !original?.cloud;
+      if (!link.hidden) link.href = cloudLink(original, peer ? Number(point) - 1 : i);
+    }
     svg.setAttribute("aria-valuenow", i + 1);
     svg.setAttribute("aria-valuetext", summary);
     svg.querySelector(".cursor").setAttribute("transform", `translate(${coords[i][0]},${coords[i][1]})`);

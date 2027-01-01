@@ -20,7 +20,7 @@ def check(page):
     expect(output).to_contain_text("RRS · 43.73%")
     page.locator(".axisSwitch select").select_option("1")
     expect(output).to_contain_text("RRS · 9.338%")
-    page.locator('#plotContent a[href*="series-"]').click()
+    page.locator('#plotContent .seriesLink').click()
     expect(output).to_contain_text("RRS · 9.338%")
     page.locator("#pointRecord").tap()
     expect(page.locator("#sourceRow")).to_contain_text("5-9 years")
@@ -137,6 +137,34 @@ def check(page):
         +c.getAttribute('cx')<=c.ownerSVGElement.clientWidth)""")
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
 
+    page.goto(URL + "#compare")
+    expect(page.locator(".comparisonIndex a")).to_have_count(page.evaluate("Object.keys(cloudPages).length"))
+    for name in page.evaluate("Object.keys(data.comparisons.pages)"):
+        page.goto(URL + "#compare/" + name)
+        expect(page.locator("h1")).to_have_text(page.evaluate("cloudPages['" + name + "'].title"))
+        check_colors()
+        assert page.evaluate("""name => {
+          const dots = [...document.querySelectorAll('.cloudGrid circle')];
+          return document.documentElement.scrollWidth <= innerWidth &&
+            dots.length === cloudRows(name).reduce((n,r)=>n+r.p.points.length,0) &&
+            dots.every(c=>+c.getAttribute('cy')>=0 && +c.getAttribute('cy')<=234.001 &&
+              +c.getAttribute('cx')>=0 && +c.getAttribute('cx')<=c.ownerSVGElement.clientWidth);
+        }""", name), name
+    page.goto(URL + "#compare/annual")
+    legend = page.locator(".longLegend").first
+    legend.locator("summary").tap()
+    legend.locator("button").first.tap()
+    expect(page.locator(".cloudRead")).to_be_visible()
+    page.locator(".cloudRead [data-clear]").tap()
+    picker = page.locator(".clouds select")
+    picker.select_option(index=1)
+    page.locator('.cloudRead [data-step="1"]').tap()
+    url = page.url
+    page.locator(".cloudRead a").tap()
+    page.locator(".toCloud").tap()
+    expect(page).to_have_url(url)
+    expect(page.locator(".cloudGrid .target")).to_have_count(1)
+
     # Render every gallery page and assert that each chart occurs once.
     result = page.evaluate("""()=>{
       const ids=new Set();
@@ -179,7 +207,7 @@ def check(page):
     expect(graph).to_have_attribute("aria-valuenow", "2")
     page.locator("#pointRecord").tap()
     expect(page.locator("#sourceRow")).to_contain_text("Santoro")
-    page.locator('#plotContent a[href*="series-"]').click()
+    page.locator('#plotContent .seriesLink').click()
     expect(page.locator(".plotUnit")).to_contain_text("log2")
     expect(page.locator("#plotContent svg")).to_have_attribute("aria-valuenow", "2")
     page.goto(URL + "#study/ru_national_1998_2019_vapp/rows/residual")

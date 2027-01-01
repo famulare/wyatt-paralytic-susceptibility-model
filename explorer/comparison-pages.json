@@ -1,0 +1,1577 @@
+{
+  "pages": {
+    "annual": {
+      "title": "Incidence over time",
+      "topic": "residents",
+      "related": [
+        "clinical",
+        "time"
+      ],
+      "intro": "Reported cases per 100,000 residents by calendar year.",
+      "key": "Missing years are left blank. Reports may overlap across studies.",
+      "note": "National reports and compilations may cover the same cases. Each series retains its own case definition and coverage.",
+      "sections": [
+        [
+          "Cases per 100,000 by year",
+          [
+            "year_rate_paralytic_year",
+            "year_rate_clinical_year",
+            "year_rate_nonparalytic_year",
+            "year_rate_afp_year"
+          ]
+        ]
+      ]
+    },
+    "notifications": {
+      "title": "Annual case counts",
+      "topic": "clinical",
+      "related": [
+        "residents",
+        "afp",
+        "time"
+      ],
+      "intro": "How many cases were reported each year? Series retain the source populations and age groups.",
+      "key": "Missing years are left blank. Reports may overlap across studies.",
+      "note": "Reports can overlap. Counts depend on population size, duration and reporting coverage. Use the study figure to check the population and case definition.",
+      "sections": [
+        [
+          "Cases by year",
+          [
+            "year_count_paralytic_year",
+            "year_count_clinical_year",
+            "year_count_nonparalytic_year",
+            "year_count_confirmed_year",
+            "year_count_afp_year",
+            "year_count_compatible_year",
+            "year_count_vapp_year",
+            "year_count_nonpolio_afp_year",
+            "year_count_unspecified_paralysis_year"
+          ]
+        ]
+      ]
+    },
+    "outbreak-age": {
+      "title": "Cases by age in outbreaks",
+      "topic": "distribution",
+      "related": [
+        "clinical",
+        "afp",
+        "ages"
+      ],
+      "intro": "Reported counts and rates within individual outbreaks.",
+      "key": "Dots mark age midpoints. Lines span the reported ages. Band widths vary across studies. Arrows mark open ends.",
+      "note": "Outbreak duration and case definitions differ. Rates here cover the outbreak and have no annual adjustment.",
+      "sections": [
+        [
+          "Cases · outbreaks",
+          [
+            "age_count_paralytic_epidemic",
+            "age_count_clinical_epidemic",
+            "age_count_nonparalytic_epidemic",
+            "age_count_confirmed_epidemic",
+            "age_count_bulbar_or_bulbospinal_epidemic",
+            "age_count_spinal_epidemic"
+          ]
+        ],
+        [
+          "Cases per 100,000 · outbreaks",
+          [
+            "age_rate_paralytic_epidemic",
+            "age_rate_clinical_epidemic",
+            "age_rate_confirmed_epidemic"
+          ]
+        ]
+      ]
+    },
+    "case-age": {
+      "title": "Cases by age",
+      "topic": "distribution",
+      "related": [
+        "ages",
+        "clinical",
+        "afp"
+      ],
+      "intro": "Counts and annual average rates for the age groups each source used. Wider bands can include more cases.",
+      "key": "Dots mark age midpoints. Lines span the reported ages. Band widths vary across studies. Arrows mark open ends.",
+      "note": "Reports can overlap. Counts depend on population size, duration and reporting coverage. Use the study figure to check the population and case definition.",
+      "sections": [
+        [
+          "Cases · reported periods",
+          [
+            "age_count_paralytic_period",
+            "age_count_clinical_period",
+            "age_count_confirmed_period",
+            "age_count_afp_period",
+            "age_count_vapp_period"
+          ]
+        ],
+        [
+          "Cases · annual",
+          [
+            "age_count_paralytic_year",
+            "age_count_clinical_year",
+            "age_count_nonparalytic_year",
+            "age_count_confirmed_year",
+            "age_count_afp_year"
+          ]
+        ],
+        [
+          "Cases per 100,000 · annual averages",
+          [
+            "age_rate_clinical_average"
+          ]
+        ]
+      ]
+    },
+    "case-share": {
+      "title": "Age distribution of cases",
+      "topic": "distribution",
+      "related": [
+        "clinical",
+        "ages"
+      ],
+      "intro": "Percent of reported cases in each age group. Each dot covers the full width of its original age band.",
+      "key": "Dots mark age midpoints. Lines span the reported ages. Band widths vary across studies. Arrows mark open ends.",
+      "note": "These percentages describe the age mix among cases and depend on the age bands used.",
+      "sections": [
+        [
+          "Share of cases (%) · outbreaks",
+          [
+            "age_share_paralytic_epidemic",
+            "age_share_confirmed_epidemic"
+          ]
+        ],
+        [
+          "Share of cases (%) · reported periods",
+          [
+            "age_share_paralytic_period",
+            "age_share_clinical_period",
+            "age_share_vapp_period"
+          ]
+        ],
+        [
+          "Share of cases (%) · annual",
+          [
+            "age_share_paralytic_year"
+          ]
+        ]
+      ]
+    },
+    "deaths-year": {
+      "title": "Deaths and fatality over time",
+      "topic": "fatal",
+      "related": [
+        "time"
+      ],
+      "intro": "Counts, deaths per 100,000 residents and the percentage of cases who died have separate panels.",
+      "key": "Missing years are left blank. Reports may overlap across studies.",
+      "note": "The clinical groups used as denominators and the follow-up periods vary by report.",
+      "sections": [
+        [
+          "Deaths by year",
+          [
+            "year_deaths_paralytic_year",
+            "year_deaths_clinical_year"
+          ]
+        ],
+        [
+          "Deaths per 100,000 by year",
+          [
+            "year_mortality_clinical_year"
+          ]
+        ],
+        [
+          "Case fatality (%) by year",
+          [
+            "year_cfr_paralytic_year",
+            "year_cfr_clinical_year"
+          ]
+        ]
+      ]
+    },
+    "deaths-age": {
+      "title": "Deaths by age",
+      "topic": "fatal",
+      "related": [
+        "ages"
+      ],
+      "intro": "Age patterns in reported deaths. Each panel follows the original measure.",
+      "key": "Dots mark age midpoints. Lines span the reported ages. Band widths vary across studies. Arrows mark open ends.",
+      "note": "Reports can overlap. Counts depend on population size, duration and reporting coverage. Use the study figure to check the population and case definition.",
+      "sections": [
+        [
+          "Deaths · outbreaks",
+          [
+            "age_deaths_paralytic_epidemic",
+            "age_deaths_clinical_epidemic",
+            "age_deaths_confirmed_epidemic"
+          ]
+        ],
+        [
+          "Deaths · annual",
+          [
+            "age_deaths_paralytic_year",
+            "age_deaths_clinical_year"
+          ]
+        ],
+        [
+          "Deaths · reported periods",
+          [
+            "age_deaths_clinical_period"
+          ]
+        ]
+      ]
+    },
+    "season": {
+      "title": "Cases through the year",
+      "topic": "time",
+      "related": [
+        "clinical",
+        "curves"
+      ],
+      "intro": "What part of the calendar year did studies report cases in?",
+      "key": "Months and weeks keep their calendar positions. Gaps indicate months or weeks without a plotted observation.",
+      "note": "Reports use different definitions of a week and may date cases by onset or notification. A series can cross New Year.",
+      "sections": [
+        [
+          "Cases by month",
+          [
+            "month_count_paralytic_month",
+            "month_count_clinical_month",
+            "month_count_confirmed_month"
+          ]
+        ],
+        [
+          "Cases by week",
+          [
+            "week_count_paralytic_week",
+            "week_count_clinical_week",
+            "week_count_nonparalytic_week",
+            "week_count_confirmed_week",
+            "week_count_compatible_week",
+            "week_count_discarded_afp_week",
+            "week_count_nonpolio_afp_week"
+          ]
+        ],
+        [
+          "Share of cases (%) by month",
+          [
+            "month_share_paralytic_month"
+          ]
+        ]
+      ]
+    },
+    "profiles": {
+      "title": "Cases by sex and clinical form",
+      "topic": "host",
+      "related": [
+        "clinical",
+        "distribution"
+      ],
+      "intro": "Reported cases in the groups distinguished by each study.",
+      "key": "Select a series to see the original group and count.",
+      "note": "Reports can overlap. Counts depend on population size, duration and reporting coverage. Use the study figure to check the population and case definition.",
+      "sections": [
+        [
+          "Cases by sex · outbreaks",
+          [
+            "sex_count_paralytic_epidemic",
+            "sex_count_clinical_epidemic"
+          ]
+        ],
+        [
+          "Cases by sex · reported periods",
+          [
+            "sex_count_paralytic_period",
+            "sex_count_clinical_period",
+            "sex_count_confirmed_period",
+            "sex_count_vapp_period"
+          ]
+        ],
+        [
+          "Cases by sex · annual",
+          [
+            "sex_count_paralytic_year",
+            "sex_count_clinical_year"
+          ]
+        ],
+        [
+          "Cases by clinical form · outbreaks",
+          [
+            "form_count_clinical_epidemic"
+          ]
+        ],
+        [
+          "Cases by clinical form · reported periods",
+          [
+            "form_count_clinical_period"
+          ]
+        ],
+        [
+          "Cases by clinical form · annual",
+          [
+            "form_count_clinical_year"
+          ]
+        ],
+        [
+          "Deaths by sex · outbreaks",
+          [
+            "sex_deaths_paralytic_epidemic",
+            "sex_deaths_clinical_epidemic"
+          ]
+        ]
+      ]
+    },
+    "history": {
+      "title": "Cases by vaccination history",
+      "topic": "history",
+      "related": [
+        "recipients",
+        "prior"
+      ],
+      "intro": "How were reported cases distributed across dose groups?",
+      "key": "Open groups such as 3+ keep a separate position from exact doses. A question mark means unknown.",
+      "note": "These are case distributions. The number of people receiving each dose is outside these panels.",
+      "sections": [
+        [
+          "Cases · reported periods",
+          [
+            "dose_count_confirmed_period",
+            "dose_count_vapp_period"
+          ]
+        ],
+        [
+          "Share of cases (%) · reported periods",
+          [
+            "dose_share_vapp_period"
+          ]
+        ]
+      ]
+    },
+    "types": {
+      "title": "Cases by poliovirus type",
+      "topic": "clinical",
+      "related": [
+        "distribution"
+      ],
+      "intro": "Reported case counts by virus type.",
+      "key": "Only reported types are plotted.",
+      "note": "Reports can overlap. Counts depend on population size, duration and reporting coverage. Use the study figure to check the population and case definition.",
+      "sections": [
+        [
+          "Cases · reported periods",
+          [
+            "type_count_paralytic_period",
+            "type_count_confirmed_period"
+          ]
+        ]
+      ]
+    },
+    "survey-types": {
+      "title": "Antibodies by poliovirus type",
+      "topic": "prevalence",
+      "related": [
+        "titers"
+      ],
+      "intro": "Survey results for each virus type in a reported sample.",
+      "key": "The panel headings identify the positivity threshold.",
+      "note": "Titer summaries cover the positive samples. Positivity thresholds can differ for these summaries and are shown in the selected series.",
+      "sections": [
+        [
+          "Testing positive by type",
+          [
+            "type_positive_pv_4_survey",
+            "type_positive_pv_8_survey"
+          ]
+        ],
+        [
+          "Testing negative by type",
+          [
+            "type_negative_pv_4_survey",
+            "type_negative_pv_8_survey"
+          ]
+        ],
+        [
+          "Geometric mean titer by type",
+          [
+            "type_gmt_pv_survey"
+          ]
+        ]
+      ]
+    },
+    "titer-age": {
+      "title": "Antibody titers by age",
+      "topic": "titers",
+      "related": [
+        "prevalence",
+        "ages"
+      ],
+      "intro": "Geometric mean titers among antibody-positive participants. Each doubling occupies the same distance.",
+      "key": "Dots mark age midpoints. Lines span the reported ages. Band widths vary across studies. Arrows mark open ends.",
+      "note": "The surveys used different thresholds for inclusion among positives. Read the threshold in each series label. Some published summaries cover only selected ages.",
+      "sections": [
+        [
+          "Geometric mean titer by age",
+          [
+            "age_gmt_pv1_survey",
+            "age_gmt_pv2_survey",
+            "age_gmt_pv3_survey"
+          ]
+        ]
+      ]
+    },
+    "survey-age": {
+      "title": "Other antibody thresholds by age",
+      "topic": "prevalence",
+      "related": [
+        "ages"
+      ],
+      "intro": "Survey percentages at additional reported thresholds.",
+      "key": "Dots mark age midpoints. Lines span the reported ages. Band widths vary across studies. Arrows mark open ends.",
+      "note": "Assays, sample selection and timing vary. Positivity and negativity are displayed separately.",
+      "sections": [
+        [
+          "Testing positive by age",
+          [
+            "age_positive_pv1_10_survey",
+            "age_positive_pv2_2_survey"
+          ]
+        ],
+        [
+          "Testing negative by age",
+          [
+            "age_negative_all_8_survey",
+            "age_negative_any_8_survey"
+          ]
+        ]
+      ]
+    },
+    "individual": {
+      "title": "Individual ages in case studies",
+      "topic": "individuals",
+      "related": [
+        "ages",
+        "clinical"
+      ],
+      "intro": "One dot per reported age. Each numbered row represents one study series.",
+      "key": "Select a dot to see the original record. Nearby cycles through coincident observations.",
+      "note": "These lists include selected cases. Coincident dots can represent several people. Row order has no quantitative meaning.",
+      "sections": [
+        [
+          "Individual records",
+          [
+            "strip_count_paralytic_individual",
+            "strip_count_confirmed_individual",
+            "strip_count_vapp_individual",
+            "strip_count_bulbar_or_bulbospinal_individual",
+            "strip_count_fatal_individual",
+            "strip_count_minor_illness_individual",
+            "strip_count_residual_individual",
+            "strip_count_spinal_individual",
+            "strip_count_unaffected_control_individual"
+          ]
+        ]
+      ]
+    },
+    "periods": {
+      "title": "Cases across reporting periods",
+      "topic": "residents",
+      "related": [
+        "clinical",
+        "time"
+      ],
+      "intro": "Published totals and annual averages for multi-year intervals.",
+      "key": "Lines span the reported calendar years. Dots mark their midpoints.",
+      "note": "Reports can overlap. Counts depend on population size, duration and reporting coverage. Use the study figure to check the population and case definition.",
+      "sections": [
+        [
+          "Cases · reported periods",
+          [
+            "period_count_vapp_period"
+          ]
+        ],
+        [
+          "Cases per 100,000 · annual averages",
+          [
+            "period_rate_clinical_year"
+          ]
+        ]
+      ]
+    }
+  },
+  "panels": {
+    "age_count_paralytic_epidemic": {
+      "title": "Paralytic polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_count_paralytic_period": {
+      "title": "Paralytic polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_count_paralytic_year": {
+      "title": "Paralytic polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "month_count_paralytic_month": {
+      "title": "Paralytic polio",
+      "x": "month",
+      "unit": "count"
+    },
+    "sex_count_paralytic_epidemic": {
+      "title": "Paralytic polio",
+      "x": "sex",
+      "unit": "count",
+      "labels": [
+        "Female",
+        "Male"
+      ]
+    },
+    "sex_count_paralytic_period": {
+      "title": "Paralytic polio",
+      "x": "sex",
+      "unit": "count",
+      "labels": [
+        "Female",
+        "Male"
+      ]
+    },
+    "sex_count_paralytic_year": {
+      "title": "Paralytic polio",
+      "x": "sex",
+      "unit": "count",
+      "labels": [
+        "Female",
+        "Male"
+      ]
+    },
+    "strip_count_paralytic_individual": {
+      "title": "Paralytic polio",
+      "x": "strip",
+      "unit": "count"
+    },
+    "type_count_paralytic_period": {
+      "title": "Paralytic polio",
+      "x": "type",
+      "unit": "count",
+      "labels": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "week_count_paralytic_week": {
+      "title": "Paralytic polio",
+      "x": "week",
+      "unit": "count"
+    },
+    "year_count_paralytic_year": {
+      "title": "Paralytic polio",
+      "x": "year",
+      "unit": "count"
+    },
+    "age_count_clinical_epidemic": {
+      "title": "Clinical polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_count_clinical_period": {
+      "title": "Clinical polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_count_clinical_year": {
+      "title": "Clinical polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "form_count_clinical_epidemic": {
+      "title": "Clinical polio",
+      "x": "form",
+      "unit": "count",
+      "labels": [
+        "Nonparalytic",
+        "Paralytic"
+      ]
+    },
+    "form_count_clinical_period": {
+      "title": "Clinical polio",
+      "x": "form",
+      "unit": "count",
+      "labels": [
+        "Nonparalytic",
+        "Paralytic"
+      ]
+    },
+    "form_count_clinical_year": {
+      "title": "Clinical polio",
+      "x": "form",
+      "unit": "count",
+      "labels": [
+        "Nonparalytic",
+        "Paralytic"
+      ]
+    },
+    "month_count_clinical_month": {
+      "title": "Clinical polio",
+      "x": "month",
+      "unit": "count"
+    },
+    "sex_count_clinical_epidemic": {
+      "title": "Clinical polio",
+      "x": "sex",
+      "unit": "count",
+      "labels": [
+        "Female",
+        "Male"
+      ]
+    },
+    "sex_count_clinical_period": {
+      "title": "Clinical polio",
+      "x": "sex",
+      "unit": "count",
+      "labels": [
+        "Female",
+        "Male"
+      ]
+    },
+    "sex_count_clinical_year": {
+      "title": "Clinical polio",
+      "x": "sex",
+      "unit": "count",
+      "labels": [
+        "Female",
+        "Male"
+      ]
+    },
+    "week_count_clinical_week": {
+      "title": "Clinical polio",
+      "x": "week",
+      "unit": "count"
+    },
+    "year_count_clinical_year": {
+      "title": "Clinical polio",
+      "x": "year",
+      "unit": "count"
+    },
+    "age_count_nonparalytic_epidemic": {
+      "title": "Nonparalytic polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_count_nonparalytic_year": {
+      "title": "Nonparalytic polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "week_count_nonparalytic_week": {
+      "title": "Nonparalytic polio",
+      "x": "week",
+      "unit": "count"
+    },
+    "year_count_nonparalytic_year": {
+      "title": "Nonparalytic polio",
+      "x": "year",
+      "unit": "count"
+    },
+    "age_count_confirmed_epidemic": {
+      "title": "Confirmed polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_count_confirmed_period": {
+      "title": "Confirmed polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_count_confirmed_year": {
+      "title": "Confirmed polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "dose_count_confirmed_period": {
+      "title": "Confirmed polio",
+      "x": "dose",
+      "unit": "count",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3+",
+        "Unknown"
+      ]
+    },
+    "month_count_confirmed_month": {
+      "title": "Confirmed polio",
+      "x": "month",
+      "unit": "count"
+    },
+    "sex_count_confirmed_period": {
+      "title": "Confirmed polio",
+      "x": "sex",
+      "unit": "count",
+      "labels": [
+        "Female",
+        "Male"
+      ]
+    },
+    "strip_count_confirmed_individual": {
+      "title": "Confirmed polio",
+      "x": "strip",
+      "unit": "count"
+    },
+    "type_count_confirmed_period": {
+      "title": "Confirmed polio",
+      "x": "type",
+      "unit": "count",
+      "labels": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "week_count_confirmed_week": {
+      "title": "Confirmed polio",
+      "x": "week",
+      "unit": "count"
+    },
+    "year_count_confirmed_year": {
+      "title": "Confirmed polio",
+      "x": "year",
+      "unit": "count"
+    },
+    "age_count_afp_period": {
+      "title": "Acute flaccid paralysis",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_count_afp_year": {
+      "title": "Acute flaccid paralysis",
+      "x": "age",
+      "unit": "count"
+    },
+    "year_count_afp_year": {
+      "title": "Acute flaccid paralysis",
+      "x": "year",
+      "unit": "count"
+    },
+    "week_count_compatible_week": {
+      "title": "Polio-compatible cases",
+      "x": "week",
+      "unit": "count"
+    },
+    "year_count_compatible_year": {
+      "title": "Polio-compatible cases",
+      "x": "year",
+      "unit": "count"
+    },
+    "age_count_vapp_period": {
+      "title": "Vaccine-associated paralysis",
+      "x": "age",
+      "unit": "count"
+    },
+    "dose_count_vapp_period": {
+      "title": "Vaccine-associated paralysis",
+      "x": "dose",
+      "unit": "count",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "period_count_vapp_period": {
+      "title": "Vaccine-associated paralysis",
+      "x": "period",
+      "unit": "count"
+    },
+    "sex_count_vapp_period": {
+      "title": "Vaccine-associated paralysis",
+      "x": "sex",
+      "unit": "count",
+      "labels": [
+        "Female",
+        "Male"
+      ]
+    },
+    "strip_count_vapp_individual": {
+      "title": "Vaccine-associated paralysis",
+      "x": "strip",
+      "unit": "count"
+    },
+    "year_count_vapp_year": {
+      "title": "Vaccine-associated paralysis",
+      "x": "year",
+      "unit": "count"
+    },
+    "age_count_bulbar_or_bulbospinal_epidemic": {
+      "title": "Bulbar or bulbospinal",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_count_spinal_epidemic": {
+      "title": "Spinal paralysis",
+      "x": "age",
+      "unit": "count"
+    },
+    "strip_count_bulbar_or_bulbospinal_individual": {
+      "title": "Bulbar or bulbospinal",
+      "x": "strip",
+      "unit": "count"
+    },
+    "strip_count_fatal_individual": {
+      "title": "Fatal",
+      "x": "strip",
+      "unit": "count"
+    },
+    "strip_count_minor_illness_individual": {
+      "title": "Minor illness",
+      "x": "strip",
+      "unit": "count"
+    },
+    "strip_count_residual_individual": {
+      "title": "Residual paralysis",
+      "x": "strip",
+      "unit": "count"
+    },
+    "strip_count_spinal_individual": {
+      "title": "Spinal paralysis",
+      "x": "strip",
+      "unit": "count"
+    },
+    "strip_count_unaffected_control_individual": {
+      "title": "Unaffected controls",
+      "x": "strip",
+      "unit": "count"
+    },
+    "week_count_discarded_afp_week": {
+      "title": "Discarded AFP cases",
+      "x": "week",
+      "unit": "count"
+    },
+    "week_count_nonpolio_afp_week": {
+      "title": "Non-polio AFP",
+      "x": "week",
+      "unit": "count"
+    },
+    "year_count_nonpolio_afp_year": {
+      "title": "Non-polio AFP",
+      "x": "year",
+      "unit": "count"
+    },
+    "year_count_unspecified_paralysis_year": {
+      "title": "Unspecified paralysis",
+      "x": "year",
+      "unit": "count"
+    },
+    "age_share_paralytic_epidemic": {
+      "title": "Paralytic polio",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_share_paralytic_period": {
+      "title": "Paralytic polio",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_share_paralytic_year": {
+      "title": "Paralytic polio",
+      "x": "age",
+      "unit": "percent"
+    },
+    "month_share_paralytic_month": {
+      "title": "Paralytic polio",
+      "x": "month",
+      "unit": "percent"
+    },
+    "age_share_clinical_period": {
+      "title": "Clinical polio",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_share_confirmed_epidemic": {
+      "title": "Confirmed polio",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_share_vapp_period": {
+      "title": "Vaccine-associated paralysis",
+      "x": "age",
+      "unit": "percent"
+    },
+    "dose_share_vapp_period": {
+      "title": "Vaccine-associated paralysis",
+      "x": "dose",
+      "unit": "percent",
+      "labels": [
+        "1",
+        "2"
+      ]
+    },
+    "age_rate_paralytic_epidemic": {
+      "title": "Paralytic polio",
+      "x": "age",
+      "unit": "rate"
+    },
+    "year_rate_paralytic_year": {
+      "title": "Paralytic polio",
+      "x": "year",
+      "unit": "rate"
+    },
+    "age_rate_clinical_average": {
+      "title": "Clinical polio",
+      "x": "age",
+      "unit": "rate"
+    },
+    "age_rate_clinical_epidemic": {
+      "title": "Clinical polio",
+      "x": "age",
+      "unit": "rate"
+    },
+    "period_rate_clinical_year": {
+      "title": "Clinical polio",
+      "x": "period",
+      "unit": "rate"
+    },
+    "year_rate_clinical_year": {
+      "title": "Clinical polio",
+      "x": "year",
+      "unit": "rate"
+    },
+    "year_rate_nonparalytic_year": {
+      "title": "Nonparalytic polio",
+      "x": "year",
+      "unit": "rate"
+    },
+    "age_rate_confirmed_epidemic": {
+      "title": "Confirmed polio",
+      "x": "age",
+      "unit": "rate"
+    },
+    "year_rate_afp_year": {
+      "title": "Acute flaccid paralysis",
+      "x": "year",
+      "unit": "rate"
+    },
+    "age_deaths_paralytic_epidemic": {
+      "title": "Paralytic polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_deaths_paralytic_year": {
+      "title": "Paralytic polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "sex_deaths_paralytic_epidemic": {
+      "title": "Paralytic polio",
+      "x": "sex",
+      "unit": "count",
+      "labels": [
+        "Female",
+        "Male"
+      ]
+    },
+    "year_deaths_paralytic_year": {
+      "title": "Paralytic polio",
+      "x": "year",
+      "unit": "count"
+    },
+    "age_deaths_clinical_epidemic": {
+      "title": "Clinical polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_deaths_clinical_period": {
+      "title": "Clinical polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_deaths_clinical_year": {
+      "title": "Clinical polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "sex_deaths_clinical_epidemic": {
+      "title": "Clinical polio",
+      "x": "sex",
+      "unit": "count",
+      "labels": [
+        "Female",
+        "Male"
+      ]
+    },
+    "year_deaths_clinical_year": {
+      "title": "Clinical polio",
+      "x": "year",
+      "unit": "count"
+    },
+    "age_deaths_confirmed_epidemic": {
+      "title": "Confirmed polio",
+      "x": "age",
+      "unit": "count"
+    },
+    "year_mortality_clinical_year": {
+      "title": "Clinical polio",
+      "x": "year",
+      "unit": "rate"
+    },
+    "year_cfr_paralytic_year": {
+      "title": "Paralytic polio",
+      "x": "year",
+      "unit": "percent"
+    },
+    "year_cfr_clinical_year": {
+      "title": "Clinical polio",
+      "x": "year",
+      "unit": "percent"
+    },
+    "age_positive_pv1_10_survey": {
+      "title": "Type 1 · 1:10",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_positive_pv2_2_survey": {
+      "title": "Type 2 · 1:2",
+      "x": "age",
+      "unit": "percent"
+    },
+    "type_positive_pv_4_survey": {
+      "title": "1:4",
+      "x": "type",
+      "unit": "percent",
+      "labels": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "type_positive_pv_8_survey": {
+      "title": "1:8",
+      "x": "type",
+      "unit": "percent",
+      "labels": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "age_negative_all_8_survey": {
+      "title": "All three types · 1:8",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_negative_any_8_survey": {
+      "title": "At least one type · 1:8",
+      "x": "age",
+      "unit": "percent"
+    },
+    "type_negative_pv_4_survey": {
+      "title": "1:4",
+      "x": "type",
+      "unit": "percent",
+      "labels": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "type_negative_pv_8_survey": {
+      "title": "1:8",
+      "x": "type",
+      "unit": "percent",
+      "labels": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "age_gmt_pv1_survey": {
+      "title": "Type 1",
+      "x": "age",
+      "unit": "titer"
+    },
+    "age_gmt_pv2_survey": {
+      "title": "Type 2",
+      "x": "age",
+      "unit": "titer"
+    },
+    "age_gmt_pv3_survey": {
+      "title": "Type 3",
+      "x": "age",
+      "unit": "titer"
+    },
+    "type_gmt_pv_survey": {
+      "title": "All types",
+      "x": "type",
+      "unit": "titer",
+      "labels": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  },
+  "studies": {
+    "cr_national_1954_wpv1": [
+      "Peña Chavarría · 1961",
+      "#5296db"
+    ],
+    "us_national_1961_1999_vapp": [
+      "United States · 1961–1999",
+      "#6f8e00"
+    ],
+    "thrupp": [
+      "Thrupp",
+      "#b45e80"
+    ],
+    "jp_national_1962_1973_polio_surv": [
+      "Tagaya · 1962–1973",
+      "#bc2a5f"
+    ],
+    "lac_conosur_1950_1962_sabin_plan": [
+      "Sabin · 1962",
+      "#00a0b9"
+    ],
+    "fr_national_1977_2005_vapp": [
+      "France · 1977–2005",
+      "#69656f"
+    ],
+    "global_who_surveillance_1951_1968_wpv": [
+      "Cockburn · 1970",
+      "#96822b"
+    ],
+    "ca_national_1960_2003_wpv_vapp": [
+      "Varughese · 1989",
+      "#963d97"
+    ],
+    "cis_nis_1990_1997_wpv": [
+      "Former Soviet republics · 1990–1997",
+      "#387b78"
+    ],
+    "il_national_1950_1951_wpv1": [
+      "Yekutiel · 1955",
+      "#177137"
+    ],
+    "es_national_1980_2012_vapp": [
+      "Spain · 1980–2012",
+      "#bc2a5f"
+    ],
+    "br_national_1970_1973_sero": [
+      "Brito Bastos · 1974",
+      "#5d749c"
+    ],
+    "br_saopaulo_1960_1980_wpv": [
+      "São Paulo · 1960–1980",
+      "#86475c"
+    ],
+    "es_national_1963_1988_wpv_vapp": [
+      "Nájera Morrondo · 2013",
+      "#86475c"
+    ],
+    "nl_ca_us_1978_1979_wpv1": [
+      "Netherlands, Canada & US · 1978–1979",
+      "#d65712"
+    ],
+    "cn_national_1989_1995_wpv": [
+      "China · 1989–1995",
+      "#5d749c"
+    ],
+    "cu_national_1934_1962_wpv": [
+      "Cuba · 1934–1962",
+      "#963d97"
+    ],
+    "peart": [
+      "Peart",
+      "#7954ab"
+    ],
+    "mx_sinaloa_1984_1986_wpv": [
+      "Cárdenas-Ayala · 1988",
+      "#57592d"
+    ],
+    "ni_managua_1958_1960_cox": [
+      "Managua · 1958–1960",
+      "#233b4f"
+    ],
+    "al_national_1980_1995_vapp": [
+      "Diamanti · 1998",
+      "#57592d"
+    ],
+    "in_nicobar_1947_1948_wpv": [
+      "Moses · 1948",
+      "#5296db"
+    ],
+    "gl_west_1914_1932_pre1949": [
+      "West Greenland · 1914–32",
+      "#387b78"
+    ],
+    "lac_panamericas_1940_1954_baseline": [
+      "Puffer · 1955",
+      "#986607"
+    ],
+    "mx_national_1950_1969_wpv": [
+      "Vilchis Villaseñor · 1970",
+      "#344fc3"
+    ],
+    "se_national_1905_wpv": [
+      "I. Wickman · 1907",
+      "#0257ac"
+    ],
+    "sh_national_1945_1946_wpv": [
+      "Nissen · 1947",
+      "#bc2a5f"
+    ],
+    "us_dade_1960_cox": [
+      "Erickson · 1961",
+      "#986607"
+    ],
+    "ve_national_1965_1974_wpv_opv": [
+      "Venezuela · 1965–1974",
+      "#c14846"
+    ],
+    "us_des_moines_kc_1959_wpv": [
+      "Chin · 1961",
+      "#b45e80"
+    ],
+    "cn_national_1997_2004_vdpv_surv": [
+      "Liang · 2006",
+      "#994c30"
+    ],
+    "mr_national_2008_2012_wpv": [
+      "Doumtsop · 2014",
+      "#177137"
+    ],
+    "se_national_1957_1990_ipv": [
+      "Böttiger · 1972",
+      "#994c30"
+    ],
+    "dk_national_1955_1994_ipv_opv": [
+      "von Magnus · 1955",
+      "#31734b"
+    ],
+    "eg_national_1983_1993_cvdpv2": [
+      "Yang · 2003",
+      "#c14846"
+    ],
+    "mx_coahuila_1977_wpv": [
+      "Mougrabi-Mizrahi · 1980",
+      "#6f8e00"
+    ],
+    "mx_colima_1983_1984_lameness": [
+      "Cárdenas-Ayala · 1985",
+      "#344fc3"
+    ],
+    "nl_national_1960_1978_pv2_pv3_surv": [
+      "Schaap · 1984",
+      "#783980"
+    ],
+    "olmsted": [
+      "Olmsted",
+      "#524321"
+    ],
+    "ar_national_1942_1943_pre1949": [
+      "Bayley Bustamante · 1944",
+      "#177137"
+    ],
+    "cd_national_2021_2023_cvdpv": [
+      "Mokwano · 2026",
+      "#5296db"
+    ],
+    "id_madura_2005_cvdpv1": [
+      "Estívariz · 2008",
+      "#344fc3"
+    ],
+    "br_national_1989_2023_vapp": [
+      "Brazil · 1989–2023",
+      "#00a0b9"
+    ],
+    "baltimore": [
+      "Bodian · 1954",
+      "#994c30"
+    ],
+    "nl_biblebelt_1992_1993_wpv3": [
+      "Netherlands · 1992–1993",
+      "#00a0b9"
+    ],
+    "cn_national_2001_2013_vdpv": [
+      "Wang · 2017",
+      "#d65712"
+    ],
+    "es_national_1955_1968_wpv_opv": [
+      "Spain · 1955–1968",
+      "#387b78"
+    ],
+    "fi_national_1984_1985_wpv3": [
+      "Hovi · 1986",
+      "#57592d"
+    ],
+    "ng_north_2005_2011_cvdpv2": [
+      "Nigeria · 2005–2011",
+      "#6f8e00"
+    ],
+    "ao_national_2019_2020_cvdpv2": [
+      "Morais · 2023",
+      "#7954ab"
+    ],
+    "cn_shandong_1990_1996_wpv": [
+      "Chiba · 1994",
+      "#0257ac"
+    ],
+    "td_national_2011_2012_wpv_cvdpv": [
+      "WHO · 2012",
+      "#bc2a5f"
+    ],
+    "tw_national_1982_wpv1": [
+      "Centers for Diseas… · 1983",
+      "#d65712"
+    ],
+    "cg_pointenoire_2010_wpv1": [
+      "Gregory · 2012",
+      "#233b4f"
+    ],
+    "gl_west_1952_1953_wpv1": [
+      "Fog-Poulsen · 1960",
+      "#96822b"
+    ],
+    "id_national_2005_2006_wpv1": [
+      "Soedarmo · 2009",
+      "#00a0b9"
+    ],
+    "mt_national_1942_1943_wpv1": [
+      "Agius · 1945",
+      "#69656f"
+    ],
+    "us_north_carolina_1940_1948_twins": [
+      "Herndon · 1951",
+      "#b45e80"
+    ],
+    "ye_saadah_2020_cvdpv1": [
+      "Al-Qassimi · 2022",
+      "#b45e80"
+    ],
+    "global_who_ivdpv_registry_1962_2019": [
+      "Macklin · 2020",
+      "#177137"
+    ],
+    "no_national_1965_1979_vapp": [
+      "Orstavik · 1971",
+      "#994c30"
+    ],
+    "pl_national_1981_1990_vapp_wpv": [
+      "Jarząbek · 1992",
+      "#96822b"
+    ],
+    "ye_national_2021_2022_cvdpv2": [
+      "Al-Qassimi · 2024",
+      "#524321"
+    ],
+    "br_national_1975_1989_wpv": [
+      "Biellik · 1992",
+      "#387b78"
+    ],
+    "global_who_cvdpv_surveillance_2015_2024": [
+      "Bigouette · 2023",
+      "#b45e80"
+    ],
+    "in_north_1999_2000_wpv3": [
+      "Kohler · 2003",
+      "#994c30"
+    ],
+    "jp_aomori_1949_wpv": [
+      "Kitaoka · 1951",
+      "#524321"
+    ],
+    "tj_national_2020_2021_cvdpv2": [
+      "Цвиркун ОВ · 2023",
+      "#6f8e00"
+    ],
+    "wer2015_world_2013_2015_polio": [
+      "WHO · 2015",
+      "#233b4f"
+    ],
+    "al_national_1996_wpv1": [
+      "Prevots · 1998",
+      "#177137"
+    ],
+    "br_rio_1961_1972_wpv": [
+      "Schatzmayr · 1972",
+      "#008064"
+    ],
+    "cf_national_2019_cvdpv2": [
+      "Kalthan · 2021",
+      "#00a0b9"
+    ],
+    "cr_national_1959_1960_cox": [
+      "Núñez · 1961",
+      "#6f8e00"
+    ],
+    "so_national_2013_wpv1": [
+      "Kamadjeu · 2014",
+      "#6f8e00"
+    ],
+    "cn_beijing_1989_2016_vapp": [
+      "Zhao · 2017",
+      "#d65712"
+    ],
+    "cuba": [
+      "Más Lago · 2008",
+      "#5296db"
+    ],
+    "de_west_berlin_1960_cox": [
+      "West Berlin · 1960",
+      "#233b4f"
+    ],
+    "ru_national_1998_2019_vapp": [
+      "Russia · 1998–2019",
+      "#177137"
+    ],
+    "br_saopaulo_1998_sero": [
+      "Kiffer · 2002",
+      "#524321"
+    ],
+    "br_saopaulo_1999_2005_sero": [
+      "Luchs · 2010",
+      "#00a0b9"
+    ],
+    "dk_national_1934_wpv": [
+      "Jensen · 1935",
+      "#69656f"
+    ],
+    "it_national_2019_adolescent_adult_sero": [
+      "Lupi · 2019",
+      "#5296db"
+    ],
+    "na_national_2006_wpv1": [
+      "Namibia · 2006",
+      "#5296db"
+    ],
+    "au_southaustralia_1947_1948_wpv": [
+      "Southcott · 1953",
+      "#6f8e00"
+    ],
+    "cg_tj_2010_wpv1": [
+      "Blake · 2014",
+      "#524321"
+    ],
+    "do_ht_hispaniola_2000_2001_cvdpv1": [
+      "Kew · 2002",
+      "#69656f"
+    ],
+    "il_national_1961_wpv1": [
+      "Yofe · 1962",
+      "#6f8e00"
+    ],
+    "in_up_bihar_1997_2007_wpv": [
+      "India · 1997–2007",
+      "#704cc1"
+    ],
+    "cn_national_2001_2010_afp_vapp": [
+      "China · 2001–10",
+      "#6f8e00"
+    ],
+    "no_national_1950_1954_wpv": [
+      "Holst · 1952",
+      "#704cc1"
+    ],
+    "sy_deirezzor_2017_2018_cvdpv2": [
+      "Mbaeyi · 2018",
+      "#344fc3"
+    ],
+    "sy_iq_2013_2015_wpv1": [
+      "Mbaeyi · 2017",
+      "#6f8e00"
+    ],
+    "af_ao_cd_et_ng_2000_2001_wpv": [
+      "CDC · 2001",
+      "#524321"
+    ],
+    "pk_af_national_2001_2011_wpv": [
+      "O'Reilly · 2012",
+      "#d65712"
+    ],
+    "jp_national_2012_2023_ipv_surv": [
+      "NIID · 2016",
+      "#177137"
+    ],
+    "pg_national_2018_cvdpv1": [
+      "Bauri · 2019",
+      "#00a0b9"
+    ],
+    "br_saopaulo_2016_2018_hcw_sero": [
+      "Moraes · 2021",
+      "#5296db"
+    ],
+    "cn_8plads_2012_2014_vapp": [
+      "China · 8 provinces",
+      "#d65712"
+    ],
+    "cn_sichuan_2011_2012_cvdpv2": [
+      "Yan · 2014",
+      "#233b4f"
+    ],
+    "global_who_vapp_enquiry_1970_1984": [
+      "Esteves · 1988",
+      "#5296db"
+    ],
+    "ir_national_1995_2008_ivapp": [
+      "Shahmahmoodi · 2010",
+      "#963d97"
+    ],
+    "mg_south_2001_2005_cvdpv2": [
+      "Rakoto-Andrianariv… · 2008",
+      "#6f8e00"
+    ],
+    "mx_4cities_1959_1960_sabin": [
+      "Ramos Álvarez · 1961",
+      "#963d97"
+    ],
+    "pl_national_1968_usol_pv3": [
+      "Poland · 1968",
+      "#0257ac"
+    ],
+    "gb_england_wales_1949_provocation": [
+      "Hill · 1950",
+      "#6f8e00"
+    ],
+    "gl_angmagssalik1925_pre1949": [
+      "East Greenland · 1925",
+      "#d65712"
+    ],
+    "it_apulia_2018_2022_opv_ipv_sero": [
+      "Larocca · 2022",
+      "#bc2a5f"
+    ],
+    "tajik": [
+      "CDC · 2010",
+      "#d65712"
+    ],
+    "cn_guizhou_2004_cvdpv1": [
+      "Liang · 2006",
+      "#963d97"
+    ],
+    "cs_national_1958_1961_sabin": [
+      "Žáček · 1962",
+      "#d65712"
+    ],
+    "it_national_1982_1983_sero": [
+      "Santoro · 1984",
+      "#d65712"
+    ],
+    "om_national_1988_1989_wpv1": [
+      "Sutter · 1992",
+      "#00a0b9"
+    ],
+    "us_minnesota_1958_cox": [
+      "Barr · 1959",
+      "#5296db"
+    ],
+    "winston": [
+      "Melnick · 1953",
+      "#00a0b9"
+    ]
+  }
+}

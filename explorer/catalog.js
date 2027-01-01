@@ -208,7 +208,7 @@ function figures(index) {
   return (
     crumb("Figures") +
     `<h1>All figures</h1><p class="intro">${n.toLocaleString("en-US")} study series and ${Object.keys(pages).length + Object.keys(cloudPages).length} comparisons covering ${data.coverage.studies} studies.</p>
- <h2>Across studies</h2>${cloudEntries()}
+ <h2>Across studies</h2><div class="comparisonIndex">${cloudEntries()}</div>
  ${figureForm()}<div class="links"><a href="#series">Browse all plots</a><a href="#coverage">Graphical coverage</a><a href="#charts">Study directory</a></div>
  <details class="comparisons"><summary>Browse by measurement</summary>${entries(topics)
    .map(([key, topic]) => {
@@ -229,7 +229,7 @@ function figures(index) {
 function landscape() {
   const groups = [...new Set(Object.values(topics).map((t) => t.group))];
   return `<div class="home"><div class="eyebrow">Historical evidence</div><h1>What did polio studies measure?</h1>
- ${searchForm()}<div class="links"><a href="#compare/incidence">Annual incidence by age</a><a href="#compare/antibodies">Antibodies by age</a></div><div class="links"><a href="#figures">All figures</a> <a href="#series">Browse plots</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
+ ${searchForm()}<div class="links"><a href="#compare">Compare studies →</a><a href="#compare/incidence">Annual incidence by age</a><a href="#compare/antibodies">Antibodies by age</a></div><div class="links"><a href="#figures">All figures</a> <a href="#series">Browse plots</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
  <div class="columns">${groups
    .map(
      (g) =>

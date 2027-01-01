@@ -544,6 +544,7 @@ function route() {
   let content;
   const comparing = name === "compare" && Object.hasOwn(cloudPages, id);
   if (comparing) content = cloudPage(id);
+  else if (name === "compare") content = comparisonIndex();
   else if (page) content = measure(page);
   else if (name === "study" && Object.hasOwn(studies, id)) {
     const p = find(key);

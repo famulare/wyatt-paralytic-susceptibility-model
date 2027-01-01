@@ -505,6 +505,8 @@ if __name__ == "__main__":
         + "\n"
         + (HERE / "catalog.js").read_text()
         + "\n"
+        + (HERE / "comparison-axes.js").read_text()
+        + "\n"
         + (HERE / "clouds.js").read_text()
         + "\n"
         + (HERE / "app.js").read_text(),
