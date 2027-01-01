@@ -78,11 +78,42 @@ def check(page):
     page.locator("#pointRecord").tap()
     expect(page.locator("#sourceRow")).not_to_contain_text("sex male")
 
+    def check_colors():
+        assert page.evaluate("""() => {
+          const seen = new Map();
+          return [...document.querySelectorAll(".cloudGrid article")].every(a => {
+            const buttons = [...a.querySelectorAll("[data-study]")];
+            const groups = [...a.querySelectorAll("g[data-study-key]")];
+            const colors = new Set();
+            for (const g of groups) {
+              const k = g.dataset.studyKey, color = getComputedStyle(g).color;
+              const button = buttons.find(b => b.dataset.study === k);
+              if (!button || getComputedStyle(button, "::before").backgroundColor !== color ||
+                  (seen.has(k) && seen.get(k) !== color)) return false;
+              seen.set(k, color);
+              colors.add(color);
+            }
+            return buttons.length > 0 && colors.size === buttons.length;
+          });
+        }""")
+
     # Full clouds stay in place during selection. Exact study point round trips.
     page.goto(URL + "#home")
     page.locator('a[href="#compare/antibodies"]').first.tap()
     expect(page.locator(".cloudGrid circle")).to_have_count(1166)
+    check_colors()
+    page.locator('[data-study="portugal"]').first.tap()
+    expect(page.locator(".emphasis")).to_have_count(50)
+    expect(page.locator(".cloudRead")).to_contain_text("Portugal")
+    page.locator(".cloudRead [data-clear]").tap()
+    expect(page.locator(".emphasis")).to_have_count(0)
     page.locator(".clouds select").select_option("series-1938a6744faefd")
+    page.locator('[data-mode="single"]').tap()
+    expect(page.locator(".studyKey").first).to_be_hidden()
+    expect(page.locator(".cloudGrid .selected")).to_have_count(6)
+    page.locator('[data-mode="study"]').tap()
+    expect(page.locator(".studyKey").first).to_be_visible()
+    page.locator(".cloudGrid .target").scroll_into_view_if_needed()
     expect(page.locator(".cloudGrid .selected")).to_have_count(6)
     page.get_by_role("button", name="Next age", exact=True).tap()
     target = page.locator(".cloudRead a")
@@ -100,6 +131,7 @@ def check(page):
     page.goto(URL + "#topic/residents")
     page.locator('a[href="#compare/incidence"]').tap()
     expect(page.locator(".cloudGrid circle")).to_have_count(819)
+    check_colors()
     assert page.evaluate("""() => Array.from(document.querySelectorAll('.cloudGrid circle')).every(
         c=>+c.getAttribute('cy')>=0 && +c.getAttribute('cy')<=234 &&
         +c.getAttribute('cx')<=c.ownerSVGElement.clientWidth)""")

@@ -27,6 +27,8 @@ Try searching for **Bodian household**, opening the publication, and following t
 
 [Annual incidence](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#compare/incidence) and [antibody surveys](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#compare/antibodies) share the existing study figures’ points. Open a comparison from Measurements, All figures, a relevant topic or an included study figure. Tap a dot or choose a series. Nearby cycles through overlapping observations. The age buttons move within the selected series. Study figure opens the exact point and Compare across studies returns to it.
 
+**Color by** defaults to Study. Each panel lists its contributing studies. Select a legend name to highlight all series from that study across the page. Select it again or choose Clear to reset. A dot selects only the linked sample. Single color restores the original cloud. The mode lasts until reload. New comparisons should add short study labels and stable colors to `studyInk` in [clouds.js](clouds.js). The mobile checks verify that the legend matches the plotted groups and colors are distinct within each panel.
+
 The first review covered 421 age series in nine batches. It considered annual rates per 100,000 in the combined clinical and paralytic series, plus survey percentages in the serology series with a named plotted field. Earlier hand-built comparisons and other figure classes remain separately accessible.
 
 | View | Studies | Sources | Series | Plotted values |

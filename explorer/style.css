@@ -904,3 +904,31 @@ dd {
 .cloudRead button[data-step] { font-size: 22px; }
 .cloudRead button:disabled { opacity: .4; }
 .clouds { padding-bottom: 16px; }
+.cloudTools, .colorMode, .studyKey {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.cloudTools { gap: 10px 22px; }
+.colorMode { gap: 4px; font-size: 14px; color: var(--muted); }
+.colorMode button { padding: 7px 12px; border: 1px solid var(--rule); }
+.colorMode button:first-child { margin-left: 6px; }
+.colorMode button[aria-pressed="true"] { color: white; background: var(--ink); border-color: var(--ink); }
+.studyKey { gap: 0 16px; margin-top: 7px; }
+.studyKey button { padding: 6px 0; font-size: 14px; color: var(--ink); }
+.studyKey button::before, .readSwatch {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--study);
+  margin-right: 6px;
+}
+.clouds:not(.byStudy) :is(.studyKey, .readSwatch) { display: none; }
+.byStudy .cloudGrid g { color: var(--study); }
+.byStudy .cloudGrid g:not(.selected) circle { opacity: .74; }
+.byStudy .cloudGrid g:not(.selected) path { opacity: .35; }
+.studyFocus .studyKey [aria-pressed="true"] { text-decoration: underline 2px; text-underline-offset: 4px; }
+.studyFocus .cloudGrid g:not(.emphasis) { opacity: .15; }
+.studyFocus .cloudGrid g.emphasis circle { opacity: 1; r: 4px; }
