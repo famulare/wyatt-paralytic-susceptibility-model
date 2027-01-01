@@ -393,6 +393,7 @@ function studyPage(k, p, t, source) {
    .join("")}</section>`
      : ""
  }
+ <section id="studyPlots"></section>
  ${archive(k, t, source)}
  <section class="section"><h2>Linked publications</h2>
  ${(pubs.length ? pubs : Object.keys(studies[k].links).map((s) => papers[s]))
@@ -551,6 +552,8 @@ function route() {
       t = null;
     content = studyPage(id, p?.study === id ? p : null, t, source);
   } else if (["studies", "papers", "all"].includes(name)) content = directory(name, id);
+  else if (name === "coverage") content = coveragePage();
+  else if (name === "charts") content = chartDirectory(id);
   else if (name === "figures") content = figures();
   else if (name === "topic" && Object.hasOwn(topics, id)) content = topicPage(id, key);
   else if (name === "paper" && Object.hasOwn(papers, id)) content = paperPage(id);
@@ -560,7 +563,10 @@ function route() {
   document.title = main.querySelector("h1").textContent + " · Polio evidence explorer";
   main.focus({ preventScroll: true });
   window.scrollTo(0, 0);
-  if (name === "study" && t && Object.hasOwn(studies, id)) loadRows(id, t, source, index);
+  if (name === "study" && Object.hasOwn(studies, id)) {
+    mountPlots(id, t, t ? source : null);
+    if (t) loadRows(id, t, source, index);
+  }
   if (page) {
     main.querySelectorAll("article").forEach(draw);
     inspect();

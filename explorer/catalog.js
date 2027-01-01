@@ -20,7 +20,7 @@ document.addEventListener("submit", (e) => {
 function figures() {
   return (
     crumb("Figures") +
-    "<h1>All figures</h1>" +
+    '<h1>All figures</h1><a class="entry" href="#charts">Browse figures by study</a><a class="entry" href="#coverage">Graphical coverage</a><h2>Selected comparisons</h2>' +
     Object.keys(pages)
       .map((k) => entry(k, pages[k][1]))
       .join("")
@@ -29,7 +29,7 @@ function figures() {
 function landscape() {
   const groups = [...new Set(Object.values(topics).map((t) => t.group))];
   return `<div class="home"><div class="eyebrow">Historical evidence</div><h1>What did polio studies measure?</h1>
- ${searchForm()}<div class="links"><a href="#figures">All figures</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
+ ${searchForm()}<div class="links"><a href="#figures">All figures</a> <a href="#charts">Study figures</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
  <div class="columns">${groups
    .map(
      (g) =>
@@ -58,6 +58,7 @@ const rowLink = (k, t, s = "") => `#study/${enc(k)}/rows/${t}/${enc(s)}`;
 function studyItem(k, t = "") {
   const u = studies[k],
     [name, years] = u.info;
+  const graphical = t ? u.plotTags?.includes(t) : u.plots;
   const authors = Object.keys(u.links)
     .filter((s) => !t || u.links[s].topics[t])
     .map((s) => {
@@ -65,7 +66,7 @@ function studyItem(k, t = "") {
         name = p.authors_year || s;
       return name.length > 42 && name.includes(",") ? name.split(",")[0] + " et al. (" + p.year + ")" : name;
     });
-  return `<a class="entry" href="${t ? rowLink(k, t) : "#study/" + enc(k)}"><span>${esc(name)}<small>${esc(authors.slice(0, 2).join(" · "))}${authors.length > 2 ? " + " + (authors.length - 2) : ""} ${!extracted(u) ? " · Catalog only" : ""}</small></span></a>`;
+  return `<a class="entry" href="${t ? rowLink(k, t) : "#study/" + enc(k)}"><span>${esc(name)}<small>${esc(authors.slice(0, 2).join(" · "))}${authors.length > 2 ? " + " + (authors.length - 2) : ""} ${graphical ? " · Figures" : ""} ${!extracted(u) ? " · Catalog only" : ""}</small></span></a>`;
 }
 function paperItem(s) {
   return `<a class="entry" href="#paper/${enc(s)}"><span>${esc(papers[s].authors_year)}<small>${esc(papers[s].title_original)}</small></span></a>`;
@@ -85,6 +86,9 @@ function directory(kind, index) {
 function topicPage(t, index) {
   const { title, group, charts } = topics[t];
   const keys = Object.keys(studies).filter((k) => Object.values(studies[k].links).some((b) => b.topics[t]));
+  keys.sort(
+    (a, b) => Number(!!studies[b].plotTags?.includes(t)) - Number(!!studies[a].plotTags?.includes(t)),
+  );
   return (
     crumb(esc(group)) +
     `<h1>${esc(title)}</h1>
@@ -197,7 +201,19 @@ const labels = {
   obs_year_start: "Start",
   obs_year_end: "End",
 };
-function record([source, table, , values], k) {
+function record(row, k, block) {
+  const [source, table, , values] = row;
+  const index = block?.indexOf(row);
+  const jumps = block
+    ? (studies[k].plots || [])
+        .map((p) => {
+          const i = p.points.findIndex(([n], j) => n === index || p.also?.[j] === index);
+          return i < 0
+            ? ""
+            : `<a class="jump" href="#study/${enc(k)}/${p.id}/${i + 1}">See in ${esc(cleanLabel(p.title))}</a>`;
+        })
+        .join("")
+    : "";
   const r = Object.fromEntries(data.fields[table].map((f, i) => [f, values[i]]));
   const place = studies[k].links[source].places[r.setting_id];
   const years = [...new Set(place.slice(2).filter(Boolean))].join("–");
@@ -222,6 +238,7 @@ function record([source, table, , values], k) {
     .map((v) => " · " + esc(v))
     .join("")}</div>
  <dl>${summary.map(field).join("")}</dl>
+ ${jumps}
  ${figures.map((p) => `<a class="jump" href="#${pageFor(p)}/${slug(p)}">See in ${pages[pageFor(p)][0]} →</a>`).join("")}
  ${r.denominator_type === "estimated_infections" && r.notes ? `<p class="note">${esc(r.notes)}</p>` : ""}
  <details><summary>Record details</summary><dl>${parts
@@ -242,15 +259,13 @@ async function loadRows(k, t, s, index) {
       document.getElementById("records").scrollIntoView();
       return;
     }
-    const bytes = Uint8Array.from(atob(u.block), (c) => c.charCodeAt(0));
-    const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
-    const rows = (await new Response(stream).json()).filter(
-      ([source, , tags]) => (!s || s === source) && tags.includes(t),
-    );
+    const block = await studyRows(k);
+    const rows = block.filter(([source, , tags]) => (!s || s === source) && tags.includes(t));
     box.innerHTML =
       `<div class="links"><a href="#study/${enc(k)}">↑ ${esc(u.info[0])}</a></div><p class="note">${rows.length.toLocaleString()} records · Values as cataloged. Source groups can overlap.</p>` +
-      list(rows, (r) => record(r, k), rowLink(k, t, s), index, 20);
-    if (box.isConnected) document.getElementById("records").scrollIntoView();
+      list(rows, (r) => record(r, k, block), rowLink(k, t, s), index, 20);
+    if (box.isConnected && (index || !document.querySelector("#plotContent")))
+      document.getElementById("records").scrollIntoView();
   } catch (e) {
     box.textContent = "Could not open this table. Try a current browser with gzip support.";
     console.error(e);

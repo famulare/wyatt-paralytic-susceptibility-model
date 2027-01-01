@@ -23,6 +23,16 @@ The landscape links 28 topics to 481 evidence units and 837 publications through
 
 Try searching for **Bodian household**, opening the publication, and following the two links to household contacts. Each leads to the corresponding local records. A plotted record links back to the highlighted figure. On phones, open Record details to see provenance and identifiers. The cards show database values, including derived fields. Consult the original table when interpreting a particular rate.
 
+## Study figures
+
+Open **All figures** and choose **Browse figures by study**. Each study shows one source series at a time. Use the menu or Previous and Next, tap the figure or use the arrow keys to inspect a point, then choose View record. Series link opens the selected observation. The link uses the series identity and position in this release. Reordering or re-extracting a series may change the position. Record identifiers remain in the expanded card.
+
+The [graphical coverage inventory](../inventory/graphical-coverage.md) counts plotted records and summarizes the remaining work. See [schema gaps](../inventory/graphical-notes.md) for interpretation. The site also includes the summary under All figures.
+
+[Study rules](study-series.json) and [graphics.py](graphics.py) group digitized marks by source, evidence unit, setting, figure, panel, series, class, representation and both axis descriptions. Bars start at zero. Dots preserve the extracted coordinates without interpolating a curve. Category spacing follows point order. Labels flag approximate digitization. The browser recreates individual series from the extraction. It does not reconstruct the full page layout, original axis limits, breaks, or artwork. The series have undergone structural checks rather than a new visual audit of every paper.
+
+Selected table panels use the existing compiled age intervals and printed fields. Finite groups get midpoint dots and support lines. Open tails sit apart. Bombay shows reported case shares, France shows notifications and deaths, and Dutch national tables show clinical counts. A group with unresolved origin on a selected value stays off the chart. Santoro Table 3 separates antibody prevalence from positive-only geometric mean titers, with a log₂ scale for GMT. No pooled rates or reconstructed age bins are added.
+
 ## Cross-study comparisons
 
 - **Antibodies in Portugal** (`#portugal`) pairs 2002 and 2015–16 estimates in the three shared childhood bands. The reports belong to the same evidence unit. The survey years identify separate samples. Select a value to find it in the wider survey comparison.
@@ -39,7 +49,7 @@ Hover or focus to inspect one observation. Tap, click or press Enter to select t
 
 ## Scope and display decisions
 
-The 12 chart pages show 479 distinct source fields from 15 publications across 13 evidence units. There are 524 appearances in 23 panels including totals. Twelve Portuguese observations and twenty historical attack rates each appear in two views. [build.py](build.py) selects the records from the compiled atlas. [app.js](app.js) defines panels, labels and highlighting. The source ID and evidence unit must agree. Linked papers alone never supply a match between points.
+The 12 curated chart pages show 479 distinct source fields from 15 publications across 13 evidence units. There are 524 appearances in 23 panels including totals. Twelve Portuguese observations and twenty historical attack rates each appear in two views. [build.py](build.py) selects the records from the compiled atlas. [app.js](app.js) defines panels, labels and highlighting. The source ID and evidence unit must agree. Linked papers alone never supply a match between points.
 
 | Source | Display choice |
 | --- | --- |

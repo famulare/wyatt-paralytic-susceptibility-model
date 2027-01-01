@@ -1,0 +1,54 @@
+{
+  "classes": [
+    "epidemic_curve_cases",
+    "secular_time_series",
+    "age_attack_rate_or_case_share",
+    "age_serology_or_gmt_curve",
+    "paired_titer_scatter"
+  ],
+  "units": [
+    "count",
+    "cases",
+    "percent",
+    "reciprocal_titer",
+    "log10_reciprocal_titer",
+    "log2_titer",
+    "per_100000",
+    "cases per 100000 population",
+    "cases_per_100k",
+    "per_10000",
+    "per 100000 children",
+    "per 100,000",
+    "per 100000",
+    "cases_per_100000"
+  ],
+  "fields": {
+    "cases_n": "count",
+    "deaths_n": "count",
+    "case_share_pct": "percent",
+    "reported_pct": "percent",
+    "gmt": "reciprocal_titer"
+  },
+  "age": {
+    "bombay": {
+      "strata": ["obs_year_start", "sex_stratum", "clinical_endpoint"],
+      "fields": { "case_share_pct": "Share of paralytic cases" }
+    },
+    "france_mortality": {
+      "strata": ["obs_year_start", "obs_year_end", "sex_stratum"],
+      "fields": { "deaths_n": "Deaths by age" }
+    },
+    "france_notifications": {
+      "strata": ["obs_year_start", "obs_year_end", "sex_stratum"],
+      "fields": { "cases_n": "Notifications by age" }
+    },
+    "kalwij_national": {
+      "strata": ["obs_year_start", "sex_stratum"],
+      "fields": { "cases_n": "Clinical cases by age" }
+    },
+    "santoro": {
+      "strata": ["serotype_tested", "cutoff_titer"],
+      "fields": { "reported_pct": "Antibody prevalence", "gmt": "Geometric mean titer among positives" }
+    }
+  }
+}

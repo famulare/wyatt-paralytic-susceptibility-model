@@ -6,13 +6,15 @@ from base64 import b64encode
 from collections import defaultdict
 from pathlib import Path
 
+from graphics import compile_graphics
+
 # The first field identifies the record. Empty projections are citation-only.
 FIELDS = {
     "human_clinical_rates": "obs_id age_label_raw clinical_endpoint sex_stratum cases_n deaths_n denominator_type denominator_value reported_pct case_share_pct reported_rate_per_100k serotype_stratum vapp_exposure_class dose_stratum obs_year_start obs_year_end partition_axis parent_obs_id value_provenance notes",
     "human_serology": "sero_id age_label_raw metric_type serotype_tested n_event n_tested reported_pct gmt cutoff_titer subcohort_label obs_year_start obs_year_end timing_relative_to_outbreak value_provenance",
     "human_cofactors_and_ve": "exp_id cofactor_domain stratum_label clinical_endpoint contrast_design cases_exposed n_exposed_or_controls cases_unexposed n_unexposed_or_controls reported_effect_measure reported_effect_value ci95_lo ci95_hi age_min_yr age_max_yr serotype_stratum obs_year_start obs_year_end value_provenance",
     "case_line_lists": "case_id age_label_raw age_yr sex_stratum clinical_endpoint residual_outcome vapp_exposure_class",
-    "digitized_figure_points": "fig_pt_id series_label x_label_raw x_variable x_value x_unit y_variable y_value y_unit y_lower y_upper figure_class figure_id panel_id point_order representation_type value_provenance",
+    "digitized_figure_points": "fig_pt_id series_label x_label_raw x_variable x_value x_unit x_scale y_variable y_scale y_value y_unit y_lower y_upper figure_class figure_id panel_id point_order representation_type value_provenance",
     "virological_surveillance_and_shedding": "viro_id metric_type age_label_raw specimen_type n_positive n_tested reported_pct shedding_duration_days obs_year_start obs_year_end value_provenance",
     "animal_and_molecular_phenotypes": "",
     "vaccine_formulations": "",
@@ -110,3 +112,4 @@ def compile_catalog(db, data):
         topics={k: {a: b for a, b in v.items() if a != "match"} for k, v in TOPICS.items()},
         fields=fields,
     )
+    return compile_graphics(db, data, blocks, fields)

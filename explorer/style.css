@@ -612,3 +612,110 @@ dd {
   display: block;
   padding: 6px 0;
 }
+.studyPlots {
+  max-width: 780px;
+  scroll-margin: 12px;
+}
+.plotSwitch,
+.plotSwitch > div,
+.readout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.plotSwitch h2 {
+  margin: 0;
+}
+.plotSwitch button,
+.readout button {
+  min-height: 44px;
+  min-width: 44px;
+}
+.studyPlots button:disabled {
+  color: var(--muted);
+  opacity: 0.6;
+  cursor: default;
+}
+.studyPlots select {
+  font: inherit;
+  color: var(--ink);
+  padding: 9px 5px;
+  background: white;
+  width: 100%;
+  border: 1px solid var(--axis);
+  border-radius: 3px;
+  margin: 10px 0;
+}
+.studyPlots h3 {
+  margin: 14px 0 6px;
+}
+.studyPlots svg {
+  display: block;
+  width: 100%;
+  height: 232px;
+  fill: var(--series-1);
+  cursor: crosshair;
+}
+.studyPlots text {
+  fill: var(--muted);
+  font-size: 12px;
+}
+.plotUnit,
+.plotX {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 8px;
+}
+.plotX {
+  text-align: center;
+  margin: 0 0 12px;
+}
+.readout {
+  background: var(--paper);
+  flex-wrap: nowrap;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.readout button {
+  font-size: 24px;
+}
+.studyPlots .links button {
+  text-decoration: underline;
+}
+#plotContent .byline {
+  margin-top: 10px;
+}
+.coverage {
+  max-width: 740px;
+}
+.coverageLine,
+.coverageBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0;
+}
+.coverageLine small {
+  display: block;
+  color: var(--muted);
+}
+.coverageLine b {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+.coverageLine i {
+  flex: 0 0 14px;
+  height: 14px;
+}
+.coverageBar {
+  gap: 0;
+}
+.coverageBar span {
+  height: 18px;
+}
+.coverage summary {
+  font-size: 16px;
+  padding: 8px 0;
+}

@@ -86,6 +86,55 @@ class Prototype(unittest.TestCase):
         self.assertEqual((counts["models"], counts["products"]), (675, 284))
         self.assertEqual(counts["human_clinical_rates"], 21680)
 
+    def test_study_plots(self):
+        seen = {(p["table"], p["key"]) for p in self.rows}
+        self.assertEqual(len(seen), 417)
+        units = {p["study"] for p in self.rows}
+        series = set()
+        for k, u in self.data["studies"].items():
+            if "plots" not in u:
+                continue
+            units.add(k)
+            block = json.loads(gzip.decompress(b64decode(u["block"])))
+            for plot in u["plots"]:
+                self.assertNotIn(plot["id"], series)
+                series.add(plot["id"])
+                self.assertTrue(set(plot["tags"]) <= self.data["topics"].keys())
+                if plot["marks"] == "bars":
+                    self.assertEqual(plot["yscale"], "linear")
+                for j, (i, x, y, label) in enumerate(plot["points"]):
+                    source, table, _tags, values = block[i]
+                    self.assertEqual(source, plot["source"])
+                    seen.add((table, values[0]))
+                    fields = dict(zip(self.data["fields"][table], values, strict=True))
+                    if plot["yscale"].startswith("log"):
+                        self.assertGreater(y, 0)
+                    if table == "digitized_figure_points":
+                        self.assertEqual(
+                            (x, y, label), (fields["x_value"], fields["y_value"], fields["x_label_raw"])
+                        )
+                        self.assertEqual(
+                            (plot["xscale"], plot["yscale"]), (fields["x_scale"], fields["y_scale"])
+                        )
+                        if "also" in plot:
+                            other = block[plot["also"][j]]
+                            self.assertEqual(other[0], source)
+                            self.assertEqual(other[3][self.data["fields"][other[1]].index("cases_n")], y)
+                    else:
+                        self.assertEqual(label, fields["age_label_raw"])
+                        self.assertIn(
+                            y,
+                            [
+                                fields.get(f)
+                                for f in ("gmt", "reported_pct", "case_share_pct", "cases_n", "deaths_n")
+                            ],
+                        )
+        coverage = self.data["coverage"]
+        self.assertEqual(len(units), coverage["studies"])
+        self.assertEqual(len(series), 545)
+        self.assertEqual(len(seen), sum(r["Charted"] for r in coverage["summary"].values()))
+        self.assertEqual(sum(sum(r.values()) for r in coverage["summary"].values()), 65383)
+
     def test_clinical_bases(self):
         self.assertNotIn(("cfr", "peart_t2_50_54"), self.index)
         self.assertEqual(self.index["mortality", "peart_t2_50_54"]["value"], 0)

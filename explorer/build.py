@@ -7,6 +7,7 @@ from math import isclose
 from pathlib import Path
 
 from catalog import compile_catalog
+from graphics import write_inventory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -420,7 +421,7 @@ def ratios(db):
                 yield point
 
 
-def extract(db):
+def extract(db, inventory=False):
     db.row_factory = sqlite3.Row
     points = []
     for table, key in [("human_clinical_rates", "obs_id"), ("human_serology", "sero_id")]:
@@ -488,16 +489,23 @@ def extract(db):
         assert {p["source"] for p in rows} <= {p["source_id"] for p in pubs}
         studies[slug] = {"info": info, "pubs": pubs}
     data = {"studies": studies, "points": points}
-    compile_catalog(db, data)
+    counts = compile_catalog(db, data)
+    if inventory:
+        write_inventory(counts, data, ROOT / "inventory")
     return data
 
 
 if __name__ == "__main__":
     with closing(sqlite3.connect(f"file:{OUT.parent}/polio_atlas.sqlite?mode=ro", uri=True)) as db:
-        data = extract(db)
+        data = extract(db, inventory=True)
     html = (HERE / "index.html").read_text()
     html = html.replace("/*CSS*/", (HERE / "style.css").read_text()).replace(
-        "/*JS*/", (HERE / "catalog.js").read_text() + "\n" + (HERE / "app.js").read_text()
+        "/*JS*/",
+        (HERE / "plots.js").read_text()
+        + "\n"
+        + (HERE / "catalog.js").read_text()
+        + "\n"
+        + (HERE / "app.js").read_text(),
     )
     OUT.write_text(html.replace("/*DATA*/", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
     print(OUT, len(data["points"]), "values")
