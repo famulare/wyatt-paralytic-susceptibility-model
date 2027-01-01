@@ -83,6 +83,51 @@ def table_state(r, values):
     return "Candidate", "review table series"
 
 
+def label_categories(charts):
+    """Expose axis roles without changing point order or existing series identifiers."""
+    categorical = [p for plots in charts.values() for p in plots if "category" in p]
+    for p in categorical:
+        c = p["category"]
+        # Put distinguishing information before the long outcome in narrow menus.
+        context = [v for v in (c["panel"], c["series"]) if v and v not in ("main", "single", p["title"])]
+        p["context"] = " · ".join(dict.fromkeys(context))
+    for spec in RULES.get("panel_axes", []):
+        for label, measure in spec["measures"].items():
+            group = [
+                p
+                for p in categorical
+                if p["source"] == spec["source"]
+                and p["category"]["figure"] == spec["figure"]
+                and p["category"]["series"] == label
+            ]
+            if (
+                len(group) != len(spec["panels"])
+                or {p["category"]["panel"] for p in group} != set(spec["panels"])
+                or len({(p["setting"], p["x"], p["y"], p["yscale"], p["marks"]) for p in group}) != 1
+            ):
+                raise ValueError(f"Check panel scope for {label}")
+            group.sort(key=lambda p: spec["panels"].index(p["category"]["panel"]))
+            for p in group:
+                if (
+                    p["category"]["variable"] != spec["variable"]
+                    or p["title"] != measure["variable"]
+                    or p["y"] != "percent"
+                    or [row[3] for row in p["points"]] != spec["labels"]
+                ):
+                    raise ValueError(f"Check panel coordinates for {label}")
+                p.update(
+                    title=measure["title"],
+                    context=p["category"]["panel"],
+                    sub=spec["caption"] + " · " + p["sub"].split(" · ")[-1],
+                    note=measure["note"],
+                    breakdown={
+                        "axis": spec["axis"],
+                        "panel": spec["panel"],
+                        "peers": [q["id"] for q in group],
+                    },
+                )
+
+
 def compile_graphics(db, data, blocks, fields):
     # Every point index refers to the same immutable per-study card array.
     positions = {}
@@ -177,6 +222,13 @@ def compile_graphics(db, data, blocks, fields):
             [(a["x_value"], a["y_value"], a["x_label_raw"]) for a in rows],
         )
 
+        if r["x_scale"] == "categorical_ordered":
+            charts[positions[keys[0]][0]][-1]["category"] = {
+                "figure": r["figure_id"],
+                "panel": r["panel_id"],
+                "series": r["series_label"],
+                "variable": r["x_variable"],
+            }
         if keys[0][1] in twins:
             k = positions[keys[0]][0]
             plot = charts[k][-1]
@@ -341,6 +393,7 @@ def compile_graphics(db, data, blocks, fields):
             if t == table:
                 actual[eu, s] += n
         assert expected == actual
+    label_categories(charts)
     for k, plots in charts.items():
         study = data["studies"][k]
         study["plots"] = plots

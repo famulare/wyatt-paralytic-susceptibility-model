@@ -22,7 +22,7 @@ function figures(index) {
   const n = keys.reduce((a, k) => a + studies[k].plots.length, 0);
   const grids = keys.flatMap((k) => studies[k].plots.filter((p) => p.marks === "matrix").map((p) => [k, p]));
   const plotLink = (k, p, featured = false) =>
-    `<a class="entry" href="#study/${enc(k)}/${p.id}"><span>${esc(cleanLabel(p.title))}<small>${esc(featured ? ({ISR:"Israel",IND:"India",YEM:"Yemen"}[studies[k].links[p.source].places[p.setting][1]] || studies[k].info[0]) + " · " + papers[p.source].year : pretty(p.sub))}</small></span></a>`;
+    `<a class="entry" href="#study/${enc(k)}/${p.id}"><span>${esc(plotName(p))}<small>${esc(featured ? ({ ISR: "Israel", IND: "India", YEM: "Yemen" }[studies[k].links[p.source].places[p.setting][1]] || studies[k].info[0]) + " · " + papers[p.source].year : pretty(p.sub))}</small></span></a>`;
   function group(k) {
     const u = studies[k];
     return `<section class="section"><h2><a href="#study/${enc(k)}">${esc(u.info[0])}</a></h2>
@@ -236,7 +236,7 @@ function record(row, k, block) {
           const i = p.points.findIndex(([n], j) => n === index || p.also?.[j] === index);
           return i < 0
             ? ""
-            : `<a class="jump" href="#study/${enc(k)}/${p.id}/${i + 1}">See in ${esc(cleanLabel(p.title))}</a>`;
+            : `<a class="jump" href="#study/${enc(k)}/${p.id}/${i + 1}">See in ${esc(plotName(p))}</a>`;
         })
         .join("")
     : "";

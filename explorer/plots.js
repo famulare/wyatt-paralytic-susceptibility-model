@@ -13,6 +13,25 @@ function cleanLabel(s) {
     .replaceAll("per 100000", "per 100,000")
     .replace(/^./, (a) => a.toUpperCase());
 }
+function plotName(p) {
+  const context = p.context ? pretty(p.context) + " · " : "";
+  const axis = p.breakdown ? p.breakdown.axis : p.category?.variable;
+  return context + cleanLabel(p.title) + (axis ? " by " + pretty(axis).toLowerCase() : "");
+}
+// A panel view only rearranges a reviewed rectangle. Each mark still targets
+// its original series and point, including on a shared link or a record card.
+function panelView(series, plots, age) {
+  const peers = series.breakdown.peers.map((id) => plots.find((p) => p.id === id));
+  return {
+    ...series,
+    context: series.points[age][3],
+    x: series.breakdown.panel,
+    points: peers.map((p) => [p.points[age][0], null, p.points[age][2], p.context]),
+    links: peers.map((p) => p.id + "/" + (age + 1) + "/panels"),
+    initial: peers.indexOf(series),
+    age,
+  };
+}
 function mountPlots(k, t, s) {
   const host = document.querySelector("#studyPlots");
   if (!host) return;
@@ -26,38 +45,76 @@ function mountPlots(k, t, s) {
   host.className = "section studyPlots";
   host.innerHTML = `<div class="plotSwitch"><h2>Study figures</h2>
  ${plots.length > 1 ? `<div><button id="prevPlot">Previous</button><span id="plotIndex"></span><button id="nextPlot">Next</button></div>` : ""}</div>
- ${plots.length > 1 ? `<select aria-label="Study series">${plots.map((p, i) => `<option value="${i}">${i + 1}. ${esc(cleanLabel(p.title))} · ${esc(pretty(p.sub))}</option>`).join("")}</select>` : ""}
+ ${plots.length > 1 ? `<select aria-label="Study series">${plots.map((p, i) => `<option value="${i}">${i + 1}. ${esc(plotName(p))}${p.context ? "" : " · " + esc(pretty(p.sub))}</option>`).join("")}</select>` : ""}
  <div id="plotContent"></div>`;
   const picker = host.querySelector("select");
-  function show(i) {
+  function syncPicker(i) {
     current = i;
-    const p = plots[i];
     if (picker) {
       picker.value = i;
       host.querySelector("#prevPlot").disabled = i === 0;
       host.querySelector("#nextPlot").disabled = i === plots.length - 1;
       host.querySelector("#plotIndex").textContent = i + 1 + " / " + plots.length;
     }
+  }
+  function show(i, mode = "", point = 0) {
+    const series = plots[i];
+    const pivot = series.breakdown && mode === "panels";
+    const p = pivot ? panelView(series, plots, point) : series;
+    const caption = p.breakdown ? p.context + " · " + p.title : cleanLabel(p.title);
+    const switcher = p.breakdown
+      ? `<div class="axisSwitch">
+       <button aria-pressed="${!pivot}">By ${esc(p.breakdown.axis.toLowerCase())}</button>
+       <button aria-pressed="${!!pivot}">By ${esc(p.breakdown.panel.toLowerCase())}</button>
+       ${pivot ? `<select aria-label="Age group">${series.points.map((row, j) => `<option value="${j}" ${j === point ? "selected" : ""}>${esc(row[3])}</option>`).join("")}</select>` : ""}
+     </div>`
+      : "";
+    syncPicker(i);
     const box = host.querySelector("#plotContent");
     const setting = studies[k].links[p.source].places[p.setting];
-    const place = setting[0] || setting[1];
+    const place = p.breakdown ? null : setting[0] || setting[1];
     const unit = (u, scale) => esc(pretty(u)) + (scale.startsWith("log") ? " · " + scale : "");
-    box.innerHTML = `<h3>${esc(cleanLabel(p.title))}</h3><p>${place && place !== studies[k].info[0] ? esc(place) + " · " : ""}${esc(pretty(p.sub))}</p>
- <div class="plotUnit">${unit(p.y, p.yscale)}</div>
- <svg tabindex="0" role="slider" aria-label="${esc(pretty(p.title))}" aria-valuemin="1" aria-valuemax="${p.points.length}"></svg>
+    box.innerHTML = `${switcher}<h3>${esc(caption)}</h3><p>${place && place !== studies[k].info[0] ? esc(place) + " · " : ""}${esc(p.note || pretty(p.sub))}</p>
+ <div class="plotUnit">${p.note ? esc(p.sub) + " · " : ""}${unit(p.y, p.yscale)}</div>
+ <svg tabindex="0" role="slider" aria-label="${esc(caption)}" aria-valuemin="1" aria-valuemax="${p.points.length}"></svg>
  <div class="plotX">${unit(p.x, p.xscale)}</div>
  <div class="readout"><button aria-label="Previous observation">−</button><output></output><button aria-label="Next observation">+</button></div>
  <div class="links"><button id="pointRecord">View record</button><a href="#study/${enc(k)}/${p.id}">Series link</a>
  ${p.tags.map(topicLink).join("")}</div><div id="sourceRow"></div><div class="byline">${paperLink(p.source)}</div>`;
     if (p.marks === "matrix") drawMatrix(box, p, k);
-    else drawStudy(box, p, k);
+    else
+      drawStudy(
+        box,
+        p,
+        k,
+        point,
+        pivot ? (j) => syncPicker(plots.findIndex((q) => q.id === p.breakdown.peers[j])) : null,
+      );
+    if (p.breakdown) {
+      const [byAxis, byPanel] = box.querySelectorAll(".axisSwitch button");
+      const selected = () => Number(box.querySelector("svg").getAttribute("aria-valuenow")) - 1;
+      if (pivot) {
+        const region = () => plots.findIndex((q) => q.id === p.breakdown.peers[selected()]);
+        byAxis.onclick = () => show(region(), "", point);
+        box.querySelector(".axisSwitch select").onchange = (e) =>
+          show(region(), "panels", Number(e.target.value));
+      } else byPanel.onclick = () => show(i, "panels", selected());
+    }
   }
   if (picker) {
     picker.onchange = () => show(+picker.value);
     host.querySelector("#prevPlot").onclick = () => show(current - 1);
     host.querySelector("#nextPlot").onclick = () => show(current + 1);
   }
-  show(current);
+  const [, , , index, mode] = location.hash.split("/");
+  const m = plots[current];
+  show(
+    current,
+    m.id === requested ? mode : "",
+    m.id === requested && Number.isInteger(+index) && +index >= 1 && +index <= m.points.length
+      ? +index - 1
+      : 0,
+  );
   if (t || plots[current].id === requested) host.scrollIntoView();
 }
 let cachedStudy;
@@ -69,7 +126,7 @@ function studyRows(k) {
   }
   return cachedStudy.rows;
 }
-function drawStudy(box, p, k) {
+function drawStudy(box, p, k, initial = 0, onSelect) {
   const svg = box.querySelector("svg"),
     rows = p.points,
     cat = p.xscale === "categorical_ordered",
@@ -91,17 +148,18 @@ function drawStudy(box, p, k) {
   const step = ([1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].find((a) => a * power >= rough) || 10) * power;
   const top = p.yscale === "linear" ? bottom + 4 * step : Math.max(bottom + 1, Math.ceil(ymax));
   const nice = (v) => Number(v.toPrecision(4)).toString();
-  const [, , slug, point] = location.hash.split("/");
   let coords = [],
-    active =
-      slug === p.id && Number.isInteger(+point) && +point >= 1 && +point <= rows.length ? +point - 1 : 0;
+    active = p.initial ?? initial;
   const [prev, next] = box.querySelectorAll(".readout button");
   function select(i) {
     active = i;
+    onSelect?.(i);
     const [, x, y, label] = rows[i];
-    const summary = (cat ? category(rows[i]) : label || x) + " · " + y + " " + pretty(p.y);
+    const summary =
+      (cat ? category(rows[i]) : label || x) + " · " + y + (p.y === "percent" ? "%" : " " + pretty(p.y));
     box.querySelector("output").textContent = summary;
-    box.querySelector('a[href*="/series-"]').href = "#study/" + enc(k) + "/" + p.id + "/" + (i + 1);
+    box.querySelector('a[href*="/series-"]').href =
+      "#study/" + enc(k) + "/" + (p.links?.[i] ?? p.id + "/" + (i + 1));
     svg.setAttribute("aria-valuenow", i + 1);
     svg.setAttribute("aria-valuetext", summary);
     svg.querySelector(".cursor").setAttribute("transform", `translate(${coords[i][0]},${coords[i][1]})`);
@@ -138,10 +196,25 @@ function drawStudy(box, p, k) {
         html +=
           `<path d="M${right + 13},12V200" stroke="var(--axis)"/>` +
           txt(w - 20, 222, rows.at(-1)[3].length > 7 ? xs.at(-1) + "+" : rows.at(-1)[3]);
+    } else if (p.breakdown) {
+      const labels = rows.map((row) =>
+        category(row)
+          .replace(/ years$/, "")
+          .replace(/(\d)-(\d)/, "$1–$2"),
+      );
+      const stagger = p.links && (right - left) / (rows.length - 1) < 92;
+      for (const [i, label] of labels.entries()) {
+        html += txt(
+          x(i),
+          stagger && i % 2 ? 229 : 217,
+          label,
+          i === rows.length - 1 && p.links ? "end" : "middle",
+        );
+      }
     } else {
       const steps = Math.min(
         rows.length - 1,
-        Math.max(1, Math.floor((right - left) / (cat && rows.some((r) => r[3].length > 7) ? 130 : 92))),
+        Math.max(1, Math.floor((right - left) / (cat && rows.some((r) => r[3].length > 7) ? 175 : 100))),
       );
       const integers = p.xscale === "linear" && xmax - xmin >= steps && xs.every(Number.isInteger);
       const years = p.xscale === "linear" && xmin >= 1800 && xmax <= 2100 && xmax - xmin >= steps;

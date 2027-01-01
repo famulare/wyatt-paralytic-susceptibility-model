@@ -776,3 +776,24 @@ dd {
 #main > .comparisons + h2 {
   margin: 24px 0 12px;
 }
+.axisSwitch {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 6px 0;
+  flex-wrap: wrap;
+}
+.axisSwitch button {
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+}
+.axisSwitch button[aria-pressed="true"] {
+  color: var(--ink);
+  border-color: var(--ink);
+  font-weight: 600;
+}
+.axisSwitch select {
+  width: auto;
+  margin: 0;
+  flex: 1;
+}

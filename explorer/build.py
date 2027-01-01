@@ -172,7 +172,7 @@ STUDIES.update(
             "Tajikistan",
             "2010",
             "Tajikistan",
-            "National cluster survey in autumn 2010 after type 1 vaccination campaigns. The estimates use survey weights. The comparison shows the three groups under age 15.",
+            "National cluster survey in autumn 2010 after type 1 vaccination campaigns. The estimates use survey weights. The national comparison covers children under 15. Figure 1 shows ages 1–24 in four regions.",
         ],
         "xinjiang": [
             "Southern Xinjiang",

@@ -32,23 +32,58 @@
   "age": {
     "bombay": {
       "strata": ["obs_year_start", "sex_stratum", "clinical_endpoint"],
-      "fields": { "case_share_pct": "Share of paralytic cases" }
+      "fields": {
+        "case_share_pct": "Share of paralytic cases"
+      }
     },
     "france_mortality": {
       "strata": ["obs_year_start", "obs_year_end", "sex_stratum"],
-      "fields": { "deaths_n": "Deaths by age" }
+      "fields": {
+        "deaths_n": "Deaths by age"
+      }
     },
     "france_notifications": {
       "strata": ["obs_year_start", "obs_year_end", "sex_stratum"],
-      "fields": { "cases_n": "Notifications by age" }
+      "fields": {
+        "cases_n": "Notifications by age"
+      }
     },
     "kalwij_national": {
       "strata": ["obs_year_start", "sex_stratum"],
-      "fields": { "cases_n": "Clinical cases by age" }
+      "fields": {
+        "cases_n": "Clinical cases by age"
+      }
     },
     "santoro": {
       "strata": ["serotype_tested", "cutoff_titer"],
-      "fields": { "reported_pct": "Antibody prevalence", "gmt": "Geometric mean titer among positives" }
+      "fields": {
+        "reported_pct": "Antibody prevalence",
+        "gmt": "Geometric mean titer among positives"
+      }
     }
-  }
+  },
+  "panel_axes": [
+    {
+      "source": "khetsuriani_2013_tajikistan_serosurvey",
+      "figure": "fig_1",
+      "caption": "Fig. 1",
+      "panel": "Region",
+      "panels": ["Dushanbe", "RRS", "Kurgan-Tube", "Kulyab"],
+      "axis": "Age",
+      "variable": "age_group",
+      "labels": ["1-4 years", "5-9 years", "10-14 years", "15-19 years", "20-24 years"],
+      "measures": {
+        "wpv1_cases_pct": {
+          "variable": "wpv1_reported_cases_regional_share",
+          "title": "Share of reported WPV1 cases",
+          "note": "Each percentage uses all reported WPV1 cases in that region as its denominator. Only ages 1–24 are shown."
+        },
+        "pv3_seronegative_pct": {
+          "variable": "pv3_seronegative_prevalence",
+          "title": "PV3 seronegativity",
+          "note": "Percentage without detectable type 3 antibodies in each age group and region."
+        }
+      }
+    }
+  ]
 }

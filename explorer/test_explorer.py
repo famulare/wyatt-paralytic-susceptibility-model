@@ -86,6 +86,20 @@ class Prototype(unittest.TestCase):
         self.assertEqual((counts["models"], counts["products"]), (675, 284))
         self.assertEqual(counts["human_clinical_rates"], 21680)
 
+    def test_panel_axes(self):
+        plots = self.data["studies"]["tajik"]["plots"]
+        panels = {p["id"]: p for p in plots if "breakdown" in p}
+        self.assertEqual(len(panels), 8)
+        for p in panels.values():
+            peers = [panels[key] for key in p["breakdown"]["peers"]]
+            self.assertEqual([q["context"] for q in peers], ["Dushanbe", "RRS", "Kurgan-Tube", "Kulyab"])
+            for q in peers:
+                self.assertEqual(q["category"]["series"], p["category"]["series"])
+                self.assertEqual(
+                    [r[3] for r in q["points"]],
+                    ["1-4 years", "5-9 years", "10-14 years", "15-19 years", "20-24 years"],
+                )
+
     def test_study_plots(self):
         seen = {(p["table"], p["key"]) for p in self.rows}
         self.assertEqual(len(seen), 417)
@@ -116,6 +130,17 @@ class Prototype(unittest.TestCase):
                         self.assertEqual(
                             (plot["xscale"], plot["yscale"]), (fields["x_scale"], fields["y_scale"])
                         )
+                        if "category" in plot:
+                            self.assertTrue(label)
+                            self.assertEqual(
+                                plot["category"],
+                                {
+                                    "figure": fields["figure_id"],
+                                    "panel": fields["panel_id"],
+                                    "series": fields["series_label"],
+                                    "variable": fields["x_variable"],
+                                },
+                            )
                         if "also" in plot:
                             other = block[plot["also"][j]]
                             self.assertEqual(other[0], source)

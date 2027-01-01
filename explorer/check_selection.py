@@ -9,6 +9,26 @@ URL = (Path(__file__).resolve().parents[1] / "build/explorer.html").as_uri()
 
 
 def check(page):
+    page.goto(URL + "#study/tajik/series-234a716ff26f55")
+    title = page.locator("#plotContent h3")
+    expect(title).to_contain_text("Dushanbe")
+    page.get_by_text("By region", exact=True).tap()
+    for place in ("Dushanbe", "RRS", "Kurgan-Tube", "Kulyab"):
+        expect(page.locator("#plotContent svg")).to_contain_text(place)
+    page.locator(".readout button").last.tap()
+    output = page.locator(".readout output")
+    expect(output).to_contain_text("RRS · 43.73%")
+    page.locator(".axisSwitch select").select_option("1")
+    expect(output).to_contain_text("RRS · 9.338%")
+    page.locator('#plotContent a[href*="series-"]').click()
+    expect(output).to_contain_text("RRS · 9.338%")
+    page.locator("#pointRecord").tap()
+    expect(page.locator("#sourceRow")).to_contain_text("5-9 years")
+    expect(page.locator("#sourceRow")).to_contain_text("RRS")
+    page.get_by_text("By age", exact=True).tap()
+    expect(title).to_contain_text("RRS")
+    expect(output).to_contain_text("5-9 years · 9.338%")
+
     page.goto(URL + "#coverage")
     expect(page.locator(".coverage")).to_contain_text("20,906")
     page.goto(URL + "#figures")
