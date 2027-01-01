@@ -64,10 +64,29 @@ def compile_catalog(db, data):
     blocks = defaultdict(list)
     terms = defaultdict(set)
     fields = {}
+    origins = defaultdict(dict)
+    for (
+        table,
+        key,
+        field,
+        origin,
+    ) in db.execute("""SELECT source_table,row_key,field,origin FROM measurement_value
+      WHERE source_table IN ('human_clinical_rates','human_serology') ORDER BY source_table,row_key,field"""):
+        origins[table, key][field] = origin
+    cells = {
+        key: category if category is not None else value
+        for key, category, value in db.execute(
+            "SELECT figure_key,category,percent FROM figure_grid_cell"
+        )
+    }
     for table, columns in FIELDS.items():
         fields[table] = (
             columns.split() + ["setting_id", "locator", "is_primary_extract"] if columns else []
         )
+        if table in ("human_clinical_rates", "human_serology"):
+            fields[table].insert(-3, "origins")
+        if table == "digitized_figure_points":
+            fields[table].insert(1, "cell_result")
         order = columns.split()[0] if columns else "setting_id"
         for r in db.execute(f"SELECT * FROM {table} ORDER BY {order}"):
             slug = units[r["evidence_unit_id"]]
@@ -91,7 +110,10 @@ def compile_catalog(db, data):
                 link["topics"][tag] = link["topics"].get(tag, 0) + 1
             if columns:
                 assert r["setting_id"] in link["places"], (table, r[order])
-                blocks[slug].append([source, table, tags, [r[k] for k in fields[table]]])
+                row = dict(r)
+                row["origins"] = origins.get((table, r[order]))
+                row["cell_result"] = cells.get(r[order])
+                blocks[slug].append([source, table, tags, [row[k] for k in fields[table]]])
     for (slug, source, tag), words in terms.items():
         studies[slug]["links"][source].setdefault("terms", {})[tag] = " ".join(sorted(words))
     for slug, study in studies.items():

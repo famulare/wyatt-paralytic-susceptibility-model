@@ -59,6 +59,12 @@ sqlite3 -readonly build/polio_atlas.sqlite < scripts/measurement_coverage.sql
 
 The [relational constraints](../schema/measurement_semantics.sql) are exercised in memory on ordinary checks. SQLite parity checks compare all compiled context and value rows. The [coverage report](../inventory/measurement-coverage.csv) counts stored cells and printed counterparts separately, so its categories can overlap.
 
+## Linked counts and published grids
+
+`observation_link` identifies two measurement fields that represent the same count. [Approved series](../schema/observation_links.json) specify the publication, evidence unit, setting, source locations, endpoint, exposure classes and years. Each side must contain exactly one observation for every coordinate and their counts must agree. The compiler rejects drift. The clinical count inherits exact digitization provenance. These are field-level links, with no automatic equivalence for similar reports.
+
+`figure_grid_cell` uses `figure_key` to join to `digitized_figure_points.fig_pt_id`. Use `row_number` and `column_number` for source order, preserving the second week 33 in Shulman. Each cell carries either `category` or `percent`. [Grid definitions](../schema/figure_grids.json) identify the result field and allowed codes. The native y coordinate remains available separately. For Grassly the percentage is approximate and a near-white cell can conceal a small percentage. The compiler requires complete rectangular support and consistent axis labels.
+
 ## Adding a series
 
 Use [Melnick](../schema/series/melnick_1953_winston_salem.json) for multiple series or [Peart](../schema/series/peart_1949_chesterfield.json) for row exceptions. The filename supplies the source ID. Each series name must be unique. Record a source-specific rationale in `basis` and remaining work in the file's `deferred` entry.

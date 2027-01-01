@@ -4,7 +4,17 @@
 
 [Per-source status](series-status.csv) · [Per-series counts](measurement-coverage.csv) · [Rationales and outstanding questions](../schema/series/) · [Compiler guide](../data/MEASUREMENTS.md) · [Original assessment](measurement-audit.md)
 
-## What changed
+## Second pass · field origin and graphical coverage
+
+The 46 locked rules now cover 10,766 rows and 15,712 populated fields across 29 sources. Six new rules reach 1,543 rows. Including the 40 linked clinical counts, unresolved field origins fell from 49,837 to 46,982. The pass distinguishes 1,121 additional printed dashes from numeric zeros. See [graphical coverage](graphical-coverage.md) for the narrower count of primary records with open questions.
+
+- Kalwij, PDF pp. 37–38 and 149–153. Table 10 and Appendix III use dashes for empty counts. A check of the national age sums against the printed totals gave 407 vs 406 in 1939, 358 vs 357 in 1946 and 696 vs 693 in 1947. Provincial age sums against sex margins gave 26 vs 27 for Noord-Holland females in 1929, 18 vs 19 for Noord-Brabant females in 1930, 30 vs 31 for Noord-Brabant males in 1939 and 83 vs 82 for Zuid-Holland males in 1947. The 25 affected stored zeros remain unresolved. No counts were changed. These differences still need cell-by-cell adjudication.
+- Freyche, Payne and Lederrey, pp. 599–602 and 611. Single-table notifications and deaths retain the distinction between a dash and the dot for unavailable information. Table I includes partial-year exceptions. Argentina’s January–June subtotal overlaps monthly columns.
+- Freyche and Nielsen, pp. 73–75, 99 and 102. Separate period averages, annual pairs, monthly shares and case fatality. Exclude rows tagged as author estimates. Preserve country-specific exceptions and the possibility of overlapping reprints.
+
+The review checked original table layouts, selected cells, the extraction and the transcripts. Whole-table rules do not imply a new transcription or independent verification of every glyph.
+
+## First-pass baseline
 
 | Measure | Before (6bb3922) | After |
 | --- | ---: | ---: |
@@ -30,7 +40,7 @@ The mechanical migration reproduced all 64,424 contexts and 86,993 values exactl
 
 | Open item | Decision in this pass |
 | --- | --- |
-| Zero versus dash | Keep ambiguous zeros unresolved. Inspect the original glyphs if needed, especially Kalwij. Waldman retains its explicit dash convention. |
+| Zero versus dash | Keep ambiguous zeros unresolved. Inspect the outstanding Kalwij margins above. Waldman retains its explicit dash convention. |
 | Age boundaries and reference | Preserve Fox's 1953 age separately from bleed year. Defer birth codes, Kalwij's combined oldest and unknown group, and Wang's oldest band with a study ceiling. Keep cumulative cutoffs overlapping. |
 | Denominators | Weighted survey percentages, institute means and positive-only titers require field-specific evidence. Never inherit the tested count automatically. |
 | Time and duplicate series | Preserve mixed-year windows, disputed dates and overlapping São Paulo series. A period label alone cannot establish annualization. |

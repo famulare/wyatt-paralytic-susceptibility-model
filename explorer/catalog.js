@@ -17,13 +17,39 @@ document.addEventListener("submit", (e) => {
     location.hash = "search/" + enc(e.target.querySelector("input").value.trim());
   }
 });
-function figures() {
+function figures(index) {
+  const keys = Object.keys(studies).filter((k) => studies[k].plots);
+  const n = keys.reduce((a, k) => a + studies[k].plots.length, 0);
+  const grids = keys.flatMap((k) => studies[k].plots.filter((p) => p.marks === "matrix").map((p) => [k, p]));
+  const plotLink = (k, p, featured = false) =>
+    `<a class="entry" href="#study/${enc(k)}/${p.id}"><span>${esc(cleanLabel(p.title))}<small>${esc(featured ? ({ISR:"Israel",IND:"India",YEM:"Yemen"}[studies[k].links[p.source].places[p.setting][1]] || studies[k].info[0]) + " · " + papers[p.source].year : pretty(p.sub))}</small></span></a>`;
+  function group(k) {
+    const u = studies[k];
+    return `<section class="section"><h2><a href="#study/${enc(k)}">${esc(u.info[0])}</a></h2>
+ ${u.plots
+   .slice(0, 3)
+   .map((p) => plotLink(k, p))
+   .join("")}
+ ${
+   u.plots.length > 3
+     ? `<details><summary>Show ${u.plots.length - 3} more</summary>${u.plots
+         .slice(3)
+         .map((p) => plotLink(k, p))
+         .join("")}</details>`
+     : ""
+ }</section>`;
+  }
   return (
     crumb("Figures") +
-    '<h1>All figures</h1><a class="entry" href="#charts">Browse figures by study</a><a class="entry" href="#coverage">Graphical coverage</a><h2>Selected comparisons</h2>' +
-    Object.keys(pages)
-      .map((k) => entry(k, pages[k][1]))
-      .join("")
+    `<h1>All figures</h1><p class="intro">${n} study series and ${Object.keys(pages).length} comparisons covering ${data.coverage.studies} studies.</p>
+ <div class="links"><a href="#coverage">Graphical coverage</a><a href="#charts">Study directory</a></div>
+ <details class="comparisons"><summary>Selected comparisons · ${Object.keys(pages).length}</summary>${Object.keys(
+   pages,
+ )
+   .map((k) => entry(k, pages[k][1]))
+   .join("")}</details>
+ ${!index || index === "1" ? `<h2>Heatmaps</h2>${grids.map(([k, p]) => plotLink(k, p, true)).join("")}` : ""}
+ <h2>Study figures</h2><p>${n} series across ${keys.length} studies, including the heatmaps.</p>${list(keys, group, "#figures", index, 8)}`
   );
 }
 function landscape() {
@@ -219,8 +245,31 @@ function record(row, k, block) {
   const years = [...new Set(place.slice(2).filter(Boolean))].join("–");
   const parts = entries(r)
     .slice(1)
-    .filter(([f, v]) => v != null && v !== "" && f !== "locator" && f !== "setting_id");
-  const field = ([f, v]) => `<div><dt>${esc(labels[f] || pretty(f))}</dt><dd>${esc(pretty(v))}</dd></div>`;
+    .filter(
+      ([f, v]) =>
+        v != null &&
+        v !== "" &&
+        f !== "locator" &&
+        f !== "setting_id" &&
+        f !== "origins" &&
+        !(r.cell_result != null && ["y_value", "y_variable", "y_unit", "y_scale"].includes(f)),
+    );
+  const field = ([f, v]) => {
+    const origin = r.origins?.[f];
+    const value =
+      origin === "encoded_dash"
+        ? "—"
+        : f === "cell_result" && typeof v === "number"
+          ? "≈ " + v + "%"
+          : pretty(v);
+    const note =
+      origin === "unresolved"
+        ? "Origin unresolved"
+        : origin === "encoded_dash"
+          ? "Printed dash · stored as 0"
+          : pretty(origin);
+    return `<div><dt>${esc(labels[f] || pretty(f))}</dt><dd>${esc(value)}${origin ? `<small class="origin">${esc(note)}</small>` : ""}</dd></div>`;
+  };
   const summary = parts
     .filter(
       ([f]) =>

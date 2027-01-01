@@ -47,7 +47,7 @@ FIELDS = {
 }
 NA = "not_applicable"
 UN = "unresolved"
-TABLES = ("measurement_context", "measurement_value")
+TABLES = ("measurement_context", "measurement_value", "observation_link", "figure_grid_cell")
 
 
 def present(x):
@@ -437,6 +437,120 @@ def measurement(table, row, field, rule, totals, name):
     )
 
 
+def observation_links(tables):
+    """Pair approved series on exact coordinates. Value equality is a check only."""
+    links = []
+    for spec in read_json(SCHEMA / "observation_links.json"):
+        expected = {
+            (str(y), g) for y in range(spec["first_year"], spec["last_year"] + 1) for g in spec["strata"]
+        }
+        sides = []
+        for table in (FIG, CLIN):
+            index = {}
+            for r in tables[table]:
+                if not all(r[f] == spec[f] for f in ("source_id", "setting_id", "evidence_unit_id")):
+                    continue
+                if table == FIG:
+                    if r["figure_id"] != spec["figure_id"]:
+                        continue
+                    key = (r["x_label_raw"], r["series_label"])
+                    valid = (
+                        r["y_unit"] == "cases"
+                        and r["y_variable"] == "segment_cases"
+                        and Decimal(str(r["x_value"])) == Decimal(key[0])
+                    )
+                else:
+                    if r["locator"] != spec["locator"]:
+                        continue
+                    key = (str(r["obs_year_start"]), r["vapp_exposure_class"])
+                    valid = (
+                        r["clinical_endpoint"] == spec["endpoint"]
+                        and r["obs_year_start"] == r["obs_year_end"]
+                    )
+                if key in index or not valid or r["value_provenance"] != "digitized_from_figure_exact":
+                    raise ValueError(f"Ambiguous or changed observation link: {key}")
+                index[key] = r
+            if not expected or set(index) != expected:
+                raise ValueError(f"Observation link scope changed: {expected ^ set(index)}")
+            sides.append(index)
+        for key in sorted(expected):
+            fig, clinical = (side[key] for side in sides)
+            if Decimal(str(fig["y_value"])) != Decimal(str(clinical["cases_n"])):
+                raise ValueError(f"Observation link count mismatch: {key}")
+            links.append(
+                (
+                    fig["fig_pt_id"],
+                    clinical["obs_id"],
+                    spec["source_id"],
+                    spec["basis"],
+                    FIG,
+                    "y_value",
+                    CLIN,
+                    "cases_n",
+                )
+            )
+    return links
+
+
+def grid_cells(rows):
+    """Project reviewed matrices without treating station indexes as measurements."""
+    for source, rule in read_json(SCHEMA / "figure_grids.json").items():
+        height, width = rule["shape"]
+        found = set()
+        labels = {}
+        columns = {}
+        scope = set()
+        for r in rows:
+            if r["source_id"] != source or r["figure_id"] != rule["figure"]:
+                continue
+            scope.add((r["setting_id"], r["evidence_unit_id"], r["panel_id"]))
+            key = r["fig_pt_id"]
+            if (
+                r["representation_type"] != "heatmap_cell"
+                or r["y_variable"] != rule["axis"]
+                or r["is_primary_extract"] != "TRUE"
+            ):
+                raise ValueError(f"Unexpected grid scope {key}")
+            extra = json.loads(r["extra_json"])
+            col = int(r["point_order"])
+            label = r["series_label"]
+            if rule["value"] == "y_value":
+                row = height - int(extra["months_since_last_opv"])
+                category = None
+                value = float(r["y_value"])
+                if (
+                    r["y_unit"] != "percent"
+                    or not 0 <= value <= 100
+                    or label != "months_since_opv_" + str(height - row)
+                ):
+                    raise ValueError(f"Invalid grid percentage or row {key}")
+                label = str(height - row)
+            else:
+                row = (
+                    int(key.split("_")[-2])
+                    if rule["axis"] == "site_week_cells"
+                    else int(Decimal(str(r["y_value"])))
+                )
+                category = extra[rule["value"]]
+                value = None
+                if category not in rule["categories"]:
+                    raise ValueError(f"Unknown result {key}")
+            x = r["x_label_raw"]
+            if (
+                (row, col) in found
+                or not 1 <= row <= height
+                or not 1 <= col <= width
+                or not present(x)
+                or labels.setdefault(row, label) != label
+                or columns.setdefault(col, x) != x
+            ):
+                raise ValueError(f"Duplicate or inconsistent grid position {key}")
+            found.add((row, col))
+            yield (key, row, col, label, x, category, value, FIG)
+        if len(scope) != 1 or len(found) != height * width:
+            raise ValueError(f"Changed grid dimensions or scope for {source}")
+
+
 def compile_layer(spec, tables):
     """Build from the same validated rows used for CSV/SQLite, never a stale database."""
     rules = load_rules()
@@ -456,6 +570,8 @@ def compile_layer(spec, tables):
                 raise ValueError(f"Invalid total for {key}")
             totals[key] = r["cases_n"]
     contexts, values = [], []
+    links = observation_links(tables)
+    linked = {(t, k, f) for _, k, _, _, _, _, t, f in links}
     for table, fields in FIELDS.items():
         pk = spec["tables"][table]["primary_key"]
         for r in tables[table]:
@@ -481,8 +597,20 @@ def compile_layer(spec, tables):
             )
             for field in fields:
                 if present(r[field]):
-                    values.append((*pair, field, *measurement(table, r, field, rule, totals, name)))
-    return tuple(sorted(rows) for rows in (contexts, values))
+                    cell = measurement(table, r, field, rule, totals, name)
+                    if (*pair, field) in linked:
+                        if cell[3] != UN:
+                            raise ValueError(f"Conflicting observation annotation: {pair}")
+                        cell = (
+                            *cell[:3],
+                            "digitized_from_figure_exact",
+                            NA,
+                            *cell[5:10],
+                            "year",
+                            cell[11],
+                        )
+                    values.append((*pair, field, *cell))
+    return tuple(sorted(rows) for rows in (contexts, values, links, grid_cells(tables[FIG])))
 
 
 def install(conn, layer):

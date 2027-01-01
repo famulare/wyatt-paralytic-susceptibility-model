@@ -25,7 +25,9 @@ Try searching for **Bodian household**, opening the publication, and following t
 
 ## Study figures
 
-Open **All figures** and choose **Browse figures by study**. Each study shows one source series at a time. Use the menu or Previous and Next, tap the figure or use the arrow keys to inspect a point, then choose View record. Series link opens the selected observation. The link uses the series identity and position in this release. Reordering or re-extracting a series may change the position. Record identifiers remain in the expanded card.
+Open **All figures** for the complete index grouped by study. Open Selected comparisons for the original curated views. The three heatmaps have direct links above the paginated study list. Tap a cell or use the arrow keys to inspect its source result. Each study shows one source series at a time. Use the menu or Previous and Next, tap the figure or use the arrow keys to inspect a point, then choose View record. Series link opens the selected observation. The link uses the series identity and position in this release. Reordering or re-extracting a series may change the position. Record identifiers remain in the expanded card.
+
+Clinical and antibody cards include field-level provenance where available. A dash preserves the published mark alongside its stored encoding. Grid cards show the category or percentage instead of a placeholder coordinate.
 
 The [graphical coverage inventory](../inventory/graphical-coverage.md) counts plotted records and summarizes the remaining work. See [schema gaps](../inventory/graphical-notes.md) for interpretation. The site also includes the summary under All figures.
 

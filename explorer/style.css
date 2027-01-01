@@ -719,3 +719,60 @@ dd {
   font-size: 16px;
   padding: 8px 0;
 }
+.comparisons {
+  margin: 20px 0 32px;
+}
+.comparisons summary {
+  font-size: 18px;
+}
+.origin {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+.studyPlots canvas {
+  display: block;
+  width: 100%;
+  cursor: crosshair;
+  margin: 12px 0 0;
+}
+.matrixReadout {
+  display: block;
+  padding: 8px 4px 0;
+}
+.matrixReadout div {
+  display: flex;
+  justify-content: space-evenly;
+}
+.matrixReadout button {
+  min-width: 54px;
+}
+.swatches,
+.scale {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  align-items: center;
+}
+.swatches span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.swatches i {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  border: 1px solid var(--rule);
+  color: white;
+  font: 14px/13px sans-serif;
+}
+.scale i {
+  flex: 1;
+  height: 12px;
+  background: linear-gradient(to right, #f4f5fa, #093a7a);
+}
+#main > .entry + h2,
+#main > .comparisons + h2 {
+  margin: 24px 0 12px;
+}

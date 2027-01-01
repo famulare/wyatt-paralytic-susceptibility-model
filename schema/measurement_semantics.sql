@@ -71,3 +71,31 @@ SELECT c.source_id, c.source_table, c.row_key, c.locator, c.series_rule, c.age_l
            ('reported_rate_per_100k','case_share_pct','reported_pct'),0) AS review_period
 FROM measurement_context c LEFT JOIN measurement_value v USING(source_table,row_key)
 WHERE review_age OR review_origin OR review_denominator OR review_period;
+
+-- Explicit equivalence between two fields representing the same reported count.
+CREATE TABLE observation_link (
+    figure_key TEXT PRIMARY KEY,
+    clinical_key TEXT NOT NULL UNIQUE,
+    source_id TEXT NOT NULL,
+    basis TEXT NOT NULL,
+    figure_table TEXT NOT NULL DEFAULT 'digitized_figure_points' CHECK(figure_table='digitized_figure_points'),
+    figure_field TEXT NOT NULL DEFAULT 'y_value' CHECK(figure_field='y_value'),
+    clinical_table TEXT NOT NULL DEFAULT 'human_clinical_rates' CHECK(clinical_table='human_clinical_rates'),
+    clinical_field TEXT NOT NULL DEFAULT 'cases_n' CHECK(clinical_field='cases_n'),
+    FOREIGN KEY(figure_table,figure_key,figure_field) REFERENCES measurement_value(source_table,row_key,field),
+    FOREIGN KEY(clinical_table,clinical_key,clinical_field) REFERENCES measurement_value(source_table,row_key,field)
+) WITHOUT ROWID;
+
+-- In a categorical grid the extracted y coordinate may be a placeholder.
+CREATE TABLE figure_grid_cell (
+    figure_key TEXT PRIMARY KEY,
+    row_number INTEGER NOT NULL CHECK(row_number>0),
+    column_number INTEGER NOT NULL CHECK(column_number>0),
+    row_label TEXT NOT NULL,
+    column_label TEXT NOT NULL,
+    category TEXT,
+    percent REAL CHECK(percent BETWEEN 0 AND 100),
+    source_table TEXT NOT NULL CHECK(source_table='digitized_figure_points'),
+    FOREIGN KEY(source_table,figure_key) REFERENCES measurement_context(source_table,row_key),
+    CHECK((category IS NULL) != (percent IS NULL))
+) WITHOUT ROWID;

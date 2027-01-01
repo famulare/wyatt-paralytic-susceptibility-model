@@ -554,7 +554,7 @@ function route() {
   } else if (["studies", "papers", "all"].includes(name)) content = directory(name, id);
   else if (name === "coverage") content = coveragePage();
   else if (name === "charts") content = chartDirectory(id);
-  else if (name === "figures") content = figures();
+  else if (name === "figures") content = figures(id);
   else if (name === "topic" && Object.hasOwn(topics, id)) content = topicPage(id, key);
   else if (name === "paper" && Object.hasOwn(papers, id)) content = paperPage(id);
   else if (name === "search") content = searchPage(id || "", t, key);
@@ -609,11 +609,13 @@ function leave() {
 main.addEventListener("pointerover", (e) => {
   if (e.pointerType !== "touch") hover(e);
 });
-main.addEventListener("pointerout", leave);
+main.addEventListener("pointerout", (e) => {
+  if (e.target.closest("article [data-key]") && !document.activeElement.matches(".mark:focus")) leave();
+});
 main.addEventListener("focusin", hover);
 main.addEventListener("focusout", leave);
 window.addEventListener("scroll", () => {
-  if (!preview || !document.activeElement.matches(".mark:focus-visible")) leave();
+  if (!preview || !document.activeElement.matches(".mark:focus")) leave();
   else tip.hidden = true;
 });
 window.addEventListener("keydown", (e) => {

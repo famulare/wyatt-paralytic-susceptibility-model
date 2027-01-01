@@ -129,10 +129,55 @@ class Semantics(unittest.TestCase):
                 (key,),
             ).fetchone()
             self.assertEqual(tuple(row), expected, key)
-        self.assertEqual(self.cell("kw59_c100", "cases_n")["published_status"], "unresolved")
+        self.assertEqual(self.cell("kw59_c100", "cases_n")["published_status"], "dash")
         key = "it_santoro_1984_italy_sero_sero_14"
         self.assertEqual(self.cell(key, "reported_pct")["denominator_size"], "225")
         self.assertIsNone(self.cell(key, "gmt")["denominator_size"])
+
+    def test_observation_links(self):
+        self.assertEqual(self.db.execute("SELECT count(*) FROM observation_link").fetchone()[0], 40)
+        self.assertEqual(
+            self.cell("rus18_contact1998", "cases_n")["origin"], "digitized_from_figure_exact"
+        )
+        rows = list(self.tables[ms.CLIN])
+        i = next(i for i, r in enumerate(rows) if r["obs_id"] == "rus18_contact1998")
+        for change in (
+            {"cases_n": "9"},
+            {"setting_id": "different"},
+            {"vapp_exposure_class": "recipient"},
+        ):
+            rows[i] = dict(self.tables[ms.CLIN][i], **change)
+            with self.assertRaises(ValueError):
+                ms.observation_links({**self.tables, ms.CLIN: rows})
+
+    def test_grid_roles(self):
+        self.assertEqual(
+            tuple(
+                self.db.execute("SELECT count(category),count(percent) FROM figure_grid_cell").fetchone()
+            ),
+            (6074, 2223),
+        )
+        self.assertEqual(
+            self.db.execute(
+                "SELECT count(distinct column_label) FROM figure_grid_cell WHERE figure_key LIKE 'sh14%'"
+            ).fetchone()[0],
+            70,
+        )
+        rows = [dict(r) for r in self.tables[ms.FIG] if r["representation_type"] == "heatmap_cell"]
+        with self.assertRaises(ValueError):
+            list(ms.grid_cells(rows + [rows[0]]))
+
+    def test_reviewed_origins(self):
+        self.assertEqual(self.cell("fr55_c28", "cases_n")["origin"], "encoded_dash")
+        self.assertEqual(
+            self.cell("fn55_DNK_1258", "reported_pct")["denominator_basis"], "notified_cases"
+        )
+        self.assertEqual(
+            self.db.execute("""SELECT count(*) FROM measurement_value JOIN measurement_context
+            USING(source_table,row_key) WHERE series_rule IN ('kalwij_national','kalwij_province')
+            AND field='cases_n' AND origin='unresolved'""").fetchone()[0],
+            25,
+        )
 
     def test_invalid_annotations(self):
         rule = ms.load_rules()["hill"]

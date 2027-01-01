@@ -2,7 +2,7 @@
   "series": {
     "kalwij_province": {
       "table": "human_clinical_rates",
-      "basis": "Table 10 and Appendix III use sex pairs by completed age. Age 0 is under one. Keep 50 plus unknown separate. Count dashes need individual verification.",
+      "basis": "Table 10 and Appendix III use sex pairs by completed age. Age 0 is under one. Keep 50 plus unknown separate. PDF pp. 37–38 and 149–153 use dashes for empty count cells. Withhold zero interpretations where the age cells disagree with the published total.",
       "locator_contains": "Appendix III,",
       "time": "year",
       "ages": {
@@ -20,13 +20,115 @@
       },
       "fields": {
         "cases_n": {
-          "origin": "printed_nonzero"
+          "origin": "printed_or_dash"
+        }
+      },
+      "exceptions": {
+        "kw59_c1753": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c1756": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c1757": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c1758": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c1759": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c1761": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c1762": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2066": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2067": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2068": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2069": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2070": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2071": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2540": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2541": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2542": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2543": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2544": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2545": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c2546": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
         }
       }
     },
     "kalwij_national": {
       "table": "human_clinical_rates",
-      "basis": "Table 10 and Appendix III use sex pairs by completed age. Age 0 is under one. Keep 50 plus unknown separate. Count dashes need individual verification.",
+      "basis": "Table 10 and Appendix III use sex pairs by completed age. Age 0 is under one. Keep 50 plus unknown separate. PDF pp. 37–38 and 149–153 use dashes for empty count cells. Withhold zero interpretations where the age cells disagree with the published total.",
       "locator_contains": "Table 10,",
       "time": "year",
       "ages": {
@@ -44,7 +146,34 @@
       },
       "fields": {
         "cases_n": {
-          "origin": "printed_nonzero"
+          "origin": "printed_or_dash"
+        }
+      },
+      "exceptions": {
+        "kw59_c420": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c421": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c422": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c423": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
+        },
+        "kw59_c424": {
+          "cases_n": {
+            "origin": "unresolved"
+          }
         }
       }
     },
@@ -65,5 +194,5 @@
       }
     }
   },
-  "deferred": "Mixed oldest/unknown group stays unresolved. Other chapters include recruit cohorts, estimates and distinct geographical summaries. Zero glyphs in the added series remain unverified."
+  "deferred": "Mixed oldest/unknown group remains unresolved. Check Table 10 totals in 1939, 1946 and 1947 and the four provincial sex margins listed in the tracker. Other chapters mix estimates and geographical summaries."
 }

@@ -28,7 +28,55 @@
           "origin": "printed_nonzero"
         }
       }
+    },
+    "freyche_returns": {
+      "table": "human_clinical_rates",
+      "basis": "Table I distinguishes dashes from dots (no information, p. 602). Restrict to single-table returns. Keep provisional flags and coverage notes. Annual columns include partial reporting windows, so the year alone does not establish a full year of observation.",
+      "where": {
+        "locator": [
+          "Table I p. 599",
+          "Table I p. 600",
+          "Table I p. 601",
+          "Table I p. 602"
+        ],
+        "value_provenance": [
+          "printed_verbatim"
+        ]
+      },
+      "time": "unknown",
+      "ages": {
+        "all ages": "total"
+      },
+      "fields": {
+        "cases_n": {
+          "origin": "printed_or_dash"
+        },
+        "deaths_n": {
+          "origin": "printed_or_dash"
+        }
+      }
+    },
+    "freyche_argentina": {
+      "table": "human_clinical_rates",
+      "basis": "Monthly Argentine notifications by division and overlapping January–June subtotals. Table IV uses dashes in empty cells. The period in extra_json distinguishes a month from a subtotal.",
+      "where": {
+        "locator": [
+          "Table IV p. 611"
+        ],
+        "value_provenance": [
+          "printed_verbatim"
+        ]
+      },
+      "time": "period",
+      "ages": {
+        "all ages": "total"
+      },
+      "fields": {
+        "cases_n": {
+          "origin": "printed_or_dash"
+        }
+      }
     }
   },
-  "deferred": "Cross-country summaries and their distinct reporting windows deferred. Zero glyphs in the added series remain unverified."
+  "deferred": "Mixed-locator returns, denominator conversions outside the selected counts and Bombay zero glyphs need separate checks. Keep country-specific footnotes."
 }

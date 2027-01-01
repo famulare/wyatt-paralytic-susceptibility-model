@@ -49,7 +49,8 @@ function mountPlots(k, t, s) {
  <div class="readout"><button aria-label="Previous observation">−</button><output></output><button aria-label="Next observation">+</button></div>
  <div class="links"><button id="pointRecord">View record</button><a href="#study/${enc(k)}/${p.id}">Series link</a>
  ${p.tags.map(topicLink).join("")}</div><div id="sourceRow"></div><div class="byline">${paperLink(p.source)}</div>`;
-    drawStudy(box, p, k);
+    if (p.marks === "matrix") drawMatrix(box, p, k);
+    else drawStudy(box, p, k);
   }
   if (picker) {
     picker.onchange = () => show(+picker.value);
@@ -284,4 +285,150 @@ function coveragePage() {
    .map(([label, n]) => `<div class="coverageLine"><span>${esc(label)}</span><b>${number(n)}</b></div>`)
    .join("")}</section></div>`
   );
+}
+
+function drawMatrix(box, p, k) {
+  const { rows, columns, categories, results } = p;
+  const h = rows.length,
+    w = columns.length,
+    continuous = !categories.length;
+  const colors = [
+    "#f3f2ed",
+    "#757277",
+    "#006d77",
+    "#e69f00",
+    "#6c1446",
+    "#0672e5",
+    "#6f7521",
+    "#423b84",
+    "#ae4c1b",
+  ];
+  const color = (value) =>
+    continuous
+      ? `rgb(${Math.round(244 - (235 * value) / 100)},${Math.round(245 - (187 * value) / 100)},${Math.round(250 - (128 * value) / 100)})`
+      : colors[categories.indexOf(value)];
+  const name = (value) => (continuous ? "≈ " + value + "%" : pretty(value));
+  const [, , slug, point] = location.hash.split("/");
+  let active =
+    slug === p.id && Number.isInteger(+point) && +point > 0 && +point <= results.length ? +point - 1 : 0;
+  const canvas = document.createElement("canvas");
+  canvas.tabIndex = 0;
+  canvas.setAttribute("role", "slider");
+  canvas.setAttribute("aria-label", p.title + ". Use arrow keys to inspect cells.");
+  canvas.setAttribute("aria-valuemin", 1);
+  canvas.setAttribute("aria-valuemax", results.length);
+  box.querySelector("svg").replaceWith(canvas);
+  box.querySelector(".plotUnit").textContent = p.y + " by " + pretty(p.x);
+  box.querySelector(".plotX").innerHTML = continuous
+    ? '<div class="scale">0% <i></i> 100%</div>'
+    : `<div class="swatches">${categories.map((v, i) => `<span><i style="background:${colors[i]}">${i === 1 ? "×" : ""}</i>${esc(name(v))}</span>`).join("")}</div>`;
+  const readout = box.querySelector(".readout");
+  readout.classList.add("matrixReadout");
+  readout.innerHTML = `<output aria-live="polite"></output><div>${["Up", "Left", "Right", "Down"].map((label) => `<button>${label}</button>`).join("")}</div>`;
+  const buttons = [...readout.querySelectorAll("button")];
+  const cell = box.querySelector("#sourceRow");
+  const detail = box.querySelector("#pointRecord");
+  const ctx = canvas.getContext("2d");
+  let dx, dy;
+  function paint() {
+    const width = canvas.clientWidth;
+    if (!width) return;
+    const left = continuous ? 26 : h > 5 ? 28 : 74;
+    const span = width - left;
+    dx = span / w;
+    dy = Math.min(39, Math.max(4.2, Math.min(width, 440) / h));
+    const height = Math.ceil(dy * h) + 26;
+    const ratio = window.devicePixelRatio || 1;
+    canvas.width = Math.round(width * ratio);
+    canvas.height = Math.round(height * ratio);
+    canvas.style.height = height + "px";
+    ctx.scale(ratio, ratio);
+    results.forEach((v, i) => {
+      const x = left + (i % w) * dx,
+        y = Math.floor(i / w) * dy;
+      ctx.fillStyle = color(v);
+      ctx.fillRect(x, y, dx - 0.25, dy - 0.25);
+      if (!continuous && categories.indexOf(v) === 1) {
+        ctx.strokeStyle = "white";
+        ctx.beginPath();
+        ctx.moveTo(x + 1, y + 1);
+        ctx.lineTo(x + dx - 1, y + dy - 1);
+        ctx.stroke();
+      }
+    });
+    ctx.fillStyle = "#313a44";
+    ctx.font = "12px sans-serif";
+    for (const i of [0, Math.floor(w / 2), w - 1]) {
+      ctx.textAlign = i === 0 ? "left" : i === w - 1 ? "right" : "center";
+      ctx.fillText(columns[i], left + (span * i) / (w - 1), height - 7);
+    }
+    ctx.textAlign = "right";
+    for (let j = 0; j < h; j++) {
+      if (h > 5 && j !== 0 && j !== h - 1 && (continuous ? j % 3 : (j + 1) % 20)) continue;
+      ctx.fillText(
+        h > 5 && !continuous ? String(j + 1) : pretty(rows[j]),
+        left - 4,
+        Math.max(11, (j + 0.5) * dy + 4),
+        left - 5,
+      );
+    }
+    const x = left + (active % w) * dx,
+      y = Math.floor(active / w) * dy;
+    ctx.strokeStyle = "white";
+    ctx.lineWidth = 4;
+    ctx.strokeRect(x, y, dx, dy);
+    ctx.strokeStyle = "#141820";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(x, y, dx, dy);
+  }
+  function select(i) {
+    active = i;
+    const r = Math.floor(i / w),
+      c = i % w;
+    const value =
+      (continuous ? rows[r] + " months" : (h > 5 ? r + 1 + ". " : "") + pretty(rows[r])) +
+      " · " +
+      columns[c] +
+      " · " +
+      name(results[i]);
+    readout.querySelector("output").textContent = value;
+    canvas.setAttribute("aria-valuenow", i + 1);
+    canvas.setAttribute("aria-valuetext", value);
+    [r === 0, c === 0, c === w - 1, r === h - 1].forEach((b, j) => (buttons[j].disabled = b));
+    box.querySelector('a[href*="/series-"]').href = "#study/" + enc(k) + "/" + p.id + "/" + (i + 1);
+    cell.replaceChildren();
+    detail.textContent = "View record";
+    paint();
+  }
+  buttons.forEach((b, j) => (b.onclick = () => select(active + [-w, -1, 1, w][j])));
+  canvas.onkeydown = (e) => {
+    const j = ["ArrowUp", "ArrowLeft", "ArrowRight", "ArrowDown"].indexOf(e.key);
+    if (j >= 0) {
+      e.preventDefault();
+      buttons[j].click();
+    }
+  };
+  canvas.onclick = (e) => {
+    const rect = canvas.getBoundingClientRect();
+    const col = Math.floor((e.clientX - rect.left - (canvas.clientWidth - dx * w)) / dx),
+      row = Math.floor((e.clientY - rect.top) / dy);
+    if (col >= 0 && col < w && row >= 0 && row < h) select(row * w + col);
+  };
+  detail.onclick = async () => {
+    if (cell.childElementCount) {
+      cell.replaceChildren();
+      detail.textContent = "View record";
+      return;
+    }
+    try {
+      const block = await studyRows(k);
+      cell.innerHTML = record(block[p.points[active][0]], k);
+      detail.textContent = "Hide record";
+    } catch {
+      cell.textContent = "Could not load the record.";
+    }
+  };
+  select(active);
+  const observer = new ResizeObserver(() => (canvas.isConnected ? paint() : observer.disconnect()));
+  observer.observe(canvas);
 }

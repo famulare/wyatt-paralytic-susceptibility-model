@@ -64,10 +64,12 @@ def table_state(r, values):
         return "Bespoke", "no selected outcome field"
     if not any(v["origin"] != "unresolved" for v in values):
         return "Annotation", "value origin"
+    if all(v["origin"] in ("encoded_dash", "unresolved") for v in values):
+        return "Bespoke", "printed dash without numeric outcome"
     if r["age_kind"] in ("unknown", "unresolved"):
         return "Annotation", "age support"
     if not any(
-        v["origin"] != "unresolved"
+        v["origin"] not in ("unresolved", "encoded_dash")
         and v["denominator_status"] not in ("unknown", "unresolved")
         and v["unit"] != "titer_scale_unresolved"
         and v["time_basis"] != "unknown"
@@ -121,17 +123,7 @@ def compile_graphics(db, data, blocks, fields):
             }
         )
 
-    # The same 40 annual counts were extracted into two tables. Require a
-    # one-to-one match before giving a digitized figure its clinical tags.
-    twins = dict(
-        db.execute("""SELECT d.fig_pt_id,h.obs_id FROM digitized_figure_points d
-        JOIN human_clinical_rates h USING(source_id,evidence_unit_id,setting_id)
-        WHERE d.source_id='ivanova_2018_russia_vapp_ijid' AND d.figure_id='Fig. 1'
-        AND h.locator='p.66 Fig. 1' AND h.clinical_endpoint='residual_paralysis_60d'
-        AND d.series_label=h.vapp_exposure_class AND d.x_value=h.obs_year_start
-        AND h.obs_year_start=h.obs_year_end AND d.y_value=h.cases_n""")
-    )
-    assert len(twins) == len(set(twins.values())) == 40
+    twins = dict(db.execute("SELECT figure_key,clinical_key FROM observation_link"))
     groups = defaultdict(list)
     for r in db.execute(
         "SELECT * FROM digitized_figure_points ORDER BY source_id,figure_id,panel_id,series_label,point_order,fig_pt_id"
@@ -193,6 +185,38 @@ def compile_graphics(db, data, blocks, fields):
                 tags=["time", "residual", "clinical"],
                 also=[positions[CLIN, twins[key]][1] for _, key in keys],
             )
+    grid_specs = json.loads(
+        (Path(__file__).resolve().parents[1] / "schema/figure_grids.json").read_text()
+    )
+    for source, spec in grid_specs.items():
+        cells = list(
+            db.execute(
+                """SELECT f.*,g.row_number,g.column_number,g.row_label,g.column_label,g.category,g.percent
+            FROM figure_grid_cell g JOIN digitized_figure_points f ON f.fig_pt_id=g.figure_key
+            WHERE f.source_id=? AND f.figure_id=? ORDER BY g.row_number,g.column_number""",
+                (source, spec["figure"]),
+            )
+        )
+        keys = [(FIG, c["fig_pt_id"]) for c in cells]
+        append(
+            keys,
+            spec["title"],
+            spec["figure"] + " · " + spec["note"],
+            cells[0]["x_unit"],
+            spec["rows"],
+            cells[0]["x_scale"],
+            cells[0]["y_scale"],
+            "matrix",
+            [(c["x_value"], c["y_value"], c["x_label_raw"]) for c in cells],
+        )
+        matrix = charts[positions[keys[0]][0]][-1]
+        matrix.update(
+            rows=[c["row_label"] for c in cells if c["column_number"] == 1],
+            columns=[c["column_label"] for c in cells if c["row_number"] == 1],
+            categories=spec["categories"],
+            results=[c["category"] if c["category"] is not None else c["percent"] for c in cells],
+        )
+        states.update(dict.fromkeys(keys, ("Charted", "published grid")))
     values = defaultdict(list)
     for v in db.execute(
         "SELECT * FROM measurement_value WHERE source_table IN ('human_clinical_rates','human_serology')"

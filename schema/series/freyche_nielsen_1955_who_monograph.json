@@ -21,7 +21,110 @@
           "origin": "printed"
         }
       }
+    },
+    "who_mean_notifications": {
+      "table": "human_clinical_rates",
+      "basis": "Tables II and III report period averages of notifications and deaths per 100,000 population. Preserve the endpoint and country-specific exceptions. Exclude estimated rows.",
+      "where": {
+        "locator": [
+          "p. 73, Table II",
+          "p. 74, Table III"
+        ],
+        "value_provenance": [
+          "printed_verbatim"
+        ]
+      },
+      "time": "period",
+      "ages": {
+        "All ages": "total"
+      },
+      "fields": {
+        "reported_rate_per_100k": {
+          "origin": "printed",
+          "basis": "resident_population",
+          "size": "not_reported"
+        }
+      }
+    },
+    "who_mean_fatality": {
+      "table": "human_clinical_rates",
+      "basis": "Table IV reports period averages of deaths per 100 notified cases. Keep case definitions separate and exclude estimates.",
+      "where": {
+        "locator": [
+          "p. 75, Table IV"
+        ],
+        "value_provenance": [
+          "printed_verbatim"
+        ]
+      },
+      "time": "period",
+      "ages": {
+        "All ages": "total"
+      },
+      "fields": {
+        "reported_pct": {
+          "origin": "printed",
+          "basis": "notified_cases",
+          "size": "not_reported"
+        }
+      }
+    },
+    "who_annual_pairs": {
+      "table": "human_clinical_rates",
+      "basis": "Table XXI alternates annual notifications per 100,000 residents and deaths per 100 notified cases. Some national series change coverage. Exclude estimated rows.",
+      "where": {
+        "locator": [
+          "p. 99, Table XXI"
+        ],
+        "value_provenance": [
+          "printed_verbatim"
+        ]
+      },
+      "time": "year",
+      "ages": {
+        "All ages": "total"
+      },
+      "fields": {
+        "reported_rate_per_100k": {
+          "origin": "printed",
+          "basis": "resident_population",
+          "size": "not_reported"
+        },
+        "reported_pct": {
+          "origin": "printed",
+          "basis": "notified_cases",
+          "size": "not_reported"
+        }
+      }
+    },
+    "who_monthly_shares": {
+      "table": "human_clinical_rates",
+      "basis": "Monthly shares use cases across all months. Monthly case fatality uses notifications in that month, except for the total column. The averaging periods differ by country. Table XI may repeat some values.",
+      "where": {
+        "locator": [
+          "p. 102, Table XXII"
+        ],
+        "value_provenance": [
+          "printed_verbatim"
+        ]
+      },
+      "time": "period",
+      "ages": {
+        "All ages": "total"
+      },
+      "fields": {
+        "case_share_pct": {
+          "origin": "printed",
+          "basis": "cases_all_months",
+          "size": "not_reported"
+        },
+        "reported_pct": {
+          "origin": "printed",
+          "basis": "notified_cases",
+          "size": "not_reported"
+        }
+      }
     }
   },
-  "deferred": "Other country tables and overlapping reprints need their own definitions. Do not infer primary status from this monograph."
+  "deferred": "Keep estimated or provisional rows, mixed reporting windows and possible reprints separate. Printed origin does not establish primary status."
 }
