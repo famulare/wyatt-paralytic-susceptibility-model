@@ -9,6 +9,7 @@ from collections import Counter
 from contextlib import closing
 
 from build import OUT, extract
+from reviewed import REVIEW, coordinates
 
 
 class Prototype(unittest.TestCase):
@@ -123,6 +124,35 @@ class Prototype(unittest.TestCase):
                     self.assertEqual(p["yscale"], "log2")
         self.assertEqual((len(groups), cells), (43, 1065))
 
+    def test_reviewed_axes(self):
+        with self.assertRaises(ValueError):
+            coordinates("category", ["A", "A"], [{}, {}])
+        with self.assertRaises(ValueError):
+            coordinates("year", [], [{"obs_year_start": 1951, "obs_year_end": 1953}])
+        infant = dict(lower_yr=0, upper_exclusive_yr=1, age_label_raw="<1")
+        older = dict(lower_yr=0.5, upper_exclusive_yr=1, age_label_raw="6–11 mo")
+        with self.assertRaises(ValueError):
+            coordinates("age", [], [infant, older])
+        self.assertEqual(coordinates("age", [], [older]), [(0.5, "6–11 mo")])
+
+    def test_reviewed_membership(self):
+        expected = Counter()
+        for line in REVIEW.read_text(encoding="utf-8").splitlines():
+            s = json.loads(line)
+            if "field" in s:
+                expected[s["source"], s["field"], tuple(s["keys"]), tuple(s.get("labels", []))] += 1
+        actual = Counter()
+        for study in self.data["studies"].values():
+            if not study.get("plots"):
+                continue
+            block = json.loads(gzip.decompress(b64decode(study["block"])))
+            for plot in study["plots"]:
+                if "field" in plot:
+                    keys = tuple(block[i][3][0] for i, *_ in plot["points"])
+                    labels = tuple(r[3] for r in plot["points"]) if plot["xscale"] == "categorical_ordered" else ()
+                    actual[plot["source"], plot["field"], keys, labels] += 1
+        self.assertFalse(expected - actual)
+
     def test_study_plots(self):
         seen = {(p["table"], p["key"]) for p in self.rows}
         self.assertEqual(len(seen), 417)
@@ -190,7 +220,14 @@ class Prototype(unittest.TestCase):
                         self.assertEqual(plot["bounds"][j], [fields["ci95_lo"], fields["ci95_hi"]])
                     elif "field" in plot:
                         self.assertEqual(y, fields[plot["field"]])
-                        if "ends" in plot:
+                        if plot["field"] == "gmt":
+                            self.assertEqual(plot["yscale"], "log2")
+                        if plot["xscale"] == "categorical_ordered":
+                            self.assertNotIn("ends", plot)
+                            self.assertEqual(x, j)
+                            self.assertTrue(label.strip())
+                            self.assertEqual(len({r[3] for r in plot["points"]}), len(plot["points"]))
+                        elif "ends" in plot:
                             self.assertEqual(label, fields["age_label_raw"])
                             if j > 0:
                                 self.assertLessEqual(plot["ends"][j - 1], x)
@@ -210,7 +247,7 @@ class Prototype(unittest.TestCase):
                         )
         coverage = self.data["coverage"]
         self.assertEqual(len(units), coverage["studies"])
-        self.assertEqual(len(series), 1687)
+        self.assertEqual(len(series), 4699)
         self.assertEqual(len(seen), sum(r["Charted"] for r in coverage["summary"].values()))
         self.assertEqual(sum(sum(r.values()) for r in coverage["summary"].values()), 65383)
 

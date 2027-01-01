@@ -7,6 +7,8 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from reviewed import draw_reviewed
+
 FIG = "digitized_figure_points"
 CLIN = "human_clinical_rates"
 SERO = "human_serology"
@@ -557,7 +559,7 @@ def compile_graphics(db, data, blocks, fields):
     states = {}
     charts = defaultdict(list)
 
-    def append(keys, title, sub, x, y, xscale, yscale, marks, coords):
+    def append(keys, title, sub, x, y, xscale, yscale, marks, coords, *, membership=None):
         k = positions[keys[0]][0]
         indices = [positions[key][1] for key in keys]
         records = [blocks[k][i] for i in indices]
@@ -565,7 +567,10 @@ def compile_graphics(db, data, blocks, fields):
         assert all(positions[key][0] == k for key in keys)
         tags = sorted(set.intersection(*(set(a[2]) for a in records)))
         assert tags
-        identity = json.dumps([records[0][0], title, sub, keys[0]])
+        identity = json.dumps(
+            [records[0][0], *membership, keys[0]] if membership
+            else [records[0][0], title, sub, keys[0]]
+        )
         plot_id = "series-" + hashlib.sha256(identity.encode()).hexdigest()[:14]
         charts[k].append(
             {
@@ -702,6 +707,7 @@ def compile_graphics(db, data, blocks, fields):
     series = defaultdict(list)
     views = defaultdict(list)
     diagnostics = Counter()
+    records = {}
     for table, id_field in [(CLIN, "obs_id"), (SERO, "sero_id")]:
         sql = f"""SELECT c.*,r.* FROM measurement_context c JOIN {table} r
             ON c.row_key=r.{id_field} AND c.source_id=r.source_id AND c.setting_id=r.setting_id AND c.evidence_unit_id=r.evidence_unit_id
@@ -709,9 +715,9 @@ def compile_graphics(db, data, blocks, fields):
         for r in db.execute(sql, (table,)):
             key = (table, r["row_key"])
             states[key] = table_state(r, values[key])
+            records[key] = r
             if key not in old and r["is_primary_extract"] == "TRUE":
                 diagnostics["Primary clinical and serology records outside curated comparisons"] += 1
-                diagnostics["No matched series rule"] += int(not r["series_rule"])
                 diagnostics["Unknown or unresolved age"] += int(
                     r["age_kind"] in ("unknown", "unresolved")
                 )
@@ -785,6 +791,11 @@ def compile_graphics(db, data, blocks, fields):
         )
     )
     states.update(dict.fromkeys(old, ("Charted", "curated comparison")))
+    draw_reviewed(records, values, RULES["fields"], append, states)
+    diagnostics["Awaiting series identification"] = sum(
+        reason in ("series identity", "review table series", "total or other axis")
+        for _, reason in states.values()
+    )
     counts = Counter()
     for key, (k, i) in positions.items():
         s, table, _tags, _raw = blocks[k][i]
@@ -893,6 +904,6 @@ def write_inventory(counts, data, folder):
     )
     lines += [
         "",
-        "[Interpretation and limits](graphical-notes.md) · [By study and source](graphical-coverage.csv) · [Rules](../explorer/study-series.json)",
+        "[Interpretation and limits](graphical-notes.md) · [By study and source](graphical-coverage.csv) · [Rules](../explorer/study-series.json) · [Reviewed memberships](../explorer/reviewed-series.jsonl)",
     ]
     (folder / "graphical-coverage.md").write_text("\n".join(lines) + "\n")

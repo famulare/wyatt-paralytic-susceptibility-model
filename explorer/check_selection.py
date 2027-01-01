@@ -57,6 +57,27 @@ def check(page):
     page.goto(URL + "#series/matrix")
     expect(page.locator(".gallery canvas").first).to_be_visible()
 
+    # Source-defined categories must stay attached to their records on mobile.
+    page.goto(URL + "#study/nl_national_1924_1956_wpv/series-c3ffdc80fef475")
+    expect(output).to_contain_text("Good · 91.9%")
+    page.locator("#plotContent summary").tap()
+    page.locator("#plotContent .contrast").last.tap()
+    expect(output).to_contain_text("Moderate · 89.8%")
+    expect(page.locator("#plotContent .links a").first).to_have_attribute(
+        "href", "#study/nl_national_1924_1956_wpv/series-c3ffdc80fef475/2"
+    )
+    page.locator("#pointRecord").tap()
+    expect(page.locator("#sourceRow")).to_contain_text("89.8")
+
+    page.goto(URL + "#study/tajik/series-a201d4c6b616bf")
+    expect(page.locator("#plotContent .plotX")).to_have_text("Region")
+    expect(output).to_contain_text("Dushanbe · 67")
+    page.goto(URL + "#study/mexico/series-3cf4aaa96433b0")
+    expect(page.locator("#plotContent .plotX")).to_have_text("Residence")
+    expect(output).to_contain_text("Rural · 86.6%")
+    page.locator("#pointRecord").tap()
+    expect(page.locator("#sourceRow")).not_to_contain_text("sex male")
+
     # Render every gallery page and assert that each chart occurs once.
     result = page.evaluate("""()=>{
       const ids=new Set();
@@ -72,12 +93,12 @@ def check(page):
       }
       return ids.size;
     }""")
-    assert result == 1687
+    assert result == 4699
 
     page.goto(URL + "#coverage")
-    expect(page.locator(".coverage")).to_contain_text("29,399")
+    expect(page.locator(".coverage")).to_contain_text("42,049")
     page.goto(URL + "#figures")
-    expect(page.locator("main")).to_contain_text("1,687 study series")
+    expect(page.locator("main")).to_contain_text("4,699 study series")
     page.locator('a[href*="il_national_2013_2014_silent_wpv1/series-"]').first.tap()
     grid = page.locator("canvas")
     grid.focus()

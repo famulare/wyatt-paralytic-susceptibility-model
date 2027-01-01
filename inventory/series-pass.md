@@ -1,5 +1,7 @@
 # Series interpretation tracker
 
+**Series identification** · [Results and checks](graphical-notes.md#clinical-and-serology-series-review) · [Coverage by source](graphical-coverage.csv) · [Memberships and reasons for retaining records in tables](../explorer/reviewed-series.jsonl)
+
 **Age, period and denominator pass** · [Results and method](support-pass.md) · [275 sources](support-status.csv) · [Open questions](support-exceptions.csv)
 
 **Field-origin pass** · [Results and method](origin-pass.md) · [301 sources](origin-status.csv) · [Open questions](origin-exceptions.csv)

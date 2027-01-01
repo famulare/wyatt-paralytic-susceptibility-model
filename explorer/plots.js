@@ -143,6 +143,9 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     strip = p.marks === "strip",
     forest = p.marks === "forest",
     bar = p.marks === "bars";
+  // Never abbreviate different groups into identical ticks. The numbered
+  // list and point readout retain each complete source label.
+  const numbered = cat && p.field && new Set(rows.map((r) => r[3].slice(0, 12))).size < rows.length;
   const repeat = cat && new Set(rows.map((r) => r[3])).size !== rows.length;
   const category = ([, x, , label]) =>
     repeat && !p.repeatedDay && x != null ? label + " (" + x + ")" : label;
@@ -183,6 +186,7 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     const [, x, y, label] = rows[i];
     let summary =
       (cat ? category(rows[i]) : label || x) + " · " + y + (p.y === "percent" ? "%" : " " + pretty(p.y));
+    if (numbered) summary = i + 1 + ". " + summary;
     if (p.zones) summary = p.zones[i] + " · " + x + "% · " + y + " per 100,000";
     if (p.repeatedDay) summary = "Day " + label + ", reading " + ((i % 2) + 1) + " · " + y + " °F";
     if (strip) summary = "Record " + (i + 1) + " · " + x + " years";
@@ -228,7 +232,7 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
       for (let v = 0; v <= xmax; v += step) html += txt(x(v), 222, v);
       if (tail)
         html += `<path d="M${right + 13},12V200" stroke="var(--axis)"/>` + txt(w - 20, 222, xs.at(-1) + "+");
-    } else if (p.breakdown && (p.links || (rows.length <= 5 && rows.every((r) => r[3].length <= 10)))) {
+    } else if ((p.breakdown || (cat && p.field)) && (p.links || (rows.length <= 5 && rows.every((r) => r[3].length <= 10)))) {
       const labels = rows.map((row) =>
         category(row)
           .replace(/ years$/, "")
@@ -252,9 +256,11 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
             (right - left) /
               (p.breakdown && rows.every((r) => r[3].length <= 4)
                 ? 48
-                : cat && rows.some((r) => r[3].length > 7)
-                  ? 175
-                  : 100),
+                : cat && p.field && rows.every((r) => r[3].length <= 4)
+                  ? 40
+                  : cat && rows.some((r) => r[3].length > 7)
+                    ? 175
+                    : 100),
           ),
         ),
       );
@@ -267,7 +273,7 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
           : integers
             ? Math.round(raw)
             : raw;
-        const label = forest
+        const label = forest || numbered
           ? String(Math.round(v) + 1)
           : cat
             ? category(rows[Math.round(v)])
@@ -359,14 +365,14 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     if (previewOnly) svg.querySelector(".cursor").remove();
     else select(active);
   }
-  if (forest && !previewOnly) {
+  if ((forest || (cat && p.field)) && !previewOnly) {
     const list = document.createElement("details");
     list.innerHTML =
-      "<summary>All contrasts</summary>" +
+      (forest ? "<summary>All contrasts</summary>" : `<summary>All categories · ${rows.length}</summary>`) +
       rows
         .map(
           (r, i) =>
-            `<button type="button" class="contrast">${i + 1}. ${esc(pretty(r[3]))} · ${r[2]}</button>`,
+            `<button type="button" class="contrast">${i + 1}. ${esc(pretty(r[3]))} · ${r[2]}${!forest && p.y === "percent" ? "%" : ""}</button>`,
         )
         .join("");
     box.querySelector(".readout").after(list);
@@ -444,7 +450,7 @@ function coveragePage() {
     "At least one value plotted",
     "Review existing fields for a new series",
     "Clarify a field or check the source",
-    "Needs a different display or is linked elsewhere",
+    "Kept in tables, linked elsewhere or needs a different display",
     "Listed only",
   ];
   const colors = ["#0672e5", "#295958", "#6c1446", "#949494", "#dedbd3"];
@@ -477,7 +483,7 @@ function coveragePage() {
        `<details><summary>${esc(names[id])} · ${number(row.Charted || 0)} of ${number(total(row))} charted</summary>${bar(row)}${key(row, false)}</details>`,
    )
    .join("")}</section>
- <section class="section"><h2>What still needs annotation?</h2><p>Checks on primary clinical and antibody records outside the curated comparisons. One record can have several flags. A missing annotation can also mean a detail is still in the paper.</p>
+ <section class="section"><h2>What still needs annotation?</h2><p>Checks on primary clinical and antibody records outside the curated comparisons. A charted record can still have flags for other fields. A missing annotation can also mean a detail is still in the paper.</p>
  ${entries(diagnostics)
    .map(([label, n]) => `<div class="coverageLine"><span>${esc(label)}</span><b>${number(n)}</b></div>`)
    .join("")}</section></div>`

@@ -2,9 +2,26 @@
 
 [Coverage report](graphical-coverage.md) · [Source breakdown](graphical-coverage.csv) · [Series work](series-pass.md)
 
+## Clinical and serology series review
+
+The review covered 13,543 previously uncharted records from 250 sources in 59 batches. This includes 10,344 awaiting series identity, 1,017 candidates for a table series and 2,182 totals or records with other axes. The [membership file](../explorer/reviewed-series.jsonl) links every decision to exact row keys. Filter the [source breakdown](graphical-coverage.csv) by `reviewed table series` or `reviewed · retained in table` for counts.
+
+The gallery gained 3,012 series across 215 sources. The 603 age plots use interval support, 708 year plots use calendar time and 1,701 categorical plots show source-defined groups, including some named reporting periods. The new figures display at least one outcome for 12,650 records. The other 893 remain accessible in tables. Examples include isolated observations, overlapping totals and annual counts alongside a partial year. A single figure requires a common source and setting here. Some observations could support future comparisons across settings.
+
+The explorer now plots 42,049 of 65,383 records across 178 studies. All 1,687 previous series retained their identifiers and points. The remaining 1,750 candidates concern axes in already digitized figures. Age support, value origin and denominator or time basis still limit other clinical records.
+
+### Checks and limits
+
+Reviewers used extracted fields, transcripts and targeted PDF checks. This pass identified series without re-extracting every printed value. Structural tests check membership, units, time and axis support. They cannot establish that a paper used the same case definition throughout a series. Printed discrepancies remain possible.
+
+- Ruiz Gómez, Mexico, pp. 172–174. Corrected 32 subcohort labels in Tables II, III, IV and VI using the source strata for residence, vaccination, social security entitlement and household crowding. The percentages and samples are unchanged.
+- Assaad, WHO enquiry, pp. 325 and 330. The paper and record notes describe 117 contacts and possible contacts. The broad exposure code also includes unknowns. The figure uses the specific label. A code for mixed definite and possible contact remains a schema question.
+- Freyche and Nielsen, Table XVII. The Danish infant series identifies the omitted 1946 entry printed as 300 deaths per 100 reported cases. No substitute was calculated.
+- Esteves, Tables 1–2. Four countries have zero reported cases for both recipients and contacts. Both points appear in each chart. A dash without a numeric outcome remains distinct from zero.
+
 ## Age, period and denominator review
 
-The [support pass](support-pass.md) added 31 observations to existing Xinjiang and Maass plots. The explorer now charts 29,399 records in 128 studies. The largest annotation queue is series identity, with 10,344 records. Another 1,017 table records are candidates for review. These counts describe individual records, not proposed plots.
+The [support pass](support-pass.md) added 31 observations to existing Xinjiang and Maass plots. At that stage the explorer charted 29,399 records in 128 studies. The largest annotation queue was series identity, with 10,344 records. Another 1,017 table records were candidates for review. These counts describe individual records, not proposed plots.
 
 ## Earlier field-origin review
 
