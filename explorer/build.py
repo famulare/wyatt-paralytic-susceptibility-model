@@ -505,6 +505,8 @@ if __name__ == "__main__":
         + "\n"
         + (HERE / "catalog.js").read_text()
         + "\n"
+        + (HERE / "clouds.js").read_text()
+        + "\n"
         + (HERE / "app.js").read_text(),
     )
     OUT.write_text(html.replace("/*DATA*/", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))

@@ -23,6 +23,23 @@ The landscape links 28 topics to 481 evidence units and 837 publications through
 
 Try searching for **Bodian household**, opening the publication, and following the two links to household contacts. Each leads to the corresponding local records. A plotted record links back to the highlighted figure. On phones, open Record details to see provenance and identifiers. The cards show database values, including derived fields. Consult the original table when interpreting a particular rate.
 
+## Across studies
+
+[Annual incidence](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#compare/incidence) and [antibody surveys](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#compare/antibodies) share the existing study figures’ points. Open a comparison from Measurements, All figures, a relevant topic or an included study figure. Tap a dot or choose a series. Nearby cycles through overlapping observations. The age buttons move within the selected series. Study figure opens the exact point and Compare across studies returns to it.
+
+The first review covered 421 age series in nine batches. It considered annual rates per 100,000 in the combined clinical and paralytic series, plus survey percentages in the serology series with a named plotted field. Earlier hand-built comparisons and other figure classes remain separately accessible.
+
+| View | Studies | Sources | Series | Plotted values |
+|---|---:|---:|---:|---:|
+| Annual incidence | 7 | 7 | 79 | 819 |
+| Antibody surveys | 17 | 19 | 234 | 1,166 |
+
+[clouds.jsonl](clouds.jsonl) records the panel and cohort for each included series and reasons for leaving 108 in their existing study views. A hold applies to this comparison only. Each series contributes all its age groups. The same samples can recur across threshold readings, assay timings, and geographic or sex breakdowns. Dot density reflects what was reported and extracted. There is no weighting, interpolation, standardization or summary estimate.
+
+[clouds.py](clouds.py) checks each observation against the panel definition and locks the source series, record fields, age supports and measurement metadata with a signature. Recheck the source and classification before refreshing a signature. Links require the same study, publication and explicitly reviewed cohort. For example, the Portuguese 2002 sample links across thresholds. Separate type-specific samples from 2015–16 remain separate except for the reported paired subset. Arrows locate open age groups at their lower bound. Zero incidence is drawn below the logarithmic scale.
+
+Review used the existing extracts and targeted transcript checks. In particular, published survey percentages could qualify when the survey population was established in the transcript even if the compiled denominator was unresolved. This includes Portugal and Maass. The Maass cut-off follows the stated serum dilution. Davies’s 1954–56 series retain the published population heading with a warning about the conflicting totals. Polish annual rates use the resident base identified by the source and extraction notes. These display judgments leave the source data unchanged.
+
 ## Study figures
 
 **Browse plots** opens the gallery at `#series`. Search matches word prefixes across a series’ title, authors, setting, units, topics and labels. A study or measurement link limits the gallery to that selection. Search all studies removes that limit. Matches in visible fields come first. At equal relevance the gallery alternates studies to avoid pages of results from one source. Tap a preview to inspect a point and open its record. Each plot has its own axis range. The 12 curated comparison pages are listed separately and include four studies without individual study plots.

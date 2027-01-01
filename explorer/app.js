@@ -542,7 +542,9 @@ function route() {
   preview = null;
   tip.hidden = true;
   let content;
-  if (page) content = measure(page);
+  const comparing = name === "compare" && Object.hasOwn(cloudPages, id);
+  if (comparing) content = cloudPage(id);
+  else if (page) content = measure(page);
   else if (name === "study" && Object.hasOwn(studies, id)) {
     const p = find(key);
     if (
@@ -566,6 +568,7 @@ function route() {
   document.title = main.querySelector("h1").textContent + " · Polio evidence explorer";
   main.focus({ preventScroll: true });
   window.scrollTo(0, 0);
+  if (comparing) mountCloud(id, key, t);
   if (name === "study" && Object.hasOwn(studies, id)) {
     mountPlots(id, t, t ? source : null);
     if (t) loadRows(id, t, source, index);
@@ -622,6 +625,7 @@ window.addEventListener("scroll", () => {
   else tip.hidden = true;
 });
 window.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") main.querySelector(".cloudRead [data-clear]")?.click();
   if (e.key === "Escape" && page) select();
   if (["Enter", " "].includes(e.key) && e.target.matches(".mark")) {
     e.preventDefault();

@@ -10,6 +10,7 @@ from contextlib import closing
 
 from build import OUT, extract
 from reviewed import REVIEW, coordinates
+from clouds import compatible_cutoff
 
 
 class Prototype(unittest.TestCase):
@@ -123,6 +124,27 @@ class Prototype(unittest.TestCase):
                 if p["y"] == "reciprocal_titer":
                     self.assertEqual(p["yscale"], "log2")
         self.assertEqual((len(groups), cells), (43, 1065))
+
+    def test_clouds(self):
+        self.assertFalse(compatible_cutoff("pos4-1", ">=1:8"))
+        self.assertFalse(compatible_cutoff("pos8-2", ">=1:4 (serum dil; 1:8 final mix)"))
+        self.assertFalse(compatible_cutoff("pos4-3", None))
+        counts = Counter()
+        points = Counter()
+        cohorts = set()
+        for k, study in self.data["studies"].items():
+            for p in study.get("plots", []):
+                if "cloud" not in p:
+                    continue
+                group = p["cloud"]
+                key = (k, p["source"], group["panel"], group["cohort"])
+                self.assertNotIn(key, cohorts)
+                cohorts.add(key)
+                counts[p["field"]] += 1
+                points[p["field"]] += len(p["points"])
+                self.assertEqual(len(p["points"]), len(p["ends"]))
+        self.assertEqual(counts, {"reported_pct": 234, "reported_rate_per_100k": 79})
+        self.assertEqual(points, {"reported_pct": 1166, "reported_rate_per_100k": 819})
 
     def test_reviewed_axes(self):
         with self.assertRaises(ValueError):

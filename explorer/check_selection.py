@@ -78,6 +78,33 @@ def check(page):
     page.locator("#pointRecord").tap()
     expect(page.locator("#sourceRow")).not_to_contain_text("sex male")
 
+    # Full clouds stay in place during selection. Exact study point round trips.
+    page.goto(URL + "#home")
+    page.locator('a[href="#compare/antibodies"]').first.tap()
+    expect(page.locator(".cloudGrid circle")).to_have_count(1166)
+    page.locator(".clouds select").select_option("series-1938a6744faefd")
+    expect(page.locator(".cloudGrid .selected")).to_have_count(6)
+    page.get_by_role("button", name="Next age", exact=True).tap()
+    target = page.locator(".cloudRead a")
+    expect(target).to_have_attribute("href", "#study/portugal/series-1938a6744faefd/2")
+    target.tap()
+    expect(page.locator("#plotContent svg")).to_have_attribute("aria-valuenow", "2")
+    page.locator(".toCloud").tap()
+    expect(page.locator(".cloudGrid .selected")).to_have_count(6)
+    expect(page.locator(".cloudGrid .target")).to_have_count(1)
+    page.locator(".cloudRead [data-clear]").tap()
+    expect(page.locator(".selected")).to_have_count(0)
+    expect(page.locator(".cloudGrid circle")).to_have_count(1166)
+    page.locator(".cloudGrid circle").first.tap(force=True)
+    expect(page.locator(".cloudRead")).to_be_visible()
+    page.goto(URL + "#topic/residents")
+    page.locator('a[href="#compare/incidence"]').tap()
+    expect(page.locator(".cloudGrid circle")).to_have_count(819)
+    assert page.evaluate("""() => Array.from(document.querySelectorAll('.cloudGrid circle')).every(
+        c=>+c.getAttribute('cy')>=0 && +c.getAttribute('cy')<=234 &&
+        +c.getAttribute('cx')<=c.ownerSVGElement.clientWidth)""")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
     # Render every gallery page and assert that each chart occurs once.
     result = page.evaluate("""()=>{
       const ids=new Set();

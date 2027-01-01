@@ -860,3 +860,47 @@ dd {
     padding: 8px 10px;
   }
 }
+
+/* Cross-study age distributions */
+.clouds select {
+  width: min(100%, 540px);
+  padding: 10px;
+  font: inherit;
+  background: white;
+  border: 1px solid var(--axis);
+  color: var(--ink);
+}
+.cloudKey { font-size: 14px; margin: 12px 0 24px; }
+.clouds section { margin: 25px 0; }
+.cloudGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: 24px;
+  margin-top: 14px;
+}
+.cloudGrid article:only-child { max-width: 550px; }
+.cloudGrid article { padding-top: 6px; }
+.cloudGrid small { color: var(--muted); }
+.cloudGrid svg { height: 284px; cursor: crosshair; }
+.cloudGrid g { color: #285775; }
+.cloudGrid g path { fill: none; stroke: currentColor; opacity: .2; }
+.cloudGrid circle { fill: currentColor; opacity: .46; }
+.picked .cloudGrid g:not(.selected) { opacity: .28; }
+.cloudGrid g.selected { color: var(--link); }
+.cloudGrid .selected path { stroke-width: 2; opacity: .95; }
+.cloudGrid .selected circle { opacity: 1; stroke: white; stroke-width: 1.5; r: 5px; }
+.cloudGrid .selected .target { stroke: var(--saffron); stroke-width: 3; r: 7px; }
+.cloudRead {
+  position: sticky;
+  bottom: 0;
+  padding: 10px 12px max(4px, env(safe-area-inset-bottom));
+  background: var(--paper);
+  border-top: 2px solid var(--link);
+  z-index: 2;
+  font-size: 15px;
+}
+.cloudRead .links { margin: 0; gap: 12px; }
+.cloudRead button { min-height: 40px; min-width: 24px; }
+.cloudRead button[data-step] { font-size: 22px; }
+.cloudRead button:disabled { opacity: .4; }
+.clouds { padding-bottom: 16px; }
