@@ -100,6 +100,29 @@ class Prototype(unittest.TestCase):
                     ["1-4 years", "5-9 years", "10-14 years", "15-19 years", "20-24 years"],
                 )
 
+    def test_reviewed_views(self):
+        groups = set()
+        cells = 0
+        for study in self.data["studies"].values():
+            plots = {p["id"]: p for p in study.get("plots", []) if "breakdown" in p}
+            for p in plots.values():
+                ids = tuple(p["breakdown"]["peers"])
+                groups.add(ids)
+                self.assertIn(p["id"], ids)
+                peers = [plots[i] for i in ids]
+                self.assertEqual(len({q["context"] for q in peers}), len(ids))
+                for q in peers:
+                    self.assertEqual(q["breakdown"], p["breakdown"])
+                    self.assertEqual(q["title"], p["title"])
+                    self.assertEqual([r[3] for r in q["points"]], [r[3] for r in p["points"]])
+                cells += len(p["points"])
+                if p["source"] == "jp_iasr_2016_2023_polio":
+                    cutoff = "1:4" if int(p["category"]["panel"]) < 2018 else "1:8"
+                    self.assertIn(cutoff, p["note"])
+                if p["y"] == "reciprocal_titer":
+                    self.assertEqual(p["yscale"], "log2")
+        self.assertEqual((len(groups), cells), (22, 522))
+
     def test_study_plots(self):
         seen = {(p["table"], p["key"]) for p in self.rows}
         self.assertEqual(len(seen), 417)

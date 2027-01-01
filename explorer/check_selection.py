@@ -29,6 +29,17 @@ def check(page):
     expect(title).to_contain_text("RRS")
     expect(output).to_contain_text("5-9 years · 9.338%")
 
+    page.goto(URL + "#figures")
+    page.locator("#axisViews summary").tap()
+    expect(page.locator("#axisViews a")).to_have_count(22)
+    page.locator("#axisViews a").filter(has_text="Case fatality").tap()
+    expect(title).to_contain_text("1954")
+    page.locator('.axisSwitch select[aria-label="Year"]').select_option("3")
+    page.locator(".readout button").last.tap()
+    page.get_by_text("By year", exact=True).tap()
+    expect(title).to_contain_text("5–14")
+    expect(output).to_contain_text("1957")
+
     page.goto(URL + "#coverage")
     expect(page.locator(".coverage")).to_contain_text("20,906")
     page.goto(URL + "#figures")

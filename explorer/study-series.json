@@ -67,23 +67,350 @@
       "source": "khetsuriani_2013_tajikistan_serosurvey",
       "figure": "fig_1",
       "caption": "Fig. 1",
-      "panel": "Region",
-      "panels": ["Dushanbe", "RRS", "Kurgan-Tube", "Kulyab"],
       "axis": "Age",
       "variable": "age_group",
       "labels": ["1-4 years", "5-9 years", "10-14 years", "15-19 years", "20-24 years"],
-      "measures": {
-        "wpv1_cases_pct": {
-          "variable": "wpv1_reported_cases_regional_share",
+      "panel": "Region",
+      "unit": "percent",
+      "views": [
+        {
           "title": "Share of reported WPV1 cases",
+          "members": {
+            "Dushanbe": ["Dushanbe", "wpv1_cases_pct"],
+            "RRS": ["RRS", "wpv1_cases_pct"],
+            "Kurgan-Tube": ["Kurgan-Tube", "wpv1_cases_pct"],
+            "Kulyab": ["Kulyab", "wpv1_cases_pct"]
+          },
+          "measure": "wpv1_reported_cases_regional_share",
           "note": "Each percentage uses all reported WPV1 cases in that region as its denominator. Only ages 1–24 are shown."
         },
-        "pv3_seronegative_pct": {
-          "variable": "pv3_seronegative_prevalence",
+        {
           "title": "PV3 seronegativity",
+          "members": {
+            "Dushanbe": ["Dushanbe", "pv3_seronegative_pct"],
+            "RRS": ["RRS", "pv3_seronegative_pct"],
+            "Kurgan-Tube": ["Kurgan-Tube", "pv3_seronegative_pct"],
+            "Kulyab": ["Kulyab", "pv3_seronegative_pct"]
+          },
+          "measure": "pv3_seronegative_prevalence",
           "note": "Percentage without detectable type 3 antibodies in each age group and region."
         }
-      }
+      ]
+    },
+    {
+      "source": "inh_1963_france_1954_61",
+      "figure": "E",
+      "caption": "Graph E",
+      "axis": "Year",
+      "variable": "calendar_year",
+      "labels": ["1954", "1955", "1956", "1957", "1958", "1959", "1960", "1961"],
+      "panel": "Age",
+      "measure": "case_fatality",
+      "unit": "percent",
+      "note": "Deaths on certificates per 100 notified cases. The all-ages figure includes the age groups shown.",
+      "views": [
+        {
+          "title": "Case fatality",
+          "members": {
+            "Under 5": [null, "moins_de_5_ans"],
+            "5–14": [null, "5_a_14_ans"],
+            "Over 15": [null, "plus_de_15_ans"],
+            "All ages": [null, "tous_ages"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "vonmagnus1984_denmark_ipv_opv",
+      "figure": "Fig. 2",
+      "caption": "Fig. 2",
+      "axis": "Age",
+      "variable": "age_group_yr",
+      "labels": ["3/4", "2", "4", "6", "8", "10", "13", "18", "25", "35", ">40"],
+      "panel": "Year",
+      "measure": "seropositive_pct",
+      "unit": "percent",
+      "note": "Percentage with antibodies in each survey. Age labels are in years, as printed.",
+      "views": [
+        {
+          "title": "PV1 seropositivity",
+          "members": {
+            "1954": ["single", "pv1_1954"],
+            "1961": ["single", "pv1_1961"],
+            "1973": ["single", "pv1_1973"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "vonmagnus1984_denmark_ipv_opv",
+      "figure": "Fig. 3",
+      "caption": "Fig. 3",
+      "axis": "Age",
+      "variable": "age_group_yr",
+      "labels": ["3/4", "2", "4", "6", "8", "10", "13", "18", "25", "35", ">40"],
+      "panel": "Year",
+      "measure": "seropositive_pct",
+      "unit": "percent",
+      "note": "Percentage with antibodies in each survey. Age labels are in years, as printed.",
+      "views": [
+        {
+          "title": "PV2 seropositivity",
+          "members": {
+            "1954": ["single", "pv2_1954"],
+            "1961": ["single", "pv2_1961"],
+            "1973": ["single", "pv2_1973"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "vonmagnus1984_denmark_ipv_opv",
+      "figure": "Fig. 4",
+      "caption": "Fig. 4",
+      "axis": "Age",
+      "variable": "age_group_yr",
+      "labels": ["3/4", "2", "4", "6", "8", "10", "13", "18", "25", "35", ">40"],
+      "panel": "Year",
+      "measure": "seropositive_pct",
+      "unit": "percent",
+      "note": "Percentage with antibodies in each survey. Age labels are in years, as printed.",
+      "views": [
+        {
+          "title": "PV3 seropositivity",
+          "members": {
+            "1954": ["single", "pv3_1954"],
+            "1961": ["single", "pv3_1961"],
+            "1973": ["single", "pv3_1973"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "vonmagnus1984_denmark_ipv_opv",
+      "figure": "Fig. 5",
+      "caption": "Fig. 5",
+      "axis": "Age",
+      "variable": "age_group_yr",
+      "labels": ["1", "3", "5", "7", "9", "12", "17", "22", "27", "35", "45", "55"],
+      "panel": "Type",
+      "measure": "seropositive_pct",
+      "unit": "percent",
+      "note": "Percentage with antibodies to each poliovirus type at the reported ages.",
+      "views": [
+        {
+          "title": "Seropositivity in 1973",
+          "members": {
+            "PV1": ["1973", "pv1_1973"],
+            "PV2": ["1973", "pv2_1973"],
+            "PV3": ["1973", "pv3_1973"]
+          }
+        },
+        {
+          "title": "Seropositivity in 1975",
+          "members": {
+            "PV1": ["1975", "pv1_1975"],
+            "PV2": ["1975", "pv2_1975"],
+            "PV3": ["1975", "pv3_1975"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "vonmagnus1984_denmark_ipv_opv",
+      "figure": "Fig. 5",
+      "caption": "Fig. 5",
+      "axis": "Age",
+      "variable": "age_group_yr",
+      "labels": ["1", "3", "5", "7", "9", "12", "17", "22", "27", "35", "45", "55", "65", ">=70"],
+      "panel": "Type",
+      "measure": "seropositive_pct",
+      "unit": "percent",
+      "note": "Percentage with antibodies to each poliovirus type at the reported ages.",
+      "views": [
+        {
+          "title": "Seropositivity in 1977",
+          "members": {
+            "PV1": ["1977", "pv1_1977"],
+            "PV2": ["1977", "pv2_1977"],
+            "PV3": ["1977", "pv3_1977"]
+          }
+        },
+        {
+          "title": "Seropositivity in 1979",
+          "members": {
+            "PV1": ["1979", "pv1_1979"],
+            "PV2": ["1979", "pv2_1979"],
+            "PV3": ["1979", "pv3_1979"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "vonmagnus1984_denmark_ipv_opv",
+      "figure": "Fig. 6",
+      "caption": "Fig. 6",
+      "axis": "Age",
+      "variable": "age_group_yr",
+      "labels": ["1", "3", "5", "7", "9", "12", "17", "22", "27", "35", "45", "55", "65", ">=70"],
+      "panel": "Type",
+      "measure": "geometric_mean_titer",
+      "unit": "reciprocal_titer",
+      "note": "Geometric mean antibody titer by poliovirus type. Each step on the scale doubles the titer.",
+      "views": [
+        {
+          "title": "Antibody GMT in 1979",
+          "members": {
+            "PV1": ["single", "pv1_1979_gmt"],
+            "PV2": ["single", "pv2_1979_gmt"],
+            "PV3": ["single", "pv3_1979_gmt"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "it_larocca_2022_ipv_opv_sero",
+      "figure": "Figure 2A-C",
+      "caption": "Fig. 2A–C",
+      "axis": "Age",
+      "variable": "age_group",
+      "labels": ["18–19", "20–21", ">21"],
+      "panel": "Type",
+      "measure": "high_protective_titer_ge_1_64",
+      "unit": "percent",
+      "note": "Percentage with a neutralizing antibody titer of at least 1:64 in the OPV group.",
+      "views": [
+        {
+          "title": "High antibody titers after OPV",
+          "members": {
+            "PV1": ["A", "OPV"],
+            "PV2": ["B", "OPV"],
+            "PV3": ["C", "OPV"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "it_larocca_2022_ipv_opv_sero",
+      "figure": "Figure 2A-C",
+      "caption": "Fig. 2A–C",
+      "axis": "Age",
+      "variable": "age_group",
+      "labels": ["18–19", "20–21", ">21"],
+      "panel": "Type",
+      "measure": "high_protective_titer_ge_1_64",
+      "unit": "percent",
+      "note": "Percentage with a neutralizing antibody titer of at least 1:64 in the IPV group.",
+      "views": [
+        {
+          "title": "High antibody titers after IPV",
+          "members": {
+            "PV1": ["A", "IPV"],
+            "PV2": ["B", "IPV"],
+            "PV3": ["C", "IPV"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "jp_iasr_2016_2023_polio",
+      "figure": "fig2_2011",
+      "caption": "Fig. 2, p. 11",
+      "axis": "Age",
+      "variable": "age_years",
+      "labels": ["0", "1", "2", "3", "4"],
+      "panel": "Type",
+      "measure": "neutralizing_antibody_prevalence",
+      "unit": "percent",
+      "note": "Children under five with a neutralizing antibody titer of at least 1:4.",
+      "views": [
+        {
+          "title": "Antibody prevalence in 2011",
+          "members": {
+            "PV1": ["2011", "PV1"],
+            "PV2": ["2011", "PV2"],
+            "PV3": ["2011", "PV3"]
+          }
+        },
+        {
+          "title": "Antibody prevalence in 2012",
+          "members": {
+            "PV1": ["2012", "PV1"],
+            "PV2": ["2012", "PV2"],
+            "PV3": ["2012", "PV3"]
+          }
+        },
+        {
+          "title": "Antibody prevalence in 2013",
+          "members": {
+            "PV1": ["2013", "PV1"],
+            "PV2": ["2013", "PV2"],
+            "PV3": ["2013", "PV3"]
+          }
+        },
+        {
+          "title": "Antibody prevalence in 2014",
+          "members": {
+            "PV1": ["2014", "PV1"],
+            "PV2": ["2014", "PV2"],
+            "PV3": ["2014", "PV3"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "jp_iasr_2016_2023_polio",
+      "figure": "fig2_2018",
+      "caption": "Fig. 2, p. 33",
+      "axis": "Age",
+      "variable": "age_years",
+      "labels": ["0", "1", "2", "3", "4"],
+      "panel": "Type",
+      "measure": "neutralizing_antibody_prevalence",
+      "unit": "percent",
+      "note": "Children under five with a neutralizing antibody titer of at least 1:8.",
+      "views": [
+        {
+          "title": "Antibody prevalence in 2018",
+          "members": {
+            "PV1": ["2018", "PV1"],
+            "PV2": ["2018", "PV2"],
+            "PV3": ["2018", "PV3"]
+          }
+        },
+        {
+          "title": "Antibody prevalence in 2019",
+          "members": {
+            "PV1": ["2019", "PV1"],
+            "PV2": ["2019", "PV2"],
+            "PV3": ["2019", "PV3"]
+          }
+        },
+        {
+          "title": "Antibody prevalence in 2020",
+          "members": {
+            "PV1": ["2020", "PV1"],
+            "PV2": ["2020", "PV2"],
+            "PV3": ["2020", "PV3"]
+          }
+        },
+        {
+          "title": "Antibody prevalence in 2021",
+          "members": {
+            "PV1": ["2021", "PV1"],
+            "PV2": ["2021", "PV2"],
+            "PV3": ["2021", "PV3"]
+          }
+        },
+        {
+          "title": "Antibody prevalence in 2022",
+          "members": {
+            "PV1": ["2022", "PV1"],
+            "PV2": ["2022", "PV2"],
+            "PV3": ["2022", "PV3"]
+          }
+        }
+      ]
     }
   ]
 }

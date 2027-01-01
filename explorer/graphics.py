@@ -91,41 +91,52 @@ def label_categories(charts):
         # Put distinguishing information before the long outcome in narrow menus.
         context = [v for v in (c["panel"], c["series"]) if v and v not in ("main", "single", p["title"])]
         p["context"] = " · ".join(dict.fromkeys(context))
-    for spec in RULES.get("panel_axes", []):
-        for label, measure in spec["measures"].items():
-            group = [
-                p
-                for p in categorical
-                if p["source"] == spec["source"]
-                and p["category"]["figure"] == spec["figure"]
-                and p["category"]["series"] == label
-            ]
-            if (
-                len(group) != len(spec["panels"])
-                or {p["category"]["panel"] for p in group} != set(spec["panels"])
-                or len({(p["setting"], p["x"], p["y"], p["yscale"], p["marks"]) for p in group}) != 1
-            ):
-                raise ValueError(f"Check panel scope for {label}")
-            group.sort(key=lambda p: spec["panels"].index(p["category"]["panel"]))
-            for p in group:
-                if (
-                    p["category"]["variable"] != spec["variable"]
-                    or p["title"] != measure["variable"]
-                    or p["y"] != "percent"
-                    or [row[3] for row in p["points"]] != spec["labels"]
-                ):
-                    raise ValueError(f"Check panel coordinates for {label}")
-                p.update(
-                    title=measure["title"],
-                    context=p["category"]["panel"],
-                    sub=spec["caption"] + " · " + p["sub"].split(" · ")[-1],
-                    note=measure["note"],
-                    breakdown={
-                        "axis": spec["axis"],
-                        "panel": spec["panel"],
-                        "peers": [q["id"] for q in group],
-                    },
-                )
+    # Panel and legend roles differ by paper. Match only explicitly reviewed
+    # (panel, series) pairs within one figure, never by similar labels alone.
+    index = defaultdict(list)
+    for study, plots in charts.items():
+        for p in plots:
+            if c := p.get("category"):
+                index[p["source"], c["figure"], c["panel"], c["series"]].append((study, p))
+    for figure in RULES["panel_axes"]:
+        for view in figure["views"]:
+            configure_axes(index, figure | view)
+
+
+def configure_axes(index, spec):
+    group = []
+    scope = set()
+    for name, (panel, series) in spec["members"].items():
+        key = (spec["source"], spec["figure"], panel, series)
+        matches = index[key]
+        if len(matches) != 1:
+            raise ValueError(f"Expected one categorical series for {key}")
+        study, p = matches[0]
+        scope.add((study, p["setting"], p["x"], p["yscale"], tuple(p["tags"])))
+        if (
+            "breakdown" in p
+            or p["category"]["variable"] != spec["variable"]
+            or p["title"] != spec["measure"]
+            or p["y"] != spec["unit"]
+            or p["representation"] != "line_or_point_curve"
+            or [row[3] for row in p["points"]] != spec["labels"]
+        ):
+            raise ValueError(f"Check panel coordinates for {key}")
+        p.update(
+            title=spec["title"],
+            context=name,
+            sub=spec["caption"] + " · " + p["sub"].split(" · ")[-1],
+            note=spec["note"],
+        )
+        group.append(p)
+    if len(group) < 2 or len(scope) != 1 or len(set(spec["labels"])) != len(spec["labels"]):
+        raise ValueError(f"Check panel scope for {spec['title']}")
+    for p in group:
+        p["breakdown"] = {
+            "axis": spec["axis"],
+            "panel": spec["panel"],
+            "peers": [q["id"] for q in group],
+        }
 
 
 def compile_graphics(db, data, blocks, fields):
@@ -223,7 +234,9 @@ def compile_graphics(db, data, blocks, fields):
         )
 
         if r["x_scale"] == "categorical_ordered":
-            charts[positions[keys[0]][0]][-1]["category"] = {
+            plot = charts[positions[keys[0]][0]][-1]
+            plot["representation"] = r["representation_type"]
+            plot["category"] = {
                 "figure": r["figure_id"],
                 "panel": r["panel_id"],
                 "series": r["series_label"],

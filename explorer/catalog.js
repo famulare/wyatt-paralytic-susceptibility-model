@@ -21,6 +21,22 @@ function figures(index) {
   const keys = Object.keys(studies).filter((k) => studies[k].plots);
   const n = keys.reduce((a, k) => a + studies[k].plots.length, 0);
   const grids = keys.flatMap((k) => studies[k].plots.filter((p) => p.marks === "matrix").map((p) => [k, p]));
+  const views = keys.flatMap((k) =>
+    studies[k].plots.filter((p) => p.breakdown?.peers[0] === p.id).map((p) => [k, p]),
+  );
+  const groups = new Map();
+  for (const [k, p] of views) {
+    const place = studies[k].links[p.source].places[p.setting][1];
+    const name =
+      { DNK: "Denmark", FRA: "France", TJK: "Tajikistan", ITA: "Bari, Italy", JPN: "Japan" }[place] ||
+      studies[k].info[0];
+    if (!groups.has(name)) groups.set(name, []);
+    groups
+      .get(name)
+      .push(
+        `<a class="entry" href="#study/${enc(k)}/${p.id}/1/panels"><span>${esc(p.title)}<small>${esc(p.breakdown.axis)} × ${esc(p.breakdown.panel.toLowerCase())}</small></span></a>`,
+      );
+  }
   const plotLink = (k, p, featured = false) =>
     `<a class="entry" href="#study/${enc(k)}/${p.id}"><span>${esc(plotName(p))}<small>${esc(featured ? ({ ISR: "Israel", IND: "India", YEM: "Yemen" }[studies[k].links[p.source].places[p.setting][1]] || studies[k].info[0]) + " · " + papers[p.source].year : pretty(p.sub))}</small></span></a>`;
   function group(k) {
@@ -43,6 +59,7 @@ function figures(index) {
     crumb("Figures") +
     `<h1>All figures</h1><p class="intro">${n} study series and ${Object.keys(pages).length} comparisons covering ${data.coverage.studies} studies.</p>
  <div class="links"><a href="#coverage">Graphical coverage</a><a href="#charts">Study directory</a></div>
+ <details class="comparisons" id="axisViews"><summary>Switch axes · ${views.length} figures</summary>${[...groups].map(([place, links]) => `<h3>${esc(place)}</h3>${links.join("")}`).join("")}</details>
  <details class="comparisons"><summary>Selected comparisons · ${Object.keys(pages).length}</summary>${Object.keys(
    pages,
  )

@@ -18,18 +18,21 @@ function plotName(p) {
   const axis = p.breakdown ? p.breakdown.axis : p.category?.variable;
   return context + cleanLabel(p.title) + (axis ? " by " + pretty(axis).toLowerCase() : "");
 }
+function coordinate(series, i) {
+  const label = series.points[i][3];
+  return series.breakdown.axis === "Age" && !label.endsWith(" years") ? "Age " + label : label;
+}
 // A panel view only rearranges a reviewed rectangle. Each mark still targets
 // its original series and point, including on a shared link or a record card.
-function panelView(series, plots, age) {
+function panelView(series, plots, point) {
   const peers = series.breakdown.peers.map((id) => plots.find((p) => p.id === id));
   return {
     ...series,
-    context: series.points[age][3],
+    context: coordinate(series, point),
     x: series.breakdown.panel,
-    points: peers.map((p) => [p.points[age][0], null, p.points[age][2], p.context]),
-    links: peers.map((p) => p.id + "/" + (age + 1) + "/panels"),
+    points: peers.map((p) => [p.points[point][0], null, p.points[point][2], p.context]),
+    links: peers.map((p) => p.id + "/" + (point + 1) + "/panels"),
     initial: peers.indexOf(series),
-    age,
   };
 }
 function mountPlots(k, t, s) {
@@ -45,7 +48,7 @@ function mountPlots(k, t, s) {
   host.className = "section studyPlots";
   host.innerHTML = `<div class="plotSwitch"><h2>Study figures</h2>
  ${plots.length > 1 ? `<div><button id="prevPlot">Previous</button><span id="plotIndex"></span><button id="nextPlot">Next</button></div>` : ""}</div>
- ${plots.length > 1 ? `<select aria-label="Study series">${plots.map((p, i) => `<option value="${i}">${i + 1}. ${esc(plotName(p))}${p.context ? "" : " · " + esc(pretty(p.sub))}</option>`).join("")}</select>` : ""}
+ ${plots.length > 1 ? `<select aria-label="Study series">${plots.map((p, i) => `<option value="${i}">${i + 1}. ${esc(p.breakdown ? p.context + " · " + p.title : plotName(p))}${p.context ? "" : " · " + esc(pretty(p.sub))}</option>`).join("")}</select>` : ""}
  <div id="plotContent"></div>`;
   const picker = host.querySelector("select");
   function syncPicker(i) {
@@ -66,18 +69,20 @@ function mountPlots(k, t, s) {
       ? `<div class="axisSwitch">
        <button aria-pressed="${!pivot}">By ${esc(p.breakdown.axis.toLowerCase())}</button>
        <button aria-pressed="${!!pivot}">By ${esc(p.breakdown.panel.toLowerCase())}</button>
-       ${pivot ? `<select aria-label="Age group">${series.points.map((row, j) => `<option value="${j}" ${j === point ? "selected" : ""}>${esc(row[3])}</option>`).join("")}</select>` : ""}
+       ${pivot ? `<select aria-label="${esc(p.breakdown.axis)}">${series.points.map((row, j) => `<option value="${j}" ${j === point ? "selected" : ""}>${esc(coordinate(series, j))}</option>`).join("")}</select>` : ""}
      </div>`
       : "";
     syncPicker(i);
     const box = host.querySelector("#plotContent");
     const setting = studies[k].links[p.source].places[p.setting];
     const place = p.breakdown ? null : setting[0] || setting[1];
+    const axis =
+      p.breakdown && !pivot ? (p.breakdown.axis === "Age" ? "Age (years)" : p.breakdown.axis) : p.x;
     const unit = (u, scale) => esc(pretty(u)) + (scale.startsWith("log") ? " · " + scale : "");
     box.innerHTML = `${switcher}<h3>${esc(caption)}</h3><p>${place && place !== studies[k].info[0] ? esc(place) + " · " : ""}${esc(p.note || pretty(p.sub))}</p>
  <div class="plotUnit">${p.note ? esc(p.sub) + " · " : ""}${unit(p.y, p.yscale)}</div>
  <svg tabindex="0" role="slider" aria-label="${esc(caption)}" aria-valuemin="1" aria-valuemax="${p.points.length}"></svg>
- <div class="plotX">${unit(p.x, p.xscale)}</div>
+ <div class="plotX">${unit(axis, p.xscale)}</div>
  <div class="readout"><button aria-label="Previous observation">−</button><output></output><button aria-label="Next observation">+</button></div>
  <div class="links"><button id="pointRecord">View record</button><a href="#study/${enc(k)}/${p.id}">Series link</a>
  ${p.tags.map(topicLink).join("")}</div><div id="sourceRow"></div><div class="byline">${paperLink(p.source)}</div>`;
@@ -94,10 +99,10 @@ function mountPlots(k, t, s) {
       const [byAxis, byPanel] = box.querySelectorAll(".axisSwitch button");
       const selected = () => Number(box.querySelector("svg").getAttribute("aria-valuenow")) - 1;
       if (pivot) {
-        const region = () => plots.findIndex((q) => q.id === p.breakdown.peers[selected()]);
-        byAxis.onclick = () => show(region(), "", point);
+        const peer = () => plots.findIndex((q) => q.id === p.breakdown.peers[selected()]);
+        byAxis.onclick = () => show(peer(), "", point);
         box.querySelector(".axisSwitch select").onchange = (e) =>
-          show(region(), "panels", Number(e.target.value));
+          show(peer(), "panels", Number(e.target.value));
       } else byPanel.onclick = () => show(i, "panels", selected());
     }
   }
@@ -187,7 +192,7 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
           : Math.round(bottom + ((top - bottom) * i) / n);
       html +=
         `<path d="M${left},${y(v)}H${right}" stroke="var(--grid)"/>` +
-        txt(left - 6, y(v) + 4, nice(inverse(p.yscale)(v)), "end");
+        txt(left - (p.breakdown ? 12 : 6), y(v) + 4, nice(inverse(p.yscale)(v)), "end");
     }
     if (p.ends) {
       const step = xmax <= 6 ? 1 : xmax <= 35 ? 10 : xmax <= 60 ? 15 : 20;
@@ -196,13 +201,13 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
         html +=
           `<path d="M${right + 13},12V200" stroke="var(--axis)"/>` +
           txt(w - 20, 222, rows.at(-1)[3].length > 7 ? xs.at(-1) + "+" : rows.at(-1)[3]);
-    } else if (p.breakdown) {
+    } else if (p.breakdown && (p.links || rows.length <= 5)) {
       const labels = rows.map((row) =>
         category(row)
           .replace(/ years$/, "")
           .replace(/(\d)-(\d)/, "$1–$2"),
       );
-      const stagger = p.links && (right - left) / (rows.length - 1) < 92;
+      const stagger = (right - left) / (rows.length - 1) < Math.max(...labels.map((s) => s.length)) * 9 + 6;
       for (const [i, label] of labels.entries()) {
         html += txt(
           x(i),
@@ -214,7 +219,12 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
     } else {
       const steps = Math.min(
         rows.length - 1,
-        Math.max(1, Math.floor((right - left) / (cat && rows.some((r) => r[3].length > 7) ? 175 : 100))),
+        Math.max(
+          1,
+          Math.floor(
+            (right - left) / (p.breakdown ? 48 : cat && rows.some((r) => r[3].length > 7) ? 175 : 100),
+          ),
+        ),
       );
       const integers = p.xscale === "linear" && xmax - xmin >= steps && xs.every(Number.isInteger);
       const years = p.xscale === "linear" && xmin >= 1800 && xmax <= 2100 && xmax - xmin >= steps;
