@@ -98,10 +98,14 @@ Navigation defines the collection. Highlighting directs attention within it. Dim
 | --- | --- |
 | Select a legend item or descriptor within a figure | Emphasize matching observations across EUs wherever that characteristic is available. |
 | Hover over a mark | Identify the observation and illuminate related observations from the same underlying evidence. |
-| Click a mark | Open the EU inventory from the cross-study view. |
+| Click or tap a mark | Highlight its series across linked panels. Pin the specific value with a link to its evidence unit. |
 | Clear the selection | Restore the full cloud. |
 
-For breakdowns of the same measurement, follow **documented containment in either direction**. Consider this hypothetical set of rates for one population and epidemic.
+**A point identifies a value and a series.** For a series selection, hold the evidence context and grouping strata fixed. Let the plotted coordinate and the facets of explicitly linked panels vary. Moving the pointer can reveal another value without replacing the selection. A new selection or an explicit clear replaces it.
+
+For example, on the survey page a tap retains the survey wave and the prefecture or other sampling population. Age varies along the axis and virus type varies across panels. On a page with type in the legend and sampling year in the panels, the same gesture retains type and follows the age series across years. Totals outside the axis retain their own links. A common evidence unit alone never defines a series.
+
+For point-level highlighting of breakdowns of the same measurement, follow **documented containment in either direction**. Consider this hypothetical set of rates for one population and epidemic.
 
 | | All ages | Ages 0–4 | Ages 5–9 |
 | --- | --- | --- | --- |

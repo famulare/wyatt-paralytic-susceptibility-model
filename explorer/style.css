@@ -283,12 +283,15 @@ article svg {
   opacity: 1;
 }
 .mark:focus .halo,
-.hot .halo {
+.inspected .halo {
   stroke: currentColor;
   stroke-width: 1.6;
 }
 .dim {
   opacity: 0.16;
+}
+.mark.inspected {
+  opacity: 1;
 }
 .hot .span {
   stroke-width: 2.5;

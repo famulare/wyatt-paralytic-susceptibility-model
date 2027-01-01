@@ -16,7 +16,7 @@ open build/explorer.html
 ## Cross-study comparisons
 
 - **Antibodies in Portugal** (`#portugal`) pairs 2002 and 2015–16 estimates in the three shared childhood bands. The reports belong to the same evidence unit. The survey years identify separate samples. Select a value to find it in the wider survey comparison.
-- **Childhood antibody surveys** (`#surveys`) shows 117 type-specific percentages from five surveys. Select a survey or sample to emphasize it across figures. A selected point links only within the same source, setting, survey, population and age interval. Use **Other points here** for nearby or coincident marks.
+- **Childhood antibody surveys** (`#surveys`) shows 117 type-specific percentages from five surveys. Select a survey or sample to emphasize it across figures. Tap a point to follow its sample across every age and virus type. The detail panel stays on the tapped value. Use **Other points here** for nearby or coincident marks.
 - **Paralysis across outbreaks** (`#outbreaks`) puts 30 age-specific outbreak rates on a shared axis per 100,000 residents. The positive rates span orders of magnitude. A separate row holds the observed zero. The four open age groups have distinct positions beyond the age axis.
 
 ## Other paths to try
@@ -25,7 +25,7 @@ open build/explorer.html
 - Open **Antibodies by age** and select a type in the legend. Follow one age between prevalence and titer. Check which children each value describes.
 - Open **Southern Louisiana** and follow the household surveys to Fox. Select a baseline group, follow it across sampling years, then return through the study to Gelfand's separate table.
 
-Hover or focus to highlight. Click or press Enter to pin a value. Escape clears the selection. Use **View data** to reach coincident marks. A URL fragment identifies the page and selected value. The study pages list linked publications, including papers outside the plotted selection.
+Hover or focus to inspect one observation. Tap, click or press Enter to select the full series and pin the observation. The plotted axis and panel facet may vary. Within a page, study, source, setting, legend group and any sample subdivision stay fixed. Totals and subtotals remain separate and retain their point-level links. Escape clears the selection. Use **View data** to reach coincident marks. A URL fragment identifies the page and selected value. The study pages list linked publications, including papers outside the plotted selection.
 
 ## Scope and display decisions
 

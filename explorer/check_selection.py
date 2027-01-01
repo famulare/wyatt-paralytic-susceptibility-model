@@ -1,0 +1,62 @@
+"""Run with uv run --with playwright explorer/check_selection.py after building."""
+
+import argparse
+from pathlib import Path
+
+from playwright.sync_api import expect, sync_playwright
+
+URL = (Path(__file__).resolve().parents[1] / "build/explorer.html").as_uri()
+
+
+def check(page):
+    page.goto(URL + "#surveys")
+    page.locator("#population").select_option(label="Xinjiang 2011 · Akesu")
+    first = page.locator("#survey1 .mark.hot").first
+    first.focus()
+    expect(page.locator(".mark.hot")).to_have_count(3)
+    first.tap()
+    expect(page.locator("#inspect h3")).to_contain_text("Akesu")
+    expect(page.locator("#population")).to_have_value("Xinjiang 2011 · Akesu")
+    for panel in ("survey1", "survey2", "survey3"):
+        expect(page.locator(f"#{panel} .mark.hot")).to_have_count(3)
+    expect(page.locator(".mark.hot:not([data-key*='akesu'])")).to_have_count(0)
+    expect(page.locator(".mark.target")).to_have_count(1)
+    page.locator('#inspect a[href^="#study"]').click()
+    page.locator('.record a[href^="#surveys"]').click()
+    expect(page.locator(".mark.hot")).to_have_count(9)
+    page.keyboard.press("Escape")
+    expect(page.locator(".mark.dim")).to_have_count(0)
+
+    # Same EU, different survey waves. Keep only one wave across both types.
+    page.goto(URL + "#portugal")
+    page.locator("#pair1 .mark").first.focus()
+    page.keyboard.press("Enter")
+    expect(page.locator(".mark.hot")).to_have_count(6)
+    expect(page.locator(".mark.hot[data-key*='ptinsa']")).to_have_count(0)
+    page.locator("#pair3 .mark.dim").first.focus()
+    expect(page.locator(".mark.hot")).to_have_count(6)
+    expect(page.locator(".mark.target")).to_have_count(1)
+
+    # With type in the legend, follow one type through years or measurements.
+    for route, panel, count in (
+        ("household", "fox1953", 36),
+        ("antibody", "moscow", 30),
+        ("outbreaks", "epidemics", 13),
+    ):
+        page.goto(URL + "#" + route)
+        page.locator(f"#{panel} .mark").first.focus()
+        page.keyboard.press("Enter")
+        expect(page.locator(".mark.hot")).to_have_count(count)
+        expect(page.locator(".sum .hot")).to_have_count(0)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--engine", choices=["chromium", "webkit"], default="chromium")
+    parser.add_argument("--executable")
+    args = parser.parse_args()
+    with sync_playwright() as playwright:
+        browser = getattr(playwright, args.engine).launch(executable_path=args.executable)
+        check(browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True))
+        browser.close()
+        print(args.engine, "selection checks passed")

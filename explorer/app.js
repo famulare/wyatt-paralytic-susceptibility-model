@@ -384,7 +384,7 @@ function entryForStudy(key, k) {
 function measure(k) {
   const [title, intro, ids, note] = pages[k],
     groups = groupNames(rowsFor(ids[0]));
-  let guide = "Select a point for its source. ";
+  let guide = "Select a point to highlight its series and inspect the value. ";
   if (k === "outbreaks")
     guide += "Open circles are calculated from counts. Select any rate to see its original units. ";
   if (k === "risk") guide += "Open circles show calculated percentages or a disputed printed rate. ";
@@ -406,6 +406,13 @@ function populationPicker() {
   const options = [...new Set(rowsFor("survey1").map(population))].sort();
   return `<label>Highlight a sample <select id="population"><option value="">All samples</option>${options.map((o) => `<option>${esc(o)}</option>`).join("")}</select></label>`;
 }
+// A page defines which panels can coordinate. Within it, the series is
+// the evidence context plus the legend and sample strata, independent of
+// the x coordinate, the panel facet and the measured value.
+const seriesFacets = ["study", "source", "setting", "group", "pop"];
+function sameSeries(p, q) {
+  return !p.total && !q.total && seriesFacets.every((key) => p[key] === q[key]);
+}
 function related(p, q) {
   if (p === q) return true;
   if (p.study !== q.study || p.group !== q.group) return false;
@@ -416,14 +423,16 @@ function related(p, q) {
   return false;
 }
 function highlight() {
-  const p = preview || pinned;
+  const p = pinned || preview;
   main.querySelectorAll("[data-key]").forEach((el) => {
     const q = find(el.dataset.key);
     const match = chosen === q.group || chosen === q.study || (q.pop && population(q) === chosen);
-    const active = p ? related(p, q) : match;
+    // Hover inspects a point. A pinned series survives pointer movement.
+    const active = pinned && !pinned.total ? sameSeries(pinned, q) : p ? related(p, q) : match;
     el.classList.toggle("dim", !!(p || chosen) && !active);
     el.classList.toggle("hot", !!(p || chosen) && active);
     el.classList.toggle("target", q === p);
+    el.classList.toggle("inspected", q === preview || q === pinned);
     if (el.matches(".mark,.span"))
       el.style.pointerEvents = chosen && !Object.hasOwn(studies, chosen) && !match ? "none" : "";
   });
@@ -444,7 +453,7 @@ function neighbors(p) {
 }
 function inspect(scroll = false) {
   const picker = document.getElementById("population");
-  if (picker) picker.value = chosen && chosen.includes(" · ") ? chosen : "";
+  if (picker) picker.value = pinned?.pop ? population(pinned) : chosen && chosen.includes(" · ") ? chosen : "";
   const box = document.querySelector("#inspect");
   if (!pinned) document.querySelector(".grid").before(box);
   box.innerHTML = pinned
