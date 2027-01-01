@@ -11,6 +11,7 @@ FIG = "digitized_figure_points"
 CLIN = "human_clinical_rates"
 SERO = "human_serology"
 RULES = json.loads(Path(__file__).with_name("study-series.json").read_text())
+AXES = json.loads(Path(__file__).with_name("figure-axes.json").read_text())
 STATES = ["Charted", "Candidate", "Annotation", "Bespoke", "Catalog"]
 FIELDS = {"cases_n", "deaths_n", "gmt", "case_share_pct", "reported_pct", "reported_rate_per_100k"}
 
@@ -18,13 +19,18 @@ FIELDS = {"cases_n", "deaths_n", "gmt", "case_share_pct", "reported_pct", "repor
 def digitized(rows):
     r = rows[0]
     form = r["representation_type"]
-    if not form:
+    reviewed = "|".join(
+        r[c] or "" for c in ("figure_id", "x_variable", "y_variable", "y_unit", "representation_type")
+    ) in AXES["axes"].get(r["source_id"], [])
+    if not form and not reviewed:
         return "Annotation", "missing mark type"
-    if form not in ("discrete_count_bar", "line_or_point_curve", "scatter_point"):
+    if not reviewed and form not in ("discrete_count_bar", "line_or_point_curve", "scatter_point"):
         return "Bespoke", form
-    if any(a["y_upper"] is not None or a["y_lower"] is not None for a in rows):
+    if not reviewed and any(a["y_upper"] is not None or a["y_lower"] is not None for a in rows):
         return "Bespoke", "interval marks"
-    if not all(r[f] for f in ("x_variable", "y_variable", "x_unit", "y_unit", "x_scale", "y_scale")):
+    if not all(r[f] for f in ("x_variable", "y_variable", "y_unit", "x_scale", "y_scale")) or (
+        not r["x_unit"] and not (reviewed and r["x_scale"] == "categorical_ordered")
+    ):
         return "Annotation", "axis description"
     if r["x_scale"] not in ("categorical_ordered", "linear", "log2", "log10") or r["y_scale"] not in (
         "linear",
@@ -50,11 +56,69 @@ def digitized(rows):
         return "Bespoke", "single x position"
     if any(a["is_primary_extract"] != "TRUE" for a in rows):
         return "Annotation", "secondary extraction"
+    if reviewed:
+        if "gmt" in r["y_variable"].lower() and (
+            r["y_unit"] != "reciprocal_titer" or any(a["y_value"] <= 0 for a in rows)
+        ):
+            return "Annotation", "confirm GMT convention"
+        if any(
+            (a["y_lower"] is not None and a["y_lower"] > a["y_value"])
+            or (a["y_upper"] is not None and a["y_upper"] < a["y_value"])
+            for a in rows
+        ):
+            return "Annotation", "interval bounds"
+        return "Charted", "additional figure axes"
     if "gmt" in r["y_variable"].lower() and r["y_scale"] != "log2":
         return "Annotation", "confirm GMT convention"
     if r["figure_class"] not in RULES["classes"] or r["y_unit"] not in RULES["units"]:
         return "Candidate", "review additional axes"
     return "Charted", "digitized series"
+
+
+def annotate_figure(plot, rows):
+    r = rows[0]
+    if r["y_variable"].lower() == "gmt" and r["y_unit"] == "reciprocal_titer":
+        plot["yscale"] = "log2"
+        plot["sourceScale"] = r["y_scale"]
+        plot["title"] = "Geometric mean antibody titer"
+    if r["source_id"] == "wassilak_2011_nigeria_cvdpv2_jid":
+        if r["figure_id"] == "Fig. 5":
+            details = [json.loads(a["extra_json"]) for a in rows]
+            assert {d["n_visible_digitized_in_panel"] for d in details} == {len(rows)}
+            plot.update(
+                title="Cumulative incidence · cVDPV2 and pre-VDPV2",
+                sub=f"Fig. 5{r['panel_id']} · {len(rows)} distinguishable state markers · Approximate",
+                x=details[0]["panel_description"],
+                zones=[d["geopolitical_zone"] for d in details],
+            )
+        else:
+            plot["sub"] += " · Visible bars only, July 2005 to June 2010"
+    if r["source_id"] == "adamson_1949_chesterfield_cmaj":
+        plot.update(
+            sub="Fig. 2 · Two readings per illness day · Approximate",
+            y="°F (inferred)",
+            repeatedDay=True,
+        )
+    if r["representation_type"] == "step_cdf_or_rcdc":
+        plot["title"] = {
+            "percent_ge_titer": "Percentage at or above titer",
+            "accumulated_percent_ge_titer": "Percentage at or above titer",
+            "cumulative_percent_ge_titer": "Percentage at or above titer",
+            "proportion_above_titer": "Proportion above titer",
+        }[r["y_variable"]]
+        plot["sub"] += " · Digitized thresholds"
+    if any(a["y_lower"] is not None or a["y_upper"] is not None for a in rows):
+        plot["bounds"] = [[a["y_lower"], a["y_upper"]] for a in rows]
+        plot["interval"] = AXES["intervals"][r["source_id"]][r["figure_id"]]
+        if plot["yscale"].startswith("log") and any(
+            v is not None and v <= 0 for pair in plot["bounds"] for v in pair
+        ):
+            raise ValueError("Nonpositive logarithmic interval")
+        plot["sub"] += " · " + plot["interval"] + " where readable"
+    if r["source_id"] == "grassly_2006_india_science" and r["figure_id"] == "Fig. 1E":
+        plot["sub"] += " · Age-standardized by authors, non-polio AFP, ages 0–4"
+    if r["source_id"] == "macklin_2017_who_ivdpv_registry":
+        plot["sub"] += " · Published survival curve, digitized steps"
 
 
 def table_state(r, values):
@@ -118,14 +182,14 @@ def configure_axes(index, spec):
             or p["category"]["variable"] != spec["variable"]
             or p["title"] != spec["measure"]
             or p["y"] != spec["unit"]
-            or p["representation"] != "line_or_point_curve"
+            or p["representation"] != spec.get("representation", "line_or_point_curve")
             or [row[3] for row in p["points"]] != spec["labels"]
         ):
             raise ValueError(f"Check panel coordinates for {key}")
         p.update(
             title=spec["title"],
             context=name,
-            sub=spec["caption"] + " · " + p["sub"].split(" · ")[-1],
+            sub=spec["caption"] + " · " + ("Approximate" if "Approximate" in p["sub"] else "Digitized"),
             note=spec["note"],
         )
         group.append(p)
@@ -137,6 +201,347 @@ def configure_axes(index, spec):
             "panel": spec["panel"],
             "peers": [q["id"] for q in group],
         }
+
+
+# Table views are opt-in by reviewed series rule. A missing/dash cell leaves
+# a gap at its actual position, never a zero, surrogate midpoint or a new bin.
+RATE = "reported_rate_per_100k"
+ANNUAL = {
+    "kalwij_rates": {RATE: "Clinical notifications per 100,000"},
+    "kalwij_national": {"cases_n": "Clinical cases"},
+    "france_mortality": {"deaths_n": "Deaths", RATE: "Deaths per 100,000"},
+    "france_notifications": {"cases_n": "Notifications", RATE: "Notifications per 100,000"},
+    "who_annual_pairs": {
+        RATE: "Notifications per 100,000",
+        "reported_pct": "Deaths per 100 notified cases",
+    },
+    "denmark": {RATE: "Notifications per 100,000"},
+    "sp_1968": {"cases_n": "Paralytic cases", RATE: "Paralytic cases per 100,000"},
+    "waldman": {"cases_n": "Paralytic cases", RATE: "Paralytic cases per 100,000"},
+}
+SURVEYS = {"winston_table1", "xinjiang", "miranda", "insa", "maass", "moscow", "moscow_followup"}
+
+
+def table_views(r, table):
+    rule = r["series_rule"]
+    age = r["lower_yr"] is not None
+    extra = json.loads(r["extra_json"] or "{}")
+    year = r["obs_year_start"]
+    if table == SERO:
+        if rule not in SURVEYS or not age or not r["n_tested"]:
+            return
+        if rule == "insa" and r["age_label_raw"] == "2-14":
+            return
+        cohort = extra["prefecture"] if rule == "xinjiang" else r["subcohort_label"]
+        title = {
+            "seropositive_prevalence": "Antibody prevalence",
+            "triple_positive_prevalence": "Positive for all three types",
+            "triple_negative_prevalence": "Negative for all three types",
+        }[r["metric_type"]]
+        yield (
+            "age",
+            r["locator"],
+            (r["serotype_tested"], cohort, r["timing_relative_to_outbreak"], r["cutoff_titer"]),
+            {"reported_pct": title},
+        )
+        return
+    sex = r["sex_stratum"]
+    endpoint = r["clinical_endpoint"]
+    if rule in ANNUAL and year is not None and year == r["obs_year_end"]:
+        label = "All ages" if r["age_kind"] == "total" else r["age_label_raw"]
+        place = extra.get("province")
+        loc = {"kalwij_rates": "Appendix IIb", "kalwij_national": "Table 10"}.get(rule, r["locator"])
+        yield "year", loc, (place, label, sex, endpoint), ANNUAL[rule]
+    if not age:
+        return
+    if rule in ("france_notifications", "france_mortality"):
+        period = "–".join(str(v) for v in dict.fromkeys([year, r["obs_year_end"]]))
+        yield "age", r["locator"], (period, sex, endpoint), ANNUAL[rule]
+    elif rule == "bombay":
+        window = {1949: "From September 1", 1954: "Through August 10"}.get(year)
+        yield "age", r["locator"], (year, window), {"cases_n": "Paralytic cases by age"}
+    elif rule == "kalwij_province":
+        yield "age", r["locator"], (extra["province"], year, sex), {"cases_n": "Clinical cases by age"}
+    elif rule == "chin" and r["partition_axis"] == "table5_age_race_ses_lt15":
+        yield (
+            "age",
+            r["locator"],
+            (extra["race_ses_group"], "Source classification", endpoint),
+            {"cases_n": "Paralytic cases by age", RATE: "Paralytic cases per 100,000 by age"},
+        )
+    elif rule == "chin" and r["partition_axis"] in ("age_group", "age_x_ses"):
+        yield (
+            "age",
+            r["locator"],
+            (extra.get("ses_group"), sex, endpoint),
+            {"cases_n": "Cases by age", RATE: "Cases per 100,000 by age"},
+        )
+    elif rule == "waldman" and r["row_granularity"] == "atomic_stratum":
+        yield (
+            "age",
+            r["locator"],
+            (year,),
+            {"case_share_pct": "Share of paralytic cases", RATE: "Paralytic cases per 100,000 by age"},
+        )
+
+
+def collect_views(views, r, values, key):
+    if r["is_primary_extract"] != "TRUE":
+        return
+    for axis, loc, strata, fields in table_views(r, key[0]):
+        for v in values:
+            field = v["field"]
+            if field not in fields or v["origin"] != "printed" or v["unit"] != RULES["fields"][field]:
+                continue
+            period = r["series_rule"] == "bombay" or (
+                r["series_rule"] in ("france_notifications", "france_mortality")
+                and r["obs_year_start"] != r["obs_year_end"]
+            )
+            if v["time_basis"] != ("survey" if key[0] == SERO else "period" if period else "year"):
+                continue
+            if field == RATE and v["denominator_basis"] != "resident_population":
+                continue
+            if key[0] == CLIN and field == "reported_pct" and v["denominator_basis"] != "notified_cases":
+                continue
+            group = (
+                r["evidence_unit_id"],
+                r["source_id"],
+                r["setting_id"],
+                r["series_rule"],
+                axis,
+                loc,
+                strata,
+                field,
+                fields[field],
+            )
+            views[group].append((r, v, key))
+
+
+def draw_tables(views, append, states, data, positions):
+    for (_, source, setting, rule, axis, loc, strata, field, title), items in views.items():
+        if len(items) < 2:
+            continue
+        year = axis == "year"
+        x = "obs_year_start" if year else "lower_yr"
+        items.sort(key=lambda a: a[0][x])
+        if len({r[x] for r, _, _ in items}) != len(items):
+            raise ValueError(f"Repeated {axis} in {rule}: {strata}")
+        if not year and any(
+            a["upper_exclusive_yr"] is None or a["upper_exclusive_yr"] > b["lower_yr"]
+            for (a, _, _), (b, _, _) in itertools.pairwise(items)
+        ):
+            continue
+        keys = [k for _, _, k in items]
+        study = data["studies"][positions[keys[0]][0]]
+        # Preserve existing series links for complete French count tables.
+        if (
+            not year
+            and rule in ("france_notifications", "france_mortality")
+            and field != RATE
+            and all(states[k][0] == "Charted" for k in keys)
+        ):
+            continue
+        place = study["links"][source]["places"][setting][0]
+        desc = " · ".join(str(v) for v in strata if v and v != "all")
+        if rule == "winston_table1":
+            desc = (
+                desc.replace("main_cohort_table1_tc_mouse · ", "")
+                .replace("convalescent_post_outbreak", "After the outbreak")
+                .replace("pre_outbreak", "Before the outbreak")
+            )
+        if rule in ("moscow", "moscow_followup"):
+            desc = (
+                desc.replace("triple_positive · ", "")
+                .replace("triple_negative · ", "")
+                .replace("nt_1_4", "neutralization")
+                .replace("post_campaign", "after campaign")
+            )
+        desc = (
+            desc.replace("combined_clinical", "clinical cases")
+            .replace("paralytic_all", "paralytic cases")
+            .replace("cross_sectional_endemic", "cross-sectional survey")
+            .replace(">=", "≥")
+        )
+        if rule in ("chin", "who_annual_pairs"):
+            desc = place + " · " + desc
+        coords = [
+            (r[x], float(v["stored_value"]), str(r[x]) if year else r["age_label_raw"])
+            for r, v, _ in items
+        ]
+        plot = append(
+            keys,
+            title,
+            desc + " · " + loc,
+            "Year" if year else "Age (years)",
+            RULES["fields"][field],
+            "linear",
+            "linear",
+            "dots",
+            coords,
+        )
+        plot["field"] = field
+        if not year:
+            plot["ends"] = [r["upper_exclusive_yr"] for r, _, _ in items]
+        if rule in SURVEYS:
+            plot["tags"] = ["prevalence"]
+        states.update(dict.fromkeys(keys, ("Charted", rule)))
+
+
+def case_views(db, append, states):
+    groups = defaultdict(list)
+    for r in db.execute("""SELECT * FROM case_line_lists WHERE is_primary_extract='TRUE'
+          AND age_yr IS NOT NULL ORDER BY age_yr,case_id"""):
+        groups[r["evidence_unit_id"], r["source_id"], r["setting_id"], r["clinical_endpoint"]].append(r)
+    for (*_, endpoint), rows in groups.items():
+        if len(rows) < 3 or rows[-1]["age_yr"] == rows[0]["age_yr"]:
+            continue
+        keys = [("case_line_lists", r["case_id"]) for r in rows]
+        desc = {
+            "paralytic_all": "paralytic cases",
+            "afp_declared_all_causes": "all AFP",
+            "afp_confirmed_polio": "confirmed polio",
+            "residual_paralysis_60d": "residual paralysis at 60 days",
+        }.get(endpoint, endpoint.replace("_", " "))
+        reference = (
+            "Approximate age at the index twin’s onset. "
+            if rows[0]["source_id"] == "herndon_1951_nc_twins"
+            else ""
+        )
+        plot = append(
+            keys,
+            "Individual ages · " + desc,
+            f"{reference}{len(rows)} records with numeric ages. Vertical spacing separates nearby ages.",
+            "Age (years)",
+            "Records",
+            "linear",
+            "linear",
+            "strip",
+            [(r["age_yr"], None, r["age_label_raw"]) for r in rows],
+        )
+        plot["field"] = "age_yr"
+        states.update(dict.fromkeys(keys, ("Charted", "individual ages")))
+
+
+RATIOS = {
+    "OR": "Odds ratio",
+    "OR_unmatched": "Unmatched odds ratio",
+    "matched_OR": "Matched odds ratio",
+    "OR_univariate_mortality": "Mortality odds ratio",
+    "risk_ratio": "Risk ratio",
+    "adjusted_odds_ratio": "Adjusted odds ratio",
+    "gmt_ratio_no_opv0_vs_opv0": "Antibody GMT ratio",
+}
+
+
+def contrast_views(db, append, states):
+    groups = defaultdict(list)
+    for r in db.execute("""SELECT * FROM human_cofactors_and_ve
+        WHERE is_primary_extract='TRUE' AND value_provenance='printed_verbatim'
+        AND ci95_lo>0 AND ci95_lo<=reported_effect_value AND reported_effect_value<=ci95_hi
+        AND stratum_label IS NOT NULL ORDER BY exp_id"""):
+        if r["reported_effect_measure"] in RATIOS:
+            groups[
+                tuple(
+                    r[c]
+                    for c in (
+                        "source_id",
+                        "evidence_unit_id",
+                        "setting_id",
+                        "locator",
+                        "clinical_endpoint",
+                        "contrast_design",
+                        "cofactor_domain",
+                        "reported_effect_measure",
+                    )
+                )
+            ].append(r)
+    for (*_, loc, endpoint, design, domain, measure), rows in groups.items():
+        if len(rows) < 2 or len({r["stratum_label"] for r in rows}) != len(rows):
+            continue
+        keys = [("human_cofactors_and_ve", r["exp_id"]) for r in rows]
+        plot = append(
+            keys,
+            RATIOS[measure]
+            + " · "
+            + {
+                "ses_hygiene": "social factors and hygiene",
+                "opv_doses": "OPV doses",
+                "opv_dose_order": "OPV dose order",
+                "im_injection_provocation": "intramuscular injections",
+                "maternal_ab": "maternal antibodies",
+                "hla_or_host_genotype": "host genotype",
+                "vaccine_strain_regime": "vaccine group",
+            }.get(domain, domain),
+            f"{endpoint} · {design} · {loc} · Published estimates with 95% CI",
+            "Reported contrast",
+            "ratio",
+            "categorical_ordered",
+            "log2",
+            "forest",
+            [(None, r["reported_effect_value"], r["stratum_label"]) for r in rows],
+        )
+        plot.update(
+            field="reported_effect_value",
+            interval="95% CI",
+            bounds=[[r["ci95_lo"], r["ci95_hi"]] for r in rows],
+        )
+        states.update(dict.fromkeys(keys, ("Charted", "published ratios")))
+
+
+def surveillance_views(db, append, states):
+    table = "virological_surveillance_and_shedding"
+    groups = defaultdict(list)
+    for r in db.execute(f"""SELECT * FROM {table} WHERE value_provenance='printed_verbatim'
+        AND is_primary_extract='TRUE' AND reported_pct BETWEEN 0 AND 100 AND n_tested>0
+        AND obs_year_start=obs_year_end AND metric_type='isolation_yield'
+        ORDER BY obs_year_start"""):
+        source = r["source_id"]
+        target = r["target_agent"]
+        extra = json.loads(r["extra_json"] or "{}")
+        if source == "BR_SCHATZMAYR_1972":
+            base = "Specimens tested" if target == "any_PV" else "Poliovirus-positive isolates"
+            desc = "Rio · Table 2 · Sampling months vary"
+        elif source == "cn_vapp_wen_2020_afp":
+            base = (
+                "AFP · "
+                + {"RP": "Residual paralysis", "no_RP": "No residual paralysis"}[extra["status"]]
+            )
+            desc = "Table 1 · Under 15 years"
+        elif source == "cn_zhang_1997":
+            base = "AFP surveillance"
+            desc = "Table 8 · National series"
+        else:
+            continue
+        groups[source, r["setting_id"], r["specimen_type"], base, desc, target].append(r)
+    for (source, _, specimen, base, desc, target), rows in groups.items():
+        if len(rows) < 3 or len({r["obs_year_start"] for r in rows}) != len(rows):
+            continue
+        keys = [(table, r["viro_id"]) for r in rows]
+        coords = []
+        for r in rows:
+            year = r["obs_year_start"]
+            months = json.loads(r["extra_json"] or "{}").get("months_covered", "")
+            coords.append(
+                (year, r["reported_pct"], f"{year} {months} · n = {r['n_tested']}".replace("  ", " "))
+            )
+        name = {
+            "any_PV": "Any poliovirus",
+            "non_polio_ev": "Non-polio enterovirus",
+            "all_enterovirus": "Any enterovirus",
+        }.get(target, target)
+        plot = append(
+            keys,
+            name + " · " + base,
+            desc + " · " + specimen,
+            "Year",
+            "percent",
+            "linear",
+            "linear",
+            "dots",
+            coords,
+        )
+        plot["field"] = "reported_pct"
+        states.update(dict.fromkeys(keys, ("Charted", "surveillance by year")))
 
 
 def compile_graphics(db, data, blocks, fields):
@@ -179,14 +584,19 @@ def compile_graphics(db, data, blocks, fields):
             }
         )
 
+        return charts[k][-1]
+
     twins = dict(db.execute("SELECT figure_key,clinical_key FROM observation_link"))
     groups = defaultdict(list)
     for r in db.execute(
         "SELECT * FROM digitized_figure_points ORDER BY source_id,figure_id,panel_id,series_label,point_order,fig_pt_id"
     ):
+        # In Wassilak Fig. 5, zone is a marker attribute on a single state
+        # scatterplot. Retain it per point and keep the six panel axes separate.
+        combined = r["source_id"] == "wassilak_2011_nigeria_cvdpv2_jid" and r["figure_id"] == "Fig. 5"
         groups[
             tuple(
-                r[f]
+                None if combined and f == "series_label" else r[f]
                 for f in (
                     "source_id",
                     "evidence_unit_id",
@@ -221,11 +631,11 @@ def compile_graphics(db, data, blocks, fields):
             and r["y_scale"] == "linear"
             and min(a["y_value"] for a in rows) >= 0
         )
-        append(
+        plot = append(
             keys,
             r["y_variable"],
             subtitle + (" · Approximate" if approx else " · Digitized"),
-            r["x_variable"] + " (" + r["x_unit"] + ")",
+            r["x_variable"] + (" (" + r["x_unit"] + ")" if r["x_unit"] else ""),
             r["y_unit"],
             r["x_scale"],
             r["y_scale"],
@@ -233,8 +643,9 @@ def compile_graphics(db, data, blocks, fields):
             [(a["x_value"], a["y_value"], a["x_label_raw"]) for a in rows],
         )
 
+        if state[1] == "additional figure axes":
+            annotate_figure(plot, rows)
         if r["x_scale"] == "categorical_ordered":
-            plot = charts[positions[keys[0]][0]][-1]
             plot["representation"] = r["representation_type"]
             plot["category"] = {
                 "figure": r["figure_id"],
@@ -289,6 +700,7 @@ def compile_graphics(db, data, blocks, fields):
         if v["field"] in FIELDS:
             values[v["source_table"], v["row_key"]].append(v)
     series = defaultdict(list)
+    views = defaultdict(list)
     diagnostics = Counter()
     for table, id_field in [(CLIN, "obs_id"), (SERO, "sero_id")]:
         sql = f"""SELECT c.*,r.* FROM measurement_context c JOIN {table} r
@@ -312,6 +724,7 @@ def compile_graphics(db, data, blocks, fields):
                 diagnostics["At least one outcome with unknown time basis"] += int(
                     any(v["time_basis"] == "unknown" for v in values[key])
                 )
+            collect_views(views, r, values[key], key)
             spec = RULES["age"].get(r["series_rule"])
             if not spec or r["age_kind"] not in ("interval", "single_age", "open_upper"):
                 continue
@@ -362,6 +775,10 @@ def compile_graphics(db, data, blocks, fields):
         if rule == "santoro":
             charts[positions[keys[0]][0]][-1]["tags"] = ["titers" if field == "gmt" else "prevalence"]
         states.update(dict.fromkeys(keys, ("Charted", rule)))
+    draw_tables(views, append, states, data, positions)
+    case_views(db, append, states)
+    contrast_views(db, append, states)
+    surveillance_views(db, append, states)
     states.update(
         dict.fromkeys(
             [(CLIN, key) for key in twins.values()], ("Bespoke", "linked copy of plotted figure")

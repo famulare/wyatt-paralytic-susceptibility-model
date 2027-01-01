@@ -121,7 +121,7 @@ class Prototype(unittest.TestCase):
                     self.assertIn(cutoff, p["note"])
                 if p["y"] == "reciprocal_titer":
                     self.assertEqual(p["yscale"], "log2")
-        self.assertEqual((len(groups), cells), (22, 522))
+        self.assertEqual((len(groups), cells), (43, 1065))
 
     def test_study_plots(self):
         seen = {(p["table"], p["key"]) for p in self.rows}
@@ -151,8 +151,19 @@ class Prototype(unittest.TestCase):
                             (x, y, label), (fields["x_value"], fields["y_value"], fields["x_label_raw"])
                         )
                         self.assertEqual(
-                            (plot["xscale"], plot["yscale"]), (fields["x_scale"], fields["y_scale"])
+                            (plot["xscale"], plot.get("sourceScale", plot["yscale"])),
+                            (fields["x_scale"], fields["y_scale"]),
                         )
+                        if "sourceScale" in plot:
+                            self.assertEqual(
+                                (fields["y_variable"].lower(), fields["y_unit"], plot["yscale"]),
+                                ("gmt", "reciprocal_titer", "log2"),
+                            )
+                        if "bounds" in plot:
+                            self.assertEqual(plot["bounds"][j], [fields["y_lower"], fields["y_upper"]])
+                            for bound in plot["bounds"][j]:
+                                if bound is not None and plot["yscale"].startswith("log"):
+                                    self.assertGreater(bound, 0)
                         if "category" in plot:
                             self.assertTrue(label)
                             self.assertEqual(
@@ -168,6 +179,26 @@ class Prototype(unittest.TestCase):
                             other = block[plot["also"][j]]
                             self.assertEqual(other[0], source)
                             self.assertEqual(other[3][self.data["fields"][other[1]].index("cases_n")], y)
+                    elif table == "case_line_lists":
+                        self.assertEqual(
+                            (x, y, label), (fields["age_yr"], None, fields["age_label_raw"])
+                        )
+                    elif table == "human_cofactors_and_ve":
+                        self.assertEqual(
+                            (label, y), (fields["stratum_label"], fields["reported_effect_value"])
+                        )
+                        self.assertEqual(plot["bounds"][j], [fields["ci95_lo"], fields["ci95_hi"]])
+                    elif "field" in plot:
+                        self.assertEqual(y, fields[plot["field"]])
+                        if "ends" in plot:
+                            self.assertEqual(label, fields["age_label_raw"])
+                            if j > 0:
+                                self.assertLessEqual(plot["ends"][j - 1], x)
+                        else:
+                            self.assertEqual(x, fields["obs_year_start"])
+                            self.assertEqual(x, fields["obs_year_end"])
+                            if j > 0:
+                                self.assertLess(plot["points"][j - 1][1], x)
                     else:
                         self.assertEqual(label, fields["age_label_raw"])
                         self.assertIn(
@@ -179,7 +210,7 @@ class Prototype(unittest.TestCase):
                         )
         coverage = self.data["coverage"]
         self.assertEqual(len(units), coverage["studies"])
-        self.assertEqual(len(series), 548)
+        self.assertEqual(len(series), 1666)
         self.assertEqual(len(seen), sum(r["Charted"] for r in coverage["summary"].values()))
         self.assertEqual(sum(sum(r.values()) for r in coverage["summary"].values()), 65383)
 

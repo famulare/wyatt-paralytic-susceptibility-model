@@ -521,6 +521,7 @@ function route() {
   let [name, id, key, t, source, index] = location.hash.slice(1).split("/");
   try {
     if (id) id = decodeURIComponent(id);
+    if (name === "series" && key) key = decodeURIComponent(key);
     if (source) source = decodeURIComponent(source);
   } catch {
     id = null;
@@ -554,12 +555,14 @@ function route() {
   } else if (["studies", "papers", "all"].includes(name)) content = directory(name, id);
   else if (name === "coverage") content = coveragePage();
   else if (name === "charts") content = chartDirectory(id);
+  else if (name === "series") content = seriesGallery(id || "", key, t);
   else if (name === "figures") content = figures(id);
   else if (name === "topic" && Object.hasOwn(topics, id)) content = topicPage(id, key);
   else if (name === "paper" && Object.hasOwn(papers, id)) content = paperPage(id);
   else if (name === "search") content = searchPage(id || "", t, key);
   else content = landscape();
   main.innerHTML = content;
+  if (name === "series") drawGallery();
   document.title = main.querySelector("h1").textContent + " · Polio evidence explorer";
   main.focus({ preventScroll: true });
   window.scrollTo(0, 0);

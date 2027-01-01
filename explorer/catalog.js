@@ -17,6 +17,142 @@ document.addEventListener("submit", (e) => {
     location.hash = "search/" + enc(e.target.querySelector("input").value.trim());
   }
 });
+// Interleave studies so one large extraction cannot fill the first page.
+let figureIndex;
+function figureRows() {
+  if (!figureIndex) {
+    figureIndex = entries(studies).flatMap(([k, u]) =>
+      (u.plots || []).map((p) => {
+        const pub = papers[p.source],
+          place = u.links[p.source].places[p.setting];
+        const terms = [
+          k,
+          u.info[0],
+          ...place,
+          p.source,
+          pub.authors_year,
+          pub.title_original,
+          pub.year,
+          p.title,
+          p.sub,
+          p.context,
+          p.note,
+          p.x,
+          p.y,
+          p.field,
+          p.marks,
+          p.interval,
+          p.breakdown?.panel,
+          p.breakdown?.axis,
+          p.category?.series,
+          p.category?.variable,
+          ...p.tags.flatMap((t) => [topics[t].title, topics[t].aliases]),
+        ];
+        if (p.marks !== "matrix") terms.push(...p.points.map((r) => r[3]));
+        return {
+          k,
+          p,
+          text: fold(terms.join(" ")),
+          visible: fold([place[0], pub.authors_year, p.title, p.sub, p.context, p.x, p.y].join(" ")),
+        };
+      }),
+    );
+  }
+  return figureIndex;
+}
+function figureForm(query = "", scope = "") {
+  return `<form id="figureSearch" data-scope="${esc(scope)}" role="search">
+    <input type="search" aria-label="Search study figures" value="${esc(query)}" placeholder="Place, year, measure…">
+    <button>Find figures</button></form>`;
+}
+document.addEventListener("submit", (e) => {
+  if (e.target.id !== "figureSearch") return;
+  e.preventDefault();
+  location.hash =
+    "series/" + enc(e.target.querySelector("input").value.trim()) + "/" + enc(e.target.dataset.scope) + "/1";
+});
+function seriesGallery(query = "", scope = "", index) {
+  const tag = Object.hasOwn(topics, scope),
+    study = Object.hasOwn(studies, scope);
+  if (!tag && !study) scope = "";
+  const title = tag ? topics[scope].title : study ? studies[scope].info[0] : "Study figures";
+  const words = fold(query).split(" ").filter(Boolean);
+  const comparisons = entries(pages).filter(([key, page]) => {
+    if (tag && !topics[scope].charts.includes(key)) return false;
+    return points.some((p) => {
+      if (pageFor(p) !== key || (study && p.study !== scope)) return false;
+      const terms = fold(
+        [
+          page[0],
+          page[1],
+          p.source,
+          p.group,
+          p.label,
+          p.pop,
+          p.unit,
+          studies[p.study].info[0],
+          cite(p).authors_year,
+        ].join(" "),
+      );
+      return words.every((w) => (" " + terms).includes(" " + w));
+    });
+  });
+  const matches = figureRows().filter(
+    ({ k, p, text }) =>
+      (tag ? p.tags.includes(scope) : study ? k === scope : true) &&
+      words.every((w) => (" " + text).includes(" " + w)),
+  );
+  const score = (row) => words.filter((w) => (" " + row.visible).includes(" " + w)).length;
+  if (words.length) matches.sort((a, b) => score(b) - score(a));
+  else if (!scope) {
+    // Start with three complementary examples before the rest of the studies.
+    const first = ["thrupp", "winston", "portugal"];
+    const order = (k) => (first.includes(k) ? first.indexOf(k) : first.length);
+    matches.sort((a, b) => order(a.k) - order(b.k));
+  }
+  const ranks = new Map();
+  const rows = matches
+    .map((row) => {
+      const rank = ranks.get(row.k) || 0;
+      ranks.set(row.k, rank + 1);
+      return { ...row, rank };
+    })
+    .sort((a, b) => score(b) - score(a) || a.rank - b.rank);
+  function preview({ k, p }) {
+    const place = studies[k].links[p.source].places[p.setting][0] || studies[k].info[0];
+    const unit = p.marks === "forest" ? "Published contrasts" : pretty(p.y);
+    const byline = papers[p.source].authors_year.split(",")[0].replace(/\s*\(\d{4}\)$/, "");
+    const sub = p.breakdown
+      ? p.note
+      : pretty(p.sub.startsWith(place + " · ") ? p.sub.slice(place.length + 3) : p.sub);
+    return `<a class="seriesPreview" href="#study/${enc(k)}/${p.id}" data-plot="${p.id}">
+      <small>${esc(place)} · ${esc(byline)} · ${papers[p.source].year}</small>
+      <h3>${esc(plotName(p))}</h3><span>${esc(sub)}</span>
+      <div class="plotUnit">${p.breakdown ? esc(p.sub) + " · " : ""}${esc(unit)}${p.marks !== "forest" && p.yscale.startsWith("log") ? " · " + p.yscale : ""}</div><svg aria-hidden="true"></svg>
+      <div class="plotX">${esc(p.marks === "forest" ? "Ratio · log₂" : pretty(p.x))}</div>
+    </a>`;
+  }
+  return (
+    crumb('<a href="#figures">All figures</a>') +
+    `<h1>${esc(title)}</h1>` +
+    figureForm(query, scope) +
+    `<div class="links">${rows.length.toLocaleString("en-US")} series · ${ranks.size} ${ranks.size === 1 ? "study" : "studies"}
+    ${scope ? `<a href="#series/${enc(query)}">Search all studies</a>` : ""}
+    ${query ? `<a href="#series//${enc(scope)}">Clear search</a>` : ""}
+    ${study ? `<a href="#study/${enc(scope)}">Study records</a>` : ""}</div>
+    ${comparisons.length ? `<details class="comparisons" ${!rows.length ? "open" : ""}><summary>Related comparisons · ${comparisons.length}</summary>${comparisons.map(([key, page]) => entry(key, page[1])).join("")}</details>` : ""}
+    ${rows.length ? `<div class="gallery">${list(rows, preview, "#series/" + enc(query) + "/" + enc(scope), index, 12)}</div>` : `<p>No study plots match. Try fewer words or <a href="#search/${enc(query)}">search the full inventory</a>.</p>`}`
+  );
+}
+function drawGallery() {
+  const byId = new Map(figureRows().map(({ k, p }) => [p.id, { k, p }]));
+  for (const box of main.querySelectorAll(".seriesPreview")) {
+    const { p, k } = byId.get(box.dataset.plot);
+    if (p.marks === "matrix") drawMatrix(box, p, k, true);
+    else drawStudy(box, p, k, 0, null, true);
+  }
+}
+
 function figures(index) {
   const keys = Object.keys(studies).filter((k) => studies[k].plots);
   const n = keys.reduce((a, k) => a + studies[k].plots.length, 0);
@@ -28,13 +164,27 @@ function figures(index) {
   for (const [k, p] of views) {
     const place = studies[k].links[p.source].places[p.setting][1];
     const name =
-      { DNK: "Denmark", FRA: "France", TJK: "Tajikistan", ITA: "Bari, Italy", JPN: "Japan" }[place] ||
-      studies[k].info[0];
+      {
+        BRA: "São Paulo, Brazil",
+        PRT: "Portugal",
+        USA: "United States",
+        SWE: "Sweden",
+        CRI: "Costa Rica",
+        MUL: "Newly independent states",
+        COL: "Colombia",
+        MRT: "Mauritania",
+        CHN: k === "xinjiang" ? "Xinjiang, China" : "China",
+        DNK: "Denmark",
+        FRA: "France",
+        TJK: "Tajikistan",
+        ITA: "Bari, Italy",
+        JPN: "Japan",
+      }[place] || studies[k].info[0];
     if (!groups.has(name)) groups.set(name, []);
     groups
       .get(name)
       .push(
-        `<a class="entry" href="#study/${enc(k)}/${p.id}/1/panels"><span>${esc(p.title)}<small>${esc(p.breakdown.axis)} × ${esc(p.breakdown.panel.toLowerCase())}</small></span></a>`,
+        `<a class="entry" href="#study/${enc(k)}/${p.id}/1/panels"><span>${esc(p.title)}<small>${esc(p.breakdown.axis)} × ${esc(p.breakdown.panel.toLowerCase())} · ${papers[p.source].year}</small></span></a>`,
       );
   }
   const plotLink = (k, p, featured = false) =>
@@ -57,8 +207,14 @@ function figures(index) {
   }
   return (
     crumb("Figures") +
-    `<h1>All figures</h1><p class="intro">${n} study series and ${Object.keys(pages).length} comparisons covering ${data.coverage.studies} studies.</p>
- <div class="links"><a href="#coverage">Graphical coverage</a><a href="#charts">Study directory</a></div>
+    `<h1>All figures</h1><p class="intro">${n.toLocaleString("en-US")} study series and ${Object.keys(pages).length} comparisons covering ${data.coverage.studies} studies.</p>
+ ${figureForm()}<div class="links"><a href="#series">Browse all plots</a><a href="#coverage">Graphical coverage</a><a href="#charts">Study directory</a></div>
+ <details class="comparisons"><summary>Browse by measurement</summary>${entries(topics)
+   .map(([key, topic]) => {
+     const count = figureRows().filter(({ p }) => p.tags.includes(key)).length;
+     return count ? `<a class="entry" href="#series//${key}">${esc(topic.title)} · ${count}</a>` : "";
+   })
+   .join("")}</details>
  <details class="comparisons" id="axisViews"><summary>Switch axes · ${views.length} figures</summary>${[...groups].map(([place, links]) => `<h3>${esc(place)}</h3>${links.join("")}`).join("")}</details>
  <details class="comparisons"><summary>Selected comparisons · ${Object.keys(pages).length}</summary>${Object.keys(
    pages,
@@ -66,13 +222,13 @@ function figures(index) {
    .map((k) => entry(k, pages[k][1]))
    .join("")}</details>
  ${!index || index === "1" ? `<h2>Heatmaps</h2>${grids.map(([k, p]) => plotLink(k, p, true)).join("")}` : ""}
- <h2>Study figures</h2><p>${n} series across ${keys.length} studies, including the heatmaps.</p>${list(keys, group, "#figures", index, 8)}`
+ <h2>Study figures</h2><p>${n.toLocaleString("en-US")} series across ${keys.length} studies, including the heatmaps.</p>${list(keys, group, "#figures", index, 8)}`
   );
 }
 function landscape() {
   const groups = [...new Set(Object.values(topics).map((t) => t.group))];
   return `<div class="home"><div class="eyebrow">Historical evidence</div><h1>What did polio studies measure?</h1>
- ${searchForm()}<div class="links"><a href="#figures">All figures</a> <a href="#charts">Study figures</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
+ ${searchForm()}<div class="links"><a href="#figures">All figures</a> <a href="#series">Browse plots</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
  <div class="columns">${groups
    .map(
      (g) =>
@@ -135,6 +291,7 @@ function topicPage(t, index) {
   return (
     crumb(esc(group)) +
     `<h1>${esc(title)}</h1>
+ ${figureRows().some(({ p }) => p.tags.includes(t)) ? `<div class="links"><a href="#series//${t}">Browse ${figureRows().filter(({ p }) => p.tags.includes(t)).length} study plots</a></div>` : ""}
  ${charts.map((k) => entry(k, pages[k][1])).join("")}
  <section class="section"><h2>Studies · ${keys.length}</h2>${list(keys, (k) => studyItem(k, t), "#topic/" + t, index)}</section>`
   );

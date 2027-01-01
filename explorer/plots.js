@@ -31,6 +31,7 @@ function panelView(series, plots, point) {
     context: coordinate(series, point),
     x: series.breakdown.panel,
     points: peers.map((p) => [p.points[point][0], null, p.points[point][2], p.context]),
+    bounds: series.bounds && peers.map((p) => p.bounds[point]),
     links: peers.map((p) => p.id + "/" + (point + 1) + "/panels"),
     initial: peers.indexOf(series),
   };
@@ -46,7 +47,7 @@ function mountPlots(k, t, s) {
     plots.findIndex((p) => p.id === requested),
   );
   host.className = "section studyPlots";
-  host.innerHTML = `<div class="plotSwitch"><h2>Study figures</h2>
+  host.innerHTML = `<div class="plotSwitch"><h2>Study figures</h2>${plots.length > 3 ? `<a href="#series//${enc(k)}">Browse plots</a>` : ""}
  ${plots.length > 1 ? `<div><button id="prevPlot">Previous</button><span id="plotIndex"></span><button id="nextPlot">Next</button></div>` : ""}</div>
  ${plots.length > 1 ? `<select aria-label="Study series">${plots.map((p, i) => `<option value="${i}">${i + 1}. ${esc(p.breakdown ? p.context + " · " + p.title : plotName(p))}${p.context ? "" : " · " + esc(pretty(p.sub))}</option>`).join("")}</select>` : ""}
  <div id="plotContent"></div>`;
@@ -77,12 +78,16 @@ function mountPlots(k, t, s) {
     const setting = studies[k].links[p.source].places[p.setting];
     const place = p.breakdown ? null : setting[0] || setting[1];
     const axis =
-      p.breakdown && !pivot ? (p.breakdown.axis === "Age" ? "Age (years)" : p.breakdown.axis) : p.x;
+      p.breakdown && !pivot
+        ? p.breakdown.axis === "Age" && !p.points.some((r) => r[3].includes(" mo"))
+          ? "Age (years)"
+          : p.breakdown.axis
+        : p.x;
     const unit = (u, scale) => esc(pretty(u)) + (scale.startsWith("log") ? " · " + scale : "");
-    box.innerHTML = `${switcher}<h3>${esc(caption)}</h3><p>${place && place !== studies[k].info[0] ? esc(place) + " · " : ""}${esc(p.note || pretty(p.sub))}</p>
- <div class="plotUnit">${p.note ? esc(p.sub) + " · " : ""}${unit(p.y, p.yscale)}</div>
+    box.innerHTML = `${switcher}<h3>${esc(caption)}</h3><p>${place && place !== studies[k].info[0] && !p.sub.startsWith(place + " · ") ? esc(place) + " · " : ""}${esc(p.note || pretty(p.sub))}</p>
+ <div class="plotUnit">${p.note ? esc(p.sub) + " · " : ""}${p.marks === "forest" ? "Published contrasts" : unit(p.y, p.yscale)}</div>
  <svg tabindex="0" role="slider" aria-label="${esc(caption)}" aria-valuemin="1" aria-valuemax="${p.points.length}"></svg>
- <div class="plotX">${unit(axis, p.xscale)}</div>
+ <div class="plotX">${p.marks === "forest" ? "Ratio · log₂" : unit(axis, p.xscale)}</div>
  <div class="readout"><button aria-label="Previous observation">−</button><output></output><button aria-label="Next observation">+</button></div>
  <div class="links"><button id="pointRecord">View record</button><a href="#study/${enc(k)}/${p.id}">Series link</a>
  ${p.tags.map(topicLink).join("")}</div><div id="sourceRow"></div><div class="byline">${paperLink(p.source)}</div>`;
@@ -131,13 +136,16 @@ function studyRows(k) {
   }
   return cachedStudy.rows;
 }
-function drawStudy(box, p, k, initial = 0, onSelect) {
+function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
   const svg = box.querySelector("svg"),
     rows = p.points,
     cat = p.xscale === "categorical_ordered",
+    strip = p.marks === "strip",
+    forest = p.marks === "forest",
     bar = p.marks === "bars";
   const repeat = cat && new Set(rows.map((r) => r[3])).size !== rows.length;
-  const category = ([, x, , label]) => (repeat && x != null ? label + " (" + x + ")" : label);
+  const category = ([, x, , label]) =>
+    repeat && !p.repeatedDay && x != null ? label + " (" + x + ")" : label;
   const transform = (s) => (s === "log2" ? Math.log2 : s === "log10" ? Math.log10 : (v) => v);
   const inverse = (s) => (s === "log2" ? (v) => 2 ** v : s === "log10" ? (v) => 10 ** v : (v) => v);
   const xs = rows.map((r, i) => (cat ? i : transform(p.xscale)(r[1]))),
@@ -145,14 +153,27 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
   const tail = p.ends?.at(-1) === null;
   const xmin = p.ends ? 0 : Math.min(...xs),
     xmax = p.ends ? (tail ? xs.at(-1) : p.ends.at(-1)) : Math.max(...xs),
-    ymin = Math.min(...ys),
-    ymax = Math.max(...ys);
-  const bottom = p.yscale === "linear" ? Math.min(ymin, 0) : Math.floor(ymin);
+    extent = p.bounds
+      ? ys.concat(
+          p.bounds
+            .flat()
+            .filter((v) => v != null)
+            .map(transform(p.yscale)),
+        )
+      : ys,
+    ymin = Math.min(...extent),
+    ymax = Math.max(...extent);
+  const bottom = p.repeatedDay
+    ? Math.floor(ymin)
+    : p.yscale === "linear"
+      ? Math.min(ymin, 0)
+      : Math.floor(ymin);
   const rough = (ymax - bottom || 1) / 4;
   const power = 10 ** Math.floor(Math.log10(rough));
   const step = ([1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].find((a) => a * power >= rough) || 10) * power;
   const top = p.yscale === "linear" ? bottom + 4 * step : Math.max(bottom + 1, Math.ceil(ymax));
-  const nice = (v) => Number(v.toPrecision(4)).toString();
+  const nice = (v) =>
+    v >= 1000000 ? Number((v / 1000000).toPrecision(4)) + "M" : Number(v.toPrecision(4)).toString();
   let coords = [],
     active = p.initial ?? initial;
   const [prev, next] = box.querySelectorAll(".readout button");
@@ -160,8 +181,15 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
     active = i;
     onSelect?.(i);
     const [, x, y, label] = rows[i];
-    const summary =
+    let summary =
       (cat ? category(rows[i]) : label || x) + " · " + y + (p.y === "percent" ? "%" : " " + pretty(p.y));
+    if (p.zones) summary = p.zones[i] + " · " + x + "% · " + y + " per 100,000";
+    if (p.repeatedDay) summary = "Day " + label + ", reading " + ((i % 2) + 1) + " · " + y + " °F";
+    if (strip) summary = "Record " + (i + 1) + " · " + x + " years";
+    if (forest) summary = i + 1 + ". " + pretty(label) + " · " + y;
+    const bounds = p.bounds?.[i];
+    if (bounds?.some((v) => v != null))
+      summary += " · " + p.interval + " " + bounds.map((v) => v ?? "…").join(" to ");
     box.querySelector("output").textContent = summary;
     box.querySelector('a[href*="/series-"]').href =
       "#study/" + enc(k) + "/" + (p.links?.[i] ?? p.id + "/" + (i + 1));
@@ -176,7 +204,7 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
   function render() {
     const w = svg.clientWidth;
     if (!w) return;
-    const left = 55,
+    const left = strip ? 18 : 55,
       right = w - (tail ? 58 : 24),
       b = 200;
     const x = (v) => left + ((right - left) * (v - xmin)) / (xmax - xmin);
@@ -185,7 +213,7 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
       `<text x="${a}" y="${c}" text-anchor="${align}">${esc(v)}</text>`;
     let html = "";
     const n = p.yscale === "linear" ? 4 : Math.min(4, top - bottom);
-    for (let i = 0; i <= n; i++) {
+    for (let i = 0; !strip && i <= n; i++) {
       const v =
         p.yscale === "linear"
           ? bottom + ((top - bottom) * i) / n
@@ -194,14 +222,13 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
         `<path d="M${left},${y(v)}H${right}" stroke="var(--grid)"/>` +
         txt(left - (p.breakdown ? 12 : 6), y(v) + 4, nice(inverse(p.yscale)(v)), "end");
     }
+    if (strip) html += `<path d="M${left},200H${right}" stroke="var(--axis)"/>`;
     if (p.ends) {
       const step = xmax <= 6 ? 1 : xmax <= 35 ? 10 : xmax <= 60 ? 15 : 20;
       for (let v = 0; v <= xmax; v += step) html += txt(x(v), 222, v);
       if (tail)
-        html +=
-          `<path d="M${right + 13},12V200" stroke="var(--axis)"/>` +
-          txt(w - 20, 222, rows.at(-1)[3].length > 7 ? xs.at(-1) + "+" : rows.at(-1)[3]);
-    } else if (p.breakdown && (p.links || rows.length <= 5)) {
+        html += `<path d="M${right + 13},12V200" stroke="var(--axis)"/>` + txt(w - 20, 222, xs.at(-1) + "+");
+    } else if (p.breakdown && (p.links || (rows.length <= 5 && rows.every((r) => r[3].length <= 10)))) {
       const labels = rows.map((row) =>
         category(row)
           .replace(/ years$/, "")
@@ -213,7 +240,7 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
           x(i),
           stagger && i % 2 ? 229 : 217,
           label,
-          i === rows.length - 1 && p.links ? "end" : "middle",
+          i === rows.length - 1 && (p.links || label.length > 5) ? "end" : "middle",
         );
       }
     } else {
@@ -222,7 +249,12 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
         Math.max(
           1,
           Math.floor(
-            (right - left) / (p.breakdown ? 48 : cat && rows.some((r) => r[3].length > 7) ? 175 : 100),
+            (right - left) /
+              (p.breakdown && rows.every((r) => r[3].length <= 4)
+                ? 48
+                : cat && rows.some((r) => r[3].length > 7)
+                  ? 175
+                  : 100),
           ),
         ),
       );
@@ -235,9 +267,11 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
           : integers
             ? Math.round(raw)
             : raw;
-        const label = cat
-          ? category(rows[Math.round(v)])
-          : Number(inverse(p.xscale)(v).toPrecision(5)).toString();
+        const label = forest
+          ? String(Math.round(v) + 1)
+          : cat
+            ? category(rows[Math.round(v)])
+            : Number(inverse(p.xscale)(v).toPrecision(5)).toString();
         html += txt(
           x(cat ? Math.round(v) : v),
           222,
@@ -247,6 +281,15 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
       }
     }
     coords = rows.map((r, i) => {
+      if (p.bounds && !forest) {
+        const a = x(xs[i]),
+          c = y(ys[i]);
+        for (const bound of p.bounds[i]) {
+          if (bound == null) continue;
+          const v = y(transform(p.yscale)(bound));
+          html += `<path class="whisker" d="M${a},${c}V${v}m-3,0h6" stroke="var(--series-1)" fill="none" opacity=".65"/>`;
+        }
+      }
       const end = p.ends?.[i];
       if (end === null) return [w - 20, y(ys[i])];
       if (end !== undefined) {
@@ -255,6 +298,17 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
       }
       return [x(xs[i]), y(ys[i])];
     });
+    if (strip) {
+      const lanes = [];
+      for (const c of coords) {
+        let lane = lanes.findIndex((last) => c[0] - last >= 10);
+        if (lane < 0) lane = lanes.length;
+        lanes[lane] = c[0];
+        c[1] = lane;
+      }
+      const gap = Math.min(12, 176 / lanes.length);
+      for (const c of coords) c[1] = 188 - c[1] * gap;
+    }
     const sorted = coords.map((c) => c[0]).sort((a, b) => a - b);
     const width = Math.max(0.7, Math.min(18, ...sorted.slice(1).map((v, i) => (v - sorted[i]) * 0.74)));
     for (const [a, c] of coords)
@@ -262,9 +316,68 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
         bar && c !== b
           ? `<rect x="${a - width / 2}" width="${width}" y="${c}" height="${b - c}"/>`
           : `<circle cx="${a}" cy="${c}" r="${bar ? 1.4 : rows.length > 100 ? 2.2 : 4}"/>`;
+    if (forest) {
+      // A numbered row per published comparison. Full source labels stay in
+      // the readout and the accessible list below the figure.
+      const a = Math.min(0, bottom),
+        z = Math.max(0, top);
+      const pos = (v) => 32 + ((w - 56) * (Math.log2(v) - a)) / (z - a);
+      const step = 172 / rows.length;
+      html = `<path d="M${pos(1)},8V192" stroke="var(--axis)" stroke-dasharray="3 3"/>`;
+      const ticks = [2 ** a, 1, 2 ** z];
+      for (const value of new Set(ticks)) {
+        if (value !== 1 && Math.abs(pos(1) - pos(value)) < 34) continue;
+        html += txt(pos(value), 218, nice(value));
+      }
+      coords = rows.map((r, i) => {
+        const h = 14 + step * (i + 0.5),
+          [lo, hi] = p.bounds[i];
+        html +=
+          txt(10, h + 4, i + 1) +
+          `<path d="M${pos(lo)},${h}H${pos(hi)}" stroke="var(--series-1)" stroke-width="1.5"/><circle cx="${pos(r[2])}" cy="${h}" r="4"/>`;
+        return [pos(r[2]), h];
+      });
+    }
     svg.setAttribute("viewBox", `0 0 ${w} 232`);
     svg.innerHTML = html + '<circle class="cursor" fill="none" stroke="var(--link)" stroke-width="2" r="7"/>';
-    select(active);
+    // Point spacing follows the source, so rounded category ticks can bunch
+    // up. Keep both endpoints and skip any interior label that would collide.
+    const ticks = Array.from(svg.querySelectorAll("text")).filter((t) => +t.getAttribute("y") > 206);
+    const boxes = ticks.map((t) => t.getBBox());
+    const ends = new Map();
+    for (const [i, tick] of ticks.entries()) {
+      const { x, y, width } = boxes[i],
+        last = boxes.at(-1);
+      if (
+        i > 0 &&
+        i < ticks.length - 1 &&
+        (x < (ends.get(y) ?? 0) + 4 || (last.y === y && x + width + 4 > last.x))
+      )
+        tick.remove();
+      else ends.set(y, x + width);
+    }
+    if (previewOnly) svg.querySelector(".cursor").remove();
+    else select(active);
+  }
+  if (forest && !previewOnly) {
+    const list = document.createElement("details");
+    list.innerHTML =
+      "<summary>All contrasts</summary>" +
+      rows
+        .map(
+          (r, i) =>
+            `<button type="button" class="contrast">${i + 1}. ${esc(pretty(r[3]))} · ${r[2]}</button>`,
+        )
+        .join("");
+    box.querySelector(".readout").after(list);
+    list.querySelectorAll("button").forEach(
+      (el, i) =>
+        (el.onclick = () => {
+          select(i);
+          list.open = false;
+          svg.focus();
+        }),
+    );
   }
   render();
   let width = svg.clientWidth;
@@ -276,10 +389,11 @@ function drawStudy(box, p, k, initial = 0, onSelect) {
     }
   });
   observer.observe(svg);
+  if (previewOnly) return;
   svg.onclick = (e) => {
     const rect = svg.getBoundingClientRect();
     const distances = coords.map(([x, y]) =>
-      Math.hypot(e.clientX - rect.left - x, bar ? 0 : e.clientY - rect.top - y),
+      Math.hypot(forest ? 0 : e.clientX - rect.left - x, bar ? 0 : e.clientY - rect.top - y),
     );
     select(distances.indexOf(Math.min(...distances)));
   };
@@ -370,7 +484,7 @@ function coveragePage() {
   );
 }
 
-function drawMatrix(box, p, k) {
+function drawMatrix(box, p, k, previewOnly = false) {
   const { rows, columns, categories, results } = p;
   const h = rows.length,
     w = columns.length,
@@ -405,7 +519,12 @@ function drawMatrix(box, p, k) {
   box.querySelector(".plotX").innerHTML = continuous
     ? '<div class="scale">0% <i></i> 100%</div>'
     : `<div class="swatches">${categories.map((v, i) => `<span><i style="background:${colors[i]}">${i === 1 ? "×" : ""}</i>${esc(name(v))}</span>`).join("")}</div>`;
-  const readout = box.querySelector(".readout");
+  if (previewOnly) {
+    canvas.removeAttribute("tabindex");
+    canvas.removeAttribute("role");
+    canvas.setAttribute("aria-hidden", "true");
+  }
+  const readout = box.querySelector(".readout") || document.createElement("div");
   readout.classList.add("matrixReadout");
   readout.innerHTML = `<output aria-live="polite"></output><div>${["Up", "Left", "Right", "Down"].map((label) => `<button>${label}</button>`).join("")}</div>`;
   const buttons = [...readout.querySelectorAll("button")];
@@ -455,6 +574,7 @@ function drawMatrix(box, p, k) {
         left - 5,
       );
     }
+    if (previewOnly) return;
     const x = left + (active % w) * dx,
       y = Math.floor(active / w) * dy;
     ctx.strokeStyle = "white";
@@ -482,6 +602,12 @@ function drawMatrix(box, p, k) {
     cell.replaceChildren();
     detail.textContent = "View record";
     paint();
+  }
+  const observer = new ResizeObserver(() => (canvas.isConnected ? paint() : observer.disconnect()));
+  observer.observe(canvas);
+  if (previewOnly) {
+    paint();
+    return;
   }
   buttons.forEach((b, j) => (b.onclick = () => select(active + [-w, -1, 1, w][j])));
   canvas.onkeydown = (e) => {
@@ -512,6 +638,4 @@ function drawMatrix(box, p, k) {
     }
   };
   select(active);
-  const observer = new ResizeObserver(() => (canvas.isConnected ? paint() : observer.disconnect()));
-  observer.observe(canvas);
 }

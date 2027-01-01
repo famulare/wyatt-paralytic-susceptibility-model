@@ -31,7 +31,7 @@ def check(page):
 
     page.goto(URL + "#figures")
     page.locator("#axisViews summary").tap()
-    expect(page.locator("#axisViews a")).to_have_count(22)
+    expect(page.locator("#axisViews a")).to_have_count(43)
     page.locator("#axisViews a").filter(has_text="Case fatality").tap()
     expect(title).to_contain_text("1954")
     page.locator('.axisSwitch select[aria-label="Year"]').select_option("3")
@@ -40,10 +40,44 @@ def check(page):
     expect(title).to_contain_text("5–14")
     expect(output).to_contain_text("1957")
 
-    page.goto(URL + "#coverage")
-    expect(page.locator(".coverage")).to_contain_text("20,906")
     page.goto(URL + "#figures")
-    expect(page.locator("main")).to_contain_text("548 study series")
+    page.locator("#figureSearch input").fill("Groningen")
+    page.locator("#figureSearch button").tap()
+    expect(page.locator(".gallery svg").first).to_be_visible()
+    page.locator(".seriesPreview").first.tap()
+    expect(page.locator("#plotContent")).to_contain_text("Groningen")
+    page.goto(URL + "#series//individuals")
+    page.locator(".seriesPreview").first.tap()
+    expect(output).to_contain_text("years")
+    page.goto(URL + "#series/matched%20odds%20ratio")
+    page.locator(".seriesPreview").first.tap()
+    expect(output).to_contain_text("95% CI")
+    page.goto(URL + "#series/Baltimore")
+    expect(page.locator(".comparisons summary")).to_contain_text("Related comparisons")
+    page.goto(URL + "#series/matrix")
+    expect(page.locator(".gallery canvas").first).to_be_visible()
+
+    # Render every gallery page and assert that each chart occurs once.
+    result = page.evaluate("""()=>{
+      const ids=new Set();
+      for(let n=1;n<=Math.ceil(figureRows().length/12);n++){
+        main.innerHTML=seriesGallery("","",n);
+        drawGallery();
+        for(const box of main.querySelectorAll(".seriesPreview")){
+          const id=box.dataset.plot;
+          if(ids.has(id)||/NaN|Infinity|undefined/.test(box.innerHTML)||!box.querySelector("canvas,svg circle,svg rect"))
+            throw Error("Invalid preview "+id);
+          ids.add(id);
+        }
+      }
+      return ids.size;
+    }""")
+    assert result == 1666
+
+    page.goto(URL + "#coverage")
+    expect(page.locator(".coverage")).to_contain_text("29,152")
+    page.goto(URL + "#figures")
+    expect(page.locator("main")).to_contain_text("1,666 study series")
     page.locator('a[href*="il_national_2013_2014_silent_wpv1/series-"]').first.tap()
     grid = page.locator("canvas")
     grid.focus()

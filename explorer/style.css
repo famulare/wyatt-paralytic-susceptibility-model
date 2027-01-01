@@ -546,12 +546,14 @@ article[id^="survey"] .links {
 #epidemics .links {
   font-size: 14px;
 }
+#figureSearch,
 #search {
   display: flex;
   max-width: 620px;
   margin: 22px 0;
   gap: 8px;
 }
+#figureSearch input,
 #search input {
   font: inherit;
   flex: 1;
@@ -560,6 +562,7 @@ article[id^="survey"] .links {
   border: 1px solid var(--axis);
   border-radius: 3px;
 }
+#figureSearch button,
 #search button {
   font: inherit;
   color: white;
@@ -796,4 +799,64 @@ dd {
   width: auto;
   margin: 0;
   flex: 1;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+.gallery .pager {
+  grid-column: 1/-1;
+}
+.seriesPreview {
+  border-top: 2px solid var(--ink);
+  padding: 14px 0 0;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.seriesPreview small,
+.seriesPreview span {
+  color: var(--muted);
+  font-size: 14px;
+}
+.seriesPreview h3 {
+  font-size: 21px;
+  color: var(--link);
+  margin: 6px 0;
+}
+.seriesPreview:hover h3 {
+  text-decoration: underline;
+}
+.seriesPreview .plotUnit {
+  margin-top: auto;
+  padding-top: 10px;
+}
+.seriesPreview svg {
+  width: 100%;
+  height: 232px;
+  fill: var(--series-1);
+}
+.seriesPreview text {
+  fill: var(--muted);
+  font-size: 12px;
+}
+.contrast {
+  display: block;
+  text-align: left;
+  padding: 8px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.seriesPreview canvas {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+}
+@media (max-width: 420px) {
+  #figureSearch button {
+    padding: 8px 10px;
+  }
 }

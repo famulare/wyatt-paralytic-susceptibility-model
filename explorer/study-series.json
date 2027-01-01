@@ -24,6 +24,7 @@
   ],
   "fields": {
     "cases_n": "count",
+    "reported_rate_per_100k": "per_100000",
     "deaths_n": "count",
     "case_share_pct": "percent",
     "reported_pct": "percent",
@@ -408,6 +409,554 @@
             "PV1": ["2022", "PV1"],
             "PV2": ["2022", "PV2"],
             "PV3": ["2022", "PV3"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "PT_MIRANDA_2007",
+      "figure": "pt_miranda_2007_fig_gmt",
+      "caption": "p. 135",
+      "axis": "Age",
+      "variable": "age_group",
+      "labels": ["2-4", "5-9", "10-14", "15-19", "20-29", "30-44", "45-64", "> 64"],
+      "panel": "Type",
+      "measure": "geometric_mean_titer",
+      "unit": "log2_titer",
+      "representation": "line_or_point_curve",
+      "note": "Titers are already in log₂ units. Whiskers show the digitized 95% confidence limits where readable.",
+      "views": [
+        {
+          "title": "Geometric mean antibody titer",
+          "members": {
+            "PV1": [null, "PV1"],
+            "PV2": [null, "PV2"],
+            "PV3": [null, "PV3"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "cn_xinjiang_wang_2014",
+      "figure": "Fig. 3",
+      "caption": "Fig. 3",
+      "axis": "Type",
+      "variable": "serotype",
+      "labels": ["P1", "P2", "P3"],
+      "panel": "Age",
+      "measure": "Geometric mean antibody titer",
+      "unit": "reciprocal_titer",
+      "representation": "line_or_point_curve",
+      "note": "Reported age groups in years, pooled across five prefectures. Titers use a log₂ axis.",
+      "views": [
+        {
+          "title": "Geometric mean antibody titer",
+          "members": {
+            "<1": [null, "<1 yr"],
+            "1–4": [null, "1-4 yr"],
+            "5–14": [null, "5-14 yr"],
+            "15–39": [null, "15-39 yr"],
+            "≥40": [null, "≥40 yr"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "BR_BARBOSA_1975",
+      "figure": "Fig. 2",
+      "caption": "Fig. 2",
+      "axis": "Age",
+      "variable": "age_group_yr",
+      "labels": [
+        "0-3 mo",
+        "3-6 mo",
+        "6-9 mo",
+        "9-12 mo",
+        "1-2 yr",
+        "2-3 yr",
+        "3-6 yr",
+        "6-10 yr",
+        "10-12 yr"
+      ],
+      "panel": "Type",
+      "measure": "seropositivity_pct",
+      "unit": "percent",
+      "representation": "line_or_point_curve",
+      "note": "Seropositivity at 1:10 dilution. Ages are in months and years as labeled.",
+      "views": [
+        {
+          "title": "Antibody prevalence",
+          "members": {
+            "PV1": ["PV1", "pv1_seropos_1to10"],
+            "PV2": ["PV2", "pv2_seropos_1to10"],
+            "PV3": ["PV3", "pv3_seropos_1to10"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "BR_KIFFER_2002",
+      "figure": "Fig. 2",
+      "caption": "Fig. 2",
+      "axis": "Age",
+      "variable": "age_group_yr",
+      "labels": [
+        "2 to 4",
+        "5 to 9",
+        "10 to 14",
+        "15 to 17",
+        "18 to 29",
+        "30 to 39",
+        "40 to 49",
+        "50 to 59",
+        "60 or more"
+      ],
+      "panel": "Type",
+      "measure": "seropositivity_pct",
+      "unit": "percent",
+      "representation": "line_or_point_curve",
+      "note": "Percentage seropositive in each age group in São Paulo.",
+      "views": [
+        {
+          "title": "Antibody prevalence",
+          "members": {
+            "PV1": ["main", "pv1_seropositive"],
+            "PV2": ["main", "pv2_seropositive"],
+            "PV3": ["main", "pv3_seropositive"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "cdc_1994_nis_wpv_mmwr",
+      "figure": "eur94_fig1",
+      "caption": "Fig. 1",
+      "axis": "Country",
+      "variable": "country",
+      "labels": [
+        "Armenia",
+        "Azerbaijan",
+        "Belarus",
+        "Georgia",
+        "Kazakhstan",
+        "Kyrgyzstan",
+        "Moldova",
+        "Russian Federation",
+        "Tajikistan",
+        "Turkmenistan",
+        "Ukraine",
+        "Uzbekistan"
+      ],
+      "panel": "Year",
+      "measure": "reported_cases",
+      "unit": "cases",
+      "representation": "discrete_count_bar",
+      "note": "Reported counts by country. The original chart excludes the Baltic states.",
+      "views": [
+        {
+          "title": "Reported polio cases",
+          "members": {
+            "1991": [null, "1991"],
+            "1992": [null, "1992"],
+            "1993": [null, "1993"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "cn_vdpv_wang_2017",
+      "figure": "fig_1",
+      "caption": "Fig. 1",
+      "axis": "Year",
+      "variable": "year",
+      "labels": ["2001", "2002", "2004", "2005", "2006", "2007", "2009", "2010", "2011", "2012", "2013"],
+      "panel": "Group",
+      "measure": "VDPV-positive children",
+      "unit": "count",
+      "representation": "discrete_count_bar",
+      "note": "The three groups are healthy children, non-polio AFP and VDPV cases. Only years shown in the paper appear.",
+      "views": [
+        {
+          "title": "Children positive for VDPV",
+          "members": {
+            "Healthy": [null, "Healthy population"],
+            "Other AFP": [null, "Non-polio AFP"],
+            "VDPV case": [null, "VDPV case"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "cn_vdpv_wang_2017",
+      "figure": "fig_2",
+      "caption": "Fig. 2",
+      "axis": "Year",
+      "variable": "year",
+      "labels": ["2001", "2002", "2004", "2005", "2006", "2007", "2009", "2010", "2011", "2012", "2013"],
+      "panel": "Type",
+      "measure": "VDPV-positive children",
+      "unit": "count",
+      "representation": "discrete_count_bar",
+      "note": "Type 2+3 is the combined detection category. Only years shown in the paper appear.",
+      "views": [
+        {
+          "title": "Children positive for VDPV",
+          "members": {
+            "Type 1": [null, "Type 1"],
+            "Type 2": [null, "Type 2"],
+            "Type 2+3": [null, "Type 2+3"],
+            "Type 3": [null, "Type 3"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "es_abad_gomez_1959_andes",
+      "figure": "Fig. 4",
+      "caption": "Fig. 4",
+      "axis": "Age",
+      "variable": "age_group",
+      "labels": ["<1", "1", "2", "3", "4", "5", "6"],
+      "panel": "Type",
+      "measure": "seroconversion_among_baseline_negative",
+      "unit": "percent",
+      "representation": "line_or_point_curve",
+      "note": "Percentage of initially seronegative children who seroconverted for each type.",
+      "views": [
+        {
+          "title": "Seroconversion",
+          "members": {
+            "PV1": [null, "Tipo_1"],
+            "PV2": [null, "Tipo_2"],
+            "PV3": [null, "Tipo_3"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "es_nunez_1961_costarica_opv",
+      "figure": "Fig. 2",
+      "caption": "Fig. 2",
+      "axis": "Age",
+      "variable": "age_group_yr",
+      "labels": ["MENOS DE 1", "1", "2", "3", "4", "5 A 10"],
+      "panel": "Type",
+      "measure": "seronegative_pct",
+      "unit": "percent",
+      "representation": "line_or_point_curve",
+      "note": "All three means negative for all three types. The four percentages overlap.",
+      "views": [
+        {
+          "title": "Seronegativity",
+          "members": {
+            "PV1": [null, "type1_seronegative"],
+            "PV2": [null, "type2_seronegative"],
+            "PV3": [null, "type3_seronegative"],
+            "All three": [null, "triple_negative"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "it_volpi_1976_rome_sero",
+      "figure": "Fig1",
+      "caption": "Fig. 1",
+      "axis": "Titer",
+      "variable": "Reciprocal antibody titre",
+      "labels": ["<2", "2", "4", "8", "16", "32", "64", "128", "≥256"],
+      "panel": "Type",
+      "measure": "Serum samples",
+      "unit": "percent",
+      "representation": "discrete_count_bar",
+      "note": "Percentage of serum samples in each reciprocal titer category. The first and last categories are open-ended.",
+      "views": [
+        {
+          "title": "Distribution of antibody titers",
+          "members": {
+            "PV1": ["PV1", "PV1"],
+            "PV2": ["PV2", "PV2"],
+            "PV3": ["PV3", "PV3"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "doumtsop_2014_mauritania_wpv",
+      "figure": "fig1",
+      "caption": "fig1",
+      "axis": "Month",
+      "variable": "calendar_month",
+      "labels": [
+        "Jan.",
+        "Fev.",
+        "Mars",
+        "Avr.",
+        "Mai",
+        "Juin",
+        "Juillet",
+        "Août",
+        "Sep.",
+        "Oct.",
+        "Nov.",
+        "Déc."
+      ],
+      "panel": "Year",
+      "measure": "monthly_cases",
+      "unit": "cases",
+      "representation": null,
+      "note": "Monthly AFP counts. The separately reported wild poliovirus series are excluded.",
+      "views": [
+        {
+          "title": "Acute flaccid paralysis",
+          "members": {
+            "2008": [null, "PFA_2008"],
+            "2009": [null, "PFA_2009"],
+            "2010": [null, "PFA_2010"],
+            "2011": [null, "PFA_2011"],
+            "2012": [null, "PFA_2012"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "bottiger1972_sweden_seroimmunity",
+      "figure": "fig_2",
+      "caption": "Fig. 2",
+      "axis": "Age",
+      "variable": "age",
+      "labels": ["2-3", "4-5", "7-9", "11-12", "13-14", "15-19", "20-29", "30-39", "40-49", "50-59", "60-69"],
+      "panel": "Setting",
+      "measure": "vaccinated_as_recommended",
+      "unit": "percent",
+      "representation": "line_or_point_curve",
+      "note": "Percentage meeting the Swedish schedule. Towns includes villages.",
+      "views": [
+        {
+          "title": "Vaccinated as recommended",
+          "members": {
+            "Cities": [null, "cities"],
+            "Rural": [null, "rural"],
+            "Towns": [null, "towns_villages"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "bottiger1972_sweden_seroimmunity",
+      "figure": "fig_4",
+      "caption": "Fig. 4",
+      "axis": "Year",
+      "variable": "year_of_primary_immunization",
+      "labels": ["1957-58", "1959-60", "1961", "1962", "1963", "1964", "1965", "1966"],
+      "panel": "Type",
+      "measure": "mean_log10_antibody_titre",
+      "unit": "log10_reciprocal_titer",
+      "representation": "line_or_point_curve",
+      "note": "Children grouped by year of first immunization. Year bands were inferred from symbol positions.",
+      "views": [
+        {
+          "title": "Mean log₁₀ titer · 3 doses",
+          "members": {
+            "PV1": ["A", "children_3"],
+            "PV2": ["B", "children_3"],
+            "PV3": ["C", "children_3"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "bottiger1972_sweden_seroimmunity",
+      "figure": "fig_4",
+      "caption": "Fig. 4",
+      "axis": "Year",
+      "variable": "year_of_primary_immunization",
+      "labels": ["1957", "1958", "1959", "1960", "1961", "1962", "1963"],
+      "panel": "Type",
+      "measure": "mean_log10_antibody_titre",
+      "unit": "log10_reciprocal_titer",
+      "representation": "line_or_point_curve",
+      "note": "Children grouped by year of first immunization. Year bands were inferred from symbol positions.",
+      "views": [
+        {
+          "title": "Mean log₁₀ titer · 4 doses",
+          "members": {
+            "PV1": ["A", "children_4"],
+            "PV2": ["B", "children_4"],
+            "PV3": ["C", "children_4"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "bottiger1987_sweden_25yr",
+      "figure": "Fig. 1",
+      "caption": "Fig. 1",
+      "axis": "Birth cohort",
+      "variable": "birth_cohort_index",
+      "labels": ["1964-67", "1960-63", "1956-59", "1952-55", "1948-51", "1929-47", "1928_or_earlier"],
+      "panel": "Type",
+      "measure": "mean_log10_neutralizing_titer",
+      "unit": "log10_reciprocal_titer",
+      "representation": "line_or_point_curve",
+      "note": "Birth cohorts in the original order, from younger to older.",
+      "views": [
+        {
+          "title": "Mean log₁₀ titer in 1968",
+          "members": {
+            "PV1": ["type_1", "survey_1968"],
+            "PV2": ["type_2", "survey_1968"],
+            "PV3": ["type_3", "survey_1968"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "bottiger1987_sweden_25yr",
+      "figure": "Fig. 1",
+      "caption": "Fig. 1",
+      "axis": "Birth cohort",
+      "variable": "birth_cohort_index",
+      "labels": [
+        "1975-76",
+        "1973-74",
+        "1972",
+        "1968-71",
+        "1964-67",
+        "1960-63",
+        "1956-59",
+        "1952-55",
+        "1948-51",
+        "1929-47",
+        "1928_or_earlier"
+      ],
+      "panel": "Type",
+      "measure": "mean_log10_neutralizing_titer",
+      "unit": "log10_reciprocal_titer",
+      "representation": "line_or_point_curve",
+      "note": "Birth cohorts in the original order, from younger to older.",
+      "views": [
+        {
+          "title": "Mean log₁₀ titer in 1978",
+          "members": {
+            "PV1": ["type_1", "survey_1978"],
+            "PV2": ["type_2", "survey_1978"],
+            "PV3": ["type_3", "survey_1978"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "bottiger1987_sweden_25yr",
+      "figure": "Fig. 2",
+      "caption": "Fig. 2",
+      "axis": "Birth cohort",
+      "variable": "birth_cohort_index",
+      "labels": ["1956-59", "1952-55", "1948-51"],
+      "panel": "Type",
+      "measure": "mean_log10_neutralizing_titer",
+      "unit": "log10_reciprocal_titer",
+      "representation": "line_or_point_curve",
+      "note": "Birth cohorts in the original order, from younger to older.",
+      "views": [
+        {
+          "title": "Mean log₁₀ titer · 1976 survey",
+          "members": {
+            "PV1": ["type_1", "random_1976"],
+            "PV2": ["type_2", "random_1976"],
+            "PV3": ["type_3", "random_1976"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "bottiger1987_sweden_25yr",
+      "figure": "Fig. 2",
+      "caption": "Fig. 2",
+      "axis": "Birth cohort",
+      "variable": "birth_cohort_index",
+      "labels": ["1956-59", "1952-55", "1948-51"],
+      "panel": "Type",
+      "measure": "mean_log10_neutralizing_titer",
+      "unit": "log10_reciprocal_titer",
+      "representation": "line_or_point_curve",
+      "note": "Birth cohorts in the original order, from younger to older.",
+      "views": [
+        {
+          "title": "Mean log₁₀ titer · 1981 survey",
+          "members": {
+            "PV1": ["type_1", "random_1981"],
+            "PV2": ["type_2", "random_1981"],
+            "PV3": ["type_3", "random_1981"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "bottiger1987_sweden_25yr",
+      "figure": "Fig. 2",
+      "caption": "Fig. 2",
+      "axis": "Birth cohort",
+      "variable": "birth_cohort_index",
+      "labels": ["1956-59", "1952-55", "1948-51"],
+      "panel": "Type",
+      "measure": "mean_log10_neutralizing_titer",
+      "unit": "log10_reciprocal_titer",
+      "representation": "line_or_point_curve",
+      "note": "Birth cohorts in the original order, from younger to older.",
+      "views": [
+        {
+          "title": "Mean log₁₀ titer · 1978 fifth dose",
+          "members": {
+            "PV1": ["type_1", "boosted_1978_5th_dose"],
+            "PV2": ["type_2", "boosted_1978_5th_dose"],
+            "PV3": ["type_3", "boosted_1978_5th_dose"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "strebel_1992_us_vapp_cid",
+      "figure": "fig_3",
+      "caption": "Fig. 3",
+      "axis": "Period",
+      "variable": "multi_year_period",
+      "labels": ["1961-64", "1965-69", "1970-74", "1975-79", "1980-84", "1985-89"],
+      "panel": "Group",
+      "measure": "vapp_cases_per_10m_opv_doses",
+      "unit": "cases_per_10m_doses",
+      "representation": "line_or_point_curve",
+      "note": "Cases per 10 million OPV doses distributed. The total overlaps the other groups.",
+      "views": [
+        {
+          "title": "Vaccine-associated paralysis",
+          "members": {
+            "Contact": [null, "Contact"],
+            "Recipient": [null, "Recipient"],
+            "Total": [null, "Total"]
+          }
+        }
+      ]
+    },
+    {
+      "source": "strebel_1992_us_vapp_cid",
+      "figure": "fig_4",
+      "caption": "Fig. 4",
+      "axis": "Age",
+      "variable": "age_group",
+      "labels": ["<1", "1-4", "5-9", "10-19", "20-29", "30-39", "40+"],
+      "panel": "Group",
+      "measure": "vapp_cases_n",
+      "unit": "cases",
+      "representation": "dot_or_tally_strip",
+      "note": "US cases in 1980–89. Immune denotes the paper’s immunologically abnormal category.",
+      "views": [
+        {
+          "title": "Vaccine-associated cases by exposure",
+          "members": {
+            "Contact": [null, "Contact"],
+            "Immune": [null, "Imm. abnormal"],
+            "Other": [null, "Others"],
+            "Recipient": [null, "Recipient"]
           }
         }
       ]
