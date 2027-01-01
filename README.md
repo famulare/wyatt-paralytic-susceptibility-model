@@ -8,7 +8,7 @@ This repository reconstructs and evaluates Wyatt’s argument first within the e
 
 | Document | Scope |
 | --- | --- |
-| [Evidence explorer prototype](explorer/README.md) | Build and open the offline browser for nine measurement pages across ten investigations. |
+| [Evidence explorer prototype](explorer/README.md) | Browse the full study and publication inventory, search source records by topic, and explore selected interactive figures. |
 | [Evidence explorer design](evidence-explorer-design.md) | Scientific and visual design for browsing primary observations across studies and within evidence units, with schema questions and a first prototype plan. |
 | [Evidence explorer inventory](inventory/README.md) | Collection coverage, reproducible counts, schema limits and recommended first prototype. |
 | [Wyatt’s model and evidence](wyatt-model.md) | Reconstruction and internal evaluation of the 1974–2015 two-allele genetic model, outbreak and household analyses, biological mechanism proposals, and Malta genealogical records. |

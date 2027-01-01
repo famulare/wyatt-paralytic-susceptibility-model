@@ -2,8 +2,11 @@
 
 import json
 import sqlite3
+from contextlib import closing
 from math import isclose
 from pathlib import Path
+
+from catalog import compile_catalog
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -42,14 +45,8 @@ STUDIES = {
     ],
 }
 # Only include the named quantities of these particular source tables.
-FIELDS = {
-    "peart": ["reported_pct"],
-    "winston": ["reported_rate_per_100k", "cases_n"],
-    "winston_serology": ["reported_pct"],
-    "thrupp": ["case_share_pct"],
-    "moscow": ["reported_pct", "gmt"],
-    "fox_by_type": ["reported_pct"],
-}
+REGISTER = json.loads((HERE / "figures.json").read_text())
+FIELDS = REGISTER["series_fields"]
 TYPES = {
     "PV1": "Type 1",
     "PV2": "Type 2",
@@ -346,6 +343,83 @@ def outbreak_points(db, points):
         yield point
 
 
+STUDIES.update(
+    {
+        "baltimore": [
+            "Baltimore",
+            "1952",
+            "United States",
+            "Children living with a household case in Baltimore.",
+        ],
+        "olmsted": [
+            "Olmsted County",
+            "1952",
+            "United States",
+            "Child household contacts in the Rochester area of Minnesota.",
+        ],
+        "cuba": [
+            "Cuba",
+            "1987–2006",
+            "Cuba",
+            "National surveillance of vaccine-associated paralytic poliomyelitis (VAPP). Age refers to receipt of the first oral vaccine dose.",
+        ],
+    }
+)
+
+
+def ratios(db):
+    for panel, spec in REGISTER["ratios"].items():
+        for study, group, prefix in spec["series"]:
+            for suffix, (lo, hi, *subtotal) in spec["bands"].items():
+                key = prefix + suffix
+                r = db.execute(
+                    """SELECT c.*,r.*,? AS field FROM measurement_context c
+                JOIN human_clinical_rates r ON r.obs_id=c.row_key AND r.source_id=c.source_id
+                AND r.evidence_unit_id=c.evidence_unit_id AND r.setting_id=c.setting_id
+                WHERE c.source_table='human_clinical_rates' AND c.row_key=? AND c.source_id=?""",
+                    (spec["numerator"], key, spec["source"]),
+                ).fetchone()
+                if (
+                    not r
+                    or r["is_primary_extract"] != "TRUE"
+                    or r["denominator_type"] != spec["base"]
+                    or r["clinical_endpoint"] != spec["endpoint"]
+                ):
+                    raise ValueError(f"Check clinical scope for {key}")
+                deaths = spec["numerator"] == "deaths_n"
+                n, d = r[spec["numerator"]], r[spec["denominator"]]
+                if not (d and 0 <= n <= d):
+                    raise ValueError(f"Check counts for {key}")
+                months = spec.get("months")
+                if months:
+                    if r["age_label_raw"] != f"{lo}-{hi - 1} mo":
+                        raise ValueError(f"Check monthly support for {key}")
+                elif r["lower_yr"] is not None:
+                    if (r["lower_yr"], r["upper_exclusive_yr"]) != (lo, hi):
+                        raise ValueError(f"Check compiled age support for {key}")
+                elif r["age_min_yr"] != lo or (hi is not None and r["age_max_yr"] != hi - 1):
+                    raise ValueError(f"Check age support for {key}")
+                label = f"{lo}–{hi - 1}" if hi else (f"{lo}+" if lo else "All ages")
+                if months:
+                    label += " months"
+                scale = spec["scale"]
+                base = f"{n} {'deaths' if deaths else 'cases'} / {d:,.0f} {spec['noun']}"
+                point = pack(
+                    r,
+                    study,
+                    panel,
+                    group,
+                    label,
+                    n * scale / d,
+                    "%" if scale == 100 else " per million",
+                    base,
+                    f"Calculated from counts × {scale:,}",
+                    bool(subtotal),
+                )
+                point.update(lo=lo, hi=hi, interval=None if months else f"[{lo}, {hi if hi else '∞'})")
+                yield point
+
+
 def extract(db):
     db.row_factory = sqlite3.Row
     points = []
@@ -387,6 +461,17 @@ def extract(db):
         )
     points.extend(survey_points(db))
     points.extend(outbreak_points(db, tuple(points)))
+    # Legacy adapters handle source-specific transformations. A new extraction
+    # matching an old SQL predicate must never silently join a figure.
+    approved = [
+        (a["panel"], a["source"], a["field"], a["unit"], key)
+        for a in REGISTER["approved_series"]
+        for key in a["keys"]
+    ]
+    actual = [(p["panel"], p["source"], p["field"], p["unit"], p["key"]) for p in points]
+    if sorted(actual) != sorted(approved) or len(set(actual)) != len(actual):
+        raise ValueError(f"Review figure register membership: {set(actual) ^ set(approved)}")
+    points.extend(ratios(db))
     studies = {}
     for slug, info in STUDIES.items():
         rows = [p for p in points if p["study"] == slug]
@@ -402,15 +487,17 @@ def extract(db):
         ]
         assert {p["source"] for p in rows} <= {p["source_id"] for p in pubs}
         studies[slug] = {"info": info, "pubs": pubs}
-    return {"studies": studies, "points": points}
+    data = {"studies": studies, "points": points}
+    compile_catalog(db, data)
+    return data
 
 
 if __name__ == "__main__":
-    with sqlite3.connect(f"file:{OUT.parent}/polio_atlas.sqlite?mode=ro", uri=True) as db:
+    with closing(sqlite3.connect(f"file:{OUT.parent}/polio_atlas.sqlite?mode=ro", uri=True)) as db:
         data = extract(db)
     html = (HERE / "index.html").read_text()
     html = html.replace("/*CSS*/", (HERE / "style.css").read_text()).replace(
-        "/*JS*/", (HERE / "app.js").read_text()
+        "/*JS*/", (HERE / "catalog.js").read_text() + "\n" + (HERE / "app.js").read_text()
     )
     OUT.write_text(html.replace("/*DATA*/", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
     print(OUT, len(data["points"]), "values")

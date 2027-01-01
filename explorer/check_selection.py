@@ -9,6 +9,23 @@ URL = (Path(__file__).resolve().parents[1] / "build/explorer.html").as_uri()
 
 
 def check(page):
+    page.goto(URL + "#home")
+    page.locator("#search input").fill("Bodian household")
+    page.locator("#search button").click()
+    expect(page.locator('a[href="#paper/bodian_1954_households"]')).to_have_count(1)
+    page.locator('a[href="#paper/bodian_1954_households"]').click()
+    expect(page.locator('a[href*="/rows/contacts/"]')).to_have_count(2)
+    page.locator('a[href*="olmsted/rows/contacts/"]').click()
+    expect(page.locator("#rows")).to_contain_text("Rochester")
+    expect(page.locator("#rows")).not_to_contain_text("Baltimore")
+    page.locator('#rows a[href^="#secondary/"]').first.click()
+    expect(page.locator(".mark.hot")).to_have_count(3)
+    page.goto(URL + "#deaths")
+    page.locator("#cfr .mark").first.focus()
+    page.keyboard.press("Enter")
+    expect(page.locator(".mark.hot")).to_have_count(25)
+    page.goto(URL + "#study/peart/rows/clinical")
+    expect(page.locator("#rows .observation").first).to_be_visible()
     page.goto(URL + "#surveys")
     page.locator("#population").select_option(label="Xinjiang 2011 · Akesu")
     first = page.locator("#survey1 .mark.hot").first

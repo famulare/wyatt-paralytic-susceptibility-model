@@ -1,0 +1,1023 @@
+{
+  "series_fields": {
+    "peart": [
+      "reported_pct"
+    ],
+    "winston": [
+      "reported_rate_per_100k",
+      "cases_n"
+    ],
+    "winston_serology": [
+      "reported_pct"
+    ],
+    "thrupp": [
+      "case_share_pct"
+    ],
+    "moscow": [
+      "reported_pct",
+      "gmt"
+    ],
+    "fox_by_type": [
+      "reported_pct"
+    ]
+  },
+  "ratios": {
+    "contacts": {
+      "source": "bodian_1954_households",
+      "endpoint": "paralytic_all",
+      "base": "household_contacts_exposed",
+      "numerator": "cases_n",
+      "denominator": "denominator_value",
+      "scale": 100,
+      "noun": "contacts",
+      "series": [
+        [
+          "baltimore",
+          "Baltimore",
+          "bod54_balt_ct_par_"
+        ],
+        [
+          "olmsted",
+          "Rochester area",
+          "bod54_roch_ct_par_"
+        ]
+      ],
+      "bands": {
+        "0_4": [
+          0,
+          5
+        ],
+        "5_9": [
+          5,
+          10
+        ],
+        "10_14": [
+          10,
+          15
+        ],
+        "tot": [
+          0,
+          15,
+          true
+        ]
+      }
+    },
+    "cuba": {
+      "source": "es_mas_lago_2008_cuba_vapp",
+      "endpoint": "residual_paralysis_60d",
+      "base": "opv_first_doses",
+      "numerator": "cases_n",
+      "denominator": "denominator_value",
+      "scale": 1000000,
+      "noun": "first doses",
+      "series": [
+        [
+          "cuba",
+          "",
+          "cu_vapp_age_"
+        ]
+      ],
+      "months": true,
+      "bands": {
+        "1_3m": [
+          1,
+          4
+        ],
+        "4_7m": [
+          4,
+          8
+        ],
+        "8_11m": [
+          8,
+          12
+        ],
+        "1_11m": [
+          1,
+          12,
+          true
+        ]
+      }
+    },
+    "cfr": {
+      "source": "peart_1949_chesterfield",
+      "endpoint": "paralytic_all",
+      "base": "resident_population",
+      "numerator": "deaths_n",
+      "denominator": "cases_n",
+      "scale": 100,
+      "noun": "paralytic cases",
+      "series": [
+        [
+          "peart",
+          "",
+          "peart_t2_"
+        ]
+      ],
+      "bands": {
+        "0_4": [
+          0,
+          5
+        ],
+        "5_9": [
+          5,
+          10
+        ],
+        "10_14": [
+          10,
+          15
+        ],
+        "15_19": [
+          15,
+          20
+        ],
+        "20_24": [
+          20,
+          25
+        ],
+        "25_29": [
+          25,
+          30
+        ],
+        "30_34": [
+          30,
+          35
+        ],
+        "35_39": [
+          35,
+          40
+        ],
+        "40_44": [
+          40,
+          45
+        ],
+        "45_49": [
+          45,
+          50
+        ],
+        "55_59": [
+          55,
+          60
+        ],
+        "60_": [
+          60,
+          null
+        ],
+        "total": [
+          0,
+          null,
+          true
+        ]
+      }
+    },
+    "mortality": {
+      "source": "peart_1949_chesterfield",
+      "endpoint": "paralytic_all",
+      "base": "resident_population",
+      "numerator": "deaths_n",
+      "denominator": "denominator_value",
+      "scale": 100,
+      "noun": "residents",
+      "series": [
+        [
+          "peart",
+          "",
+          "peart_t2_"
+        ]
+      ],
+      "bands": {
+        "0_4": [
+          0,
+          5
+        ],
+        "5_9": [
+          5,
+          10
+        ],
+        "10_14": [
+          10,
+          15
+        ],
+        "15_19": [
+          15,
+          20
+        ],
+        "20_24": [
+          20,
+          25
+        ],
+        "25_29": [
+          25,
+          30
+        ],
+        "30_34": [
+          30,
+          35
+        ],
+        "35_39": [
+          35,
+          40
+        ],
+        "40_44": [
+          40,
+          45
+        ],
+        "45_49": [
+          45,
+          50
+        ],
+        "50_54": [
+          50,
+          55
+        ],
+        "55_59": [
+          55,
+          60
+        ],
+        "60_": [
+          60,
+          null
+        ],
+        "total": [
+          0,
+          null,
+          true
+        ]
+      }
+    }
+  },
+  "approved_series": [
+    {
+      "panel": "peart",
+      "source": "peart_1949_chesterfield",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "peart_t2_0_4",
+        "peart_t2_10_14",
+        "peart_t2_15_19",
+        "peart_t2_20_24",
+        "peart_t2_25_29",
+        "peart_t2_30_34",
+        "peart_t2_35_39",
+        "peart_t2_40_44",
+        "peart_t2_45_49",
+        "peart_t2_50_54",
+        "peart_t2_55_59",
+        "peart_t2_5_9",
+        "peart_t2_5plus",
+        "peart_t2_60_",
+        "peart_t2_total"
+      ]
+    },
+    {
+      "panel": "paralytic",
+      "source": "thrupp_1959_us_1957",
+      "field": "case_share_pct",
+      "unit": "%",
+      "keys": [
+        "thr57_c314",
+        "thr57_c315",
+        "thr57_c316",
+        "thr57_c317",
+        "thr57_c319",
+        "thr57_c320",
+        "thr57_c321",
+        "thr57_c322",
+        "thr57_c323",
+        "thr57_c324",
+        "thr57_c326",
+        "thr57_c327",
+        "thr57_c328",
+        "thr57_c329",
+        "thr57_c330",
+        "thr57_c331",
+        "thr57_c333",
+        "thr57_c334",
+        "thr57_c335",
+        "thr57_c336",
+        "thr57_c337",
+        "thr57_c338"
+      ]
+    },
+    {
+      "panel": "nonparalytic",
+      "source": "thrupp_1959_us_1957",
+      "field": "case_share_pct",
+      "unit": "%",
+      "keys": [
+        "thr57_c340",
+        "thr57_c341",
+        "thr57_c342",
+        "thr57_c343",
+        "thr57_c345",
+        "thr57_c346",
+        "thr57_c347",
+        "thr57_c348",
+        "thr57_c349",
+        "thr57_c350",
+        "thr57_c352",
+        "thr57_c353",
+        "thr57_c354",
+        "thr57_c355",
+        "thr57_c356",
+        "thr57_c357",
+        "thr57_c359",
+        "thr57_c360",
+        "thr57_c361",
+        "thr57_c362",
+        "thr57_c363",
+        "thr57_c364"
+      ]
+    },
+    {
+      "panel": "winston",
+      "source": "melnick_1953_winston_salem",
+      "field": "reported_rate_per_100k",
+      "unit": " per 1,000",
+      "keys": [
+        "ws1948_par_10_14",
+        "ws1948_par_15_19",
+        "ws1948_par_1_2",
+        "ws1948_par_20p",
+        "ws1948_par_3_4",
+        "ws1948_par_5_9",
+        "ws1948_par_lt1"
+      ]
+    },
+    {
+      "panel": "winston",
+      "source": "melnick_1953_winston_salem",
+      "field": "cases_n",
+      "unit": " cases",
+      "keys": [
+        "ws1948_par_all_ages"
+      ]
+    },
+    {
+      "panel": "fox1953",
+      "source": "fox_1957_louisiana_part1",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "fox57_t2_age10_19_y53_pv1",
+        "fox57_t2_age10_19_y53_pv2",
+        "fox57_t2_age10_19_y53_pv3",
+        "fox57_t2_age1_y53_pv1",
+        "fox57_t2_age1_y53_pv2",
+        "fox57_t2_age1_y53_pv3",
+        "fox57_t2_age20_29_y53_pv1",
+        "fox57_t2_age20_29_y53_pv2",
+        "fox57_t2_age20_29_y53_pv3",
+        "fox57_t2_age2_y53_pv1",
+        "fox57_t2_age2_y53_pv2",
+        "fox57_t2_age2_y53_pv3",
+        "fox57_t2_age30p_y53_pv1",
+        "fox57_t2_age30p_y53_pv2",
+        "fox57_t2_age30p_y53_pv3",
+        "fox57_t2_age3_y53_pv1",
+        "fox57_t2_age3_y53_pv2",
+        "fox57_t2_age3_y53_pv3",
+        "fox57_t2_age4_y53_pv1",
+        "fox57_t2_age4_y53_pv2",
+        "fox57_t2_age4_y53_pv3",
+        "fox57_t2_age5_6_y53_pv1",
+        "fox57_t2_age5_6_y53_pv2",
+        "fox57_t2_age5_6_y53_pv3",
+        "fox57_t2_age7_9_y53_pv1",
+        "fox57_t2_age7_9_y53_pv2",
+        "fox57_t2_age7_9_y53_pv3",
+        "fox57_t2_all_y53_pv1",
+        "fox57_t2_all_y53_pv2",
+        "fox57_t2_all_y53_pv3"
+      ]
+    },
+    {
+      "panel": "fox1954",
+      "source": "fox_1957_louisiana_part1",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "fox57_t2_age10_19_y54_pv1",
+        "fox57_t2_age10_19_y54_pv2",
+        "fox57_t2_age10_19_y54_pv3",
+        "fox57_t2_age1_y54_pv1",
+        "fox57_t2_age1_y54_pv2",
+        "fox57_t2_age1_y54_pv3",
+        "fox57_t2_age20_29_y54_pv1",
+        "fox57_t2_age20_29_y54_pv2",
+        "fox57_t2_age20_29_y54_pv3",
+        "fox57_t2_age2_y54_pv1",
+        "fox57_t2_age2_y54_pv2",
+        "fox57_t2_age2_y54_pv3",
+        "fox57_t2_age30p_y54_pv1",
+        "fox57_t2_age30p_y54_pv2",
+        "fox57_t2_age30p_y54_pv3",
+        "fox57_t2_age3_y54_pv1",
+        "fox57_t2_age3_y54_pv2",
+        "fox57_t2_age3_y54_pv3",
+        "fox57_t2_age4_y54_pv1",
+        "fox57_t2_age4_y54_pv2",
+        "fox57_t2_age4_y54_pv3",
+        "fox57_t2_age5_6_y54_pv1",
+        "fox57_t2_age5_6_y54_pv2",
+        "fox57_t2_age5_6_y54_pv3",
+        "fox57_t2_age7_9_y54_pv1",
+        "fox57_t2_age7_9_y54_pv2",
+        "fox57_t2_age7_9_y54_pv3",
+        "fox57_t2_all_y54_pv1",
+        "fox57_t2_all_y54_pv2",
+        "fox57_t2_all_y54_pv3"
+      ]
+    },
+    {
+      "panel": "fox1955",
+      "source": "fox_1957_louisiana_part1",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "fox57_t2_age10_19_y55_pv1",
+        "fox57_t2_age10_19_y55_pv2",
+        "fox57_t2_age10_19_y55_pv3",
+        "fox57_t2_age1_y55_pv1",
+        "fox57_t2_age1_y55_pv2",
+        "fox57_t2_age1_y55_pv3",
+        "fox57_t2_age20_29_y55_pv1",
+        "fox57_t2_age20_29_y55_pv2",
+        "fox57_t2_age20_29_y55_pv3",
+        "fox57_t2_age2_y55_pv1",
+        "fox57_t2_age2_y55_pv2",
+        "fox57_t2_age2_y55_pv3",
+        "fox57_t2_age30p_y55_pv1",
+        "fox57_t2_age30p_y55_pv2",
+        "fox57_t2_age30p_y55_pv3",
+        "fox57_t2_age3_y55_pv1",
+        "fox57_t2_age3_y55_pv2",
+        "fox57_t2_age3_y55_pv3",
+        "fox57_t2_age4_y55_pv1",
+        "fox57_t2_age4_y55_pv2",
+        "fox57_t2_age4_y55_pv3",
+        "fox57_t2_age5_6_y55_pv1",
+        "fox57_t2_age5_6_y55_pv2",
+        "fox57_t2_age5_6_y55_pv3",
+        "fox57_t2_age7_9_y55_pv1",
+        "fox57_t2_age7_9_y55_pv2",
+        "fox57_t2_age7_9_y55_pv3",
+        "fox57_t2_all_y55_pv1",
+        "fox57_t2_all_y55_pv2",
+        "fox57_t2_all_y55_pv3"
+      ]
+    },
+    {
+      "panel": "fox1956",
+      "source": "fox_1957_louisiana_part1",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "fox57_t2_age10_19_y56_pv1",
+        "fox57_t2_age10_19_y56_pv2",
+        "fox57_t2_age10_19_y56_pv3",
+        "fox57_t2_age1_y56_pv1",
+        "fox57_t2_age1_y56_pv2",
+        "fox57_t2_age1_y56_pv3",
+        "fox57_t2_age20_29_y56_pv1",
+        "fox57_t2_age20_29_y56_pv2",
+        "fox57_t2_age20_29_y56_pv3",
+        "fox57_t2_age2_y56_pv1",
+        "fox57_t2_age2_y56_pv2",
+        "fox57_t2_age2_y56_pv3",
+        "fox57_t2_age30p_y56_pv1",
+        "fox57_t2_age30p_y56_pv2",
+        "fox57_t2_age30p_y56_pv3",
+        "fox57_t2_age3_y56_pv1",
+        "fox57_t2_age3_y56_pv2",
+        "fox57_t2_age3_y56_pv3",
+        "fox57_t2_age4_y56_pv1",
+        "fox57_t2_age4_y56_pv2",
+        "fox57_t2_age4_y56_pv3",
+        "fox57_t2_age5_6_y56_pv1",
+        "fox57_t2_age5_6_y56_pv2",
+        "fox57_t2_age5_6_y56_pv3",
+        "fox57_t2_age7_9_y56_pv1",
+        "fox57_t2_age7_9_y56_pv2",
+        "fox57_t2_age7_9_y56_pv3",
+        "fox57_t2_all_y56_pv1",
+        "fox57_t2_all_y56_pv2",
+        "fox57_t2_all_y56_pv3"
+      ]
+    },
+    {
+      "panel": "joint",
+      "source": "voroshilova_1965_moscow_serosurvey",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "voroshilova_1965_moscow_serosurvey_sero_1",
+        "voroshilova_1965_moscow_serosurvey_sero_11",
+        "voroshilova_1965_moscow_serosurvey_sero_12",
+        "voroshilova_1965_moscow_serosurvey_sero_16",
+        "voroshilova_1965_moscow_serosurvey_sero_17",
+        "voroshilova_1965_moscow_serosurvey_sero_2",
+        "voroshilova_1965_moscow_serosurvey_sero_21",
+        "voroshilova_1965_moscow_serosurvey_sero_22",
+        "voroshilova_1965_moscow_serosurvey_sero_26",
+        "voroshilova_1965_moscow_serosurvey_sero_27",
+        "voroshilova_1965_moscow_serosurvey_sero_31",
+        "voroshilova_1965_moscow_serosurvey_sero_32",
+        "voroshilova_1965_moscow_serosurvey_sero_36",
+        "voroshilova_1965_moscow_serosurvey_sero_37",
+        "voroshilova_1965_moscow_serosurvey_sero_41",
+        "voroshilova_1965_moscow_serosurvey_sero_42",
+        "voroshilova_1965_moscow_serosurvey_sero_46",
+        "voroshilova_1965_moscow_serosurvey_sero_47",
+        "voroshilova_1965_moscow_serosurvey_sero_51",
+        "voroshilova_1965_moscow_serosurvey_sero_52",
+        "voroshilova_1965_moscow_serosurvey_sero_56",
+        "voroshilova_1965_moscow_serosurvey_sero_57",
+        "voroshilova_1965_moscow_serosurvey_sero_6",
+        "voroshilova_1965_moscow_serosurvey_sero_61",
+        "voroshilova_1965_moscow_serosurvey_sero_62",
+        "voroshilova_1965_moscow_serosurvey_sero_66",
+        "voroshilova_1965_moscow_serosurvey_sero_67",
+        "voroshilova_1965_moscow_serosurvey_sero_7",
+        "voroshilova_1965_moscow_serosurvey_sero_71",
+        "voroshilova_1965_moscow_serosurvey_sero_72",
+        "voroshilova_1965_moscow_serosurvey_sero_76",
+        "voroshilova_1965_moscow_serosurvey_sero_77"
+      ]
+    },
+    {
+      "panel": "titer",
+      "source": "voroshilova_1965_moscow_serosurvey",
+      "field": "gmt",
+      "unit": "",
+      "keys": [
+        "voroshilova_1965_moscow_serosurvey_sero_10",
+        "voroshilova_1965_moscow_serosurvey_sero_13",
+        "voroshilova_1965_moscow_serosurvey_sero_14",
+        "voroshilova_1965_moscow_serosurvey_sero_15",
+        "voroshilova_1965_moscow_serosurvey_sero_18",
+        "voroshilova_1965_moscow_serosurvey_sero_19",
+        "voroshilova_1965_moscow_serosurvey_sero_20",
+        "voroshilova_1965_moscow_serosurvey_sero_23",
+        "voroshilova_1965_moscow_serosurvey_sero_24",
+        "voroshilova_1965_moscow_serosurvey_sero_25",
+        "voroshilova_1965_moscow_serosurvey_sero_28",
+        "voroshilova_1965_moscow_serosurvey_sero_29",
+        "voroshilova_1965_moscow_serosurvey_sero_3",
+        "voroshilova_1965_moscow_serosurvey_sero_30",
+        "voroshilova_1965_moscow_serosurvey_sero_33",
+        "voroshilova_1965_moscow_serosurvey_sero_34",
+        "voroshilova_1965_moscow_serosurvey_sero_35",
+        "voroshilova_1965_moscow_serosurvey_sero_38",
+        "voroshilova_1965_moscow_serosurvey_sero_39",
+        "voroshilova_1965_moscow_serosurvey_sero_4",
+        "voroshilova_1965_moscow_serosurvey_sero_40",
+        "voroshilova_1965_moscow_serosurvey_sero_43",
+        "voroshilova_1965_moscow_serosurvey_sero_44",
+        "voroshilova_1965_moscow_serosurvey_sero_45",
+        "voroshilova_1965_moscow_serosurvey_sero_48",
+        "voroshilova_1965_moscow_serosurvey_sero_49",
+        "voroshilova_1965_moscow_serosurvey_sero_5",
+        "voroshilova_1965_moscow_serosurvey_sero_50",
+        "voroshilova_1965_moscow_serosurvey_sero_53",
+        "voroshilova_1965_moscow_serosurvey_sero_54",
+        "voroshilova_1965_moscow_serosurvey_sero_55",
+        "voroshilova_1965_moscow_serosurvey_sero_58",
+        "voroshilova_1965_moscow_serosurvey_sero_59",
+        "voroshilova_1965_moscow_serosurvey_sero_60",
+        "voroshilova_1965_moscow_serosurvey_sero_63",
+        "voroshilova_1965_moscow_serosurvey_sero_64",
+        "voroshilova_1965_moscow_serosurvey_sero_65",
+        "voroshilova_1965_moscow_serosurvey_sero_68",
+        "voroshilova_1965_moscow_serosurvey_sero_69",
+        "voroshilova_1965_moscow_serosurvey_sero_70",
+        "voroshilova_1965_moscow_serosurvey_sero_73",
+        "voroshilova_1965_moscow_serosurvey_sero_74",
+        "voroshilova_1965_moscow_serosurvey_sero_75",
+        "voroshilova_1965_moscow_serosurvey_sero_78",
+        "voroshilova_1965_moscow_serosurvey_sero_79",
+        "voroshilova_1965_moscow_serosurvey_sero_8",
+        "voroshilova_1965_moscow_serosurvey_sero_80",
+        "voroshilova_1965_moscow_serosurvey_sero_9"
+      ]
+    },
+    {
+      "panel": "moscow",
+      "source": "voroshilova_1965_moscow_serosurvey",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "voroshilova_1965_moscow_serosurvey_sero_10",
+        "voroshilova_1965_moscow_serosurvey_sero_13",
+        "voroshilova_1965_moscow_serosurvey_sero_14",
+        "voroshilova_1965_moscow_serosurvey_sero_15",
+        "voroshilova_1965_moscow_serosurvey_sero_18",
+        "voroshilova_1965_moscow_serosurvey_sero_19",
+        "voroshilova_1965_moscow_serosurvey_sero_20",
+        "voroshilova_1965_moscow_serosurvey_sero_23",
+        "voroshilova_1965_moscow_serosurvey_sero_24",
+        "voroshilova_1965_moscow_serosurvey_sero_25",
+        "voroshilova_1965_moscow_serosurvey_sero_28",
+        "voroshilova_1965_moscow_serosurvey_sero_29",
+        "voroshilova_1965_moscow_serosurvey_sero_3",
+        "voroshilova_1965_moscow_serosurvey_sero_30",
+        "voroshilova_1965_moscow_serosurvey_sero_33",
+        "voroshilova_1965_moscow_serosurvey_sero_34",
+        "voroshilova_1965_moscow_serosurvey_sero_35",
+        "voroshilova_1965_moscow_serosurvey_sero_38",
+        "voroshilova_1965_moscow_serosurvey_sero_39",
+        "voroshilova_1965_moscow_serosurvey_sero_4",
+        "voroshilova_1965_moscow_serosurvey_sero_40",
+        "voroshilova_1965_moscow_serosurvey_sero_43",
+        "voroshilova_1965_moscow_serosurvey_sero_44",
+        "voroshilova_1965_moscow_serosurvey_sero_45",
+        "voroshilova_1965_moscow_serosurvey_sero_48",
+        "voroshilova_1965_moscow_serosurvey_sero_49",
+        "voroshilova_1965_moscow_serosurvey_sero_5",
+        "voroshilova_1965_moscow_serosurvey_sero_50",
+        "voroshilova_1965_moscow_serosurvey_sero_53",
+        "voroshilova_1965_moscow_serosurvey_sero_54",
+        "voroshilova_1965_moscow_serosurvey_sero_55",
+        "voroshilova_1965_moscow_serosurvey_sero_58",
+        "voroshilova_1965_moscow_serosurvey_sero_59",
+        "voroshilova_1965_moscow_serosurvey_sero_60",
+        "voroshilova_1965_moscow_serosurvey_sero_63",
+        "voroshilova_1965_moscow_serosurvey_sero_64",
+        "voroshilova_1965_moscow_serosurvey_sero_65",
+        "voroshilova_1965_moscow_serosurvey_sero_68",
+        "voroshilova_1965_moscow_serosurvey_sero_69",
+        "voroshilova_1965_moscow_serosurvey_sero_70",
+        "voroshilova_1965_moscow_serosurvey_sero_73",
+        "voroshilova_1965_moscow_serosurvey_sero_74",
+        "voroshilova_1965_moscow_serosurvey_sero_75",
+        "voroshilova_1965_moscow_serosurvey_sero_78",
+        "voroshilova_1965_moscow_serosurvey_sero_79",
+        "voroshilova_1965_moscow_serosurvey_sero_8",
+        "voroshilova_1965_moscow_serosurvey_sero_80",
+        "voroshilova_1965_moscow_serosurvey_sero_9"
+      ]
+    },
+    {
+      "panel": "winston_serology",
+      "source": "melnick_1953_winston_salem",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "ws1948_t11_pv1_conv_10_14",
+        "ws1948_t11_pv1_conv_1_2",
+        "ws1948_t11_pv1_conv_3_4",
+        "ws1948_t11_pv1_conv_5_9",
+        "ws1948_t11_pv1_conv_lt1"
+      ]
+    },
+    {
+      "panel": "rise",
+      "source": "gelfand_1959_louisiana_part4",
+      "field": "n_event",
+      "unit": "%",
+      "keys": [
+        "g59_t5_1956_imm_adult",
+        "g59_t5_1956_imm_child",
+        "g59_t5_1956_imm_total",
+        "g59_t5_1956_susc_adult",
+        "g59_t5_1956_susc_child",
+        "g59_t5_1956_susc_total"
+      ]
+    },
+    {
+      "panel": "survey1",
+      "source": "PT_MIRANDA_2007",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "pt_m07_t3_10_14_pv1",
+        "pt_m07_t3_2_4_pv1",
+        "pt_m07_t3_5_9_pv1"
+      ]
+    },
+    {
+      "panel": "pair1",
+      "source": "PT_MIRANDA_2007",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "pt_m07_t3_10_14_pv1",
+        "pt_m07_t3_2_4_pv1",
+        "pt_m07_t3_5_9_pv1"
+      ]
+    },
+    {
+      "panel": "survey2",
+      "source": "PT_MIRANDA_2007",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "pt_m07_t3_10_14_pv2",
+        "pt_m07_t3_2_4_pv2",
+        "pt_m07_t3_5_9_pv2"
+      ]
+    },
+    {
+      "panel": "survey3",
+      "source": "PT_MIRANDA_2007",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "pt_m07_t3_10_14_pv3",
+        "pt_m07_t3_2_4_pv3",
+        "pt_m07_t3_5_9_pv3"
+      ]
+    },
+    {
+      "panel": "pair3",
+      "source": "PT_MIRANDA_2007",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "pt_m07_t3_10_14_pv3",
+        "pt_m07_t3_2_4_pv3",
+        "pt_m07_t3_5_9_pv3"
+      ]
+    },
+    {
+      "panel": "survey3",
+      "source": "PT_INSA_2017",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "ptinsa_t10_2",
+        "ptinsa_t10_5",
+        "ptinsa_t10_8",
+        "ptinsa_t12_14",
+        "ptinsa_t12_17",
+        "ptinsa_t12_2",
+        "ptinsa_t12_20",
+        "ptinsa_t12_26",
+        "ptinsa_t12_29",
+        "ptinsa_t12_32",
+        "ptinsa_t12_38",
+        "ptinsa_t12_41",
+        "ptinsa_t12_44",
+        "ptinsa_t12_5",
+        "ptinsa_t12_50",
+        "ptinsa_t12_53",
+        "ptinsa_t12_56",
+        "ptinsa_t12_62",
+        "ptinsa_t12_65",
+        "ptinsa_t12_68",
+        "ptinsa_t12_8"
+      ]
+    },
+    {
+      "panel": "pair3",
+      "source": "PT_INSA_2017",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "ptinsa_t10_2",
+        "ptinsa_t10_5",
+        "ptinsa_t10_8"
+      ]
+    },
+    {
+      "panel": "survey1",
+      "source": "PT_INSA_2017",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "ptinsa_t5_2",
+        "ptinsa_t5_5",
+        "ptinsa_t5_8",
+        "ptinsa_t7_14",
+        "ptinsa_t7_17",
+        "ptinsa_t7_2",
+        "ptinsa_t7_20",
+        "ptinsa_t7_26",
+        "ptinsa_t7_29",
+        "ptinsa_t7_32",
+        "ptinsa_t7_38",
+        "ptinsa_t7_41",
+        "ptinsa_t7_44",
+        "ptinsa_t7_5",
+        "ptinsa_t7_50",
+        "ptinsa_t7_53",
+        "ptinsa_t7_56",
+        "ptinsa_t7_62",
+        "ptinsa_t7_65",
+        "ptinsa_t7_68",
+        "ptinsa_t7_8"
+      ]
+    },
+    {
+      "panel": "pair1",
+      "source": "PT_INSA_2017",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "ptinsa_t5_2",
+        "ptinsa_t5_5",
+        "ptinsa_t5_8"
+      ]
+    },
+    {
+      "panel": "survey1",
+      "source": "es_ruiz_gomez_1992_mexico_sero",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "rg_mx_i_0_0",
+        "rg_mx_i_1_0",
+        "rg_mx_i_2_0",
+        "rg_mx_i_3_0"
+      ]
+    },
+    {
+      "panel": "survey2",
+      "source": "es_ruiz_gomez_1992_mexico_sero",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "rg_mx_i_0_1",
+        "rg_mx_i_1_1",
+        "rg_mx_i_2_1",
+        "rg_mx_i_3_1"
+      ]
+    },
+    {
+      "panel": "survey3",
+      "source": "es_ruiz_gomez_1992_mexico_sero",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "rg_mx_i_0_2",
+        "rg_mx_i_1_2",
+        "rg_mx_i_2_2",
+        "rg_mx_i_3_2"
+      ]
+    },
+    {
+      "panel": "survey1",
+      "source": "khetsuriani_2013_tajikistan_serosurvey",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "tj_2010_pv1_age_10_14",
+        "tj_2010_pv1_age_1_4",
+        "tj_2010_pv1_age_5_9"
+      ]
+    },
+    {
+      "panel": "survey2",
+      "source": "khetsuriani_2013_tajikistan_serosurvey",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "tj_2010_pv2_age_10_14",
+        "tj_2010_pv2_age_1_4",
+        "tj_2010_pv2_age_5_9"
+      ]
+    },
+    {
+      "panel": "survey3",
+      "source": "khetsuriani_2013_tajikistan_serosurvey",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "tj_2010_pv3_age_10_14",
+        "tj_2010_pv3_age_1_4",
+        "tj_2010_pv3_age_5_9"
+      ]
+    },
+    {
+      "panel": "survey1",
+      "source": "cn_xinjiang_wang_2014",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "wang14_t2_akesu_age_1_4_yr_pv1",
+        "wang14_t2_akesu_age_5_14_yr_pv1",
+        "wang14_t2_akesu_age_lt1_yr_pv1",
+        "wang14_t2_bayinguole_age_1_4_yr_pv1",
+        "wang14_t2_bayinguole_age_5_14_yr_pv1",
+        "wang14_t2_bayinguole_age_lt1_yr_pv1",
+        "wang14_t2_hotan_age_1_4_yr_pv1",
+        "wang14_t2_hotan_age_5_14_yr_pv1",
+        "wang14_t2_hotan_age_lt1_yr_pv1",
+        "wang14_t2_kashgar_age_1_4_yr_pv1",
+        "wang14_t2_kashgar_age_5_14_yr_pv1",
+        "wang14_t2_kashgar_age_lt1_yr_pv1",
+        "wang14_t2_kezilesukeer_age_1_4_yr_pv1",
+        "wang14_t2_kezilesukeer_age_5_14_yr_pv1",
+        "wang14_t2_kezilesukeer_age_lt1_yr_pv1"
+      ]
+    },
+    {
+      "panel": "survey2",
+      "source": "cn_xinjiang_wang_2014",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "wang14_t2_akesu_age_1_4_yr_pv2",
+        "wang14_t2_akesu_age_5_14_yr_pv2",
+        "wang14_t2_akesu_age_lt1_yr_pv2",
+        "wang14_t2_bayinguole_age_1_4_yr_pv2",
+        "wang14_t2_bayinguole_age_5_14_yr_pv2",
+        "wang14_t2_bayinguole_age_lt1_yr_pv2",
+        "wang14_t2_hotan_age_1_4_yr_pv2",
+        "wang14_t2_hotan_age_5_14_yr_pv2",
+        "wang14_t2_hotan_age_lt1_yr_pv2",
+        "wang14_t2_kashgar_age_1_4_yr_pv2",
+        "wang14_t2_kashgar_age_5_14_yr_pv2",
+        "wang14_t2_kashgar_age_lt1_yr_pv2",
+        "wang14_t2_kezilesukeer_age_1_4_yr_pv2",
+        "wang14_t2_kezilesukeer_age_5_14_yr_pv2",
+        "wang14_t2_kezilesukeer_age_lt1_yr_pv2"
+      ]
+    },
+    {
+      "panel": "survey3",
+      "source": "cn_xinjiang_wang_2014",
+      "field": "reported_pct",
+      "unit": "%",
+      "keys": [
+        "wang14_t2_akesu_age_1_4_yr_pv3",
+        "wang14_t2_akesu_age_5_14_yr_pv3",
+        "wang14_t2_akesu_age_lt1_yr_pv3",
+        "wang14_t2_bayinguole_age_1_4_yr_pv3",
+        "wang14_t2_bayinguole_age_5_14_yr_pv3",
+        "wang14_t2_bayinguole_age_lt1_yr_pv3",
+        "wang14_t2_hotan_age_1_4_yr_pv3",
+        "wang14_t2_hotan_age_5_14_yr_pv3",
+        "wang14_t2_hotan_age_lt1_yr_pv3",
+        "wang14_t2_kashgar_age_1_4_yr_pv3",
+        "wang14_t2_kashgar_age_5_14_yr_pv3",
+        "wang14_t2_kashgar_age_lt1_yr_pv3",
+        "wang14_t2_kezilesukeer_age_1_4_yr_pv3",
+        "wang14_t2_kezilesukeer_age_5_14_yr_pv3",
+        "wang14_t2_kezilesukeer_age_lt1_yr_pv3"
+      ]
+    },
+    {
+      "panel": "epidemics",
+      "source": "peart_1949_chesterfield",
+      "field": "reported_pct",
+      "unit": " per 100,000",
+      "keys": [
+        "peart_t2_0_4",
+        "peart_t2_10_14",
+        "peart_t2_15_19",
+        "peart_t2_20_24",
+        "peart_t2_25_29",
+        "peart_t2_30_34",
+        "peart_t2_35_39",
+        "peart_t2_40_44",
+        "peart_t2_45_49",
+        "peart_t2_50_54",
+        "peart_t2_55_59",
+        "peart_t2_5_9",
+        "peart_t2_60_"
+      ]
+    },
+    {
+      "panel": "epidemics",
+      "source": "melnick_1953_winston_salem",
+      "field": "reported_rate_per_100k",
+      "unit": " per 100,000",
+      "keys": [
+        "ws1948_par_10_14",
+        "ws1948_par_15_19",
+        "ws1948_par_1_2",
+        "ws1948_par_20p",
+        "ws1948_par_3_4",
+        "ws1948_par_5_9",
+        "ws1948_par_lt1"
+      ]
+    },
+    {
+      "panel": "epidemics",
+      "source": "luo_2013_xinjiang_nejm",
+      "field": "reported_rate_per_100k",
+      "unit": " per 100,000",
+      "keys": [
+        "luo13_t1_tot_age_15_39yr",
+        "luo13_t1_tot_age_1_4yr",
+        "luo13_t1_tot_age_5_14yr",
+        "luo13_t1_tot_age_ge40yr",
+        "luo13_t1_tot_age_lt1yr"
+      ]
+    },
+    {
+      "panel": "epidemics",
+      "source": "slater_1990_israel_1988_lancet",
+      "field": "reported_rate_per_100k",
+      "unit": " per 100,000",
+      "keys": [
+        "slater90_hadera_1988_0_4",
+        "slater90_hadera_1988_15_24",
+        "slater90_hadera_1988_25_34",
+        "slater90_hadera_1988_35p",
+        "slater90_hadera_1988_5_14"
+      ]
+    }
+  ]
+}

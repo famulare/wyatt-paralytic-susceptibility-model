@@ -1,0 +1,438 @@
+{
+  "residents": {
+    "group": "Clinical occurrence",
+    "title": "Population rates & counts",
+    "aliases": "paralysis attack incidence outbreak epidemic residents",
+    "charts": [
+      "outbreaks",
+      "risk"
+    ],
+    "match": {
+      "human_clinical_rates": {
+        "denominator_type": [
+          "resident_population",
+          "live_births_cohort",
+          "person_years",
+          "birth_cohort_or_eligible_pop"
+        ]
+      }
+    }
+  },
+  "contacts": {
+    "group": "Clinical occurrence",
+    "title": "Household contacts",
+    "aliases": "paralysis attack secondary family",
+    "charts": [
+      "secondary"
+    ],
+    "match": {
+      "human_clinical_rates": {
+        "denominator_type": [
+          "household_contacts_exposed"
+        ]
+      }
+    }
+  },
+  "infections": {
+    "group": "Clinical occurrence",
+    "title": "Cases per infection",
+    "aliases": "paralysis attack estimated infections seroconversion",
+    "charts": [],
+    "match": {
+      "human_clinical_rates": {
+        "denominator_type": [
+          "estimated_infections",
+          "seroconverted_infections"
+        ]
+      }
+    }
+  },
+  "recipients": {
+    "group": "Clinical occurrence",
+    "title": "Vaccine doses & recipients",
+    "aliases": "vaccination vapp opv paralysis first dose",
+    "charts": [
+      "firstdose"
+    ],
+    "match": {
+      "human_clinical_rates": {
+        "denominator_type": [
+          "estimated_seronegative_recipients",
+          "opv_doses_administered",
+          "opv_doses_distributed",
+          "opv_recipients_vaccinated",
+          "opv_first_doses"
+        ]
+      }
+    }
+  },
+  "clinical": {
+    "group": "Clinical occurrence",
+    "title": "All clinical observations",
+    "aliases": "paralysis paralytic illness polio",
+    "charts": [],
+    "match": {
+      "human_clinical_rates": {
+        "*": "*"
+      }
+    }
+  },
+  "distribution": {
+    "group": "Clinical patterns",
+    "title": "Clinical records by age & sex",
+    "aliases": "paralysis case distribution share male female",
+    "charts": [
+      "cases"
+    ],
+    "match": {
+      "human_clinical_rates": {
+        "case_share_pct": "*",
+        "sex_stratum": [
+          "male",
+          "female"
+        ],
+        "age_label_raw": "*"
+      }
+    }
+  },
+  "sites": {
+    "group": "Clinical patterns",
+    "title": "Sites of paralysis",
+    "aliases": "anatomical",
+    "charts": [],
+    "match": {
+      "human_clinical_rates": {
+        "clinical_endpoint": [
+          "spinal",
+          "bulbar_or_bulbospinal",
+          "cranial_facial"
+        ]
+      }
+    }
+  },
+  "illness": {
+    "group": "Clinical patterns",
+    "title": "Minor & nonparalytic illness",
+    "aliases": "symptoms",
+    "charts": [
+      "cases"
+    ],
+    "match": {
+      "human_clinical_rates": {
+        "clinical_endpoint": [
+          "nonparalytic_meningitis",
+          "minor_illness",
+          "tentative_mild_signs"
+        ]
+      }
+    }
+  },
+  "afp": {
+    "group": "Clinical patterns",
+    "title": "Acute flaccid paralysis",
+    "aliases": "afp surveillance confirmed compatible",
+    "charts": [],
+    "match": {
+      "human_clinical_rates": {
+        "clinical_endpoint": [
+          "afp_declared_all_causes",
+          "afp_confirmed_polio",
+          "afp_compatible"
+        ]
+      }
+    }
+  },
+  "individuals": {
+    "group": "Clinical patterns",
+    "title": "Case & control records",
+    "aliases": "line lists patients",
+    "charts": [],
+    "match": {
+      "case_line_lists": {
+        "*": "*"
+      }
+    }
+  },
+  "fatal": {
+    "group": "Course & outcome",
+    "title": "Deaths & case fatality",
+    "aliases": "mortality fatal cases cfr",
+    "charts": [
+      "deaths"
+    ],
+    "match": {
+      "human_clinical_rates": {
+        "deaths_n": "*",
+        "clinical_endpoint": [
+          "fatal"
+        ]
+      }
+    }
+  },
+  "residual": {
+    "group": "Course & outcome",
+    "title": "Residual paralysis",
+    "aliases": "60 days follow up recovery disability vapp",
+    "charts": [
+      "firstdose"
+    ],
+    "match": {
+      "human_clinical_rates": {
+        "clinical_endpoint": [
+          "residual_paralysis_60d"
+        ]
+      },
+      "case_line_lists": {
+        "residual_outcome": "*"
+      }
+    }
+  },
+  "prevalence": {
+    "group": "Antibodies",
+    "title": "Antibody prevalence",
+    "aliases": "serology seroprevalence antibodies immunity",
+    "charts": [
+      "surveys",
+      "portugal",
+      "antibody",
+      "household"
+    ],
+    "match": {
+      "human_serology": {
+        "metric_type": [
+          "seronegative_prevalence",
+          "seropositive_prevalence",
+          "triple_negative_prevalence",
+          "triple_positive_prevalence"
+        ]
+      }
+    }
+  },
+  "changes": {
+    "group": "Antibodies",
+    "title": "Conversion, rises & persistence",
+    "aliases": "antibodies serology",
+    "charts": [
+      "conversion",
+      "rise"
+    ],
+    "match": {
+      "human_serology": {
+        "metric_type": [
+          "seroconversion_rate",
+          "fourfold_rise_rate",
+          "antibody_persistence"
+        ]
+      }
+    }
+  },
+  "titers": {
+    "group": "Antibodies",
+    "title": "Geometric mean titers",
+    "aliases": "gmt titres antibody antibodies serology",
+    "charts": [
+      "antibody"
+    ],
+    "match": {
+      "human_serology": {
+        "metric_type": [
+          "geometric_mean_titer"
+        ]
+      }
+    }
+  },
+  "history": {
+    "group": "Host & exposure",
+    "title": "Vaccination history",
+    "aliases": "vaccine immunization effectiveness",
+    "charts": [],
+    "match": {
+      "human_cofactors_and_ve": {
+        "cofactor_domain": [
+          "opv_doses",
+          "opv_dose_order",
+          "mixed_ipv_opv",
+          "vaccine_strain_regime",
+          "ipv_doses",
+          "vapp_exposure_class",
+          "vaccine_waning_time_since_dose"
+        ]
+      }
+    }
+  },
+  "prior": {
+    "group": "Host & exposure",
+    "title": "Prior & maternal immunity",
+    "aliases": "immune state antibodies",
+    "charts": [],
+    "match": {
+      "human_cofactors_and_ve": {
+        "cofactor_domain": [
+          "prior_homotypic_ab",
+          "prior_heterotypic_ab",
+          "maternal_ab",
+          "mucosal_iga_or_gut_immunity"
+        ]
+      }
+    }
+  },
+  "host": {
+    "group": "Host & exposure",
+    "title": "Family history & immune disorders",
+    "aliases": "host genetics",
+    "charts": [],
+    "match": {
+      "human_cofactors_and_ve": {
+        "cofactor_domain": [
+          "primary_immunodeficiency_subtype",
+          "hla_or_host_genotype",
+          "twin_or_family_relatedness",
+          "parental_consanguinity"
+        ]
+      }
+    }
+  },
+  "living": {
+    "group": "Host & exposure",
+    "title": "Household & social factors",
+    "aliases": "exposure",
+    "charts": [],
+    "match": {
+      "human_cofactors_and_ve": {
+        "cofactor_domain": [
+          "ses_hygiene",
+          "institutional_crowding",
+          "household_size",
+          "ethnicity_or_immigrant_origin"
+        ]
+      }
+    }
+  },
+  "other": {
+    "group": "Host & exposure",
+    "title": "Health, exposures & procedures",
+    "aliases": "provocation",
+    "charts": [],
+    "match": {
+      "human_cofactors_and_ve": {
+        "cofactor_domain": [
+          "im_injection_provocation",
+          "malnutrition_or_diarrhea",
+          "onset_interval_days",
+          "tonsillectomy",
+          "physical_exertion",
+          "pregnancy",
+          "perianal_abscess_provocation",
+          "breastfeeding"
+        ]
+      }
+    }
+  },
+  "detection": {
+    "group": "Infection & detection",
+    "title": "Surveillance & carriage",
+    "aliases": "virus isolation prevalence blood viremia",
+    "charts": [],
+    "match": {
+      "virological_surveillance_and_shedding": {
+        "metric_type": [
+          "isolation_yield",
+          "positive_case_isolates",
+          "carriage_prevalence",
+          "viremia_prevalence"
+        ]
+      }
+    }
+  },
+  "duration": {
+    "group": "Infection & detection",
+    "title": "Duration of shedding",
+    "aliases": "shedding days",
+    "charts": [],
+    "match": {
+      "virological_surveillance_and_shedding": {
+        "metric_type": [
+          "shedding_duration"
+        ]
+      }
+    }
+  },
+  "time": {
+    "group": "Published figures",
+    "title": "Epidemic curves & time series",
+    "aliases": "digitized",
+    "charts": [],
+    "match": {
+      "digitized_figure_points": {
+        "figure_class": [
+          "epidemic_curve_cases",
+          "secular_time_series"
+        ]
+      }
+    }
+  },
+  "ages": {
+    "group": "Published figures",
+    "title": "Age patterns",
+    "aliases": "digitized",
+    "charts": [],
+    "match": {
+      "digitized_figure_points": {
+        "figure_class": [
+          "age_attack_rate_or_case_share",
+          "age_serology_or_gmt_curve"
+        ]
+      }
+    }
+  },
+  "plots": {
+    "group": "Published figures",
+    "title": "Titer distributions",
+    "aliases": "digitized",
+    "charts": [],
+    "match": {
+      "digitized_figure_points": {
+        "figure_class": [
+          "rcdc_titer_curve",
+          "paired_titer_scatter"
+        ]
+      }
+    }
+  },
+  "curves": {
+    "group": "Published figures",
+    "title": "Intervals & other curves",
+    "aliases": "digitized",
+    "charts": [],
+    "match": {
+      "digitized_figure_points": {
+        "figure_class": [
+          "onset_or_shedding_interval_hist",
+          "other_empirical_curve"
+        ]
+      }
+    }
+  },
+  "models": {
+    "group": "Related collections · catalog only",
+    "title": "Animal & molecular studies",
+    "aliases": "nonhuman models",
+    "charts": [],
+    "match": {
+      "animal_and_molecular_phenotypes": {
+        "*": "*"
+      }
+    }
+  },
+  "products": {
+    "group": "Related collections · catalog only",
+    "title": "Vaccine formulations",
+    "aliases": "vaccines",
+    "charts": [],
+    "match": {
+      "vaccine_formulations": {
+        "*": "*"
+      }
+    }
+  }
+}

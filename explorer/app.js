@@ -3,6 +3,24 @@ const { studies, points } = data;
 const main = document.querySelector("main"),
   tip = document.querySelector("#tip");
 const pages = {
+  secondary: [
+    "Paralysis in household contacts",
+    "How often did children living with a case develop paralysis?",
+    ["contacts"],
+    "Two places in 1952. The symbols overlap where both areas reported zero. Totals cover ages 0–14.",
+  ],
+  firstdose: [
+    "Paralysis after the first dose",
+    "How often was vaccine-associated paralysis reported by age at first oral vaccine dose?",
+    ["cuba"],
+    "Cuba’s definition included residual paralysis at 60 days. Table 4 lists 13 cases in total. The text gives 12. This figure uses the table.",
+  ],
+  deaths: [
+    "Deaths during an outbreak",
+    "How did the share who died vary by age among paralytic cases and among all residents?",
+    ["cfr", "mortality"],
+    "The same deaths appear in both panels. No cases occurred at ages 50–54, so the first panel has a gap. Select a point to see the counts.",
+  ],
   portugal: [
     "Antibodies in Portugal",
     "How did the two surveys describe children of the same ages?",
@@ -59,6 +77,34 @@ const pages = {
   ],
 };
 const panels = {
+  contacts: [
+    "Maryland & Minnesota · 1952",
+    "Cases per 100 child contacts",
+    "Secondary paralytic cases divided by exposed household contacts in each age group.",
+    10,
+    15,
+  ],
+  cuba: [
+    "Cuba · 1987–2006",
+    "Cases per million first doses",
+    "Calculated from the case and first-dose counts in each age group.",
+    10,
+    12,
+  ],
+  cfr: [
+    "Chesterfield Inlet · 1949",
+    "Deaths per 100 paralytic cases",
+    "Case fatality · Some groups contain only one or two cases.",
+    100,
+    60,
+  ],
+  mortality: [
+    "Chesterfield Inlet · 1949",
+    "Deaths per 100 residents",
+    "Mortality · All residents in the age group form the denominator.",
+    100,
+    60,
+  ],
   epidemics: [
     "Four outbreaks · 1948–2011",
     "Paralytic cases per 100,000 residents",
@@ -155,11 +201,6 @@ for (const type of [1, 2, 3]) {
     15,
   ];
 }
-const families = [
-  ["Occurrence of paralysis", ["outbreaks", "risk", "cases"]],
-  ["Antibody measurements", ["surveys", "portugal", "antibody", "conversion"]],
-  ["Household contacts", ["household", "rise"]],
-];
 const esc = (s) =>
   String(s ?? "")
     .replaceAll("&", "&amp;")
@@ -188,35 +229,6 @@ const link = (k, study = "") =>
   `<a href="#${k}${study ? "/" + encodeURIComponent(study) : ""}">${pages[k][0]}</a>`;
 const entry = (k, desc, study = "") =>
   `<a class="entry" href="#${k}${study ? "/" + study : ""}"><span>${pages[k][0]}<small>${desc}</small></span></a>`;
-function directory() {
-  return Object.entries(studies)
-    .map(
-      ([k, { info }]) =>
-        `<div class="study"><a href="#study/${k}">${info[0]}</a><span>${info[1]}</span><div class="links">${inStudy(
-          k,
-        )
-          .map((page) => link(page, k))
-          .join("")}</div></div>`,
-    )
-    .join("");
-}
-function landscape() {
-  const sub = {
-    portugal: "Two surveys, three age groups",
-    surveys: "Five surveys across four countries",
-    outbreaks: "Four outbreaks on a common scale",
-    risk: "Residents in each age group",
-    cases: "Age groups among reported cases",
-    antibody: "Prevalence and geometric mean titer",
-    conversion: "Initially antibody-negative children",
-    household: "Baseline age and survey year",
-    rise: "Prior immunity and age",
-  };
-  return `<div class="home"><div class="eyebrow">Primary observations &nbsp; / &nbsp; 1948–2016</div><h1>What did polio studies measure?</h1>
- <p class="intro">Explore selected measurements across ten investigations by age, place and year.</p></div>
- <div class="columns">${families.map(([title, keys]) => `<section><h2>${title}</h2>${keys.map((k) => entry(k, sub[k])).join("")}</section>`).join("")}</div>
- <h2>Browse by study</h2><br>${directory()}`;
-}
 const palette = [1, 2, 3, 4, 5].map((n) => `var(--series-${n})`);
 const rowLabel = (p) =>
   [p.total || p.panel === "rise" ? p.label : "Age " + p.label, p.group, p.pop, fmt(p)]
@@ -230,7 +242,7 @@ function legend(groups) {
   return `<div class="legend">${groups.map((g, i) => `<button data-group="${g}" aria-pressed="false"><i style="--c:${palette[i]}"></i>${g}</button>`).join("")}</div>`;
 }
 function sources(rows) {
-  const unique = new Map(rows.map((p) => [p.source, p]));
+  const unique = new Map(rows.map((p) => [p.source + "|" + p.study, p]));
   const links = [...unique.values()]
     .map(
       (p) =>
@@ -291,7 +303,8 @@ function draw(article) {
     s +=
       line(left, y(i), w - 10, y(i), i !== min ? "var(--grid)" : "var(--axis)") +
       txt(left - 8, y(i) + 4, i.toLocaleString("en-US") + (rows[0].unit === "%" ? "%" : ""), "end");
-  if (outbreak) s += line(left, bottom, w - 10, bottom, "var(--axis)") + txt(left - 8, bottom + 4, "0", "end");
+  if (outbreak)
+    s += line(left, bottom, w - 10, bottom, "var(--axis)") + txt(left - 8, bottom + 4, "0", "end");
   if (categorical) s += txt(x(0.5), bottom + 19, "Under 15") + txt(x(1.5), bottom + 19, "15+");
   else {
     const ticks =
@@ -308,7 +321,15 @@ function draw(article) {
         line(right + 9, top, right + 9, bottom, "var(--axis)") +
         limits.map((lo) => txt(tailX(lo), bottom + 19, lo + "+")).join("");
   }
-  s += txt((left + right) / 2, h - 5, id.startsWith("fox") ? "Age in 1953 (years)" : "Age (years)");
+  s += txt(
+    (left + right) / 2,
+    h - 5,
+    id === "cuba"
+      ? "Age at first dose (months)"
+      : id.startsWith("fox")
+        ? "Age in 1953 (years)"
+        : "Age (years)",
+  );
   let spans = "",
     marks = "";
   for (const p of rows) {
@@ -356,23 +377,28 @@ function detail(p, study = false) {
  <p>${esc(p.note)}</p><small>${esc(p.table)} · ${esc(p.key)} · ${esc(p.field)} · ${esc(p.setting)} · ${esc(p.eu)} · Primary extract ${p.primary}</small></details>
  <div class="links">${alternate ? `<a href="#${pageFor(alternate)}/${slug(alternate)}">See this value in ${pages[pageFor(alternate)][0]}</a>` : ""}${study ? `<a href="#${pageFor(p)}/${slug(p)}">← Return to highlighted value</a>` : `<a href="#study/${p.study}/${slug(p)}">Explore ${studies[p.study].info[0]} study →</a>`}</div>`;
 }
-function studyPage(k, p) {
+function studyPage(k, p, t, source) {
   const {
     info: [name, years, country, description],
     pubs,
   } = studies[k];
-  return `<div class="crumb"><a href="#studies">Studies</a> &nbsp; / &nbsp; ${country}</div>
- <h1>${name} · ${years}</h1><p class="intro">${description}</p>
+  return `<div class="crumb"><a href="#studies">Studies</a> &nbsp; / &nbsp; ${esc(country)}</div>
+ <h1>${esc(name)}${years ? " · " + (pubs.length ? "" : "Published ") + esc(years) : ""}</h1><p class="intro">${description}</p>
  ${p ? `<section class="record">${detail(p, true)}</section>` : ""}
- <section class="section"><h2>Measurements in this study</h2>
+ ${
+   pubs.length
+     ? `<section class="section"><h2>Figures in this study</h2>
  ${inStudy(k)
    .map((key) => entryForStudy(key, k))
-   .join("")}</section>
+   .join("")}</section>`
+     : ""
+ }
+ ${archive(k, t, source)}
  <section class="section"><h2>Linked publications</h2>
- ${pubs
+ ${(pubs.length ? pubs : Object.keys(studies[k].links).map((s) => papers[s]))
    .map((b) => {
      const keys = [...new Set(points.filter((r) => r.source === b.source_id && r.study === k).map(pageFor))];
-     return `<div class="pub"><b>${esc(b.authors_year)}</b><p>${esc(b.title_original)}. ${esc(b.journal_citation)}</p><div class="links">${keys.map((key) => link(key, k === "portugal" ? points.find((r) => r.source === b.source_id && pageFor(r) === key).group : k)).join("") || "<small>Publication linked to this investigation · Outside the plotted selection</small>"}
+     return `<div class="pub"><b>${paperLink(b.source_id)}</b><p>${esc(b.title_original)}. ${esc(b.journal_citation)}</p><div class="links">${keys.map((key) => link(key, k === "portugal" ? points.find((r) => r.source === b.source_id && pageFor(r) === key).group : k)).join("")}
  ${b.extraction_file ? `<a href="https://github.com/famulare/wyatt-paralytic-susceptibility-model/blob/main/extractions/${encodeURIComponent(b.source_id)}.json" target="_blank" rel="noopener">Extraction ↗</a>` : ""}</div></div>`;
    })
    .join("")}</section>`;
@@ -398,7 +424,12 @@ function measure(k) {
  ${k === "surveys" || k === "portugal" ? `<div class="switch"><a href="#surveys" aria-current="${k === "surveys"}">All surveys</a><a href="#portugal" aria-current="${k === "portugal"}">Portugal comparison</a></div>` : ""}
  <div class="tools">${legend(groups)}${k === "surveys" ? populationPicker() : ""}</div><div class="grid ${ids.length === 1 ? "solo" : ""}">${ids.map(panel).join("")}</div>
  <div id="inspect"></div><div class="hint">${guide} Use View data for overlapping points.</div>
- <div class="links"><b>Related measurements</b>${{ outbreaks: ["risk", "cases"], surveys: ["portugal", "antibody"], portugal: ["surveys", "antibody"], risk: ["outbreaks", "cases", "conversion"], cases: ["risk", "outbreaks"], conversion: ["risk", "antibody"], antibody: ["surveys", "conversion", "household"], household: ["rise", "antibody"], rise: ["household"] }[k].map((other) => link(other)).join("")}</div>`
+ <div class="links"><b>Related measurements</b>${{ secondary: ["risk", "household"], firstdose: ["secondary", "risk"], deaths: ["risk", "cases"], outbreaks: ["risk", "cases"], surveys: ["portugal", "antibody"], portugal: ["surveys", "antibody"], risk: ["outbreaks", "cases", "deaths", "secondary", "conversion"], cases: ["risk", "outbreaks"], conversion: ["risk", "antibody"], antibody: ["surveys", "conversion", "household"], household: ["rise", "antibody"], rise: ["household"] }[k].map((other) => link(other)).join("")}</div><div class="links"><b>Browse all studies</b>${entries(
+   topics,
+ )
+   .filter(([, t]) => t.charts.includes(k))
+   .map(([id]) => topicLink(id))
+   .join("")}</div>`
   );
 }
 const population = (p) => p.group + " · " + p.pop;
@@ -453,7 +484,8 @@ function neighbors(p) {
 }
 function inspect(scroll = false) {
   const picker = document.getElementById("population");
-  if (picker) picker.value = pinned?.pop ? population(pinned) : chosen && chosen.includes(" · ") ? chosen : "";
+  if (picker)
+    picker.value = pinned?.pop ? population(pinned) : chosen && chosen.includes(" · ") ? chosen : "";
   const box = document.querySelector("#inspect");
   if (!pinned) document.querySelector(".grid").before(box);
   box.innerHTML = pinned
@@ -485,9 +517,10 @@ function select(p, group) {
   inspect(true);
 }
 function route() {
-  let [name, id, key] = location.hash.slice(1).split("/");
+  let [name, id, key, t, source, index] = location.hash.slice(1).split("/");
   try {
     if (id) id = decodeURIComponent(id);
+    if (source) source = decodeURIComponent(source);
   } catch {
     id = null;
   }
@@ -510,17 +543,24 @@ function route() {
   if (page) content = measure(page);
   else if (name === "study" && Object.hasOwn(studies, id)) {
     const p = find(key);
-    content = studyPage(id, p?.study === id ? p : null);
-  } else if (name === "studies")
-    content =
-      crumb("Studies") +
-      "<h1>Studies</h1><p class='intro'>Follow an investigation across its publications and measurements.</p>" +
-      directory();
+    if (
+      key !== "rows" ||
+      !Object.hasOwn(topics, t) ||
+      !entries(studies[id].links).some(([s, b]) => (!source || source === s) && b.topics[t])
+    )
+      t = null;
+    content = studyPage(id, p?.study === id ? p : null, t, source);
+  } else if (["studies", "papers", "all"].includes(name)) content = directory(name, id);
+  else if (name === "figures") content = figures();
+  else if (name === "topic" && Object.hasOwn(topics, id)) content = topicPage(id, key);
+  else if (name === "paper" && Object.hasOwn(papers, id)) content = paperPage(id);
+  else if (name === "search") content = searchPage(id || "", t, key);
   else content = landscape();
   main.innerHTML = content;
   document.title = main.querySelector("h1").textContent + " · Polio evidence explorer";
   main.focus({ preventScroll: true });
   window.scrollTo(0, 0);
+  if (name === "study" && t && Object.hasOwn(studies, id)) loadRows(id, t, source, index);
   if (page) {
     main.querySelectorAll("article").forEach(draw);
     inspect();

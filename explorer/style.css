@@ -546,3 +546,69 @@ article[id^="survey"] .links {
 #epidemics .links {
   font-size: 14px;
 }
+#search {
+  display: flex;
+  max-width: 620px;
+  margin: 22px 0;
+  gap: 8px;
+}
+#search input {
+  font: inherit;
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--axis);
+  border-radius: 3px;
+}
+#search button {
+  font: inherit;
+  color: white;
+  background: var(--link);
+  padding: 8px 16px;
+  border-radius: 3px;
+}
+main {
+  overflow-wrap: anywhere;
+}
+.observation {
+  padding: 16px 0;
+  border-top: 1px solid var(--rule);
+}
+.byline {
+  font-size: 14px;
+  color: var(--muted);
+}
+dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(145px, 100%), 1fr));
+  gap: 10px 16px;
+  margin: 10px 0;
+}
+dt {
+  font-size: 13px;
+  color: var(--muted);
+  text-transform: capitalize;
+}
+dd {
+  margin: 0;
+}
+#records {
+  margin-top: 25px;
+  scroll-margin: 18px;
+}
+.pager a {
+  padding: 10px 0;
+}
+@media (max-width: 580px) {
+  nav {
+    justify-content: space-between;
+    gap: 0 7px;
+  }
+  nav > a {
+    font-size: clamp(12px, 3.6vw, 15px);
+  }
+}
+.jump {
+  display: block;
+  padding: 6px 0;
+}

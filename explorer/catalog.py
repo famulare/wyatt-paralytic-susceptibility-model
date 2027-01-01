@@ -1,0 +1,112 @@
+"""Compile the searchable inventory and independently readable study tables."""
+
+import gzip
+import json
+from base64 import b64encode
+from collections import defaultdict
+from pathlib import Path
+
+# The first field identifies the record. Empty projections are citation-only.
+FIELDS = {
+    "human_clinical_rates": "obs_id age_label_raw clinical_endpoint sex_stratum cases_n deaths_n denominator_type denominator_value reported_pct case_share_pct reported_rate_per_100k serotype_stratum vapp_exposure_class dose_stratum obs_year_start obs_year_end partition_axis parent_obs_id value_provenance notes",
+    "human_serology": "sero_id age_label_raw metric_type serotype_tested n_event n_tested reported_pct gmt cutoff_titer subcohort_label obs_year_start obs_year_end timing_relative_to_outbreak value_provenance",
+    "human_cofactors_and_ve": "exp_id cofactor_domain stratum_label clinical_endpoint contrast_design cases_exposed n_exposed_or_controls cases_unexposed n_unexposed_or_controls reported_effect_measure reported_effect_value ci95_lo ci95_hi age_min_yr age_max_yr serotype_stratum obs_year_start obs_year_end value_provenance",
+    "case_line_lists": "case_id age_label_raw age_yr sex_stratum clinical_endpoint residual_outcome vapp_exposure_class",
+    "digitized_figure_points": "fig_pt_id series_label x_label_raw x_variable x_value x_unit y_variable y_value y_unit y_lower y_upper figure_class figure_id panel_id point_order representation_type value_provenance",
+    "virological_surveillance_and_shedding": "viro_id metric_type age_label_raw specimen_type n_positive n_tested reported_pct shedding_duration_days obs_year_start obs_year_end value_provenance",
+    "animal_and_molecular_phenotypes": "",
+    "vaccine_formulations": "",
+}
+TOPICS = json.loads(Path(__file__).with_name("measurements.json").read_text())
+
+
+def classify(table, row):
+    for key, topic in TOPICS.items():
+        for column, values in topic["match"].get(table, {}).items():
+            if column == "*" or (row[column] is not None and (values == "*" or row[column] in values)):
+                yield key
+                break
+
+
+def compile_catalog(db, data):
+    studies = data["studies"]
+    ids = {p["eu"]: p["study"] for p in data["points"]}
+    papers = {
+        r["source_id"]: dict(r)
+        for r in db.execute(
+            "SELECT source_id,authors_year,title_original,journal_citation,year FROM sources ORDER BY year,source_id"
+        )
+    }
+    units = {}
+    for eu, kind, years in db.execute(
+        "SELECT evidence_unit_id,unit_type,pub_year_range FROM evidence_units ORDER BY evidence_unit_id"
+    ):
+        slug = ids.get(eu, eu)
+        units[eu] = slug
+        study = studies.setdefault(slug, {"pubs": []})
+        study.update(eu=eu, kind=kind, years=years, links={})
+    assert len(units) == len(studies)
+    for eu, source in db.execute(
+        "SELECT evidence_unit_id,source_id FROM source_evidence_unit_links ORDER BY source_id"
+    ):
+        links = studies[units[eu]]["links"]
+        assert source not in links
+        links[source] = {"places": {}, "topics": {}}
+        papers[source].setdefault("studies", []).append(units[eu])
+    assert all(p.get("studies") for p in papers.values())
+    for eu, source, setting, place, iso, start, end in db.execute(
+        "SELECT evidence_unit_id,source_id,setting_id,geography,country_iso3,year_start,year_end FROM study_settings ORDER BY setting_id"
+    ):
+        link = studies[units[eu]]["links"][source]
+        link["places"][setting] = [place, iso, start, end]
+    blocks = defaultdict(list)
+    terms = defaultdict(set)
+    fields = {}
+    for table, columns in FIELDS.items():
+        fields[table] = (
+            columns.split() + ["setting_id", "locator", "is_primary_extract"] if columns else []
+        )
+        order = columns.split()[0] if columns else "setting_id"
+        for r in db.execute(f"SELECT * FROM {table} ORDER BY {order}"):
+            slug = units[r["evidence_unit_id"]]
+            source = r["source_id"]
+            link = studies[slug]["links"][source]
+            tags = list(classify(table, r))
+            if not tags:
+                raise ValueError(f"Unclassified {table} {r[order]}")
+            for tag in tags:
+                for field in (
+                    "clinical_endpoint",
+                    "denominator_type",
+                    "cofactor_domain",
+                    "metric_type",
+                    "figure_class",
+                    "serotype_stratum",
+                    "serotype_tested",
+                ):
+                    if field in fields[table] and r[field]:
+                        terms[slug, source, tag].add(r[field])
+                link["topics"][tag] = link["topics"].get(tag, 0) + 1
+            if columns:
+                assert r["setting_id"] in link["places"], (table, r[order])
+                blocks[slug].append([source, table, tags, [r[k] for k in fields[table]]])
+    for (slug, source, tag), words in terms.items():
+        studies[slug]["links"][source].setdefault("terms", {})[tag] = " ".join(sorted(words))
+    for slug, study in studies.items():
+        if "info" not in study:
+            places = [p for link in study["links"].values() for p in link["places"].values() if p[0]]
+            names = list(dict.fromkeys(p[0] for p in places))
+            title = " · ".join(names) if names else study["eu"].replace("_", " ")
+            study["info"] = [
+                title[:95] + ("…" if len(title) > 95 else ""),
+                study["years"],
+                study["kind"].replace("_", " "),
+                "",
+            ]
+        raw = json.dumps(blocks[slug], ensure_ascii=False, separators=(",", ":")).encode()
+        study["block"] = b64encode(gzip.compress(raw, mtime=0)).decode() if blocks[slug] else ""
+    data.update(
+        papers=papers,
+        topics={k: {a: b for a, b in v.items() if a != "match"} for k, v in TOPICS.items()},
+        fields=fields,
+    )

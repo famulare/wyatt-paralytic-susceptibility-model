@@ -13,6 +13,16 @@ uv run explorer/test_explorer.py
 open build/explorer.html
 ```
 
+## Collection browser
+
+The landscape links 28 topics to 481 evidence units and 837 publications through 868 publication–study links. Studies opens the 247 units with extracted records. Include catalog-only studies to see the rest. Search covers both groups. A catalog-only label describes this extraction, without implying absence of evidence.
+
+[measurements.json](measurements.json) maps topics to tables and fields. Within a table the conditions are alternatives. A star matches any populated field or, as a column name, every row. Topics overlap. A row can describe both mortality and a particular population. Counts shown within one study or paper count records, including subtotals and secondary extracts.
+
+[catalog.py](catalog.py) projects selected fields from six tables into 64,424 record cards. Animal and molecular studies and vaccine formulations contribute 959 catalog entries with counts only. Each study loads its own embedded gzip block on demand. A current browser with DecompressionStream support is required for the cards. The searchable index uses citation and setting fields, topic aliases and observed descriptors within a publication–study pair. Search ignores accents and matches word prefixes in any order. It does not search the paper text. Results describe catalog associations, without implying that all terms occur on one observation.
+
+Try searching for **Bodian household**, opening the publication, and following the two links to household contacts. Each leads to the corresponding local records. A plotted record links back to the highlighted figure. On phones, open Record details to see provenance and identifiers. The cards show database values, including derived fields. Consult the original table when interpreting a particular rate.
+
 ## Cross-study comparisons
 
 - **Antibodies in Portugal** (`#portugal`) pairs 2002 and 2015–16 estimates in the three shared childhood bands. The reports belong to the same evidence unit. The survey years identify separate samples. Select a value to find it in the wider survey comparison.
@@ -29,13 +39,16 @@ Hover or focus to inspect one observation. Tap, click or press Enter to select t
 
 ## Scope and display decisions
 
-The prototype shows 453 distinct source fields from 13 publications across 10 evidence units. There are 485 appearances in 19 panels including totals. Twelve Portuguese observations and twenty historical attack rates each appear in two views. [build.py](build.py) selects the records from the compiled atlas. [app.js](app.js) defines panels, labels and highlighting. The source ID and evidence unit must agree. Linked papers alone never supply a match between points.
+The 12 chart pages show 479 distinct source fields from 15 publications across 13 evidence units. There are 524 appearances in 23 panels including totals. Twelve Portuguese observations and twenty historical attack rates each appear in two views. [build.py](build.py) selects the records from the compiled atlas. [app.js](app.js) defines panels, labels and highlighting. The source ID and evidence unit must agree. Linked papers alone never supply a match between points.
 
 | Source | Display choice |
 | --- | --- |
 | Pires de Miranda 3 and INSA 4.9.5, 4.9.7, 4.9.10, 4.9.12 | Use the 1:8 threshold. Keep both-sex estimates and the three disjoint age groups. INSA national and six regional estimates overlap. Preserve survey weights and sample sizes separately. Exclude the paired-test restatement and the 2–14 subtotal. |
 | Ruiz-Gómez I, Khetsuriani 3, Wang 2014 table 2 | Use original neutralization percentages at 1:8 or higher for age groups entirely below 15. Mexico uses completed months. Tajikistan provides weighted estimates. Xinjiang supplies five prefectures. Exclude pooled restatements and alternative partitions. |
 | Slater III and Luo 1 | Convert Hadera's printed rate per million by dividing by ten. Keep the confirmed plus clinically compatible column for southern Xinjiang once, excluding Wang 2015's overlapping report. The comparison also uses Peart's unrounded count quotient and Melnick's printed rates multiplied by 100. Exclude totals and the overlapping 5+ subtotal. |
+| Bodian 1 | Secondary paralytic cases per 100 exposed child contacts. Baltimore and the Rochester area share a paper and have distinct study links. |
+| Más Lago 4 | VAPP cases per million first doses by age in completed months. The table total is 13 while the text gives 12. |
+| Peart II deaths | Divide deaths separately by paralytic cases and residents. Omit the undefined case fatality at 50–54. Retain the observed zero for mortality. |
 | Peart II | Calculate percentages from the original table counts as recorded in the atlas. Preserve the printed counterpart. Separate the overlapping 5+ subtotal and all-age total. |
 | Melnick 11 | Show the published rate per thousand even where the quotient differs. Keep the all-age count separate. Seroconversion has a narrower infant group. |
 | Thrupp 3 | Include all four annual columns. Keep both endpoints separate. Preserve rounding, geography and distinct 20+ and 30+ groups. |
@@ -43,4 +56,6 @@ The prototype shows 453 distinct source fields from 13 publications across 10 ev
 | Fox 2 | Show type-specific percentages for older associates by age in 1953. The same baseline category links across sample years. Exclude means and index-child birth codes, including assumed zeros. |
 | Gelfand 5 | Use only the 1956 block. Divide the reported number with a greater than fourfold rise by the number tested serologically. The printed percentage in the final column concerns a different endpoint. |
 
-The new comparisons use local display rules for source groups without compiled intervals. The explicit maps live in `BANDS` and do not change the atlas. Fox and Gelfand use explicit prototype selections based on the extracted counts and percentages and local table transcripts. The underlying field annotations remain incomplete. Linking cohort categories does not establish individual-level matching. The prototype performs no pooling, rebinning or adjustment. The first version uses the measurement and study indexes. Search, authored gaps and collection-wide coverage remain open. Reader testing with a scientist unfamiliar with the collection is still needed.
+[figures.json](figures.json) declares the accepted source, field, unit and record keys for the original adapters. The build stops if their output membership changes. The new clinical ratios declare numerator, denominator, endpoint, source and age support directly. Check against the source before extending either list. A new record is discoverable in the inventory independently of chart eligibility.
+
+The survey comparisons use local display rules for source groups without compiled intervals. The explicit maps live in `BANDS` and do not change the atlas. Fox and Gelfand use explicit prototype selections based on the extracted counts and percentages and local table transcripts. The underlying field annotations remain incomplete. Linking cohort categories does not establish individual-level matching. The prototype performs no pooling, rebinning or adjustment. Authored questions about gaps remain deferred. Reader testing with a scientist unfamiliar with the collection is still needed.

@@ -1,0 +1,258 @@
+"use strict";
+const { topics, papers } = data;
+const entries = Object.entries;
+const enc = encodeURIComponent;
+const pretty = (s) => String(s ?? "").replaceAll("_", " ");
+const topicLink = (k) => `<a href="#topic/${k}">${esc(topics[k].title)}</a>`;
+const paperLink = (s) => `<a href="#paper/${enc(s)}">${esc(papers[s].authors_year)}</a>`;
+const searchLink = (s) => `<a href="#search/${enc(s)}">${esc(s)}</a>`;
+const hasRows = (b) => Object.keys(b.topics).length > 0;
+const extracted = (u) => Object.values(u.links).some(hasRows);
+function searchForm(q = "") {
+  return `<form id="search"><input type="search" aria-label="Search the collection" placeholder="Place, author, year or topic" value="${esc(q)}" required><button>Search</button></form>`;
+}
+document.addEventListener("submit", (e) => {
+  if (e.target.id === "search") {
+    e.preventDefault();
+    location.hash = "search/" + enc(e.target.querySelector("input").value.trim());
+  }
+});
+function figures() {
+  return (
+    crumb("Figures") +
+    "<h1>All figures</h1>" +
+    Object.keys(pages)
+      .map((k) => entry(k, pages[k][1]))
+      .join("")
+  );
+}
+function landscape() {
+  const groups = [...new Set(Object.values(topics).map((t) => t.group))];
+  return `<div class="home"><div class="eyebrow">Historical evidence</div><h1>What did polio studies measure?</h1>
+ ${searchForm()}<div class="links"><a href="#figures">All figures</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
+ <div class="columns">${groups
+   .map(
+     (g) =>
+       `<section><h2>${esc(g)}</h2>${entries(topics)
+         .filter(([, t]) => t.group === g)
+         .map(([k, t]) => `<a class="entry" href="#topic/${k}">${esc(t.title)}</a>`)
+         .join("")}</section>`,
+   )
+   .join("")}</div>`;
+}
+function list(rows, render, base, index, size = 15) {
+  if (!rows.length) return "<p>No matches</p>";
+  const pages = Math.ceil(rows.length / size),
+    num = Math.min(pages, Math.max(1, parseInt(index, 10) || 1));
+  return (
+    rows
+      .slice((num - 1) * size, num * size)
+      .map(render)
+      .join("") +
+    (pages > 1
+      ? `<div class="links pager">${num > 1 ? `<a href="${base}/${num - 1}">← Previous</a>` : ""} Page ${num} of ${pages} ${num < pages ? `<a href="${base}/${num + 1}">Next →</a>` : ""}</div>`
+      : "")
+  );
+}
+const rowLink = (k, t, s = "") => `#study/${enc(k)}/rows/${t}/${enc(s)}`;
+function studyItem(k, t = "") {
+  const u = studies[k],
+    [name, years] = u.info;
+  const authors = Object.keys(u.links)
+    .filter((s) => !t || u.links[s].topics[t])
+    .map((s) => {
+      const p = papers[s],
+        name = p.authors_year || s;
+      return name.length > 42 && name.includes(",") ? name.split(",")[0] + " et al. (" + p.year + ")" : name;
+    });
+  return `<a class="entry" href="${t ? rowLink(k, t) : "#study/" + enc(k)}"><span>${esc(name)}<small>${esc(authors.slice(0, 2).join(" · "))}${authors.length > 2 ? " + " + (authors.length - 2) : ""} ${!extracted(u) ? " · Catalog only" : ""}</small></span></a>`;
+}
+function paperItem(s) {
+  return `<a class="entry" href="#paper/${enc(s)}"><span>${esc(papers[s].authors_year)}<small>${esc(papers[s].title_original)}</small></span></a>`;
+}
+function directory(kind, index) {
+  const pubs = kind === "papers",
+    all = kind === "all",
+    title = pubs ? "Publications" : "Studies";
+  const keys = pubs ? Object.keys(papers) : Object.keys(studies).filter((k) => all || extracted(studies[k]));
+  return (
+    crumb(title) +
+    `<h1>${title}</h1>${searchForm()}
+ <div class="links">${pubs ? "" : `<a href="#${all ? "studies" : "all"}">${all ? "Studies with records" : "Include catalog-only studies"}</a>`}${keys.length} ${title.toLowerCase()}</div>` +
+    list(keys, pubs ? paperItem : (k) => studyItem(k), "#" + kind, index)
+  );
+}
+function topicPage(t, index) {
+  const { title, group, charts } = topics[t];
+  const keys = Object.keys(studies).filter((k) => Object.values(studies[k].links).some((b) => b.topics[t]));
+  return (
+    crumb(esc(group)) +
+    `<h1>${esc(title)}</h1>
+ ${charts.map((k) => entry(k, pages[k][1])).join("")}
+ <section class="section"><h2>Studies · ${keys.length}</h2>${list(keys, (k) => studyItem(k, t), "#topic/" + t, index)}</section>`
+  );
+}
+function paperPage(s) {
+  const p = papers[s];
+  return `<div class="crumb"><a href="#papers">Publications</a></div><h1>${esc(p.authors_year)}</h1><p class="intro">${esc(p.title_original)}</p><p>${esc(p.journal_citation)}</p>
+ ${p.studies.map((k) => `<section class="section"><h2><a href="#study/${enc(k)}">${esc(studies[k].info[0])}</a></h2>${tableLinks(k, s)}</section>`).join("")}`;
+}
+const fold = (s) =>
+  String(s)
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
+let indexRows;
+function searchPage(q, idx, side) {
+  const words = fold(q).split(" ").filter(Boolean);
+  const matches = (s) => words.length && words.every((w) => (" " + s).includes(" " + w));
+  if (!indexRows) {
+    indexRows = [];
+    for (const [k, u] of entries(studies)) {
+      for (const [s, b] of entries(u.links)) {
+        const p = papers[s];
+        const text = fold(
+          [u.eu, u.kind, s, p.authors_year, p.title_original, p.year, ...Object.values(b.places).flat()].join(
+            " ",
+          ),
+        );
+        const tags = Object.keys(b.topics);
+        if (!tags.length) indexRows.push([k, s, null, text]);
+        for (const t of tags)
+          indexRows.push([
+            k,
+            s,
+            t,
+            text + " " + fold(topics[t].title + " " + topics[t].aliases + " " + (b.terms?.[t] || "")),
+          ]);
+      }
+    }
+  }
+  const keys = new Set(),
+    sources = new Set(),
+    tags = new Set();
+  for (const [k, s, t, text] of indexRows)
+    if (matches(text)) {
+      keys.add(k);
+      sources.add(s);
+      if (t) tags.add(t);
+    }
+  const base = "#search/" + enc(q),
+    showPapers = side === "papers";
+  const relevant = [...tags].filter((t) =>
+    words.some((w) => fold(topics[t].title + " " + topics[t].aliases).includes(w)),
+  );
+  return (
+    crumb("Search") +
+    `<h1>Search the collection</h1>${searchForm(q)}
+ <p class="note">Search measurements, study settings and citations. Try ${searchLink("household")} or ${searchLink("Xinjiang")}.</p>
+ <div class="links">${(relevant.length ? relevant : [...tags]).map(topicLink).join("")}</div>` +
+    [
+      [false, "Studies", keys, (k) => studyItem(k)],
+      [true, "Publications", sources, paperItem],
+    ]
+      .map(
+        ([isPub, label, set, fn]) =>
+          `<section class="section"><h2>${label} · ${set.size}</h2>${list([...set], fn, base + "/" + (isPub ? "papers" : "studies"), isPub === showPapers ? idx : 1, 8)}</section>`,
+      )
+      .join("")
+  );
+}
+function tableLinks(k, s) {
+  const links = studies[k].links,
+    tags = new Set((s ? [links[s]] : Object.values(links)).flatMap((b) => Object.keys(b.topics)));
+  return tags.size
+    ? `<div class="links">${[...tags].map((t) => `<a href="${rowLink(k, t, s)}">${esc(topics[t].title)}</a>`).join("")}</div>`
+    : "<p>Catalog only · No extracted records for this link.</p>";
+}
+function archive(k, t, s) {
+  const u = studies[k],
+    places = [
+      ...new Set(
+        Object.values(u.links)
+          .flatMap((b) => Object.values(b.places).map((p) => p[0]))
+          .filter(Boolean),
+      ),
+    ];
+  return `<section class="section"><h2>Source records</h2>${tableLinks(k)}
+ ${t ? `<div id="records"><h3>${topicLink(t)}</h3>${s ? paperLink(s) : ""}<div id="rows" aria-live="polite">Loading records…</div></div>` : ""}
+ ${places.length ? `<details><summary>Study settings</summary><div class="links">${places.map(searchLink).join("")}</div></details>` : ""}</section>`;
+}
+const labels = {
+  reported_rate_per_100k: "Rate per 100,000",
+  reported_pct: "Percent",
+  case_share_pct: "Share of cases (%)",
+  denominator_type: "Denominator",
+  denominator_value: "Base",
+  age_label_raw: "Age",
+  cases_n: "Cases",
+  deaths_n: "Deaths",
+  gmt: "GMT",
+  n_event: "Events",
+  n_tested: "Tested",
+  sex_stratum: "Sex",
+  is_primary_extract: "Primary extract",
+  obs_year_start: "Start",
+  obs_year_end: "End",
+};
+function record([source, table, , values], k) {
+  const r = Object.fromEntries(data.fields[table].map((f, i) => [f, values[i]]));
+  const place = studies[k].links[source].places[r.setting_id];
+  const years = [...new Set(place.slice(2).filter(Boolean))].join("–");
+  const parts = entries(r)
+    .slice(1)
+    .filter(([f, v]) => v != null && v !== "" && f !== "locator" && f !== "setting_id");
+  const field = ([f, v]) => `<div><dt>${esc(labels[f] || pretty(f))}</dt><dd>${esc(pretty(v))}</dd></div>`;
+  const summary = parts
+    .filter(
+      ([f]) =>
+        !["value_provenance", "is_primary_extract", "parent_obs_id", "partition_axis", "notes"].includes(f),
+    )
+    .slice(0, 9);
+  const figures = points.filter(
+    (p) => p.study === k && p.source === source && p.table === table && p.key === values[0],
+  );
+  return `<div class="observation"><div class="byline">${r.is_primary_extract === "FALSE" ? "Secondary extract · " : ""}${paperLink(source)} · ${esc(r.locator)} ${[
+    place[0] || place[1],
+    years,
+  ]
+    .filter(Boolean)
+    .map((v) => " · " + esc(v))
+    .join("")}</div>
+ <dl>${summary.map(field).join("")}</dl>
+ ${figures.map((p) => `<a class="jump" href="#${pageFor(p)}/${slug(p)}">See in ${pages[pageFor(p)][0]} →</a>`).join("")}
+ ${r.denominator_type === "estimated_infections" && r.notes ? `<p class="note">${esc(r.notes)}</p>` : ""}
+ <details><summary>Record details</summary><dl>${parts
+   .filter((p) => !summary.includes(p))
+   .map(field)
+   .join("")}</dl><small>${esc(table)} · ${esc(values[0])} · ${esc(r.setting_id)}</small></details></div>`;
+}
+async function loadRows(k, t, s, index) {
+  const box = document.getElementById("rows"),
+    u = studies[k];
+  if (!box) return;
+  try {
+    const links = entries(u.links).filter(([key, b]) => (!s || s === key) && b.topics[t]);
+    if (["models", "products"].includes(t)) {
+      box.innerHTML = links
+        .map(([id, b]) => `<p>${paperLink(id)} · ${b.topics[t]} records · Catalog only</p>`)
+        .join("");
+      document.getElementById("records").scrollIntoView();
+      return;
+    }
+    const bytes = Uint8Array.from(atob(u.block), (c) => c.charCodeAt(0));
+    const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+    const rows = (await new Response(stream).json()).filter(
+      ([source, , tags]) => (!s || s === source) && tags.includes(t),
+    );
+    box.innerHTML =
+      `<div class="links"><a href="#study/${enc(k)}">↑ ${esc(u.info[0])}</a></div><p class="note">${rows.length.toLocaleString()} records · Values as cataloged. Source groups can overlap.</p>` +
+      list(rows, (r) => record(r, k), rowLink(k, t, s), index, 20);
+    if (box.isConnected) document.getElementById("records").scrollIntoView();
+  } catch (e) {
+    box.textContent = "Could not open this table. Try a current browser with gzip support.";
+    console.error(e);
+  }
+}

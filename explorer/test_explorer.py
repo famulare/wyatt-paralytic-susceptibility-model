@@ -1,8 +1,12 @@
 """Checks for the selected historical tables in the local atlas build."""
 
+import gzip
+import json
 import sqlite3
 import unittest
+from base64 import b64decode
 from collections import Counter
+from contextlib import closing
 
 from build import OUT, extract
 
@@ -10,7 +14,7 @@ from build import OUT, extract
 class Prototype(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        with sqlite3.connect(f"file:{OUT.parent}/polio_atlas.sqlite?mode=ro", uri=True) as db:
+        with closing(sqlite3.connect(f"file:{OUT.parent}/polio_atlas.sqlite?mode=ro", uri=True)) as db:
             cls.data = extract(db)
         cls.rows = cls.data["points"]
         cls.index = {(p["panel"], p["key"]): p for p in cls.rows}
@@ -20,6 +24,10 @@ class Prototype(unittest.TestCase):
         self.assertEqual(
             Counter(p["panel"] for p in self.rows),
             {
+                "contacts": 8,
+                "cfr": 13,
+                "mortality": 14,
+                "cuba": 4,
                 "pair1": 6,
                 "pair3": 6,
                 "survey1": 46,
@@ -43,6 +51,50 @@ class Prototype(unittest.TestCase):
             if not p["total"] and p["panel"] != "rise":
                 self.assertIsNotNone(p["lo"])
             self.assertTrue(p["base"] and p["locator"])
+
+    def test_catalog(self):
+        studies = self.data["studies"]
+        papers = self.data["papers"]
+        self.assertEqual((len(studies), len(papers)), (481, 837))
+        self.assertEqual(sum(len(u["links"]) for u in studies.values()), 868)
+        seen = set()
+        counts = Counter()
+        tags = set()
+        for k, u in studies.items():
+            rows = json.loads(gzip.decompress(b64decode(u["block"]))) if u["block"] else []
+            pairs = Counter()
+            for s, table, topics, values in rows:
+                self.assertIn(k, papers[s]["studies"])
+                self.assertTrue(topics)
+                self.assertIn(values[-3], u["links"][s]["places"])
+                self.assertEqual(len(values), len(self.data["fields"][table]))
+                counts[table] += 1
+                for t in topics:
+                    pairs[s, t] += 1
+            for s, b in u["links"].items():
+                if b["topics"]:
+                    seen.add(k)
+                for t, n in b["topics"].items():
+                    tags.add(t)
+                    if t in ("models", "products"):
+                        counts[t] += n
+                    else:
+                        self.assertEqual(pairs[s, t], n)
+        self.assertEqual(len(seen), 247)
+        self.assertEqual(tags, set(self.data["topics"]))
+        self.assertEqual(sum(counts.values()), 65383)
+        self.assertEqual((counts["models"], counts["products"]), (675, 284))
+        self.assertEqual(counts["human_clinical_rates"], 21680)
+
+    def test_clinical_bases(self):
+        self.assertNotIn(("cfr", "peart_t2_50_54"), self.index)
+        self.assertEqual(self.index["mortality", "peart_t2_50_54"]["value"], 0)
+        self.assertAlmostEqual(self.index["cfr", "peart_t2_total"]["value"], 1400 / 57)
+        self.assertAlmostEqual(self.index["mortality", "peart_t2_total"]["value"], 1400 / 275)
+        self.assertAlmostEqual(self.index["contacts", "bod54_roch_ct_par_5_9"]["value"], 200 / 28)
+        p = self.index["cuba", "cu_vapp_age_4_7m"]
+        self.assertEqual((p["lo"], p["hi"], p["unit"]), (4, 8, " per million"))
+        self.assertAlmostEqual(p["value"], 8000000 / 1062493)
 
     def test_printed_and_calculated(self):
         p = self.index["peart", "peart_t2_10_14"]
