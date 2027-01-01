@@ -78,6 +78,10 @@ Ask three questions. Were the investigators trying to measure essentially the sa
 
 For age intervals, start with visually prominent dots at bin centers and fine horizontal steps spanning reported intervals. The midpoint is a plotting convention. Preserve actual bin labels on inspection. Test an unobtrusive way to show open ends without inventing a midpoint. A switch to hide steps and a small-multiples alternative are optional experiments. Preserve gaps in support and avoid rebinning or interpolation.
 
+### Titer axes
+
+Use a logarithmic axis for antibody geometric mean titers, with base 2 for polio. Equal vertical steps represent doublings. For shedding titers the usual base is 10. Label the scale and preserve the reported values on inspection. Check the source units before plotting. Values already expressed as logarithms must not be logged a second time.
+
 ### What the reader needs to see
 
 Keep the outcome, denominator, exposure, time basis, units, and important population differences easy to read. Use consistent colors and symbols with a nearby legend. On inspection, expose original values, any display arithmetic, source locators, and relevant qualifications. Keep technical identifiers and extraction metadata available in detail.

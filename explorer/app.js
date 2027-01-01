@@ -79,8 +79,8 @@ const panels = {
   titer: [
     "Moscow · Autumn 1961",
     "Geometric mean titer",
-    "Reciprocal titer among antibody-positive children of each type.",
-    300,
+    "Reciprocal titer among antibody-positive children · Log₂ scale.",
+    512,
     16,
   ],
   joint: [
@@ -205,17 +205,20 @@ function draw(article) {
     right = w - (tails ? 56 + 36 * (limits.length - 1) : 15),
     bottom = h - 50,
     top = 15;
+  // Plot reciprocal titers at equal spacing per doubling. Labels stay in source units.
+  const gmt = rows[0].field === "gmt";
+  const min = gmt ? 8 : 0;
+  const scale = gmt ? Math.log2 : (v) => v;
   const x = (v) => left + (v / end) * (right - left),
-    y = (v) => bottom - (v / max) * (bottom - top);
+    y = (v) => bottom - ((scale(v) - scale(min)) / (scale(max) - scale(min))) * (bottom - top);
   const line = (a, b, c, d, stroke = "#dce4e7") =>
     `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${stroke}"/>`;
   const txt = (a, b, t, anchor = "middle") => `<text x="${a}" y="${b}" text-anchor="${anchor}">${t}</text>`;
-  let s = "",
-    step = max === 300 ? 60 : max === 100 ? 20 : max / 5;
-  if (max === 4) step = 1;
-  for (let i = 0; i <= max; i += step)
+  let s = "";
+  const step = max === 4 ? 1 : max / 5;
+  for (let i = min; i <= max; i = gmt ? i * 2 : i + step)
     s +=
-      line(left, y(i), w - 10, y(i), i ? "#dce4e7" : "#9caeb6") +
+      line(left, y(i), w - 10, y(i), i !== min ? "#dce4e7" : "#9caeb6") +
       txt(left - 8, y(i) + 4, i + (rows[0].unit === "%" ? "%" : ""), "end");
   if (categorical) s += txt(x(0.5), bottom + 19, "Under 15") + txt(x(1.5), bottom + 19, "15+");
   else {
