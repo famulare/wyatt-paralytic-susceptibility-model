@@ -217,7 +217,7 @@ function landscape() {
  <div class="columns">${families.map(([title, keys]) => `<section><h2>${title}</h2>${keys.map((k) => entry(k, sub[k])).join("")}</section>`).join("")}</div>
  <h2>Browse by study</h2><br>${directory()}`;
 }
-const palette = ["#026ba2", "#bd4a20", "#00796b", "#7852a0", "#92465e"];
+const palette = [1, 2, 3, 4, 5].map((n) => `var(--series-${n})`);
 const rowLabel = (p) =>
   [p.total || p.panel === "rise" ? p.label : "Age " + p.label, p.group, p.pop, fmt(p)]
     .filter(Boolean)
@@ -282,16 +282,16 @@ function draw(article) {
       outbreak && v === 0
         ? bottom
         : base - ((scale(v) - scale(min)) / (scale(max) - scale(min))) * (base - top);
-  const line = (a, b, c, d, stroke = "#dce4e7") =>
+  const line = (a, b, c, d, stroke = "var(--grid)") =>
     `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${stroke}"/>`;
   const txt = (a, b, t, anchor = "middle") => `<text x="${a}" y="${b}" text-anchor="${anchor}">${t}</text>`;
   let s = "";
   const step = max === 4 ? 1 : max / 5;
   for (let i = min; i <= max; i = gmt ? i * 2 : outbreak ? i * 10 : i + step)
     s +=
-      line(left, y(i), w - 10, y(i), i !== min ? "#dce4e7" : "#9caeb6") +
+      line(left, y(i), w - 10, y(i), i !== min ? "var(--grid)" : "var(--axis)") +
       txt(left - 8, y(i) + 4, i.toLocaleString("en-US") + (rows[0].unit === "%" ? "%" : ""), "end");
-  if (outbreak) s += line(left, bottom, w - 10, bottom, "#9caeb6") + txt(left - 8, bottom + 4, "0", "end");
+  if (outbreak) s += line(left, bottom, w - 10, bottom, "var(--axis)") + txt(left - 8, bottom + 4, "0", "end");
   if (categorical) s += txt(x(0.5), bottom + 19, "Under 15") + txt(x(1.5), bottom + 19, "15+");
   else {
     const ticks =
@@ -305,7 +305,7 @@ function draw(article) {
     for (const v of ticks) s += txt(x(v), bottom + 19, v);
     if (tails)
       s +=
-        line(right + 9, top, right + 9, bottom, "#abbec6") +
+        line(right + 9, top, right + 9, bottom, "var(--axis)") +
         limits.map((lo) => txt(tailX(lo), bottom + 19, lo + "+")).join("");
   }
   s += txt((left + right) / 2, h - 5, id.startsWith("fox") ? "Age in 1953 (years)" : "Age (years)");

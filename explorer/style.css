@@ -1,10 +1,19 @@
+/* Palette adapted from gatesfoundation.org and the sibling explorer’s site/tokens.css. */
 :root {
-  --ink: #142f46;
-  --blue: #125a83;
-  --muted: #4b6474;
-  --rule: #ccd8dc;
-  --wash: #eff6f5;
-  --teal: #006d68;
+  --ink: #313a44;
+  --muted: #586069;
+  --rule: #dedbd3;
+  --paper: #f5f3ed;
+  --link: #6c1446;
+  --focus: #12236d;
+  --saffron: #ebcb00;
+  --grid: #e3e3e3;
+  --axis: #949494;
+  --series-1: #0672e5;
+  --series-2: #6c1446;
+  --series-3: #295958;
+  --series-4: #9b320d;
+  --series-5: #12236d;
 }
 * {
   box-sizing: border-box;
@@ -29,8 +38,9 @@ main:focus {
   outline: none;
 }
 header {
-  background: #132f45;
-  color: white;
+  background: var(--paper);
+  border-top: 3px solid var(--saffron);
+  border-bottom: 1px solid var(--rule);
 }
 nav,
 .brand,
@@ -47,9 +57,8 @@ nav {
   min-height: 72px;
   gap: 32px;
 }
-nav a,
-.brand {
-  color: white;
+nav a {
+  color: var(--ink);
   text-decoration: none;
 }
 nav > a {
@@ -62,7 +71,6 @@ nav > a {
     24px Georgia,
     serif;
   letter-spacing: -0.5px;
-  gap: 13px;
 }
 h1,
 h2,
@@ -95,7 +103,7 @@ p {
 }
 a,
 button {
-  color: var(--blue);
+  color: var(--link);
   text-underline-offset: 4px;
   text-decoration-thickness: 1px;
 }
@@ -111,7 +119,7 @@ button:hover {
   text-decoration: underline;
 }
 :focus-visible {
-  outline: 3px solid #bc6200;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 .eyebrow,
@@ -122,7 +130,7 @@ th {
   font-size: 13px;
 }
 .eyebrow {
-  color: var(--teal);
+  color: var(--muted);
   text-transform: uppercase;
   letter-spacing: 0.12em;
 }
@@ -171,7 +179,7 @@ article,
 }
 .entry:after {
   content: "→";
-  color: var(--teal);
+  color: var(--link);
 }
 .entry small {
   display: block;
@@ -311,7 +319,7 @@ article svg {
 }
 summary {
   cursor: pointer;
-  color: var(--blue);
+  color: var(--link);
   padding: 10px 0;
 }
 table {
@@ -327,7 +335,7 @@ th {
   border-bottom: 1px solid var(--rule);
 }
 tr.hot {
-  background: var(--wash);
+  background: var(--paper);
 }
 td button {
   text-decoration: underline;
@@ -337,7 +345,7 @@ td button {
   pointer-events: none;
   z-index: 5;
   max-width: 290px;
-  box-shadow: 0 4px 20px #09213826;
+  box-shadow: 0 4px 20px #313a4426;
   background: var(--ink);
   color: white;
   padding: 10px 14px;
@@ -353,8 +361,8 @@ td button {
 }
 #inspect:not(:empty),
 .record {
-  background: var(--wash);
-  border-left: 4px solid var(--teal);
+  background: var(--paper);
+  border-left: 4px solid var(--focus);
   padding: 18px 22px;
   margin: 20px 0;
   overflow-wrap: anywhere;
@@ -479,7 +487,7 @@ article .links {
   font-weight: 650;
   color: var(--ink);
   text-decoration: none;
-  border-bottom: 2px solid var(--teal);
+  border-bottom: 2px solid var(--focus);
 }
 .tools {
   margin: 12px 0 16px;
@@ -520,7 +528,7 @@ article .links {
   border-radius: 0;
 }
 article[id^="survey"] .mark:not(.hot, .dim) {
-  opacity: 0.67;
+  opacity: 0.8;
 }
 .span.hot {
   opacity: 0.95;
