@@ -2,6 +2,7 @@
 
 import json
 import sqlite3
+from math import isclose
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -72,6 +73,10 @@ def project(row):
     base = row["denominator_size"]
     why = "Printed in the source table"
     if rule in ("peart", "winston"):
+        assert (
+            row["clinical_endpoint"] == "paralytic_all"
+            and row["denominator_type"] == "resident_population"
+        )
         if rule == "winston" and (field == "cases_n") != total:
             return
         base = f"{row['cases_n']} cases / {int(row['denominator_value']):,} residents"
@@ -150,6 +155,197 @@ def pack(r, study, panel, group, label, value, unit, base, why, total):
     }
 
 
+# Study links follow atlas EUs. Survey waves and sampling frames stay distinct within them.
+STUDIES.update(
+    {
+        "portugal": [
+            "Portugal",
+            "2002 & 2015–16",
+            "Portugal",
+            "Pires de Miranda sampled mainland clinic attendees in 2002. INSA used age and sex quotas and population weights in 2015–16. The later national sample includes the islands. Regional estimates exclude Madeira. These are separate samples.",
+        ],
+        "mexico": [
+            "Mexico",
+            "1987–88",
+            "Mexico",
+            "National survey of children aged 12–59 months. Each band covers twelve completed months. The published combined 12–59 month estimate overlaps all four bands.",
+        ],
+        "tajik": [
+            "Tajikistan",
+            "2010",
+            "Tajikistan",
+            "National cluster survey in autumn 2010 after type 1 vaccination campaigns. The estimates use survey weights. The comparison shows the three groups under age 15.",
+        ],
+        "xinjiang": [
+            "Southern Xinjiang",
+            "2011",
+            "China",
+            "Wang reports a hospital convenience sample from five prefectures before the emergency campaigns. Luo reports paralytic cases across four affected prefectures. The survey sample and the outbreak population differ.",
+        ],
+        "hadera": [
+            "Hadera",
+            "1988",
+            "Israel",
+            "The subdistrict outbreak ran from July to October. Slater reports 12 paralytic cases confirmed through virus detection or serology. National figures include Hadera and would count cases twice.",
+        ],
+    }
+)
+
+# Explicit support for the few tables outside the compiled age register.
+BANDS = {
+    "es_ruiz_gomez_1992_mexico_sero": {f"{12 * i}-{12 * i + 11} meses": (i, i + 1) for i in range(1, 5)},
+    "khetsuriani_2013_tajikistan_serosurvey": {
+        "1-4 yr": (1, 5),
+        "5-9 yr": (5, 10),
+        "10-14 yr": (10, 15),
+    },
+    "slater_1990_israel_1988_lancet": {
+        "0-4 yr": (0, 5),
+        "5-14 yr": (5, 15),
+        "15-24 yr": (15, 25),
+        "25-34 yr": (25, 35),
+        ">=35 yr": (35, None),
+    },
+    "luo_2013_xinjiang_nejm": {
+        "<1 yr": (0, 1),
+        "1-4 yr": (1, 5),
+        "5-14 yr": (5, 15),
+        "15-39 yr": (15, 40),
+        ">=40 yr": (40, None),
+    },
+}
+SURVEYS = {
+    "PT_MIRANDA_2007": ("portugal", "Portugal 2002", "Mainland"),
+    "PT_INSA_2017": ("portugal", "Portugal 2015–16", "National"),
+    "es_ruiz_gomez_1992_mexico_sero": ("mexico", "Mexico 1987–88", "National"),
+    "khetsuriani_2013_tajikistan_serosurvey": ("tajik", "Tajikistan 2010", "National"),
+    "cn_xinjiang_wang_2014": ("xinjiang", "Xinjiang 2011", "Prefecture"),
+}
+
+
+def support(r):
+    src, age = r["source_id"], r["age_label_raw"]
+    if src in BANDS:
+        lo, hi = BANDS[src][age]
+        return lo, hi, f"[{lo}, {hi or '∞'})"
+    return r["lower_yr"], r["upper_exclusive_yr"], r["interval_years"]
+
+
+def survey_points(db):
+    rows = db.execute("""SELECT c.*,s.*,'reported_pct' AS field FROM measurement_context c
+        JOIN human_serology s ON c.row_key=s.sero_id AND c.source_id=s.source_id
+            AND c.evidence_unit_id=s.evidence_unit_id
+        WHERE c.source_table='human_serology' AND s.metric_type='seropositive_prevalence'
+        AND s.serotype_tested IN ('PV1','PV2','PV3') AND (
+            (c.series_rule='miranda' AND s.locator='p.134,Tab.3 (PDF p.2)') OR
+            (c.series_rule='insa' AND s.subcohort_label LIKE '%, both' AND s.age_label_raw!='2-14') OR
+            (c.series_rule='xinjiang' AND s.age_label_raw LIKE '% age: %') OR
+            (s.source_id='es_ruiz_gomez_1992_mexico_sero' AND s.locator='p.172 Cuadro I' AND s.age_label_raw!='12-59 meses') OR
+            (s.source_id='khetsuriani_2013_tajikistan_serosurvey' AND s.subcohort_label='tj_2010_by_age'
+                AND s.age_label_raw IN ('1-4 yr','5-9 yr','10-14 yr')))
+        ORDER BY s.sero_id""")
+    for r in rows:
+        lo, hi, interval = support(r)
+        if hi is None or hi > 15:
+            continue
+        src = r["source_id"]
+        assert r["cutoff_titer"] == ">=1:8" and r["row_provenance"] == "printed_verbatim"
+        assert r["is_primary_extract"] == "TRUE" and r["n_tested"] > 0
+        study, group, pop = SURVEYS[src]
+        extra = json.loads(r["extra_json"])
+        if src == "PT_INSA_2017" and extra["region"] != "Portugal":
+            pop = extra["region"]
+        if study == "xinjiang":
+            pop = extra["prefecture"]
+        assert 0 <= lo < hi <= 15 and int(lo) == lo and int(hi) == hi
+        label = "<1" if (lo, hi) == (0, 1) else (f"{lo:g}" if hi == lo + 1 else f"{lo:g}–{hi - 1:g}")
+        weighted = src in ("PT_INSA_2017", "khetsuriani_2013_tajikistan_serosurvey")
+        why = "Printed, survey-weighted percentage" if weighted else "Printed percentage"
+        serotype = r["serotype_tested"][-1]
+        point = pack(
+            r,
+            study,
+            "survey" + serotype,
+            group,
+            label,
+            r["reported_pct"],
+            "%",
+            f"Sample of {r['n_tested']:,} tested · Neutralization ≥1:8",
+            why,
+            False,
+        )
+        point.update(lo=lo, hi=hi, interval=interval, pop=pop, weighted=weighted)
+        if r["row_key"] == "rg_mx_i_2_2":
+            point["note"] = (
+                "The text and table disagree about the range across ages. This point retains the percentage in Cuadro I."
+            )
+        yield point
+        if study == "portugal" and serotype in ("1", "3") and pop in ("National", "Mainland"):
+            yield {**point, "panel": "pair" + serotype}
+
+
+def outbreak_points(db, points):
+    # Reuse the audited clinical records. Compute from counts before rounding.
+    for p in points:
+        if p["panel"] not in ("peart", "winston") or p["total"]:
+            continue
+        if p["study"] == "peart":
+            n, d = db.execute(
+                "SELECT cases_n,denominator_value FROM human_clinical_rates WHERE obs_id=?", (p["key"],)
+            ).fetchone()
+            assert d > 0 and d == int(d)
+            value = n * 100000 / d
+            why = f"Calculated · {n} / {int(d)} × 100,000 · " + p["why"].split(" · ")[-1]
+            group = "Chesterfield 1949"
+        else:
+            value = p["value"] * 100
+            why = f"Converted · Printed {p['value']:g} per 1,000 × 100"
+            group = "Winston-Salem 1948"
+        season = "February–March 1949" if p["study"] == "peart" else "Summer 1948"
+        yield {
+            **p,
+            "base": season + " · " + p["base"],
+            "panel": "epidemics",
+            "group": group,
+            "unit": " per 100,000",
+            "value": value,
+            "why": why,
+        }
+    for r in db.execute("""SELECT c.*,r.*,'reported_rate_per_100k' AS field FROM measurement_context c
+        JOIN human_clinical_rates r ON c.row_key=r.obs_id AND c.source_id=r.source_id
+            AND c.evidence_unit_id=r.evidence_unit_id
+        WHERE c.source_table='human_clinical_rates' AND r.clinical_endpoint='paralytic_all'
+            AND r.denominator_type='resident_population' AND r.is_primary_extract='TRUE'
+            AND ((r.obs_id GLOB 'slater90_hadera_1988_*' AND r.age_min_yr IS NOT NULL)
+                OR r.obs_id GLOB 'luo13_t1_tot_age_*') ORDER BY r.obs_id"""):
+        lo, hi, interval = support(r)
+        label = f"{lo}+" if hi is None else r["age_label_raw"].removesuffix(" yr").replace("-", "–")
+        value = r["reported_rate_per_100k"]
+        if r["source_id"] == "slater_1990_israel_1988_lancet":
+            study, group = "hadera", "Hadera 1988"
+            printed = json.loads(r["extra_json"])["rate_per_million"]
+            assert isclose(printed / 10, value)
+            why = f"Converted · Printed {printed} per million ÷ 10 · Confirmed cases"
+        else:
+            study, group = "xinjiang", "Xinjiang 2011"
+            why = "Printed per 100,000 · Confirmed and clinically compatible cases"
+        season = "July–October 1988" if study == "hadera" else "July–October 2011"
+        point = pack(
+            r,
+            study,
+            "epidemics",
+            group,
+            label,
+            value,
+            " per 100,000",
+            f"{season} · {r['cases_n']} cases · Resident count not printed",
+            why,
+            False,
+        )
+        point.update(lo=lo, hi=hi, interval=interval)
+        yield point
+
+
 def extract(db):
     db.row_factory = sqlite3.Row
     points = []
@@ -189,6 +385,8 @@ def extract(db):
                 label == "All ages",
             )
         )
+    points.extend(survey_points(db))
+    points.extend(outbreak_points(db, tuple(points)))
     studies = {}
     for slug, info in STUDIES.items():
         rows = [p for p in points if p["study"] == slug]

@@ -3,6 +3,24 @@ const { studies, points } = data;
 const main = document.querySelector("main"),
   tip = document.querySelector("#tip");
 const pages = {
+  portugal: [
+    "Antibodies in Portugal",
+    "How did the two surveys describe children of the same ages?",
+    ["pair1", "pair3"],
+    "Mainland clinic attendees in 2002 and a weighted national sample including the islands in 2015–16. Both surveys used a neutralization threshold of 1:8.",
+  ],
+  surveys: [
+    "Childhood antibody surveys",
+    "What share of children tested positive for each virus type?",
+    ["survey1", "survey3", "survey2"],
+    "All five surveys used a neutralization threshold of 1:8. Portugal 2015–16 and Tajikistan report weighted estimates. Portugal’s regional points overlap its national sample.",
+  ],
+  outbreaks: [
+    "Paralysis across outbreaks",
+    "How often was paralysis reported in each age group?",
+    ["epidemics"],
+    "Each rate covers one outbreak. Duration, vaccination history and case definitions varied. Hadera reported 12 confirmed cases. Xinjiang included clinically compatible cases.",
+  ],
   risk: [
     "Paralytic attack rates",
     "What share of residents in each age group developed paralysis during an outbreak?",
@@ -41,6 +59,13 @@ const pages = {
   ],
 };
 const panels = {
+  epidemics: [
+    "Four outbreaks · 1948–2011",
+    "Paralytic cases per 100,000 residents",
+    "Log₁₀ scale · Equal steps represent tenfold differences. Zero is shown separately below.",
+    100000,
+    60,
+  ],
   peart: [
     "Chesterfield Inlet · 1949",
     "Cases per 100 residents",
@@ -113,9 +138,26 @@ for (const year of [1953, 1954, 1955, 1956])
     100,
     30,
   ];
+for (const type of [1, 2, 3]) {
+  panels["survey" + type] = [
+    "Seroprevalence · Ages under 15",
+    "Type " + type,
+    "% positive among children tested" +
+      (type === 2 ? " · Portugal 2015–16 covered types 1 and 3 only." : " · National and local samples."),
+    100,
+    15,
+  ];
+  panels["pair" + type] = [
+    "Portugal · Ages 2–14",
+    "Type " + type,
+    "% positive among children tested in each age group.",
+    100,
+    15,
+  ];
+}
 const families = [
-  ["Occurrence of paralysis", ["risk", "cases"]],
-  ["Antibody measurements", ["antibody", "conversion"]],
+  ["Occurrence of paralysis", ["outbreaks", "risk", "cases"]],
+  ["Antibody measurements", ["surveys", "portugal", "antibody", "conversion"]],
   ["Household contacts", ["household", "rise"]],
 ];
 const esc = (s) =>
@@ -129,14 +171,21 @@ const pageFor = (p) => Object.keys(pages).find((k) => pages[k][2].includes(p.pan
 const slug = (p) => p.panel + "~" + p.key;
 const lookup = new Map(points.map((p) => [slug(p), p]));
 const find = (id) => lookup.get(id);
-const groupNames = (rows) => [...new Set(rows.map((p) => p.group).filter(Boolean))].sort();
+// Keep both Portuguese surveys in the same legend slots across the two views.
+const groupNames = (rows) =>
+  [...new Set(rows.map((p) => p.group).filter(Boolean))].sort(
+    (a, b) => Number(b.startsWith("Portugal")) - Number(a.startsWith("Portugal")) || a.localeCompare(b),
+  );
 const inStudy = (k) =>
   Object.keys(pages).filter((page) => points.some((p) => p.study === k && pageFor(p) === page));
 const cite = (p) => studies[p.study].pubs.find((b) => b.source_id === p.source);
-const author = (p) => cite(p).authors_year.split(" ")[0];
-const studyTitle = (k) => studies[k].info.slice(0, 2).join(" · ");
+const author = (p) =>
+  ({ PT_INSA_2017: "INSA", PT_MIRANDA_2007: "Pires de Miranda" })[p.source] ||
+  cite(p).authors_year.split(" ")[0];
+
 const crumb = (label) => `<div class="crumb"><a href="#home">Measurements</a> &nbsp; / &nbsp; ${label}</div>`;
-const link = (k, study = "") => `<a href="#${k}${study ? "/" + study : ""}">${pages[k][0]}</a>`;
+const link = (k, study = "") =>
+  `<a href="#${k}${study ? "/" + encodeURIComponent(study) : ""}">${pages[k][0]}</a>`;
 const entry = (k, desc, study = "") =>
   `<a class="entry" href="#${k}${study ? "/" + study : ""}"><span>${pages[k][0]}<small>${desc}</small></span></a>`;
 function directory() {
@@ -153,6 +202,9 @@ function directory() {
 }
 function landscape() {
   const sub = {
+    portugal: "Two surveys, three age groups",
+    surveys: "Five surveys across four countries",
+    outbreaks: "Four outbreaks on a common scale",
     risk: "Residents in each age group",
     cases: "Age groups among reported cases",
     antibody: "Prevalence and geometric mean titer",
@@ -160,14 +212,16 @@ function landscape() {
     household: "Baseline age and survey year",
     rise: "Prior immunity and age",
   };
-  return `<div class="home"><div class="eyebrow">Primary observations &nbsp; / &nbsp; 1948–1961</div><h1>What did polio studies measure?</h1>
- <p class="intro">Explore selected measurements from five investigations by age, place and year.</p></div>
+  return `<div class="home"><div class="eyebrow">Primary observations &nbsp; / &nbsp; 1948–2016</div><h1>What did polio studies measure?</h1>
+ <p class="intro">Explore selected measurements across ten investigations by age, place and year.</p></div>
  <div class="columns">${families.map(([title, keys]) => `<section><h2>${title}</h2>${keys.map((k) => entry(k, sub[k])).join("")}</section>`).join("")}</div>
  <h2>Browse by study</h2><br>${directory()}`;
 }
-const palette = ["#026ba2", "#bd4a20", "#00796b", "#7852a0"];
+const palette = ["#026ba2", "#bd4a20", "#00796b", "#7852a0", "#92465e"];
 const rowLabel = (p) =>
-  [p.total || p.panel === "rise" ? p.label : "Age " + p.label, p.group, fmt(p)].filter(Boolean).join(" · ");
+  [p.total || p.panel === "rise" ? p.label : "Age " + p.label, p.group, p.pop, fmt(p)]
+    .filter(Boolean)
+    .join(" · ");
 const rowsFor = (id) =>
   points
     .filter((p) => p.panel === id)
@@ -175,59 +229,79 @@ const rowsFor = (id) =>
 function legend(groups) {
   return `<div class="legend">${groups.map((g, i) => `<button data-group="${g}" aria-pressed="false"><i style="--c:${palette[i]}"></i>${g}</button>`).join("")}</div>`;
 }
+function sources(rows) {
+  const unique = new Map(rows.map((p) => [p.source, p]));
+  const links = [...unique.values()]
+    .map(
+      (p) =>
+        `<a href="#study/${p.study}">${esc(author(p))} · ${unique.size > 1 ? p.group : esc(p.locator.split(" (")[0])} →</a>`,
+    )
+    .join("");
+  const list = `<div class="links">${links}</div>`;
+  return unique.size > 2 ? `<details><summary>Sources (${unique.size})</summary>${list}</details>` : list;
+}
 function panel(id) {
   const rows = rowsFor(id),
-    p = rows[0],
     [place, title, description] = panels[id],
     groups = groupNames(rows);
   const totals = rows.filter((r) => r.total);
   return `<article id="${id}"><div class="eyebrow">${place}</div><h3>${title}</h3><p>${description}</p>
  ${id === "joint" ? legend(groups) : ""}<svg role="group" aria-label="${title}, ${place}"></svg>
  ${totals.length ? `<div class="sum">${totals.map((t) => `<button data-key="${slug(t)}">${rowLabel(t)}</button>`).join("")}</div>` : ""}
- <div class="links"><a href="#study/${p.study}">${author(p)} · ${esc(p.locator.split(" (")[0])} →</a></div>
+ ${sources(rows)}
  <details><summary>View data (${rows.length})</summary><table><thead><tr><th>Age group</th><th>Series</th><th>Value</th></tr></thead><tbody>
- ${rows.map((t) => `<tr data-key="${slug(t)}"><td>${esc(t.label)}</td><td>${t.group || author(t)}</td><td><button aria-label="${esc(rowLabel(t))}">${fmt(t)}</button></td></tr>`).join("")}
+ ${rows.map((t) => `<tr data-key="${slug(t)}"><td>${esc(t.label)}</td><td>${esc([t.group || author(t), t.pop].filter(Boolean).join(" · "))}</td><td><button aria-label="${esc(rowLabel(t))}">${fmt(t)}</button></td></tr>`).join("")}
  </tbody></table></details></article>`;
 }
 function draw(article) {
   const id = article.id,
     svg = article.querySelector("svg"),
     w = article.clientWidth,
-    h = 265;
-  const [, title, , max, end] = panels[id],
+    outbreak = id === "epidemics",
+    dense = id.startsWith("survey"),
+    h = outbreak ? 390 : dense ? 300 : 265;
+  const [, , , max, end] = panels[id],
     rows = rowsFor(id).filter((p) => !p.total),
-    groups = groupNames(rows);
+    groups = dense ? groupNames(rowsFor("survey1")) : groupNames(rows);
   const categorical = id === "rise",
     tails = rows.some((p) => p.hi === null) && !categorical;
   const limits = [...new Set(rows.filter((p) => p.hi === null).map((p) => p.lo))].sort((a, b) => a - b);
-  const tailX = (lo) => w - 21 - 36 * (limits.length - 1 - limits.indexOf(lo));
-  const left = 40,
-    right = w - (tails ? 56 + 36 * (limits.length - 1) : 15),
+  const gap = w < 440 ? 30 : 36;
+  const tailX = (lo) => w - 16 - gap * (limits.length - 1 - limits.indexOf(lo));
+  const left = outbreak ? 56 : 40,
+    right = w - (tails ? 51 + gap * (limits.length - 1) : 15),
     bottom = h - 50,
     top = 15;
   // Plot reciprocal titers at equal spacing per doubling. Labels stay in source units.
   const gmt = rows[0].field === "gmt";
-  const min = gmt ? 8 : 0;
-  const scale = gmt ? Math.log2 : (v) => v;
+  const min = gmt ? 8 : outbreak ? 0.01 : 0;
+  const scale = gmt ? Math.log2 : outbreak ? Math.log10 : (v) => v;
   const x = (v) => left + (v / end) * (right - left),
-    y = (v) => bottom - ((scale(v) - scale(min)) / (scale(max) - scale(min))) * (bottom - top);
+    base = outbreak ? bottom - 36 : bottom,
+    y = (v) =>
+      outbreak && v === 0
+        ? bottom
+        : base - ((scale(v) - scale(min)) / (scale(max) - scale(min))) * (base - top);
   const line = (a, b, c, d, stroke = "#dce4e7") =>
     `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${stroke}"/>`;
   const txt = (a, b, t, anchor = "middle") => `<text x="${a}" y="${b}" text-anchor="${anchor}">${t}</text>`;
   let s = "";
   const step = max === 4 ? 1 : max / 5;
-  for (let i = min; i <= max; i = gmt ? i * 2 : i + step)
+  for (let i = min; i <= max; i = gmt ? i * 2 : outbreak ? i * 10 : i + step)
     s +=
       line(left, y(i), w - 10, y(i), i !== min ? "#dce4e7" : "#9caeb6") +
-      txt(left - 8, y(i) + 4, i + (rows[0].unit === "%" ? "%" : ""), "end");
+      txt(left - 8, y(i) + 4, i.toLocaleString("en-US") + (rows[0].unit === "%" ? "%" : ""), "end");
+  if (outbreak) s += line(left, bottom, w - 10, bottom, "#9caeb6") + txt(left - 8, bottom + 4, "0", "end");
   if (categorical) s += txt(x(0.5), bottom + 19, "Under 15") + txt(x(1.5), bottom + 19, "15+");
   else {
     const ticks =
-      end === 16
-        ? [1, 3, 5, 7, 9, 11, 13, 15]
-        : end === 15
-          ? [0, 3, 6, 9, 12, 15]
-          : Array.from({ length: end === 20 ? 5 : 7 }, (_, i) => (i * end) / (end === 20 ? 4 : 6));
+      outbreak && w < 440
+        ? [0, 15, 30, 45, 60]
+        : end === 16
+          ? [1, 3, 5, 7, 9, 11, 13, 15]
+          : end === 15
+            ? [0, 3, 6, 9, 12, 15]
+            : Array.from({ length: end === 20 ? 5 : 7 }, (_, i) => (i * end) / (end === 20 ? 4 : 6));
     for (const v of ticks) s += txt(x(v), bottom + 19, v);
     if (tails)
       s +=
@@ -249,16 +323,18 @@ function draw(article) {
       cy = y(p.value);
     const attr = `data-key="${slug(p)}" style="color:${color}"`;
     if (!tail && !categorical && p.study !== "moscow") {
-      spans += `<path ${attr} class="span" d="M${x(p.lo)},${cy}H${x(p.hi)}" stroke="${color}" stroke-width="1.5" opacity=".42"/>`;
+      spans += `<path ${attr} class="span" d="M${x(p.lo)},${cy}H${x(p.hi)}" stroke="${color}" stroke-width="1.5" opacity="${dense ? 0.14 : 0.42}"/>`;
     }
-    const ring = id === "peart" || p.key === "ws1948_par_15_19" || categorical;
+    const ring =
+      (outbreak && p.study === "peart") || id === "peart" || p.key === "ws1948_par_15_19" || categorical;
     const shape = [
       '<circle r="4.6"/>',
       '<rect x="-4" y="-4" width="8" height="8" rx=".6"/>',
       '<path d="M0 -6L5 0L0 6L-5 0Z"/>',
       '<path d="M0 -6L5 4H-5Z"/>',
+      '<path d="M-5 -2H-2V-5H2V-2H5V2H2V5H-2V2H-5Z"/>',
     ][i];
-    marks += `<g class="mark" ${attr} transform="translate(${cx} ${cy})" tabindex="0" role="button" aria-label="${esc(rowLabel(p))}"><circle class="halo" r="8" fill="transparent"/><g fill="${ring ? "white" : color}" stroke="${ring ? color : "white"}" stroke-width="${ring ? 2 : 1}">${shape}</g></g>`;
+    marks += `<g class="mark" ${attr} data-x="${cx}" data-y="${cy}" transform="translate(${cx} ${cy})" tabindex="0" role="button" aria-label="${esc(rowLabel(p))}"><circle class="halo" r="8" fill="transparent"/><g fill="${ring ? "white" : color}" stroke="${ring ? color : "white"}" stroke-width="${ring ? 2 : 1}">${shape}</g></g>`;
   }
   svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
   svg.innerHTML = s + spans + marks;
@@ -266,15 +342,19 @@ function draw(article) {
 let page, pinned, chosen, preview;
 function detail(p, study = false) {
   const [place, title] = panels[p.panel];
+  const alternate = points.find(
+    (q) =>
+      q !== p && q.source === p.source && q.key === p.key && q.field === p.field && pageFor(q) !== pageFor(p),
+  );
   return `<div class="eyebrow">${place} · ${author(p)} · ${esc(p.locator)}</div>
  <h3>${title} &nbsp; / &nbsp; ${esc(rowLabel(p))}</h3>
  <p>${esc(p.base)} · ${esc(p.why)}</p>
- ${p.key === "ws1948_par_15_19" ? "<p>9 / 6,200 gives 1.45 per 1,000. This figure keeps the printed 1.6.</p>" : ""}
+ ${p.key === "ws1948_par_15_19" ? "<p>9 / 6,200 gives 1.45 per 1,000. The explorer retains the printed rate of 1.6 per 1,000.</p>" : ""}
  <details ${study ? "open" : ""}><summary>Source and original grouping</summary>
  <p>${esc(cite(p).authors_year)}. <em>${esc(cite(p).title_original)}</em></p>
  <p>Reported age group &nbsp; ${esc(p.raw)} ${p.interval ? " · " + p.interval + " years" : ""}</p>
  <p>${esc(p.note)}</p><small>${esc(p.table)} · ${esc(p.key)} · ${esc(p.field)} · ${esc(p.setting)} · ${esc(p.eu)} · Primary extract ${p.primary}</small></details>
- <div class="links">${study ? `<a href="#${pageFor(p)}/${slug(p)}">← Return to highlighted value</a>` : `<a href="#study/${p.study}/${slug(p)}">Explore ${studies[p.study].info[0]} study →</a>`}</div>`;
+ <div class="links">${alternate ? `<a href="#${pageFor(alternate)}/${slug(alternate)}">See this value in ${pages[pageFor(alternate)][0]}</a>` : ""}${study ? `<a href="#${pageFor(p)}/${slug(p)}">← Return to highlighted value</a>` : `<a href="#study/${p.study}/${slug(p)}">Explore ${studies[p.study].info[0]} study →</a>`}</div>`;
 }
 function studyPage(k, p) {
   const {
@@ -292,7 +372,7 @@ function studyPage(k, p) {
  ${pubs
    .map((b) => {
      const keys = [...new Set(points.filter((r) => r.source === b.source_id && r.study === k).map(pageFor))];
-     return `<div class="pub"><b>${esc(b.authors_year)}</b><p>${esc(b.title_original)}. ${esc(b.journal_citation)}</p><div class="links">${keys.map((key) => link(key, k)).join("") || "<small>Publication linked to this investigation · Outside the plotted selection</small>"}
+     return `<div class="pub"><b>${esc(b.authors_year)}</b><p>${esc(b.title_original)}. ${esc(b.journal_citation)}</p><div class="links">${keys.map((key) => link(key, k === "portugal" ? points.find((r) => r.source === b.source_id && pageFor(r) === key).group : k)).join("") || "<small>Publication linked to this investigation · Outside the plotted selection</small>"}
  ${b.extraction_file ? `<a href="https://github.com/famulare/wyatt-paralytic-susceptibility-model/blob/main/extractions/${encodeURIComponent(b.source_id)}.json" target="_blank" rel="noopener">Extraction ↗</a>` : ""}</div></div>`;
    })
    .join("")}</section>`;
@@ -305,21 +385,32 @@ function measure(k) {
   const [title, intro, ids, note] = pages[k],
     groups = groupNames(rowsFor(ids[0]));
   let guide = "Select a point for its source. ";
+  if (k === "outbreaks")
+    guide += "Open circles are calculated from counts. Select any rate to see its original units. ";
   if (k === "risk") guide += "Open circles show calculated percentages or a disputed printed rate. ";
-  if (["cases", "risk", "household", "conversion"].includes(k))
+  if (["cases", "risk", "household", "conversion", "outbreaks", "surveys", "portugal"].includes(k))
     guide += "Thin lines span reported age groups. ";
   if (k === "cases") guide += "Coverage in year order is 22, 33, 45 and 47 states, each plus DC.";
   return (
     crumb(title) +
     `<h1>${title}</h1><p class="intro">${intro}</p>
- <p class="note">${note}</p>${legend(groups)}<div class="grid ${ids.length === 1 ? "solo" : ""}">${ids.map(panel).join("")}</div>
+ <p class="note">${note}</p>
+ ${k === "surveys" || k === "portugal" ? `<div class="switch"><a href="#surveys" aria-current="${k === "surveys"}">All surveys</a><a href="#portugal" aria-current="${k === "portugal"}">Portugal comparison</a></div>` : ""}
+ <div class="tools">${legend(groups)}${k === "surveys" ? populationPicker() : ""}</div><div class="grid ${ids.length === 1 ? "solo" : ""}">${ids.map(panel).join("")}</div>
  <div id="inspect"></div><div class="hint">${guide} Use View data for overlapping points.</div>
- <div class="links"><b>Related measurements</b>${{ risk: ["cases", "conversion"], cases: ["risk"], conversion: ["risk", "antibody"], antibody: ["conversion", "household"], household: ["rise", "antibody"], rise: ["household"] }[k].map((other) => link(other)).join("")}</div>`
+ <div class="links"><b>Related measurements</b>${{ outbreaks: ["risk", "cases"], surveys: ["portugal", "antibody"], portugal: ["surveys", "antibody"], risk: ["outbreaks", "cases", "conversion"], cases: ["risk", "outbreaks"], conversion: ["risk", "antibody"], antibody: ["surveys", "conversion", "household"], household: ["rise", "antibody"], rise: ["household"] }[k].map((other) => link(other)).join("")}</div>`
   );
+}
+const population = (p) => p.group + " · " + p.pop;
+function populationPicker() {
+  const options = [...new Set(rowsFor("survey1").map(population))].sort();
+  return `<label>Highlight a sample <select id="population"><option value="">All samples</option>${options.map((o) => `<option>${esc(o)}</option>`).join("")}</select></label>`;
 }
 function related(p, q) {
   if (p === q) return true;
   if (p.study !== q.study || p.group !== q.group) return false;
+  if (p.pop)
+    return p.source === q.source && p.setting === q.setting && p.pop === q.pop && p.interval === q.interval;
   if (p.study === "moscow") return p.key === q.key || p.total || q.total;
   if (p.study === "fox" && p.panel.startsWith("fox")) return p.label === q.label || p.total || q.total;
   return false;
@@ -328,22 +419,36 @@ function highlight() {
   const p = preview || pinned;
   main.querySelectorAll("[data-key]").forEach((el) => {
     const q = find(el.dataset.key);
-    const active = p ? related(p, q) : chosen === q.group || chosen === q.study;
+    const match = chosen === q.group || chosen === q.study || (q.pop && population(q) === chosen);
+    const active = p ? related(p, q) : match;
     el.classList.toggle("dim", !!(p || chosen) && !active);
     el.classList.toggle("hot", !!(p || chosen) && active);
     el.classList.toggle("target", q === p);
     if (el.matches(".mark,.span"))
-      el.style.pointerEvents = chosen && !Object.hasOwn(studies, chosen) && q.group !== chosen ? "none" : "";
+      el.style.pointerEvents = chosen && !Object.hasOwn(studies, chosen) && !match ? "none" : "";
   });
   main
     .querySelectorAll("[data-group]")
     .forEach((b) => b.setAttribute("aria-pressed", b.dataset.group === chosen));
 }
+// Report nearby marks without jittering their age or value.
+function neighbors(p) {
+  const marks = [...document.getElementById(p.panel).querySelectorAll(".mark")];
+  const a = marks.find((m) => m.dataset.key === slug(p));
+  if (!a) return "";
+  const near = marks.filter(
+    (m) => m !== a && Math.hypot(m.dataset.x - a.dataset.x, m.dataset.y - a.dataset.y) <= 10,
+  );
+  if (!near.length) return "";
+  return `<details><summary>Other points here (${near.length})</summary>${near.map((m) => `<button class="near" data-key="${m.dataset.key}">${esc(rowLabel(find(m.dataset.key)))}</button>`).join("")}</details>`;
+}
 function inspect(scroll = false) {
+  const picker = document.getElementById("population");
+  if (picker) picker.value = chosen && chosen.includes(" · ") ? chosen : "";
   const box = document.querySelector("#inspect");
   if (!pinned) document.querySelector(".grid").before(box);
   box.innerHTML = pinned
-    ? `<button class="close" id="clear">Clear ×</button>${detail(pinned)}`
+    ? `<button class="close" id="clear">Clear ×</button>${detail(pinned)}${neighbors(pinned)}`
     : chosen
       ? `<button id="clear">Clear highlight ×</button> &nbsp; ${studies[chosen]?.info[0] || chosen}`
       : "";
@@ -363,11 +468,20 @@ function select(p, group) {
   chosen = group;
   preview = null;
   tip.hidden = true;
-  history.replaceState(null, "", "#" + page + (p ? "/" + slug(p) : group ? "/" + group : ""));
+  history.replaceState(
+    null,
+    "",
+    "#" + page + (p ? "/" + slug(p) : group ? "/" + encodeURIComponent(group) : ""),
+  );
   inspect(true);
 }
 function route() {
-  const [name, id, key] = location.hash.slice(1).replaceAll("%20", " ").split("/");
+  let [name, id, key] = location.hash.slice(1).split("/");
+  try {
+    if (id) id = decodeURIComponent(id);
+  } catch {
+    id = null;
+  }
   page = Object.hasOwn(pages, name) ? name : null;
   pinned = page ? find(id) : null;
   if (pinned && pageFor(pinned) !== page) pinned = null;
@@ -375,7 +489,10 @@ function route() {
     page &&
     !pinned &&
     (groupNames(points.filter((p) => pageFor(p) === page)).includes(id) ||
-      (page === "risk" && ["winston", "peart"].includes(id)))
+      (page === "surveys" && rowsFor("survey1").some((p) => population(p) === id)) ||
+      (Object.hasOwn(studies, id) &&
+        inStudy(id).includes(page) &&
+        new Set(points.filter((p) => pageFor(p) === page).map((p) => p.study)).size > 1))
       ? id
       : null;
   preview = null;
@@ -406,6 +523,9 @@ function route() {
     }
   }
 }
+main.addEventListener("change", (e) => {
+  if (e.target.id === "population") select(null, e.target.value);
+});
 main.addEventListener("click", (event) => {
   const el = event.target.closest("[data-key],[data-group],#clear");
   if (!el || !page) return;
@@ -414,7 +534,7 @@ main.addEventListener("click", (event) => {
   select(p === pinned ? null : p, g === chosen ? null : g);
 });
 function hover(event) {
-  const el = event.target.closest("[data-key]");
+  const el = event.target.closest("article [data-key]");
   if (!el || !page) return;
   preview = find(el.dataset.key);
   highlight();
@@ -437,7 +557,10 @@ main.addEventListener("pointerover", (e) => {
 main.addEventListener("pointerout", leave);
 main.addEventListener("focusin", hover);
 main.addEventListener("focusout", leave);
-window.addEventListener("scroll", leave);
+window.addEventListener("scroll", () => {
+  if (!preview || !document.activeElement.matches(".mark:focus-visible")) leave();
+  else tip.hidden = true;
+});
 window.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && page) select();
   if (["Enter", " "].includes(e.key) && e.target.matches(".mark")) {
@@ -445,7 +568,11 @@ window.addEventListener("keydown", (e) => {
     select(find(e.target.dataset.key));
   }
 });
+// Mobile browser chrome changes viewport height during scrolling. Keep open details intact.
+let layoutWidth = innerWidth;
 window.addEventListener("resize", () => {
+  if (innerWidth === layoutWidth) return;
+  layoutWidth = innerWidth;
   if (page) {
     main.querySelectorAll("article").forEach(draw);
     inspect();

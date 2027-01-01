@@ -461,3 +461,77 @@ footer {
 article .links {
   margin-top: 6px;
 }
+.switch,
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 10px 22px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.switch {
+  margin: 15px 0 8px;
+}
+.switch a[aria-current="true"] {
+  font-weight: 650;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 2px solid var(--teal);
+}
+.tools {
+  margin: 12px 0 16px;
+}
+.tools .legend {
+  margin: 0;
+}
+.tools select {
+  display: block;
+  font: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  background: white;
+  padding: 6px;
+  max-width: 100%;
+  border-radius: 4px;
+}
+.tools label {
+  max-width: 100%;
+  color: var(--muted);
+}
+.legend button:nth-child(5) i {
+  clip-path: polygon(
+    0 32%,
+    32% 32%,
+    32% 0,
+    68% 0,
+    68% 32%,
+    100% 32%,
+    100% 68%,
+    68% 68%,
+    68% 100%,
+    32% 100%,
+    32% 68%,
+    0 68%
+  );
+  border-radius: 0;
+}
+article[id^="survey"] .mark:not(.hot, .dim) {
+  opacity: 0.67;
+}
+.span.hot {
+  opacity: 0.95;
+  stroke-width: 2.3;
+}
+.near {
+  display: block;
+  padding: 6px 0;
+  text-align: left;
+}
+article[id^="survey"] .links {
+  font-size: 14px;
+  gap: 4px 12px;
+}
+#epidemics .links {
+  font-size: 14px;
+}
