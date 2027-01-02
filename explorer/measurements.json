@@ -229,15 +229,16 @@
   },
   "titers": {
     "group": "Antibodies",
-    "title": "Geometric mean titers",
-    "aliases": "gmt titres antibody antibodies serology",
+    "title": "Titers & GMTs",
+    "aliases": "gmt titres titer distribution antibody antibodies serology",
     "charts": [
       "antibody"
     ],
     "match": {
       "human_serology": {
         "metric_type": [
-          "geometric_mean_titer"
+          "geometric_mean_titer",
+          "titer_bin_frequency"
         ],
         "gmt": "*"
       }

@@ -222,7 +222,8 @@
       "fourfold_rise_rate",
       "sixteenfold_rise_rate",
       "antibody_persistence",
-      "geometric_mean_titer"
+      "geometric_mean_titer",
+      "titer_bin_frequency"
     ],
     "sero_row_granularity": [
       "atomic_stratum",
@@ -870,7 +871,7 @@
   },
   "sqlite_views": {
     "v_atomic_clinical_rates": "SELECT h.*, s.geography, s.country_iso3, s.year_start, s.year_end, COALESCE(h.obs_year_start, s.year_start) AS effective_year_start, COALESCE(h.obs_year_end, s.year_end) AS effective_year_end, s.viral_regime, s.endemicity_class FROM human_clinical_rates h JOIN study_settings s ON h.setting_id = s.setting_id WHERE h.row_granularity = 'atomic_stratum' AND h.is_primary_extract = 'TRUE' AND h.is_canonical_partition = 'TRUE';",
-    "v_verified_serology": "SELECT hs.*, s.geography, s.country_iso3, s.year_start, s.year_end, COALESCE(hs.obs_year_start, s.year_start) AS effective_year_start, COALESCE(hs.obs_year_end, s.year_end) AS effective_year_end, s.viral_regime FROM human_serology hs JOIN study_settings s ON hs.setting_id = s.setting_id WHERE hs.visual_verified = 'TRUE' AND hs.is_primary_extract = 'TRUE' AND hs.row_granularity = 'atomic_stratum';",
+    "v_verified_serology": "SELECT hs.*, s.geography, s.country_iso3, s.year_start, s.year_end, COALESCE(hs.obs_year_start, s.year_start) AS effective_year_start, COALESCE(hs.obs_year_end, s.year_end) AS effective_year_end, s.viral_regime FROM human_serology hs JOIN study_settings s ON hs.setting_id = s.setting_id WHERE hs.visual_verified = 'TRUE' AND hs.is_primary_extract = 'TRUE' AND hs.row_granularity = 'atomic_stratum' AND hs.metric_type != 'titer_bin_frequency';",
     "v_virological_surveillance": "SELECT v.*, s.geography, s.country_iso3, s.year_start, s.year_end, COALESCE(v.obs_year_start, s.year_start) AS effective_year_start, COALESCE(v.obs_year_end, s.year_end) AS effective_year_end FROM virological_surveillance_and_shedding v JOIN study_settings s ON v.setting_id = s.setting_id WHERE v.is_primary_extract = 'TRUE' AND v.row_granularity = 'atomic_stratum';",
     "v_animal_nv_ladder": "SELECT a.assay_id, a.source_id, a.evidence_unit_id, a.strain_or_isolate_id, a.serotype_stratum, a.assay_category, a.species_or_system, a.route, a.dose_or_titer_raw, a.n_paralyzed, a.n_lesions, a.n_tested, a.pd50_log10_pfu, a.genbank_accession, a.vp1_pct_divergence, a.key_substitutions, a.marker_summary, a.locator FROM animal_and_molecular_phenotypes a WHERE a.is_primary_extract = 'TRUE';",
     "v_all_discrepancies": "SELECT d.disc_id, d.source_id, d.evidence_unit_id, d.target_table, d.target_row_id, d.discrepancy_type, d.printed_value, d.recomputed_or_alt_value, d.resolution_status, d.locator, d.notes FROM source_discrepancies d ORDER BY d.source_id, d.disc_id;",
