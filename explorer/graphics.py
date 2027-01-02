@@ -872,10 +872,22 @@ def write_inventory(counts, data, folder):
         reasons[state, reason] += n
     charted = {eu for (_, eu, _, status, _), n in counts.items() if status == "Charted"}
     plots = [p for u in data["studies"].values() for p in u.get("plots", [])]
+    figures = [v for group in data["clinicalFigures"].values() for v in group]
+    cases = [v for group in data["caseViews"].values() for v in group]
+    views = data["clinicalFigures"].keys() | data["caseViews"].keys()
+    marks = sum(len(column[2]) for v in figures for column in v["columns"])
+    strips = [v for v in cases if v["kind"] == "records"]
+    individuals = sum(n for v in strips for _, n in v["rows"])
     lines = [
         "# Graphical coverage",
         "",
-        f"{len(charted)} studies have figures. The explorer includes {len(plots):,} study series alongside its curated comparisons.",
+        f"The original gallery contains {len(plots):,} series from {len(charted)} studies. The counts below describe that gallery.",
+        "",
+        f"Separate [source views](../explorer/README.md#source-figures-and-case-records) cover {len(views)} studies. "
+        f"They include {len(figures)} figures with {marks:,} digitized records, "
+        f"{len(strips)} displays of clinical labels across {individuals} individual records "
+        f"and {len(cases)-len(strips)} within-study contrasts. "
+        "Rows shown there retain their gallery classifications below. The clinical supplement also has a separate inventory.",
         "",
         "Each record counts once, even when several fields or figures use it. A charted record has at least one plotted value. These counts measure display coverage. The same observation can occur in multiple records.",
         "",

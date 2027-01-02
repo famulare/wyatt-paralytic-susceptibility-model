@@ -2,13 +2,17 @@
 
 [Coverage report](graphical-coverage.md) · [Source breakdown](graphical-coverage.csv) · [Series work](series-pass.md)
 
+## Source figures and case records
+
+The [coverage report](graphical-coverage.md) keeps the original gallery assignments for continuity. The [additional study views](../explorer/README.md#source-figures-and-case-records) cover 847 rows classified as cumulative tops, 22 tally rows and 280 rows previously flagged for additional axes. This leaves 540 cumulative rows, 680 tally rows and 1,470 additional-axis candidates outside these views. Their chart forms alone do not establish eligibility. The case views cover 202 clinical entries and 58 contrast rows separately.
+
 ## Clinical and serology series review
 
 The review covered 13,543 previously uncharted records from 250 sources in 59 batches. This includes 10,344 awaiting series identity, 1,017 candidates for a table series and 2,182 totals or records with other axes. The [membership file](../explorer/reviewed-series.jsonl) links every decision to exact row keys. Filter the [source breakdown](graphical-coverage.csv) by `reviewed table series` or `reviewed · retained in table` for counts.
 
 The gallery gained 3,012 series across 215 sources. The 603 age plots use interval support, 708 year plots use calendar time and 1,701 categorical plots show source-defined groups, including some named reporting periods. The new figures display at least one outcome for 12,650 records. The other 893 remain accessible in tables. Examples include isolated observations, overlapping totals and annual counts alongside a partial year. A single figure requires a common source and setting here. Some observations could support future comparisons across settings.
 
-The explorer now plots 42,049 of 65,383 records across 178 studies. All 1,687 previous series retained their identifiers and points. The remaining 1,750 candidates concern axes in already digitized figures. Age support, value origin and denominator or time basis still limit other clinical records.
+At that stage the explorer plotted 42,049 of 65,383 records across 178 studies. All 1,687 previous series retained their identifiers and points. The remaining 1,750 candidates concern axes in already digitized figures. Age support, value origin and denominator or time basis still limit other clinical records.
 
 ### Checks and limits
 

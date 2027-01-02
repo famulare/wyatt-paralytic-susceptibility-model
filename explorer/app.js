@@ -394,6 +394,7 @@ function studyPage(k, p, t, source, report) {
      : ""
  }
  <section id="studyPlots"></section>
+ ${studySourceViews(k)}
  ${studyReports(k, report, source)}
  ${archive(k, t, source)}
  <section class="section"><h2>Linked publications</h2>
@@ -561,6 +562,7 @@ function route() {
   else if (name === "reports") content = reportPage(id || "", key, Object.hasOwn(studies, t) ? t : null);
   else if (name === "charts") content = chartDirectory(id);
   else if (name === "series") content = seriesGallery(id || "", key, t);
+  else if (name === "source-views") content = sourceViewDirectory();
   else if (name === "figures") content = figures(id);
   else if (name === "topic" && Object.hasOwn(topics, id)) content = topicPage(id, key);
   else if (name === "paper" && Object.hasOwn(papers, id)) content = paperPage(id);
@@ -574,6 +576,7 @@ function route() {
   if (comparing) mountCloud(id, key, t);
   if (name === "study" && Object.hasOwn(studies, id)) {
     mountPlots(id, t, t ? source : null);
+    if (key === "clinical" || key === "cases") document.getElementById("sourceViews")?.scrollIntoView();
     if (key === "report") {
       const target = document.querySelector("#reports .pickedReport") || document.getElementById("reports");
       target?.scrollIntoView({ block: "center" });

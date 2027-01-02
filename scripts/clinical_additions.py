@@ -37,6 +37,29 @@ def require(ok, ident):
         raise ValueError(f"Check clinical supplement: {ident}")
 
 
+def adjudicated_additions(decisions):
+    """Check the follow-up ledger without rewriting initial migration decisions."""
+    with (INVENTORY / "corrections.csv").open() as f:
+        corrected = {r["lead_id"] for r in csv.DictReader(f)}
+    remaining = {key for key, row in decisions.items()
+                 if row["decision"] in {"partial", "held", "conflict", "unresolved"}} - corrected
+    added = {}
+    with (INVENTORY / "adjudication.csv").open() as f:
+        for row in csv.DictReader(f):
+            key = row["lead_id"]
+            require(key in remaining and row["previous"] == decisions[key]["decision"]
+                    and row["source_id"] == decisions[key]["source_id"]
+                    and row["reason"].strip() and row["decision"] in OUTCOMES, key)
+            remaining.remove(key)
+            ids = row["series_ids"].split("|") if row["series_ids"] else []
+            require(bool(ids) == (row["decision"] in {"accepted", "partial"}), key)
+            for sid in ids:
+                require(sid.startswith(f"cr_{key}_r") and sid not in added, sid)
+                added[sid] = key
+    require(not remaining, "adjudication coverage")
+    return added
+
+
 def compile_rows(tables):
     settings = {s["setting_id"]: s for s in tables["study_settings"]}
     pages = {s["source_id"]: s["pdf_page_count"] for s in tables["sources"]}
@@ -52,17 +75,22 @@ def compile_rows(tables):
                     and d["reason"].strip(), key)
             decisions[key] = d
     require(decisions.keys() == inventory.keys(), "ledger coverage")
+    added = adjudicated_additions(decisions)
     ids, reviewed, rows = set(), set(), []
     with REGISTER.open() as f:
         for line in f:
             entry = json.loads(line)
             key, sid = entry["lead_id"], entry["series_id"]
-            require(decisions[key]["decision"] in {"accepted", "partial"}, key)
+            if sid in added:
+                require(added.pop(sid) == key, sid)
+            else:
+                require(decisions[key]["decision"] in {"accepted", "partial"}
+                        and re.fullmatch(f"cr_{key}_[0-9]+", sid), key)
+                reviewed.add(key)
             source = inventory[key]["source_id"]
             setting = settings[entry["setting_id"]]
             require(source == setting["source_id"] and sid not in ids, sid)
             ids.add(sid)
-            reviewed.add(key)
             pdf = entry["pdf_pages"]
             nums = list(map(int, re.findall(r"\d+", pdf)))
             require(nums and 1 <= min(nums) <= max(nums) <= int(pages[source]), sid)
@@ -86,6 +114,7 @@ def compile_rows(tables):
                 row = (sid, i, key, source, entry["setting_id"], setting["evidence_unit_id"],
                        pdf, entry["locator"], kind, display, entry["title"], unit, label, raw, value)
                 rows.append(dict(zip(FIELDS, row, strict=True)))
+    require(not added, "adjudicated series missing from register")
     require(reviewed == {k for k, d in decisions.items() if d["decision"] in {"accepted", "partial"}},
             "accepted rows")
     return rows

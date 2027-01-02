@@ -209,7 +209,7 @@ function figures(index) {
     crumb("Figures") +
     `<h1>All figures</h1><p class="intro">${n.toLocaleString("en-US")} study series and ${Object.keys(pages).length + Object.keys(cloudPages).length} comparisons across ${data.coverage.studies} studies. <a href="#reports">More from the papers · ${reports.filter(r => r.plot).length.toLocaleString("en-US")} figures →</a></p>
  <h2>Across studies</h2><div class="comparisonIndex">${cloudEntries()}</div>
- ${figureForm()}<div class="links"><a href="#series">Browse study plots</a><a href="#coverage">Graphical coverage</a><a href="#charts">Study directory</a></div>
+ ${figureForm()}<div class="links"><a href="#series">Browse study plots</a><a href="#source-views">Source figures and case records</a><a href="#coverage">Graphical coverage</a><a href="#charts">Study directory</a></div>
  <details class="comparisons"><summary>Browse by measurement</summary>${entries(topics)
    .map(([key, topic]) => {
      const count = figureRows().filter(({ p }) => p.tags.includes(key)).length;
@@ -258,7 +258,7 @@ const rowLink = (k, t, s = "") => `#study/${enc(k)}/rows/${t}/${enc(s)}`;
 function studyItem(k, t = "") {
   const u = studies[k],
     [name, years] = u.info;
-  const graphical = t ? u.plotTags?.includes(t) : u.plots;
+  const graphical = t ? u.plotTags?.includes(t) : u.plots?.length || sourceViews(k).length;
   const authors = Object.keys(u.links)
     .filter((s) => !t || u.links[s].topics[t])
     .map((s) => {

@@ -1,0 +1,353 @@
+[
+  {
+    "source": "peart_1949_chesterfield",
+    "id": "households",
+    "title": "Paralytic cases in selected families",
+    "note": "Filled circles show cases among group members. Rows 1–15 cover selected families. The final row is an institution.",
+    "locator": "Table III, p. 413",
+    "kind": "families",
+    "columns": [
+      "Cases",
+      "Members"
+    ],
+    "keys": [
+      "peart_t3_row01",
+      "peart_t3_row02",
+      "peart_t3_row03",
+      "peart_t3_row04",
+      "peart_t3_row05",
+      "peart_t3_row06",
+      "peart_t3_row07",
+      "peart_t3_row08",
+      "peart_t3_row09",
+      "peart_t3_row10",
+      "peart_t3_row11",
+      "peart_t3_row12",
+      "peart_t3_row13",
+      "peart_t3_row14",
+      "peart_t3_row15",
+      "peart_t3_row16"
+    ],
+    "labels": [
+      "Family 1",
+      "Family 2",
+      "Family 3",
+      "Family 4",
+      "Family 5",
+      "Family 6",
+      "Family 7",
+      "Family 8",
+      "Family 9",
+      "Family 10",
+      "Family 11",
+      "Family 12",
+      "Family 13",
+      "Family 14",
+      "Family 15",
+      "Institution"
+    ],
+    "fields": [
+      [
+        "cases_exposed",
+        "n_exposed_or_controls"
+      ]
+    ],
+    "check": "1d13ed8239db8d8470122078"
+  },
+  {
+    "source": "paffenbarger_1955_tonsillectomy_pregnancy",
+    "id": "history-age",
+    "title": "Prior tonsillectomy by age",
+    "note": "Reported percentages with tonsillectomy more than two months earlier. The same cases appear in both comparisons.",
+    "locator": "Table 1, p. 859",
+    "kind": "percent",
+    "columns": [
+      "Polio cases",
+      "Noncase contacts",
+      "Survey population"
+    ],
+    "keys": [
+      "paf55_t1_cnt_0_4",
+      "paf55_t1_srv_0_4",
+      "paf55_t1_cnt_5_14",
+      "paf55_t1_srv_5_14",
+      "paf55_t1_cnt_15_24",
+      "paf55_t1_srv_15_24",
+      "paf55_t1_cnt_25p",
+      "paf55_t1_srv_25p",
+      "paf55_t1_cnt_tot",
+      "paf55_t1_srv_tot"
+    ],
+    "labels": [
+      "0–4 years",
+      "5–14 years",
+      "15–24 years",
+      "25 years and older",
+      "All ages"
+    ],
+    "fields": [
+      [
+        "case_pct",
+        "control_pct"
+      ],
+      [
+        "control_pct"
+      ]
+    ],
+    "check": "b85f066cc31567f30b941719"
+  },
+  {
+    "source": "paffenbarger_1955_tonsillectomy_pregnancy",
+    "id": "history-occupation",
+    "title": "Prior tonsillectomy among cases by occupation",
+    "note": "Observed share of cases in each occupation group.",
+    "locator": "Table 2, p. 860",
+    "kind": "percent",
+    "columns": [
+      "Polio cases"
+    ],
+    "keys": [
+      "paf55_t2_cnt_cler",
+      "paf55_t2_cnt_farm",
+      "paf55_t2_cnt_prof",
+      "paf55_t2_cnt_semi"
+    ],
+    "labels": [
+      "Clerical and skilled",
+      "Farm",
+      "Professional and managerial",
+      "Semiskilled and unskilled"
+    ],
+    "fields": [
+      [
+        "case_obs_pct"
+      ]
+    ],
+    "check": "c7f3193a7ecbb8dd4bb78379"
+  },
+  {
+    "source": "paffenbarger_1955_tonsillectomy_pregnancy",
+    "id": "history-illness-3",
+    "title": "Prior tonsillectomy by clinical group, all ages",
+    "note": "Observed share of each group with a history of tonsillectomy.",
+    "locator": "Table 3, p. 860",
+    "kind": "percent",
+    "columns": [
+      "Prior tonsillectomy"
+    ],
+    "keys": [
+      "paf55_t3_bul",
+      "paf55_t3_spi",
+      "paf55_t3_np",
+      "paf55_t3_cnt",
+      "paf55_t3_srv"
+    ],
+    "labels": [
+      "Bulbar or bulbospinal",
+      "Spinal alone",
+      "Nonparalytic",
+      "Contacts without polio",
+      "Survey population"
+    ],
+    "fields": [
+      [
+        "reported_effect_value"
+      ]
+    ],
+    "check": "2d6fab1417aea70afd8b5533"
+  },
+  {
+    "source": "paffenbarger_1955_tonsillectomy_pregnancy",
+    "id": "history-illness-4",
+    "title": "Prior tonsillectomy by clinical group, ages 0–14",
+    "note": "Observed share of each group with a history of tonsillectomy.",
+    "locator": "Table 4, p. 861",
+    "kind": "percent",
+    "columns": [
+      "Prior tonsillectomy"
+    ],
+    "keys": [
+      "paf55_t4_bul",
+      "paf55_t4_spi",
+      "paf55_t4_np",
+      "paf55_t4_abo",
+      "paf55_t4_sub",
+      "paf55_t4_cnt",
+      "paf55_t4_srv"
+    ],
+    "labels": [
+      "Bulbar or bulbospinal",
+      "Spinal alone",
+      "Nonparalytic",
+      "Presumed abortive",
+      "Presumed subclinical",
+      "Contacts without polio",
+      "Survey population"
+    ],
+    "fields": [
+      [
+        "reported_effect_value"
+      ]
+    ],
+    "check": "3da09a0ff36b3a9dd5b8367c"
+  },
+  {
+    "source": "paffenbarger_1955_tonsillectomy_pregnancy",
+    "id": "history-form",
+    "title": "Prior tonsillectomy in bulbar and nonbulbar cases",
+    "note": "Reported percentages within each form of illness by occupation.",
+    "locator": "Table 6, p. 863",
+    "kind": "percent",
+    "columns": [
+      "Bulbar",
+      "Nonbulbar"
+    ],
+    "keys": [
+      "paf55_t6_cler",
+      "paf55_t6_farm",
+      "paf55_t6_prof",
+      "paf55_t6_semi"
+    ],
+    "labels": [
+      "Clerical and skilled",
+      "Farm",
+      "Professional and managerial",
+      "Semiskilled and unskilled"
+    ],
+    "fields": [
+      [
+        "reported_effect_value",
+        "nonbulbar_obs_pct"
+      ]
+    ],
+    "check": "3aabfd1f2d4f3983ab824758"
+  },
+  {
+    "source": "paffenbarger_1955_tonsillectomy_pregnancy",
+    "id": "pregnancy",
+    "title": "Polio among contacts by pregnancy status",
+    "note": "Reported attack rates among female contacts of cases.",
+    "locator": "Table 7, p. 864",
+    "kind": "percent",
+    "columns": [
+      "Pregnant",
+      "Not pregnant"
+    ],
+    "keys": [
+      "paf55_t7_preg_cnt_15_24",
+      "paf55_t7_preg_cnt_25_34",
+      "paf55_t7_preg_cnt_35_44",
+      "paf55_t7_preg_cnt_tot"
+    ],
+    "labels": [
+      "15–24 years",
+      "25–34 years",
+      "35–44 years",
+      "All ages 15–44"
+    ],
+    "fields": [
+      [
+        "exposed_ar_pct",
+        "unexposed_ar_pct"
+      ]
+    ],
+    "check": "b7f2b0235b233c70d004d0f5"
+  },
+  {
+    "source": "southcott_1953_tonsillectomy_mja",
+    "id": "school-history",
+    "title": "Tonsillectomy history in paralytic cases",
+    "note": "Counts by school status among people with known tonsil history. The first row includes both groups below.",
+    "locator": "Tables XVI–XVIII, XX and XXIII, pp. 287–288",
+    "kind": "counts",
+    "columns": [
+      "Bulbar · prior",
+      "Bulbar · none",
+      "Nonbulbar · prior",
+      "Nonbulbar · none"
+    ],
+    "keys": [
+      "sc53_c_bul_vs_nb_all_t17",
+      "sc53_c_bul_vs_nb_sch_t20",
+      "sc53_c_bul_vs_nb_nonsch_t23"
+    ],
+    "labels": [
+      "All ages",
+      "Schoolchildren",
+      "Not in school"
+    ],
+    "fields": [
+      [
+        "cases_exposed",
+        "cases_unexposed",
+        "n_exposed_or_controls",
+        "n_unexposed_or_controls"
+      ]
+    ],
+    "check": "65d39d2f0042bf0097bbab0e"
+  },
+  {
+    "source": "banda_2014_namibia_jid",
+    "id": "interviews",
+    "title": "History reported by cases and controls",
+    "note": "Interview responses among confirmed polio cases and non-polio acute flaccid paralysis controls. Response totals vary by question.",
+    "locator": "Table 1, p. S357",
+    "kind": "counts",
+    "columns": [
+      "Cases · yes",
+      "Cases · no",
+      "Controls · yes",
+      "Controls · no"
+    ],
+    "keys": [
+      "na06_cc_angolan_contact",
+      "na06_cc_born_north",
+      "na06_cc_shebeens"
+    ],
+    "labels": [
+      "Contact with an Angolan national in the previous three months",
+      "Born in northern Namibia",
+      "Visited informal bars"
+    ],
+    "fields": [
+      [
+        "cases_exposed",
+        "cases_unexposed",
+        "n_exposed_or_controls",
+        "n_unexposed_or_controls"
+      ]
+    ],
+    "check": "dbb049a7c7e060fcb529a3fa"
+  },
+  {
+    "source": "gregory_2012_congo_cid",
+    "id": "conditions",
+    "title": "Deaths among interviewed polio cases",
+    "note": "Counts as printed. For rooms, the published group sizes differ by one from the sums of deaths and survivors. The two questions cover overlapping groups.",
+    "locator": "Table 3, pp. 1303–1304",
+    "kind": "counts",
+    "columns": [
+      "Deaths · first",
+      "Group size · first",
+      "Deaths · second",
+      "Group size · second"
+    ],
+    "keys": [
+      "gregory_t3_rooms_1_2",
+      "gregory_t3_inadequate_water_tx"
+    ],
+    "labels": [
+      "One or two rooms / more than two rooms",
+      "Inadequate / adequate water treatment"
+    ],
+    "fields": [
+      [
+        "cases_exposed",
+        "n_exposed_or_controls",
+        "cases_unexposed",
+        "n_unexposed_or_controls"
+      ]
+    ],
+    "check": "98c41dc20d1b0305ca5cc399"
+  }
+]

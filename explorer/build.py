@@ -6,6 +6,8 @@ from contextlib import closing
 from math import isclose
 from pathlib import Path
 
+import case_views
+import clinical_figures
 from catalog import compile_catalog
 from graphics import write_inventory
 
@@ -490,6 +492,8 @@ def extract(db, inventory=False):
         studies[slug] = {"info": info, "pubs": pubs}
     data = {"studies": studies, "points": points}
     counts = compile_catalog(db, data)
+    clinical_figures.compile_views(db, data)
+    case_views.compile_views(db, data)
     if inventory:
         write_inventory(counts, data, ROOT / "inventory")
     return data
@@ -510,6 +514,12 @@ if __name__ == "__main__":
         + (HERE / "clouds.js").read_text()
         + "\n"
         + (HERE / "reports.js").read_text()
+        + "\n"
+        + (HERE / "clinical_figures.js").read_text()
+        + "\n"
+        + (HERE / "case_views.js").read_text()
+        + "\n"
+        + (HERE / "source_views.js").read_text()
         + "\n"
         + (HERE / "app.js").read_text(),
     )

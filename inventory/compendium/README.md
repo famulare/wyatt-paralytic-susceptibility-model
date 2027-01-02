@@ -33,9 +33,27 @@ The decisions distinguish discrepancies within a paper from errors in transcript
 
 ## Cross-study review
 
-[Comparison decisions](comparison-review.csv) covers 10,429 numeric series. The first pass screened 57 batches and proposed 3,917 placements. Independent readers checked those in 24 batches grouped by axis and unit. A further 18 batches searched for matches among earlier study-only figures with compatible axes. These were reviews of the structured readings. The separate correction pass used the original papers.
+The initial [comparison pass](comparison-review.csv) covered 10,429 numeric series. The first pass screened 57 batches and proposed 3,917 placements. Independent readers checked those in 24 batches grouped by axis and unit. A further 18 batches searched for matches among earlier study-only figures with compatible axes. These were reviews of the structured readings. The separate correction pass used the original papers.
 
-The published comparisons include 768 supplement series with 2,233 observations. The remaining 9,661 stay accessible in their studies. A blank panel means no defensible shared placement was identified in this pass. Some series have no counterpart yet. Others rely on local categories, have uncertain timing or lack a common denominator. A new source can change the decision. Positions follow source order and the optional cohort links selections. The [explorer notes](../../explorer/README.md) describe the checks.
+The published comparisons include 768 supplement series with 2,233 observations. Of the original set, 9,661 stay accessible in their studies. A blank panel means no defensible shared placement was identified in this pass. Some series have no counterpart yet. Others rely on local categories, have uncertain timing or lack a common denominator. A new source can change the decision. Positions follow source order and the optional cohort links selections. The [explorer notes](../../explorer/README.md) describe the checks.
+
+## Follow-up adjudication
+
+[Adjudication ledger](adjudication.csv) covers 807 findings from 261 papers in 57 batches. The unit of review is the outstanding part of a finding. We excluded groups already adjudicated in the correction pass. The first reader checked the original paper and the existing inventory. A separate reader checked each proposed addition against its source. The ledger preserves the original decision, the follow-up decision, links to additions and reasons for withholding material. A conflict can remain when two published accounts disagree. A finding marked present may refer to the previously accepted part of a group.
+
+| Follow-up decision | Findings |
+|---|---:|
+| Present | 230 |
+| Conflict | 212 |
+| Secondary | 108 |
+| Accepted | 77 |
+| Unresolved | 76 |
+| Partial | 51 |
+| Out of scope | 26 |
+| Held | 22 |
+| Duplicate | 5 |
+
+This pass retained 181 entries. There are 367 numeric values across 103 series, of which 41 have new within-study figures. The other 78 entries supply clinical context. The additions remain in study view pending a separate cross-study review. No papers were added.
 
 ## Full screen
 

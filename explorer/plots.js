@@ -484,7 +484,8 @@ function coveragePage() {
   return (
     crumb("Graphical coverage") +
     `<div class="coverage"><h1>Graphical coverage</h1>
- <p class="intro">Figures in ${count} studies. Each of the ${number(total(totals))} records counts once, even when several figures use it. Multiple records can describe the same observation.</p>
+ <p class="intro">The study gallery covers ${count} studies. Each of the ${number(total(totals))} records counts once, even when several figures use it. Multiple records can describe the same observation.</p>
+ <p>Counted separately · <a href="#source-views">${Object.keys(studies).flatMap(sourceViews).length} source figures and case views</a> · <a href="#reports">${number(reports.length)} additional observations and notes</a></p>
  ${bar(totals)}${key(totals, true)}
  <section class="section"><h2>Coverage by collection</h2>${entries(summary)
    .sort((a, b) => total(b[1]) - total(a[1]))

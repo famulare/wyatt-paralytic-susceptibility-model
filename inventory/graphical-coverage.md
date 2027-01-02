@@ -1,6 +1,8 @@
 # Graphical coverage
 
-178 studies have figures. The explorer includes 4,700 study series alongside its curated comparisons.
+The original gallery contains 4,700 series from 178 studies. The counts below describe that gallery.
+
+Separate [source views](../explorer/README.md#source-figures-and-case-records) cover 42 studies. They include 28 figures with 1,149 digitized records, 27 displays of clinical labels across 202 individual records and 10 within-study contrasts. Rows shown there retain their gallery classifications below. The clinical supplement also has a separate inventory.
 
 Each record counts once, even when several fields or figures use it. A charted record has at least one plotted value. These counts measure display coverage. The same observation can occur in multiple records.
 

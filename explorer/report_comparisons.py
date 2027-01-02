@@ -24,6 +24,17 @@ def reported_observations(db, studies):
                                         plot=mode == "plot"))
         if raw is not None:
             r["values"].append([label, raw])
+    # Keep the second reading accessible where a disputed cell was omitted.
+    with (REGISTER.parent / "adjudication.csv").open() as f:
+        additions = {sid for row in csv.DictReader(f) for sid in row["series_ids"].split("|") if sid}
+    with (HERE.parent / "schema/clinical_additions.jsonl").open() as f:
+        for entry in map(json.loads, f):
+            sid = entry["series_id"]
+            if sid in additions and entry["points"]:
+                report = series[sid]
+                if entry["points"] != report["values"] or entry["title"] != report["title"]:
+                    raise ValueError(f"Rebuild the atlas before displaying {sid}")
+                report["reading"] = entry["verification"]
     return sorted(series.values(), key=lambda r: (not r["plot"], r["source"], r["title"]))
 
 

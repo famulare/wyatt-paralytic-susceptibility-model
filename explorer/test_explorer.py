@@ -23,6 +23,16 @@ class Prototype(unittest.TestCase):
         cls.rows = cls.data["points"]
         cls.index = {(p["panel"], p["key"]): p for p in cls.rows}
 
+    def test_source_view_links(self):
+        for key in ("caseViews", "clinicalFigures"):
+            self.assertTrue(self.data[key])
+            for k, views in self.data[key].items():
+                self.assertEqual(len(views), len({view["id"] for view in views}))
+                for view in views:
+                    self.assertTrue(view["title"].strip())
+                    self.assertIn(view["source"], self.data["studies"][k]["links"])
+                    self.assertRegex(view["id"], r"^[A-Za-z0-9_.-]+$")
+
     def test_report_comparisons(self):
         from report_comparisons import validate
         panels = self.data["comparisons"]["panels"]

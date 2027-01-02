@@ -20,6 +20,7 @@ function reportBody(r, selected) {
     ? name.split(",")[0] + " et al. (" + pub.year + ")" : name;
   return `<h3>${esc(r.title)}</h3>${reportFigure(r, selected)}
     ${r.cloud ? `<div class="links"><a href="${cloudLink(r, selected ?? 0)}">Compare studies · ${esc(panelName(r.cloud.panel))} →</a></div>` : ""}
+    ${r.reading ? `<details><summary>Source notes</summary><p>${esc(r.reading)}</p></details>` : ""}
     <div class="byline"><a href="#paper/${enc(r.source)}">${esc(citation)}</a> · ${esc(r.locator)} · PDF p. ${esc(r.pages)}</div>`;
 }
 function studyReports(k, key, point) {
