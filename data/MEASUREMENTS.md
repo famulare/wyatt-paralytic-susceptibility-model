@@ -43,7 +43,7 @@ Join `measurement_context` and `measurement_value` on **both** `source_table` an
 
 ## Coverage and review
 
-The compiler projects 86,993 populated cells from 64,424 rows in six tables. The [field list](../scripts/measurement_semantics.py) covers clinical, serology, surveillance and cofactor measures, line-list ages and onset intervals, and digitized y values and limits. Ancillary fields, animal observations and formulation records remain in their original tables. This is a partial semantic migration. See the [series tracker](../inventory/series-pass.md) for current coverage, unresolved questions and the stopping point. The extraction supplies figure digitization provenance. A missing interpretation does not establish an error.
+The compiler projects 87,006 populated cells from 63,762 of the 64,434 context rows across six tables (including 814 `case_line_lists` rows with `age_kind = 'exact_age'` and 30 harmonized `denominator_basis` values). `v_measurement_review` scopes review prompts to `human_clinical_rates` and `human_serology` (18,246 rows). The [field list](../scripts/measurement_semantics.py) covers clinical, serology, surveillance and cofactor measures, line-list ages and onset intervals, and digitized y values and limits. Ancillary fields, animal observations and formulation records remain in their original tables. This is a partial semantic migration. See the [series tracker](../inventory/series-pass.md) for current coverage, unresolved questions and the stopping point. The extraction supplies figure digitization provenance. A missing interpretation does not establish an error.
 
 ```sql
 SELECT source_table, row_key, age_label_raw, interval_years, field,
@@ -58,7 +58,7 @@ WHERE review_age AND source_table = 'human_clinical_rates'
 GROUP BY source_id, source_table, locator ORDER BY affected_rows DESC;
 ```
 
-The review view supports separate age, origin, denominator and time queries. Its rows are prompts for adjudication, not exclusions or errors. Use the [audit screens](../inventory/semantics.csv) for specific mismatches. Review original evidence before changing a rule. The compiler rejects changed membership or content via an order-independent fingerprint of the selected rows, and rejects overlapping rules. Update the reviewed interpretation, digest and regression examples together. The digest covers the selected rows, not the entire paper.
+The review view supports separate age, origin, denominator and time queries. Its rows are prompts for adjudication, not exclusions or errors. Use the [audit screens](../inventory/semantics.csv) for specific mismatches. Review original evidence before changing a rule. The compiler rejects overlapping selection rules and invalid interval bounds (retaining four legitimate logarithmic-axis zero observations described in [`SCHEMA.md`](SCHEMA.md)), with no downstream hash or fingerprint validation locks (per [`../AGENTS.md`](../AGENTS.md)).
 
 ```sh
 uv run scripts/build_atlas.py --build
