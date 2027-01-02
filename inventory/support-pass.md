@@ -1,6 +1,6 @@
 # Age, denominator and observation-period review
 
-[Status by source](support-status.csv) · [Open questions](support-exceptions.csv) · [Decision register](../schema/support_reviews.jsonl) · [Graphical coverage](graphical-coverage.md)
+[Status by source](support-status.csv) · [Open questions](support-exceptions.csv) · Decision register (`schema/support_reviews.jsonl`, retired in Atlas v3.0) · [Graphical coverage](graphical-coverage.md)
 
 ## Follow-up on count periods
 

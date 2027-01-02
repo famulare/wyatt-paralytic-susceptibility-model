@@ -41,12 +41,11 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/validate_dataset.py
 PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/assemble_and_validate_registry.py --check
 PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/validate_triage_audit.py --verify-determinism
 PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/audit_wave_anomalies.py
-PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/test_measurement_semantics.py
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/test_kernel_v3.py
 PYTHONDONTWRITEBYTECODE=1 python3 -B explorer/test_explorer.py
 PYTHONDONTWRITEBYTECODE=1 python3 -B explorer/test_case_views.py
 PYTHONDONTWRITEBYTECODE=1 python3 -B explorer/test_clinical_figures.py
 PYTHONDONTWRITEBYTECODE=1 python3 -B explorer/test_figure_ages.py
 PYTHONDONTWRITEBYTECODE=1 python3 -B explorer/test_time_windows.py
-PYTHONDONTWRITEBYTECODE=1 python3 -B explorer/test_report_comparisons.py
 PYTHONDONTWRITEBYTECODE=1 uv run --with playwright python -B explorer/check_selection.py
 ```

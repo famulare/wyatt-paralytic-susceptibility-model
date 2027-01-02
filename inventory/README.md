@@ -4,7 +4,7 @@
 
 [Graphical coverage](graphical-coverage.md) · [Interpretation and schema gaps](graphical-notes.md) · [By study and source](graphical-coverage.csv)
 
-[Series pass and remaining work](series-pass.md) · [Compiled measurement layer](../data/MEASUREMENTS.md) · [Migration coverage](measurement-coverage.csv)
+[Series pass and remaining work](series-pass.md) · Compiled measurement layer (`data/MEASUREMENTS.md`, retired in Atlas v3.0) · [Migration coverage](measurement-coverage.csv)
 
 [Pre-prototype assessment of measurement semantics](measurement-audit.md) · [Age encodings](age_encodings.csv) · [Screen results](semantics.csv)
 

@@ -6,7 +6,7 @@ Start in **by-source** with a source or evidence unit. Each source appears once.
 
 ## Migration into the atlas
 
-[Clinical additions](../../data/CLINICAL_ADDITIONS.md) · [Decisions](decisions.csv) · [Overlap review](overlap-review.csv)
+Clinical additions (`data/CLINICAL_ADDITIONS.md`, retired in Atlas v3.0) · [Decisions](decisions.csv) · [Overlap review](overlap-review.csv)
 
 The screen below is the frozen baseline. We reviewed 4,288 candidates from five categories (missing, extra, refinement, unclear and transcribed) across 144 extraction batches, followed by separate verification of proposed additions. The other 1,118 lead groups retain their screening classifications.
 

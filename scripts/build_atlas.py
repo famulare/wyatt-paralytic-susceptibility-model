@@ -1522,7 +1522,7 @@ def build_sqlite(
             'CREATE INDEX idx_dfp_setting ON digitized_figure_points(setting_id);',
             'CREATE INDEX idx_dfp_fig ON digitized_figure_points(source_id, figure_id, panel_id, series_label, point_order);',
             'CREATE UNIQUE INDEX idx_dfp_linked_obs ON digitized_figure_points(linked_obs_id) WHERE linked_obs_id IS NOT NULL;',
-            'CREATE INDEX idx_dfp_grid ON digitized_figure_points(source_id, figure_id, panel_id, grid_row_index, grid_col_index);',
+            'CREATE UNIQUE INDEX idx_dfp_grid ON digitized_figure_points(source_id, figure_id, COALESCE(panel_id, \'\'), grid_row_index, grid_col_index) WHERE grid_row_index IS NOT NULL AND grid_col_index IS NOT NULL;',
             'CREATE INDEX idx_disc_source ON source_discrepancies(source_id);',
         ]:
             conn.execute(idx_sql)

@@ -64,6 +64,6 @@ uv run scripts/inventory_explorer.py --check
 uv run scripts/audit_measurement_semantics.py --check
 ```
 
-Run [the screen](../scripts/audit_measurement_semantics.py) with `--review-list` to regenerate both committed summaries and write the local `build/measurement_review.csv` with row keys, matched rules and direct discrepancy IDs/statuses. Screens overlap. The union counts each record once within its table. The independent existing check is `uv run scripts/audit_wave_anomalies.py --require-all-transcripts` against the matching SQLite build.
+Run the historical screen (`scripts/audit_measurement_semantics.py`, retired in Atlas v3.0) with `--review-list` to regenerate both committed summaries and write the local `build/measurement_review.csv` with row keys, matched rules and direct discrepancy IDs/statuses. Screens overlap. The union counts each record once within its table. The independent existing check is `uv run scripts/audit_wave_anomalies.py --require-all-transcripts` against the matching SQLite build.
 
 Before resuming the prototype, trace Peart, Melnick, Thrupp and Voroshilova through the three rules above. Confirm that the result distinguishes printed and calculated numbers, case shares and population rates, and age totals and open tails without relying on plotting code to make those decisions.

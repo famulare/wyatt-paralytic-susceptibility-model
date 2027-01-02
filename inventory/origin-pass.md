@@ -1,6 +1,6 @@
 # Clinical and serology field origins
 
-[Source status](origin-status.csv) · [Open questions](origin-exceptions.csv) · [Review decisions](../schema/origin_reviews.jsonl) · [Graphical coverage](graphical-coverage.md)
+[Source status](origin-status.csv) · [Open questions](origin-exceptions.csv) · Review decisions (`schema/origin_reviews.jsonl`, retired in Atlas v3.0) · [Graphical coverage](graphical-coverage.md)
 
 The starting cohort is the 15,789 primary records assigned to **value origin** at commit `cd56849`. This is a frozen work list. Each record had at least one selected outcome and none had an assigned origin. The six outcomes are cases, deaths, case share, reported rate per 100,000, reported percentage and GMT. Counts below concern these fields only.
 
