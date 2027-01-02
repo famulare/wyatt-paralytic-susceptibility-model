@@ -513,8 +513,17 @@ def extract(db, inventory=False, *, audit=None):
 
 
 if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--write-inventory",
+        action="store_true",
+        help="Optionally write read-only audit reports under inventory/.",
+    )
+    args = parser.parse_args()
     with closing(sqlite3.connect(f"file:{OUT.parent}/polio_atlas.sqlite?mode=ro", uri=True)) as db:
-        data = extract(db, inventory=True)
+        data = extract(db, inventory=args.write_inventory)
     html = (HERE / "index.html").read_text()
     html = html.replace("/*CSS*/", (HERE / "style.css").read_text()).replace(
         "/*JS*/",

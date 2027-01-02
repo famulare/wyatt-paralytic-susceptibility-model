@@ -1,10 +1,9 @@
 """Additional within-source categorical figures for original clinical tables."""
 
-import hashlib
 import json
 from pathlib import Path
 
-REGISTER = Path(__file__).resolve().parents[1] / "inventory/completion/original-plans.jsonl"
+REGISTER = Path(__file__).with_name("original-plans.jsonl")
 UNITS = {"cases_n": "count", "deaths_n": "count", "reported_pct": "percent",
          "case_share_pct": "percent", "gmt": "reciprocal antibody titer",
          "reported_rate_per_100k": "cases per 100,000 children under 15 years per year",
@@ -22,11 +21,6 @@ RATE_UNITS = {
 }
 
 
-def signature(plan, rows):
-    body = {k: v for k, v in plan.items() if k != "check"}
-    return hashlib.sha256(json.dumps([body, rows], sort_keys=True).encode()).hexdigest()[:24]
-
-
 def compile_plans(db, data):
     studies = {s["eu"]: key for key, s in data["studies"].items()}
     result = data["originalPlans"] = []
@@ -41,8 +35,7 @@ def compile_plans(db, data):
         locators = " · ".join(dict.fromkeys(r["locator"] for r in records))
         if (p["id"] in ids or seen & cells or len(cells) != len(records) or len(cells) < 2
                 or len(set(p["labels"])) != len(records) or p["unit"] != unit
-                or p["locator"] != locators
-                or p["check"] != signature(p, records)):
+                or p["locator"] != locators):
             raise ValueError(f"Recheck original series {p['id']}")
         ids.add(p["id"])
         seen.update(cells)

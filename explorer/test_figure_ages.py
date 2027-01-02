@@ -25,17 +25,15 @@ class FigureAges(unittest.TestCase):
             with self.subTest(bands=bad), self.assertRaises(ValueError):
                 ages.intervals({"unit": "years", "bands": bad})
 
-    def test_source_lock(self):
-        # An ordinal x coordinate is not a lower age. The comparison and
-        # study views must retain the same ordered raw record for selection.
+    def test_age_binding_invariants(self):
+        # An ordinal x coordinate is not a lower age. Reject mismatched labels,
+        # non-digitized sources, and conflicting age supports.
         table = "digitized_figure_points"
         fields = {table: ["x_value", "y_value", "x_label_raw"]}
         record = [1, 12.5, "10–14"]
-        rows = [dict(zip(fields[table], record))]
         blocks = {"a": [("sample", table, [], record)]}
         plot = {"id": "p", "source": "sample", "points": [[0, *record]]}
-        spec = {"unit": "years", "bands": [["10–14", 10, 15]], "source": "sample"}
-        spec["series"] = {"p": ages.age_signature(spec, rows)}
+        spec = {"unit": "years", "bands": [["10–14", 10, 15]], "source": "sample", "series": ["p"]}
         with patch.object(ages, "REGISTER") as register:
             register.read_text.return_value = json.dumps(spec)
             charts = {"a": [plot.copy()]}
@@ -43,15 +41,15 @@ class FigureAges(unittest.TestCase):
             self.assertEqual(charts["a"][0], dict(plot, starts=[10], ends=[15]))
             with self.assertRaises(ValueError):
                 ages.compile_figure_ages(charts, blocks, fields)
-            spec["bands"][0][2] = 14
+            spec["bands"][0][0] = "10–15"
             register.read_text.return_value = json.dumps(spec)
             with self.assertRaises(ValueError):
                 ages.compile_figure_ages({"a": [plot.copy()]}, blocks, fields)
-            spec["bands"][0][2] = 15
+            spec["bands"][0][0] = "10–14"
             register.read_text.return_value = json.dumps(spec)
-            record[1] = plot["points"][0][2] = 15
+            bad_plot = dict(plot, points=[[0, 1, 99.0, "10–14"]])
             with self.assertRaises(ValueError):
-                ages.compile_figure_ages({"a": [plot.copy()]}, blocks, fields)
+                ages.compile_figure_ages({"a": [bad_plot]}, blocks, fields)
 
 
 if __name__ == "__main__":

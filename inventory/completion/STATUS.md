@@ -14,7 +14,7 @@ Each line counts a different unit. A paired page may still have open findings.
 | Source views awaiting comparison decisions | 0 |
 
 Paired inventories cover 814 of 4,775 registered pages.
-[Files reserved for expansion](file-scope.csv) · 12. Excluded from the 355-source target.
+12 local files were reserved for expansion (excluded from the 355-source target; snapshot CSVs removed in Stage 1 cleanup).
 
 Original record coverage counts each key once across all study views.
 Paper holds retain their data cards. Their chart eligibility remains unresolved and blocks full closure.

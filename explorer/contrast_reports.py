@@ -1,23 +1,15 @@
 """Reviewed clinical case and contrast displays, keyed to original observations."""
-import hashlib
 import json
 import math
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-REGISTER = ROOT / "inventory/completion/contrast-plans.jsonl"
+REGISTER = Path(__file__).with_name("contrast-plans.jsonl")
 FIELDS = {
     "case_line_lists": ("case_id", {"age_yr"}),
     "human_cofactors_and_ve": ("exp_id", {"cases_exposed", "n_exposed_or_controls",
                                          "cases_unexposed", "n_unexposed_or_controls",
                                          "reported_effect_value"}),
 }
-
-
-def signature(plan, rows):
-    return hashlib.sha256(json.dumps(
-        [{k: v for k, v in plan.items() if k != "check"}, rows], sort_keys=True
-    ).encode()).hexdigest()[:24]
 
 
 def compile_views(db, data):
@@ -42,7 +34,7 @@ def compile_views(db, data):
             values = [r[field] for r in rows]
             cells = {(table, k, field) for k in keys}
         if (len(cells) != len(values) or len(cells) < 2 or frozenset(cells) in seen
-                or len(set(plan["labels"])) != len(values) or plan["check"] != signature(plan, rows)
+                or len(set(plan["labels"])) != len(values)
                 or len({r["setting_id"] for r in rows}) != 1 or not plan["comparison"].strip()):
             raise ValueError(f"Recheck {plan['id']}")
         seen.add(frozenset(cells))

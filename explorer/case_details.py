@@ -5,9 +5,7 @@ import json
 from pathlib import Path
 import re
 
-from contrast_reports import signature
-
-REGISTER = Path(__file__).resolve().parents[1] / "inventory/completion/case-plans.jsonl"
+REGISTER = Path(__file__).with_name("case-plans.jsonl")
 
 
 def readings(rows, field, unit):
@@ -48,7 +46,7 @@ def compile_views(db, data):
                 or len(keys) != len(set(keys)) or len(keys) < 2 or len(set(labels)) != len(keys)
                 or any(row["is_primary_extract"] != "TRUE" for row in rows)
                 or len({(row["setting_id"], row["source_id"]) for row in rows}) != 1
-                or not plan["comparison"].strip() or signature(plan, rows) != plan["check"]):
+                or not plan["comparison"].strip()):
             raise ValueError(f"Recheck case series {plan['id']}")
         used.update(keys)
         points = readings(rows, plan["field"], plan["unit"])

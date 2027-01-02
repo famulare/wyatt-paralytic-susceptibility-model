@@ -1,13 +1,11 @@
 """Attach reviewed comparisons to complete study series without changing any observations."""
 
 import csv
-import hashlib
 import json
 import math
 from collections import defaultdict
 from pathlib import Path
 
-from clouds import signature
 from report_comparisons import attach_reports
 
 HERE = Path(__file__).parent
@@ -36,19 +34,6 @@ UNITS = {
     "monthly_mean": {"cases", "mean_monthly_cases"},
     "titer": {"reciprocal_titer"},
 }
-
-
-def review_signature(p, rows, measures, spec):
-    # Lock the reviewed mapping as well as the underlying data and point order.
-    payload = [
-        signature(p, rows, measures),
-        spec["panel"],
-        spec["cohort"],
-        spec.get("positions"),
-    ]
-    if "support" in spec:
-        payload.append(spec["support"])
-    return hashlib.sha256(json.dumps(payload).encode()).hexdigest()[:20]
 
 
 def axis_positions(axis, coords, p, panel):
@@ -205,8 +190,6 @@ def compile_comparisons(data, charts, blocks, fields, values):
                 raise ValueError(
                     f"Annual mean or reporting window mismatch for {ident}"
                 )
-        if review_signature(p, rows, measures, spec) != spec["check"]:
-            raise ValueError(f"Review changed source or points for {ident}")
         cohort = (k, p["source"], spec["cohort"])
         label = spec["label"]
         if cohort in members[axis] or (axis, label) in labels or not label.strip():

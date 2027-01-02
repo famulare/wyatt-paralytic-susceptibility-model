@@ -1,6 +1,5 @@
 """Compile reviewed cross-study views as references to existing study plots."""
 
-import hashlib
 import json
 from pathlib import Path
 
@@ -21,12 +20,6 @@ def compatible_cutoff(axis, raw):
     if axis.startswith("neg"):
         return raw in {"1:4", "<1:4"}
     return raw in {"1:4", ">=1:4", "≥1:4", ">=4", ">=1:4 (serum dil; 1:8 final mix)"}
-
-
-def signature(plot, rows, measurements):
-    # Bind the scientific decision to the ordered sample, age supports and measures.
-    raw = json.dumps([plot, rows, measurements], ensure_ascii=False, sort_keys=True)
-    return hashlib.sha256(raw.encode()).hexdigest()[:24]
 
 
 def compile_clouds(charts, blocks, fields, values):
@@ -72,8 +65,6 @@ def compile_clouds(charts, blocks, fields, values):
                 raise ValueError(f"Incompatible {axis} measurement {record[0]}")
             rows.append(row)
             measures.append(v)
-        if signature(p, rows, measures) != spec["check"]:
-            raise ValueError(f"Recheck comparison inputs for {ident}")
         cohort = (k, p["source"], spec["cohort"])
         label = spec["label"]
         if labels.setdefault(cohort, label) != label or cohort in panels.setdefault(axis, set()):

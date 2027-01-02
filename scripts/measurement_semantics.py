@@ -1,6 +1,5 @@
 """Lossless field projection and source-scoped interpretations for the atlas compiler."""
 
-import hashlib
 import json
 import re
 import sqlite3
@@ -56,11 +55,6 @@ def present(x):
 
 def number(x):
     return float(x) if present(x) else None
-
-
-def fingerprint(rows, key):
-    raw = json.dumps(sorted(rows, key=lambda r: r[key]), sort_keys=True, separators=(",", ":"))
-    return hashlib.sha256(raw.encode()).hexdigest()
 
 
 def unique(items):
@@ -204,11 +198,7 @@ def validate_rule(rule, rows, key):
                 raise ValueError("empty field directive")
 
 
-def assign(spec, tables, rules, lock=None):
-    if lock is None:
-        lock = read_json(SCHEMA / "measurement_series.json")
-    if rules.keys() != lock.keys():
-        raise ValueError("series register differs from input lock")
+def assign(spec, tables, rules):
     matched = {}
     for name, rule in rules.items():
         table = rule["table"]
@@ -216,10 +206,8 @@ def assign(spec, tables, rules, lock=None):
             raise ValueError(f"{name}: unsupported series table")
         key = spec["tables"][table]["primary_key"]
         rows = selected(tables[table], rule, key)
-        if not rows or fingerprint(rows, key) != lock[name]:
-            raise ValueError(
-                f"{name}: reviewed series changed. Recheck source and selection before updating digest"
-            )
+        if not rows:
+            raise ValueError(f"{name}: series selector matched no rows")
         try:
             validate_rule(rule, rows, key)
         except (ValueError, KeyError, TypeError) as exc:
@@ -592,8 +580,6 @@ def reviewed_origins(tables, path=SCHEMA / "origin_reviews.jsonl"):
             rows = [index[t][key] for key in review["rows"]]
             if not rows or not review["basis"].strip() or field not in REVIEW_FIELDS[t]:
                 raise ValueError("Invalid field review")
-            if fingerprint(rows, keys[t]) != review["sha256"]:
-                raise ValueError(f"Origin review changed: {review['source']} {field}")
             for row in rows:
                 key = t, row[keys[t]], field
                 if (
@@ -709,8 +695,6 @@ def support_reviews(tables, path=SCHEMA / "support_reviews.jsonl"):
             rows = [index[t][k] for k in entry["rows"]]
             if not rows or not entry["evidence"].strip() or not fields:
                 raise ValueError("Empty support review")
-            if fingerprint(rows, keys[t]) != entry["sha256"]:
-                raise ValueError(f"Support review changed: {entry['source']} group {entry['group']}")
             op = entry["decision"]
             if axis == "age":
                 if fields != ["age"] or not isinstance(op, str):

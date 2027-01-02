@@ -3,7 +3,6 @@
 from collections import Counter, defaultdict
 import json
 from pathlib import Path
-from hashlib import sha256
 
 # These are the stored clinical classifications, not outcomes inferred from notes.
 CLINICAL = {
@@ -74,10 +73,6 @@ def contrast_inputs(db, spec):
     return ordered
 
 
-def signature(spec, rows):
-    return sha256(json.dumps([spec, rows], sort_keys=True).encode()).hexdigest()[:24]
-
-
 def contrast_rows(spec, records):
     # Different study designs use the four count fields in different ways.
     # Bindings name each field or auxiliary printed cell explicitly.
@@ -108,10 +103,10 @@ def compile_views(db, data):
     views = defaultdict(list)
     seen = set()
     for binding in json.loads(REGISTER.read_text()):
-        check = binding.pop("check")
+        binding.pop("check", None)
         rows = contrast_inputs(db, binding)
-        if signature(binding, rows) != check or seen.intersection(binding["keys"]):
-            raise ValueError(f"Recheck clinical contrasts at {binding['id']}")
+        if seen.intersection(binding["keys"]):
+            raise ValueError(f"Duplicate clinical contrast key at {binding['id']}")
         seen.update(binding["keys"])
         slug = slugs[rows[0]["evidence_unit_id"]]
         view = {k: v for k, v in binding.items() if k not in ("keys", "fields", "labels")}

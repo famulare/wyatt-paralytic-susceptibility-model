@@ -82,12 +82,9 @@ Use [Melnick](../schema/series/melnick_1953_winston_salem.json) for multiple ser
 1. Select a clinical or serology table. Optional `where` lists match exact values, `prefix` restricts the row key and `locator_contains` restricts the locator. All conditions must hold. Selections cannot overlap.
 2. If supplying `ages`, cover every distinct native label exactly. Use `[0.5, 1)`, `months [6, 12)`, `single [1, 2)`, `[60, ∞)`, `total`, `unknown`, `not_applicable` or `unresolved` as appropriate. Set `reference` only where supported. `time` applies to the observation window. The `observation_window` option reads the clinical start and end years.
 3. Annotate only supported `fields`. A row-key exception replaces the whole directive for that field. Unspecified fields retain the default projection. `printed_nonzero` leaves zero provenance unresolved. `printed_or_dash` requires evidence that zeros encode dashes. Conversions and ratios check stored arithmetic. Subtotal labels describe the extraction without recomputing sums.
-4. Compare proposed SHA-256 fingerprints with the [input lock](../schema/measurement_series.json). Each covers all selected canonical fields sorted by primary key, including notes. Inspect every change before accepting the relevant entries. The lock utility reads current CSVs and writes only to stdout. The build checks the original inputs independently.
-5. Rebuild, run checks and regenerate both reports. Update the tracker when the scope changes.
+4. Rebuild, run checks and regenerate both reports. Update the tracker when the scope changes.
 
 ```sh
-uv run scripts/series_lock.py | diff -u schema/measurement_series.json -
-# Review and update the affected lock entries before building.
 uv run scripts/build_atlas.py --build
 uv run scripts/build_atlas.py --check --check-sqlite
 uv run scripts/test_measurement_semantics.py

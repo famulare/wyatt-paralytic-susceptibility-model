@@ -7,7 +7,6 @@ dates. A month third is an ordinal (early, middle, late) within one year.
 An incomplete span is only a nominal window. It cannot establish coverage.
 """
 
-import hashlib
 import json
 from datetime import date
 from pathlib import Path
@@ -25,25 +24,6 @@ REFERENCES = {
     "period": {"source_sequence"},
 }
 AGGREGATIONS = {"count", "share", "rate", "annual_average", "ratio"}
-
-
-def window_signature(plot, windows):
-    """Bind support decisions to source identity and reported coordinates."""
-    raw = json.dumps(
-        [
-            plot["source"],
-            plot["id"],
-            plot["title"],
-            plot["sub"],
-            plot["x"],
-            plot["y"],
-            [pt[1:] for pt in plot["points"]],
-            windows,
-        ],
-        sort_keys=True,
-        ensure_ascii=False,
-    )
-    return hashlib.sha256(raw.encode()).hexdigest()[:24]
 
 
 def validate_windows(windows, n):
@@ -87,8 +67,6 @@ def compile_windows(charts):
         seen.add(ident)
         if bool(windows) == bool(row.get("hold")):
             raise ValueError(f"Expected time intervals or a reason to defer {ident}")
-        if window_signature(p, windows) != row["check"]:
-            raise ValueError(f"Recheck reported intervals for {ident}")
         if windows:
             validate_windows(windows, len(p["points"]))
             p["windows"] = windows

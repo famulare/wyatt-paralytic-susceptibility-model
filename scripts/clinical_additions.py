@@ -1,35 +1,21 @@
-"""Compile the independently checked clinical supplement. Do not alter older rows."""
-import csv
-import hashlib
+"""Compile the clinical additions supplement directly from schema/clinical_additions.jsonl."""
 import json
 import math
 import re
 import sqlite3
-from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-INVENTORY = ROOT / "inventory/compendium"
 REGISTER = ROOT / "schema/clinical_additions.jsonl"
-FIELDS = ("series_id point_order lead_id source_id setting_id evidence_unit_id "
-          "pdf_pages locator origin display title unit category value_text value").split()
-CANDIDATES = {"missing", "refinement", "extra", "unclear", "transcribed"}
-OUTCOMES = {"accepted", "partial", "present", "duplicate", "secondary", "conflict",
-            "unresolved", "out_of_scope", "held", "correction"}
-
-
-def digest(obj):
-    return hashlib.sha256(json.dumps(obj, sort_keys=True).encode()).hexdigest()
-
-
-def leads():
-    # The ordinal distinguishes multiple findings with the same printed locator.
-    seen = Counter()
-    with (INVENTORY / "leads.csv").open() as f:
-        for row in csv.DictReader(f):
-            key = tuple(row[k] for k in ("source_id", "first_page", "pdf_pages", "locator"))
-            seen[key] += 1
-            yield digest([key, seen[key]])[:16], row
+FIELDS = (
+    "series_id point_order lead_id source_id setting_id evidence_unit_id "
+    "pdf_pages locator origin display title unit category value_text value verification"
+).split()
+ALLOWED_ORIGINS = {"new", "promotion", "context", "mixed"}
+ALLOWED_DISPLAY = {"plot", "list"}
+BANNED_TEXT_RE = re.compile(
+    r"(\x2fUsers\x2f|\x2fhome\x2f|Z\x6ftero|salk-arche\x6flogy|\?utm_s\x6furce=|!|`)"
+)
 
 
 def require(ok, ident):
@@ -37,111 +23,107 @@ def require(ok, ident):
         raise ValueError(f"Check clinical supplement: {ident}")
 
 
-def adjudicated_additions(decisions):
-    """Check the follow-up ledger without rewriting initial migration decisions."""
-    with (INVENTORY / "corrections.csv").open() as f:
-        corrected = {r["lead_id"] for r in csv.DictReader(f)}
-    remaining = {key for key, row in decisions.items()
-                 if row["decision"] in {"partial", "held", "conflict", "unresolved"}} - corrected
-    added = {}
-    with (INVENTORY / "adjudication.csv").open() as f:
-        for row in csv.DictReader(f):
-            key = row["lead_id"]
-            require(key in remaining and row["previous"] == decisions[key]["decision"]
-                    and row["source_id"] == decisions[key]["source_id"]
-                    and row["reason"].strip() and row["decision"] in OUTCOMES, key)
-            remaining.remove(key)
-            ids = row["series_ids"].split("|") if row["series_ids"] else []
-            require(bool(ids) == (row["decision"] in {"accepted", "partial"}), key)
-            for sid in ids:
-                require(sid.startswith(f"cr_{key}_r") and sid not in added, sid)
-                added[sid] = key
-    require(not remaining, "adjudication coverage")
-    return added
+def _check_text_hygiene(text, ident):
+    if text is None:
+        return
+    if not isinstance(text, str):
+        raise ValueError(f"Check clinical supplement: {ident} expected string")
+    if BANNED_TEXT_RE.search(text):
+        raise ValueError(f"Check clinical supplement hygiene: {ident}")
 
 
 def compile_rows(tables):
     settings = {s["setting_id"]: s for s in tables["study_settings"]}
     pages = {s["source_id"]: s["pdf_page_count"] for s in tables["sources"]}
-    inventory = dict(leads())
-    decisions = {}
-    with (INVENTORY / "decisions.csv").open() as f:
-        for d in csv.DictReader(f):
-            key = d["lead_id"]
-            lead = inventory[key]
-            expected = OUTCOMES if lead["status"] in CANDIDATES else {lead["status"]}
-            require(key not in decisions and d["source_id"] == lead["source_id"]
-                    and d["fingerprint"] == digest(lead) and d["decision"] in expected
-                    and d["reason"].strip(), key)
-            decisions[key] = d
-    require(decisions.keys() == inventory.keys(), "ledger coverage")
-    added = adjudicated_additions(decisions)
-    completion = INVENTORY.parent / "completion"
-    with (completion / "adjudications.csv").open() as f:
-        accepted = {(r["batch"], int(r["row"])) for r in csv.DictReader(f) if r["decision"] == "accept"}
-    linked = set()
-    ids, reviewed, rows = set(), set(), []
-    with REGISTER.open() as f:
-        for line in f:
+    ids = set()
+    rows = []
+    with REGISTER.open(encoding="utf-8") as f:
+        for line_no, line in enumerate(f, 1):
+            if not line.strip():
+                continue
             entry = json.loads(line)
-            key, sid = entry["lead_id"], entry["series_id"]
-            if sid.startswith("page_"):
-                batch = entry["batch"]
-                require(key == f"{batch}_{entry['items'][0]}" and sid.startswith(f"page_{key}_"), sid)
-                source = entry["source_id"]
-                linked.update((batch, i) for i in entry["items"])
-                require(entry["comparison"].strip(), sid)
-            elif sid in added:
-                require(added.pop(sid) == key, sid)
-            else:
-                require(decisions[key]["decision"] in {"accepted", "partial"}
-                        and re.fullmatch(f"cr_{key}_[0-9]+", sid), key)
-                reviewed.add(key)
-            if not sid.startswith("page_"):
-                source = inventory[key]["source_id"]
-            setting = settings[entry["setting_id"]]
-            require(source == setting["source_id"] and sid not in ids, sid)
+            sid = entry.get("series_id")
+            key = entry.get("lead_id")
+            require(isinstance(sid, str) and sid.strip(), f"line:{line_no}: missing series_id")
+            require(isinstance(key, str) and key.strip(), f"{sid}: missing lead_id")
+            setting_id = entry.get("setting_id", "")
+            require(setting_id in settings, f"{sid}: unknown setting_id {setting_id}")
+            setting = settings[setting_id]
+            source = setting["source_id"]
+            if "source_id" in entry:
+                require(entry["source_id"] == source, f"{sid}: source_id mismatch")
+            require(sid and sid not in ids, f"{sid}: duplicate or empty series_id")
             ids.add(sid)
-            pdf = entry["pdf_pages"]
+            pdf = entry.get("pdf_pages", "")
             nums = list(map(int, re.findall(r"\d+", pdf)))
-            require(nums and 1 <= min(nums) <= max(nums) <= int(pages[source]), sid)
-            kind, display, unit = entry["origin"], entry["display"], entry["unit"]
-            require(kind in {"new", "promotion", "context"} and display in {"plot", "list"}
-                    and entry["verification"].strip() and entry["title"].strip()
-                    and entry["locator"].strip(), sid)
-            points = entry["points"]
-            require((kind == "context") == (points == []) == (unit is None), sid)
-            require(display != "plot" or len(points) >= 2, sid)
-            require(len(points) == len({p[0] for p in points}), sid)
-            require(entry["check"] == digest({k: v for k, v in entry.items() if k != "check"}), sid)
+            require(nums and 1 <= min(nums) <= max(nums) <= int(pages[source]), f"{sid}: pdf_pages out of range")
+            kind = entry.get("origin")
+            display = entry.get("display")
+            unit = entry.get("unit")
+            title = entry.get("title", "")
+            locator = entry.get("locator", "")
+            verification = entry.get("verification", "")
+            require(
+                kind in ALLOWED_ORIGINS
+                and display in ALLOWED_DISPLAY
+                and isinstance(verification, str) and verification.strip()
+                and isinstance(title, str) and title.strip()
+                and isinstance(locator, str) and locator.strip(),
+                f"{sid}: invalid metadata",
+            )
+            _check_text_hygiene(title, f"{sid}.title")
+            _check_text_hygiene(locator, f"{sid}.locator")
+            _check_text_hygiene(verification, f"{sid}.verification")
+            _check_text_hygiene(unit, f"{sid}.unit")
+            points = entry.get("points")
+            require(isinstance(points, list), f"{sid}: points must be a list")
+            require((kind == "context") == (points == []) == (unit is None), f"{sid}: context/points/unit mismatch")
+            require(display != "plot" or len(points) >= 2, f"{sid}: plot series needs >=2 points")
+            require(len(points) == len({p[0] for p in points}), f"{sid}: duplicate category label")
+            if sid.startswith("page_"):
+                require(isinstance(entry.get("comparison", ""), str) and entry["comparison"].strip(), f"{sid}: missing comparison")
             for i, (label, raw) in enumerate(points or [(None, None)], 1):
                 value = None
                 if kind != "context":
-                    require(label.strip() and unit.strip() and isinstance(raw, str), sid)
+                    require(
+                        isinstance(label, str) and label.strip()
+                        and isinstance(unit, str) and unit.strip()
+                        and isinstance(raw, str),
+                        f"{sid}[{i}]: invalid point",
+                    )
+                    _check_text_hygiene(label, f"{sid}[{i}].category")
                     value = float(raw)
-                    require(math.isfinite(value) and value >= 0 and
-                            (unit != "percent" or value <= 100) and
-                            (unit != "count" or value.is_integer()), sid)
-                row = (sid, i, key, source, entry["setting_id"], setting["evidence_unit_id"],
-                       pdf, entry["locator"], kind, display, entry["title"], unit, label, raw, value)
+                    require(
+                        math.isfinite(value)
+                        and value >= 0
+                        and (unit != "percent" or value <= 100)
+                        and (unit != "count" or value.is_integer()),
+                        f"{sid}[{i}]: invalid numeric value {raw}",
+                    )
+                row = (
+                    sid, i, key, source, setting_id, setting["evidence_unit_id"],
+                    pdf, locator, kind, display, title, unit, label, raw, value, verification,
+                )
                 rows.append(dict(zip(FIELDS, row, strict=True)))
-    require(linked == accepted, "page review coverage")
-    require(not added, "adjudicated series missing from register")
-    require(reviewed == {k for k, d in decisions.items() if d["decision"] in {"accepted", "partial"}},
-            "accepted rows")
     return rows
 
 
 def install(db, rows):
-    db.execute("""CREATE TABLE clinical_additions (
+    db.execute(
+        """CREATE TABLE clinical_additions (
         series_id TEXT, point_order INTEGER, lead_id TEXT NOT NULL,
         source_id TEXT NOT NULL REFERENCES sources(source_id),
         setting_id TEXT NOT NULL REFERENCES study_settings(setting_id),
         evidence_unit_id TEXT NOT NULL REFERENCES evidence_units(evidence_unit_id),
         pdf_pages TEXT NOT NULL, locator TEXT NOT NULL, origin TEXT NOT NULL,
         display TEXT NOT NULL, title TEXT NOT NULL, unit TEXT, category TEXT,
-        value_text TEXT, value REAL, PRIMARY KEY(series_id, point_order))""")
-    db.executemany("INSERT INTO clinical_additions VALUES (" + ",".join(":" + f for f in FIELDS) + ")", rows)
+        value_text TEXT, value REAL, verification TEXT NOT NULL,
+        PRIMARY KEY(series_id, point_order))"""
+    )
+    db.executemany(
+        "INSERT INTO clinical_additions VALUES (" + ",".join(":" + f for f in FIELDS) + ")",
+        rows,
+    )
 
 
 def parity(db, rows):

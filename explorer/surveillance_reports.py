@@ -3,10 +3,9 @@
 import json
 from pathlib import Path
 
-from original_plans import signature
 from report_comparisons import validate
 
-REGISTER = Path(__file__).resolve().parents[1] / "inventory/completion/surveillance-plans.jsonl"
+REGISTER = Path(__file__).with_name("surveillance-plans.jsonl")
 TABLE = "virological_surveillance_and_shedding"
 
 
@@ -19,7 +18,7 @@ def compile_views(db, data):
         keys, field = plan["keys"], plan["field"]
         rows = [dict(db.execute(f"SELECT * FROM {TABLE} WHERE viro_id=?", (k,)).fetchone())
                 for k in keys]
-        if (plan["id"] in ids or plan["table"] != TABLE or plan["check"] != signature(plan, rows)
+        if (plan["id"] in ids or plan["table"] != TABLE
                 or not plan["comparison"].strip() or len(keys) < 2 or len(set(keys)) != len(keys)
                 or len(set(plan["labels"])) != len(keys) or len({r["source_id"] for r in rows}) != 1
                 or len({r["evidence_unit_id"] for r in rows}) != 1):

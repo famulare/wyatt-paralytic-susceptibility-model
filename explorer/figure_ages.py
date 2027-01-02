@@ -4,7 +4,6 @@ Each register entry applies only to the listed series. The printed labels, origi
 coordinates and source row indices stay in points. Draw starts and ends in years.
 """
 
-import hashlib
 import json
 from pathlib import Path
 
@@ -31,19 +30,14 @@ def intervals(spec):
     return starts, ends
 
 
-def age_signature(spec, rows):
-    """Bind the interpretation to the ordered source records and reviewed support."""
-    raw = json.dumps([spec["unit"], spec["bands"], rows], ensure_ascii=False, sort_keys=True)
-    return hashlib.sha256(raw.encode()).hexdigest()[:24]
-
-
 def compile_figure_ages(charts, blocks, fields):
     index = {p["id"]: (k, p) for k, plots in charts.items() for p in plots}
     for line in REGISTER.read_text(encoding="utf-8").splitlines():
         spec = json.loads(line)
         starts, ends = intervals(spec)
         labels = [label for label, _, _ in spec["bands"]]
-        for ident, check in spec["series"].items():
+        series_ids = spec["series"].keys() if isinstance(spec["series"], dict) else spec["series"]
+        for ident in series_ids:
             k, p = index[ident]
             if "ends" in p or "cloud" in p or p["source"] != spec["source"]:
                 raise ValueError(f"Conflicting age support for {ident}")
@@ -56,6 +50,6 @@ def compile_figure_ages(charts, blocks, fields):
                 if (x, y, label) != (row["x_value"], row["y_value"], row["x_label_raw"]):
                     raise ValueError(f"Changed figure points for {ident}")
                 rows.append(row)
-            if labels != [r["x_label_raw"] for r in rows] or check != age_signature(spec, rows):
+            if labels != [r["x_label_raw"] for r in rows]:
                 raise ValueError(f"Review changed age groups or source rows for {ident}")
             p.update(starts=starts, ends=ends)

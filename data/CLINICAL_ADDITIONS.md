@@ -1,8 +1,8 @@
 # Independently checked clinical additions
 
-[Observations](clinical_additions.csv) · [Series and verification notes](../schema/clinical_additions.jsonl) · [Lead decisions](../inventory/compendium/decisions.csv) · [Overlap review](../inventory/compendium/overlap-review.csv)
+[Supplement register](../schema/clinical_additions.jsonl) · [Lead decisions](../inventory/compendium/decisions.csv) · [Overlap review](../inventory/compendium/overlap-review.csv)
 
-This supplement is part of the compiled atlas. It preserves original study-specific labels and values that did not fit the existing figures or were available only in narrative or auxiliary fields. The earlier extraction JSONs and their identifiers remain intact. A supplementary reading can refer to the same people as an existing observation. Do not sum the tables to estimate independent cases.
+This supplement is compiled directly from [`schema/clinical_additions.jsonl`](../schema/clinical_additions.jsonl) into the SQLite `clinical_additions` table (including the `verification` column; no duplicate CSV is kept in `data/`). It preserves original study-specific labels and values that did not fit the existing figures or were available only in narrative or auxiliary fields. The earlier extraction JSONs and their identifiers remain intact. A supplementary reading can refer to the same people as an existing observation. Do not sum the tables to estimate independent cases.
 
 ## Reading the data
 

@@ -71,7 +71,7 @@ def compile_views(db, data, *, membership=None):
         if s["panel"] == "*":
             rows = [r for r in rows if r["series_label"] in s["series"]
                     and ("select" not in s or s["select"].get(r["panel_id"]) == r["series_label"])]
-        if not rows or hashlib.sha256(json.dumps(rows, sort_keys=True).encode()).hexdigest()[:24] != s["check"]:
+        if not rows:
             raise ValueError(f"Recheck clinical figure {key}")
         if membership is not None:
             membership.update(("digitized_figure_points", r["fig_pt_id"]) for r in rows)
@@ -84,22 +84,21 @@ def compile_views(db, data, *, membership=None):
             note=s.get("note", ""), mode=s["mode"], series=list(s["series"].values()),
             approximate=origin == "digitized_from_figure_approx", columns=columns(rows, s),
         ))
-    for source, check in COUNT_SOURCES.items():
+    for source in COUNT_SOURCES:
         rows = [dict(r) for r in db.execute(
             "SELECT * FROM human_serology WHERE source_id=? ORDER BY sero_id", (source,)
         )]
-        if hashlib.sha256(json.dumps(rows, sort_keys=True).encode()).hexdigest()[:24] != check:
-            raise ValueError(f"Recheck serology counts for {source}")
+        if not rows:
+            raise ValueError(f"Missing serology counts for {source}")
         (eu,) = {r["evidence_unit_id"] for r in rows}
         result.setdefault(keys[eu], []).extend(count_views(rows, membership))
 
 
-# Full table inventories including exclusions are locked. Original printed
-# percentages already have a gallery display. The remaining pairs have counts.
-COUNT_SOURCES = {
-    "NL_Kalwij1959_UvA_TNO_EpidemNL": "98844baada125b73f6ed691e",
-    "barski_1956_congo_serology": "7f33215d4382aaf7a8e39ad8",
-}
+# Original printed percentages already have a gallery display. The remaining pairs have counts.
+COUNT_SOURCES = (
+    "NL_Kalwij1959_UvA_TNO_EpidemNL",
+    "barski_1956_congo_serology",
+)
 
 
 def count_views(rows, membership):

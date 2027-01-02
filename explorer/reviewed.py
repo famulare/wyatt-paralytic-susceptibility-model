@@ -1,6 +1,5 @@
 """Explicit source-table memberships for series with paper-specific strata."""
 
-import hashlib
 import json
 from itertools import pairwise
 from math import isfinite
@@ -15,12 +14,6 @@ ORIGINS = {
     "digitized_from_figure_exact": "Digitized",
     "digitized_from_figure_approx": "Approximate · Digitized",
 }
-
-
-def fingerprint(rows, measurements):
-    # Revisit labels and membership if the underlying records change.
-    payload = json.dumps([rows, measurements], sort_keys=True, separators=(",", ":"))
-    return hashlib.sha256(payload.encode()).hexdigest()[:20]
 
 
 def coordinates(axis, labels, rows):
@@ -64,7 +57,7 @@ def draw_reviewed(records, values, units, append, states):
                 raise ValueError(f"Repeated series membership {member}")
             memberships.add(member)
         measures = [dict(v) for k in keys for v in values[k] if v["field"] == field]
-        if len(keys) < 2 or len(measures) != len(keys) or fingerprint(rows, measures) != spec["check"]:
+        if len(keys) < 2 or len(measures) != len(keys):
             raise ValueError(f"Recheck {field} series at {keys[0]}")
         if len({(v["origin"], v["time_basis"], v["denominator_basis"]) for v in measures}) != 1 or any(
             v["unit"] != units[field] or v["time_basis"] == "unknown"

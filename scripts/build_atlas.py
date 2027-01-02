@@ -1434,9 +1434,12 @@ def main() -> int:
         try:
             layer = measurement_semantics.compile_layer(spec, tables)
             measurement_semantics.validate(layer)
-            tables["clinical_additions"] = clinical_additions.compile_rows(tables)
         except (ValueError, KeyError, sqlite3.Error, OSError) as exc:
             errors.append(f"Measurement semantics: {exc}")
+        try:
+            tables["clinical_additions"] = clinical_additions.compile_rows(tables)
+        except (ValueError, KeyError, sqlite3.Error, OSError) as exc:
+            errors.append(f"Clinical additions: {exc}")
     if errors:
         print(f"VALIDATION FAILED ({len(errors)} errors):", file=sys.stderr)
         for e in errors:
@@ -1466,9 +1469,6 @@ def main() -> int:
             return 1
         csv_blobs[tname] = b1
 
-    csv_blobs["clinical_additions"] = serialize_csv_bytes(
-        clinical_additions.FIELDS, tables["clinical_additions"]
-    )
     if args.check:
         mismatches: list[str] = []
         if not os.path.exists(JSON_SCHEMA_OUT) or open(JSON_SCHEMA_OUT, "rb").read() != js_bytes1:
@@ -1493,10 +1493,12 @@ def main() -> int:
                 f.write(blob)
         build_sqlite(spec, tables, args.sqlite_path, dim_units, dim_serotypes, layer)
 
-    total_rows = sum(len(v) for v in tables.values())
+    total_rows = sum(len(tables[tname]) for tname in spec["tables"])
+    supp_rows = len(tables.get("clinical_additions", []))
     verb = "BUILD" if args.build else "CHECK"
     print(
-        f"{verb} PASSED: {len(tables)} tables, {total_rows} total rows, "
+        f"{verb} PASSED: {len(spec['tables'])} kernel tables, {total_rows} kernel rows "
+        f"(+{supp_rows} clinical_additions SQLite rows), "
         f"{len(ext_by_sid)} extracted JSON files, 0 errors."
     )
 
@@ -1504,6 +1506,7 @@ def main() -> int:
         print("")
         for tname in spec["tables"]:
             print(f"  data/{tname}.csv: {len(tables[tname])} rows  sha256:{sha256_bytes(csv_blobs[tname])[:12]}")
+        print(f"  sqlite clinical_additions (from schema/clinical_additions.jsonl): {supp_rows} rows")
         t_dir = os.path.join(REPO_ROOT, "pdfs", "transcripts")
         t_cnt = len(glob.glob(os.path.join(t_dir, "*.md"))) if os.path.isdir(t_dir) else 0
         print(f"\n  Local transcript cache (gitignored pdfs/transcripts/): {t_cnt} file(s)")
