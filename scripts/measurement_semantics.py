@@ -168,9 +168,10 @@ def validate_rule(rule, rows, key):
                 raise ValueError(f"invalid unit for {field}")
             if "basis" in op and (
                 not op["basis"]
+                or DENOM_SYNONYMS.get(op["basis"], op["basis"]) not in BASES
                 or field not in {"reported_pct", "gmt", "case_share_pct", "reported_rate_per_100k"}
             ):
-                raise ValueError(f"invalid denominator for {field}")
+                raise ValueError(f"invalid denominator for {field}: {op['basis']}")
             origin = op.get("origin", UN)
             if origin not in {
                 UN,
@@ -258,6 +259,9 @@ def age(row, rule):
     label = row.get("age_label_raw", "NA")
     if "fig_pt_id" in row:
         return NA, NA, NA, None, None
+    if "case_id" in row and present(row.get("age_yr")):
+        age_unit = "months" if re.search(r"\b(mo|mos|months?|mois)\b", label, re.IGNORECASE) else "years"
+        return "exact_age", age_unit, "unknown", float(row["age_yr"]), None
     if rule and "ages" in rule:
         annotation = rule["ages"][label]
         if annotation == "total":
@@ -340,7 +344,7 @@ def measurement(table, row, field, rule, totals, name):
         elif table == CLIN:
             label = row["denominator_type"]
             if label not in ("case_only_no_denom", "other", "clinical_cases_for_cfr"):
-                basis = label
+                basis = DENOM_SYNONYMS.get(label, label)
             elif label == "clinical_cases_for_cfr" and row["clinical_endpoint"] == "fatal":
                 basis = "clinical_cases"
             if basis != UN:
@@ -364,7 +368,8 @@ def measurement(table, row, field, rule, totals, name):
         origin = op.get("origin", UN)
         unit = op.get("unit", unit)
         if "basis" in op:
-            basis, status, size = op["basis"], op["size"], None
+            basis = DENOM_SYNONYMS.get(op["basis"], op["basis"])
+            status, size = op["size"], None
             if status == "annual_total":
                 size = totals[name, row["clinical_endpoint"], row["obs_year_start"]]
             elif status in ("n_tested", "denominator_value"):
@@ -676,10 +681,26 @@ TIME_BASES = {
     "year", "annual_average", "month", "week", "day", "period", "survey",
     "epidemic", "person_time", "follow_up", "event",
 }
+DENOM_SYNONYMS = {
+    "population": "resident_population",
+    "surveyed_sample": "survey_sample",
+    "surveyed_children": "survey_sample",
+    "tested_sera": "tested",
+    "antibody_positive_children": "positive",
+    "antibody_positive_participants": "positive",
+    "baseline_antibody_negative": "initially_negative",
+}
 BASES = {
-    "cases", "deaths", "clinical_cases", "paralytic_cases", "population",
+    "cases", "deaths", "clinical_cases", "paralytic_cases", "resident_population",
     "person_years", "doses", "recipients", "births", "tested", "positive",
-    "specimens", "contacts", "participants", "infections", "exposures", "residual_paralysis_cases", "weighted_population", "initially_negative",
+    "specimens", "contacts", "participants", "infections", "exposures",
+    "residual_paralysis_cases", "weighted_population", "initially_negative",
+    "notified_cases", "survey_sample", "live_births_cohort", "opv_doses_administered",
+    "opv_doses_distributed", "opv_recipients_vaccinated", "opv_first_doses",
+    "annual_cases", "cases_all_months", "cases_with_specified_status",
+    "estimated_infections", "seroconverted_infections", "pid_patients_screened",
+    "household_contacts_exposed", "cases_2019_2020", "birth_cohort_or_eligible_pop",
+    "person_weeks", "estimated_seronegative_recipients",
 }
 TITER_UNITS = {"reciprocal_titer", "log2_titer", "log10_titer", "IU_per_ml"}
 
@@ -760,9 +781,10 @@ def reviewed_value(row, field, cell, period, denominator):
         if value[6] == "titer_scale_unresolved":
             value[6] = unit
     if "basis" in denominator:
-        if value[7] != UN or denominator["basis"] not in BASES:
-            raise ValueError("Conflicting denominator basis")
-        value[7] = denominator["basis"]
+        canon_basis = DENOM_SYNONYMS.get(denominator["basis"], denominator["basis"])
+        if value[7] != UN or canon_basis not in BASES:
+            raise ValueError(f"Conflicting denominator basis: {denominator['basis']}")
+        value[7] = canon_basis
     if "size" in denominator:
         if value[7] == UN or value[8] not in (UN, "unknown"):
             raise ValueError("Denominator size lacks a base or conflicts with recorded data")
@@ -775,7 +797,7 @@ def reviewed_value(row, field, cell, period, denominator):
                     ("n_tested", "reported_pct"): {"tested", "initially_negative", "participants"},
                     ("n_tested", "gmt"): {"tested", "positive"},
                     ("denominator_value", "reported_pct"): {"clinical_cases", "cases", "residual_paralysis_cases"},
-                    ("denominator_value", "reported_rate_per_100k"): {"population", "contacts"},
+                    ("denominator_value", "reported_rate_per_100k"): {"resident_population", "contacts"},
                 }
                 if value[7] not in valid.get((size, field), set()):
                     raise ValueError("Denominator column does not match field and basis")
@@ -832,7 +854,7 @@ def compile_layer(spec, tables):
                     number(r.get("age_min_yr")),
                     number(r.get("age_max_yr")),
                     *support,
-                    interval_label(*support[-2:]),
+                    None if support[0] == "exact_age" else interval_label(*support[-2:]),
                 )
             )
             for field in fields:

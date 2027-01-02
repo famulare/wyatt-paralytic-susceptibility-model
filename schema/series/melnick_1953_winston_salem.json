@@ -65,7 +65,7 @@
         },
         "reported_pct": {
           "origin": "printed",
-          "basis": "baseline_antibody_negative",
+          "basis": "initially_negative",
           "size": "n_tested"
         }
       }
@@ -95,7 +95,7 @@
       "fields": {
         "reported_pct": {
           "origin": "printed_nonzero",
-          "basis": "tested_sera",
+          "basis": "tested",
           "size": "n_tested"
         }
       }

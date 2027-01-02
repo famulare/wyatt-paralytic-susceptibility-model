@@ -95,7 +95,7 @@
       "endemicity_class": "transitional",
       "population_total": 121235,
       "case_definition_summary": "Reported poliomyelitis cases during 16-day window between Commission Sabin1 vaccination (July 10-26) and national Sabin campaign (July 24-Sep 6)",
-      "ascertainment_note": "121,235 eligible children 3 mo-6 yr (79.8% vaccinated = 96,855; 24,380 unvaccinated in Tables 5 and 6 versus 48,380 in Table 4). Covered 43% of all prefecture preschool children.",
+      "ascertainment_note": "121,235 eligible children 3 mo-6 yr (79.8% vaccinated = 96,855; 24,380 unvaccinated confirmed by Tables 5 and 6, 121,235 - 96,855, Table 4 total 89,214, and pooled 63,440; Table 4 prints typo 48,380). Covered 43% of all prefecture preschool children.",
       "locator": "pp. 303-312 (PDF pp. 1-10), Figs. 3-5; Tables 2, 4-6",
       "visual_verified": "TRUE",
       "extra": {
@@ -378,7 +378,7 @@
       "is_canonical_partition": "TRUE",
       "value_provenance": "printed_verbatim",
       "cases_n": 6,
-      "denominator_value": 48380,
+      "denominator_value": 24380,
       "denominator_type": "resident_population",
       "is_primary_extract": "TRUE",
       "locator": "p. 311 (PDF p. 9), Table 4; p. 312 (PDF p. 10), Tables 5-6",
@@ -386,7 +386,7 @@
         "table4_printed_denominator": 48380,
         "table5_denominator": 24380
       },
-      "notes": "Table 4 reports 6 cases among 48,380 unvaccinated children over 16 days. Tables 5 and 6 give 24,380. The reason is unclear."
+      "notes": "Table 4 prints typesetting typo 48,380 unvaccinated children; five independent figures in the paper confirm 24,380 (Table 4 Total 89,214 = 25,774+39,060+24,380; pooled Fukuoka+Kumamoto 63,440 = 39,060+24,380; Table 5; Table 6; eligible 121,235 - 96,855)."
     },
     {
       "obs_id": "jp_jlprc6_t4_pooled_vacc",
@@ -1930,14 +1930,14 @@
       "cases_exposed": 1,
       "n_exposed_or_controls": 96855,
       "cases_unexposed": 6,
-      "n_unexposed_or_controls": 48380,
+      "n_unexposed_or_controls": 24380,
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p. 311 (PDF p. 9), Table 4; p. 312 (PDF p. 10), Tables 5-6",
       "extra": {
         "table4_printed_n_unexposed": 48380
       },
-      "notes": "Table 4 reports 1 of 96,855 vaccinated and 6 of 48,380 unvaccinated children. Tables 5 and 6 list 24,380 unvaccinated. Table 6 reports prior Salk vaccination in 77.7% of 96,855 and 69.2% of 24,380."
+      "notes": "Table 4 prints typesetting typo 48,380 unvaccinated; corrected to 24,380 corroborated by five independent totals/tables in the paper (Table 4 Total 89,214, pooled 63,440, Tables 5 and 6, and 121,235 - 96,855). Table 6 reports prior Salk vaccination in 77.7% of 96,855 and 69.2% of 24,380."
     },
     {
       "exp_id": "jp_jlprc6_t4_ve_pooled_total",
@@ -2083,10 +2083,10 @@
       "target_row_id": "jp_jlprc6_t4_kumamoto_unvacc",
       "discrepancy_type": "row_sum_mismatch",
       "printed_value": "Table 4 prints 48,380 unvaccinated in Kumamoto and 89,214 overall.",
-      "recomputed_or_alt_value": "Table 4 rows sum to 113,214. Tables 5 and 6 give 24,380 for Kumamoto, consistent with 121,235 minus 96,855 and the printed pooled counts of 89,214 and 63,440.",
-      "resolution_status": "open_check_needed",
+      "recomputed_or_alt_value": "Table 4 rows with 48,380 sum to 113,214. Five independent figures confirm 24,380 (Table 4 Total 89,214, pooled Fukuoka+Kumamoto 63,440, Table 5, Table 6, and 121,235 - 96,855).",
+      "resolution_status": "documented_source_erratum",
       "locator": "p. 311 (PDF p. 9), Table 4 vs p. 312 (PDF p. 10), Tables 5-6",
-      "notes": "Retained each printed Table 4 count. The paper does not explain the difference."
+      "notes": "Typesetting typo 48,380 for 24,380 in Table 4 Kumamoto unvaccinated column; analysis uses 24,380."
     },
     {
       "disc_id": "jp_jlprc6_disc_t4_rate_denom_label",

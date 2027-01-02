@@ -218,6 +218,56 @@ class Semantics(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "zero glyph"):
                 ms.reviewed_origins(self.tables, path)
 
+    def test_exact_age_and_review_scoping_and_synonyms(self):
+        # exact_age covers numeric line-list ages without inventing +1 interval widths
+        n_exact = self.db.execute(
+            "SELECT COUNT(*) FROM measurement_context WHERE source_table='case_line_lists' AND age_kind='exact_age'"
+        ).fetchone()[0]
+        self.assertGreater(n_exact, 0)
+        self.assertEqual(
+            self.db.execute(
+                "SELECT COUNT(*) FROM measurement_context WHERE age_kind='exact_age' AND (upper_exclusive_yr IS NOT NULL OR interval_years IS NOT NULL)"
+            ).fetchone()[0],
+            0,
+        )
+        # Month-labelled line-list ages preserve source_age_unit='months'
+        n_mo = self.db.execute(
+            "SELECT COUNT(*) FROM measurement_context WHERE source_table='case_line_lists' AND age_kind='exact_age' AND source_age_unit='months'"
+        ).fetchone()[0]
+        self.assertGreater(n_mo, 0)
+        # CHECK rejects exact_age with non-null upper_exclusive_yr or interval_years
+        mem = sqlite3.connect(":memory:")
+        try:
+            mem.executescript((ms.SCHEMA / "measurement_semantics.sql").read_text())
+            for bad in ((1.0, 2.0, None), (1.0, None, "[1, 2)")):
+                with self.assertRaises(sqlite3.IntegrityError):
+                    mem.execute(
+                        "INSERT INTO measurement_context VALUES ('case_line_lists','k','s','set','eu','p',NULL,NULL,'1 yr',1,NULL,'exact_age','years','unknown',?,?,?)",
+                        bad,
+                    )
+            # figure_key NOT NULL enforced on rowid PK tables
+            with self.assertRaises(sqlite3.IntegrityError):
+                mem.execute("INSERT INTO figure_grid_cell VALUES (NULL,1,1,'r','c','x',NULL,'digitized_figure_points')")
+        finally:
+            mem.close()
+        # v_measurement_review excludes unsupported tables
+        self.assertEqual(
+            self.db.execute(
+                "SELECT COUNT(*) FROM v_measurement_review WHERE source_table NOT IN ('human_clinical_rates','human_serology')"
+            ).fetchone()[0],
+            0,
+        )
+        # No unharmonized denominator_basis synonyms survive
+        for bad_syn in ("population", "surveyed_sample", "surveyed_children", "tested_sera", "antibody_positive_children", "antibody_positive_participants", "baseline_antibody_negative"):
+            self.assertEqual(
+                self.db.execute(
+                    "SELECT COUNT(*) FROM measurement_value WHERE denominator_basis=?",
+                    (bad_syn,),
+                ).fetchone()[0],
+                0,
+                bad_syn,
+            )
+
     def test_support_register(self):
         reviews = ms.support_reviews(self.tables)
         self.assertGreater(len(reviews), 0)

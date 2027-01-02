@@ -12,21 +12,21 @@ CREATE TABLE measurement_context (
     raw_min_yr REAL,
     raw_max_yr REAL,
     age_kind TEXT NOT NULL CHECK(age_kind IN
-        ('interval','open_upper','single_age','total','unresolved','unknown','not_applicable')),
+        ('interval','open_upper','single_age','exact_age','total','unresolved','unknown','not_applicable')),
     source_age_unit TEXT NOT NULL CHECK(source_age_unit IN ('years','months','unknown','not_applicable')),
     age_reference TEXT NOT NULL,
     lower_yr REAL CHECK(lower_yr >= 0),
     upper_exclusive_yr REAL,
     interval_years TEXT,
-    CHECK((interval_years IS NOT NULL) = (lower_yr IS NOT NULL)),
+    CHECK((interval_years IS NOT NULL) = (lower_yr IS NOT NULL AND age_kind != 'exact_age')),
     CHECK((age_kind IN ('interval','single_age') AND lower_yr IS NOT NULL
             AND upper_exclusive_yr IS NOT NULL AND upper_exclusive_yr > lower_yr)
-       OR (age_kind='open_upper' AND lower_yr IS NOT NULL AND upper_exclusive_yr IS NULL)
-       OR (age_kind NOT IN ('interval','open_upper','single_age')
+       OR (age_kind IN ('open_upper','exact_age') AND lower_yr IS NOT NULL AND upper_exclusive_yr IS NULL)
+       OR (age_kind NOT IN ('interval','open_upper','single_age','exact_age')
             AND lower_yr IS NULL AND upper_exclusive_yr IS NULL)),
     CHECK(lower_yr IS NULL OR source_age_unit IN ('years','months')),
     PRIMARY KEY(source_table,row_key)
-) WITHOUT ROWID;
+);
 
 CREATE TABLE measurement_value (
     source_table TEXT NOT NULL,
@@ -56,11 +56,11 @@ CREATE TABLE measurement_value (
     CHECK(origin!='printed' OR (published_status='numeric' AND stored_value=published_value AND unit=published_unit)),
     CHECK(origin!='converted' OR published_status='numeric'),
     CHECK((origin='encoded_dash') = (published_status='dash'))
-) WITHOUT ROWID;
+);
 CREATE INDEX measurement_by_source ON measurement_context(source_id, setting_id);
 CREATE INDEX measurement_by_kind ON measurement_value(quantity,unit);
 
--- Independent questions, not exclusion criteria. Context rows with no values remain visible.
+-- Scoped to tables supported by the review registers (human_clinical_rates, human_serology).
 CREATE VIEW v_measurement_review AS
 SELECT c.source_id, c.source_table, c.row_key, c.locator, c.series_rule, c.age_label_raw,
        c.age_kind, c.interval_years, v.field, v.origin, v.denominator_basis, v.time_basis,
@@ -70,11 +70,12 @@ SELECT c.source_id, c.source_table, c.row_key, c.locator, c.series_rule, c.age_l
        coalesce(v.time_basis='unknown' AND v.field IN
            ('reported_rate_per_100k','case_share_pct','reported_pct'),0) AS review_period
 FROM measurement_context c LEFT JOIN measurement_value v USING(source_table,row_key)
-WHERE review_age OR review_origin OR review_denominator OR review_period;
+WHERE c.source_table IN ('human_clinical_rates', 'human_serology')
+  AND (review_age OR review_origin OR review_denominator OR review_period);
 
 -- Explicit equivalence between two fields representing the same reported count.
 CREATE TABLE observation_link (
-    figure_key TEXT PRIMARY KEY,
+    figure_key TEXT PRIMARY KEY NOT NULL,
     clinical_key TEXT NOT NULL UNIQUE,
     source_id TEXT NOT NULL,
     basis TEXT NOT NULL,
@@ -84,11 +85,11 @@ CREATE TABLE observation_link (
     clinical_field TEXT NOT NULL DEFAULT 'cases_n' CHECK(clinical_field='cases_n'),
     FOREIGN KEY(figure_table,figure_key,figure_field) REFERENCES measurement_value(source_table,row_key,field),
     FOREIGN KEY(clinical_table,clinical_key,clinical_field) REFERENCES measurement_value(source_table,row_key,field)
-) WITHOUT ROWID;
+);
 
 -- In a categorical grid the extracted y coordinate may be a placeholder.
 CREATE TABLE figure_grid_cell (
-    figure_key TEXT PRIMARY KEY,
+    figure_key TEXT PRIMARY KEY NOT NULL,
     row_number INTEGER NOT NULL CHECK(row_number>0),
     column_number INTEGER NOT NULL CHECK(column_number>0),
     row_label TEXT NOT NULL,
@@ -98,4 +99,4 @@ CREATE TABLE figure_grid_cell (
     source_table TEXT NOT NULL CHECK(source_table='digitized_figure_points'),
     FOREIGN KEY(source_table,figure_key) REFERENCES measurement_context(source_table,row_key),
     CHECK((category IS NULL) != (percent IS NULL))
-) WITHOUT ROWID;
+);
