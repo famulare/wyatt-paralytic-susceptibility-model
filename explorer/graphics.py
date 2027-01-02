@@ -430,10 +430,16 @@ def case_views(db, append, states):
 
 RATIOS = {
     "OR": "Odds ratio",
+    "aOR": "Adjusted odds ratio",
+    "adjusted_OR": "Adjusted odds ratio",
     "OR_unmatched": "Unmatched odds ratio",
+    "OR_matched_unadjusted": "Unadjusted matched odds ratio",
+    "OR_exact_cond_unadjusted": "Unadjusted conditional odds ratio",
     "matched_OR": "Matched odds ratio",
     "OR_univariate_mortality": "Mortality odds ratio",
     "risk_ratio": "Risk ratio",
+    "IRR": "Incidence rate ratio",
+    "aIRR": "Adjusted incidence rate ratio",
     "adjusted_odds_ratio": "Adjusted odds ratio",
     "gmt_ratio_no_opv0_vs_opv0": "Antibody GMT ratio",
 }
@@ -464,6 +470,10 @@ def contrast_views(db, append, states):
     for (*_, loc, endpoint, design, domain, measure), rows in groups.items():
         if len(rows) < 2 or len({r["stratum_label"] for r in rows}) != len(rows):
             continue
+        interval_types = {
+            json.loads(r["extra_json"] or "{}").get("interval_type", "95% CI") for r in rows
+        }
+        interval_label = next(iter(interval_types)) if len(interval_types) == 1 else "95% interval"
         keys = [("human_cofactors_and_ve", r["exp_id"]) for r in rows]
         plot = append(
             keys,
@@ -478,7 +488,7 @@ def contrast_views(db, append, states):
                 "hla_or_host_genotype": "host genotype",
                 "vaccine_strain_regime": "vaccine group",
             }.get(domain, domain),
-            f"{endpoint} · {design} · {loc} · Published estimates with 95% CI",
+            f"{endpoint} · {design} · {loc} · Published estimates with {interval_label}",
             "Reported contrast",
             "ratio",
             "categorical_ordered",
@@ -488,7 +498,7 @@ def contrast_views(db, append, states):
         )
         plot.update(
             field="reported_effect_value",
-            interval="95% CI",
+            interval=interval_label,
             bounds=[[r["ci95_lo"], r["ci95_hi"]] for r in rows],
         )
         states.update(dict.fromkeys(keys, ("Charted", "published ratios")))

@@ -514,6 +514,8 @@ def extract(db, inventory=False, *, audit=None):
 
 if __name__ == "__main__":
     import argparse
+    import gzip
+    from base64 import b64encode
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -524,6 +526,9 @@ if __name__ == "__main__":
     args = parser.parse_args()
     with closing(sqlite3.connect(f"file:{OUT.parent}/polio_atlas.sqlite?mode=ro", uri=True)) as db:
         data = extract(db, inventory=args.write_inventory)
+    raw_json = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    gz_bytes = gzip.compress(raw_json, compresslevel=9, mtime=0)
+    payload_gz = b64encode(gz_bytes).decode("ascii")
     html = (HERE / "index.html").read_text()
     html = html.replace("/*CSS*/", (HERE / "style.css").read_text()).replace(
         "/*JS*/",
@@ -545,5 +550,10 @@ if __name__ == "__main__":
         + "\n"
         + (HERE / "app.js").read_text(),
     )
-    OUT.write_text(html.replace("/*DATA*/", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
-    print(OUT, len(data["points"]), "values")
+    OUT.write_text(html.replace("/*DATA_GZ*/", payload_gz))
+    print(
+        OUT,
+        len(data["points"]),
+        "values",
+        f"({OUT.stat().st_size / 1e6:.2f} MB HTML, {len(gz_bytes) / 1e6:.2f} MB gzipped JSON)",
+    )

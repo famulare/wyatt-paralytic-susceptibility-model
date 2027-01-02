@@ -1,6 +1,6 @@
 // Original labels and numeric strings remain visible even when axes are shared.
 const reports = data.reports.concat(data.originalPlans);
-const reportLink = (r) => "#study/" + enc(r.study) + "/report/" + r.id;
+const reportLink = (r) => "#study/" + enc(r.study) + "/report/" + enc(r.id);
 // Signed differences are stored as magnitudes with an explicit direction label.
 // Only use that convention where the report declares it.
 function reportScale(r) {
@@ -67,16 +67,47 @@ function studyReports(k, key, point) {
   const rows = reports.filter(r => r.study === k);
   if (!rows.length) return "";
   const active = rows.find(r => r.id === key) || rows[0];
+  const filterBar = rows.length > 40
+    ? `<div class="reportFilter"><input type="search" id="reportFilterInput" data-study="${esc(k)}" placeholder="Filter ${rows.length} reported observations…" aria-label="Filter reported observations in this study"></div>`
+    : "";
+  const selectRows = rows.slice(0, 80);
+  if (!selectRows.includes(active)) selectRows.unshift(active);
   return `<section class="section" id="reports">
     <h2>Reported observations</h2>
-    ${rows.length > 1 && rows.length <= 40 ? `<select aria-label="Reported observation" id="reportSelect">${rows.map((r,i) =>
-      `<option value="${reportLink(r)}" ${r === active ? "selected" : ""}>${i+1}. ${esc(r.title)} · ${esc(papers[r.source].authors_year)}</option>`
+    ${filterBar}
+    ${rows.length > 1 ? `<select aria-label="Reported observation" id="reportSelect" data-study="${esc(k)}" data-active="${esc(reportLink(active))}">${selectRows.map((r,i) =>
+      `<option value="${esc(reportLink(r))}" ${r === active ? "selected" : ""}>${i+1}. ${esc(r.title)} · ${esc(papers[r.source].authors_year)}</option>`
     ).join("")}</select>` : ""}
     ${reportBody(active, key === active.id && active.values[point - 1] ? point - 1 : undefined)}
-    <div class="links"><a href="${reportLink(active)}">Direct link</a>
+    <div class="links"><a href="${esc(reportLink(active))}">Direct link</a>
     ${rows.length > 1 ? `<a href="#reports//1/${enc(k)}">Browse all ${rows.length} in this study →</a>` : ""}
     <a href="#reports">All reported observations</a></div></section>`;
 }
+document.addEventListener("input", e => {
+  if (e.target.id !== "reportFilterInput") return;
+  const sel = document.getElementById("reportSelect");
+  if (!sel) return;
+  const k = e.target.dataset.study, words = fold(e.target.value.trim()).split(" ").filter(Boolean);
+  const activeHref = sel.dataset.active || "";
+  const matched = reports.filter(r => r.study === k && (!words.length || words.every(w => fold(r.title + " " + r.locator + " " + papers[r.source].authors_year).includes(w))));
+  const shown = matched.slice(0, 80);
+  if (!shown.length) {
+    sel.innerHTML = `<option value="">No matches</option>`;
+    return;
+  }
+  const hasActive = shown.some(r => reportLink(r) === activeHref);
+  const placeholder = !hasActive && words.length
+    ? `<option value="" selected>${shown.length === 1 ? "1 match — select to view" : shown.length + " matches — select to view"}</option>`
+    : "";
+  if (!hasActive && !words.length) {
+    const activeReport = reports.find(r => r.study === k && reportLink(r) === activeHref);
+    if (activeReport) shown.unshift(activeReport);
+  }
+  sel.innerHTML = placeholder + shown.map((r, i) => {
+    const href = reportLink(r);
+    return `<option value="${esc(href)}"${href === activeHref ? " selected" : ""}>${i+1}. ${esc(r.title)} · ${esc(papers[r.source].authors_year)}</option>`;
+  }).join("");
+});
 function matchingReports(q, study) {
   const words = fold(q).split(" ");
   return reports.filter(r => {
@@ -106,5 +137,5 @@ document.addEventListener("submit", e => {
     (study ? "/1/" + enc(study) : "");
 });
 document.addEventListener("change", e => {
-  if (e.target.id === "reportSelect") location.hash = e.target.value;
+  if (e.target.id === "reportSelect" && e.target.value) location.hash = e.target.value;
 });

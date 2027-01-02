@@ -474,16 +474,24 @@
         "prevalence",
         "ages"
       ],
-      "intro": "Geometric mean titers among antibody-positive participants. Each doubling occupies the same distance.",
+      "intro": "Geometric mean reciprocal titers on a log2 scale. Antibody-positive-only summaries and all-children pre-vaccination summaries are kept in separate panels.",
       "key": "Dots mark age midpoints. Lines span the reported ages. Band widths vary across studies. Arrows mark open ends.",
       "note": "The surveys used different thresholds for inclusion among positives. Read the threshold in each series label. Some published summaries cover only selected ages.",
       "sections": [
         [
-          "Geometric mean titer by age",
+          "Antibody-positive participants only",
           [
             "age_gmt_pv1_survey",
             "age_gmt_pv2_survey",
             "age_gmt_pv3_survey"
+          ]
+        ],
+        [
+          "All children tested (pre-vaccination baseline)",
+          [
+            "age_gmt_pv1_all_children",
+            "age_gmt_pv2_all_children",
+            "age_gmt_pv3_all_children"
           ]
         ]
       ]
@@ -700,7 +708,8 @@
         ]
       ],
       "key": "Lines span the reported intervals. Arrows mark open ends.",
-      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+      "note": "Studies may cover the same people. Totals and subgroups can overlap.",
+      "supplemental": true
     },
     "reported-coverage": {
       "title": "Vaccination coverage",
@@ -736,7 +745,8 @@
         ]
       ],
       "key": "Lines span the reported intervals. Arrows mark open ends.",
-      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+      "note": "Studies may cover the same people. Totals and subgroups can overlap.",
+      "supplemental": true
     },
     "reported-records": {
       "title": "Vaccination histories",
@@ -761,7 +771,8 @@
         ]
       ],
       "key": "Select a dot to see the original label.",
-      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+      "note": "Studies may cover the same people. Totals and subgroups can overlap.",
+      "supplemental": true
     },
     "reported-afp": {
       "title": "Acute flaccid paralysis",
@@ -819,7 +830,8 @@
         ]
       ],
       "key": "Lines span the reported intervals. Arrows mark open ends.",
-      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+      "note": "Studies may cover the same people. Totals and subgroups can overlap.",
+      "supplemental": true
     },
     "reported-vapp": {
       "title": "Vaccine-associated paralysis",
@@ -861,7 +873,8 @@
         ]
       ],
       "key": "Lines span the reported intervals. Arrows mark open ends.",
-      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+      "note": "Studies may cover the same people. Totals and subgroups can overlap.",
+      "supplemental": true
     },
     "reported-cases": {
       "title": "Who was reported with polio?",
@@ -891,7 +904,8 @@
         ]
       ],
       "key": "Lines span the reported intervals. Arrows mark open ends.",
-      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+      "note": "Studies may cover the same people. Totals and subgroups can overlap.",
+      "supplemental": true
     },
     "reported-outcomes": {
       "title": "Deaths and recovery",
@@ -920,7 +934,8 @@
         ]
       ],
       "key": "Lines span the reported intervals. Arrows mark open ends.",
-      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+      "note": "Studies may cover the same people. Totals and subgroups can overlap.",
+      "supplemental": true
     },
     "reported-forms": {
       "title": "Signs and diagnoses",
@@ -946,7 +961,8 @@
         ]
       ],
       "key": "Select a dot to see the original label.",
-      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+      "note": "Studies may cover the same people. Totals and subgroups can overlap.",
+      "supplemental": true
     },
     "reported-response": {
       "title": "Antibody response",
@@ -986,7 +1002,8 @@
         ]
       ],
       "key": "Lines span the reported intervals. Arrows mark open ends.",
-      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+      "note": "Studies may cover the same people. Totals and subgroups can overlap.",
+      "supplemental": true
     },
     "reported-time": {
       "title": "Outbreaks and reporting periods",
@@ -1028,7 +1045,8 @@
         ]
       ],
       "key": "Lines span the reported intervals. Arrows mark open ends.",
-      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+      "note": "Studies may cover the same people. Totals and subgroups can overlap.",
+      "supplemental": true
     }
   },
   "panels": {
@@ -1644,7 +1662,7 @@
       ]
     },
     "age_gmt_pv1_survey": {
-      "title": "Type 1",
+      "title": "Type 1 (positives only)",
       "x": "age",
       "unit": "titer",
       "sourceUnits": [
@@ -1653,7 +1671,7 @@
       ]
     },
     "age_gmt_pv2_survey": {
-      "title": "Type 2",
+      "title": "Type 2 (positives only)",
       "x": "age",
       "unit": "titer",
       "sourceUnits": [
@@ -1662,7 +1680,7 @@
       ]
     },
     "age_gmt_pv3_survey": {
-      "title": "Type 3",
+      "title": "Type 3 (positives only)",
       "x": "age",
       "unit": "titer",
       "sourceUnits": [
@@ -3411,6 +3429,33 @@
         "Male"
       ],
       "tableOnly": true
+    },
+    "age_gmt_pv1_all_children": {
+      "title": "Type 1 (all children tested)",
+      "x": "age",
+      "unit": "titer",
+      "sourceUnits": [
+        "reciprocal dilution",
+        "reciprocal titer"
+      ]
+    },
+    "age_gmt_pv2_all_children": {
+      "title": "Type 2 (all children tested)",
+      "x": "age",
+      "unit": "titer",
+      "sourceUnits": [
+        "reciprocal dilution",
+        "reciprocal titer"
+      ]
+    },
+    "age_gmt_pv3_all_children": {
+      "title": "Type 3 (all children tested)",
+      "x": "age",
+      "unit": "titer",
+      "sourceUnits": [
+        "reciprocal dilution",
+        "reciprocal titer"
+      ]
     }
   },
   "studies": {

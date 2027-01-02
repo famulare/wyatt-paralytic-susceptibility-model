@@ -134,7 +134,14 @@ function studyRows(k) {
   if (cachedStudy?.key !== k) {
     const bytes = Uint8Array.from(atob(studies[k].block), (c) => c.charCodeAt(0));
     const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
-    cachedStudy = { key: k, rows: new Response(stream).json() };
+    const entry = {
+      key: k,
+      rows: new Response(stream).json().catch((err) => {
+        if (cachedStudy === entry) cachedStudy = null;
+        throw err;
+      }),
+    };
+    cachedStudy = entry;
   }
   return cachedStudy.rows;
 }
@@ -226,22 +233,31 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     const txt = (a, c, v, align = "middle") =>
       `<text x="${a}" y="${c}" text-anchor="${align}">${esc(v)}</text>`;
     let html = "";
-    const n = p.yscale === "linear" ? 4 : Math.min(4, top - bottom);
-    for (let i = 0; !strip && i <= n; i++) {
-      const v =
-        p.yscale === "linear"
-          ? bottom + ((top - bottom) * i) / n
-          : Math.round(bottom + ((top - bottom) * i) / n);
+    const yTicks = [];
+    if (p.yscale === "linear") {
+      for (let i = 0; i <= 4; i++) yTicks.push(bottom + ((top - bottom) * i) / 4);
+    } else {
+      const yStep = Math.max(1, Math.ceil((top - bottom) / 6));
+      for (let v = Math.floor(bottom); v <= Math.ceil(top); v += yStep) yTicks.push(v);
+    }
+    for (const v of !strip ? yTicks : []) {
       html +=
         `<path d="M${left},${y(v)}H${right}" stroke="var(--grid)"/>` +
         txt(left - (p.breakdown ? 12 : 6), y(v) + 4, nice(inverse(p.yscale)(v)), "end");
     }
     if (strip) html += `<path d="M${left},200H${right}" stroke="var(--axis)"/>`;
     if (p.ends) {
-      const step = xmax <= 1 ? 0.25 : xmax <= 6 ? 1 : xmax <= 35 ? 10 : xmax <= 60 ? 15 : 20;
+      const step = xmax <= 1 ? 0.25 : xmax <= 12 ? 2 : xmax <= 35 ? 5 : xmax <= 60 ? 15 : 20;
       for (let v = 0; v <= xmax; v += step) html += txt(x(v), 222, v);
       if (tail)
         html += `<path d="M${right + 13},12V200" stroke="var(--axis)"/>` + txt(w - 20, 222, xs.at(-1) + "+");
+    } else if (p.xscale === "log2") {
+      const loPow = Math.ceil(xmin), hiPow = Math.floor(xmax);
+      const xStep = Math.max(1, Math.ceil((hiPow - loPow) / 6));
+      for (let v = loPow; v <= hiPow; v += xStep) {
+        html += txt(x(v), 222, nice(2 ** v), v === loPow ? "start" : v + xStep > hiPow ? "end" : "middle");
+      }
+      if (loPow > hiPow) html += txt(x(xmin), 222, nice(2 ** xmin), "start");
     } else if ((p.breakdown || (cat && p.field)) && (p.links || (rows.length <= 5 && rows.every((r) => r[3].length <= 10)))) {
       const labels = rows.map((row) =>
         category(row)
@@ -297,22 +313,22 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
       }
     }
     coords = rows.map((r, i) => {
+      const end = p.ends?.[i];
+      const cx = end === null ? w - 20 : end !== undefined ? x((xs[i] + end) / 2) : x(xs[i]);
       if (p.bounds && !forest) {
-        const a = p.ends?.[i] === null ? w - 20 : p.starts ? x((xs[i] + p.ends[i]) / 2) : x(xs[i]),
-          c = y(ys[i]);
+        const c = y(ys[i]);
         for (const bound of p.bounds[i]) {
           if (bound == null) continue;
           const v = y(transform(p.yscale)(bound));
-          html += `<path class="whisker" d="M${a},${c}V${v}m-3,0h6" stroke="var(--series-1)" fill="none" opacity=".65"/>`;
+          html += `<path class="whisker" d="M${cx},${c}V${v}m-3,0h6" stroke="var(--series-1)" fill="none" opacity=".65"/>`;
         }
       }
-      const end = p.ends?.[i];
       if (end === null) return [w - 20, y(ys[i])];
       if (end !== undefined) {
         html += `<path d="M${x(xs[i])},${y(ys[i])}H${x(end)}" stroke="var(--series-1)" stroke-width="1.5" opacity=".5"/>`;
-        return [x((xs[i] + end) / 2), y(ys[i])];
+        return [cx, y(ys[i])];
       }
-      return [x(xs[i]), y(ys[i])];
+      return [cx, y(ys[i])];
     });
     if (strip) {
       const lanes = [];
@@ -326,7 +342,8 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
       for (const c of coords) c[1] = 188 - c[1] * gap;
     }
     const sorted = coords.map((c) => c[0]).sort((a, b) => a - b);
-    const width = Math.max(0.7, Math.min(18, ...sorted.slice(1).map((v, i) => (v - sorted[i]) * 0.74)));
+    const diffs = sorted.slice(1).map((v, i) => v - sorted[i]).filter((d) => d > 0);
+    const width = Math.max(0.4, Math.min(18, ...(diffs.length ? diffs.map((d) => d * 0.74) : [14])));
     for (const [a, c] of coords)
       html +=
         bar && c !== b
@@ -360,17 +377,20 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     // up. Keep both endpoints and skip any interior label that would collide.
     const ticks = Array.from(svg.querySelectorAll("text")).filter((t) => +t.getAttribute("y") > 206);
     const boxes = ticks.map((t) => t.getBBox());
+    const rowsY = ticks.map((t) => +t.getAttribute("y"));
     const ends = new Map();
     for (const [i, tick] of ticks.entries()) {
-      const { x, y, width } = boxes[i],
-        last = boxes.at(-1);
+      const { x, width } = boxes[i],
+        yRow = rowsY[i],
+        last = boxes.at(-1),
+        lastRow = rowsY.at(-1);
       if (
         i > 0 &&
         i < ticks.length - 1 &&
-        (x < (ends.get(y) ?? 0) + 4 || (last.y === y && x + width + 4 > last.x))
+        (x < (ends.get(yRow) ?? 0) + 4 || (lastRow === yRow && x + width + 4 > last.x))
       )
         tick.remove();
-      else ends.set(y, x + width);
+      else ends.set(yRow, x + width);
     }
     if (previewOnly) svg.querySelector(".cursor").remove();
     else select(active);

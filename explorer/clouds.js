@@ -39,7 +39,7 @@ function studyLegend(rows, id) {
     .sort((a, b) => label(a).localeCompare(label(b)))
     .map(
       (k) =>
-        `<button data-study="${esc(k)}" style="--study:${ink(k)}" aria-pressed="false">${esc(label(k))}</button>`,
+        `<button data-study="${esc(k)}" style="--study:${esc(ink(k))}" aria-pressed="false">${esc(label(k))}</button>`,
     )
     .join("")}</div>`;
   return keys.length <= 8
@@ -110,9 +110,11 @@ function assignStudyColors() {
   }
   for (const [k, s] of Object.entries(data.studies)) for (const p of s.plots || []) add(k, p);
   for (const {k, p} of reportRows) add(k, p);
+  const allPanelStudies = new Set();
+  for (const group of panels.values()) for (const k of group) allPanelStudies.add(k);
   const assigned = new Set();
   const palette = ["#1263b5", "#c24c0a", "#007955", "#a52872", "#7552b6", "#9b7600", "#0089a3", "#423840"];
-  for (const k of new Set([...Object.keys(studyInk), ...reportRows.map(r => r.k)])) {
+  for (const k of new Set([...Object.keys(studyInk), ...allPanelStudies])) {
     const used = new Set();
     for (const group of panels.values()) {
       if (group.has(k)) for (const peer of group) if (assigned.has(peer)) used.add(ink(peer));
@@ -136,13 +138,24 @@ function cloudCounts(rows) {
   const n = new Set(rows.map((r) => r.k)).size;
   return n + (n === 1 ? " study" : " studies") + " · " + rows.length + " series";
 }
+let showSupplementalPages = false;
 function comparisonIndex() {
+  const nSupp = Object.values(cloudPages).filter((p) => p.supplemental).length;
   return (
     crumb("Across studies") +
-    `<h1>Compare studies</h1><p class="intro">Tap a dot to trace a series back to its study. Reports can overlap, and one study can contribute many series.</p>${comparisonGroups()}
-   <div class="links"><a href="#figures">All figures</a><a href="#series">Browse individual plots</a></div>`
+    `<h1>Compare studies</h1><p class="intro">Tap a dot to trace a series back to its study. Reports can overlap, and one study can contribute many series.</p>` +
+    (nSupp ? `<p class="cloudTools"><label class="suppToggle"><input type="checkbox" id="toggleSupp"${showSupplementalPages ? " checked" : ""}> Show sparse supplemental panels (${nSupp} pages from extracted readouts)</label></p>` : "") +
+    `<div id="compareGroupsHost">${comparisonGroups()}</div>` +
+    `<div class="links"><a href="#figures">All figures</a><a href="#series">Browse individual plots</a></div>`
   );
 }
+document.addEventListener("change", (e) => {
+  if (e.target.id === "toggleSupp") {
+    showSupplementalPages = e.target.checked;
+    const host = document.getElementById("compareGroupsHost");
+    if (host) host.innerHTML = comparisonGroups();
+  }
+});
 function comparisonGroups() {
   const groups = [
     ["Incidence and cases by age", ["incidence", "outbreak-age", "case-age", "case-share", "individual"]],
@@ -155,23 +168,24 @@ function comparisonGroups() {
   ];
   for (const [name, page] of Object.entries(cloudPages)) {
     if (!page.group) continue;
+    if (page.supplemental && !showSupplementalPages) continue;
     let group = groups.find(([title]) => title === page.group);
     if (!group) groups.push(group = [page.group, []]);
     group[1].push(name);
   }
   return groups
     .map(
-      ([title, names]) => `<h2>${title}</h2><div class="comparisonIndex">${cloudEntries(null, names)}</div>`,
+      ([title, names]) => `<h2>${esc(title)}</h2><div class="comparisonIndex">${cloudEntries(null, names)}</div>`,
     )
     .join("");
 }
 function cloudEntries(topic, names = Object.keys(cloudPages)) {
   return names
     .map((name) => [name, cloudPages[name]])
-    .filter(([, v]) => !topic || v.topic === topic || v.related?.includes(topic))
+    .filter(([, v]) => !topic || ((!v.supplemental || showSupplementalPages) && (v.topic === topic || v.related?.includes(topic))))
     .map(
       ([name, v]) =>
-        `<a class="entry" href="#compare/${name}"><span>${v.title}<small>${cloudCounts(cloudRows(name))}</small></span></a>`,
+        `<a class="entry" href="#compare/${esc(name)}"><span>${esc(v.title)}<small>${cloudCounts(cloudRows(name))}</small></span></a>`,
     )
     .join("");
 }
@@ -188,9 +202,9 @@ function cloudPage(name) {
       ids
         .map(
           (id) =>
-            `<optgroup label="${section} · ${esc(panelName(id))}">${options
+            `<optgroup label="${esc(section)} · ${esc(panelName(id))}">${options
               .filter((r) => r.p.cloud.panel === id)
-              .map(({ p }) => `<option value="${p.id}">${esc(p.cloud.label)}</option>`)
+              .map(({ p }) => `<option value="${esc(p.id)}">${esc(p.cloud.label)}</option>`)
               .join("")}</optgroup>`,
         )
         .join(""),
@@ -199,7 +213,7 @@ function cloudPage(name) {
   return (
     crumb('<a href="#compare">Across studies</a> &nbsp; / &nbsp; ' + topicLink(spec.topic)) +
     `<div class="clouds${colorByStudy ? " byStudy" : ""}">
-    <div class="eyebrow">Across studies · ${cloudCounts(rows)}</div><h1>${spec.title}</h1>
+    <div class="eyebrow">Across studies · ${cloudCounts(rows)}</div><h1>${esc(spec.title)}</h1>
     <p class="intro">${esc(spec.intro)}</p>
     ${jumps.length > 2 ? `<div class="cloudJump">${jumps.map((title, n) => `<button data-jump="${n}">${esc(title)}</button>`).join("")}</div>` : ""}
     <div class="cloudTools">
@@ -207,15 +221,15 @@ function cloudPage(name) {
     <button aria-pressed="${colorByStudy}" data-mode="study">Study</button>
     <button aria-pressed="${!colorByStudy}" data-mode="single">Single color</button></div>
     <select aria-label="Highlight a series"><option value="">Highlight a series…</option>${picker}</select></div>
-    <p class="cloudKey">Tap a dot for one series or a legend name for a study. ${spec.key ?? "Lines show age ranges. Arrows mark open ends."}${name === "incidence" ? " Rates use a log scale, with zero shown separately." : ""}</p>
+    <p class="cloudKey">Tap a dot for one series or a legend name for a study. ${esc(spec.key ?? "Lines show age ranges. Arrows mark open ends.")}${name === "incidence" ? " Rates use a log scale, with zero shown separately." : ""}</p>
     ${spec.sections
       .map(
-        ([section, ids]) => `<section><h2>${section}</h2>
+        ([section, ids]) => `<section><h2>${esc(section)}</h2>
       <div class="cloudGrid">${ids
         .map(
-          (id) => `<article data-axis="${id}">
+          (id) => `<article data-axis="${esc(id)}">
       <h3>${esc(panelName(id))}</h3><small>${cloudCounts(rows.filter((r) => r.p.cloud.panel === id))}</small>
-      <div class="axisUnit"></div><svg role="img" aria-label="${section}, ${esc(panelName(id))} · ${esc(extraPanels[id]?.axisLabel ?? horizontalNames[extraPanels[id]?.x || "age"])}"></svg>
+      <div class="axisUnit"></div><svg role="img" aria-label="${esc(section)}, ${esc(panelName(id))} · ${esc(extraPanels[id]?.axisLabel ?? horizontalNames[extraPanels[id]?.x || "age"])}"></svg>
       ${studyLegend(rows, id)}</article>`,
         )
         .join("")}</div></section>`,
@@ -242,7 +256,7 @@ function mountCloud(name, id, index) {
   function focusStudy(key) {
     if (key) {
       read.hidden = false;
-      read.innerHTML = `<div class="links"><strong><i class="readSwatch" style="--study:${ink(key)}"></i>${esc(studyInk[key]?.[0] || studies[key].info[0])}</strong>
+      read.innerHTML = `<div class="links"><strong><i class="readSwatch" style="--study:${esc(ink(key))}"></i>${esc(studyInk[key]?.[0] || studies[key].info[0])}</strong>
         ${rows.filter((r) => r.k === key).length} series <button data-clear>Clear</button></div>`;
     } else if (highlightedStudy) read.hidden = true;
     highlightedStudy = key;
@@ -338,12 +352,12 @@ function mountCloud(name, id, index) {
     const destination = p.view
       ? `#study/${enc(k)}/clinical/${p.view}/${p.columns[m.i] + 1}/${p.layer}`
       : (p.report ? reportLink(p) : "#study/" + enc(k) + "/" + p.id) + "/" + (m.i + 1);
-    read.innerHTML = `<div><i class="readSwatch" style="--study:${ink(k)}"></i><strong>${esc(p.cloud.label)}</strong> · ${esc(source)} ${pub.year}</div>
-      <div>${esc(detail)} · ${esc(pointLabel)} · <b>${esc(value)}</b>${origin ? " · " + origin : ""}</div>
-      <div class="links"><button data-step="-1" aria-label="Previous ${prevName}" ${m.i ? "" : "disabled"}>−</button>
-      <button data-step="1" aria-label="Next ${prevName}" ${m.i + 1 === p.points.length ? "disabled" : ""}>+</button>
+    read.innerHTML = `<div><i class="readSwatch" style="--study:${esc(ink(k))}"></i><strong>${esc(p.cloud.label)}</strong> · ${esc(source)} ${esc(pub.year)}</div>
+      <div>${esc(detail)} · ${esc(pointLabel)} · <b>${esc(value)}</b>${origin ? " · " + esc(origin) : ""}</div>
+      <div class="links"><button data-step="-1" aria-label="Previous ${esc(prevName)}" ${m.i ? "" : "disabled"}>−</button>
+      <button data-step="1" aria-label="Next ${esc(prevName)}" ${m.i + 1 === p.points.length ? "disabled" : ""}>+</button>
       ${nearby.length > 1 && m === pinned ? `<button data-next>Nearby ${nearby.indexOf(m) + 1}/${nearby.length}</button>` : ""}
-      <a href="${destination}">Study figure →</a><button data-clear>Clear</button></div>`;
+      <a href="${esc(destination)}">Study figure →</a><button data-clear>Clear</button></div>`;
   }
   function pin(m, neighbors = []) {
     if (highlightedStudy) focusStudy(null);

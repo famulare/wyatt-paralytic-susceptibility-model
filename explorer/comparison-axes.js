@@ -20,6 +20,7 @@ const unitNames = {
   rate: "Per 100,000",
   percent: "Percent",
   titer: "Reciprocal titer",
+  reported: "Reported value",
 };
 // Interpolate within each calendar year so leap days keep their actual width.
 function windowYear(value) {
@@ -75,8 +76,12 @@ function panelAxes(axis, series, width, rate) {
   ) {
     const log = unit === "titer" ? Math.log2 : Math.log10;
     const base = unit === "titer" ? 2 : 10;
-    const min = rate ? -2 : Math.floor(log(Math.min(...positive)));
-    const max = rate ? 4 : Math.max(min + 1, Math.ceil(log(Math.max(...positive))));
+    const min = rate
+      ? Math.min(-2, positive.length ? Math.floor(log(Math.min(...positive))) : -2)
+      : Math.floor(log(Math.min(...positive)));
+    const max = rate
+      ? Math.max(4, positive.length ? Math.ceil(log(Math.max(...positive))) : 4)
+      : Math.max(min + 1, Math.ceil(log(Math.max(...positive))));
     const zero = rate || ys.includes(0);
     const bottom = zero ? 206 : 234;
     y = (v) => (v === 0 ? 234 : bottom - ((log(v) - min) * (bottom - 20)) / (max - min));

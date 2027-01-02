@@ -239,14 +239,14 @@ const rowsFor = (id) =>
     .filter((p) => p.panel === id)
     .sort((a, b) => a.total - b.total || a.lo - b.lo || a.group.localeCompare(b.group));
 function legend(groups) {
-  return `<div class="legend">${groups.map((g, i) => `<button data-group="${g}" aria-pressed="false"><i style="--c:${palette[i]}"></i>${g}</button>`).join("")}</div>`;
+  return `<div class="legend">${groups.map((g, i) => `<button data-group="${esc(g)}" aria-pressed="false"><i style="--c:${palette[i]}"></i>${esc(g)}</button>`).join("")}</div>`;
 }
 function sources(rows) {
   const unique = new Map(rows.map((p) => [p.source + "|" + p.study, p]));
   const links = [...unique.values()]
     .map(
       (p) =>
-        `<a href="#study/${p.study}">${esc(author(p))} · ${unique.size > 1 ? p.group : esc(p.locator.split(" (")[0])} →</a>`,
+        `<a href="#study/${esc(p.study)}">${esc(author(p))} · ${unique.size > 1 ? esc(p.group) : esc(p.locator.split(" (")[0])} →</a>`,
     )
     .join("");
   const list = `<div class="links">${links}</div>`;
@@ -257,12 +257,12 @@ function panel(id) {
     [place, title, description] = panels[id],
     groups = groupNames(rows);
   const totals = rows.filter((r) => r.total);
-  return `<article id="${id}"><div class="eyebrow">${place}</div><h3>${title}</h3><p>${description}</p>
- ${id === "joint" ? legend(groups) : ""}<svg role="group" aria-label="${title}, ${place}"></svg>
- ${totals.length ? `<div class="sum">${totals.map((t) => `<button data-key="${slug(t)}">${rowLabel(t)}</button>`).join("")}</div>` : ""}
+  return `<article id="${esc(id)}"><div class="eyebrow">${esc(place)}</div><h3>${esc(title)}</h3><p>${esc(description)}</p>
+ ${id === "joint" ? legend(groups) : ""}<svg role="group" aria-label="${esc(title)}, ${esc(place)}"></svg>
+ ${totals.length ? `<div class="sum">${totals.map((t) => `<button data-key="${esc(slug(t))}">${esc(rowLabel(t))}</button>`).join("")}</div>` : ""}
  ${sources(rows)}
  <details><summary>View data (${rows.length})</summary><table><thead><tr><th>Age group</th><th>Series</th><th>Value</th></tr></thead><tbody>
- ${rows.map((t) => `<tr data-key="${slug(t)}"><td>${esc(t.label)}</td><td>${esc([t.group || author(t), t.pop].filter(Boolean).join(" · "))}</td><td><button aria-label="${esc(rowLabel(t))}">${fmt(t)}</button></td></tr>`).join("")}
+ ${rows.map((t) => `<tr data-key="${esc(slug(t))}"><td>${esc(t.label)}</td><td>${esc([t.group || author(t), t.pop].filter(Boolean).join(" · "))}</td><td><button aria-label="${esc(rowLabel(t))}">${esc(fmt(t))}</button></td></tr>`).join("")}
  </tbody></table></details></article>`;
 }
 function draw(article) {
@@ -367,15 +367,15 @@ function detail(p, study = false) {
     (q) =>
       q !== p && q.source === p.source && q.key === p.key && q.field === p.field && pageFor(q) !== pageFor(p),
   );
-  return `<div class="eyebrow">${place} · ${author(p)} · ${esc(p.locator)}</div>
- <h3>${title} &nbsp; / &nbsp; ${esc(rowLabel(p))}</h3>
+  return `<div class="eyebrow">${esc(place)} · ${esc(author(p))} · ${esc(p.locator)}</div>
+ <h3>${esc(title)} &nbsp; / &nbsp; ${esc(rowLabel(p))}</h3>
  <p>${esc(p.base)} · ${esc(p.why)}</p>
  ${p.key === "ws1948_par_15_19" ? "<p>9 / 6,200 gives 1.45 per 1,000. The explorer retains the printed rate of 1.6 per 1,000.</p>" : ""}
  <details ${study ? "open" : ""}><summary>Source and original grouping</summary>
  <p>${esc(cite(p).authors_year)}. <em>${esc(cite(p).title_original)}</em></p>
- <p>Reported age group &nbsp; ${esc(p.raw)} ${p.interval ? " · " + p.interval + " years" : ""}</p>
- <p>${esc(p.note)}</p><small>${esc(p.table)} · ${esc(p.key)} · ${esc(p.field)} · ${esc(p.setting)} · ${esc(p.eu)} · Primary extract ${p.primary}</small></details>
- <div class="links">${alternate ? `<a href="#${pageFor(alternate)}/${slug(alternate)}">See this value in ${pages[pageFor(alternate)][0]}</a>` : ""}${study ? `<a href="#${pageFor(p)}/${slug(p)}">← Return to highlighted value</a>` : `<a href="#study/${p.study}/${slug(p)}">Explore ${studies[p.study].info[0]} study →</a>`}</div>`;
+ <p>Reported age group &nbsp; ${esc(p.raw)} ${p.interval ? " · " + esc(p.interval) + " years" : ""}</p>
+ <p>${esc(p.note)}</p><small>${esc(p.table)} · ${esc(p.key)} · ${esc(p.field)} · ${esc(p.setting)} · ${esc(p.eu)} · Primary extract ${esc(p.primary)}</small></details>
+ <div class="links">${alternate ? `<a href="#${enc(pageFor(alternate))}/${enc(slug(alternate))}">See this value in ${esc(pages[pageFor(alternate)][0])}</a>` : ""}${study ? `<a href="#${enc(pageFor(p))}/${enc(slug(p))}">← Return to highlighted value</a>` : `<a href="#study/${enc(p.study)}/${enc(slug(p))}">Explore ${esc(studies[p.study].info[0])} study →</a>`}</div>`;
 }
 function studyPage(k, p, t, source, report) {
   const {
@@ -383,7 +383,7 @@ function studyPage(k, p, t, source, report) {
     pubs,
   } = studies[k];
   return `<div class="crumb"><a href="#studies">Studies</a> &nbsp; / &nbsp; ${esc(country)}</div>
- <h1>${esc(name)}${years ? " · " + (pubs.length ? "" : "Published ") + esc(years) : ""}</h1><p class="intro">${description}</p>
+ <h1>${esc(name)}${years ? " · " + (pubs.length ? "" : "Published ") + esc(years) : ""}</h1><p class="intro">${esc(description)}</p>
  ${p ? `<section class="record">${detail(p, true)}</section>` : ""}
  ${
    pubs.length
@@ -494,7 +494,7 @@ function inspect(scroll = false) {
   box.innerHTML = pinned
     ? `<button class="close" id="clear">Clear ×</button>${detail(pinned)}${neighbors(pinned)}`
     : chosen
-      ? `<button id="clear">Clear highlight ×</button> &nbsp; ${studies[chosen]?.info[0] || chosen}`
+      ? `<button id="clear">Clear highlight ×</button> &nbsp; ${esc(studies[chosen]?.info[0] || chosen)}`
       : "";
   if (pinned) {
     // Place the inspector below the selected row without separating adjacent panels.
@@ -654,3 +654,19 @@ window.addEventListener("resize", () => {
 });
 window.addEventListener("hashchange", route);
 route();
+Object.assign(globalThis, {
+  data,
+  studies,
+  reports,
+  reportLink,
+  cloudPages,
+  reportRows,
+  figureRows,
+  cloudLink,
+  cloudRows,
+  sourceViews,
+  seriesGallery,
+  drawGallery,
+  main,
+});
+document.documentElement.dataset.ready = "1";

@@ -141,20 +141,31 @@ customElements.define("clinical-marks", class extends HTMLElement {
         });
       }
       body += '<path class="guide" d="M0,5V204" stroke="var(--muted)" stroke-dasharray="3 3"/>';
+      const layerSum = isStack
+        ? columns.reduce((sums, [, , ms]) => {
+            for (const [j, v] of ms) sums[j] = (sums[j] || 0) + v;
+            return sums;
+          }, [])
+        : [];
       columns.forEach(([, , marks], i) => {
         const x = centers[i];
-        // Paint from the highest cumulative top down, keeping the original
-        // height of each rectangle even where consecutive boundaries coincide.
-        const ordered = isStack ? marks.slice().sort((a,b) => b[1] - a[1]) : marks;
+        // Paint from the highest cumulative top down, breaking ties by total
+        // layer sum (outer-to-inner regardless of series array order), and skip
+        // positive-height zero-count stacked segments while keeping v === 0
+        // baseline markers visible.
+        const ordered = isStack
+          ? marks.slice().sort((a, b) => (b[1] - a[1]) || ((layerSum[b[0]] || 0) - (layerSum[a[0]] || 0)) || (b[0] - a[0]))
+          : marks;
         const rows = new Map();
         ordered.forEach(([j, v, count], row) => {
+          if (isStack && v > 0 && count === 0) return;
           const fill = highlight < 0 || highlight === j ? color(j) : "#dedbd3";
           if (strip || thresholds || paired || fractions || points) {
             const band = Math.floor(y(v)/4), n = rows.get(band) || 0;
             rows.set(band, n + 1);
             const offset = strip ? (n%2 ? -1 : 1) * Math.min(gap*.4, Math.ceil(n/2)*4)
               : points ? (row-(ordered.length-1)/2)*Math.min(6,gap/ordered.length)
-              : fractions || thresholds ? (j-(series.length-1)/2)*6 : 0;
+              : fractions || thresholds ? (j-(series.length-1)/2)*Math.min(6, gap/Math.max(1, series.length)) : 0;
             const radius = paired ? Math.sqrt(count) * 1.1 : strip ? 2 : 3;
             body += `<circle cx="${x+offset}" cy="${y(v)}" r="${radius}" fill="${strip ? color(0) : fill}" opacity="${strip ? .65 : 1}"/>`;
           } else if (symbols || isCurve) {

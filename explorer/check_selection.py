@@ -3,13 +3,30 @@
 import argparse
 from pathlib import Path
 
-from playwright.sync_api import expect, sync_playwright
+from playwright.sync_api import Error as PlaywrightError, expect, sync_playwright
 
 URL = (Path(__file__).resolve().parents[1] / "build/explorer.html").as_uri()
+CHROME_FALLBACKS = (
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+)
+
+
+def wait_ready(page):
+    page.wait_for_function("() => document.documentElement.dataset.ready === '1'")
+
+
+def attach_error_listeners(page):
+    errors = []
+    page.on("pageerror", lambda err: errors.append(f"pageerror: {err}"))
+    page.on("console", lambda msg: errors.append(f"console.{msg.type}: {msg.text}") if msg.type == "error" else None)
+    return errors
 
 
 def check(page):
+    errors = attach_error_listeners(page)
     page.goto(URL + "#reports")
+    wait_ready(page)
     first = page.locator(".report").first
     expect(first.locator(".rail").first).to_be_visible()
     title_text = first.locator("h3").inner_text()
@@ -150,8 +167,11 @@ def check(page):
 
     # Full clouds stay in place during selection. Exact study point round trips.
     page.goto(URL + "#home")
+    expect(page.locator('header nav a[href="#compare"]')).to_be_visible()
+    expect(page.locator('header nav a[href="#source-views"]')).to_be_visible()
     page.locator('a[href="#compare/antibodies"]').first.tap()
-    expect(page.locator(".cloudGrid circle")).to_have_count(1379)
+    expected_ab = page.evaluate("cloudRows('antibodies').reduce((n, r) => n + r.p.points.length, 0)")
+    expect(page.locator(".cloudGrid circle")).to_have_count(expected_ab)
     check_colors()
     page.locator(".longLegend summary").first.tap()
     page.locator('[data-study="portugal"]').first.tap()
@@ -177,12 +197,13 @@ def check(page):
     expect(page.locator(".cloudGrid .target")).to_have_count(1)
     page.locator(".cloudRead [data-clear]").tap()
     expect(page.locator(".selected")).to_have_count(0)
-    expect(page.locator(".cloudGrid circle")).to_have_count(1379)
+    expect(page.locator(".cloudGrid circle")).to_have_count(expected_ab)
     page.locator(".cloudGrid circle").first.tap(force=True)
     expect(page.locator(".cloudRead")).to_be_visible()
     page.goto(URL + "#topic/residents")
     page.locator('a[href="#compare/incidence"]').tap()
-    expect(page.locator(".cloudGrid circle")).to_have_count(932)
+    expected_inc = page.evaluate("cloudRows('incidence').reduce((n, r) => n + r.p.points.length, 0)")
+    expect(page.locator(".cloudGrid circle")).to_have_count(expected_inc)
     check_colors()
     assert page.evaluate("""() => Array.from(document.querySelectorAll('.cloudGrid circle')).every(
         c=>+c.getAttribute('cy')>=0 && +c.getAttribute('cy')<=234 &&
@@ -190,7 +211,14 @@ def check(page):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
 
     page.goto(URL + "#compare")
-    expect(page.locator(".comparisonIndex a")).to_have_count(page.evaluate("Object.keys(cloudPages).length"))
+    non_supp = page.evaluate("Object.values(cloudPages).filter(p => !p.supplemental).length")
+    total_pages = page.evaluate("Object.keys(cloudPages).length")
+    expect(page.locator(".comparisonIndex a")).to_have_count(non_supp)
+    if total_pages > non_supp:
+        page.locator("#toggleSupp").tap()
+        expect(page.locator(".comparisonIndex a")).to_have_count(total_pages)
+        page.locator("#toggleSupp").tap()
+        expect(page.locator(".comparisonIndex a")).to_have_count(non_supp)
     for name in page.evaluate("Object.keys(data.comparisons.pages)"):
         page.goto(URL + "#compare/" + name)
         expect(page.locator("h1")).to_have_text(page.evaluate("cloudPages['" + name + "'].title"))
@@ -202,6 +230,56 @@ def check(page):
             dots.every(c=>+c.getAttribute('cy')>=0 && +c.getAttribute('cy')<=234.001 &&
               +c.getAttribute('cx')>=0 && +c.getAttribute('cx')<=c.ownerSVGElement.clientWidth);
         }""", name), name
+
+    # Stage 3: titer-age GMT split into positives-only vs all-children sections.
+    page.goto(URL + "#compare/titer-age")
+    expect(page.locator(".clouds section")).to_have_count(2)
+    titer_panels = page.evaluate("""() => ({
+      pos: cloudRows("titer-age").filter(r => r.p.cloud.panel.endsWith("_survey")).length,
+      all: cloudRows("titer-age").filter(r => r.p.cloud.panel.endsWith("_all_children")).length,
+    })""")
+    assert titer_panels["pos"] > 0 and titer_panels["all"] > 0, titer_panels
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
+    # Stage 3: stacked bars in cn_8plads (zero-count layer must not resurrect on highlight) and PAHO.
+    cn_href = page.evaluate("sourceViews('cn_8plads_2012_2014_vapp').find(v => v.href.includes('/clinical/'))?.href")
+    if cn_href:
+        page.goto(URL + cn_href)
+        expect(page.locator("clinical-marks svg")).to_be_visible()
+        zero_resurrect = page.evaluate("""() => {
+          const el = document.querySelector("clinical-marks");
+          const btn = [...el.querySelectorAll("[data-layer]")].find(b => /compatible/i.test(b.textContent));
+          if (!btn) return false;
+          const before = el.querySelectorAll("svg rect").length;
+          btn.click();
+          const after = el.querySelectorAll("svg rect").length;
+          btn.click();
+          return after > before;
+        }""")
+        assert not zero_resurrect, "Zero-count stacked segment appeared when highlighted"
+    paho_href = page.evaluate("sourceViews('lac_paho_1989_2011_vapp').find(v => v.href.includes('/clinical/'))?.href")
+    if paho_href:
+        page.goto(URL + paho_href)
+        expect(page.locator("clinical-marks svg")).to_be_visible()
+        assert page.evaluate("document.querySelectorAll('clinical-marks svg rect').length > 0")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    # Stage 3: dense weekly bar width stays compact (no 14px fallback).
+    dense_href = page.evaluate("""() => {
+      const hit = figureRows().find(r => r.p.id === "series-3ecfbc01368d3d");
+      return hit ? "#study/" + encodeURIComponent(hit.k) + "/" + hit.p.id : null;
+    }""")
+    assert dense_href is not None
+    page.goto(URL + dense_href)
+    expect(page.locator("#plotContent svg rect").first).to_be_visible()
+    max_bar = page.evaluate("() => Math.max(...[...document.querySelectorAll('#plotContent svg rect')].map(r => +r.getAttribute('width')))")
+    assert max_bar < 5, f"Dense bar too wide: {max_bar}"
+    page.goto(URL + "#study/fi_national_1984_1985_wpv3")
+    expect(page.locator("#plotContent h3")).to_be_visible()
+    assert "_" not in page.locator("#plotContent h3").inner_text()
+    for study_key in ("global_who_monograph26_1900_1954_wpv", "jp_national_1971_2012_vapp"):
+        page.goto(URL + "#study/" + study_key)
+        expect(page.locator("#plotContent svg")).to_be_visible()
+        assert page.evaluate("() => !/NaN|Infinity|undefined/.test(document.querySelector('#plotContent svg').innerHTML)")
     # A sparse stack layer can skip columns. Follow its original column back.
     href, layer, column = page.evaluate("""() => {
       const p = data.sourceComparisons.find(s => s.columns[1] > 1);
@@ -270,12 +348,17 @@ def check(page):
       }
       return ids.size;
     }""")
-    assert result == 4698
+    assert result == page.evaluate("figureRows().length")
 
     page.goto(URL + "#coverage")
-    expect(page.locator(".coverage")).to_contain_text("42,043")
+    expected_total = page.evaluate("""() => {
+      const n = Object.values(data.coverage.summary).reduce((sum, row) =>
+        sum + Object.values(row).reduce((a, b) => a + b, 0), 0);
+      return n.toLocaleString("en-US");
+    }""")
+    expect(page.locator(".coverage")).to_contain_text(expected_total)
     page.goto(URL + "#figures")
-    expect(page.locator("main")).to_contain_text("4,698 study series")
+    expect(page.locator("main")).to_contain_text(f"{result:,} study series")
     page.locator('a[href*="il_national_2013_2014_silent_wpv1/series-"]').first.tap()
     grid = page.locator("canvas")
     grid.focus()
@@ -360,6 +443,53 @@ def check(page):
         page.keyboard.press("Enter")
         expect(page.locator(".mark.hot")).to_have_count(count)
         expect(page.locator(".sum .hot")).to_have_count(0)
+    assert not errors, "Mobile errors: " + "; ".join(errors)
+
+
+def check_desktop(page):
+    errors = attach_error_listeners(page)
+    expected_headings = {
+        "#home": "What did polio studies measure?",
+        "#compare": "Compare studies",
+        "#compare/incidence": "Annual polio incidence by age",
+        "#compare/titer-age": "Antibody titers by age",
+        "#source-views": "Source figures and case records",
+        "#reports": "Reported observations",
+    }
+    page.goto(URL + "#home")
+    wait_ready(page)
+    for route, heading in expected_headings.items():
+        page.goto(URL + route)
+        expect(page.locator("h1")).to_contain_text(heading)
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), route
+    page.goto(URL + "#study/de_west_berlin_1960_cox")
+    expect(page.locator("#reportFilterInput")).to_be_visible()
+    expect(page.locator("#reportSelect")).to_be_visible()
+    active_before = page.locator("#reportSelect").input_value()
+    page.locator("#reportFilterInput").fill("Kochs")
+    real_opts = page.locator('#reportSelect option:not([value=""])')
+    assert real_opts.count() >= 1
+    first_match = real_opts.first.get_attribute("value")
+    page.locator("#reportSelect").select_option(first_match)
+    expect(page).to_have_url(URL + first_match)
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    assert active_before != ""
+    assert not errors, "Desktop errors: " + "; ".join(errors)
+
+
+def launch_browser(playwright, engine, executable):
+    launcher = getattr(playwright, engine)
+    if executable or engine != "chromium":
+        return launcher.launch(executable_path=executable)
+    try:
+        return launcher.launch()
+    except PlaywrightError as err:
+        if "Executable doesn't exist" not in str(err):
+            raise
+        for path in CHROME_FALLBACKS:
+            if Path(path).exists():
+                return launcher.launch(executable_path=path)
+        raise
 
 
 if __name__ == "__main__":
@@ -368,7 +498,8 @@ if __name__ == "__main__":
     parser.add_argument("--executable")
     args = parser.parse_args()
     with sync_playwright() as playwright:
-        browser = getattr(playwright, args.engine).launch(executable_path=args.executable)
+        browser = launch_browser(playwright, args.engine, args.executable)
         check(browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True))
+        check_desktop(browser.new_page(viewport={"width": 1440, "height": 900}, is_mobile=False))
         browser.close()
         print(args.engine, "selection checks passed")
