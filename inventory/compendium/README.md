@@ -1,4 +1,50 @@
-# Paper completeness pilot
+# Clinical evidence compendium
+
+[By source and evidence unit](by-source.csv) · [Page and exhibit coverage](screens.csv) · [Findings and source locators](leads.csv)
+
+Start in **by-source** with a source or evidence unit. Each source appears once. The evidence unit IDs come from the paper's study settings. A vertical bar separates multiple units. These are routes to related papers, not a claim that every observation applies to every unit. Find the source in **screens** to see the scope of the review. Use **leads** for the individual findings, PDF pages and notes about what was already extracted. Join on `source_id` and `first_page`. The latter identifies the start of the assigned section, while `pdf_pages` locates a finding.
+
+## Full screen
+
+The baseline is the 355 data-contributing sources at `6b2b309`. Their PDFs matched the hashes in the [register](../compendium-register.csv). The screen targets historical human clinical observations, including prose, demographic breakdowns, survey denominators, clinical follow-up, case counts, table footnotes, maps and figures. It does not cover all experimental, laboratory, genetic or molecular data. It does not cover unacquired publications, external supplements or the rest of the bibliography.
+
+Astra medium reviewed 100 batches with up to eight concurrent workers. We supplied each assignment with the source extraction and the extractions of other papers sharing a study-setting evidence unit. Groups could span batches. A shared unit helps find duplicates but is insufficient to establish identity. Related work in different units can still overlap. Six long works were split into 24 sections of at most 55 pages.
+
+- **new** covers 325 sources outside the pilot.
+- **repeat** covers 19 pilot sources with companion papers in the same units. Reviewers received the earlier leads. The current screen uses the repeat review for these sources. The [pilot ledger](../compendium-findings.csv) retains the original findings and transcriptions for comparison. Do not add the two ledgers together.
+- **pilot** carries forward 11 sources without companions in these units.
+
+Page spans account for assignments. The reviewers used text searches, selected visual checks and page renders for scans. See `pages_screened`, `exhibits` and `prose` for actual coverage, including exclusions and remaining work. The register tracks screening, not certification that all observations have been extracted.
+
+## How to use the findings
+
+The [status definitions](#what-the-screen-means) below apply to both passes. A group can represent one clinical detail or a whole table. Grouping and review depth vary. Counts describe the review workload. They cannot measure the number of new observations, the number of independent studies or the number of possible figures.
+
+Before importing a lead, check the indicated original pages and companion papers. Confirm case definitions, units, populations, reporting windows, ascertainment and denominators. Preserve provisional reports, final revisions and conflicting values with their own locators. Record any decision to link, supersede or exclude an observation. Review table and plot coverage separately, including displays that still require digitization. The clinical dataset and explorer have not been updated from these screening notes.
+
+Run `uv run scripts/compendium_screen.py` to check source coverage, contiguous page assignments, locators, status labels and counts. Use `--summarize` after editing the findings to refresh the by-source counts. The optional `--assemble` replaces the ledgers from a local batch directory. No original PDFs are required to verify the committed ledgers.
+
+### Work identified
+
+Across 355 sources and 247 evidence units, the 373 screen records account for 4,775 assigned PDF pages. The current ledger contains 5,406 groups. Sources can appear in several categories.
+
+| Review status | Groups | Sources |
+|---|---:|---:|
+| Possible omission | 2,245 | 319 |
+| Refinement | 1,053 | 316 |
+| Existing supplementary material | 673 | 294 |
+| Unclear | 301 | 168 |
+| Duplicate | 181 | 127 |
+| Author interpretation | 85 | 59 |
+| Covered example | 826 | 337 |
+| Excluded | 26 | 15 |
+| Transcribed | 16 | 1 |
+
+For example, Henderson 1964 (PDF pp. 4–5, Table 6 and accompanying text) has an age-by-sex breakdown and a 60-day residual paralysis statement beyond the extracted epidemic-area total. In contrast, a statement that follow-up was scheduled for 60 days does not establish how many patients were examined or had residual paralysis. Both can appear under possible omissions.
+
+Kochs Tables 3 and 4 are still available below. The repeat review grouped the quarterly entries into two findings instead of nine, so the same transcribed material now occupies 16 groups instead of 23.
+
+# Paper completeness pilot (historical)
 
 Which primary human observations in the original publications are still hard to recover from the collection? The [source register](../compendium-register.csv) covers all 355 data-contributing sources at commit `15ced94`. The [findings](../compendium-findings.csv) describe 30 of those sources. A blank screen in the register means this pilot did not review the paper. Previous extraction and verification work still applies.
 

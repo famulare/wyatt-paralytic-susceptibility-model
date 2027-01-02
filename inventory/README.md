@@ -1,6 +1,6 @@
 # What can the evidence explorer show?
 
-[Paper completeness pilot](compendium/README.md) · [Source register](compendium-register.csv) · [Findings](compendium-findings.csv)
+[Clinical evidence compendium](compendium/README.md) · [By source](compendium/by-source.csv) · [Screens](compendium/screens.csv) · [Findings](compendium/leads.csv)
 
 [Graphical coverage](graphical-coverage.md) · [Interpretation and schema gaps](graphical-notes.md) · [By study and source](graphical-coverage.csv)
 
