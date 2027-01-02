@@ -193,6 +193,7 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     if (p.repeatedDay) summary = "Day " + label + ", reading " + ((i % 2) + 1) + " · " + y + " °F";
     if (strip) summary = "Record " + (i + 1) + " · " + x + " years";
     if (forest) summary = i + 1 + ". " + pretty(label) + " · " + y;
+    if (p.windows?.incomplete?.includes(i)) summary += " · " + (p.windows.note || "Partial coverage");
     const bounds = p.bounds?.[i];
     if (bounds?.some((v) => v != null))
       summary += " · " + p.interval + " " + bounds.map((v) => v ?? "…").join(" to ");

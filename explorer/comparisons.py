@@ -45,6 +45,8 @@ def review_signature(p, rows, measures, spec):
         spec["cohort"],
         spec.get("positions"),
     ]
+    if "support" in spec:
+        payload.append(spec["support"])
     return hashlib.sha256(json.dumps(payload).encode()).hexdigest()[:20]
 
 
@@ -149,7 +151,21 @@ def compile_comparisons(data, charts, blocks, fields, values):
         panel = panels[axis]
         x, unit = panel["x"], panel["unit"]
         coords = spec.get("positions", [])
-        axis_positions(x, coords, p, panel)
+        if "support" in spec:
+            ages = [point[1] for point in p["points"]]
+            if (
+                spec["support"] != "digitized_age"
+                or x != "age"
+                or coords
+                or p["x"] != "age (years)"
+                or p["xscale"] != "linear"
+                or "ends" in p or "starts" in p
+                or any(not math.isfinite(a) or a < 0 for a in ages)
+                or any(a >= b for a, b in zip(ages, ages[1:]))
+            ):
+                raise ValueError(f"Invalid digitized age coordinates for {ident}")
+        else:
+            axis_positions(x, coords, p, panel)
         if x == "year" and p["x"] == "Year" and p["xscale"] != "categorical_ordered":
             if list(map(int, coords)) != [pt[1] for pt in p["points"]]:
                 raise ValueError(f"Year positions changed for {ident}")
@@ -206,6 +222,10 @@ def compile_comparisons(data, charts, blocks, fields, values):
             label=label,
             origin=next(iter(origins)) if len(origins) == 1 else "mixed",
         )
+        if "support" in spec:
+            if origins != {"digitized_from_figure_approx"}:
+                raise ValueError(f"Expected digitized observations for {ident}")
+            p["cloud"]["support"] = spec["support"]
         if coords:
             p["cloud"]["positions"] = coords
     for axis in panels:

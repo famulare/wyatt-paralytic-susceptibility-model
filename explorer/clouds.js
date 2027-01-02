@@ -54,7 +54,7 @@ const cloudPages = {
     topic: "residents",
     intro: "Cases reported per 100,000 residents in one year.",
     sections: [["Annual rates", ["paralytic", "clinical"]]],
-    note: "Reporting practices and case definitions vary. The broader clinical series can include paralytic cases. Some populations appear as both totals and subgroups. For Israel in 1954–56 the table names the total population, but its totals match rates reported for Jewish residents alone.",
+    note: "US dots without lines show approximate ages read from Thrupp’s curves. Reporting practices and case definitions vary. The broader clinical series can include paralytic cases. Some populations appear as both totals and subgroups. For Israel in 1954–56 the table names the total population, but its totals match rates reported for Jewish residents alone.",
   },
   antibodies: {
     title: "Polio antibodies by age",
@@ -256,6 +256,7 @@ function mountCloud(name, id, index) {
     const prevName = !def || def.x === "age" ? "age" : "observation";
     const position = p.cloud.positions?.[m.i];
     const pointLabel =
+      p.cloud.support === "digitized_age" ? "≈" + p.points[m.i][1].toFixed(1) + " years" :
       p.starts && p.x.endsWith("(months)")
         ? age + " mo"
         : def?.x === "window"

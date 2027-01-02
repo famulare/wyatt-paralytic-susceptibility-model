@@ -146,6 +146,10 @@ class Prototype(unittest.TestCase):
                     panel = self.data["comparisons"]["panels"][group["panel"]]
                     if panel["x"] == "window":
                         self.assertEqual(len(p["points"]), len(p["windows"]["spans"]))
+                    elif group.get("support") == "digitized_age":
+                        self.assertEqual(panel["x"], "age")
+                        self.assertEqual(group["origin"], "digitized_from_figure_approx")
+                        self.assertNotIn("ends", p)
                     elif panel["x"] == "age":
                         self.assertEqual(len(p["points"]), len(p["ends"]))
                     elif panel["x"] != "strip":
@@ -184,6 +188,20 @@ class Prototype(unittest.TestCase):
             self.assertEqual(p.get("cloud", {}).get("panel", ""), row["comparison_panel"])
             self.assertEqual("cloud" in p, not row["reason_if_separate"])
         self.assertFalse(plots)
+
+    def test_paper_review(self):
+        plots = {p["id"]: p for study in self.data["studies"].values()
+                 for p in study.get("plots", [])}
+        with (Path(__file__).resolve().parents[1] / "inventory/paper-review.csv").open() as f:
+            for row in csv.DictReader(f):
+                p = plots.pop(row["plot_id"])
+                self.assertEqual(p["source"], row["source_id"])
+                self.assertTrue(row["pdf_pages"] and row["locator"] and row["finding"])
+                if row["action"] == "compare positions only":
+                    self.assertEqual(p["cloud"]["support"], "digitized_age")
+                if row["action"] == "bound partial month":
+                    self.assertIn(len(p["points"]) - 1, p["windows"]["incomplete"])
+                    self.assertEqual(p["windows"]["spans"][-1], ["1960-05-01", "1960-05-15"])
 
     def test_reviewed_axes(self):
         with self.assertRaises(ValueError):

@@ -131,7 +131,7 @@ def check(page):
     expect(page.locator(".cloudRead")).to_be_visible()
     page.goto(URL + "#topic/residents")
     page.locator('a[href="#compare/incidence"]').tap()
-    expect(page.locator(".cloudGrid circle")).to_have_count(857)
+    expect(page.locator(".cloudGrid circle")).to_have_count(932)
     check_colors()
     assert page.evaluate("""() => Array.from(document.querySelectorAll('.cloudGrid circle')).every(
         c=>+c.getAttribute('cy')>=0 && +c.getAttribute('cy')<=234 &&

@@ -25,7 +25,7 @@ Try searching for **Bodian household**, opening the publication, and following t
 
 ## Across studies
 
-[Compare studies](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#compare) groups 20 pages by age, time, case characteristics and outcomes, and antibodies. Across 142 panels, 2,676 of the 4,699 study series contribute 21,282 observations from 147 studies. National reports and compilations may cover the same events. These are descriptive overlays. Each dot retains the value and point index of its study figure.
+[Compare studies](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#compare) groups 20 pages by age, time, case characteristics and outcomes, and antibodies. Across 142 panels, 2,680 of the 4,699 study series contribute 21,357 observations from 147 studies. National reports and compilations may cover the same events. These are descriptive overlays. Each dot retains the value and point index of its study figure.
 
 Open a comparison from Measurements, All figures, a relevant topic or an included study figure. Tap a dot or choose a series. Nearby cycles through overlapping observations. The − and + buttons move through the selected series in source order. Study figure opens the exact point and Compare across studies returns to it.
 
@@ -44,12 +44,21 @@ The expansion screened all 4,386 study series outside the two original compariso
 
 The [second review](../inventory/comparison-reassessment.csv) records one entry per series. A candidate family is a review suggestion. Only the published panel column indicates inclusion. [Current decisions](../inventory/comparison-review.csv) take precedence over earlier holds. The review used stored observations and targeted source transcriptions. The 322 geographic series kept their local axes. Eighteen batches reconsidered 1,551 other series by measurement family. Separate passes examined 87 annual means, 5 unit aliases, 147 age axes and 191 time axes.
 
-The review added 280 complete series to 26 new panels and existing comparisons. The other 2,023 retain study plots. This count includes legitimate single-study measurements, incompatible groups and observations with unresolved definitions. It does not measure missing literature.
+The review added 280 complete series to 26 new panels and existing comparisons. At that point 2,023 series remained separate. This count includes legitimate single-study measurements, incompatible groups and observations with unresolved definitions. It does not measure missing literature.
 
 - The 87 annual mean series use the published count per year over each reporting window. The compiler checks the inclusive year boundaries, quantity and time basis. Only equivalent population rate aliases with scale factor one enter the rate panels.
 - [Reviewed age bands](figure-ages.jsonl) preserve original coordinates, labels and units. The renderer uses half-open intervals for 106 digitized series. Of these, 51 joined comparisons. The 41 unresolved age series keep their original axes. Japan’s 2011–14 surveys use 1:4 and the 2018–22 surveys use 1:8.
 - [Reporting windows](time-windows.jsonl) distinguish calendar dates from reporting slots. Of 191 series, 173 have reviewed intervals and 23 joined comparisons. Incomplete windows and series with incompatible anchors remain separate. Calendar dates use an exclusive upper boundary. Four-week blocks use 52 reporting weeks per year. Early, middle and late month are ordinal slots.
 - Different dose bands retain distinct positions. The same applies to unknown and blank histories, combined virus types and unrecorded sex. Abbreviated ticks expand in the point readout. A study can contribute overlapping cohorts.
+
+### Original paper checks
+
+The [paper review](../inventory/paper-review.csv) records 143 targeted series from 32 papers in 11 batches. PDF page numbers refer to the local copies. The locator names the printed figure or table. The action records the decision at this pass. The comparison register gives current membership.
+
+- Thrupp Figure 4 adds 75 observations from four US annual curves. A reviewed `digitized_age` series uses the original approximate x coordinates. Dots have no interval lines because the paper does not establish the band edges. This leaves 2,019 study-only series overall.
+- Sampling began at one year in Dade County, six months in Guadalajara and two months in Venezuela. The three [age decisions](../schema/support_reviews.jsonl) apply to 13 records, including six related Venezuelan series in Tables 2 and 3. Printed labels and measured values are preserved.
+- Nicaragua’s two May 1960 counts cover May 1–14. Their final spans end at May 15 exclusive and remain flagged as partial. The study readout gives the reason for partial coverage.
+- Missing antibody thresholds, unclear denominators and discrepancies between counts and printed percentages remain visible in the review. No values were imputed or recomputed.
 
 [The membership file](comparison-series.jsonl) assigns each complete series to a panel and cohort and maps positions in original point order. The panel key records the axis, measure, endpoint and time basis. [The compiler](comparisons.py) checks units, supports, category membership and study counts. Its signature covers the original plot, rows, measures, panel, cohort and reviewed positions. Review these together when the data change. The register test checks that every decision matches the compiled result. New pages also need an index entry in `comparisonGroups` in [clouds.js](clouds.js).
 
