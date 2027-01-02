@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-from report_comparisons import validate
+from comparisons import validate
 
 REGISTER = Path(__file__).with_name("surveillance-plans.jsonl")
 TABLE = "virological_surveillance_and_shedding"

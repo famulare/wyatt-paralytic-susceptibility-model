@@ -39,24 +39,16 @@ def check(page):
     expect(page.locator(".report").first).to_be_visible()
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
 
-    # Source rates, ambiguous dates, log zeros, signed differences and zero counts.
-    for key, expected in (("cr_5e9662cf4507e667_23", 90), ("cr_02ca8dc86aabf11e_57", 0),
-                          ("cr_6f14838d5cf56cd5_11", 1), ("cr_1ce4be3805adc925_10", 10),
-                          ("cr_1eae6fb583442614_12", 3), ("cr_e4befd11cbe72d23_7", 2)):
-        href, title, n = page.evaluate("""id => {
-            const r = reports.find(r => r.id === id);
-            return [reportLink(r), r.title, r.values.length];
-        }""", key)
-        page.goto(URL + href)
-        expect(page.locator("#reports h3")).to_have_text(title)
-        expect(page.locator("#reports .observations b")).to_have_count(n)
-        expect(page.locator("#reports .rail")).to_have_count(expected)
-        if key in ("cr_6f14838d5cf56cd5_11", "cr_1ce4be3805adc925_10"):
-            expect(page.locator("#reports .plotUnit")).to_contain_text("log2")
-        if key == "cr_1eae6fb583442614_12":
-            x = page.locator("#reports .rail i").evaluate_all("dots => dots.map(d => parseFloat(d.style.left))")
-            assert x[0] > x[1] > x[2]
-        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    # Verify log2 reciprocal titer rail plot and originalPlans search.
+    href, title, n = page.evaluate("""id => {
+        const r = reports.find(r => r.id === id);
+        return [reportLink(r), r.title, r.values.length];
+    }""", "original-19b4a556ee85c1c2")
+    page.goto(URL + href)
+    expect(page.locator("#reports h3")).to_have_text(title)
+    expect(page.locator("#reports .observations b")).to_have_count(n)
+    expect(page.locator("#reports .plotUnit")).to_contain_text("log2")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
 
     page.goto(URL + "#source-views")
     expect(page.locator("h1")).to_have_text("Source figures and case records")
@@ -211,14 +203,8 @@ def check(page):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
 
     page.goto(URL + "#compare")
-    non_supp = page.evaluate("Object.values(cloudPages).filter(p => !p.supplemental).length")
     total_pages = page.evaluate("Object.keys(cloudPages).length")
-    expect(page.locator(".comparisonIndex a")).to_have_count(non_supp)
-    if total_pages > non_supp:
-        page.locator("#toggleSupp").tap()
-        expect(page.locator(".comparisonIndex a")).to_have_count(total_pages)
-        page.locator("#toggleSupp").tap()
-        expect(page.locator(".comparisonIndex a")).to_have_count(non_supp)
+    expect(page.locator(".comparisonIndex a")).to_have_count(total_pages)
     for name in page.evaluate("Object.keys(data.comparisons.pages)"):
         page.goto(URL + "#compare/" + name)
         expect(page.locator("h1")).to_have_text(page.evaluate("cloudPages['" + name + "'].title"))
@@ -343,7 +329,7 @@ def check(page):
     page.locator(f"clinical-marks a[href='{href}']").tap()
     expect(page).to_have_url(URL + href)
     # A comparison point opens its exact reported row, even in a long study.
-    href = page.evaluate("""() => cloudLink(reportRows.find(r => r.p.points.length > 1).p, 1)""")
+    href = page.evaluate("""() => cloudLink(reportRows.find(r => !r.p.flagship && !r.p.view && r.p.points.length > 1).p, 1)""")
     page.goto(URL + href)
     expect(page.locator(".cloudGrid .target")).to_have_count(1)
     page.locator(".cloudRead a").tap()
@@ -351,11 +337,6 @@ def check(page):
     expect(page.locator("#reports .pickedReport a")).to_have_attribute("href", href)
     page.locator("#reports .pickedReport a").tap()
     expect(page).to_have_url(URL + href)
-    expect(page.locator(".cloudGrid .target")).to_have_count(1)
-
-    berlin = page.evaluate("""() => cloudLink(reportRows.find(r => r.p.cloud.cohort === 'west-berlin-table-4').p, 0)""")
-    page.goto(URL + berlin)
-    expect(page.locator(".cloudGrid .selected")).to_have_count(14)
     expect(page.locator(".cloudGrid .target")).to_have_count(1)
 
     page.goto(URL + "#compare/annual")
@@ -508,7 +489,7 @@ def check_desktop(page):
         "#compare/incidence": "Annual polio incidence by age",
         "#compare/titer-age": "Antibody titers by age",
         "#source-views": "Source figures and case records",
-        "#reports": "Reported observations",
+        "#reports": "Table & case summaries",
     }
     page.goto(URL + "#home")
     wait_ready(page)
@@ -516,11 +497,14 @@ def check_desktop(page):
         page.goto(URL + route)
         expect(page.locator("h1")).to_contain_text(heading)
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), route
-    page.goto(URL + "#study/de_west_berlin_1960_cox")
+    page.goto(URL + "#study/fr_national_1954_1961_wpv/report/cr_5e9662cf4507e667_23")
+    expect(page.locator("#reports")).to_contain_text("not available")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.goto(URL + "#study/fr_national_1954_1961_wpv")
     expect(page.locator("#reportFilterInput")).to_be_visible()
     expect(page.locator("#reportSelect")).to_be_visible()
     active_before = page.locator("#reportSelect").input_value()
-    page.locator("#reportFilterInput").fill("Kochs")
+    page.locator("#reportFilterInput").fill("1956")
     real_opts = page.locator('#reportSelect option:not([value=""])')
     assert real_opts.count() >= 1
     first_match = real_opts.first.get_attribute("value")

@@ -5,6 +5,8 @@ import math
 import re
 from collections import defaultdict
 
+from series_rules import is_converted_rate
+
 ENDEMICITY_ORDER = [
     ("virgin_soil", "Virgin soil"),
     ("hyperendemic", "Hyperendemic"),
@@ -173,9 +175,9 @@ def _fmt_exact(v):
     return f"{v:.5g}"
 
 
-def _resolve_origin(mv_origin, value_prov):
-    if mv_origin and mv_origin != "unresolved":
-        return mv_origin
+def _resolve_origin(row, value_prov):
+    if row is not None and is_converted_rate(row, "reported_rate_per_100k"):
+        return "converted"
     if value_prov and value_prov != "unresolved":
         return value_prov
     return "unresolved"
@@ -228,16 +230,10 @@ def _build_outbreak_par(db, studies, eu_to_slug, items, panels, pages):
                s.geography, s.setting_type, s.viral_regime, s.dominant_serotypes,
                s.endemicity_class, s.year_start, s.year_end,
                eu.unit_type,
-               mc.lower_yr, mc.upper_exclusive_yr, mc.age_kind,
-               mv.origin AS mv_origin
+               c.age_lower_yr AS lower_yr, c.age_upper_exclusive_yr AS upper_exclusive_yr, c.age_kind
         FROM human_clinical_rates c
         JOIN study_settings s ON s.setting_id = c.setting_id
         JOIN evidence_units eu ON eu.evidence_unit_id = c.evidence_unit_id
-        LEFT JOIN measurement_context mc
-          ON mc.source_table = 'human_clinical_rates' AND mc.row_key = c.obs_id
-        LEFT JOIN measurement_value mv
-          ON mv.source_table = 'human_clinical_rates' AND mv.row_key = c.obs_id
-          AND mv.field = 'reported_rate_per_100k'
         WHERE c.is_primary_extract = 'TRUE'
           AND c.denominator_type IN ('resident_population', 'birth_cohort_or_eligible_pop')
           AND c.clinical_endpoint IN (
@@ -258,7 +254,7 @@ def _build_outbreak_par(db, studies, eu_to_slug, items, panels, pages):
               OR (c.cases_n IS NOT NULL AND c.denominator_value IS NOT NULL AND c.denominator_value > 0)
           )
         ORDER BY c.evidence_unit_id, c.source_id, c.setting_id, c.clinical_endpoint,
-                 COALESCE(mc.lower_yr, c.age_min_yr, -1), c.obs_id
+                 COALESCE(c.age_lower_yr, c.age_min_yr, -1), c.obs_id
     """
     age_groups = defaultdict(list)
     seen_all_age = {}
@@ -269,7 +265,7 @@ def _build_outbreak_par(db, studies, eu_to_slug, items, panels, pages):
             continue
         if r["reported_rate_per_100k"] is not None:
             val = float(r["reported_rate_per_100k"])
-            origin = _resolve_origin(r["mv_origin"], r["value_provenance"])
+            origin = _resolve_origin(dict(r), r["value_provenance"])
         elif r["reported_pct"] is not None:
             val = float(r["reported_pct"]) * 1000.0
             origin = "converted"
@@ -307,7 +303,7 @@ def _build_outbreak_par(db, studies, eu_to_slug, items, panels, pages):
 
         if lo is None:
             continue
-        # Fix inclusive integer fallback when measurement_context lacks exclusive hi.
+        # Fix inclusive integer fallback when age_lower_yr is NULL.
         if r["lower_yr"] is None and hi is not None:
             m_inc = re.match(r"^(\d+)\s*[-–]\s*(\d+)\s*(?:yr|yrs|years)?$", age_raw, re.I)
             if m_inc and float(m_inc.group(2)) == hi:

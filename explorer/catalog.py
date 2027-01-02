@@ -7,8 +7,8 @@ from base64 import b64encode
 from collections import defaultdict
 from pathlib import Path
 
-from report_comparisons import reported_observations
 from graphics import compile_graphics
+from series_rules import assign_series_rules, field_origin, load_rules
 
 
 def _tok(pattern):
@@ -46,12 +46,12 @@ def normalize_serotypes(values):
 
 # The first field identifies the record. Empty projections are citation-only.
 FIELDS = {
-    "human_clinical_rates": "obs_id age_label_raw clinical_endpoint sex_stratum cases_n deaths_n denominator_type denominator_value reported_pct case_share_pct reported_rate_per_100k serotype_stratum vapp_exposure_class dose_stratum obs_year_start obs_year_end partition_axis parent_obs_id value_provenance notes",
-    "human_serology": "sero_id age_label_raw metric_type serotype_tested n_event n_tested reported_pct gmt cutoff_titer subcohort_label obs_year_start obs_year_end timing_relative_to_outbreak value_provenance",
-    "human_cofactors_and_ve": "exp_id cofactor_domain stratum_label clinical_endpoint contrast_design cases_exposed n_exposed_or_controls cases_unexposed n_unexposed_or_controls reported_effect_measure reported_effect_value ci95_lo ci95_hi age_min_yr age_max_yr serotype_stratum obs_year_start obs_year_end value_provenance",
+    "human_clinical_rates": "obs_id age_label_raw clinical_endpoint sex_stratum cases_n deaths_n denominator_type denominator_value reported_pct case_share_pct reported_rate_per_100k serotype_stratum vapp_exposure_class dose_stratum obs_year_start obs_year_end partition_axis parent_obs_id time_basis value_provenance notes",
+    "human_serology": "sero_id age_label_raw metric_type serotype_tested n_event n_tested reported_pct gmt cutoff_titer subcohort_label obs_year_start obs_year_end timing_relative_to_outbreak time_basis value_provenance",
+    "human_cofactors_and_ve": "exp_id cofactor_domain stratum_label clinical_endpoint contrast_design cases_exposed n_exposed_or_controls cases_unexposed n_unexposed_or_controls reported_effect_measure reported_effect_value ci95_lo ci95_hi age_min_yr age_max_yr serotype_stratum obs_year_start obs_year_end time_basis value_provenance",
     "case_line_lists": "case_id age_label_raw age_yr sex_stratum clinical_endpoint residual_outcome vapp_exposure_class",
-    "digitized_figure_points": "fig_pt_id series_label x_label_raw x_variable x_value x_unit x_scale y_variable y_scale y_value y_unit y_lower y_upper figure_class figure_id panel_id point_order representation_type value_provenance",
-    "virological_surveillance_and_shedding": "viro_id metric_type age_label_raw specimen_type n_positive n_tested reported_pct shedding_duration_days obs_year_start obs_year_end value_provenance",
+    "digitized_figure_points": "fig_pt_id series_label x_label_raw x_variable x_value x_unit x_scale y_variable y_scale y_value y_unit y_lower y_upper figure_class figure_id panel_id point_order representation_type grid_cell_category value_provenance",
+    "virological_surveillance_and_shedding": "viro_id metric_type age_label_raw specimen_type n_positive n_tested reported_pct shedding_duration_days obs_year_start obs_year_end time_basis value_provenance",
     "animal_and_molecular_phenotypes": "",
     "vaccine_formulations": "",
 }
@@ -136,26 +136,17 @@ def compile_catalog(db, data, *, audit=None):
     blocks = defaultdict(list)
     terms = defaultdict(set)
     fields = {}
-    origins = defaultdict(dict)
-    for (
-        table,
-        key,
-        field,
-        origin,
-    ) in db.execute("""SELECT source_table,row_key,field,origin FROM measurement_value
-      WHERE source_table IN ('human_clinical_rates','human_serology') ORDER BY source_table,row_key,field"""):
-        origins[table, key][field] = origin
-    cells = {
-        key: category if category is not None else value
-        for key, category, value in db.execute(
-            "SELECT figure_key,category,percent FROM figure_grid_cell"
-        )
+    rules = load_rules()
+    rule_map = assign_series_rules(db)
+    numeric_fields = {
+        "human_clinical_rates": ("cases_n", "deaths_n", "denominator_value", "reported_pct", "case_share_pct", "reported_rate_per_100k"),
+        "human_serology": ("n_event", "n_tested", "reported_pct", "gmt"),
     }
     for table, columns in FIELDS.items():
         fields[table] = (
             columns.split() + ["setting_id", "locator", "is_primary_extract"] if columns else []
         )
-        if table in ("human_clinical_rates", "human_serology"):
+        if table in numeric_fields:
             fields[table].insert(-3, "origins")
         if table == "digitized_figure_points":
             fields[table].insert(1, "cell_result")
@@ -183,8 +174,23 @@ def compile_catalog(db, data, *, audit=None):
             if columns:
                 assert r["setting_id"] in link["places"], (table, r[order])
                 row = dict(r)
-                row["origins"] = origins.get((table, r[order]))
-                row["cell_result"] = cells.get(r[order])
+                if table in numeric_fields:
+                    row["row_key"] = row[order]
+                    row["series_rule"] = rule_map.get((table, row[order]))
+                    sparse = {}
+                    for nf in numeric_fields[table]:
+                        if row.get(nf) is None:
+                            continue
+                        fo = field_origin(rules, row, nf)
+                        if fo in ("encoded_dash", "unresolved", "converted"):
+                            sparse[nf] = fo
+                    row["origins"] = sparse or None
+                if table == "digitized_figure_points":
+                    row["cell_result"] = (
+                        r["grid_cell_category"]
+                        if r["grid_cell_category"] is not None
+                        else (r["y_value"] if r["representation_type"] == "heatmap_cell" else None)
+                    )
                 blocks[slug].append([source, table, tags, [row[k] for k in fields[table]]])
     for (slug, source, tag), words in terms.items():
         studies[slug]["links"][source].setdefault("terms", {})[tag] = " ".join(sorted(words))
@@ -215,5 +221,4 @@ def compile_catalog(db, data, *, audit=None):
         topics={k: {a: b for a, b in v.items() if a != "match"} for k, v in TOPICS.items()},
         fields=fields,
     )
-    data["reports"] = reported_observations(db, studies)
     return compile_graphics(db, data, blocks, fields, audit=audit)

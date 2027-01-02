@@ -10,7 +10,6 @@ from contextlib import closing
 
 from build import OUT, extract
 from reviewed import REVIEW, coordinates
-from readout_coverage import classify
 from clouds import compatible_cutoff
 
 
@@ -32,28 +31,73 @@ class Prototype(unittest.TestCase):
                     self.assertIn(view["source"], self.data["studies"][k]["links"])
                     self.assertRegex(view["id"], r"^[A-Za-z0-9_.-]+$")
 
-    def test_report_comparisons(self):
-        from report_comparisons import validate
+    def test_v3_kernel_explorer_features(self):
+        from comparisons import validate
+
         panels = self.data["comparisons"]["panels"]
-        compared = [r for r in self.data["reports"] if "cloud" in r]
+        compared = [p for p in self.data["originalPlans"] if "cloud" in p]
         self.assertTrue(compared)
-        for r in compared:
-            link = r["cloud"]
-            if "Printed annual total of West Berlin" in r["title"]:
-                self.assertEqual(link["cohort"], "west-berlin-table-4")
-                self.assertIn(r["values"][0][0], link["label"])
-            else:
-                self.assertEqual(link["cohort"], r["id"])
-            self.assertEqual(len(link.get("positions", link.get("bands"))), len(r["values"]))
+        for p in compared:
+            link = p["cloud"]
+            self.assertEqual(link["cohort"], p["id"])
+            self.assertEqual(len(link.get("positions", link.get("bands"))), len(p["values"]))
             self.assertIn(link["panel"], panels)
-        r = dict(id="test", unit="percent", values=[["0–4", "12"], ["5+", "13"]])
+        sample = dict(id="test", unit="percent", values=[["0–4", "12"], ["5+", "13"]])
         panel = dict(x="age", unit="percent")
-        validate(r, panel, [[0, 5], [5, None]])
+        validate(sample, panel, [[0, 5], [5, None]])
         for pos in [[[0, 5]], [[0, 5], [0, 5]], [[0, 0], [5, None]]]:
             with self.assertRaises(ValueError):
-                validate(r, panel, pos)
+                validate(sample, panel, pos)
         with self.assertRaises(ValueError):
-            validate(dict(r, unit="count"), panel, [[0, 5], [5, None]])
+            validate(dict(sample, unit="count"), panel, [[0, 5], [5, None]])
+
+        # All three heatmap matrices compile directly from digitized_figure_points.
+        matrices = {
+            p["source"]: p
+            for s in self.data["studies"].values()
+            for p in s.get("plots", [])
+            if p.get("marks") == "matrix"
+        }
+        self.assertEqual(
+            set(matrices),
+            {
+                "al_qassimi_2024_yemen_cvdpv2",
+                "shulman_2014_israel_silent_wpv1_jid",
+                "grassly_2006_india_science",
+            },
+        )
+        for src, (nr, nc, ncat) in {
+            "al_qassimi_2024_yemen_cvdpv2": (3, 18, 9),
+            "shulman_2014_israel_silent_wpv1_jid": (86, 70, 7),
+            "grassly_2006_india_science": (19, 117, 0),
+        }.items():
+            m = matrices[src]
+            self.assertEqual((len(m["rows"]), len(m["columns"]), len(m["results"])), (nr, nc, nr * nc))
+            self.assertEqual(len(m["categories"]), ncat)
+
+        # Ivanova 2018 figure-to-clinical cross-links via native linked_obs_id FK.
+        also_plots = [
+            p
+            for s in self.data["studies"].values()
+            for p in s.get("plots", [])
+            if p.get("source") == "ivanova_2018_russia_vapp_ijid" and "also" in p
+        ]
+        self.assertEqual(len(also_plots), 2)
+        self.assertEqual(sum(len(p["also"]) for p in also_plots), 40)
+
+        # #compare/titer-age separates positives-only surveys from all-children pre-vax GMTs.
+        titer_plots = [
+            (k, p)
+            for k, s in self.data["studies"].items()
+            for p in s.get("plots", [])
+            if p.get("cloud", {}).get("page") == "titer-age"
+        ]
+        for sero in ("pv1", "pv2", "pv3"):
+            self.assertTrue(any(p["cloud"]["panel"] == f"age_gmt_{sero}_survey" for _, p in titer_plots))
+            all_studies = {
+                k for k, p in titer_plots if p["cloud"]["panel"] == f"age_gmt_{sero}_all_children"
+            }
+            self.assertTrue({"co_andes_1958_cox", "ni_managua_1958_1960_cox"} <= all_studies)
 
     def test_hunan_calendar_boundary(self):
         plots = self.data["studies"]["cn_national_1989_1995_wpv"]["plots"]
@@ -86,39 +130,6 @@ class Prototype(unittest.TestCase):
         self.assertIn("paralytic", last["title"])
         self.assertEqual([a for a, _ in last["values"]][-3:], ["20-24", "25-29", "30+"])
         self.assertIn("all notified", ages["PDF 42, Table 13, 1956"]["title"])
-
-    def test_clinical_supplement(self):
-        reports = self.data["reports"]
-        by_id = {r["id"]: r for r in reports}
-        self.assertEqual(len(reports), len(by_id))
-        self.assertTrue(any(r["plot"] for r in reports))
-        for r in reports:
-            self.assertIn(r["source"], self.data["studies"][r["study"]]["links"])
-            expected, reason = classify(r)
-            self.assertEqual(r["plot"], expected, (r["id"], reason))
-            if r["plot"]:
-                self.assertTrue(r["unit"])
-                self.assertGreater(len(r["values"]), 1)
-        self.assertTrue(by_id["cr_5e9662cf4507e667_23"]["plot"])  # French departments
-        self.assertTrue(any(r["plot"] and r["unit"] == "count" and
-                            all(float(v) == 0 for _, v in r["values"]) for r in reports))
-        db_path = OUT.parent / "polio_atlas.sqlite"
-        with closing(sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)) as conn:
-            conn.row_factory = sqlite3.Row
-            seen = set()
-            for row in conn.execute("SELECT * FROM clinical_additions ORDER BY series_id, point_order"):
-                sid = row["series_id"]
-                seen.add(sid)
-                r = by_id[sid]
-                self.assertEqual(r["source"], row["source_id"])
-                self.assertEqual(r["pages"], row["pdf_pages"])
-                self.assertEqual(r["locator"], row["locator"])
-                if row["origin"] == "context":
-                    self.assertEqual(r["values"], [])
-                else:
-                    point = r["values"][int(row["point_order"]) - 1]
-                    self.assertEqual(point, [row["category"], row["value_text"]])
-        self.assertEqual(seen, by_id.keys())
 
     def test_scope(self):
         self.assertEqual(len(self.index), len(self.rows))
@@ -312,8 +323,8 @@ class Prototype(unittest.TestCase):
             coordinates("category", ["A", "A"], [{}, {}])
         with self.assertRaises(ValueError):
             coordinates("year", [], [{"obs_year_start": 1951, "obs_year_end": 1953}])
-        infant = dict(lower_yr=0, upper_exclusive_yr=1, age_label_raw="<1")
-        older = dict(lower_yr=0.5, upper_exclusive_yr=1, age_label_raw="6–11 mo")
+        infant = dict(age_lower_yr=0, age_upper_exclusive_yr=1, age_label_raw="<1")
+        older = dict(age_lower_yr=0.5, age_upper_exclusive_yr=1, age_label_raw="6–11 mo")
         with self.assertRaises(ValueError):
             coordinates("age", [], [infant, older])
         self.assertEqual(coordinates("age", [], [older]), [(0.5, "6–11 mo")])

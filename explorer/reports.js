@@ -1,5 +1,5 @@
 // Original labels and numeric strings remain visible even when axes are shared.
-const reports = data.reports.concat(data.originalPlans);
+const reports = data.originalPlans || [];
 const reportLink = (r) => "#study/" + enc(r.study) + "/report/" + enc(r.id);
 // Signed differences are stored as magnitudes with an explicit direction label.
 // Only use that convention where the report declares it.
@@ -65,23 +65,30 @@ function reportBody(r, selected) {
 }
 function studyReports(k, key, point) {
   const rows = reports.filter(r => r.study === k);
+  if (key && !rows.some(r => r.id === key)) {
+    return `<section class="section" id="reports">
+      <h2>Table & case summaries</h2>
+      <p class="note">Report <code>${esc(key)}</code> is not available in the Atlas v3.0 kernel.</p>
+      <div class="links"><a href="#study/${enc(k)}">Back to study</a>
+      <a href="#reports">All table & case summaries</a></div></section>`;
+  }
   if (!rows.length) return "";
   const active = rows.find(r => r.id === key) || rows[0];
   const filterBar = rows.length > 40
-    ? `<div class="reportFilter"><input type="search" id="reportFilterInput" data-study="${esc(k)}" placeholder="Filter ${rows.length} reported observations…" aria-label="Filter reported observations in this study"></div>`
+    ? `<div class="reportFilter"><input type="search" id="reportFilterInput" data-study="${esc(k)}" placeholder="Filter ${rows.length} table & case summaries…" aria-label="Filter table and case summaries in this study"></div>`
     : "";
   const selectRows = rows.slice(0, 80);
   if (!selectRows.includes(active)) selectRows.unshift(active);
   return `<section class="section" id="reports">
-    <h2>Reported observations</h2>
+    <h2>Table & case summaries</h2>
     ${filterBar}
-    ${rows.length > 1 ? `<select aria-label="Reported observation" id="reportSelect" data-study="${esc(k)}" data-active="${esc(reportLink(active))}">${selectRows.map((r,i) =>
+    ${rows.length > 1 ? `<select aria-label="Table or case summary" id="reportSelect" data-study="${esc(k)}" data-active="${esc(reportLink(active))}">${selectRows.map((r,i) =>
       `<option value="${esc(reportLink(r))}" ${r === active ? "selected" : ""}>${i+1}. ${esc(r.title)} · ${esc(papers[r.source].authors_year)}</option>`
     ).join("")}</select>` : ""}
     ${reportBody(active, key === active.id && active.values[point - 1] ? point - 1 : undefined)}
     <div class="links"><a href="${esc(reportLink(active))}">Direct link</a>
     ${rows.length > 1 ? `<a href="#reports//1/${enc(k)}">Browse all ${rows.length} in this study →</a>` : ""}
-    <a href="#reports">All reported observations</a></div></section>`;
+    <a href="#reports">All table & case summaries</a></div></section>`;
 }
 document.addEventListener("input", e => {
   if (e.target.id !== "reportFilterInput") return;
@@ -119,11 +126,11 @@ function matchingReports(q, study) {
 }
 function reportPage(q, index, study) {
   const rows = matchingReports(q, study);
-  return crumb("Reported observations") + `<h1>Reported observations</h1>
+  return crumb("Table & case summaries") + `<h1>Table & case summaries</h1>
     <p class="intro">${study
         ? `<a href="#study/${enc(study)}">${esc(studies[study].info[0])}</a> · <a href="#reports">All studies</a>`
-        : "Additional figures, individual values and clinical descriptions from the original papers."}</p>
-    <form id="reportSearch" data-study="${esc(study || "")}"><input aria-label="Search reported observations" type="search" placeholder="Measure, place or author" value="${esc(q)}"><button>Search</button></form>
+        : "Curated within-source tables, individual case series, and paired serology summaries from the Atlas kernel."}</p>
+    <form id="reportSearch" data-study="${esc(study || "")}"><input aria-label="Search table and case summaries" type="search" placeholder="Measure, place or author" value="${esc(q)}"><button>Search</button></form>
     <p>${rows.length.toLocaleString("en-US")} results · ${rows.filter(r => r.plot).length.toLocaleString("en-US")} figures</p>`
     + list(rows, r => `<section class="section report">${reportBody(r)}
       <a href="${reportLink(r)}">View in study →</a></section>`,

@@ -33,7 +33,7 @@ function sourceViewDirectory() {
   const rows = Object.keys(studies).flatMap(sourceViews);
   return crumb("Source figures and case records") +
     `<h1>Source figures and case records</h1><p class="intro">Explore the original figure markings, individual records and comparisons within a paper.</p>
-     <div class="links"><a href="#figures">All figures</a><a href="#reports">Reported observations</a></div>` +
+     <div class="links"><a href="#figures">All figures</a><a href="#reports">Table & case summaries</a></div>` +
     [["Source figures", r => r.kind === "clinical"],
      ["Clinical contrasts", r => r.kind === "cases" && r.view.kind !== "records"],
      ["Case records", r => r.view.kind === "records"]].map(([title, matches]) => {

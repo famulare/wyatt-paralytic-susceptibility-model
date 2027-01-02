@@ -257,7 +257,7 @@ function cloudLink(p, i) {
   return "#compare/" + cloudFor(p) + "/" + p.id + "/" + (i + 1);
 }
 // Mirror each reviewed report without changing the order of its source points.
-const reportRows = data.reports.concat(data.originalPlans, data.sourceComparisons, data.flagshipComparisons || []).filter(r => r.cloud).map(r => ({
+const reportRows = (data.originalPlans || []).concat(data.sourceComparisons || [], data.flagshipComparisons || []).filter(r => r.cloud).map(r => ({
   k: r.study,
   p: {
     ...r, report: true,
@@ -307,25 +307,15 @@ function cloudCounts(rows) {
   const n = new Set(rows.map((r) => r.k)).size;
   return n + (n === 1 ? " study" : " studies") + " · " + rows.length + " series";
 }
-let showSupplementalPages = false;
 function comparisonIndex() {
   lastCloudPage = "";
-  const nSupp = Object.values(cloudPages).filter((p) => p.supplemental).length;
   return (
     crumb("Across studies") +
     `<h1>Compare studies</h1><p class="intro">Tap a dot to trace a series back to its study. Reports can overlap, and one study can contribute many series.</p>` +
-    (nSupp ? `<p class="cloudTools"><label class="suppToggle"><input type="checkbox" id="toggleSupp"${showSupplementalPages ? " checked" : ""}> Show sparse supplemental panels (${nSupp} pages from extracted readouts)</label></p>` : "") +
     `<div id="compareGroupsHost">${comparisonGroups()}</div>` +
     `<div class="links"><a href="#figures">All figures</a><a href="#series">Browse individual plots</a></div>`
   );
 }
-document.addEventListener("change", (e) => {
-  if (e.target.id === "toggleSupp") {
-    showSupplementalPages = e.target.checked;
-    const host = document.getElementById("compareGroupsHost");
-    if (host) host.innerHTML = comparisonGroups();
-  }
-});
 function comparisonGroups() {
   const groups = [
     ["Flagship analyses", []],
@@ -339,7 +329,6 @@ function comparisonGroups() {
   ];
   for (const [name, page] of Object.entries(cloudPages)) {
     if (!page.group) continue;
-    if (page.supplemental && !showSupplementalPages) continue;
     let group = groups.find(([title]) => title === page.group);
     if (!group) groups.push(group = [page.group, []]);
     group[1].push(name);
@@ -354,7 +343,7 @@ function comparisonGroups() {
 function cloudEntries(topic, names = Object.keys(cloudPages)) {
   return names
     .map((name) => [name, cloudPages[name]])
-    .filter(([, v]) => !topic || ((!v.supplemental || showSupplementalPages) && (v.topic === topic || v.related?.includes(topic))))
+    .filter(([, v]) => !topic || (v.topic === topic || v.related?.includes(topic)))
     .map(
       ([name, v]) =>
         `<a class="entry" href="#compare/${esc(name)}"><span>${esc(v.title)}<small>${cloudCounts(cloudRows(name))}</small></span></a>`,

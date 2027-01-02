@@ -5,7 +5,7 @@ from decimal import Decimal
 import json
 from pathlib import Path
 
-from report_comparisons import validate
+from comparisons import validate
 
 HERE = Path(__file__).parent
 REGISTER = HERE / "source-comparisons.jsonl"

@@ -12,10 +12,10 @@ import source_comparisons
 import contrast_reports
 import case_details
 import surveillance_reports
-from readout_coverage import classify
 from original_plans import compile_plans
 from catalog import compile_catalog
 from graphics import write_inventory
+from series_rules import assign_series_rules, format_interval
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -65,7 +65,7 @@ TYPES = {
 }
 
 
-def project(row):
+def project(row, thrupp_totals):
     rule, field = row["series_rule"], row["field"]
     study = {"fox_by_type": "fox", "winston_serology": "winston"}.get(rule, rule)
     extra = json.loads(row["extra_json"])
@@ -76,7 +76,10 @@ def project(row):
     group = ""
     value = float(row["stored_value"])
     unit = "%"
-    base = row["denominator_size"]
+    base = (
+        f"{int(row['n_tested']):,}" if row.get("n_tested") is not None
+        else (f"{int(row['denominator_value']):,}" if row.get("denominator_value") is not None else "")
+    )
     why = "Printed in the source table"
     if rule in ("peart", "winston"):
         assert (
@@ -88,21 +91,23 @@ def project(row):
         base = f"{row['cases_n']} cases / {int(row['denominator_value']):,} residents"
         if rule == "peart":
             why = "Calculated from cases divided by residents × 100"
-            if row["published_value"] is not None:
-                why += f" · Printed {row['published_value']}%"
+            if extra.get("printed_case_pct_table_ii") is not None:
+                why += f" · Printed {extra['printed_case_pct_table_ii']}%"
             if row["row_key"] == "peart_t2_5plus":
                 total, label = True, "Ages 5+ (subtotal)"
         elif total:
             unit = " cases"
             why = "Printed counts only. No all-age rate was printed."
         else:
-            value = float(row["published_value"])
+            printed_1k = extra["printed_case_rate_per_1000"]
+            value = float(printed_1k)
             unit = " per 1,000"
             why = f"Printed per 1,000 · Atlas conversion {row['stored_value']} per 100,000"
     elif rule == "thrupp":
         panel = "paralytic" if row["clinical_endpoint"] == "paralytic_all" else "nonparalytic"
         group = str(row["obs_year_start"])
-        base = f"{int(base):,} cases · {extra['states_plus_dc']} states + DC"
+        tot = thrupp_totals[(row["obs_year_start"], row["clinical_endpoint"])]
+        base = f"{int(tot):,} cases · {extra['states_plus_dc']} states + DC"
     elif rule == "winston_serology":
         base = f"{row['n_event']} of {base} initially negative children"
     elif rule == "moscow":
@@ -117,7 +122,7 @@ def project(row):
         # Restrict to older associates. Index-child birth codes include assumed zeros.
         if extra["category"] != "Older household associates" or extra["is_mean_of_3_types"]:
             return
-        assert row["row_provenance"] == "printed_verbatim"
+        assert row["value_provenance"] == "printed_verbatim"
         group = TYPES[row["serotype_tested"]]
         panel = "fox" + str(extra["bleed_year"])
         label = str(extra["age_in_1953_raw"])
@@ -128,12 +133,14 @@ def project(row):
     if total and "subtotal" not in label:
         label = "All ages"
     if not total and row["age_kind"] == "open_upper":
-        label = f"{row['lower_yr']:g}+"
-    assert total or row["lower_yr"] is not None
+        label = f"{row['age_lower_yr']:g}+"
+    assert total or row["age_lower_yr"] is not None
     return pack(row, study, panel, group, label, value, unit, base, why, total)
 
 
 def pack(r, study, panel, group, label, value, unit, base, why, total):
+    lo = r["age_lower_yr"]
+    hi = r["age_upper_exclusive_yr"]
     return {
         "study": study,
         "panel": panel,
@@ -144,20 +151,20 @@ def pack(r, study, panel, group, label, value, unit, base, why, total):
         "base": base,
         "why": why,
         "total": total,
-        "lo": r["lower_yr"],
-        "hi": r["upper_exclusive_yr"],
+        "lo": lo,
+        "hi": hi,
         "key": r["row_key"],
         "field": r["field"],
         "source": r["source_id"],
         "eu": r["evidence_unit_id"],
         "locator": r["locator"],
         "raw": r["age_label_raw"],
-        "interval": r["interval_years"],
+        "interval": format_interval(lo, hi, r["age_kind"]),
         "note": r["notes"],
         "primary": r["is_primary_extract"],
         "table": r["source_table"],
         "setting": r["setting_id"],
-        "origin": r["row_provenance"],
+        "origin": r["value_provenance"],
     }
 
 
@@ -234,28 +241,39 @@ def support(r):
     if src in BANDS:
         lo, hi = BANDS[src][age]
         return lo, hi, f"[{lo}, {hi or '∞'})"
-    return r["lower_yr"], r["upper_exclusive_yr"], r["interval_years"]
+    return r["age_lower_yr"], r["age_upper_exclusive_yr"], format_interval(r["age_lower_yr"], r["age_upper_exclusive_yr"], r["age_kind"])
 
 
-def survey_points(db):
-    rows = db.execute("""SELECT c.*,s.*,'reported_pct' AS field FROM measurement_context c
-        JOIN human_serology s ON c.row_key=s.sero_id AND c.source_id=s.source_id
-            AND c.evidence_unit_id=s.evidence_unit_id
-        WHERE c.source_table='human_serology' AND s.metric_type='seropositive_prevalence'
-        AND s.serotype_tested IN ('PV1','PV2','PV3') AND (
-            (c.series_rule='miranda' AND s.locator='p.134,Tab.3 (PDF p.2)') OR
-            (c.series_rule='insa' AND s.subcohort_label LIKE '%, both' AND s.age_label_raw!='2-14') OR
-            (c.series_rule='xinjiang' AND s.age_label_raw LIKE '% age: %') OR
-            (s.source_id='es_ruiz_gomez_1992_mexico_sero' AND s.locator='p.172 Cuadro I' AND s.age_label_raw!='12-59 meses') OR
-            (s.source_id='khetsuriani_2013_tajikistan_serosurvey' AND s.subcohort_label='tj_2010_by_age'
-                AND s.age_label_raw IN ('1-4 yr','5-9 yr','10-14 yr')))
-        ORDER BY s.sero_id""")
+def _row_dict(raw, table, pk, rule_map):
+    d = dict(raw)
+    d["source_table"] = table
+    d["row_key"] = d[pk]
+    d["series_rule"] = rule_map.get((table, d[pk]))
+    return d
+
+
+def survey_points(db, rule_map):
+    raw_rows = db.execute("""SELECT *,'reported_pct' AS field FROM human_serology
+        WHERE metric_type='seropositive_prevalence' AND serotype_tested IN ('PV1','PV2','PV3')
+        ORDER BY sero_id""")
+    rows = []
+    for raw in raw_rows:
+        s = _row_dict(raw, "human_serology", "sero_id", rule_map)
+        sr = s["series_rule"]
+        if (
+            (sr == "miranda" and s["locator"] == "p.134,Tab.3 (PDF p.2)")
+            or (sr == "insa" and (s["subcohort_label"] or "").endswith(", both") and s["age_label_raw"] != "2-14")
+            or (sr == "xinjiang" and " age: " in (s["age_label_raw"] or ""))
+            or (s["source_id"] == "es_ruiz_gomez_1992_mexico_sero" and s["locator"] == "p.172 Cuadro I" and s["age_label_raw"] != "12-59 meses")
+            or (s["source_id"] == "khetsuriani_2013_tajikistan_serosurvey" and s["subcohort_label"] == "tj_2010_by_age" and s["age_label_raw"] in ("1-4 yr", "5-9 yr", "10-14 yr"))
+        ):
+            rows.append(s)
     for r in rows:
         lo, hi, interval = support(r)
         if hi is None or hi > 15:
             continue
         src = r["source_id"]
-        assert r["cutoff_titer"] == ">=1:8" and r["row_provenance"] == "printed_verbatim"
+        assert r["cutoff_titer"] == ">=1:8" and r["value_provenance"] == "printed_verbatim"
         assert r["is_primary_extract"] == "TRUE" and r["n_tested"] > 0
         study, group, pop = SURVEYS[src]
         extra = json.loads(r["extra_json"])
@@ -317,13 +335,12 @@ def outbreak_points(db, points):
             "value": value,
             "why": why,
         }
-    for r in db.execute("""SELECT c.*,r.*,'reported_rate_per_100k' AS field FROM measurement_context c
-        JOIN human_clinical_rates r ON c.row_key=r.obs_id AND c.source_id=r.source_id
-            AND c.evidence_unit_id=r.evidence_unit_id
-        WHERE c.source_table='human_clinical_rates' AND r.clinical_endpoint='paralytic_all'
-            AND r.denominator_type='resident_population' AND r.is_primary_extract='TRUE'
-            AND ((r.obs_id GLOB 'slater90_hadera_1988_*' AND r.age_min_yr IS NOT NULL)
-                OR r.obs_id GLOB 'luo13_t1_tot_age_*') ORDER BY r.obs_id"""):
+    for raw in db.execute("""SELECT *,'reported_rate_per_100k' AS field FROM human_clinical_rates
+        WHERE clinical_endpoint='paralytic_all'
+            AND denominator_type='resident_population' AND is_primary_extract='TRUE'
+            AND ((obs_id GLOB 'slater90_hadera_1988_*' AND age_min_yr IS NOT NULL)
+                OR obs_id GLOB 'luo13_t1_tot_age_*') ORDER BY obs_id"""):
+        r = dict(raw, source_table="human_clinical_rates", row_key=raw["obs_id"])
         lo, hi, interval = support(r)
         label = f"{lo}+" if hi is None else r["age_label_raw"].removesuffix(" yr").replace("-", "–")
         value = r["reported_rate_per_100k"]
@@ -381,13 +398,11 @@ def ratios(db):
         for study, group, prefix in spec["series"]:
             for suffix, (lo, hi, *subtotal) in spec["bands"].items():
                 key = prefix + suffix
-                r = db.execute(
-                    """SELECT c.*,r.*,? AS field FROM measurement_context c
-                JOIN human_clinical_rates r ON r.obs_id=c.row_key AND r.source_id=c.source_id
-                AND r.evidence_unit_id=c.evidence_unit_id AND r.setting_id=c.setting_id
-                WHERE c.source_table='human_clinical_rates' AND c.row_key=? AND c.source_id=?""",
+                raw = db.execute(
+                    "SELECT *,? AS field FROM human_clinical_rates WHERE obs_id=? AND source_id=?",
                     (spec["numerator"], key, spec["source"]),
                 ).fetchone()
+                r = dict(raw, source_table="human_clinical_rates", row_key=raw["obs_id"]) if raw else None
                 if (
                     not r
                     or r["is_primary_extract"] != "TRUE"
@@ -403,8 +418,8 @@ def ratios(db):
                 if months:
                     if r["age_label_raw"] != f"{lo}-{hi - 1} mo":
                         raise ValueError(f"Check monthly support for {key}")
-                elif r["lower_yr"] is not None:
-                    if (r["lower_yr"], r["upper_exclusive_yr"]) != (lo, hi):
+                elif r["age_lower_yr"] is not None:
+                    if (r["age_lower_yr"], r["age_upper_exclusive_yr"]) != (lo, hi):
                         raise ValueError(f"Check compiled age support for {key}")
                 elif r["age_min_yr"] != lo or (hi is not None and r["age_max_yr"] != hi - 1):
                     raise ValueError(f"Check age support for {key}")
@@ -431,27 +446,39 @@ def ratios(db):
 
 def extract(db, inventory=False, *, audit=None):
     db.row_factory = sqlite3.Row
+    rule_map = assign_series_rules(db)
+    thrupp_totals = {
+        (r["obs_year_start"], r["clinical_endpoint"]): r["cases_n"]
+        for r in db.execute(
+            """SELECT obs_year_start, clinical_endpoint, cases_n
+               FROM human_clinical_rates
+               WHERE source_id='thrupp_1959_us_1957'
+                 AND locator='p. 541 Table 3'
+                 AND age_kind='total'"""
+        )
+    }
     points = []
     for table, key in [("human_clinical_rates", "obs_id"), ("human_serology", "sero_id")]:
-        for r in db.execute(
-            f"""SELECT c.*,v.*,r.* FROM measurement_context c
-                JOIN measurement_value v USING(source_table,row_key)
-                JOIN {table} r ON r.{key}=c.row_key AND r.source_id=c.source_id
-                AND r.evidence_unit_id=c.evidence_unit_id
-                WHERE c.source_table=? AND c.series_rule IS NOT NULL ORDER BY c.row_key,v.field""",
-            (table,),
-        ):
-            if r["field"] in FIELDS.get(r["series_rule"], []):
-                p = project(r)
+        for raw in db.execute(f"SELECT * FROM {table} ORDER BY {key}"):
+            sr = rule_map.get((table, raw[key]))
+            if not sr:
+                continue
+            for field in FIELDS.get(sr, []):
+                if raw[field] is None:
+                    continue
+                r = _row_dict(raw, table, key, rule_map)
+                r["field"] = field
+                r["stored_value"] = str(raw[field])
+                p = project(r, thrupp_totals)
                 if p:
                     points.append(p)
 
     # Gelfand Table 5, 1956 block only. Its printed % refers to a different outcome.
-    for r in db.execute("""SELECT c.*,s.*, 'n_event' AS field FROM measurement_context c
-        JOIN human_serology s ON s.sero_id=c.row_key AND s.source_id=c.source_id
-        WHERE c.source_table='human_serology' AND c.source_id='gelfand_1959_louisiana_part4'
-        AND s.sero_id GLOB 'g59_t5_1956_*' ORDER BY s.sero_id"""):
-        assert r["row_provenance"] == "printed_verbatim" and r["n_tested"] > 0
+    for raw in db.execute("""SELECT *,'n_event' AS field FROM human_serology
+        WHERE source_id='gelfand_1959_louisiana_part4'
+        AND sero_id GLOB 'g59_t5_1956_*' ORDER BY sero_id"""):
+        r = _row_dict(raw, "human_serology", "sero_id", rule_map)
+        assert r["value_provenance"] == "printed_verbatim" and r["n_tested"] > 0
         group = "Immune" if "_imm_" in r["row_key"] else "Susceptible"
         label = {"child": "Under 15", "adult": "15+", "total": "All ages"}[r["row_key"].split("_")[-1]]
         points.append(
@@ -468,7 +495,7 @@ def extract(db, inventory=False, *, audit=None):
                 label == "All ages",
             )
         )
-    points.extend(survey_points(db))
+    points.extend(survey_points(db, rule_map))
     points.extend(outbreak_points(db, tuple(points)))
     # Legacy adapters handle source-specific transformations. A new extraction
     # matching an old SQL predicate must never silently join a figure.
@@ -498,8 +525,6 @@ def extract(db, inventory=False, *, audit=None):
         studies[slug] = {"info": info, "pubs": pubs}
     data = {"studies": studies, "points": points}
     counts = compile_catalog(db, data, audit=audit)
-    for report in data["reports"]:
-        report["plot"] = classify(report)[0]
     clinical_figures.compile_views(db, data)
     case_views.compile_views(db, data)
     compile_plans(db, data)

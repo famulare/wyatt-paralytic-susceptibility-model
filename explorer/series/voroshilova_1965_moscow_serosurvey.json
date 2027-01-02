@@ -82,11 +82,18 @@
       },
       "fields": {
         "reported_pct": {
-          "origin": "printed_nonzero"
+          "origin": "printed"
         },
         "gmt": {
           "origin": "printed",
           "unit": "reciprocal_titer"
+        }
+      },
+      "exceptions": {
+        "voroshilova_1965_moscow_serosurvey_sero_145": {
+          "reported_pct": {
+            "origin": "unresolved"
+          }
         }
       }
     }

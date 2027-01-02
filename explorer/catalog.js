@@ -207,7 +207,7 @@ function figures(index) {
   }
   return (
     crumb("Figures") +
-    `<h1>All figures</h1><p class="intro">${n.toLocaleString("en-US")} study series and ${Object.keys(pages).length + Object.keys(cloudPages).length} comparisons across ${data.coverage.studies} studies. <a href="#reports">More from the papers · ${reports.filter(r => r.plot).length.toLocaleString("en-US")} figures →</a></p>
+    `<h1>All figures</h1><p class="intro">${n.toLocaleString("en-US")} study series and ${Object.keys(pages).length + Object.keys(cloudPages).length} comparisons across ${data.coverage.studies} studies. <a href="#reports">Table & case summaries · ${reports.filter(r => r.plot).length.toLocaleString("en-US")} figures →</a></p>
  <h2>Across studies</h2><div class="comparisonIndex">${cloudEntries()}</div>
  ${figureForm()}<div class="links"><a href="#series">Browse study plots</a><a href="#source-views">Source figures and case records</a><a href="#coverage">Graphical coverage</a><a href="#charts">Study directory</a></div>
  <details class="comparisons"><summary>Browse by measurement</summary>${entries(topics)
@@ -229,7 +229,7 @@ function figures(index) {
 function landscape() {
   const groups = [...new Set(Object.values(topics).map((t) => t.group))];
   return `<div class="home"><div class="eyebrow">Historical evidence</div><h1>What did polio studies measure?</h1>
- ${searchForm()}<div class="links"><a href="#compare">Compare studies →</a><a href="#compare/incidence">Annual incidence by age</a><a href="#compare/antibodies">Antibodies by age</a></div><div class="links"><a href="#figures">All figures</a> <a href="#series">Browse plots</a> <a href="#reports">Reported observations</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
+ ${searchForm()}<div class="links"><a href="#compare">Compare studies →</a><a href="#compare/incidence">Annual incidence by age</a><a href="#compare/antibodies">Antibodies by age</a></div><div class="links"><a href="#figures">All figures</a> <a href="#series">Browse plots</a> <a href="#reports">Table & case summaries</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
  <div class="columns">${groups
    .map(
      (g) =>
@@ -355,7 +355,7 @@ function searchPage(q, idx, side) {
     crumb("Search") +
     `<h1>Search the collection</h1>${searchForm(q)}
  <p class="note">Search measurements, study settings and citations. Try ${searchLink("household")} or ${searchLink("Xinjiang")}.</p>
- ${extraMatches ? `<a href="#reports/${enc(q)}">Reported observations · ${extraMatches} →</a>` : ""}
+ ${extraMatches ? `<a href="#reports/${enc(q)}">Table & case summaries · ${extraMatches} →</a>` : ""}
  <div class="links">${(relevant.length ? relevant : [...tags]).map(topicLink).join("")}</div>` +
     [
       [false, "Studies", keys, (k) => studyItem(k)],
@@ -430,6 +430,7 @@ function record(row, k, block) {
         f !== "locator" &&
         f !== "setting_id" &&
         f !== "origins" &&
+        f !== "grid_cell_category" &&
         !(r.cell_result != null && ["y_value", "y_variable", "y_unit", "y_scale"].includes(f)),
     );
   const field = ([f, v]) => {

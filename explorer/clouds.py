@@ -3,6 +3,8 @@
 import json
 from pathlib import Path
 
+from series_rules import is_converted_rate
+
 REGISTER = Path(__file__).with_name("clouds.jsonl")
 RATES = {"clinical": "combined_clinical", "paralytic": "paralytic_all"}
 ANTIBODIES = {
@@ -22,7 +24,7 @@ def compatible_cutoff(axis, raw):
     return raw in {"1:4", ">=1:4", "≥1:4", ">=4", ">=1:4 (serum dil; 1:8 final mix)"}
 
 
-def compile_clouds(charts, blocks, fields, values):
+def compile_clouds(charts, blocks, fields):
     index = {p["id"]: (k, p) for k, plots in charts.items() for p in plots}
     if len(index) != sum(map(len, charts.values())):
         raise ValueError("Duplicate study plot identifier")
@@ -48,23 +50,27 @@ def compile_clouds(charts, blocks, fields, values):
                 raise ValueError(f"Extend age axis for {ident}")
             if rate and y != 0 and not 0.01 <= y <= 10000:
                 raise ValueError(f"Extend rate axis for {ident}")
-        rows, measures = [], []
+        rows = []
         for i, _, y, _ in p["points"]:
             _, table, _, record = blocks[k][i]
             row = dict(zip(fields[table], record, strict=True))
-            (v,) = [dict(v) for v in values[table, record[0]] if v["field"] == field]
             if rate:
-                ok = (v["quantity"] == RATES[axis] + ":" + field
-                      and v["time_basis"] == "year" and v["unit"] == "per_100000"
-                      and v["denominator_basis"] in ("population", "resident_population") and y >= 0)
+                ok = (
+                    row["clinical_endpoint"] == RATES[axis]
+                    and row["time_basis"] == "year"
+                    and row["denominator_type"] in ("resident_population", "case_only_no_denom")
+                    and y >= 0
+                )
             else:
-                ok = ((v["quantity"], row["serotype_tested"]) == ANTIBODIES[axis]
-                      and compatible_cutoff(axis, row["cutoff_titer"])
-                      and v["time_basis"] == "survey" and v["unit"] == "percent" and 0 <= y <= 100)
-            if not ok or y != float(v["stored_value"]):
+                ok = (
+                    (row["metric_type"], row["serotype_tested"]) == ANTIBODIES[axis]
+                    and compatible_cutoff(axis, row["cutoff_titer"])
+                    and row["time_basis"] == "survey"
+                    and 0 <= y <= 100
+                )
+            if not ok or y != float(row[field]):
                 raise ValueError(f"Incompatible {axis} measurement {record[0]}")
             rows.append(row)
-            measures.append(v)
         cohort = (k, p["source"], spec["cohort"])
         label = spec["label"]
         if labels.setdefault(cohort, label) != label or cohort in panels.setdefault(axis, set()):
@@ -73,8 +79,13 @@ def compile_clouds(charts, blocks, fields, values):
             raise ValueError(f"Duplicate series label {label}")
         options.add((axis, label))
         panels[axis].add(cohort)
+        origin = (
+            "converted"
+            if is_converted_rate(rows[0], field)
+            else rows[0]["value_provenance"]
+        )
         p["cloud"] = {"panel": axis, "label": label, "cohort": spec["cohort"],
-                      "origin": measures[0]["origin"]}
+                      "origin": origin}
     for axis, cohorts in panels.items():
         if len({k for k, _, _ in cohorts}) < 2:
             raise ValueError(f"Only one study in {axis}")

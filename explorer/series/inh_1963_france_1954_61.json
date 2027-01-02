@@ -41,10 +41,10 @@
       },
       "fields": {
         "reported_rate_per_100k": {
-          "origin": "printed_nonzero"
+          "origin": "printed"
         },
         "cases_n": {
-          "origin": "printed_nonzero"
+          "origin": "printed"
         }
       }
     },
@@ -78,10 +78,22 @@
       },
       "fields": {
         "reported_rate_per_100k": {
-          "origin": "printed_nonzero"
+          "origin": "printed"
         },
         "deaths_n": {
-          "origin": "printed_nonzero"
+          "origin": "printed"
+        }
+      },
+      "exceptions": {
+        "inh_1963_france_1954_61_c876": {
+          "deaths_n": {
+            "origin": "unresolved"
+          }
+        },
+        "inh_1963_france_1954_61_c886": {
+          "reported_rate_per_100k": {
+            "origin": "unresolved"
+          }
         }
       }
     }

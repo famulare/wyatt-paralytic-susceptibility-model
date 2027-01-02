@@ -3,14 +3,38 @@
 import csv
 import json
 import math
+import re
 from collections import defaultdict
 from pathlib import Path
 
-from report_comparisons import attach_reports
+from series_rules import is_converted_rate
 
 HERE = Path(__file__).parent
 REGISTER = HERE / "comparison-series.jsonl"
 PAGES = HERE / "comparison-pages.json"
+
+
+def validate(report, panel, positions):
+    axis, unit = panel["x"], panel["unit"]
+    if len(positions) != len(report["values"]) or len(set(map(str, positions))) != len(positions):
+        raise ValueError(f"Missing or duplicate positions for {report['id']}")
+    if report["unit"] not in panel.get("sourceUnits", [unit]):
+        raise ValueError(f"Unit mismatch for {report['id']}")
+    for pos, (_, raw) in zip(positions, report["values"], strict=True):
+        y = float(raw)
+        ok = math.isfinite(y) and y >= 0 and (unit != "percent" or y <= 100) and (unit != "titer" or y > 0)
+        if axis == "age":
+            lo, hi = pos
+            ok &= 0 <= lo < 130 and (hi is None or lo < hi <= 130)
+        elif axis in ("year", "week", "month"):
+            low, high = {"year": (1800, 2100), "week": (1, 53), "month": (1, 12)}[axis]
+            ok &= isinstance(pos, int) and low <= pos <= high
+        elif axis == "period":
+            ok &= bool(re.fullmatch(r"[12]\d{3}-[12]\d{3}", pos)) and pos[:4] < pos[5:]
+        else:
+            ok &= pos in panel["labels"]
+        if not ok:
+            raise ValueError(f"Invalid mark for {report['id']} at {pos}")
 
 
 # Only equivalent source units are allowed. The browser never rescales values.
@@ -81,7 +105,7 @@ def axis_positions(axis, coords, p, panel):
             raise ValueError(axis)
 
 
-def compile_comparisons(data, charts, blocks, fields, values):
+def compile_comparisons(data, charts, blocks, fields):
     config = json.loads(PAGES.read_text())
     panels = config["panels"]
     pages = config["pages"]
@@ -160,16 +184,10 @@ def compile_comparisons(data, charts, blocks, fields, values):
             field in ("cases_n", "cases") and "_count_" not in axis
         ):
             raise ValueError(f"Wrong count measure for {ident}")
-        rows, measures = [], []
+        rows = []
         for i, _, y, _ in p["points"]:
             _, table, _, record = blocks[k][i]
             rows.append(dict(zip(fields[table], record, strict=True)))
-            if p.get("field"):
-                measures.extend(
-                    dict(v)
-                    for v in values.get((table, record[0]), [])
-                    if v["field"] == p["field"]
-                )
             if x != "strip" and (
                 p["y"] not in UNITS[unit]
                 or not math.isfinite(y)
@@ -179,13 +197,12 @@ def compile_comparisons(data, charts, blocks, fields, values):
             ):
                 raise ValueError(f"Check {unit} for {ident}")
         if panel.get("aggregation") == "annual_average" and x == "period":
-            if len(measures) != len(rows) or any(
-                m["time_basis"] != "annual_average"
-                or m["quantity"] != panel["quantity"]
+            if any(
+                r.get("time_basis") != "annual_average"
                 or (r["obs_year_start"], r["obs_year_end"])
                 != tuple(map(int, pos.split("-")))
                 or r["obs_year_start"] >= r["obs_year_end"]
-                for r, m, pos in zip(rows, measures, coords, strict=True)
+                for r, pos in zip(rows, coords, strict=True)
             ):
                 raise ValueError(
                     f"Annual mean or reporting window mismatch for {ident}"
@@ -196,9 +213,15 @@ def compile_comparisons(data, charts, blocks, fields, values):
             raise ValueError(f"Ambiguous comparison label or cohort for {ident}")
         labels.add((axis, label))
         members[axis].add(cohort)
-        origins = {v["origin"] for v in measures}
-        if not origins:
-            origins = {r.get("value_provenance") for r in rows}
+        origins = {
+            (
+                "converted"
+                if is_converted_rate(r, field)
+                else r.get("value_provenance")
+            )
+            for r in rows
+            if r.get("value_provenance") or is_converted_rate(r, field)
+        }
         p["cloud"] = dict(
             page=owner[axis],
             panel=axis,
@@ -212,7 +235,6 @@ def compile_comparisons(data, charts, blocks, fields, values):
             p["cloud"]["support"] = spec["support"]
         if coords:
             p["cloud"]["positions"] = coords
-    attach_reports(data["reports"], panels, owner, members)
     for axis in panels:
         if panels[axis].get("tableOnly"):
             if members[axis]:

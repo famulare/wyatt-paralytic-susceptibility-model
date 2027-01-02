@@ -1,7 +1,10 @@
 """Additional within-source categorical figures for original clinical tables."""
 
+from math import isclose
 import json
 from pathlib import Path
+
+from series_rules import assign_series_rules, field_origin, load_rules
 
 REGISTER = Path(__file__).with_name("original-plans.jsonl")
 UNITS = {"cases_n": "count", "deaths_n": "count", "reported_pct": "percent",
@@ -22,6 +25,8 @@ RATE_UNITS = {
 
 
 def compile_plans(db, data):
+    rules = load_rules()
+    rule_map = assign_series_rules(db)
     studies = {s["eu"]: key for key, s in data["studies"].items()}
     result = data["originalPlans"] = []
     ids, seen = set(), set()
@@ -54,21 +59,22 @@ def compile_plans(db, data):
             elif field in {"printed_proportion", "printed_ratio_denom"}:
                 values.append([label, str(json.loads(r["extra_json"])[field])])
             else:
-                v = db.execute(
-                    "SELECT origin, unit, published_value, published_unit FROM measurement_value WHERE source_table=? AND row_key=? AND field=?",
-                    (table, r[pk], field),
-                ).fetchone()
                 origin = p.get("origin", "printed")
-                if (r[field] is None or not v or v["origin"] != origin
+                if (r[field] is None
                         or origin not in {"printed", "unresolved", "digitized_from_figure_exact", "converted"}
-                        or (origin == "unresolved" and not p.get("reading"))
-                        or (origin == "converted" and (v["published_unit"] != "per_10000"
-                            or not unit.startswith("cases per 10,000 ") or v["published_value"] is None))
-                        or (field == "gmt" and v["unit"] != "reciprocal_titer")
-                        or (field == "reported_rate_per_100k" and v["unit"] != "per_100000")):
+                        or (origin == "unresolved" and not p.get("reading"))):
                     raise ValueError(f"Check reported value for {p['id']}")
-                # Preserve the source scale even if the atlas also has a conversion.
-                raw = v["published_value"] if origin == "converted" else r[field]
+                if origin == "converted":
+                    ex = json.loads(r["extra_json"] or "{}")
+                    raw_10k = ex.get("printed_rate_per_10k", ex.get("printed_per_10000"))
+                    if (not unit.startswith("cases per 10,000 ") or raw_10k is None
+                            or not isclose(float(raw_10k) * 10, float(r[field]), rel_tol=1e-4)):
+                        raise ValueError(f"Check converted rate for {p['id']}")
+                    raw = raw_10k
+                else:
+                    if field_origin(rules, dict(r, row_key=r[pk], series_rule=rule_map.get((table, r[pk]))), field) == "encoded_dash":
+                        raise ValueError(f"Encoded dash plotted in original plan {p['id']}")
+                    raw = r[field]
                 values.append([label, str(raw)])
         result.append(dict(id=p["id"], study=studies[p["study_id"]], source=p["source"],
                            title=p["title"], unit=p["unit"], locator=p["locator"],
