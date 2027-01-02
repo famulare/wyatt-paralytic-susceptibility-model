@@ -546,6 +546,7 @@ article[id^="survey"] .links {
 #epidemics .links {
   font-size: 14px;
 }
+#reportSearch,
 #figureSearch,
 #search {
   display: flex;
@@ -553,6 +554,7 @@ article[id^="survey"] .links {
   margin: 22px 0;
   gap: 8px;
 }
+#reportSearch input,
 #figureSearch input,
 #search input {
   font: inherit;
@@ -562,6 +564,7 @@ article[id^="survey"] .links {
   border: 1px solid var(--axis);
   border-radius: 3px;
 }
+#reportSearch button,
 #figureSearch button,
 #search button {
   font: inherit;
@@ -942,3 +945,16 @@ dd {
 .cloudJump { display:flex; flex-wrap:wrap; gap:8px 20px; margin-bottom:18px; }
 .cloudJump button { font-size:15px; text-decoration:underline; }
 .cloudGrid .axisUnit { color:var(--muted); font-size:14px; margin-top:4px; }
+
+#reports, .report { overflow-wrap: anywhere; max-width: 820px; }
+#reportSelect { width: 100%; padding: .55rem; font: inherit; background: white; color: var(--ink); border: 1px solid var(--axis); }
+#reports h3 { margin-top: 1rem; }
+.report .byline { margin-bottom: .45rem; }
+.observations { margin: .6rem 0 1rem; max-height: 62vh; overflow-y: auto; font-variant-numeric: tabular-nums; }
+.observations > div { display: grid; grid-template-columns: 1fr 25%; gap: .8rem; align-items: center; padding: .32rem .4rem; font-size: .92rem; }
+.observations.dotted > div { grid-template-columns: 36% 1fr 17%; }
+.observations > div:hover { background: var(--paper); }
+.observations b { text-align: right; }
+.observations small { display:flex; justify-content: space-between; color: var(--muted); }
+.observations .rail { height: 1px; background: var(--rule); position: relative; }
+.observations i { position: absolute; top: 50%; transform: translate(-50%, -50%); background: var(--link); border-radius: 50%; width: 9px; height: 9px; }

@@ -377,7 +377,7 @@ function detail(p, study = false) {
  <p>${esc(p.note)}</p><small>${esc(p.table)} · ${esc(p.key)} · ${esc(p.field)} · ${esc(p.setting)} · ${esc(p.eu)} · Primary extract ${p.primary}</small></details>
  <div class="links">${alternate ? `<a href="#${pageFor(alternate)}/${slug(alternate)}">See this value in ${pages[pageFor(alternate)][0]}</a>` : ""}${study ? `<a href="#${pageFor(p)}/${slug(p)}">← Return to highlighted value</a>` : `<a href="#study/${p.study}/${slug(p)}">Explore ${studies[p.study].info[0]} study →</a>`}</div>`;
 }
-function studyPage(k, p, t, source) {
+function studyPage(k, p, t, source, report) {
   const {
     info: [name, years, country, description],
     pubs,
@@ -394,6 +394,7 @@ function studyPage(k, p, t, source) {
      : ""
  }
  <section id="studyPlots"></section>
+ ${studyReports(k, report)}
  ${archive(k, t, source)}
  <section class="section"><h2>Linked publications</h2>
  ${(pubs.length ? pubs : Object.keys(studies[k].links).map((s) => papers[s]))
@@ -554,9 +555,10 @@ function route() {
       !entries(studies[id].links).some(([s, b]) => (!source || source === s) && b.topics[t])
     )
       t = null;
-    content = studyPage(id, p?.study === id ? p : null, t, source);
+    content = studyPage(id, p?.study === id ? p : null, t, source, key === "report" ? location.hash.split("/")[3] : null);
   } else if (["studies", "papers", "all"].includes(name)) content = directory(name, id);
   else if (name === "coverage") content = coveragePage();
+  else if (name === "reports") content = reportPage(id || "", key, Object.hasOwn(studies, t) ? t : null);
   else if (name === "charts") content = chartDirectory(id);
   else if (name === "series") content = seriesGallery(id || "", key, t);
   else if (name === "figures") content = figures(id);
@@ -572,6 +574,7 @@ function route() {
   if (comparing) mountCloud(id, key, t);
   if (name === "study" && Object.hasOwn(studies, id)) {
     mountPlots(id, t, t ? source : null);
+    if (key === "report") document.querySelector("#reports")?.scrollIntoView();
     if (t) loadRows(id, t, source, index);
   }
   if (page) {

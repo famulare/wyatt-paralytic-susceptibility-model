@@ -207,9 +207,9 @@ function figures(index) {
   }
   return (
     crumb("Figures") +
-    `<h1>All figures</h1><p class="intro">${n.toLocaleString("en-US")} study series and ${Object.keys(pages).length + Object.keys(cloudPages).length} comparisons covering ${data.coverage.studies} studies.</p>
+    `<h1>All figures</h1><p class="intro">${n.toLocaleString("en-US")} study series and ${Object.keys(pages).length + Object.keys(cloudPages).length} comparisons across ${data.coverage.studies} studies. <a href="#reports">More from the papers · ${reports.filter(r => r.plot).length.toLocaleString("en-US")} figures →</a></p>
  <h2>Across studies</h2><div class="comparisonIndex">${cloudEntries()}</div>
- ${figureForm()}<div class="links"><a href="#series">Browse all plots</a><a href="#coverage">Graphical coverage</a><a href="#charts">Study directory</a></div>
+ ${figureForm()}<div class="links"><a href="#series">Browse study plots</a><a href="#coverage">Graphical coverage</a><a href="#charts">Study directory</a></div>
  <details class="comparisons"><summary>Browse by measurement</summary>${entries(topics)
    .map(([key, topic]) => {
      const count = figureRows().filter(({ p }) => p.tags.includes(key)).length;
@@ -229,7 +229,7 @@ function figures(index) {
 function landscape() {
   const groups = [...new Set(Object.values(topics).map((t) => t.group))];
   return `<div class="home"><div class="eyebrow">Historical evidence</div><h1>What did polio studies measure?</h1>
- ${searchForm()}<div class="links"><a href="#compare">Compare studies →</a><a href="#compare/incidence">Annual incidence by age</a><a href="#compare/antibodies">Antibodies by age</a></div><div class="links"><a href="#figures">All figures</a> <a href="#series">Browse plots</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
+ ${searchForm()}<div class="links"><a href="#compare">Compare studies →</a><a href="#compare/incidence">Annual incidence by age</a><a href="#compare/antibodies">Antibodies by age</a></div><div class="links"><a href="#figures">All figures</a> <a href="#series">Browse plots</a> <a href="#reports">Reported observations</a> ${["outbreaks", "secondary", "deaths", "surveys"].map((k) => link(k)).join("")}</div></div>
  <div class="columns">${groups
    .map(
      (g) =>
@@ -240,7 +240,7 @@ function landscape() {
    )
    .join("")}</div>`;
 }
-function list(rows, render, base, index, size = 15) {
+function list(rows, render, base, index, size = 15, suffix = "") {
   if (!rows.length) return "<p>No matches</p>";
   const pages = Math.ceil(rows.length / size),
     num = Math.min(pages, Math.max(1, parseInt(index, 10) || 1));
@@ -250,7 +250,7 @@ function list(rows, render, base, index, size = 15) {
       .map(render)
       .join("") +
     (pages > 1
-      ? `<div class="links pager">${num > 1 ? `<a href="${base}/${num - 1}">← Previous</a>` : ""} Page ${num} of ${pages} ${num < pages ? `<a href="${base}/${num + 1}">Next →</a>` : ""}</div>`
+      ? `<div class="links pager">${num > 1 ? `<a href="${base}/${num - 1}${suffix}">← Previous</a>` : ""} Page ${num} of ${pages} ${num < pages ? `<a href="${base}/${num + 1}${suffix}">Next →</a>` : ""}</div>`
       : "")
   );
 }
@@ -345,6 +345,7 @@ function searchPage(q, idx, side) {
       sources.add(s);
       if (t) tags.add(t);
     }
+  const extraMatches = words.length ? matchingReports(q).length : 0;
   const base = "#search/" + enc(q),
     showPapers = side === "papers";
   const relevant = [...tags].filter((t) =>
@@ -354,6 +355,7 @@ function searchPage(q, idx, side) {
     crumb("Search") +
     `<h1>Search the collection</h1>${searchForm(q)}
  <p class="note">Search measurements, study settings and citations. Try ${searchLink("household")} or ${searchLink("Xinjiang")}.</p>
+ ${extraMatches ? `<a href="#reports/${enc(q)}">Reported observations · ${extraMatches} →</a>` : ""}
  <div class="links">${(relevant.length ? relevant : [...tags]).map(topicLink).join("")}</div>` +
     [
       [false, "Studies", keys, (k) => studyItem(k)],

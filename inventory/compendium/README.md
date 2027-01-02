@@ -4,6 +4,27 @@
 
 Start in **by-source** with a source or evidence unit. Each source appears once. The evidence unit IDs come from the paper's study settings. A vertical bar separates multiple units. These are routes to related papers, not a claim that every observation applies to every unit. Find the source in **screens** to see the scope of the review. Use **leads** for the individual findings, PDF pages and notes about what was already extracted. Join on `source_id` and `first_page`. The latter identifies the start of the assigned section, while `pdf_pages` locates a finding.
 
+## Migration into the atlas
+
+[Clinical additions](../../data/CLINICAL_ADDITIONS.md) · [Decisions](decisions.csv) · [Overlap review](overlap-review.csv)
+
+The screen below is the frozen baseline. We reviewed 4,288 candidates from five categories (missing, extra, refinement, unclear and transcribed) across 144 extraction batches, followed by separate verification of proposed additions. The other 1,118 lead groups retain their screening classifications.
+
+| Final decision on candidate groups | Groups |
+|---|---:|
+| Accepted | 2,582 |
+| Partially accepted | 448 |
+| Secondary | 690 |
+| Conflicting | 164 |
+| Held | 160 |
+| Already represented | 146 |
+| Unresolved | 49 |
+| Out of scope | 18 |
+| Correction only | 17 |
+| Duplicate | 14 |
+
+The independent check held 1,061 of 14,755 proposed entries. A further review of 1,482 possible overlaps identified 100 repeated entries. The overlap review compared identical numeric sequences of the same unit within an evidence unit, excluding separate settings in one source. It considered identical labels, series of at least four values and short series with similar titles. It cannot identify every duplicate. The decisions also include proposed corrections to old values, which remain separate from the published supplement. A lead can have several verified readings and one or more outstanding issues.
+
 ## Full screen
 
 The baseline is the 355 data-contributing sources at `6b2b309`. Their PDFs matched the hashes in the [register](../compendium-register.csv). The screen targets historical human clinical observations, including prose, demographic breakdowns, survey denominators, clinical follow-up, case counts, table footnotes, maps and figures. It does not cover all experimental, laboratory, genetic or molecular data. It does not cover unacquired publications, external supplements or the rest of the bibliography.

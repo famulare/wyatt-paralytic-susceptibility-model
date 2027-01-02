@@ -9,6 +9,19 @@ URL = (Path(__file__).resolve().parents[1] / "build/explorer.html").as_uri()
 
 
 def check(page):
+    page.goto(URL + "#reports")
+    first = page.locator(".report").first
+    expect(first.locator(".rail").first).to_be_visible()
+    title_text = first.locator("h3").inner_text()
+    first.locator('a[href*="/report/"]').tap()
+    expect(page.locator("#reports h3")).to_have_text(title_text)
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.goto(URL + "#reports")
+    page.locator("#reportSearch input").fill("Stockholm")
+    page.locator("#reportSearch button").tap()
+    expect(page.locator(".report").first).to_be_visible()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
     page.goto(URL + "#study/tajik/series-234a716ff26f55")
     title = page.locator("#plotContent h3")
     expect(title).to_contain_text("Dushanbe")
@@ -212,7 +225,7 @@ def check(page):
     expect(page.locator("h1")).to_have_text("Study figures")
     page.goto(URL + "#study/it_national_1982_1983_sero")
     page.locator("#nextPlot").click()
-    expect(page.locator(".plotUnit")).to_contain_text("log2")
+    expect(page.locator("#plotContent .plotUnit")).to_contain_text("log2")
     graph = page.locator("#plotContent svg")
     graph.focus()
     page.keyboard.press("ArrowRight")
@@ -220,7 +233,7 @@ def check(page):
     page.locator("#pointRecord").tap()
     expect(page.locator("#sourceRow")).to_contain_text("Santoro")
     page.locator('#plotContent .seriesLink').click()
-    expect(page.locator(".plotUnit")).to_contain_text("log2")
+    expect(page.locator("#plotContent .plotUnit")).to_contain_text("log2")
     expect(page.locator("#plotContent svg")).to_have_attribute("aria-valuenow", "2")
     page.goto(URL + "#study/ru_national_1998_2019_vapp/rows/residual")
     expect(page.locator("#plotContent svg rect").first).to_be_visible()

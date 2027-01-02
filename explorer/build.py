@@ -421,6 +421,22 @@ def ratios(db):
                 yield point
 
 
+def reported_observations(db, studies):
+    keys = {study["eu"]: key for key, study in studies.items()}
+    series = {}
+    for sid, eu, source, title, unit, label, raw, pages, locator, mode in db.execute(
+        """SELECT series_id,evidence_unit_id,source_id,title,unit,category,value_text,
+                  pdf_pages,locator,display FROM clinical_additions
+           ORDER BY source_id,series_id,point_order"""
+    ):
+        r = series.setdefault(sid, dict(id=sid, study=keys[eu], source=source, title=title,
+                                        unit=unit, values=[], pages=pages, locator=locator,
+                                        plot=mode == "plot"))
+        if raw is not None:
+            r["values"].append([label, raw])
+    return sorted(series.values(), key=lambda r: (not r["plot"], r["source"], r["title"]))
+
+
 def extract(db, inventory=False):
     db.row_factory = sqlite3.Row
     points = []
@@ -490,6 +506,7 @@ def extract(db, inventory=False):
         studies[slug] = {"info": info, "pubs": pubs}
     data = {"studies": studies, "points": points}
     counts = compile_catalog(db, data)
+    data["reports"] = reported_observations(db, data["studies"])
     if inventory:
         write_inventory(counts, data, ROOT / "inventory")
     return data
@@ -508,6 +525,8 @@ if __name__ == "__main__":
         + (HERE / "comparison-axes.js").read_text()
         + "\n"
         + (HERE / "clouds.js").read_text()
+        + "\n"
+        + (HERE / "reports.js").read_text()
         + "\n"
         + (HERE / "app.js").read_text(),
     )

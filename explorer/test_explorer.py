@@ -23,6 +23,33 @@ class Prototype(unittest.TestCase):
         cls.rows = cls.data["points"]
         cls.index = {(p["panel"], p["key"]): p for p in cls.rows}
 
+    def test_clinical_supplement(self):
+        reports = self.data["reports"]
+        by_id = {r["id"]: r for r in reports}
+        self.assertEqual(len(reports), len(by_id))
+        self.assertTrue(any(r["plot"] for r in reports))
+        for r in reports:
+            self.assertIn(r["source"], self.data["studies"][r["study"]]["links"])
+            if r["plot"]:
+                self.assertIn(r["unit"], {"count", "percent"})
+                self.assertGreater(len(r["values"]), 1)
+                self.assertGreater(max(float(v) for _, v in r["values"]), 0)
+        with (OUT.parent.parent / "data/clinical_additions.csv").open() as f:
+            seen = set()
+            for row in csv.DictReader(f):
+                sid = row["series_id"]
+                seen.add(sid)
+                r = by_id[sid]
+                self.assertEqual(r["source"], row["source_id"])
+                self.assertEqual(r["pages"], row["pdf_pages"])
+                self.assertEqual(r["locator"], row["locator"])
+                if row["origin"] == "context":
+                    self.assertEqual(r["values"], [])
+                else:
+                    point = r["values"][int(row["point_order"]) - 1]
+                    self.assertEqual(point, [row["category"], row["value_text"]])
+        self.assertEqual(seen, by_id.keys())
+
     def test_scope(self):
         self.assertEqual(len(self.index), len(self.rows))
         self.assertEqual(

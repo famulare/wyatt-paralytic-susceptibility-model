@@ -35,9 +35,9 @@ import sys
 from collections import Counter, defaultdict
 
 if __package__:
-    from . import measurement_semantics
+    from . import measurement_semantics, clinical_additions
 else:
-    import measurement_semantics
+    import measurement_semantics, clinical_additions
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCHEMA_PATH = os.path.join(REPO_ROOT, "schema", "atlas_schema.json")
@@ -352,6 +352,7 @@ def check_sqlite_parity(
         fks = conn.execute("PRAGMA foreign_key_check;").fetchall()
         if layer is not None:
             errs.extend(measurement_semantics.parity(conn, layer))
+        errs.extend(clinical_additions.parity(conn, tables["clinical_additions"]))
         if fks:
             errs.append(f"SQLite foreign_key_check failed: {fks[:10]}")
         for tname in spec["tables"]:
@@ -1391,6 +1392,7 @@ def build_sqlite(
         if layer is None:
             layer = measurement_semantics.compile_layer(spec, tables)
         measurement_semantics.install(conn, layer)
+        clinical_additions.install(conn, tables["clinical_additions"])
         for vname, vsql in spec.get("sqlite_views", {}).items():
             conn.execute(f'CREATE VIEW "{vname}" AS {vsql}')
 
@@ -1427,7 +1429,8 @@ def main() -> int:
         try:
             layer = measurement_semantics.compile_layer(spec, tables)
             measurement_semantics.validate(layer)
-        except (ValueError, KeyError, sqlite3.Error) as exc:
+            tables["clinical_additions"] = clinical_additions.compile_rows(tables)
+        except (ValueError, KeyError, sqlite3.Error, OSError) as exc:
             errors.append(f"Measurement semantics: {exc}")
     if errors:
         print(f"VALIDATION FAILED ({len(errors)} errors):", file=sys.stderr)
@@ -1458,6 +1461,9 @@ def main() -> int:
             return 1
         csv_blobs[tname] = b1
 
+    csv_blobs["clinical_additions"] = serialize_csv_bytes(
+        clinical_additions.FIELDS, tables["clinical_additions"]
+    )
     if args.check:
         mismatches: list[str] = []
         if not os.path.exists(JSON_SCHEMA_OUT) or open(JSON_SCHEMA_OUT, "rb").read() != js_bytes1:

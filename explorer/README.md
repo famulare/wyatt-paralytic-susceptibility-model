@@ -25,6 +25,8 @@ Try searching for **Bodian household**, opening the publication, and following t
 
 ## Across studies
 
+[Reported observations](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#reports) adds 3,766 within-study figures and 9,828 readouts or notes from the [clinical supplement](../data/CLINICAL_ADDITIONS.md). The 13,594 entries span 327 sources and 224 evidence units. There are 17,803 numeric values new to the structured extraction and 11,420 promoted from auxiliary material, plus 3,165 context entries. This section is separate from the original series gallery and comparison counts. Open a report in its study to see the source, navigate related observations and return to the study figure. A dot marks an individual reported value within its own group. Labels retain source categories. No cross-paper comparability is inferred.
+
 [Compare studies](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#compare) groups 20 pages by age, time, case characteristics and outcomes, and antibodies. Across 142 panels, 2,680 of the 4,699 study series contribute 21,357 observations from 147 studies. National reports and compilations may cover the same events. These are descriptive overlays. Each dot retains the value and point index of its study figure.
 
 Open a comparison from Measurements, All figures, a relevant topic or an included study figure. Tap a dot or choose a series. Nearby cycles through overlapping observations. The − and + buttons move through the selected series in source order. Study figure opens the exact point and Compare across studies returns to it.
