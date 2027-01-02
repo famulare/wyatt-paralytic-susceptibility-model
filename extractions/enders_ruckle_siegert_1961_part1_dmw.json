@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "enders_ruckle_siegert_1961_part1_dmw",
   "pdf_sha256": "5cc3fa20ea486609a4df12f63cf19ef7f467d21f41f6fd616ecdafb0d1b5103f",
   "pdf_page_count": 10,
@@ -101,7 +101,10 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "13 early (d4-21) + 2 late (>30d: d35 varicella, d79). Overlaps Raettig canonical West Berlin totals."
+      "notes": "13 early (d4-21) + 2 late (>30d: d35 varicella, d79). Overlaps Raettig canonical West Berlin totals.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "wb60_er1_vac_cns_early13",
@@ -132,7 +135,10 @@
         "paretic_n": 10,
         "nonparalytic_n": 3,
         "pv1_in_paretic_n": 9
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wb60_er1_contact_cns_7",
@@ -164,7 +170,10 @@
         "early_pv1_n": 2,
         "nonparalytic_pv1_n": 1,
         "late_4mo_pv1_n": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_serology": [
@@ -189,7 +198,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2000,Abb.1",
       "notes": "22/28 baseline <4; cross-checks pooled 22+8+6=36 homotypic PV1-negatives matching text 97.2% = 35/36.",
-      "value_provenance": "digitized_from_figure_exact"
+      "value_provenance": "digitized_from_figure_exact",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g1_pv2_neg",
@@ -212,7 +226,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2000,Abb.1",
       "notes": "27/28 baseline <4; only 1 child carried pre-existing PV2 antibody (titer 16).",
-      "value_provenance": "digitized_from_figure_exact"
+      "value_provenance": "digitized_from_figure_exact",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g1_pv3_neg",
@@ -235,7 +254,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2000,Abb.1",
       "notes": "24/28 baseline <4.",
-      "value_provenance": "digitized_from_figure_exact"
+      "value_provenance": "digitized_from_figure_exact",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g1_tri_neg",
@@ -281,7 +305,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2000,Abb.1",
       "notes": "All 28 lacked antibody to at least one poliovirus type.",
-      "value_provenance": "digitized_from_figure_exact"
+      "value_provenance": "digitized_from_figure_exact",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g1_pv1_or_pv3_gap",
@@ -304,7 +333,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2000,Abb.1",
       "notes": "27/28 lacked antibody to PV1 or PV3.",
-      "value_provenance": "digitized_from_figure_exact"
+      "value_provenance": "digitized_from_figure_exact",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g1_pv13_4fold",
@@ -396,7 +430,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.2000-2001,2003,Table 2,Abb.2",
       "notes": "Tab. 2 <4 rows: 1,2,3*,5,7,8,13,15*,16,20 (*=missing post-serum). See source_discrepancies. Counted from individual titers printed in Table 2.",
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g2_pv2_neg_tab2",
@@ -442,7 +477,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.2000-2001,2003,Table 2,Abb.2",
       "notes": "Tab. 2 <4 rows: 1,2,5,8,9,10,11,20,21 (all 9 have paired sera). See source_discrepancies. Counted from individual titers printed in Table 2.",
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g2_tri_neg",
@@ -488,7 +524,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2003,Table 2",
       "notes": "14/19 lacked antibody to >=1 type (same 14/19 lacked PV1 or PV3).",
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g2_pv1_4fold",
@@ -580,7 +617,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2001,Abb.3",
       "notes": "Matches pooled PV1-neg 22+8+6=36 and 35/36=97.2% seroconversion.",
-      "value_provenance": "digitized_from_figure_exact"
+      "value_provenance": "digitized_from_figure_exact",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g3_pv2_neg",
@@ -603,7 +645,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2001,Abb.3",
       "notes": "6/14 baseline <4.",
-      "value_provenance": "digitized_from_figure_exact"
+      "value_provenance": "digitized_from_figure_exact",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g3_pv3_neg",
@@ -626,7 +673,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2001,Abb.3",
       "notes": "4/14 baseline <4.",
-      "value_provenance": "digitized_from_figure_exact"
+      "value_provenance": "digitized_from_figure_exact",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "wb60_er1_g3_tri_neg",
@@ -1125,7 +1177,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Stool d26 p.v.; Ab d27/48 I 64->128, II 32->32, III 64->16. Matches Hamburg Nr. 452."
+      "notes": "Stool d26 p.v.; Ab d27/48 I 64->128, II 32->32, III 64->16. Matches Hamburg Nr. 452.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 38
     },
     {
       "case_id": "wb60_er1_t4_r2",
@@ -1146,7 +1201,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Stool d17 p.v.; Ab d17/32 I 128->128, II 0->0, III 64->128."
+      "notes": "Stool d17 p.v.; Ab d17/32 I 128->128, II 0->0, III 64->128.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.25
     },
     {
       "case_id": "wb60_er1_t4_r3",
@@ -1167,7 +1225,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Stool d23 p.v.; Ab d23/49 I 64->128, II 0->0, III 64->128. Possible (unconfirmed) link to Hamburg Nr. 468 (14y R foot)."
+      "notes": "Stool d23 p.v.; Ab d23/49 I 64->128, II 0->0, III 64->128. Possible (unconfirmed) link to Hamburg Nr. 468 (14y R foot).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "case_id": "wb60_er1_t4_r4",
@@ -1188,7 +1249,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Ab d18/35 I 32->32, II 8->16, III <8->16."
+      "notes": "Ab d18/35 I 32->32, II 8->16, III <8->16.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 16
     },
     {
       "case_id": "wb60_er1_t4_r5",
@@ -1209,7 +1273,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Sole Gard-heterologous (wild) PV1 isolate among early paretic Marburg vaccinees. Stool d29; Ab d37 I 32, II 0, III 8."
+      "notes": "Sole Gard-heterologous (wild) PV1 isolate among early paretic Marburg vaccinees. Stool d29; Ab d37 I 32, II 0, III 8.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 11
     },
     {
       "case_id": "wb60_er1_t4_r6",
@@ -1230,7 +1297,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Stool d26; Ab d21/32 I 8->128 (16x rise), II 32->32, III 16->8. Matches Hamburg Nr. 451."
+      "notes": "Stool d26; Ab d21/32 I 8->128 (16x rise), II 32->32, III 16->8. Matches Hamburg Nr. 451.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     },
     {
       "case_id": "wb60_er1_t4_r7",
@@ -1251,7 +1321,10 @@
       "pid_or_cofactor": "concurrent varicella encephalitis (per Raettig p.147)",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Excluded by both Marburg (>30d, Fall 17) and Raettig (p.147 varicella encephalitis). Stool d38; Ab d38/47 I 128->64, II 64->64, III 1024->1024."
+      "notes": "Excluded by both Marburg (>30d, Fall 17) and Raettig (p.147 varicella encephalitis). Stool d38; Ab d38/47 I 128->64, II 64->64, III 1024->1024.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.5
     },
     {
       "case_id": "wb60_er1_t4_r8",
@@ -1272,7 +1345,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Ab d20 I 0, II 0, III 0 (absent/delayed responder). Demonstrates in-host T-marker reversion (T- to T+) while remaining Gard-homolog."
+      "notes": "Ab d20 I 0, II 0, III 0 (absent/delayed responder). Demonstrates in-host T-marker reversion (T- to T+) while remaining Gard-homolog.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "wb60_er1_t4_r9",
@@ -1293,7 +1369,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Excluded by authors as >30d (d79, Fall 3327). Stool d81; Ab d81/99 I 16->32, II 4->4, III 256->128."
+      "notes": "Excluded by authors as >30d (d79, Fall 3327). Stool d81; Ab d81/99 I 16->32, II 4->4, III 256->128.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "wb60_er1_t4_r10",
@@ -1314,7 +1393,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Stool d28; Ab d27/47 I 1024->1024, II 512->512, III 512->512."
+      "notes": "Stool d28; Ab d27/47 I 1024->1024, II 512->512, III 512->512.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6
     },
     {
       "case_id": "wb60_er1_t4_r11",
@@ -1335,7 +1417,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Stool d29; Ab d29 I 8, II 16, III 16."
+      "notes": "Stool d29; Ab d29 I 8, II 16, III 16.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 11
     },
     {
       "case_id": "wb60_er1_t4_r12",
@@ -1356,7 +1441,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Stool d20; Ab d20/29 I 0->0, II 8->8, III 32->32."
+      "notes": "Stool d20; Ab d20/29 I 0->0, II 8->8, III 32->32.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 12
     },
     {
       "case_id": "wb60_er1_t4_r13",
@@ -1377,7 +1465,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Stool d18; Ab d18 I 0, II 0, III 0 (absent/delayed responder). The table lists meningismus without a diagnosis of meningitis."
+      "notes": "Stool d18; Ab d18 I 0, II 0, III 0 (absent/delayed responder). The table lists meningismus without a diagnosis of meningitis.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 13.5
     },
     {
       "case_id": "wb60_er1_t4_r14",
@@ -1398,7 +1489,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Stool d20; Ab d20 I 128, II >256, III 128."
+      "notes": "Stool d20; Ab d20 I 128, II >256, III 128.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 22
     },
     {
       "case_id": "wb60_er1_t4_r15",
@@ -1419,7 +1513,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2004,Table 4",
-      "notes": "Stool d28; Ab d28/45 I 64->32, II 8-><8, III 128->64."
+      "notes": "Stool d28; Ab d28/45 I 64->32, II 8-><8, III 128->64.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 16
     },
     {
       "case_id": "wb60_er1_t5_r1",
@@ -1440,7 +1537,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2005,Table 5",
-      "notes": "Stool d8 post-onset; Ab d4 I 0, II 0, III 32. Definitive pure Cox_PV3 (Fox) fatal contact VAPP. Hamburg Nr. 586 prints age 32."
+      "notes": "Stool d8 post-onset; Ab d4 I 0, II 0, III 32. Definitive pure Cox_PV3 (Fox) fatal contact VAPP. Hamburg Nr. 586 prints age 32.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 33
     },
     {
       "case_id": "wb60_er1_t5_r2",
@@ -1461,7 +1561,10 @@
       "pid_or_cofactor": "pregnant (Gravida)",
       "is_primary_extract": "TRUE",
       "locator": "p.2005,Table 5",
-      "notes": "Stool d10 post-onset; Ab d9/40 I 128->128, II 4->0, III 8->4. Matches Hamburg Nr. 712 (Wyatt 1983 sole pregnant case)."
+      "notes": "Stool d10 post-onset; Ab d9/40 I 128->128, II 4->0, III 8->4. Matches Hamburg Nr. 712 (Wyatt 1983 sole pregnant case).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 31
     },
     {
       "case_id": "wb60_er1_t5_r3",
@@ -1482,7 +1585,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2005,Table 5",
-      "notes": "Ab d3 I 32, II 0, III 128. Matches Hamburg Nr. 710."
+      "notes": "Ab d3 I 32, II 0, III 128. Matches Hamburg Nr. 710.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "case_id": "wb60_er1_t5_r4",
@@ -1503,7 +1609,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2005,Table 5",
-      "notes": "Stool d2 post-onset; Ab d2/27 I 0->0, II 0->0, III 32->128. Table 5 gives no follow-up interval. Hamburg Nr. 445 prints age 7."
+      "notes": "Stool d2 post-onset; Ab d2/27 I 0->0, II 0->0, III 32->128. Table 5 gives no follow-up interval. Hamburg Nr. 445 prints age 7.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6
     },
     {
       "case_id": "wb60_er1_t5_r5",
@@ -1524,7 +1633,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2005,Table 5",
-      "notes": "Stool d9 post-onset; Ab d4/24 I 16->64, II 0->0, III 0->0. Hamburg Nr. 706 prints age 4. The table lists meningismus without a diagnosis of meningitis."
+      "notes": "Stool d9 post-onset; Ab d4/24 I 16->64, II 0->0, III 0->0. Hamburg Nr. 706 prints age 4. The table lists meningismus without a diagnosis of meningitis.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.5
     },
     {
       "case_id": "wb60_er1_t5_r6",
@@ -1545,7 +1657,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.2005,Table 5",
-      "notes": "Stool d6 post-onset; Ab d6/28 I 0->0, II 16->4, III 512->256. Definitive pure Cox_PV3 contact VAPP."
+      "notes": "Stool d6 post-onset; Ab d6/28 I 0->0, II 16->4, III 512->256. Definitive pure Cox_PV3 contact VAPP.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "wb60_er1_t5_r7",
@@ -1570,7 +1685,10 @@
       "extra": {
         "onset_interval_raw": "~4 Mon.",
         "onset_reference": "after campaign"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 59
     }
   ],
   "animal_and_molecular_phenotypes": [

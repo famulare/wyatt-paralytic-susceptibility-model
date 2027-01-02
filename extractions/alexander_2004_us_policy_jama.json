@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "alexander_2004_us_policy_jama",
   "pdf_sha256": "3814c6d1122e86bdd31d96048ad25a256e44d55486126d6ec51355b5b99d74fd",
   "pdf_page_count": 6,
@@ -106,7 +106,10 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1698,Table 1",
-      "notes": "Canonical atomic sum across us_1990_2003_alexander_t1: 59 VAPP + 2 indeterminate = 61 (all occurred 1990-1999; 0 in 2000-2003)."
+      "notes": "Canonical atomic sum across us_1990_2003_alexander_t1: 59 VAPP + 2 indeterminate = 61 (all occurred 1990-1999; 0 in 2000-2003).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ax04_t1_spor_recip",
@@ -135,7 +138,8 @@
         "opv_millions_per_case": 6.4,
         "infants_n": 25,
         "median_age_mo": 3
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t1_spor_contact_hh",
@@ -157,7 +161,10 @@
       "case_share_pct": 16.4,
       "is_primary_extract": "TRUE",
       "locator": "p.1698,Table 1",
-      "notes": "Combined sporadic contacts (10 HH + 3 non-HH = 13): median age 27 yr (range 2 mo-69 yr), 2 (15%) infants; Table 3 ratio 13.3M doses/case."
+      "notes": "Combined sporadic contacts (10 HH + 3 non-HH = 13): median age 27 yr (range 2 mo-69 yr), 2 (15%) infants; Table 3 ratio 13.3M doses/case.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ax04_t1_spor_contact_nonhh",
@@ -179,7 +186,10 @@
       "case_share_pct": 4.9,
       "is_primary_extract": "TRUE",
       "locator": "p.1698,Table 1",
-      "notes": "Part of 13 total sporadic contacts."
+      "notes": "Part of 13 total sporadic contacts.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ax04_t1_spor_comm",
@@ -207,7 +217,8 @@
       "extra": {
         "opv_millions_per_case": 57.7,
         "median_age_yr": 6
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t1_spor_indet",
@@ -228,7 +239,8 @@
       "case_share_pct": 1.6,
       "is_primary_extract": "TRUE",
       "locator": "p.1698,Table 1",
-      "notes": "No virus isolated; classified sporadic-indeterminate."
+      "notes": "No virus isolated; classified sporadic-indeterminate.",
+      "time_basis": "period"
     },
     {
       "obs_id": "ax04_t1_pid_recip",
@@ -256,7 +268,12 @@
       "extra": {
         "opv_millions_per_case": 12.4,
         "median_age_mo": 5.5
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 1.6666666666666667,
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t1_pid_contact_hh",
@@ -278,7 +295,10 @@
       "case_share_pct": 1.6,
       "is_primary_extract": "TRUE",
       "locator": "p.1698,Table 1",
-      "notes": "Combined PID contacts (1 HH + 1 non-HH = 2): age range 1 mo-57 yr, median 29 yr; Table 3 prints 86.6M doses/case."
+      "notes": "Combined PID contacts (1 HH + 1 non-HH = 2): age range 1 mo-57 yr, median 29 yr; Table 3 prints 86.6M doses/case.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ax04_t1_pid_contact_nonhh",
@@ -300,7 +320,10 @@
       "case_share_pct": 1.6,
       "is_primary_extract": "TRUE",
       "locator": "p.1698,Table 1",
-      "notes": "Part of 2 PID contacts."
+      "notes": "Part of 2 PID contacts.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ax04_t1_imported_indet",
@@ -321,7 +344,8 @@
       "case_share_pct": 1.6,
       "is_primary_extract": "TRUE",
       "locator": "p.1698,Table 1",
-      "notes": "No virus isolated; last imported paralytic polio case in the US (1993)."
+      "notes": "No virus isolated; last imported paralytic polio case in the US (1993).",
+      "time_basis": "period"
     },
     {
       "obs_id": "ax04_t3_vapp_all",
@@ -347,7 +371,10 @@
       "extra": {
         "opv_millions_per_case": 2.9,
         "printed_per_million": 0.34
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t3_vapp_d1",
@@ -371,7 +398,10 @@
       "notes": "Printed 1 per 0.9M first doses. Sporadic recip 23 (1.4M), contact 7 (4.5M); PID recip 4 (7.9M), contact 1 (31.7M).",
       "extra": {
         "opv_millions_per_case": 0.9
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t3_vapp_dsub",
@@ -395,7 +425,10 @@
       "notes": "Printed 1 per 5.9M subsequent doses. Sporadic recip 4 (35.4M), contact 6 (23.6M), comm 3 (47.2M); PID recip 10 (14.2M), contact 1 (141.5M).",
       "extra": {
         "opv_millions_per_case": 5.9
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t3_spor_recip_d1",
@@ -419,7 +452,10 @@
       "notes": "Printed 1 per 1.4M first doses.",
       "extra": {
         "opv_millions_per_case": 1.4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t3_spor_recip_dsub",
@@ -443,7 +479,10 @@
       "notes": "Printed 1 per 35.4M subsequent doses.",
       "extra": {
         "opv_millions_per_case": 35.4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t3_spor_contact_d1",
@@ -467,7 +506,10 @@
       "notes": "Printed 1 per 4.5M first doses.",
       "extra": {
         "opv_millions_per_case": 4.5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t3_spor_contact_dsub",
@@ -491,7 +533,10 @@
       "notes": "Printed 1 per 23.6M subsequent doses.",
       "extra": {
         "opv_millions_per_case": 23.6
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t3_pid_recip_d1",
@@ -515,7 +560,10 @@
       "notes": "Printed 1 per 7.9M first doses.",
       "extra": {
         "opv_millions_per_case": 7.9
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_t3_pid_recip_dsub",
@@ -539,7 +587,10 @@
       "notes": "Printed 1 per 14.2M subsequent doses.",
       "extra": {
         "opv_millions_per_case": 14.2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "ax04_pid_pop_rate",
@@ -565,7 +616,12 @@
       "notes": "Text p.1699 prints 3,077 cases annually per 1 million population with primary immunodeficiency disease (= 307.7 per 100k/yr; matches 12 PID recipient cases / 10 yr / 390 PID births/yr = 3,077/1M). Note text p.1699 loosely says overall immunologically abnormal persons, while p.1698 defines the 390/yr infant PID birth cohort.",
       "extra": {
         "printed_per_million_per_yr": 3077
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "person_time"
     },
     {
       "obs_id": "ax04_t4_1990_96",
@@ -587,7 +643,9 @@
       "locator": "p.1700,Table 4",
       "notes": "Mean 6.6/yr. Sporadic 32 (18 recip, 11 contact, 3 comm-acq); PID 14 (12 recip, 2 contact). Fig 2 annual: 1990=8, 1991=9, 1992=6, 1993=4, 1994=8, 1995=7, 1996=4 (sum 46).",
       "obs_year_start": 1990,
-      "obs_year_end": 1996
+      "obs_year_end": 1996,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ax04_t4_1997",
@@ -609,7 +667,9 @@
       "locator": "pp.1699-1700,Table 4",
       "notes": "Sporadic 5 (4 recip, 1 contact); PID 2 (text p.1699 says 2 PID recipients, Table 4 places 2 in PID contact row; see disc_ax04_t4_pid_1997).",
       "obs_year_start": 1997,
-      "obs_year_end": 1997
+      "obs_year_end": 1997,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ax04_t4_1998_99",
@@ -631,7 +691,9 @@
       "locator": "pp.1699-1700,Table 4",
       "notes": "Mean 3.0/yr (1998=3, 1999=3); 54.3% reduction vs 1990-1996. Sporadic 6 (5 recip, 1 contact, 0 comm-acq); PID 0. Zero cases followed IPV-OPV or all-IPV schedule.",
       "obs_year_start": 1998,
-      "obs_year_end": 1999
+      "obs_year_end": 1999,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ax04_t3_spor_contact_all",
@@ -791,7 +853,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.1699-1700,Tables 2-3",
-      "notes": "Table 3 ratio = 35.4 / 1.4 = 25.3 (text says 25 times more likely)."
+      "notes": "Table 3 ratio = 35.4 / 1.4 = 25.3 (text says 25 times more likely).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "ax04_dose_spor_contact_rr",
@@ -808,7 +872,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1700,Tables 2-3",
-      "notes": "Table 3 ratio = 23.6 / 4.5 = 5.2."
+      "notes": "Table 3 ratio = 23.6 / 4.5 = 5.2.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "ax04_dose_pid_all_rr",
@@ -825,7 +891,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1700,Tables 2-3",
-      "notes": "Table 3 ratio = 12.9 / 6.3 = 2.0 (PID recipient 1.8; PID contact 4.5)."
+      "notes": "Table 3 ratio = 12.9 / 6.3 = 2.0 (PID recipient 1.8; PID contact 4.5).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "ax04_dose_total_rr",
@@ -842,7 +910,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.1699-1700,Tables 2-3",
-      "notes": "Text says 6.6-fold greater risk after first dose than subsequent doses."
+      "notes": "Text says 6.6-fold greater risk after first dose than subsequent doses.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "ax04_policy_reduction_total",
@@ -859,7 +929,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.1699-1700,Table 4",
-      "notes": "Table 4 prints 54% (text p.1699 prints 54.3%). Zero VAPP cases among persons who followed sequential IPV-OPV or all-IPV schedules. Annual rate ratio: 3.0 / 6.571 = 0.457."
+      "notes": "Table 4 prints 54% (text p.1699 prints 54.3%). Zero VAPP cases among persons who followed sequential IPV-OPV or all-IPV schedules. Annual rate ratio: 3.0 / 6.571 = 0.457.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "ax04_rr_pid_recip_d1_vs_sub",

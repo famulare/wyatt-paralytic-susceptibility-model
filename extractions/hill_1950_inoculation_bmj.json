@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "hill_1950_inoculation_bmj",
   "pdf_sha256": "104b24c26de076ecc89f7f54b20cd368bd9121c21eda42c3defeeaace22ea1bf",
   "pdf_page_count": 6,
@@ -71,7 +71,12 @@
         "sites": 645,
         "mean_sites": 1.6,
         "nonparalytic_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs2",
@@ -88,7 +93,12 @@
       "value_provenance": "printed_verbatim",
       "sex_stratum": "male",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs1",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs3",
@@ -105,7 +115,12 @@
       "value_provenance": "printed_verbatim",
       "sex_stratum": "female",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs1",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs4",
@@ -128,7 +143,12 @@
         "nonparalytic_pct": 5.4
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs5",
@@ -147,7 +167,12 @@
       "age_min_yr": 0,
       "age_max_yr": 0.9166666666666666,
       "parent_obs_id": "hill_1950_inoculation_bmj_obs4",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs6",
@@ -166,7 +191,12 @@
       "age_min_yr": 0,
       "age_max_yr": 0.9166666666666666,
       "parent_obs_id": "hill_1950_inoculation_bmj_obs4",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs7",
@@ -189,7 +219,12 @@
         "nonparalytic_pct": 6.7
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs8",
@@ -208,7 +243,12 @@
       "age_min_yr": 1,
       "age_max_yr": 1.9166666666666667,
       "parent_obs_id": "hill_1950_inoculation_bmj_obs7",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs9",
@@ -227,7 +267,12 @@
       "age_min_yr": 1,
       "age_max_yr": 1.9166666666666667,
       "parent_obs_id": "hill_1950_inoculation_bmj_obs7",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs10",
@@ -250,7 +295,12 @@
         "nonparalytic_pct": 11.7
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs11",
@@ -269,7 +319,12 @@
       "age_min_yr": 2,
       "age_max_yr": 2.9166666666666665,
       "parent_obs_id": "hill_1950_inoculation_bmj_obs10",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs12",
@@ -288,7 +343,12 @@
       "age_min_yr": 2,
       "age_max_yr": 2.9166666666666665,
       "parent_obs_id": "hill_1950_inoculation_bmj_obs10",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs13",
@@ -311,7 +371,12 @@
         "nonparalytic_pct": 15.5
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs14",
@@ -330,7 +395,12 @@
       "age_min_yr": 3,
       "age_max_yr": 3.9166666666666665,
       "parent_obs_id": "hill_1950_inoculation_bmj_obs13",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs15",
@@ -349,7 +419,12 @@
       "age_min_yr": 3,
       "age_max_yr": 3.9166666666666665,
       "parent_obs_id": "hill_1950_inoculation_bmj_obs13",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs16",
@@ -372,7 +447,12 @@
         "nonparalytic_pct": 25
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs17",
@@ -391,7 +471,12 @@
       "age_min_yr": 4,
       "age_max_yr": 4.916666666666667,
       "parent_obs_id": "hill_1950_inoculation_bmj_obs16",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs18",
@@ -410,7 +495,12 @@
       "age_min_yr": 4,
       "age_max_yr": 4.916666666666667,
       "parent_obs_id": "hill_1950_inoculation_bmj_obs16",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs19",
@@ -445,7 +535,12 @@
         ]
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs1",
-      "partition_axis": "age_two_groups"
+      "partition_axis": "age_two_groups",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs20",
@@ -482,7 +577,12 @@
         ]
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs19",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs21",
@@ -519,7 +619,12 @@
         ]
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs19",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs22",
@@ -556,7 +661,12 @@
         ]
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs19",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs23",
@@ -593,7 +703,12 @@
         ]
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs19",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs24",
@@ -623,7 +738,12 @@
         "site_pct": "NA"
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs19",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs25",
@@ -658,7 +778,12 @@
         ]
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs1",
-      "partition_axis": "age_two_groups"
+      "partition_axis": "age_two_groups",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs26",
@@ -688,7 +813,12 @@
         "site_pct": "NA"
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs25",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs27",
@@ -718,7 +848,12 @@
         "site_pct": "NA"
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs25",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs28",
@@ -755,7 +890,12 @@
         ]
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs25",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs29",
@@ -792,7 +932,12 @@
         ]
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs25",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs30",
@@ -829,7 +974,12 @@
         ]
       },
       "parent_obs_id": "hill_1950_inoculation_bmj_obs25",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs31",
@@ -853,7 +1003,12 @@
         "no_paralysis": 1,
         "no_record": 3,
         "same_or_included_pct": 81
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs32",
@@ -877,7 +1032,12 @@
         "no_paralysis": 2,
         "no_record": 2,
         "same_or_included_pct": 25
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs33",
@@ -901,7 +1061,12 @@
         "no_paralysis": 1,
         "no_record": 1,
         "same_or_included_pct": 25
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs34",
@@ -925,7 +1090,12 @@
         "no_paralysis": 1,
         "no_record": 3,
         "same_or_included_pct": 15
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs35",
@@ -949,7 +1119,12 @@
         "no_paralysis": 5,
         "no_record": 9,
         "same_or_included_pct": 42
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs36",
@@ -973,7 +1148,12 @@
         "no_paralysis": 2,
         "no_record": 1,
         "same_or_included_pct": 57
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs37",
@@ -997,7 +1177,12 @@
         "no_paralysis": 1,
         "no_record": 1,
         "same_or_included_pct": 0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs38",
@@ -1021,7 +1206,12 @@
         "no_paralysis": 0,
         "no_record": 1,
         "same_or_included_pct": 0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs39",
@@ -1045,7 +1235,12 @@
         "no_paralysis": 17,
         "no_record": 14,
         "same_or_included_pct": 10
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs40",
@@ -1069,7 +1264,12 @@
         "no_paralysis": 20,
         "no_record": 17,
         "same_or_included_pct": 12
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs41",
@@ -1093,7 +1293,12 @@
         "no_paralysis": 1,
         "no_record": 0,
         "same_or_included_pct": 75
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs42",
@@ -1117,7 +1322,12 @@
         "no_paralysis": 1,
         "no_record": 1,
         "same_or_included_pct": 22
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs43",
@@ -1141,7 +1351,12 @@
         "no_paralysis": 1,
         "no_record": 3,
         "same_or_included_pct": 15
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs44",
@@ -1165,7 +1380,12 @@
         "no_paralysis": 0,
         "no_record": 3,
         "same_or_included_pct": 85
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs45",
@@ -1189,7 +1409,12 @@
         "no_paralysis": 1,
         "no_record": 1,
         "same_or_included_pct": 29
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs46",
@@ -1213,7 +1438,12 @@
         "no_paralysis": 0,
         "no_record": 1,
         "same_or_included_pct": 27
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs47",
@@ -1237,7 +1467,12 @@
         "no_paralysis": 0,
         "no_record": 0,
         "same_or_included_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs48",
@@ -1261,7 +1496,12 @@
         "no_paralysis": 1,
         "no_record": 0,
         "same_or_included_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs49",
@@ -1285,7 +1525,12 @@
         "no_paralysis": 0,
         "no_record": 0,
         "same_or_included_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs50",
@@ -1309,7 +1554,12 @@
         "no_paralysis": 1,
         "no_record": 0,
         "same_or_included_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs51",
@@ -1333,7 +1583,12 @@
         "no_paralysis": 14,
         "no_record": 12,
         "same_or_included_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs52",
@@ -1357,7 +1612,12 @@
         "no_paralysis": 0,
         "no_record": 0,
         "same_or_included_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs53",
@@ -1381,7 +1641,12 @@
         "no_paralysis": 1,
         "no_record": 1,
         "same_or_included_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs54",
@@ -1405,7 +1670,12 @@
         "no_paralysis": 2,
         "no_record": 1,
         "same_or_included_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs55",
@@ -1429,7 +1699,12 @@
         "no_paralysis": 2,
         "no_record": 1,
         "same_or_included_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "event"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs56",
@@ -1444,7 +1719,12 @@
       "serotype_stratum": "all_PV_untyped",
       "denominator_type": "case_only_no_denom",
       "value_provenance": "printed_verbatim",
-      "notes": "Matched subset"
+      "notes": "Matched subset",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs57",
@@ -1462,7 +1742,12 @@
       "dose_stratum": "0–28 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs56",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs58",
@@ -1480,7 +1765,12 @@
       "dose_stratum": "29–91 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs56",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs59",
@@ -1498,7 +1788,12 @@
       "dose_stratum": "3–<6 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs56",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs60",
@@ -1516,7 +1811,12 @@
       "dose_stratum": "6–<12 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs56",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs61",
@@ -1534,7 +1834,12 @@
       "dose_stratum": "12+ months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs56",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs62",
@@ -1552,7 +1857,12 @@
       "dose_stratum": "never",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs56",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs63",
@@ -1570,7 +1880,12 @@
       "dose_stratum": "unknown",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs56",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs64",
@@ -1587,7 +1902,12 @@
       "value_provenance": "printed_verbatim",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs56",
-      "partition_axis": "matched_age"
+      "partition_axis": "matched_age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs65",
@@ -1605,7 +1925,12 @@
       "dose_stratum": "0–28 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs64",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs66",
@@ -1623,7 +1948,12 @@
       "dose_stratum": "29–91 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs64",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs67",
@@ -1641,7 +1971,12 @@
       "dose_stratum": "3–<6 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs64",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs68",
@@ -1659,7 +1994,12 @@
       "dose_stratum": "6–<12 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs64",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs69",
@@ -1677,7 +2017,12 @@
       "dose_stratum": "12+ months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs64",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs70",
@@ -1695,7 +2040,12 @@
       "dose_stratum": "never",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs64",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs71",
@@ -1713,7 +2063,12 @@
       "dose_stratum": "unknown",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs64",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs72",
@@ -1730,7 +2085,12 @@
       "value_provenance": "printed_verbatim",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs56",
-      "partition_axis": "matched_age"
+      "partition_axis": "matched_age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs73",
@@ -1748,7 +2108,12 @@
       "dose_stratum": "0–28 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs72",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs74",
@@ -1766,7 +2131,12 @@
       "dose_stratum": "29–91 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs72",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs75",
@@ -1784,7 +2154,12 @@
       "dose_stratum": "3–<6 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs72",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs76",
@@ -1802,7 +2177,12 @@
       "dose_stratum": "6–<12 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs72",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs77",
@@ -1820,7 +2200,12 @@
       "dose_stratum": "12+ months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs72",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs78",
@@ -1838,7 +2223,12 @@
       "dose_stratum": "never",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs72",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs79",
@@ -1856,7 +2246,12 @@
       "dose_stratum": "unknown",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs72",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs80",
@@ -1871,7 +2266,12 @@
       "serotype_stratum": "all_PV_untyped",
       "denominator_type": "case_only_no_denom",
       "value_provenance": "printed_verbatim",
-      "notes": "Matched subset"
+      "notes": "Matched subset",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs81",
@@ -1889,7 +2289,12 @@
       "dose_stratum": "0–28 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs80",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs82",
@@ -1907,7 +2312,12 @@
       "dose_stratum": "29–91 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs80",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs83",
@@ -1925,7 +2335,12 @@
       "dose_stratum": "3–<6 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs80",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs84",
@@ -1943,7 +2358,12 @@
       "dose_stratum": "6–<12 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs80",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs85",
@@ -1961,7 +2381,12 @@
       "dose_stratum": "12+ months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs80",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs86",
@@ -1979,7 +2404,12 @@
       "dose_stratum": "never",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs80",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs87",
@@ -1997,7 +2427,12 @@
       "dose_stratum": "unknown",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs80",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs88",
@@ -2014,7 +2449,12 @@
       "value_provenance": "printed_verbatim",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs80",
-      "partition_axis": "matched_age"
+      "partition_axis": "matched_age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs89",
@@ -2032,7 +2472,12 @@
       "dose_stratum": "0–28 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs88",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs90",
@@ -2050,7 +2495,12 @@
       "dose_stratum": "29–91 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs88",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs91",
@@ -2068,7 +2518,12 @@
       "dose_stratum": "3–<6 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs88",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs92",
@@ -2086,7 +2541,12 @@
       "dose_stratum": "6–<12 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs88",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs93",
@@ -2104,7 +2564,12 @@
       "dose_stratum": "12+ months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs88",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs94",
@@ -2122,7 +2587,12 @@
       "dose_stratum": "never",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs88",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs95",
@@ -2140,7 +2610,12 @@
       "dose_stratum": "unknown",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs88",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs96",
@@ -2157,7 +2632,12 @@
       "value_provenance": "printed_verbatim",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs80",
-      "partition_axis": "matched_age"
+      "partition_axis": "matched_age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs97",
@@ -2175,7 +2655,11 @@
       "dose_stratum": "0–28 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs96",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs98",
@@ -2193,7 +2677,12 @@
       "dose_stratum": "29–91 days",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs96",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs99",
@@ -2211,7 +2700,12 @@
       "dose_stratum": "3–<6 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs96",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs100",
@@ -2229,7 +2723,12 @@
       "dose_stratum": "6–<12 months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs96",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs101",
@@ -2247,7 +2746,12 @@
       "dose_stratum": "12+ months",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs96",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs102",
@@ -2265,7 +2769,12 @@
       "dose_stratum": "never",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs96",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "hill_1950_inoculation_bmj_obs103",
@@ -2283,7 +2792,12 @@
       "dose_stratum": "unknown",
       "notes": "Matched subset",
       "parent_obs_id": "hill_1950_inoculation_bmj_obs96",
-      "partition_axis": "injection_interval"
+      "partition_axis": "injection_interval",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     }
   ],
   "human_cofactors_and_ve": [
@@ -2302,7 +2816,9 @@
       "extra": {
         "unknown": 41
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp2",
@@ -2319,7 +2835,9 @@
       "extra": {
         "unknown": 1
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp3",
@@ -2336,7 +2854,9 @@
       "extra": {
         "unknown": 10
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp4",
@@ -2353,7 +2873,9 @@
       "extra": {
         "unknown": 11
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp5",
@@ -2370,7 +2892,9 @@
       "extra": {
         "unknown": 6
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp6",
@@ -2387,7 +2911,9 @@
       "extra": {
         "unknown": 13
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp7",
@@ -2409,7 +2935,9 @@
         "unknown_site_excluded": 4,
         "unit": "limb within child"
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp8",
@@ -2431,7 +2959,9 @@
         "unknown_site_excluded": 4,
         "unit": "limb within child"
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp9",
@@ -2453,7 +2983,9 @@
         "unknown_site_excluded": 4,
         "unit": "limb within child"
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp10",
@@ -2475,7 +3007,9 @@
         "unknown_site_excluded": 4,
         "unit": "limb within child"
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp11",
@@ -2497,7 +3031,9 @@
         "unknown_site_excluded": 4,
         "unit": "limb within child"
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp12",
@@ -2519,7 +3055,9 @@
         "unknown_site_excluded": 4,
         "unit": "limb within child"
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp13",
@@ -2543,7 +3081,9 @@
       },
       "value_provenance": "printed_verbatim",
       "n_exposed_or_controls": 36,
-      "n_unexposed_or_controls": 32
+      "n_unexposed_or_controls": 32,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp14",
@@ -2567,7 +3107,9 @@
       },
       "value_provenance": "printed_verbatim",
       "n_exposed_or_controls": 47,
-      "n_unexposed_or_controls": 35
+      "n_unexposed_or_controls": 35,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp15",
@@ -2591,7 +3133,9 @@
       },
       "value_provenance": "printed_verbatim",
       "n_exposed_or_controls": 83,
-      "n_unexposed_or_controls": 67
+      "n_unexposed_or_controls": 67,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp16",
@@ -2609,7 +3153,9 @@
         "days": 1,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp17",
@@ -2627,7 +3173,9 @@
         "days": 7,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp18",
@@ -2645,7 +3193,9 @@
         "days": 8,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp19",
@@ -2663,7 +3213,9 @@
         "days": 9,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp20",
@@ -2681,7 +3233,9 @@
         "days": 10,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp21",
@@ -2699,7 +3253,9 @@
         "days": 11,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp22",
@@ -2717,7 +3273,9 @@
         "days": 12,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp23",
@@ -2735,7 +3293,9 @@
         "days": 13,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp24",
@@ -2753,7 +3313,9 @@
         "days": 14,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp25",
@@ -2771,7 +3333,9 @@
         "days": 15,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp26",
@@ -2789,7 +3353,9 @@
         "days": 16,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp27",
@@ -2807,7 +3373,9 @@
         "days": 17,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp28",
@@ -2825,7 +3393,9 @@
         "days": 18,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp29",
@@ -2843,7 +3413,9 @@
         "days": 19,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp30",
@@ -2861,7 +3433,9 @@
         "days": 20,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp31",
@@ -2879,7 +3453,9 @@
         "days": 21,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp32",
@@ -2897,7 +3473,9 @@
         "days": 22,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp33",
@@ -2915,7 +3493,9 @@
         "days": 25,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp34",
@@ -2933,7 +3513,9 @@
         "days": 28,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp35",
@@ -2950,7 +3532,9 @@
       "extra": {
         "days": "1–28"
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp36",
@@ -2968,7 +3552,9 @@
         "days": 10,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp37",
@@ -2986,7 +3572,9 @@
         "days": 11,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp38",
@@ -3004,7 +3592,9 @@
         "days": 12,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp39",
@@ -3022,7 +3612,9 @@
         "days": 13,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp40",
@@ -3040,7 +3632,9 @@
         "days": 14,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp41",
@@ -3058,7 +3652,9 @@
         "days": 16,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp42",
@@ -3076,7 +3672,9 @@
         "days": 19,
         "comparison": "Parentheses denote no paralysis of injected limb, not necessarily no paralysis elsewhere."
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hill_1950_inoculation_bmj_exp43",
@@ -3093,7 +3691,9 @@
       "extra": {
         "days": "1–28"
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [

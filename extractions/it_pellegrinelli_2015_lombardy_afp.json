@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "it_pellegrinelli_2015_lombardy_afp",
   "pdf_sha256": "a450f313ea5192a588b2e7cf43666a65948d166397042886510eb9dc3abbbdeb",
   "pdf_page_count": 5,
@@ -54,7 +54,12 @@
       "denominator_type": "resident_population",
       "reported_rate_per_100k": 0.7,
       "notes": "Mean annual incidence per 100000 under 15.",
-      "obs_id": "it15_afp"
+      "obs_id": "it15_afp",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "annual_average"
     },
     {
       "setting_id": "it15",
@@ -73,7 +78,12 @@
       "case_share_pct": 57.2,
       "parent_obs_id": "it15_afp",
       "partition_axis": "age",
-      "obs_id": "it15_young"
+      "obs_id": "it15_young",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "setting_id": "it15",
@@ -92,7 +102,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_1997",
       "obs_year_start": 1997,
-      "obs_year_end": 1997
+      "obs_year_end": 1997,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -111,7 +126,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2000",
       "obs_year_start": 2000,
-      "obs_year_end": 2000
+      "obs_year_end": 2000,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -130,7 +150,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2001",
       "obs_year_start": 2001,
-      "obs_year_end": 2001
+      "obs_year_end": 2001,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -149,7 +174,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2002",
       "obs_year_start": 2002,
-      "obs_year_end": 2002
+      "obs_year_end": 2002,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -168,7 +198,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2003",
       "obs_year_start": 2003,
-      "obs_year_end": 2003
+      "obs_year_end": 2003,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -187,7 +222,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2004",
       "obs_year_start": 2004,
-      "obs_year_end": 2004
+      "obs_year_end": 2004,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -206,7 +246,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2005",
       "obs_year_start": 2005,
-      "obs_year_end": 2005
+      "obs_year_end": 2005,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -225,7 +270,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2006",
       "obs_year_start": 2006,
-      "obs_year_end": 2006
+      "obs_year_end": 2006,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -244,7 +294,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2007",
       "obs_year_start": 2007,
-      "obs_year_end": 2007
+      "obs_year_end": 2007,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -263,7 +318,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2008",
       "obs_year_start": 2008,
-      "obs_year_end": 2008
+      "obs_year_end": 2008,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -282,7 +342,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2009",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -301,7 +366,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2010",
       "obs_year_start": 2010,
-      "obs_year_end": 2010
+      "obs_year_end": 2010,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -320,7 +390,12 @@
       "partition_axis": "calendar_year",
       "obs_id": "it15_2011",
       "obs_year_start": 2011,
-      "obs_year_end": 2011
+      "obs_year_end": 2011,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "setting_id": "it15",
@@ -340,7 +415,11 @@
         "stage": "admission",
         "base_n": 131
       },
-      "obs_id": "it15_admission0"
+      "obs_id": "it15_admission0",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "it15",
@@ -360,7 +439,11 @@
         "stage": "followup",
         "base_n": 110
       },
-      "obs_id": "it15_followup0"
+      "obs_id": "it15_followup0",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "it15",
@@ -380,7 +463,11 @@
         "stage": "admission",
         "base_n": 131
       },
-      "obs_id": "it15_admission1"
+      "obs_id": "it15_admission1",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "it15",
@@ -400,7 +487,11 @@
         "stage": "followup",
         "base_n": 110
       },
-      "obs_id": "it15_followup1"
+      "obs_id": "it15_followup1",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "it15",
@@ -420,7 +511,11 @@
         "stage": "admission",
         "base_n": 131
       },
-      "obs_id": "it15_admission2"
+      "obs_id": "it15_admission2",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "it15",
@@ -440,7 +535,11 @@
         "stage": "followup",
         "base_n": 110
       },
-      "obs_id": "it15_followup2"
+      "obs_id": "it15_followup2",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "it15",
@@ -460,7 +559,11 @@
         "stage": "admission",
         "base_n": 131
       },
-      "obs_id": "it15_admission3"
+      "obs_id": "it15_admission3",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "it15",
@@ -480,7 +583,11 @@
         "stage": "followup",
         "base_n": 110
       },
-      "obs_id": "it15_followup3"
+      "obs_id": "it15_followup3",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "it15",
@@ -504,7 +611,11 @@
       "obs_year_start": 1997,
       "obs_year_end": 1997,
       "vapp_exposure_class": "recipient",
-      "notes": "Same two patients at both stages. Admission suspicion, follow-up confirmation."
+      "notes": "Same two patients at both stages. Admission suspicion, follow-up confirmation.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "it15",
@@ -528,7 +639,11 @@
       "obs_year_start": 1997,
       "obs_year_end": 1997,
       "vapp_exposure_class": "recipient",
-      "notes": "Same two patients at both stages. Admission suspicion, follow-up confirmation."
+      "notes": "Same two patients at both stages. Admission suspicion, follow-up confirmation.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     }
   ],
   "source_discrepancies": [
@@ -626,7 +741,10 @@
         "final_diagnosis": "VAPP",
         "classification": "VAPP"
       },
-      "notes": "Table 2 specifies within 28 days."
+      "notes": "Table 2 specifies within 28 days.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "it15_case1",
@@ -648,7 +766,10 @@
         "final_diagnosis": "VAPP",
         "classification": "VAPP"
       },
-      "notes": "Table 2 specifies within 28 days."
+      "notes": "Table 2 specifies within 28 days.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "it15_case2",
@@ -670,7 +791,10 @@
         "final_diagnosis": "GBS",
         "classification": "non_polio_afp"
       },
-      "notes": "Non-polio AFP surveillance patient."
+      "notes": "Non-polio AFP surveillance patient.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 13
     },
     {
       "case_id": "it15_case3",
@@ -692,7 +816,10 @@
         "final_diagnosis": "AFP",
         "classification": "non_polio_afp"
       },
-      "notes": "Non-polio AFP surveillance patient."
+      "notes": "Non-polio AFP surveillance patient.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -818,7 +945,12 @@
       "n_event": 100,
       "reported_pct": 96,
       "notes": "Approximate percentage. At least one serum. Acute and convalescent sampling intended, phase-specific counts unavailable.",
-      "sero_id": "it15_nt"
+      "sero_id": "it15_nt",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     }
   ],
   "digitized_figure_points": [

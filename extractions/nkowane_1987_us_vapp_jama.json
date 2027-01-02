@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "nkowane_1987_us_vapp_jama",
   "pdf_sha256": "e0657c46b151503f484d6949d057fdb6483918e789d4f0b0f045a2a0682dd037",
   "pdf_page_count": 6,
@@ -98,7 +98,10 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1336,Table 2",
-      "notes": "Total BAPPCC paralytic cases 1973-1984. Non-canonical because 1980-1984 overlaps strebel_1992."
+      "notes": "Total BAPPCC paralytic cases 1973-1984. Non-canonical because 1980-1984 overlaps strebel_1992.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nk87_t2_epid_no_opv",
@@ -120,7 +123,10 @@
       "case_share_pct": 7.2,
       "is_primary_extract": "TRUE",
       "locator": "p.1336,Table 2",
-      "notes": "Epidemic cases, no OPV received 4-30 d prior (0 epidemic OPV-received cases)."
+      "notes": "Epidemic cases, no OPV received 4-30 d prior (0 epidemic OPV-received cases).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nk87_t2_endemic_non_va_total",
@@ -142,7 +148,10 @@
       "case_share_pct": 11.6,
       "is_primary_extract": "TRUE",
       "locator": "pp.1336-1337,Table 2",
-      "notes": "Includes 6 other VA (vaccinelike isolates, no recent OPV exposure), 8 wildlike isolates, and 2 with no virus isolated."
+      "notes": "Includes 6 other VA (vaccinelike isolates, no recent OPV exposure), 8 wildlike isolates, and 2 with no virus isolated.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nk87_t2_endemic_other_va",
@@ -169,7 +178,10 @@
       "notes": "Other VA: no recent direct (4-30d) or indirect (4-60d) OPV exposure, vaccinelike isolate; 3 had known contact at 67d/1st, 69d/3rd, 70d/indet. Table 5 ratio 1:45.7M.",
       "extra": {
         "printed_ratio_1_per_m_doses": 45.7
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t2_endemic_non_va_wild_or_uniso",
@@ -191,7 +203,10 @@
       "case_share_pct": 7.2,
       "is_primary_extract": "TRUE",
       "locator": "p.1337",
-      "notes": "8 wildlike isolates plus 2 with no virus isolated."
+      "notes": "8 wildlike isolates plus 2 with no virus isolated.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nk87_t2_recip",
@@ -220,7 +235,10 @@
         "printed_ratio_1_per_m_doses": 7.8,
         "male_n": 20,
         "age_lt1_pct": 89
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t2_contact_hh",
@@ -243,7 +261,10 @@
       "case_share_pct": 26.1,
       "is_primary_extract": "TRUE",
       "locator": "pp.1336-1337,Table 2",
-      "notes": "32 parents (17 fathers, 15 mothers), 2 siblings, 1 cousin, 1 non-relative; 83% linked to first dose."
+      "notes": "32 parents (17 fathers, 15 mothers), 2 siblings, 1 cousin, 1 non-relative; 83% linked to first dose.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t2_contact_nonhh",
@@ -266,7 +287,10 @@
       "case_share_pct": 10.1,
       "is_primary_extract": "TRUE",
       "locator": "pp.1336-1337,Table 2",
-      "notes": "7 relatives (3 uncles, 2 aunts, 2 grandparents), 3 babysitters, 4 playmates/neighbors; 79% linked to first dose."
+      "notes": "7 relatives (3 uncles, 2 aunts, 2 grandparents), 3 babysitters, 4 playmates/neighbors; 79% linked to first dose.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t2_imported",
@@ -288,7 +312,10 @@
       "case_share_pct": 9.5,
       "is_primary_extract": "TRUE",
       "locator": "p.1336,Table 2",
-      "notes": "Exact 13/138 = 9.42%; Table 2 prints 9.5% so percentages sum to 100.0%."
+      "notes": "Exact 13/138 = 9.42%; Table 2 prints 9.5% so percentages sum to 100.0%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nk87_t2_pid",
@@ -317,7 +344,8 @@
       "extra": {
         "printed_ratio_1_per_m_doses": 19.6,
         "male_n": 8
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_vapp_total_all",
@@ -342,7 +370,10 @@
       "notes": "Printed 1:2.6M doses (exact 274.1/105 = 2.61M). 35 recip + 50 contact + 14 PID + 6 other VA.",
       "extra": {
         "printed_ratio_1_per_m_doses": 2.6
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_contact_all",
@@ -369,7 +400,10 @@
         "printed_ratio_1_per_m_doses": 5.5,
         "male_n": 24,
         "age_ge20_n": 39
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_immunocomp_all",
@@ -394,7 +428,10 @@
       "notes": "Printed 1:3.2M doses (exact 3.22M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 3.2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_recip_d1",
@@ -419,7 +456,10 @@
       "notes": "Printed 1:1.2M first doses (exact 41.1/33 = 1.245M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 1.2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_contact_d1",
@@ -444,7 +484,10 @@
       "notes": "Printed 1:1.0M first doses (exact 41.1/41 = 1.002M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 1.0
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_subtot_d1",
@@ -469,7 +512,10 @@
       "notes": "Printed 1:0.55M first doses (exact 41.1/74 = 0.555M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 0.55
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_pid_d1",
@@ -494,7 +540,10 @@
       "notes": "Printed 1:8.2M first doses (exact 8.22M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 8.2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_total_d1",
@@ -519,7 +568,10 @@
       "notes": "Printed 1:0.52M first doses (1 per 520,000).",
       "extra": {
         "printed_ratio_1_per_m_doses": 0.52
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_recip_dsub",
@@ -544,7 +596,10 @@
       "notes": "Printed 1:116.5M subsequent doses (exact 116.50M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 116.5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_contact_dsub",
@@ -569,7 +624,10 @@
       "notes": "Printed 1:25.9M subsequent doses (exact 25.89M). Includes 1 indeterminate-dose contact assigned to subsequent.",
       "extra": {
         "printed_ratio_1_per_m_doses": 25.9
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_subtot_dsub",
@@ -594,7 +652,10 @@
       "notes": "Printed 1:21.2M subsequent doses (exact 21.18M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 21.2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_pid_dsub",
@@ -619,7 +680,10 @@
       "notes": "Printed 1:29.1M subsequent doses (exact 29.125M). Includes 1 contact to indeterminate-dose recipient.",
       "extra": {
         "printed_ratio_1_per_m_doses": 29.1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_t5_total_dsub",
@@ -644,7 +708,10 @@
       "notes": "Printed 1:12.3M subsequent doses (exact 12.26M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 12.3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "nk87_birth_cohort_rate",
@@ -666,7 +733,8 @@
       "reported_rate_per_100k": 0.2558,
       "is_primary_extract": "TRUE",
       "locator": "p.1340",
-      "notes": "Printed as 1 case per 391,000 persons born in US 1973-1984 (41.1M / 105 = 391,429)."
+      "notes": "Printed as 1 case per 391,000 persons born in US 1973-1984 (41.1M / 105 = 391,429).",
+      "time_basis": "period"
     }
   ],
   "human_serology": [],
@@ -813,7 +881,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1339,Table 5",
-      "notes": "Text p.1339 states subsequent-dose recipient risk is 1% of first-dose frequency (approx 93x higher for first dose)."
+      "notes": "Text p.1339 states subsequent-dose recipient risk is 1% of first-dose frequency (approx 93x higher for first dose).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "nk87_dose_contact_1_vs_sub",
@@ -832,7 +902,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1339,Table 5",
-      "notes": "Text p.1339 states subsequent-dose contact risk is 4% of first-dose frequency (approx 26x higher for first dose)."
+      "notes": "Text p.1339 states subsequent-dose contact risk is 4% of first-dose frequency (approx 26x higher for first dose).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "nk87_dose_pid_1_vs_sub",
@@ -851,7 +923,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1339,Table 5",
-      "notes": "Text p.1339 states subsequent-dose PID risk is 28% of first-dose frequency."
+      "notes": "Text p.1339 states subsequent-dose PID risk is 28% of first-dose frequency.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "nk87_contact_vax_none_vs_incomplete",
@@ -866,7 +940,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1337,Table 3",
-      "notes": "Table 3: No vaccine 33 (22 HH, 11 non-HH); IPV <=2: 5 (HH); OPV <=2: 6 (4 HH, 2 non-HH); mOPV >=3: 4 (3 HH, 1 non-HH); >=3 pre-1968 IPV + <=2 OPV: 1 (HH); unknown: 1 (HH). Zero had 3-dose tOPV or post-1968 4-dose IPV."
+      "notes": "Table 3: No vaccine 33 (22 HH, 11 non-HH); IPV <=2: 5 (HH); OPV <=2: 6 (4 HH, 2 non-HH); mOPV >=3: 4 (3 HH, 1 non-HH); >=3 pre-1968 IPV + <=2 OPV: 1 (HH); unknown: 1 (HH). Zero had 3-dose tOPV or post-1968 4-dose IPV.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "nk87_onset_recip_4_24_vs_25_34",
@@ -881,7 +957,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.1337,Fig 2",
-      "notes": "Fig 2 3-day bins (sum 35 exact): 3-6:1, 6-9:3, 9-12:3, 12-15:4, 15-18:6, 18-21:5, 21-24:4, 24-27:4, 27-30:4, 30-33:0, 33-36:1."
+      "notes": "Fig 2 3-day bins (sum 35 exact): 3-6:1, 6-9:3, 9-12:3, 12-15:4, 15-18:6, 18-21:5, 21-24:4, 24-27:4, 27-30:4, 30-33:0, 33-36:1.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "nk87_onset_contact_range",
@@ -896,7 +974,9 @@
       "value_provenance": "digitized_from_figure_exact",
       "is_primary_extract": "TRUE",
       "locator": "p.1338,Fig 3",
-      "notes": "Refined in M6c from pre-v2.4 eyeball (23/27) to pixel-calibrated overlay value (25/25) from Fig. 3 (<=35 d: 0+0+1+8+8+4+4=25; >35 d: 3+10+5+4+3=25; 36 HH + 14 non-HH = 50)."
+      "notes": "Refined in M6c from pre-v2.4 eyeball (23/27) to pixel-calibrated overlay value (25/25) from Fig. 3 (<=35 d: 0+0+1+8+8+4+4=25; >35 d: 3+10+5+4+3=25; 36 HH + 14 non-HH = 50).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -916,7 +996,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.1338",
       "notes": "Landmark early recognition of highly mutated iVDPV1-like Sabin 1 derivative in a PID patient.",
-      "person_cluster_id": "us_vapp_1981_mo_17yr_agamma"
+      "person_cluster_id": "us_vapp_1981_mo_17yr_agamma",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17
     },
     {
       "case_id": "nk87_case_1980_34d_recip",
@@ -931,7 +1014,10 @@
       "onset_interval_days": "34",
       "is_primary_extract": "TRUE",
       "locator": "pp.1336-1337,Table 2,Fig 2",
-      "notes": "Reclassified by 1985 consultant panel from household contact to recipient despite 34-day onset (>30 d criterion)."
+      "notes": "Reclassified by 1985 consultant panel from household contact to recipient despite 34-day onset (>30 d criterion).",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5
     }
   ],
   "animal_and_molecular_phenotypes": [],

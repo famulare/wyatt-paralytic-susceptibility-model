@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "davlantes_2023_nopv2_mmwr",
   "pdf_sha256": "a992db6c76e863bb61418a00dcce79386159e67320c6cb43ed71f63e661dc356",
   "pdf_page_count": 2,
@@ -100,7 +100,10 @@
         "countries_n": 6,
         "approx_denominator_flag": true
       },
-      "notes": "61 paralytic cases across 7 nOPV2-derived cVDPV2 emergences in 6 African countries (Aug 2021-Jul 2023); denominator ~700M global nOPV2 doses (Mar 2021-Sep 7, 2023)"
+      "notes": "61 paralytic cases across 7 nOPV2-derived cVDPV2 emergences in 6 African countries (Aug 2021-Jul 2023); denominator ~700M global nOPV2 doses (Mar 2021-Sep 7, 2023)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_serology": [],
@@ -211,7 +214,9 @@
         "mopv2_emergence_rate_raw": "1 emergence per 10 million doses",
         "outcome_note": "cases_exposed counts independent cVDPV2 emergence events, not individual AFP cases"
       },
-      "notes": "Preliminary author estimate: cVDPV2 emergence rate after nOPV2 (~1 per 100M doses) is approximately 10 times lower than after mOPV2 (~1 per 10M doses)"
+      "notes": "Preliminary author estimate: cVDPV2 emergence rate after nOPV2 (~1 per 100M doses) is approximately 10 times lower than after mOPV2 (~1 per 10M doses)",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [],

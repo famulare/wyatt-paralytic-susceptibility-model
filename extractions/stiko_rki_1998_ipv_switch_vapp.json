@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "stiko_rki_1998_ipv_switch_vapp",
   "pdf_sha256": "4264344fb082bde138d24ac4e756a50b2bb11332dcb7885bfabd5d3ba252d20b",
   "pdf_page_count": 20,
@@ -76,7 +76,10 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "row_granularity": "marginal_total",
-      "cases_n": 14
+      "cases_n": 14,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "stiko98_import",
@@ -93,7 +96,10 @@
       "cases_n": 2,
       "parent_obs_id": "stiko98_total",
       "partition_axis": "reported_origin",
-      "notes": "India and Egypt. Paralysis status unspecified."
+      "notes": "India and Egypt. Paralysis status unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "stiko98_vapp",
@@ -110,7 +116,10 @@
       "cases_n": 12,
       "parent_obs_id": "stiko98_total",
       "partition_axis": "reported_origin",
-      "notes": "Reported VAPP, recipient and contact split unavailable."
+      "notes": "Reported VAPP, recipient and contact split unavailable.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "stiko98_risk_all",
@@ -130,7 +139,9 @@
         "rate_numerator": 1,
         "qualifier": "historical rate"
       },
-      "notes": "Rate basis only. No raw event count or cohort size."
+      "notes": "Rate basis only. No raw event count or cohort size.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "stiko98_risk_first",
@@ -150,7 +161,9 @@
         "rate_numerator": 1,
         "qualifier": "approximately"
       },
-      "notes": "Rate basis only. No raw event count or cohort size."
+      "notes": "Rate basis only. No raw event count or cohort size.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "case_line_lists": [
@@ -178,7 +191,10 @@
           30
         ],
         "course": "Lower limb pain and weakness. Physician after three days, proximal flaccid paralysis and admission on illness day five. Transfer two days later, polio investigation one week after admission."
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 58
     }
   ],
   "virological_surveillance_and_shedding": [

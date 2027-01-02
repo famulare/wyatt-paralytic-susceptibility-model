@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "shahmahmoodi_2010_iran_ivapp_eid",
   "pdf_sha256": "67896b22f5cfd563ab4e641c4aba80a99cbb3f924a1f5479521bbce9e031713e",
   "pdf_page_count": 4,
@@ -92,7 +92,8 @@
       "extra": {
         "years": "1995-2008"
       },
-      "notes": "Total documented iVAPP cases in Iran, 1995-2008 (5 fatal, 1 alive with residual paralysis)"
+      "notes": "Total documented iVAPP cases in Iran, 1995-2008 (5 fatal, 1 alive with residual paralysis)",
+      "time_basis": "period"
     },
     {
       "obs_id": "shah10_ivapp_ivdpv2",
@@ -127,7 +128,8 @@
           6
         ]
       },
-      "notes": "Single-serotype iVDPV2 cases (excludes Patient 5 who co-excreted iVDPV1 and iVDPV2)"
+      "notes": "Single-serotype iVDPV2 cases (excludes Patient 5 who co-excreted iVDPV1 and iVDPV2)",
+      "time_basis": "period"
     },
     {
       "obs_id": "shah10_ivapp_ivdpv3",
@@ -332,7 +334,10 @@
         "shedding_from_onset_table1": "1.2 mo",
         "immunology_table2": "all NA"
       },
-      "notes": "Only patient in series whose immunodeficiency was known prior to paralysis onset"
+      "notes": "Only patient in series whose immunodeficiency was known prior to paralysis onset",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.42
     },
     {
       "case_id": "shah10_pt2",
@@ -371,7 +376,10 @@
           "iga_mg_dl": "<10"
         }
       },
-      "notes": "Persistent iVDPV2 shedding documented during follow-up"
+      "notes": "Persistent iVDPV2 shedding documented during follow-up",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.58
     },
     {
       "case_id": "shah10_pt3",
@@ -410,7 +418,10 @@
           "iga_mg_dl": "<10"
         }
       },
-      "notes": "Onset-to-death interval discrepancy (1 mo in Table 1 vs <3 mo in text) logged in source_discrepancies"
+      "notes": "Onset-to-death interval discrepancy (1 mo in Table 1 vs <3 mo in text) logged in source_discrepancies",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.83
     },
     {
       "case_id": "shah10_pt4",
@@ -448,7 +459,10 @@
           "iga_mg_dl": "<10"
         }
       },
-      "notes": "Only iVDPV3 case in the 1995-2008 Iranian series"
+      "notes": "Only iVDPV3 case in the 1995-2008 Iranian series",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.25
     },
     {
       "case_id": "shah10_pt5",
@@ -487,7 +501,10 @@
           "iga_mg_dl": "<10"
         }
       },
-      "notes": "Dual iVDPV1 and iVDPV2 isolation; hospitalized Feb 2007, died Apr 2007 (text states 1 mo after onset)"
+      "notes": "Dual iVDPV1 and iVDPV2 isolation; hospitalized Feb 2007, died Apr 2007 (text states 1 mo after onset)",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.42
     },
     {
       "case_id": "shah10_pt6",
@@ -524,7 +541,10 @@
           "iga_mg_dl": 25
         }
       },
-      "notes": "Only surviving patient in series; age discrepancy between Table 1 (20 mo) and text (2 yr / 7 mo) logged in source_discrepancies"
+      "notes": "Only surviving patient in series; age discrepancy between Table 1 (20 mo) and text (2 yr / 7 mo) logged in source_discrepancies",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.67
     }
   ],
   "animal_and_molecular_phenotypes": [

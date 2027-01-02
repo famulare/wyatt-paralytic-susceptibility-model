@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cn_sichuan_yang_2023",
   "pdf_sha256": "d5e6b539428cfb29b1893da01be2750a05f8b42bd4ff06cef64644f5bd9f49b5",
   "pdf_page_count": 12,
@@ -189,7 +189,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.7 (PDF p.7)",
-      "notes": "Unique post-SIA AFP surveillance sensitivity rate (Jul-Dec 2019: 2.23/100k; Jan-Jun 2020 COVID-19: 1.13/100k; Sichuan province Jul 2019-Jun 2020: 1.92/100k)."
+      "notes": "Unique post-SIA AFP surveillance sensitivity rate (Jul-Dec 2019: 2.23/100k; Jan-Jun 2020 COVID-19: 1.13/100k; Sichuan province Jul 2019-Jun 2020: 1.92/100k).",
+      "time_basis": "period"
     },
     {
       "obs_id": "cn_y23_post_sia_afp_zero_rep_128",
@@ -222,7 +223,8 @@
         "aba_afp": 4,
         "polio_confirmed": 0
       },
-      "notes": "Sum 27+97+4=128 AFP cases reported during active zero-reporting through Nov 12, 2020; zero confirmed polio."
+      "notes": "Sum 27+97+4=128 AFP cases reported during active zero-reporting through Nov 12, 2020; zero confirmed polio.",
+      "time_basis": "period"
     }
   ],
   "human_serology": [],
@@ -624,7 +626,10 @@
         "lab_positive_date": "2019-06-10 to 2019-06-11",
         "reported_date_intro": "2019-06-16"
       },
-      "notes": "Exact match to cn_z21_CHN23016 in cn_cvdpv2_zhao_2021.json (primary) and cn_z20_afp_case in cn_sichuan_zhou_2020.json."
+      "notes": "Exact match to cn_z21_CHN23016 in cn_cvdpv2_zhao_2021.json (primary) and cn_z20_afp_case in cn_sichuan_zhou_2020.json.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.5
     },
     {
       "case_id": "cn_y23_contact_1",
@@ -693,7 +698,10 @@
         "paralysis_date": "2018-06-28",
         "remarks": "NA"
       },
-      "notes": "Unique Table on p.6: unreported non-polio AFP identified in Jun 2019 hospital record search."
+      "notes": "Unique Table on p.6: unreported non-polio AFP identified in Jun 2019 hospital record search.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 13
     },
     {
       "case_id": "cn_y23_unrep_2",
@@ -714,7 +722,10 @@
         "paralysis_date": "2017-09-18",
         "remarks": "AFP excluded"
       },
-      "notes": "Unique Table on p.6."
+      "notes": "Unique Table on p.6.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "case_id": "cn_y23_unrep_3",
@@ -735,7 +746,10 @@
         "paralysis_date": "2019-02-01",
         "remarks": "NA"
       },
-      "notes": "Unique Table on p.6."
+      "notes": "Unique Table on p.6.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "cn_y23_unrep_4",
@@ -756,7 +770,10 @@
         "paralysis_date": "2016-04-27",
         "remarks": "NA"
       },
-      "notes": "Unique Table on p.6; paralysis date Apr 27, 2016 is 4 d before stated lookback start May 1, 2016."
+      "notes": "Unique Table on p.6; paralysis date Apr 27, 2016 is 4 d before stated lookback start May 1, 2016.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 12
     },
     {
       "case_id": "cn_y23_unrep_5",
@@ -777,7 +794,10 @@
         "paralysis_date": "2017-08-07",
         "remarks": "AFP excluded"
       },
-      "notes": "Unique Table on p.6."
+      "notes": "Unique Table on p.6.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "case_id": "cn_y23_unrep_6",
@@ -798,7 +818,10 @@
         "paralysis_date": "2018-05-28",
         "remarks": "AFP excluded"
       },
-      "notes": "Unique Table on p.6."
+      "notes": "Unique Table on p.6.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "cn_y23_unrep_7",
@@ -819,7 +842,10 @@
         "paralysis_date": "2016-09-18",
         "remarks": "AFP excluded"
       },
-      "notes": "Unique Table on p.6."
+      "notes": "Unique Table on p.6.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "cn_y23_unrep_8",
@@ -840,7 +866,10 @@
         "paralysis_date": "2018-06-05",
         "remarks": "AFP excluded"
       },
-      "notes": "Unique Table on p.6."
+      "notes": "Unique Table on p.6.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "case_id": "cn_y23_unrep_9",
@@ -861,7 +890,10 @@
         "paralysis_date": "2017-11-08",
         "remarks": "NA"
       },
-      "notes": "Unique Table on p.6."
+      "notes": "Unique Table on p.6.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 14
     },
     {
       "case_id": "cn_y23_unrep_10",
@@ -882,7 +914,10 @@
         "paralysis_date": "2016-09-08",
         "remarks": "NA"
       },
-      "notes": "Unique Table on p.6."
+      "notes": "Unique Table on p.6.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     }
   ],
   "animal_and_molecular_phenotypes": [],

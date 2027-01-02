@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "ivanova_2024_migrants_cvdpv2_vaccines",
   "pdf_sha256": "b1caa65a934d82b43f11fd9cd4873219dc4a416b69a148c79a253b478e70e6a0",
   "pdf_page_count": 12,
@@ -555,7 +555,10 @@
           }
         ]
       },
-      "notes": "5/9 samples printed in Table 1 positive (note text says 8 times, Table 1 lists 9 sampling dates). Isolated until negative; contacts negative."
+      "notes": "5/9 samples printed in Table 1 positive (note text says 8 times, Table 1 lists 9 sampling dates). Isolated until negative; contacts negative.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "ivanova24_vdpv2_child2",
@@ -593,7 +596,10 @@
           }
         ]
       },
-      "notes": "Isolated until negative; contacts negative; entered Russia ~2 mo after last Tajikistan AFP case (25 Jul 2021)."
+      "notes": "Isolated until negative; contacts negative; entered Russia ~2 mo after last Tajikistan AFP case (25 Jul 2021).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     }
   ],
   "animal_and_molecular_phenotypes": [

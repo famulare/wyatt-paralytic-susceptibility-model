@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_ruiz_gomez_1992_mexico_sero",
   "pdf_sha256": "4e3f58991f05afec244e5b1e66d8de64289d31e8dfdc7faceea4652a76242d5e",
   "pdf_page_count": 9,
@@ -145,7 +145,12 @@
       "extra": {
         "axis": "grupos de edad",
         "stratum": "12-23"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -237,7 +242,12 @@
       "extra": {
         "axis": "grupos de edad",
         "stratum": "24-35"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -329,7 +339,12 @@
       "extra": {
         "axis": "grupos de edad",
         "stratum": "36-47"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -421,7 +436,12 @@
       "extra": {
         "axis": "grupos de edad",
         "stratum": "48-59"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -444,7 +464,12 @@
       "extra": {
         "axis": "grupos de edad",
         "stratum": "Total"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -467,7 +492,12 @@
       "extra": {
         "axis": "grupos de edad",
         "stratum": "Total"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -490,7 +520,12 @@
       "extra": {
         "axis": "grupos de edad",
         "stratum": "Total"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -513,7 +548,12 @@
       "extra": {
         "axis": "grupos de edad",
         "stratum": "Total"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -537,7 +577,12 @@
         "axis": "lugar de residencia",
         "stratum": "Rural"
       },
-      "subcohort_label": "area_rural"
+      "subcohort_label": "area_rural",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -561,7 +606,12 @@
         "axis": "lugar de residencia",
         "stratum": "Rural"
       },
-      "subcohort_label": "area_rural"
+      "subcohort_label": "area_rural",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -585,7 +635,12 @@
         "axis": "lugar de residencia",
         "stratum": "Rural"
       },
-      "subcohort_label": "area_rural"
+      "subcohort_label": "area_rural",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -609,7 +664,12 @@
         "axis": "lugar de residencia",
         "stratum": "Rural"
       },
-      "subcohort_label": "area_rural"
+      "subcohort_label": "area_rural",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -633,7 +693,12 @@
         "axis": "lugar de residencia",
         "stratum": "Urbano"
       },
-      "subcohort_label": "area_urban"
+      "subcohort_label": "area_urban",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -657,7 +722,12 @@
         "axis": "lugar de residencia",
         "stratum": "Urbano"
       },
-      "subcohort_label": "area_urban"
+      "subcohort_label": "area_urban",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -681,7 +751,12 @@
         "axis": "lugar de residencia",
         "stratum": "Urbano"
       },
-      "subcohort_label": "area_urban"
+      "subcohort_label": "area_urban",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -705,7 +780,12 @@
         "axis": "lugar de residencia",
         "stratum": "Urbano"
       },
-      "subcohort_label": "area_urban"
+      "subcohort_label": "area_urban",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -730,7 +810,12 @@
         "stratum": "No vacunado"
       },
       "notes": "Vaccinated defined by verbal report of at least three doses. Comparator not necessarily zero-dose.",
-      "subcohort_label": "unvaccinated_or_incomplete"
+      "subcohort_label": "unvaccinated_or_incomplete",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -755,7 +840,12 @@
         "stratum": "No vacunado"
       },
       "notes": "Vaccinated defined by verbal report of at least three doses. Comparator not necessarily zero-dose.",
-      "subcohort_label": "unvaccinated_or_incomplete"
+      "subcohort_label": "unvaccinated_or_incomplete",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -780,7 +870,12 @@
         "stratum": "No vacunado"
       },
       "notes": "Vaccinated defined by verbal report of at least three doses. Comparator not necessarily zero-dose.",
-      "subcohort_label": "unvaccinated_or_incomplete"
+      "subcohort_label": "unvaccinated_or_incomplete",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -805,7 +900,12 @@
         "stratum": "No vacunado"
       },
       "notes": "Vaccinated defined by verbal report of at least three doses. Comparator not necessarily zero-dose.",
-      "subcohort_label": "unvaccinated_or_incomplete"
+      "subcohort_label": "unvaccinated_or_incomplete",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -830,7 +930,12 @@
         "stratum": "Vacunado"
       },
       "notes": "Vaccinated defined by verbal report of at least three doses. Comparator not necessarily zero-dose.",
-      "subcohort_label": "vaccinated_3plus_opv"
+      "subcohort_label": "vaccinated_3plus_opv",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -855,7 +960,12 @@
         "stratum": "Vacunado"
       },
       "notes": "Vaccinated defined by verbal report of at least three doses. Comparator not necessarily zero-dose.",
-      "subcohort_label": "vaccinated_3plus_opv"
+      "subcohort_label": "vaccinated_3plus_opv",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -880,7 +990,12 @@
         "stratum": "Vacunado"
       },
       "notes": "Vaccinated defined by verbal report of at least three doses. Comparator not necessarily zero-dose.",
-      "subcohort_label": "vaccinated_3plus_opv"
+      "subcohort_label": "vaccinated_3plus_opv",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -905,7 +1020,12 @@
         "stratum": "Vacunado"
       },
       "notes": "Vaccinated defined by verbal report of at least three doses. Comparator not necessarily zero-dose.",
-      "subcohort_label": "vaccinated_3plus_opv"
+      "subcohort_label": "vaccinated_3plus_opv",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -929,7 +1049,12 @@
         "axis": "acceso a alguna institución de seguridad social",
         "stratum": "No derechohabientes"
       },
-      "subcohort_label": "no_social_security_entitlement"
+      "subcohort_label": "no_social_security_entitlement",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -953,7 +1078,12 @@
         "axis": "acceso a alguna institución de seguridad social",
         "stratum": "No derechohabientes"
       },
-      "subcohort_label": "no_social_security_entitlement"
+      "subcohort_label": "no_social_security_entitlement",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -977,7 +1107,12 @@
         "axis": "acceso a alguna institución de seguridad social",
         "stratum": "No derechohabientes"
       },
-      "subcohort_label": "no_social_security_entitlement"
+      "subcohort_label": "no_social_security_entitlement",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1001,7 +1136,12 @@
         "axis": "acceso a alguna institución de seguridad social",
         "stratum": "No derechohabientes"
       },
-      "subcohort_label": "no_social_security_entitlement"
+      "subcohort_label": "no_social_security_entitlement",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1025,7 +1165,12 @@
         "axis": "acceso a alguna institución de seguridad social",
         "stratum": "Derechohabientes"
       },
-      "subcohort_label": "social_security_entitlement"
+      "subcohort_label": "social_security_entitlement",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1049,7 +1194,12 @@
         "axis": "acceso a alguna institución de seguridad social",
         "stratum": "Derechohabientes"
       },
-      "subcohort_label": "social_security_entitlement"
+      "subcohort_label": "social_security_entitlement",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1073,7 +1223,12 @@
         "axis": "acceso a alguna institución de seguridad social",
         "stratum": "Derechohabientes"
       },
-      "subcohort_label": "social_security_entitlement"
+      "subcohort_label": "social_security_entitlement",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1097,7 +1252,12 @@
         "axis": "acceso a alguna institución de seguridad social",
         "stratum": "Derechohabientes"
       },
-      "subcohort_label": "social_security_entitlement"
+      "subcohort_label": "social_security_entitlement",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1121,7 +1281,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Bajo"
       },
-      "subcohort_label": "ses_low"
+      "subcohort_label": "ses_low",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1145,7 +1310,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Bajo"
       },
-      "subcohort_label": "ses_low"
+      "subcohort_label": "ses_low",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1169,7 +1339,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Bajo"
       },
-      "subcohort_label": "ses_low"
+      "subcohort_label": "ses_low",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1193,7 +1368,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Bajo"
       },
-      "subcohort_label": "ses_low"
+      "subcohort_label": "ses_low",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1217,7 +1397,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Medio"
       },
-      "subcohort_label": "ses_medium"
+      "subcohort_label": "ses_medium",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1241,7 +1426,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Medio"
       },
-      "subcohort_label": "ses_medium"
+      "subcohort_label": "ses_medium",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1265,7 +1455,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Medio"
       },
-      "subcohort_label": "ses_medium"
+      "subcohort_label": "ses_medium",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1289,7 +1484,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Medio"
       },
-      "subcohort_label": "ses_medium"
+      "subcohort_label": "ses_medium",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1313,7 +1513,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Alto"
       },
-      "subcohort_label": "ses_high"
+      "subcohort_label": "ses_high",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1337,7 +1542,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Alto"
       },
-      "subcohort_label": "ses_high"
+      "subcohort_label": "ses_high",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1361,7 +1571,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Alto"
       },
-      "subcohort_label": "ses_high"
+      "subcohort_label": "ses_high",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1385,7 +1600,12 @@
         "axis": "nivel socioeconómico",
         "stratum": "Alto"
       },
-      "subcohort_label": "ses_high"
+      "subcohort_label": "ses_high",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1409,7 +1629,12 @@
         "axis": "nivel de hacinamiento",
         "stratum": "Hacinado"
       },
-      "subcohort_label": "crowding_high"
+      "subcohort_label": "crowding_high",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1433,7 +1658,12 @@
         "axis": "nivel de hacinamiento",
         "stratum": "Hacinado"
       },
-      "subcohort_label": "crowding_high"
+      "subcohort_label": "crowding_high",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1457,7 +1687,12 @@
         "axis": "nivel de hacinamiento",
         "stratum": "Hacinado"
       },
-      "subcohort_label": "crowding_high"
+      "subcohort_label": "crowding_high",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1481,7 +1716,12 @@
         "axis": "nivel de hacinamiento",
         "stratum": "Hacinado"
       },
-      "subcohort_label": "crowding_high"
+      "subcohort_label": "crowding_high",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1505,7 +1745,12 @@
         "axis": "nivel de hacinamiento",
         "stratum": "No hacinado"
       },
-      "subcohort_label": "crowding_low"
+      "subcohort_label": "crowding_low",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1529,7 +1774,12 @@
         "axis": "nivel de hacinamiento",
         "stratum": "No hacinado"
       },
-      "subcohort_label": "crowding_low"
+      "subcohort_label": "crowding_low",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1553,7 +1803,12 @@
         "axis": "nivel de hacinamiento",
         "stratum": "No hacinado"
       },
-      "subcohort_label": "crowding_low"
+      "subcohort_label": "crowding_low",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1577,7 +1832,12 @@
         "axis": "nivel de hacinamiento",
         "stratum": "No hacinado"
       },
-      "subcohort_label": "crowding_low"
+      "subcohort_label": "crowding_low",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1597,7 +1857,12 @@
       "value_provenance": "printed_verbatim",
       "sampling_design_note": "Nayarit",
       "reported_pct": 71.9,
-      "subcohort_label": "state_lowest_pv1"
+      "subcohort_label": "state_lowest_pv1",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1617,7 +1882,12 @@
       "value_provenance": "printed_verbatim",
       "sampling_design_note": "Aguascalientes",
       "reported_pct": 98.4,
-      "subcohort_label": "state_highest_pv1"
+      "subcohort_label": "state_highest_pv1",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1637,7 +1907,12 @@
       "value_provenance": "printed_verbatim",
       "sampling_design_note": "Campeche",
       "reported_pct": 59.7,
-      "subcohort_label": "state_lowest_triple"
+      "subcohort_label": "state_lowest_triple",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1657,7 +1932,12 @@
       "value_provenance": "printed_verbatim",
       "sampling_design_note": "Baja California",
       "reported_pct": 92.1,
-      "subcohort_label": "state_among_highest_triple"
+      "subcohort_label": "state_among_highest_triple",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1677,7 +1957,12 @@
       "value_provenance": "printed_verbatim",
       "sampling_design_note": "Distrito Federal",
       "reported_pct": 99,
-      "subcohort_label": "state_highest_triple"
+      "subcohort_label": "state_highest_triple",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1696,7 +1981,12 @@
       "row_granularity": "marginal_total",
       "value_provenance": "author_estimated",
       "sampling_design_note": "Mean across state band 70-85%",
-      "reported_pct": 77.1
+      "reported_pct": 77.1,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1715,7 +2005,12 @@
       "row_granularity": "marginal_total",
       "value_provenance": "author_estimated",
       "sampling_design_note": "Mean across state band 85.1-90%",
-      "reported_pct": 87.2
+      "reported_pct": 87.2,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1734,7 +2029,12 @@
       "row_granularity": "marginal_total",
       "value_provenance": "author_estimated",
       "sampling_design_note": "Mean across state band >90%",
-      "reported_pct": 94.5
+      "reported_pct": 94.5,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1753,7 +2053,12 @@
       "row_granularity": "marginal_total",
       "value_provenance": "author_estimated",
       "sampling_design_note": "Mean across state band 80-98%",
-      "reported_pct": 95.2
+      "reported_pct": 95.2,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1772,7 +2077,12 @@
       "row_granularity": "marginal_total",
       "value_provenance": "author_estimated",
       "sampling_design_note": "Mean across state band >98%",
-      "reported_pct": 99.2
+      "reported_pct": 99.2,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1791,7 +2101,12 @@
       "row_granularity": "marginal_total",
       "value_provenance": "author_estimated",
       "sampling_design_note": "Mean across state band 70-85%",
-      "reported_pct": 79
+      "reported_pct": 79,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1810,7 +2125,12 @@
       "row_granularity": "marginal_total",
       "value_provenance": "author_estimated",
       "sampling_design_note": "Mean across state band 85.1-90%",
-      "reported_pct": 87.9
+      "reported_pct": 87.9,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "setting_id": "rg_mx",
@@ -1829,7 +2149,12 @@
       "row_granularity": "marginal_total",
       "value_provenance": "author_estimated",
       "sampling_design_note": "Mean across state band >90%",
-      "reported_pct": 94
+      "reported_pct": 94,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     }
   ],
   "source_discrepancies": [

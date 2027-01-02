@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "kamadjeu_2014_somalia_jid",
   "pdf_sha256": "7101bd8b50323f17ba26bbd8c23e8aef58df26c709911eafdaeb84177baaa604",
   "pdf_page_count": 6,
@@ -128,7 +128,10 @@
       "denominator_type": "resident_population",
       "is_primary_extract": "TRUE",
       "locator": "pp.1-3 (j.pp.S181-S183)",
-      "notes": "Confirmed WPV1 through 31 Dec 2013 (index onset 18 Apr 2013, confirmed 9 May 2013). 60% male; mean age 2.6 yr (range 2 mo-27 yr)."
+      "notes": "Confirmed WPV1 through 31 Dec 2013 (index onset 18 Apr 2013, confirmed 9 May 2013). 60% male; mean age 2.6 yr (range 2 mo-27 yr).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "so13_wpv1_age_lt1",
@@ -149,7 +152,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Fig. 2 inset (j.p.S184)",
-      "notes": "Exact printed bar label = 49. Sum of Fig. 2 inset = 186 vs 189 total (3 missing; see source_discrepancies)."
+      "notes": "Exact printed bar label = 49. Sum of Fig. 2 inset = 186 vs 189 total (3 missing; see source_discrepancies).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "so13_wpv1_age_1_5",
@@ -170,7 +178,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Fig. 2 inset (j.p.S184)",
-      "notes": "Exact printed bar label = 124. <1 + 1-5 = 173 vs text '175 of 189 (93%) <5 yr' (see source_discrepancies)."
+      "notes": "Exact printed bar label = 124. <1 + 1-5 = 173 vs text '175 of 189 (93%) <5 yr' (see source_discrepancies).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "so13_wpv1_age_5_10",
@@ -191,7 +200,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Fig. 2 inset (j.p.S184)",
-      "notes": "Exact printed bar label = 10."
+      "notes": "Exact printed bar label = 10.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "so13_wpv1_age_10_15",
@@ -212,7 +222,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Fig. 2 inset (j.p.S184)",
-      "notes": "Exact printed bar label = 2."
+      "notes": "Exact printed bar label = 2.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "so13_wpv1_age_gt15",
@@ -233,7 +244,11 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Fig. 2 inset (j.pp.S183-S184)",
-      "notes": "Exact printed bar label = 1; text p.S183 confirms 1 isolated 27-yr-old adult."
+      "notes": "Exact printed bar label = 1; text p.S183 confirms 1 isolated 27-yr-old adult.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "so13_wpv1_age_lt5_text",
@@ -255,7 +270,12 @@
       "case_share_pct": 93.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3 (j.pp.S181,S183)",
-      "notes": "Text p.S183 states 175 of 189 (93%) were <5 yr (vs Fig. 2 inset 49+124=173/186=93.0%)."
+      "notes": "Text p.S183 states 175 of 189 (93%) were <5 yr (vs Fig. 2 inset 49+124=173/186=93.0%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "so13_wpv1_banadir_70",
@@ -275,7 +295,8 @@
       "case_share_pct": 38.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3 (j.pp.S181,S183)",
-      "notes": "Results p.S183 prints 70 cases (38%); Abstract prints 42% (flagged in source_discrepancies)."
+      "notes": "Results p.S183 prints 70 cases (38%); Abstract prints 42% (flagged in source_discrepancies).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "so13_wpv1_male_share",
@@ -316,7 +337,10 @@
       "case_share_pct": 55.0,
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.S184)",
-      "notes": "55% had 0 OPV doses; almost 80% had <=3 OPV doses (undervaccinated)."
+      "notes": "55% had 0 OPV doses; almost 80% had <=3 OPV doses (undervaccinated).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ke13_ne_spillover_14",
@@ -408,7 +432,10 @@
       "marker_or_seq_summary": "Cluster N5A (northern Nigeria lineage since 2011)",
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2 (j.pp.S181-S182)",
-      "notes": "Hamar Jabjab district, Mogadishu; onset 18 Apr 2013 (epi wk 15), confirmed 9 May 2013; no travel history outside Mogadishu."
+      "notes": "Hamar Jabjab district, Mogadishu; onset 18 Apr 2013 (epi wk 15), confirmed 9 May 2013; no travel history outside Mogadishu.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 2.67
     }
   ],
   "animal_and_molecular_phenotypes": [],

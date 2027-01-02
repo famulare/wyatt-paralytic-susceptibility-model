@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "al_it_fiore_1998_albania_jcm",
   "pdf_sha256": "6921f8d8f150ef4afa9057af2e2fbff03977adf5e410a0fb5d43fc8644760b91",
   "pdf_page_count": 8,
@@ -166,7 +166,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 1 (j.p.1914)",
       "notes": "Total reported AFP Apr-Nov 1996 in 27/36 districts; 70% male (p.3); 78% aged 11-35 yr (p.4). Deaths aged 13-37 yr due to respiratory failure.",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96_wpv1_confirmed",
@@ -193,7 +196,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 1 (j.p.1914)",
-      "notes": "Wild type 1 epidemic strain isolated: 53 residual paralysis, 3 dead, 18 missing follow-up, 0 recovered."
+      "notes": "Wild type 1 epidemic strain isolated: 53 residual paralysis, 3 dead, 18 missing follow-up, 0 recovered.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96_vapp_confirmed",
@@ -220,7 +224,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table 1,Table 2 (j.pp.1913-1915)",
-      "notes": "1 Sabin1 VAPP (1 yr, onset 10d post-NID 9 Apr 1996, G->A480) + 1 Sabin3 VAPP (3909Alb96, 3.5 mo, onset 10d post-OPV 14 Jun 1996, U->C472). Both residual paralysis."
+      "notes": "1 Sabin1 VAPP (1 yr, onset 10d post-NID 9 Apr 1996, G->A480) + 1 Sabin3 VAPP (3909Alb96, 3.5 mo, onset 10d post-OPV 14 Jun 1996, U->C472). Both residual paralysis.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96_compat_tested",
@@ -247,7 +252,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 1 (j.p.1914)",
-      "notes": "Negative or Sabin strain positive: 28 residual paralysis (3 Sabin PV1/3), 3 dead, 14 missing (4 Sabin PV1/3). 43 sampled late or rectal swabs."
+      "notes": "Negative or Sabin strain positive: 28 residual paralysis (3 Sabin PV1/3), 3 dead, 14 missing (4 Sabin PV1/3). 43 sampled late or rectal swabs.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96_compat_nosamp",
@@ -274,7 +282,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 1 (j.p.1914)",
-      "notes": "No sample available: 6 residual paralysis, 10 dead, 3 missing."
+      "notes": "No sample available: 6 residual paralysis, 10 dead, 3 missing.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96_nopolio_tested",
@@ -301,7 +312,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 1 (j.p.1914)",
-      "notes": "Excluded as no polio (recovered from illness), negative or Sabin positive."
+      "notes": "Excluded as no polio (recovered from illness), negative or Sabin positive.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96_nopolio_nosamp",
@@ -328,7 +342,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 1 (j.p.1914)",
-      "notes": "Excluded as no polio (recovered from illness), no sample available."
+      "notes": "Excluded as no polio (recovered from illness), no sample available.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96_residual_total",
@@ -354,7 +371,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 1 (j.p.1914)",
       "notes": "Table 1 sum: 53 WPV1 + 2 VAPP + 28 compatible(neg/Sabin) + 6 compatible(no sample) = 89. Abstract p.2 states 87 (53+28+6 excluding 2 VAPP).",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "al96_wpv1_cfr_confirmed",
@@ -380,7 +399,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 1 (j.p.1914)",
       "notes": "Deaths among lab-confirmed WPV1 patients (3/74); 13 more deaths were in polio-compatible group (3 tested neg/Sabin + 10 no sample).",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96_afp_cfr_polio_plus_compat",
@@ -406,7 +428,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.4,Table 1 (j.p.1914)",
       "notes": "All 16 deaths occurred in ages 13-37 yr during first half of outbreak from respiratory failure; denom 74 WPV1 + 64 compatible = 138 (excl. 2 VAPP, 5 excluded).",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96_polio_age_11_35_share",
@@ -432,7 +455,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.1914)",
       "notes": "78% of outbreak patients were aged 11-35 yr.",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 36,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96_afp_male_share",
@@ -458,7 +486,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.1913)",
       "notes": "Males represented 70% of the 145 AFP patients.",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al78_wpv_outbreak",
@@ -484,7 +515,9 @@
       "is_primary_extract": "FALSE",
       "locator": "p.2 (j.p.1912)",
       "notes": "1978 outbreak associated with either WPV1 or WPV3.",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "al80_95_afp_total",
@@ -510,7 +543,9 @@
       "is_primary_extract": "FALSE",
       "locator": "p.2 (j.p.1912)",
       "notes": "1980-1995 AFP surveillance (Ref 5).",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "al80_95_vapp_total",
@@ -537,7 +572,9 @@
       "locator": "p.2 (j.p.1912)",
       "notes": "11 of 93 AFP cases in 1980-1995 classified as VAPP (Ref 5).",
       "is_canonical_partition": "FALSE",
-      "partition_axis": "who_case_classification"
+      "partition_axis": "who_case_classification",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "yu96_kosovo_wpv1",
@@ -563,7 +600,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2 (j.p.1912)",
       "notes": "Kosovo, FR Yugoslavia, Aug-Oct 1996; unvaccinated children.",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "gr96_wpv1",
@@ -589,7 +627,8 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3 (j.pp.1912-1913)",
       "notes": "End of June to Sep 1996, 3 distinct regions of Greece.",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [
@@ -613,7 +652,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.3,5-6 (j.pp.1913,1915-1916)",
       "notes": "No significant difference among confirmed polio, compatible, and excluded AFP.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "sero_id": "al96_afp_pv2_ab",
@@ -635,7 +677,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.5-6 (j.pp.1915-1916)",
       "notes": "No significant difference among confirmed, compatible, and excluded AFP.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "sero_id": "al96_afp_pv3_ab",
@@ -657,7 +702,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.5-6 (j.pp.1915-1916)",
       "notes": "No significant difference among confirmed, compatible, and excluded AFP.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "sero_id": "al96_paired_seroconv_pv1",
@@ -815,7 +863,10 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table 1 (j.pp.1913-1914)",
-      "notes": "First poliovirus-positive AFP case in Albania 1996; classified as type 1 VAPP."
+      "notes": "First poliovirus-positive AFP case in Albania 1996; classified as type 1 VAPP.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "case_id": "al96_index_wpv1_30m",
@@ -834,7 +885,10 @@
       "pid_or_cofactor": "high Ab titers to all 3 PV types",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.1913)",
-      "notes": "Apparent index case for epidemic, paralysis onset 23 May 1996."
+      "notes": "Apparent index case for epidemic, paralysis onset 23 May 1996.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 30
     },
     {
       "case_id": "al96_third_dual_2y",
@@ -853,7 +907,10 @@
       "pid_or_cofactor": "northern Albania",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.1913)",
-      "notes": "Onset 26 May 1996; WPV1 isolation confirmed epidemic poliomyelitis."
+      "notes": "Onset 26 May 1996; WPV1 isolation confirmed epidemic poliomyelitis.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "al96_t2_3909alb96",
@@ -872,7 +929,10 @@
       "pid_or_cofactor": "Region: Has; onset 06/14/1996",
       "is_primary_extract": "TRUE",
       "locator": "pp.3,5,Table 2 (j.pp.1913,1915)",
-      "notes": "Poliomyelitis (VAPP, fn c)."
+      "notes": "Poliomyelitis (VAPP, fn c).",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.29
     },
     {
       "case_id": "al96_t2_3994alb96",
@@ -891,7 +951,10 @@
       "pid_or_cofactor": "Region: Fier; onset 09/01/1996",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 2 (j.p.1915)",
-      "notes": "Polio compatible."
+      "notes": "Polio compatible.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.07
     },
     {
       "case_id": "al96_t2_3967alb96",
@@ -910,7 +973,10 @@
       "pid_or_cofactor": "Region: Kukes; onset 09/13/1996",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 2 (j.p.1915)",
-      "notes": "Confirmed poliomyelitis."
+      "notes": "Confirmed poliomyelitis.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.42
     },
     {
       "case_id": "al96_t2_3993alb96",
@@ -929,7 +995,10 @@
       "pid_or_cofactor": "Region: Tirana; onset 09/15/1996",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 2 (j.p.1915)",
-      "notes": "Polio compatible; onset same day as receipt of vaccine (fn e)."
+      "notes": "Polio compatible; onset same day as receipt of vaccine (fn e).",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.17
     },
     {
       "case_id": "al96_t2_4029alb96",
@@ -948,7 +1017,10 @@
       "pid_or_cofactor": "Region: Kukes; onset 09/19/1996",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 2 (j.p.1915)",
-      "notes": "Confirmed poliomyelitis."
+      "notes": "Confirmed poliomyelitis.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.15
     },
     {
       "case_id": "al96_t2_4035alb96",
@@ -967,7 +1039,10 @@
       "pid_or_cofactor": "Region: Lac; onset 09/20/1996",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 2 (j.p.1915)",
-      "notes": "Polio compatible."
+      "notes": "Polio compatible.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.33
     },
     {
       "case_id": "al96_t2_3989alb96",
@@ -986,7 +1061,10 @@
       "pid_or_cofactor": "Region: Lac; onset 09/23/1996",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 2 (j.p.1915)",
-      "notes": "Confirmed poliomyelitis."
+      "notes": "Confirmed poliomyelitis.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.11
     },
     {
       "case_id": "al96_t2_4024alb96",
@@ -1005,7 +1083,10 @@
       "pid_or_cofactor": "Region: Shkoder; onset 10/02/1996",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 2 (j.p.1915)",
-      "notes": "Polio compatible."
+      "notes": "Polio compatible.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.29
     },
     {
       "case_id": "al96_t2_4055alb96",
@@ -1024,7 +1105,10 @@
       "pid_or_cofactor": "Region: Mat; onset 10/13/1996",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 2 (j.p.1915)",
-      "notes": "Polio compatible; 6 days post-OPV (fn a)."
+      "notes": "Polio compatible; 6 days post-OPV (fn a).",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.38
     },
     {
       "case_id": "al96_t2_4075alb96",

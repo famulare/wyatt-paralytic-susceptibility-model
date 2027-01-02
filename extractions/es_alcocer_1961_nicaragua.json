@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_alcocer_1961_nicaragua",
   "pdf_sha256": "8deaf89f76b2c2ac831408fe5a82df87000b3996a9c428c3f6b8cd81cd711975",
   "pdf_page_count": 12,
@@ -113,7 +113,10 @@
       "visual_verified": "TRUE",
       "notes": "Thru 14 Aug 1960: 32 vacc (22 Managua, 16 confirmed PV1) + 240 unvacc",
       "case_share_pct": 100,
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_tot",
@@ -141,7 +144,10 @@
       "visual_verified": "TRUE",
       "notes": "CFR 1.8%; 103 Managua + 122 other depts (Cuadro 4 Managua sum=113)",
       "case_share_pct": 100,
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_u_10p",
@@ -169,7 +175,11 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC unvaccinated (total 198, 4 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_u_1y",
@@ -197,7 +207,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC unvaccinated (total 198, 4 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_u_2y",
@@ -225,7 +240,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC unvaccinated (total 198, 4 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_u_3y",
@@ -253,7 +273,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC unvaccinated (total 198, 4 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_u_4y",
@@ -281,7 +306,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC unvaccinated (total 198, 4 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_u_5_9y",
@@ -309,7 +339,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC unvaccinated (total 198, 4 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_u_lt1",
@@ -337,7 +372,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC unvaccinated (total 198, 4 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_v_10p",
@@ -365,7 +405,10 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC vaccinated (total 27, 0 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 10
     },
     {
       "obs_id": "ni_5960_nic_v_1y",
@@ -393,7 +436,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC vaccinated (total 27, 0 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_v_2y",
@@ -421,7 +469,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC vaccinated (total 27, 0 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_v_3y",
@@ -449,7 +502,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC vaccinated (total 27, 0 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_v_4y",
@@ -477,7 +535,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC vaccinated (total 27, 0 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_v_5_9y",
@@ -505,7 +568,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC vaccinated (total 27, 0 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "ni_5960_nic_v_lt1",
@@ -533,7 +601,12 @@
       "visual_verified": "TRUE",
       "notes": "1 Jan 1959-14 May 1960 NIC vaccinated (total 27, 0 deaths)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     }
   ],
   "human_serology": [],
@@ -635,7 +708,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.203-204,Cuadro 7-8",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 2.67
     },
     {
       "case_id": "ni_case_9_imr",
@@ -656,7 +732,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.203-204,Cuadro 7-8",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.58
     },
     {
       "case_id": "ni_case_11_rjmm",
@@ -677,7 +756,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.203-204,Cuadro 7-8",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.83
     },
     {
       "case_id": "ni_case_12_lmgn",
@@ -698,7 +780,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.203-204,Cuadro 7-8",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.42
     },
     {
       "case_id": "ni_case_24_msl",
@@ -719,7 +804,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.203-204,Cuadro 7-8",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75
     }
   ],
   "animal_and_molecular_phenotypes": [],

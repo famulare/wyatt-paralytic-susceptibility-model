@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "melnick_1962_israel_1961",
   "pdf_sha256": "7d38d1deced13499df9421a224e444ae4c0ca501b0272650a0821f36b0e5f1b4",
   "pdf_page_count": 14,
@@ -379,7 +379,10 @@
         "pv3": 7,
         "other": 8
       },
-      "notes": "Table 1 prints 39 paralytic cases in 1960 (text p.225 prints 33; logged in source_discrepancies)."
+      "notes": "Table 1 prints 39 paralytic cases in 1960 (text p.225 prints 33; logged in source_discrepancies).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_1961_total",
@@ -407,7 +410,10 @@
         "nonjews_pop": 229844,
         "nonjews_rate_per_100k": 46.12
       },
-      "notes": "1961 Israel WPV1 outbreak total: 207 paralytic cases, 17 deaths (Jews 101 [10 deaths], non-Jews 106 [7 deaths])."
+      "notes": "1961 Israel WPV1 outbreak total: 207 paralytic cases, 17 deaths (Jews 101 [10 deaths], non-Jews 106 [7 deaths]).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_0_5mo_jews",
@@ -430,7 +436,12 @@
         "ethnic_group": "Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 0.499
+      "age_max_yr": 0.499,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 0.5,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_0_5mo_nonjews",
@@ -453,7 +464,12 @@
         "ethnic_group": "Non-Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 0.499
+      "age_max_yr": 0.499,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 0.5,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_6_11mo_jews",
@@ -476,7 +492,12 @@
         "ethnic_group": "Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 0.999
+      "age_max_yr": 0.999,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_6_11mo_nonjews",
@@ -499,7 +520,12 @@
         "ethnic_group": "Non-Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 0.999
+      "age_max_yr": 0.999,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_1y_jews",
@@ -522,7 +548,12 @@
         "ethnic_group": "Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 1.999
+      "age_max_yr": 1.999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_1y_nonjews",
@@ -545,7 +576,12 @@
         "ethnic_group": "Non-Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 1.999
+      "age_max_yr": 1.999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_2y_jews",
@@ -568,7 +604,12 @@
         "ethnic_group": "Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 2.999
+      "age_max_yr": 2.999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_2y_nonjews",
@@ -591,7 +632,12 @@
         "ethnic_group": "Non-Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 2.999
+      "age_max_yr": 2.999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_3y_jews",
@@ -614,7 +660,12 @@
         "ethnic_group": "Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 3.999
+      "age_max_yr": 3.999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_3y_nonjews",
@@ -637,7 +688,12 @@
         "ethnic_group": "Non-Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 3.999
+      "age_max_yr": 3.999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_4y_jews",
@@ -660,7 +716,12 @@
         "ethnic_group": "Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 4.999
+      "age_max_yr": 4.999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_4y_nonjews",
@@ -706,7 +767,12 @@
         "ethnic_group": "Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 8.999
+      "age_max_yr": 8.999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_5_8y_nonjews",
@@ -729,7 +795,12 @@
         "ethnic_group": "Non-Jews"
       },
       "notes": "Table 3 age x ethnic case and death counts.",
-      "age_max_yr": 8.999
+      "age_max_yr": 8.999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_9py_jews",
@@ -751,7 +822,11 @@
       "extra": {
         "ethnic_group": "Jews"
       },
-      "notes": "Includes 6 adults (2 deaths) per p.228 text."
+      "notes": "Includes 6 adults (2 deaths) per p.228 text.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 9,
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t3_1961_9py_nonjews",
@@ -796,7 +871,10 @@
         "district": "Northern (except Acre)",
         "ethnic_group": "Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_north_excl_acre_nonjews",
@@ -819,7 +897,10 @@
         "district": "Northern (except Acre)",
         "ethnic_group": "Non-Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_acre_jews",
@@ -842,7 +923,10 @@
         "district": "Acre",
         "ethnic_group": "Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_acre_nonjews",
@@ -865,7 +949,10 @@
         "district": "Acre",
         "ethnic_group": "Non-Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_haifa_jews",
@@ -888,7 +975,10 @@
         "district": "Haifa",
         "ethnic_group": "Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_haifa_nonjews",
@@ -911,7 +1001,10 @@
         "district": "Haifa",
         "ethnic_group": "Non-Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_hadera_jews",
@@ -934,7 +1027,10 @@
         "district": "Hadera",
         "ethnic_group": "Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_hadera_nonjews",
@@ -957,7 +1053,10 @@
         "district": "Hadera",
         "ethnic_group": "Non-Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_central_jews",
@@ -980,7 +1079,10 @@
         "district": "Central",
         "ethnic_group": "Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_central_nonjews",
@@ -1003,7 +1105,10 @@
         "district": "Central",
         "ethnic_group": "Non-Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_tel_aviv_jews",
@@ -1026,7 +1131,10 @@
         "district": "Tel-Aviv",
         "ethnic_group": "Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_tel_aviv_nonjews",
@@ -1049,7 +1157,10 @@
         "district": "Tel-Aviv",
         "ethnic_group": "Non-Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_south_jer_jews",
@@ -1072,7 +1183,10 @@
         "district": "Southern and Jerusalem",
         "ethnic_group": "Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t4_1961_south_jer_nonjews",
@@ -1095,7 +1209,10 @@
         "district": "Southern and Jerusalem",
         "ethnic_group": "Non-Jews"
       },
-      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical)."
+      "notes": "Table 4 district x ethnic breakdown with exact populations and printed rates per 100,000 (non-canonical partition; age_x_ethnic_1961 is canonical).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "il_mel62_t10_sepdec_1950_51",
@@ -1179,7 +1296,10 @@
         "endemicity_label": "Epidemic rates Apr-May, post-Sabin 1",
         "metric": "mean cases Sept-Dec"
       },
-      "notes": "1961 Sept-Dec count (1 Sep + 1 Oct + 0 Nov + 0 Dec = 2)."
+      "notes": "1961 Sept-Dec count (1 Sep + 1 Oct + 0 Nov + 0 Dec = 2).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "il_mel62_1962_wpv3_total",
@@ -1203,7 +1323,8 @@
         "onset_window": "Mar 19-Jun 11, 1962",
         "zero_cases_after": "Jun 11 through early Oct 1962"
       },
-      "notes": "All 12 paralytic cases in spring 1962 were type 3, Northern Israel (3 Jewish, 9 Arab)."
+      "notes": "All 12 paralytic cases in spring 1962 were type 3, Northern Israel (3 Jewish, 9 Arab).",
+      "time_basis": "period"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -1240,7 +1361,9 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
-      "locator": "p.226 (PDF p.2), Table 1"
+      "locator": "p.226 (PDF p.2), Table 1",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "il_mel62_t1_1960_pv2",
@@ -1256,7 +1379,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.226 (PDF p.2), Table 1",
-      "notes": "18/31 typed polioviruses = 58.1% (text p.226 says ~60%)."
+      "notes": "18/31 typed polioviruses = 58.1% (text p.226 says ~60%).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "il_mel62_t1_1960_pv3",
@@ -1271,7 +1396,9 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
-      "locator": "p.226 (PDF p.2), Table 1"
+      "locator": "p.226 (PDF p.2), Table 1",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "il_mel62_1961_cases_pv1",
@@ -1288,7 +1415,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.229 (PDF p.5), text",
-      "notes": "175/207 patients sampled -> 160 positive (149 PV1, 3 PV3, 0 PV2, 8 untyped/NPEV)."
+      "notes": "175/207 patients sampled -> 160 positive (149 PV1, 3 PV3, 0 PV2, 8 untyped/NPEV).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "il_mel62_1961_cases_pv2",
@@ -1304,7 +1433,9 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
-      "locator": "p.229 (PDF p.5), text"
+      "locator": "p.229 (PDF p.5), text",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "il_mel62_1961_cases_pv3",
@@ -1320,7 +1451,9 @@
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
-      "locator": "p.229 (PDF p.5), text"
+      "locator": "p.229 (PDF p.5), text",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "il_mel62_1961_cases_untyped_ev",
@@ -1337,7 +1470,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.229 (PDF p.5), text",
-      "notes": "8 strains failed to type with polio antisera (presumed NPEV or mixtures)."
+      "notes": "8 strains failed to type with polio antisera (presumed NPEV or mixtures).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "il_mel62_1962_cases_pv3",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cn_sichuan_yan_2014",
   "pdf_sha256": "e8f17246e0a09a123694d6d79b395537d34f1450e5b4379cd1aad0ddeb2bea9b",
   "pdf_page_count": 7,
@@ -93,7 +93,10 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2(1012-1013),Table 1",
-      "notes": "All 4 AFP cases (2 M, 2 F) were unimmunized children aged 0.7-1.1 yr diagnosed as laboratory-confirmed polio; total Aba County population 0.813 million."
+      "notes": "All 4 AFP cases (2 M, 2 F) were unimmunized children aged 0.7-1.1 yr diagnosed as laboratory-confirmed polio; total Aba County population 0.813 million.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cn_y14_aba_vdpv2_3",
@@ -226,7 +229,10 @@
         "source": "AFP",
         "outbreak_cluster_id": "aba_2011_2012_cvdpv2"
       },
-      "notes": "First detected AFP case in Aba County cluster; classified as pre-VDPV2."
+      "notes": "First detected AFP case in Aba County cluster; classified as pre-VDPV2.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.7
     },
     {
       "case_id": "cn_y14_CHN15284",
@@ -253,7 +259,10 @@
         "source": "AFP",
         "outbreak_cluster_id": "aba_2011_2012_cvdpv2"
       },
-      "notes": "Second AFP case in cluster."
+      "notes": "Second AFP case in cluster.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.9
     },
     {
       "case_id": "cn_y14_CHN16003",
@@ -280,7 +289,10 @@
         "source": "AFP",
         "outbreak_cluster_id": "aba_2011_2012_cvdpv2"
       },
-      "notes": "Third AFP case in cluster; index case for contact CHN16019c."
+      "notes": "Third AFP case in cluster; index case for contact CHN16019c.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.1
     },
     {
       "case_id": "cn_y14_CHN16017",
@@ -307,7 +319,10 @@
         "source": "AFP",
         "outbreak_cluster_id": "aba_2011_2012_cvdpv2"
       },
-      "notes": "Fourth and most divergent AFP case; retained temperature-sensitive phenotype despite attenuation-site reversion."
+      "notes": "Fourth and most divergent AFP case; retained temperature-sensitive phenotype despite attenuation-site reversion.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.8
     },
     {
       "case_id": "cn_y14_CHN16019c",
@@ -334,7 +349,10 @@
         "source": "Contact of case CHN16003",
         "outbreak_cluster_id": "aba_2011_2012_cvdpv2"
       },
-      "notes": "Table 1 lists OPV doses as Unknown (conflicts with Wang 2017 p.5 stating 3 doses)."
+      "notes": "Table 1 lists OPV doses as Unknown (conflicts with Wang 2017 p.5 stating 3 doses).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     }
   ],
   "animal_and_molecular_phenotypes": [

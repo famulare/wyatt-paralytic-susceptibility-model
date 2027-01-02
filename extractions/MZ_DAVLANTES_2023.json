@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "MZ_DAVLANTES_2023",
   "pdf_sha256": "f88c809f0ac12cc50a84a485bba7b641e817f1ee548450af90a236f664b2109a",
   "pdf_page_count": 7,
@@ -130,7 +130,10 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1,Fig. 1 (j.pp.391,393)",
-      "notes": "Pooled Nov 2021-Dec 2022 (as of 7 Apr 2023): 1 Malawi + 8 Mozambique. Median age 59 mo."
+      "notes": "Pooled Nov 2021-Dec 2022 (as of 7 Apr 2023): 1 Malawi + 8 Mozambique. Median age 59 mo.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mzmw_wpv1_age_ge5",
@@ -151,7 +154,11 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2 (j.pp.391-392)",
-      "notes": "5/9 aged >=5 yr; p.2 states all 5 occurred in Mozambique."
+      "notes": "5/9 aged >=5 yr; p.2 states all 5 occurred in Mozambique.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mzmw_wpv1_age_lt5",
@@ -172,7 +179,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2 (j.pp.391-392)",
-      "notes": "Complement of 5/9 aged >=5 yr (9-5=4); 3 in Mozambique + 1 in Malawi."
+      "notes": "Complement of 5/9 aged >=5 yr (9-5=4); 3 in Mozambique + 1 in Malawi.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mzmw_wpv1_opv_ge3",
@@ -194,7 +206,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1 (j.p.391)",
-      "notes": "Only 2/9 patients had received >=3 OPV doses."
+      "notes": "Only 2/9 patients had received >=3 OPV doses.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mzmw_wpv1_opv_lt3",
@@ -216,7 +229,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1 (j.p.391)",
-      "notes": "Complement of 2/9 with >=3 OPV doses (9-2=7)."
+      "notes": "Complement of 2/9 with >=3 OPV doses (9-2=7).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mz_tete_wpv1_total_8",

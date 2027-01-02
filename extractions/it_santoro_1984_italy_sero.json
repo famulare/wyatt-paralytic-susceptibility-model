@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "it_santoro_1984_italy_sero",
   "pdf_sha256": "d54e35d09144fec02f82966e1bf02db63a465b1bfc0a098089b8d67babe80a3e",
   "pdf_page_count": 5,
@@ -76,7 +76,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_2",
@@ -92,7 +97,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_3",
@@ -111,7 +121,12 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "vaccination_status_raw": "8 nv, 2 nk, 1v"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_4",
@@ -131,7 +146,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_5",
@@ -152,7 +172,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 37.9,
         "positive_gmt_ci95_upper": 56.6
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_6",
@@ -172,7 +197,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_7",
@@ -193,7 +223,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 51.8,
         "positive_gmt_ci95_upper": 71.0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_8",
@@ -213,7 +248,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_9",
@@ -234,7 +274,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 38.9,
         "positive_gmt_ci95_upper": 58.6
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_10",
@@ -250,7 +295,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_11",
@@ -266,7 +316,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_12",
@@ -285,7 +340,12 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "vaccination_status_raw": "6 nv, 1 nk"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_13",
@@ -305,7 +365,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_14",
@@ -326,7 +391,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 37.5,
         "positive_gmt_ci95_upper": 43.9
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_15",
@@ -346,7 +416,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_16",
@@ -367,7 +442,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 46.5,
         "positive_gmt_ci95_upper": 59.0
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_17",
@@ -387,7 +467,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_18",
@@ -408,7 +493,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 34.4,
         "positive_gmt_ci95_upper": 46.6
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_19",
@@ -424,7 +514,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_20",
@@ -440,7 +535,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_21",
@@ -459,7 +559,12 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "vaccination_status_raw": "1 nk"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_22",
@@ -479,7 +584,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_23",
@@ -500,7 +610,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 27.9,
         "positive_gmt_ci95_upper": 37.5
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_24",
@@ -520,7 +635,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_25",
@@ -541,7 +661,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 41.1,
         "positive_gmt_ci95_upper": 53.8
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_26",
@@ -561,7 +686,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_27",
@@ -582,7 +712,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 29.1,
         "positive_gmt_ci95_upper": 39.1
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_28",
@@ -598,7 +733,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_29",
@@ -614,7 +754,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_30",
@@ -633,7 +778,12 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "vaccination_status_raw": "1 v2"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_31",
@@ -653,7 +803,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_32",
@@ -674,7 +829,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 24.3,
         "positive_gmt_ci95_upper": 33.0
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_33",
@@ -694,7 +854,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_34",
@@ -715,7 +880,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 37.7,
         "positive_gmt_ci95_upper": 49.8
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_35",
@@ -735,7 +905,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_36",
@@ -756,7 +931,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 24.4,
         "positive_gmt_ci95_upper": 33.5
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_37",
@@ -772,7 +952,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_38",
@@ -788,7 +973,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_39",
@@ -807,7 +997,12 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "vaccination_status_raw": "1 nv"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_40",
@@ -827,7 +1022,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_41",
@@ -848,7 +1048,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 21.1,
         "positive_gmt_ci95_upper": 28.4
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_42",
@@ -868,7 +1073,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_43",
@@ -889,7 +1099,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 43.7,
         "positive_gmt_ci95_upper": 57.6
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_44",
@@ -909,7 +1124,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_45",
@@ -930,7 +1150,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 20.7,
         "positive_gmt_ci95_upper": 28.8
-      }
+      },
+      "age_kind": "single_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_46",
@@ -946,7 +1171,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_47",
@@ -962,7 +1192,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_48",
@@ -981,7 +1216,12 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "vaccination_status_raw": "2 v4"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_49",
@@ -1001,7 +1241,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_50",
@@ -1022,7 +1267,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 23.5,
         "positive_gmt_ci95_upper": 26.7
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_51",
@@ -1042,7 +1292,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_52",
@@ -1063,7 +1318,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 40.6,
         "positive_gmt_ci95_upper": 46.1
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_53",
@@ -1083,7 +1343,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_54",
@@ -1104,7 +1369,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 21.3,
         "positive_gmt_ci95_upper": 24.3
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_55",
@@ -1120,7 +1390,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_56",
@@ -1136,7 +1411,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_57",
@@ -1155,7 +1435,12 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "vaccination_status_raw": "1 nv"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_58",
@@ -1175,7 +1460,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_59",
@@ -1196,7 +1486,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 18.6,
         "positive_gmt_ci95_upper": 22.5
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_60",
@@ -1216,7 +1511,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_61",
@@ -1237,7 +1537,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 31.9,
         "positive_gmt_ci95_upper": 38.5
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_62",
@@ -1257,7 +1562,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_63",
@@ -1278,7 +1588,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 18.7,
         "positive_gmt_ci95_upper": 22.4
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_64",
@@ -1294,7 +1609,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_65",
@@ -1310,7 +1630,12 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_66",
@@ -1329,7 +1654,12 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "vaccination_status_raw": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_67",
@@ -1349,7 +1679,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_68",
@@ -1370,7 +1705,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 24.6,
         "positive_gmt_ci95_upper": 30.4
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_69",
@@ -1390,7 +1730,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_70",
@@ -1411,7 +1756,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 32.2,
         "positive_gmt_ci95_upper": 38.6
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_71",
@@ -1431,7 +1781,12 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_72",
@@ -1452,7 +1807,12 @@
       "extra": {
         "positive_gmt_ci95_lower": 19.8,
         "positive_gmt_ci95_upper": 24.5
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_73",
@@ -1468,7 +1828,11 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_74",
@@ -1484,7 +1848,11 @@
       "cutoff_titer": "1:2",
       "timing_relative_to_outbreak": "cross_sectional_endemic",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_75",
@@ -1503,7 +1871,11 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "vaccination_status_raw": "1 nk"
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_76",
@@ -1523,7 +1895,11 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_77",
@@ -1544,7 +1920,11 @@
       "extra": {
         "positive_gmt_ci95_lower": 21.5,
         "positive_gmt_ci95_upper": 26.5
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_78",
@@ -1564,7 +1944,11 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_79",
@@ -1585,7 +1969,11 @@
       "extra": {
         "positive_gmt_ci95_lower": 32.7,
         "positive_gmt_ci95_upper": 40.3
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_80",
@@ -1605,7 +1993,11 @@
       "notes": "Only this type absent, both others present.",
       "extra": {
         "gap_class": "single_type_gap"
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_81",
@@ -1626,7 +2018,11 @@
       "extra": {
         "positive_gmt_ci95_lower": 15.4,
         "positive_gmt_ci95_upper": 18.9
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_82",
@@ -1645,7 +2041,12 @@
       "value_provenance": "printed_verbatim",
       "n_event": 9,
       "notes": "Eight of nine without immunization history.",
-      "subcohort_label": "naples_infants"
+      "subcohort_label": "naples_infants",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_83",
@@ -1663,7 +2064,12 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "gmt": 27.7,
-      "subcohort_label": "adult_age_detail"
+      "subcohort_label": "adult_age_detail",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "age_upper_exclusive_yr": 41,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_84",
@@ -1681,7 +2087,12 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "gmt": 38.7,
-      "subcohort_label": "adult_age_detail"
+      "subcohort_label": "adult_age_detail",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "age_upper_exclusive_yr": 41,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_85",
@@ -1699,7 +2110,12 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "gmt": 16.1,
-      "subcohort_label": "adult_age_detail"
+      "subcohort_label": "adult_age_detail",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "age_upper_exclusive_yr": 41,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_86",
@@ -1717,7 +2133,12 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "gmt": 13.2,
-      "subcohort_label": "adult_age_detail"
+      "subcohort_label": "adult_age_detail",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 71,
+      "age_upper_exclusive_yr": 80,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_87",
@@ -1735,7 +2156,12 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "gmt": 19.4,
-      "subcohort_label": "adult_age_detail"
+      "subcohort_label": "adult_age_detail",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 71,
+      "age_upper_exclusive_yr": 80,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_santoro_1984_italy_sero_sero_88",
@@ -1753,7 +2179,12 @@
       "row_granularity": "nested_subcohort",
       "value_provenance": "printed_verbatim",
       "gmt": 12.7,
-      "subcohort_label": "adult_age_detail"
+      "subcohort_label": "adult_age_detail",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 71,
+      "age_upper_exclusive_yr": 80,
+      "time_basis": "survey"
     }
   ],
   "source_discrepancies": [
@@ -1874,7 +2305,8 @@
       "value_provenance": "printed_verbatim",
       "obs_year_start": 1981,
       "obs_year_end": 1983,
-      "dose_stratum": "unvaccinated"
+      "dose_stratum": "unvaccinated",
+      "time_basis": "period"
     },
     {
       "obs_id": "it_santoro_1984_italy_sero_obs_3",
@@ -1894,7 +2326,8 @@
       "dose_stratum": "unvaccinated",
       "notes": "Imported from Libya",
       "parent_obs_id": "it_santoro_1984_italy_sero_obs_2",
-      "partition_axis": "case_description"
+      "partition_axis": "case_description",
+      "time_basis": "period"
     },
     {
       "obs_id": "it_santoro_1984_italy_sero_obs_4",
@@ -1914,7 +2347,8 @@
       "dose_stratum": "unvaccinated",
       "notes": "Sabin-like isolates",
       "parent_obs_id": "it_santoro_1984_italy_sero_obs_2",
-      "partition_axis": "case_description"
+      "partition_axis": "case_description",
+      "time_basis": "period"
     },
     {
       "obs_id": "it_santoro_1984_italy_sero_obs_5",
@@ -1934,7 +2368,8 @@
       "dose_stratum": "unvaccinated",
       "notes": "Type 1 isolates",
       "parent_obs_id": "it_santoro_1984_italy_sero_obs_2",
-      "partition_axis": "case_description"
+      "partition_axis": "case_description",
+      "time_basis": "period"
     },
     {
       "obs_id": "it_santoro_1984_italy_sero_obs_6",
@@ -1954,7 +2389,8 @@
       "dose_stratum": "unvaccinated",
       "notes": "Seroconversion",
       "parent_obs_id": "it_santoro_1984_italy_sero_obs_2",
-      "partition_axis": "case_description"
+      "partition_axis": "case_description",
+      "time_basis": "period"
     }
   ]
 }

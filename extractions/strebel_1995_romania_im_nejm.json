@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "strebel_1995_romania_im_nejm",
   "pdf_sha256": "7b25b81df0e8d72628f983f0438dd691407bbe505a3d2c0e3c8ca55556ef9da8",
   "pdf_page_count": 7,
@@ -144,7 +144,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.500-501",
-      "notes": "All 51 confirmed VAPP cases in Romania Jan 1988-Dec 1992 eligible for the case-control study (31 enrolled + 20 excluded)."
+      "notes": "All 51 confirmed VAPP cases in Romania Jan 1988-Dec 1992 eligible for the case-control study (31 enrolled + 20 excluded).",
+      "time_basis": "period"
     },
     {
       "obs_id": "ro_vapp_1988_1992_elig_recip_26",
@@ -164,7 +165,8 @@
       "case_share_pct": 50.98,
       "is_primary_extract": "TRUE",
       "locator": "p.501",
-      "notes": "18 enrolled + 6 orphanage/rehab + 2 imprecise onset = 26 recipient VAPP cases."
+      "notes": "18 enrolled + 6 orphanage/rehab + 2 imprecise onset = 26 recipient VAPP cases.",
+      "time_basis": "period"
     },
     {
       "obs_id": "ro_vapp_1988_1992_elig_contact_25",
@@ -184,7 +186,8 @@
       "case_share_pct": 49.02,
       "is_primary_extract": "TRUE",
       "locator": "p.501",
-      "notes": "13 enrolled + 4 orphanage/rehab + 8 imprecise onset = 25 contact VAPP cases."
+      "notes": "13 enrolled + 4 orphanage/rehab + 8 imprecise onset = 25 contact VAPP cases.",
+      "time_basis": "period"
     },
     {
       "obs_id": "ro_vapp_1988_1992_enrolled_31",
@@ -205,7 +208,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.500-501,Table 1",
-      "notes": "18 recipients (median 5 mo, range 3-17 mo, 56% male) + 13 contacts (median 9 mo, range 4-46 mo, 69% male). Zero deaths and zero known HIV at 1-4 yr follow-up."
+      "notes": "18 recipients (median 5 mo, range 3-17 mo, 56% male) + 13 contacts (median 9 mo, range 4-46 mo, 69% male). Zero deaths and zero known HIV at 1-4 yr follow-up.",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.25,
+      "age_upper_exclusive_yr": 3.9166666666666665,
+      "time_basis": "period"
     },
     {
       "obs_id": "ro_vapp_1990_1992_imported_23",
@@ -230,7 +238,10 @@
       },
       "notes": "Subset period after Nov 1990 switch to imported Western European OPV; rate per 100k computed from 1/196,000 = 0.510/100k.",
       "obs_year_start": 1990,
-      "obs_year_end": 1992
+      "obs_year_end": 1992,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ro_vapp_1984_1990_domestic_rate",

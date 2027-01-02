@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "kew_2002_hispaniola_science",
   "pdf_sha256": "17109fd864603faa28e3d5cb520fba738bb3ebd81b88c451ff19c3e2a67a885d",
   "pdf_page_count": 5,
@@ -138,7 +138,10 @@
       "value_provenance": "printed_verbatim",
       "cases_n": 123,
       "denominator_type": "case_only_no_denom",
-      "notes": "12 July 2000 to 31 July 2001 as stated in text."
+      "notes": "12 July 2000 to 31 July 2001 as stated in text.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "kew02_do",
@@ -153,7 +156,10 @@
       "value_provenance": "printed_verbatim",
       "cases_n": 13,
       "denominator_type": "case_only_no_denom",
-      "deaths_n": 0
+      "deaths_n": 0,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "kew02_do",
@@ -168,7 +174,10 @@
       "value_provenance": "digitized_from_figure_exact",
       "cases_n": 13,
       "denominator_type": "case_only_no_denom",
-      "notes": "Full January 2000 to July 2001 graph. Residual paralysis at 60 days without type 1 VDPV isolation. Sum of weekly compatible segments."
+      "notes": "Full January 2000 to July 2001 graph. Residual paralysis at 60 days without type 1 VDPV isolation. Sum of weekly compatible segments.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "kew02_ht",
@@ -183,7 +192,10 @@
       "value_provenance": "printed_verbatim",
       "cases_n": 33,
       "denominator_type": "case_only_no_denom",
-      "notes": "28 August 2000 to 31 July 2001 as stated in text."
+      "notes": "28 August 2000 to 31 July 2001 as stated in text.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "kew02_ht",
@@ -198,7 +210,10 @@
       "value_provenance": "printed_verbatim",
       "cases_n": 8,
       "denominator_type": "case_only_no_denom",
-      "deaths_n": 2
+      "deaths_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "kew02_ht",
@@ -213,7 +228,10 @@
       "value_provenance": "digitized_from_figure_exact",
       "cases_n": 2,
       "denominator_type": "case_only_no_denom",
-      "notes": "Full January 2000 to July 2001 graph. Residual paralysis at 60 days without type 1 VDPV isolation. Sum of weekly compatible segments."
+      "notes": "Full January 2000 to July 2001 graph. Residual paralysis at 60 days without type 1 VDPV isolation. Sum of weekly compatible segments.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "kew02_ht",
@@ -232,7 +250,10 @@
       "partition_axis": "onset_year",
       "notes": "Seven additional cases in 2001.",
       "obs_year_start": 2001,
-      "obs_year_end": 2001
+      "obs_year_end": 2001,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "setting_id": "kew02_ht",
@@ -248,7 +269,10 @@
       "cases_n": 2,
       "denominator_type": "case_only_no_denom",
       "deaths_n": 2,
-      "notes": "Fatal bulbar cases only."
+      "notes": "Fatal bulbar cases only.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "kew02_pool",
@@ -264,7 +288,10 @@
       "cases_n": 21,
       "denominator_type": "case_only_no_denom",
       "deaths_n": 2,
-      "notes": "13 Dominican and 8 Haitian cases."
+      "notes": "13 Dominican and 8 Haitian cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "kew02_pool",
@@ -281,7 +308,10 @@
       "denominator_type": "case_only_no_denom",
       "partition_axis": "opv_doses",
       "parent_obs_id": "kew02_total",
-      "dose_stratum": "0_OPV"
+      "dose_stratum": "0_OPV",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "kew02_pool",
@@ -298,7 +328,10 @@
       "denominator_type": "case_only_no_denom",
       "partition_axis": "opv_doses",
       "parent_obs_id": "kew02_total",
-      "dose_stratum": "incomplete_OPV"
+      "dose_stratum": "incomplete_OPV",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "kew02_pool",
@@ -315,7 +348,10 @@
       "denominator_type": "case_only_no_denom",
       "partition_axis": "opv_doses",
       "parent_obs_id": "kew02_total",
-      "dose_stratum": "3_OPV"
+      "dose_stratum": "3_OPV",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "kew02_pool",
@@ -332,7 +368,10 @@
       "denominator_type": "case_only_no_denom",
       "partition_axis": "opv_doses",
       "parent_obs_id": "kew02_total",
-      "dose_stratum": "unknown"
+      "dose_stratum": "unknown",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -380,7 +419,9 @@
       "contrast_design": "case_only_split",
       "cases_exposed": 11,
       "value_provenance": "printed_verbatim",
-      "notes": "Same 21 cases as clinical vaccination partition. No controls or VE estimate."
+      "notes": "Same 21 cases as clinical vaccination partition. No controls or VE estimate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_pool",
@@ -394,7 +435,9 @@
       "contrast_design": "case_only_split",
       "cases_exposed": 7,
       "value_provenance": "printed_verbatim",
-      "notes": "Same 21 cases as clinical vaccination partition. No controls or VE estimate."
+      "notes": "Same 21 cases as clinical vaccination partition. No controls or VE estimate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_pool",
@@ -408,7 +451,9 @@
       "contrast_design": "case_only_split",
       "cases_exposed": 1,
       "value_provenance": "printed_verbatim",
-      "notes": "Same 21 cases as clinical vaccination partition. No controls or VE estimate."
+      "notes": "Same 21 cases as clinical vaccination partition. No controls or VE estimate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_pool",
@@ -422,7 +467,9 @@
       "contrast_design": "case_only_split",
       "cases_exposed": 2,
       "value_provenance": "printed_verbatim",
-      "notes": "Same 21 cases as clinical vaccination partition. No controls or VE estimate."
+      "notes": "Same 21 cases as clinical vaccination partition. No controls or VE estimate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -442,7 +489,9 @@
       },
       "residual_outcome": "Residual paralysis",
       "vaccine_history": "One index patient unvaccinated and one with one OPV dose. Individual assignment unspecified.",
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_ht",
@@ -458,7 +507,9 @@
         "contact_isolate_labels": [],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_ht",
@@ -474,7 +525,9 @@
         "contact_isolate_labels": [],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_ht",
@@ -491,7 +544,9 @@
         "contact_only_label": false
       },
       "residual_outcome": "Fatal bulbar poliomyelitis",
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_ht",
@@ -508,7 +563,9 @@
         "contact_only_label": false
       },
       "residual_outcome": "Fatal bulbar poliomyelitis",
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_ht",
@@ -524,7 +581,9 @@
         "contact_isolate_labels": [],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_ht",
@@ -543,7 +602,9 @@
         ],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_ht",
@@ -559,7 +620,9 @@
         "contact_isolate_labels": [],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -577,7 +640,9 @@
       },
       "residual_outcome": "Residual paralysis",
       "vaccine_history": "One index patient unvaccinated and one with one OPV dose. Individual assignment unspecified.",
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -593,7 +658,9 @@
         "contact_isolate_labels": [],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -611,7 +678,9 @@
         ],
         "contact_only_label": true
       },
-      "notes": "Confirmed via cVDPV1-positive healthy contact isolate(s); no patient isolate on Fig. 3."
+      "notes": "Confirmed via cVDPV1-positive healthy contact isolate(s); no patient isolate on Fig. 3.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -631,7 +700,9 @@
         ],
         "contact_only_label": true
       },
-      "notes": "Confirmed via cVDPV1-positive healthy contact isolate(s); no patient isolate on Fig. 3."
+      "notes": "Confirmed via cVDPV1-positive healthy contact isolate(s); no patient isolate on Fig. 3.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -649,7 +720,9 @@
         ],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -668,7 +741,9 @@
         ],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -687,7 +762,9 @@
         ],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -705,7 +782,9 @@
         ],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -721,7 +800,9 @@
         "contact_isolate_labels": [],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -737,7 +818,9 @@
         "contact_isolate_labels": [],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -753,7 +836,9 @@
         "contact_isolate_labels": [],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -769,7 +854,9 @@
         "contact_isolate_labels": [],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "kew02_do",
@@ -785,7 +872,9 @@
         "contact_isolate_labels": [],
         "contact_only_label": false
       },
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "animal_and_molecular_phenotypes": [

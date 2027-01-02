@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "hao_2008_japan_vapp_jjid",
   "pdf_sha256": "09bc64f773b603d9f8297981726bf6d2dc28076a08c6adc3fc2b0ffe0654ec44",
   "pdf_page_count": 4,
@@ -256,7 +256,9 @@
         ],
         "cases_provenance": "printed_verbatim"
       },
-      "denominator_value": 66400000
+      "denominator_value": 66400000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id2",
@@ -283,7 +285,9 @@
       "case_share_pct": 55,
       "parent_obs_id": "hao_2008_japan_vapp_jjid_obs_id1",
       "partition_axis": "vapp_exposure_class",
-      "denominator_value": 66400000
+      "denominator_value": 66400000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id3",
@@ -300,7 +304,10 @@
       "partition_axis": "serotype",
       "vapp_exposure_class": "recipient",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id4",
@@ -317,7 +324,10 @@
       "partition_axis": "serotype",
       "vapp_exposure_class": "recipient",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id5",
@@ -334,7 +344,10 @@
       "partition_axis": "serotype",
       "vapp_exposure_class": "recipient",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id6",
@@ -351,7 +364,10 @@
       "partition_axis": "serotype",
       "vapp_exposure_class": "recipient",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id7",
@@ -378,7 +394,10 @@
         "risk_provenance": "author_estimated"
       },
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id8",
@@ -405,7 +424,10 @@
         "risk_provenance": "author_estimated"
       },
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id9",
@@ -432,7 +454,9 @@
       "case_share_pct": 45,
       "parent_obs_id": "hao_2008_japan_vapp_jjid_obs_id1",
       "partition_axis": "vapp_exposure_class",
-      "denominator_value": 66400000
+      "denominator_value": 66400000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id10",
@@ -449,7 +473,10 @@
       "partition_axis": "serotype",
       "vapp_exposure_class": "contact",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id11",
@@ -466,7 +493,10 @@
       "partition_axis": "serotype",
       "vapp_exposure_class": "contact",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id12",
@@ -483,7 +513,10 @@
       "partition_axis": "serotype",
       "vapp_exposure_class": "contact",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id13",
@@ -500,7 +533,10 @@
       "partition_axis": "serotype",
       "vapp_exposure_class": "contact",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id14",
@@ -518,7 +554,10 @@
       "vapp_exposure_class": "NA",
       "case_share_pct": 6,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id15",
@@ -536,7 +575,10 @@
       "vapp_exposure_class": "NA",
       "case_share_pct": 52,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id16",
@@ -554,7 +596,10 @@
       "vapp_exposure_class": "NA",
       "case_share_pct": 21,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id17",
@@ -572,7 +617,10 @@
       "vapp_exposure_class": "NA",
       "case_share_pct": 21,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id18",
@@ -591,7 +639,12 @@
       "partition_axis": "age",
       "case_share_pct": 79,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id19",
@@ -608,7 +661,11 @@
       "partition_axis": "age",
       "case_share_pct": 21,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id20",
@@ -626,7 +683,10 @@
       "sex_stratum": "male",
       "case_share_pct": 94,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id21",
@@ -644,7 +704,10 @@
       "sex_stratum": "female",
       "case_share_pct": 6,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id22",
@@ -661,7 +724,9 @@
       "vapp_exposure_class": "NA",
       "row_granularity": "nested_subwindow",
       "case_share_pct": 21,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id23",
@@ -678,7 +743,9 @@
       "vapp_exposure_class": "NA",
       "row_granularity": "nested_subwindow",
       "case_share_pct": 18,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "hao_2008_japan_vapp_jjid_obs_id24",
@@ -713,7 +780,9 @@
       "row_granularity": "nested_subwindow",
       "obs_year_start": 1973,
       "obs_year_end": 1973,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -731,7 +800,9 @@
       "n_positive": 1,
       "sampling_design_note": "recipient",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id2",
@@ -747,7 +818,9 @@
       "n_positive": 7,
       "sampling_design_note": "recipient",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id3",
@@ -763,7 +836,9 @@
       "n_positive": 4,
       "sampling_design_note": "recipient",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id4",
@@ -779,7 +854,9 @@
       "n_positive": 6,
       "sampling_design_note": "recipient",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id5",
@@ -795,7 +872,9 @@
       "n_positive": 1,
       "sampling_design_note": "contact",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id6",
@@ -811,7 +890,9 @@
       "n_positive": 10,
       "sampling_design_note": "contact",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id7",
@@ -827,7 +908,9 @@
       "n_positive": 3,
       "sampling_design_note": "contact",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id8",
@@ -843,7 +926,9 @@
       "n_positive": 1,
       "sampling_design_note": "contact",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id9",
@@ -859,7 +944,9 @@
       "n_positive": 2,
       "sampling_design_note": "All VAPP",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id10",
@@ -875,7 +962,9 @@
       "n_positive": 17,
       "sampling_design_note": "All VAPP",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id11",
@@ -891,7 +980,9 @@
       "n_positive": 7,
       "sampling_design_note": "All VAPP",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "hao_2008_japan_vapp_jjid_viro_id12",
@@ -907,7 +998,9 @@
       "n_positive": 7,
       "sampling_design_note": "All VAPP",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_cofactors_and_ve": [
@@ -925,7 +1018,9 @@
       "cases_unexposed": 3,
       "reported_effect_measure": "RR",
       "reported_effect_value": 4.7,
-      "value_provenance": "author_estimated"
+      "value_provenance": "author_estimated",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ]
 }

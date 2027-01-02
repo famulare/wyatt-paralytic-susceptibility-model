@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_FILIPPIS_1994",
   "pdf_sha256": "c92cf9b21f25e57ef1f3dc07e2a6ee8835f15b8912e906a66ef6cd7ff00542ff",
   "pdf_page_count": 6,
@@ -129,7 +129,11 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "FALSE",
       "locator": "p.518,Table II (PDF p.6)",
-      "notes": "Zero WPV-confirmed cases in Jan 1990-Sep 1993; kept non-canonical to prevent overlap with canonical 1989-1995 series."
+      "notes": "Zero WPV-confirmed cases in Jan 1990-Sep 1993; kept non-canonical to prevent overlap with canonical 1989-1995 series.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "obs_id": "br_f94_t2_vapp",
@@ -161,7 +165,11 @@
         "vapp_after_ultracentrifugation": 3,
         "all_virus_positive": 15
       },
-      "notes": "12 from initial 196 PV-positive cases + 3 from ultracentrifugation of 116 initially-negative compatible cases = 15 VAPP (all virus-positive). Overlaps de_oliveira_2000_brazil_ije (canonical 30 VAPP, 1989-1995)."
+      "notes": "12 from initial 196 PV-positive cases + 3 from ultracentrifugation of 116 initially-negative compatible cases = 15 VAPP (all virus-positive). Overlaps de_oliveira_2000_brazil_ije (canonical 30 VAPP, 1989-1995).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "obs_id": "br_f94_t2_compatible",
@@ -193,7 +201,11 @@
         "virus_neg": 26,
         "composition": "23 neg not reexamined + 3 neg after ultracent + 1 PV post-onset vaccination + 2 NP"
       },
-      "notes": "Exact reconciliation of p.517 text: 23+3+1+2 = 29 compatible cases (3 virus-positive, 26 negative). Non-canonical overlap with 1989-1995 AFP series."
+      "notes": "Exact reconciliation of p.517 text: 23+3+1+2 = 29 compatible cases (3 virus-positive, 26 negative). Non-canonical overlap with 1989-1995 AFP series.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "obs_id": "br_f94_t2_non_polio",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "bauri_2019_png_cvdpv1_mmwr",
   "pdf_sha256": "3f21a575d1da9bd44a8738d3f4b6a5c162e43c2162ba58cde5bdb0fe61257120",
   "pdf_page_count": 2,
@@ -61,7 +61,10 @@
       "is_canonical_partition": "FALSE",
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bauri_2019_png_cvdpv1_mmwr_main_age0",
@@ -79,7 +82,12 @@
       "age_min_yr": 0,
       "age_max_yr": 4,
       "parent_obs_id": "bauri_2019_png_cvdpv1_mmwr_main_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bauri_2019_png_cvdpv1_mmwr_main_age1",
@@ -97,7 +105,12 @@
       "age_min_yr": 5,
       "age_max_yr": 14,
       "parent_obs_id": "bauri_2019_png_cvdpv1_mmwr_main_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bauri_2019_png_cvdpv1_mmwr_main_age2",
@@ -115,7 +128,12 @@
       "age_min_yr": 17,
       "age_max_yr": 17,
       "parent_obs_id": "bauri_2019_png_cvdpv1_mmwr_main_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bauri_2019_png_cvdpv1_mmwr_main_transient",
@@ -131,7 +149,10 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 69,
-      "notes": "Linked to areas with large transient populations including mines or plantations."
+      "notes": "Linked to areas with large transient populations including mines or plantations.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "case_line_lists": [
@@ -147,7 +168,10 @@
       "vaccine_history": "2 OPV doses",
       "locator": "p.119, first paragraph",
       "is_primary_extract": "TRUE",
-      "notes": "Onset 25 April 2018. Linked community contacts. Included in national count."
+      "notes": "Onset 25 April 2018. Linked community contacts. Included in national count.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -164,7 +188,9 @@
       "specimen_type": "environmental_sewage",
       "timing_relative_to_outbreak": "acute",
       "metric_type": "isolation_yield",
-      "notes": "Positive sewage samples in Port Moresby, September to 6 November. Three sampling sites there and two in Lae."
+      "notes": "Positive sewage samples in Port Moresby, September to 6 November. Three sampling sites there and two in Lae.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "digitized_figure_points": [

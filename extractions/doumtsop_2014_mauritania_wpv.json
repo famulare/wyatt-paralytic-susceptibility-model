@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "doumtsop_2014_mauritania_wpv",
   "pdf_sha256": "8a478ebe0616614306398d136590f221715b55819fa87a54241d5e89b957749d",
   "pdf_page_count": 10,
@@ -183,7 +183,11 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 4 Results",
       "reported_rate_per_100k": 4.61,
-      "notes": "Reported annual average."
+      "notes": "Reported annual average.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "obs_id": "dou14_wpv",
@@ -202,7 +206,12 @@
         "agent": "WPV",
         "other_afp": 301
       },
-      "denominator_value": 319
+      "denominator_value": 319,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_compatible",
@@ -216,7 +225,11 @@
       "cases_n": 2,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
-      "locator": "p. 4 Results"
+      "locator": "p. 4 Results",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "obs_id": "dou14_demo00",
@@ -237,7 +250,12 @@
       },
       "denominator_value": 48,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "age_sex"
+      "partition_axis": "age_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_demo01",
@@ -258,7 +276,12 @@
       },
       "denominator_value": 34,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "age_sex"
+      "partition_axis": "age_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_age0",
@@ -275,7 +298,12 @@
       "locator": "p. 7 Table 1",
       "case_share_pct": 25.7,
       "parent_obs_id": "dou14_afp",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_demo10",
@@ -296,7 +324,12 @@
       },
       "denominator_value": 86,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "age_sex"
+      "partition_axis": "age_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_demo11",
@@ -317,7 +350,12 @@
       },
       "denominator_value": 79,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "age_sex"
+      "partition_axis": "age_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_age1",
@@ -334,7 +372,12 @@
       "locator": "p. 7 Table 1",
       "case_share_pct": 51.7,
       "parent_obs_id": "dou14_afp",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_demo20",
@@ -355,7 +398,12 @@
       },
       "denominator_value": 34,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "age_sex"
+      "partition_axis": "age_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_demo21",
@@ -376,7 +424,12 @@
       },
       "denominator_value": 21,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "age_sex"
+      "partition_axis": "age_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_age2",
@@ -393,7 +446,12 @@
       "locator": "p. 7 Table 1",
       "case_share_pct": 17.2,
       "parent_obs_id": "dou14_afp",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_demo30",
@@ -414,7 +472,12 @@
       },
       "denominator_value": 7,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "age_sex"
+      "partition_axis": "age_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_demo31",
@@ -435,7 +498,12 @@
       },
       "denominator_value": 10,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "age_sex"
+      "partition_axis": "age_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_age3",
@@ -452,7 +520,12 @@
       "locator": "p. 7 Table 1",
       "case_share_pct": 5.3,
       "parent_obs_id": "dou14_afp",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_demo40",
@@ -473,7 +546,12 @@
       },
       "denominator_value": 175,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_demo41",
@@ -494,7 +572,12 @@
       },
       "denominator_value": 144,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_opv0",
@@ -523,7 +606,12 @@
         ]
       },
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "opv_doses"
+      "partition_axis": "opv_doses",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_opv1",
@@ -552,7 +640,12 @@
         ]
       },
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "opv_doses"
+      "partition_axis": "opv_doses",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_opv2",
@@ -581,7 +674,12 @@
         ]
       },
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "opv_doses"
+      "partition_axis": "opv_doses",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_opv3",
@@ -610,7 +708,12 @@
         ]
       },
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "opv_doses"
+      "partition_axis": "opv_doses",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "dou14_afp2008",
@@ -646,7 +749,12 @@
       },
       "denominator_value": 1474083,
       "parent_obs_id": "dou14_afp",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_wpv2008",
@@ -666,7 +774,12 @@
       "notes": "Imported WPV among reported AFP.",
       "denominator_value": 51,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_comp2008",
@@ -684,7 +797,12 @@
       "obs_year_start": 2008,
       "obs_year_end": 2008,
       "parent_obs_id": "dou14_compatible",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_afp2009",
@@ -720,7 +838,12 @@
       },
       "denominator_value": 1509461,
       "parent_obs_id": "dou14_afp",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_wpv2009",
@@ -740,7 +863,12 @@
       "notes": "Imported WPV among reported AFP.",
       "denominator_value": 71,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_comp2009",
@@ -758,7 +886,12 @@
       "obs_year_start": 2009,
       "obs_year_end": 2009,
       "parent_obs_id": "dou14_compatible",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_afp2010",
@@ -794,7 +927,12 @@
       },
       "denominator_value": 1545688,
       "parent_obs_id": "dou14_afp",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_wpv2010",
@@ -814,7 +952,12 @@
       "notes": "Imported WPV among reported AFP.",
       "denominator_value": 66,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_comp2010",
@@ -832,7 +975,12 @@
       "obs_year_start": 2010,
       "obs_year_end": 2010,
       "parent_obs_id": "dou14_compatible",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_afp2011",
@@ -868,7 +1016,12 @@
       },
       "denominator_value": 1582784,
       "parent_obs_id": "dou14_afp",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_wpv2011",
@@ -888,7 +1041,12 @@
       "notes": "Imported WPV among reported AFP.",
       "denominator_value": 53,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_comp2011",
@@ -906,7 +1064,12 @@
       "obs_year_start": 2011,
       "obs_year_end": 2011,
       "parent_obs_id": "dou14_compatible",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_afp2012",
@@ -942,7 +1105,12 @@
       },
       "denominator_value": 1620771,
       "parent_obs_id": "dou14_afp",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_wpv2012",
@@ -962,7 +1130,12 @@
       "notes": "Imported WPV among reported AFP.",
       "denominator_value": 78,
       "parent_obs_id": "dou14_wpv",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_comp2012",
@@ -980,7 +1153,12 @@
       "obs_year_start": 2012,
       "obs_year_end": 2012,
       "parent_obs_id": "dou14_compatible",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "dou14_vapp",
@@ -999,7 +1177,12 @@
       "obs_year_end": 2012,
       "sex_stratum": "female",
       "dose_stratum": "First OPV dose",
-      "vapp_exposure_class": "recipient"
+      "vapp_exposure_class": "recipient",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "year"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -1194,7 +1377,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 7 Table 2",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "dou14_e2",
@@ -1211,7 +1396,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 7 Table 2",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "dou14_e3",
@@ -1228,7 +1415,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 7 Table 2",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "dou14_e4",
@@ -1248,7 +1437,9 @@
       "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
       "extra": {
         "derivation": "Summed adjacent categories within each column."
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [
@@ -1359,7 +1550,10 @@
       "extra": {
         "year": 2012,
         "presentation": "Progressive paralysis of both lower limbs with fever. Same case as dou14_vapp."
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     }
   ],
   "digitized_figure_points": [

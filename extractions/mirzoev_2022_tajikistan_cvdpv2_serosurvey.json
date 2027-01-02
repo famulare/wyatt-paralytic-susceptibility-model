@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "mirzoev_2022_tajikistan_cvdpv2_serosurvey",
   "pdf_sha256": "a43f9c7c6afc279279d4259931dc102094d63b0209ffa98ee4a33d222bf500a8",
   "pdf_page_count": 8,
@@ -300,7 +300,11 @@
       "is_primary_extract": "TRUE",
       "locator": "p.5 (e1811) Fig.3",
       "notes": "Only percentage (99%) and n=213 printed in Fig. 3; numerator not printed.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.583333333333333
     },
     {
       "sero_id": "mirzoev22_pv1_v2",
@@ -323,7 +327,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.5 (e1811) Fig.3",
       "notes": "Only percentage (99%) and n=217 printed in Fig. 3; p>0.97 across visits.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "mirzoev22_pv1_v3",
@@ -346,7 +355,11 @@
       "is_primary_extract": "TRUE",
       "locator": "p.5 (e1811) Fig.3",
       "notes": "100% printed in Fig. 3 with n=218 (p>0.97 across visits).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.583333333333333
     },
     {
       "sero_id": "mirzoev22_pv3_v1",
@@ -369,7 +382,11 @@
       "is_primary_extract": "TRUE",
       "locator": "p.5 (e1811) Fig.3",
       "notes": "Only percentage (93%) and n=210 printed in Fig. 3; p>0.99 across visits.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.583333333333333
     },
     {
       "sero_id": "mirzoev22_pv3_v2",
@@ -392,7 +409,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.5 (e1811) Fig.3",
       "notes": "Only percentage (96%) and n=214 printed in Fig. 3.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "mirzoev22_pv3_v3",
@@ -415,7 +437,11 @@
       "is_primary_extract": "TRUE",
       "locator": "p.5 (e1811) Fig.3",
       "notes": "Only percentage (93%) and n=218 printed in Fig. 3.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.583333333333333
     },
     {
       "sero_id": "mirzoev22_pv2_v1_total",
@@ -447,7 +473,12 @@
         ]
       },
       "notes": "Marginal total combining pre-switch (12/19) and post-switch (41/185) birth cohorts. The summary prints the count, denominator and percentage.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "survey"
     },
     {
       "sero_id": "mirzoev22_pv2_v1_preswitch",
@@ -475,7 +506,12 @@
         "p_vs_post_switch": "<0.001"
       },
       "notes": "Significantly higher baseline PV2 seroprevalence than post-switch cohort (63% vs 22%, p<0.001).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 5.166666666666667,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "survey"
     },
     {
       "sero_id": "mirzoev22_pv2_v1_postswitch_total",
@@ -502,7 +538,12 @@
         "ci95_hi": 29
       },
       "notes": "Marginal total over IPV-vaccinated and IPV-unvaccinated post-switch children.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.166666666666667,
+      "time_basis": "survey"
     },
     {
       "sero_id": "mirzoev22_pv2_v1_postswitch_ipv_yes",
@@ -530,7 +571,12 @@
         "p_vs_ipv_no": 0.95
       },
       "notes": "Routine or Feb 2021 catch-up IPV; not differentiated in records.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.166666666666667,
+      "time_basis": "survey"
     },
     {
       "sero_id": "mirzoev22_pv2_v1_postswitch_ipv_no",
@@ -558,7 +604,12 @@
         "p_vs_ipv_yes": 0.95
       },
       "notes": "No significant difference vs IPV=yes (22% vs 23%, p=0.95).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.166666666666667,
+      "time_basis": "survey"
     },
     {
       "sero_id": "mirzoev22_pv2_v2",
@@ -596,7 +647,12 @@
         ]
       },
       "notes": "+51 percentage points vs Visit 1 (p<0.0001). The summary prints the count, denominator and percentage.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "mirzoev22_pv2_v3",
@@ -634,7 +690,11 @@
         ]
       },
       "notes": "+6 percentage points vs Visit 2 (p=0.12). The summary prints the count, denominator and percentage.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.16666666666666666,
+      "age_upper_exclusive_yr": 5.583333333333333
     },
     {
       "sero_id": "mirzoev22_pv2_sc_v1_v2",
@@ -662,7 +722,12 @@
         "p_vs_d2_sc": 0.01
       },
       "notes": "Significantly higher than dose 2 seroconversion (67% vs 44%, chi2 p=0.010).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5833333333333334,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "mirzoev22_pv2_sc_v2_v3",
@@ -689,7 +754,12 @@
         "ci95_hi": 60
       },
       "notes": "See discrepancy note regarding n=45 vs 132-89=43.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5833333333333334,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "mirzoev22_pv2_sc_v1_v3_total",
@@ -716,7 +786,12 @@
         "ci95_hi": 83
       },
       "notes": "Marginal total stratified in Table 3 by sex, district, IPV status, and age.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5833333333333334,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "mirzoev22_pv2_boost_v1_v2",
@@ -743,7 +818,12 @@
         "ci95_hi": 72
       },
       "notes": "Upper cap 1:362 ensures 4-fold rise fits under 1:1448 ceiling.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5833333333333334,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "mirzoev22_pv2_boost_v2_v3",
@@ -770,7 +850,12 @@
         "ci95_hi": 15
       },
       "notes": "Includes baseline seropositives and dose-1 seroconverters with V2 titer <=1:362. Note: 45 + 137 = 182 (entire >6 mo paired cohort), showing the <=1:362 baseline cap was not applied at V2.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5833333333333334,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "mirzoev22_pv2_boost_v1_v3",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "orstavik_1971_norway_opv",
   "pdf_sha256": "0926f33f65747b9972bd3f0f6990d794545bf102f00846406140b73df89ab3bb",
   "pdf_page_count": 7,
@@ -52,7 +52,10 @@
       "is_canonical_partition": "FALSE",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "locator": "p.733 Patients"
+      "locator": "p.733 Patients",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -71,7 +74,9 @@
       "obs_year_start": 1965,
       "obs_year_end": 1965,
       "notes": "Years span observed onsets in this group.",
-      "locator": "pp.734–735, Table 1, epidemic"
+      "locator": "pp.734–735, Table 1, epidemic",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -90,7 +95,9 @@
       "obs_year_start": 1966,
       "obs_year_end": 1969,
       "notes": "Years span observed onsets in this group.",
-      "locator": "pp.734–735, Table 1, sporadic"
+      "locator": "pp.734–735, Table 1, sporadic",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -109,7 +116,10 @@
       "obs_year_start": 1965,
       "obs_year_end": 1969,
       "notes": "Years span observed onsets in this group.",
-      "locator": "pp.734–735, Table 1, associated"
+      "locator": "pp.734–735, Table 1, associated",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -128,7 +138,10 @@
       "vapp_exposure_class": "recipient",
       "obs_year_start": 1968,
       "obs_year_end": 1968,
-      "locator": "p.736 vaccine-associated cases"
+      "locator": "p.736 vaccine-associated cases",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -147,7 +160,10 @@
       "vapp_exposure_class": "contact",
       "obs_year_start": 1965,
       "obs_year_end": 1969,
-      "locator": "p.736 vaccine-associated cases"
+      "locator": "p.736 vaccine-associated cases",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -167,7 +183,10 @@
         "printed_rate_per_million": 1.2
       },
       "notes": "Same six temporally associated cases including four contacts. Approximate denominator over full surveillance period.",
-      "locator": "p.738 Discussion"
+      "locator": "p.738 Discussion",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -187,7 +206,10 @@
         "printed_rate_per_million": 4.3
       },
       "notes": "Same six temporally associated cases including four contacts. Approximate denominator over full surveillance period.",
-      "locator": "p.738 Discussion"
+      "locator": "p.738 Discussion",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "case_line_lists": [
@@ -219,7 +241,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 1, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 1, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 9
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -249,7 +274,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 2, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 2, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -279,7 +307,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 3, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 3, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 24
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -309,7 +340,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 4, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 4, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 12
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -331,7 +365,10 @@
         "year": 1965,
         "group": "epidemic"
       },
-      "locator": "p.735 Table 1 case 5, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 5, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -367,7 +404,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 6, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 6, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -397,7 +437,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 7, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 7, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 26
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -433,7 +476,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 8, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 8, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 18
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -455,7 +501,10 @@
         "year": 1966,
         "group": "sporadic"
       },
-      "locator": "p.735 Table 1 case 9, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 9, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 53
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -491,7 +540,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 10, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 10, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 46
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -527,7 +579,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 11, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 11, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 38
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -549,7 +604,10 @@
         "year": 1965,
         "group": "vaccine-associated"
       },
-      "locator": "p.735 Table 1 case 12, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 12, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 49
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -585,7 +643,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 13, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 13, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 41
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -621,7 +682,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 14, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 14, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 29
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -657,7 +721,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 15, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 15, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 38
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -693,7 +760,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 16, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 16, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -729,7 +799,10 @@
           }
         ]
       },
-      "locator": "p.735 Table 1 case 17, p.736 Table 2 and text"
+      "locator": "p.735 Table 1 case 17, p.736 Table 2 and text",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     }
   ],
   "animal_and_molecular_phenotypes": [
@@ -953,7 +1026,9 @@
       "value_provenance": "printed_verbatim",
       "row_granularity": "marginal_total",
       "sampling_design_note": "Patients, stool. Multiple types count once per patient.",
-      "locator": "pp.735–736 Table 1 and group results"
+      "locator": "pp.735–736 Table 1 and group results",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -969,7 +1044,9 @@
       "value_provenance": "printed_verbatim",
       "row_granularity": "atomic_stratum",
       "sampling_design_note": "Patients, csf. Multiple types count once per patient.",
-      "locator": "pp.735–736 Table 1 and group results"
+      "locator": "pp.735–736 Table 1 and group results",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -985,7 +1062,9 @@
       "value_provenance": "printed_verbatim",
       "row_granularity": "atomic_stratum",
       "sampling_design_note": "Patients, throat garglings. Multiple types count once per patient.",
-      "locator": "pp.735–736 Table 1 and group results"
+      "locator": "pp.735–736 Table 1 and group results",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -1003,7 +1082,9 @@
       "sampling_design_note": "Patients, epidemic. Multiple types count once per patient.",
       "obs_year_start": 1965,
       "obs_year_end": 1965,
-      "locator": "pp.735–736 Table 1 and group results"
+      "locator": "pp.735–736 Table 1 and group results",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -1021,7 +1102,9 @@
       "sampling_design_note": "Patients, sporadic. Multiple types count once per patient.",
       "obs_year_start": 1966,
       "obs_year_end": 1969,
-      "locator": "pp.735–736 Table 1 and group results"
+      "locator": "pp.735–736 Table 1 and group results",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "orstavik_1971_norway_opv_national",
@@ -1039,7 +1122,9 @@
       "sampling_design_note": "Patients, associated. Multiple types count once per patient.",
       "obs_year_start": 1965,
       "obs_year_end": 1969,
-      "locator": "pp.735–736 Table 1 and group results"
+      "locator": "pp.735–736 Table 1 and group results",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ]
 }

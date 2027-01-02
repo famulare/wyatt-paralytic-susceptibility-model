@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "herndon_1951_nc_twins",
   "pdf_sha256": "ce65d42e03c7f41eea3cad0e7f90dbae43ecf3c9423cb1011237b49aaf57bc91",
   "pdf_page_count": 30,
@@ -84,7 +84,9 @@
         "C1": 0,
         "dz_includes_fam5_as_2_pairs": true
       },
-      "notes": "45 twin pairs + 1 set of 2-egg triplets (Fam 5) counted as 2 DZ discordant pairs = 47 pairs"
+      "notes": "45 twin pairs + 1 set of 2-egg triplets (Fam 5) counted as 2 DZ discordant pairs = 47 pairs",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_mz_vs_dz_probandwise",
@@ -112,7 +114,9 @@
         "dz_C1": 0,
         "formula": "2*C2 / (2*C2 + C1 + D)"
       },
-      "notes": "All 7 concordant pairs independently discovered via individual NC report cards (stars in Table 1)"
+      "notes": "All 7 concordant pairs independently discovered via individual NC report cards (stars in Table 1)",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_mz_vs_dz_lt8yr",
@@ -173,7 +177,9 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "pp.23,43,Table 1",
-      "notes": "Sensitivity treating Fam 5 two-ovum triplets as 1 DZ pair instead of 2"
+      "notes": "Sensitivity treating Fam 5 two-ovum triplets as 1 DZ pair instead of 2",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_mz_vs_dz_residual_or_death",
@@ -190,7 +196,9 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "is_primary_extract": "TRUE",
       "locator": "pp.27-41,case reports",
-      "notes": "MZ concordant residual/fatal: Fam 15, 20, 25; DZ: 0/20"
+      "notes": "MZ concordant residual/fatal: Fam 15, 20, 25; DZ: 0/20",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_mz_any_clinical_Pp",
@@ -210,7 +218,9 @@
         "nonparalytic_p": 1,
         "asymptomatic_n": 8
       },
-      "notes": "8/14 (57.1 pct) MZ co-twins completely asymptomatic despite shared household exposure"
+      "notes": "8/14 (57.1 pct) MZ co-twins completely asymptomatic despite shared household exposure",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_t2_all_sibs",
@@ -230,7 +240,9 @@
         "expected_recessive_5_14_x_1_4": 13.839,
         "chi2": 3.711
       },
-      "notes": "Direct examination of sibship"
+      "notes": "Direct examination of sibship",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_t2_exposed_sibs",
@@ -250,7 +262,9 @@
         "expected_recessive_5_14_x_1_4": 9.018,
         "chi2": 0.496
       },
-      "notes": "Virtually identical to DZ co-twins (2/33 = 6.06 pct)"
+      "notes": "Virtually identical to DZ co-twins (2/33 = 6.06 pct)",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_t2_half_sibs",
@@ -265,7 +279,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.43,Table 2",
-      "notes": "0/4 affected"
+      "notes": "0/4 affected",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_t2_parents",
@@ -280,7 +296,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.43-44,Table 2",
-      "notes": "0/87 affected; authors argue against dominant inheritance even with reduced penetrance"
+      "notes": "0/87 affected; authors argue against dominant inheritance even with reduced penetrance",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_t2_uncles_aunts",
@@ -299,7 +317,9 @@
         "printed_pct_se": "1.36 +/- 0.51",
         "ascertainment": "history only"
       },
-      "notes": "Based on parental history rather than examination"
+      "notes": "Based on parental history rather than examination",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_t2_nephews_nieces",
@@ -318,7 +338,9 @@
         "printed_pct_se": "2.56 +/- 2.53",
         "ascertainment": "history only"
       },
-      "notes": "Based on parental history rather than examination"
+      "notes": "Based on parental history rather than examination",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_t2_first_cousins",
@@ -337,7 +359,9 @@
         "printed_pct_se": "0.45 +/- 0.22",
         "ascertainment": "history only"
       },
-      "notes": "Based on parental history rather than examination"
+      "notes": "Based on parental history rather than examination",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_parental_consanguinity",
@@ -356,7 +380,9 @@
         "unknown_families": 2,
         "max_relationship_coeff": 0.0078
       },
-      "notes": "0/44 known-ancestry families closer than third cousins; 2 unknown (incl adopted Fam 46)"
+      "notes": "0/44 known-ancestry families closer than third cousins; 2 unknown (incl adopted Fam 46)",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "hj_ascertainment_weinberg",
@@ -381,7 +407,9 @@
         "dz_like_vs_unlike_verified": "19 like-sexed : 12 unlike-sexed (text swaps labels as 12:19; chi2=1.58)",
         "affected_sex_ratio": "38 male : 22 female (chi2=4.27, p.44)"
       },
-      "notes": "Confirms near-complete ascertainment across NC report cards 1940-1948"
+      "notes": "Confirms near-complete ascertainment across NC report cards 1940-1948",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -410,7 +438,10 @@
         "onset_raw": "Sep 1947",
         "csf_cells": "normal"
       },
-      "notes": "birth year misprinted 1946 for 1936"
+      "notes": "birth year misprinted 1946 for 1936",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10.92
     },
     {
       "case_id": "hj_f01_b",
@@ -436,7 +467,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10.92
     },
     {
       "case_id": "hj_f02_a",
@@ -463,7 +497,10 @@
         "onset_raw": "Jul 15 1948",
         "csf_cells": "not done"
       },
-      "notes": "birth year misprinted 1948 for 1938; hornet sting 1h before"
+      "notes": "birth year misprinted 1948 for 1938; hornet sting 1h before",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10.21
     },
     {
       "case_id": "hj_f02_b",
@@ -489,7 +526,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10.21
     },
     {
       "case_id": "hj_f03_a",
@@ -516,7 +556,10 @@
         "onset_raw": "A Jul 2 1948; B Jul 10 1948",
         "csf_cells": "typical"
       },
-      "notes": "double ascertained; Bro 12 p (b.Feb 28 1947 typo 1937)"
+      "notes": "double ascertained; Bro 12 p (b.Feb 28 1947 typo 1937)",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6.33
     },
     {
       "case_id": "hj_f03_b",
@@ -542,7 +585,10 @@
         "onset_gap_days": 8,
         "csf_cells": "not done"
       },
-      "notes": "double ascertained; Bro 12 p (b.Feb 28 1947 typo 1937)"
+      "notes": "double ascertained; Bro 12 p (b.Feb 28 1947 typo 1937)",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6.33
     },
     {
       "case_id": "hj_f04_a",
@@ -569,7 +615,10 @@
         "onset_raw": "Mar 1947",
         "csf_cells": "NA"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 11.92
     },
     {
       "case_id": "hj_f04_b",
@@ -595,7 +644,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 11.92
     },
     {
       "case_id": "hj_f05_a",
@@ -622,7 +674,10 @@
         "onset_raw": "Sep 9 1948",
         "csf_cells": "Pandy+"
       },
-      "notes": "2-ovum triplets: M(P) + two MZ F(n) counted as 2 DZ pairs"
+      "notes": "2-ovum triplets: M(P) + two MZ F(n) counted as 2 DZ pairs",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.69
     },
     {
       "case_id": "hj_f05_b",
@@ -648,7 +703,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.69
     },
     {
       "case_id": "hj_f05_c",
@@ -672,7 +730,10 @@
         "table1_age_yr": 2,
         "race_raw": "W"
       },
-      "notes": "Two-ovum triplets: Triplet B and C are MZ unaffected females; counted as 2nd DZ discordant pair"
+      "notes": "Two-ovum triplets: Triplet B and C are MZ unaffected females; counted as 2nd DZ discordant pair",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.69
     },
     {
       "case_id": "hj_f06_a",
@@ -699,7 +760,10 @@
         "onset_raw": "Sep 1 1948",
         "csf_cells": "30"
       },
-      "notes": "co-twin p"
+      "notes": "co-twin p",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7.4
     },
     {
       "case_id": "hj_f06_b",
@@ -725,7 +789,10 @@
         "onset_gap_days": 0,
         "csf_cells": "NA"
       },
-      "notes": "co-twin p"
+      "notes": "co-twin p",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7.4
     },
     {
       "case_id": "hj_f07_a",
@@ -752,7 +819,10 @@
         "onset_raw": "Aug 10 1943",
         "csf_cells": "86"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2.1
     },
     {
       "case_id": "hj_f07_b",
@@ -778,7 +848,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2.1
     },
     {
       "case_id": "hj_f08_a",
@@ -805,7 +878,10 @@
         "onset_raw": "May 24 1948",
         "csf_cells": "positive"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5.88
     },
     {
       "case_id": "hj_f08_b",
@@ -831,7 +907,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5.88
     },
     {
       "case_id": "hj_f09_a",
@@ -858,7 +937,10 @@
         "onset_raw": "A Jul 3 1948; B Jul 3 1948",
         "csf_cells": "450"
       },
-      "notes": "double ascertained; Bro 8 p"
+      "notes": "double ascertained; Bro 8 p",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.89
     },
     {
       "case_id": "hj_f09_b",
@@ -884,7 +966,10 @@
         "onset_gap_days": 0,
         "csf_cells": "cells+"
       },
-      "notes": "double ascertained; Bro 8 p"
+      "notes": "double ascertained; Bro 8 p",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.89
     },
     {
       "case_id": "hj_f10_a",
@@ -911,7 +996,10 @@
         "onset_raw": "Sep 1948",
         "csf_cells": "276"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7.83
     },
     {
       "case_id": "hj_f10_b",
@@ -937,7 +1025,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7.83
     },
     {
       "case_id": "hj_f11_a",
@@ -964,7 +1055,10 @@
         "onset_raw": "Jul 25 1948",
         "csf_cells": "180"
       },
-      "notes": "Bro 7 P 1948, Bro 5 P 1944"
+      "notes": "Bro 7 P 1948, Bro 5 P 1944",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.1
     },
     {
       "case_id": "hj_f11_b",
@@ -990,7 +1084,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.1
     },
     {
       "case_id": "hj_f12_a",
@@ -1017,7 +1114,10 @@
         "onset_raw": "Sep 23 1948",
         "csf_cells": "1080"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7.27
     },
     {
       "case_id": "hj_f12_b",
@@ -1043,7 +1143,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7.27
     },
     {
       "case_id": "hj_f13_a",
@@ -1070,7 +1173,10 @@
         "onset_raw": "Aug 22 1948",
         "csf_cells": "265"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.02
     },
     {
       "case_id": "hj_f13_b",
@@ -1096,7 +1202,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.02
     },
     {
       "case_id": "hj_f14_a",
@@ -1123,7 +1232,10 @@
         "onset_raw": "Jul 1941",
         "csf_cells": "NA"
       },
-      "notes": "younger MZ twin pair born since attack"
+      "notes": "younger MZ twin pair born since attack",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.87
     },
     {
       "case_id": "hj_f14_b",
@@ -1149,7 +1261,10 @@
         "onset_gap_days": 2,
         "csf_cells": "NA"
       },
-      "notes": "younger MZ twin pair born since attack"
+      "notes": "younger MZ twin pair born since attack",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.87
     },
     {
       "case_id": "hj_f15_a",
@@ -1176,7 +1291,10 @@
         "onset_raw": "A Jul 24 1948; B Jul 31 1948",
         "csf_cells": "215"
       },
-      "notes": "double ascertained; both residual"
+      "notes": "double ascertained; both residual",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6.67
     },
     {
       "case_id": "hj_f15_b",
@@ -1202,7 +1320,10 @@
         "onset_gap_days": 7,
         "csf_cells": "not done"
       },
-      "notes": "double ascertained; both residual"
+      "notes": "double ascertained; both residual",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6.67
     },
     {
       "case_id": "hj_f16_a",
@@ -1229,7 +1350,10 @@
         "onset_raw": "Jul 21 1948",
         "csf_cells": "positive"
       },
-      "notes": "Sis 9 p, Bro 8 p"
+      "notes": "Sis 9 p, Bro 8 p",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.46
     },
     {
       "case_id": "hj_f16_b",
@@ -1255,7 +1379,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.46
     },
     {
       "case_id": "hj_f17_a",
@@ -1282,7 +1409,10 @@
         "onset_raw": "Jul 14 1948",
         "csf_cells": "16"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 9.04
     },
     {
       "case_id": "hj_f17_b",
@@ -1308,7 +1438,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 9.04
     },
     {
       "case_id": "hj_f18_a",
@@ -1335,7 +1468,10 @@
         "onset_raw": "Jun 21 1948",
         "csf_cells": "120"
       },
-      "notes": "Sis 9 P onset Jun 23 1948"
+      "notes": "Sis 9 P onset Jun 23 1948",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.21
     },
     {
       "case_id": "hj_f18_b",
@@ -1361,7 +1497,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.21
     },
     {
       "case_id": "hj_f19_a",
@@ -1388,7 +1527,10 @@
         "onset_raw": "Apr 13 1948",
         "csf_cells": "0"
       },
-      "notes": "younger twin pair age 16 n"
+      "notes": "younger twin pair age 16 n",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17.83
     },
     {
       "case_id": "hj_f19_b",
@@ -1414,7 +1556,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17.83
     },
     {
       "case_id": "hj_f20_a",
@@ -1441,7 +1586,10 @@
         "onset_raw": "A Jun 1935; B +4d",
         "csf_cells": "NA"
       },
-      "notes": "double ascertained; both residual; B birth year typo 1941"
+      "notes": "double ascertained; both residual; B birth year typo 1941",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.71
     },
     {
       "case_id": "hj_f20_b",
@@ -1467,7 +1615,10 @@
         "onset_gap_days": 4,
         "csf_cells": "NA"
       },
-      "notes": "double ascertained; both residual; B birth year typo 1941"
+      "notes": "double ascertained; both residual; B birth year typo 1941",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.71
     },
     {
       "case_id": "hj_f21_a",
@@ -1494,7 +1645,10 @@
         "onset_raw": "Feb 1927 (age 9 mo)",
         "csf_cells": "NA"
       },
-      "notes": "Fig 2 photo"
+      "notes": "Fig 2 photo",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.75
     },
     {
       "case_id": "hj_f21_b",
@@ -1520,7 +1674,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.75
     },
     {
       "case_id": "hj_f22_a",
@@ -1547,7 +1704,10 @@
         "onset_raw": "Feb 18 1949",
         "csf_cells": "36"
       },
-      "notes": "Case A text misprints Aug 1939 for 1949; Bro 2 P +1wk"
+      "notes": "Case A text misprints Aug 1939 for 1949; Bro 2 P +1wk",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2.83
     },
     {
       "case_id": "hj_f22_b",
@@ -1573,7 +1733,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2.83
     },
     {
       "case_id": "hj_f23_a",
@@ -1600,7 +1763,10 @@
         "onset_raw": "Jul 29 1948",
         "csf_cells": "350"
       },
-      "notes": "no test factors obtained; parents say did not look alike"
+      "notes": "no test factors obtained; parents say did not look alike",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.69
     },
     {
       "case_id": "hj_f23_b",
@@ -1626,7 +1792,10 @@
         "onset_gap_days": 3,
         "csf_cells": "NA"
       },
-      "notes": "no test factors obtained; parents say did not look alike"
+      "notes": "no test factors obtained; parents say did not look alike",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.69
     },
     {
       "case_id": "hj_f24_a",
@@ -1653,7 +1822,10 @@
         "onset_raw": "Sep 6 1941",
         "csf_cells": "NA"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15.22
     },
     {
       "case_id": "hj_f24_b",
@@ -1679,7 +1851,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15.22
     },
     {
       "case_id": "hj_f25_a",
@@ -1706,7 +1881,10 @@
         "onset_raw": "A Aug 4 1948; B Aug 8 1948",
         "csf_cells": "150"
       },
-      "notes": "double ascertained; no test factors; photos appear identical"
+      "notes": "double ascertained; no test factors; photos appear identical",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10.67
     },
     {
       "case_id": "hj_f25_b",
@@ -1732,7 +1910,10 @@
         "onset_gap_days": 4,
         "csf_cells": "93"
       },
-      "notes": "double ascertained; no test factors; photos appear identical"
+      "notes": "double ascertained; no test factors; photos appear identical",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10.67
     },
     {
       "case_id": "hj_f26_a",
@@ -1759,7 +1940,10 @@
         "onset_raw": "Aug 1948",
         "csf_cells": "60"
       },
-      "notes": "coded P despite no muscle weakness described"
+      "notes": "coded P despite no muscle weakness described",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 18.2
     },
     {
       "case_id": "hj_f26_b",
@@ -1785,7 +1969,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 18.2
     },
     {
       "case_id": "hj_f27_a",
@@ -1812,7 +1999,10 @@
         "onset_raw": "Aug 15 1948",
         "csf_cells": "NA"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.21
     },
     {
       "case_id": "hj_f27_b",
@@ -1838,7 +2028,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.21
     },
     {
       "case_id": "hj_f28_a",
@@ -1865,7 +2058,10 @@
         "onset_raw": "Sep 27 1929",
         "csf_cells": "NA"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.1
     },
     {
       "case_id": "hj_f28_b",
@@ -1891,7 +2087,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.1
     },
     {
       "case_id": "hj_f29_a",
@@ -1918,7 +2117,10 @@
         "onset_raw": "Aug 8 1948",
         "csf_cells": "129"
       },
-      "notes": "coded P despite no weakness described; Bro 8 p, Sis 4 p"
+      "notes": "coded P despite no weakness described; Bro 8 p, Sis 4 p",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5.56
     },
     {
       "case_id": "hj_f29_b",
@@ -1944,7 +2146,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5.56
     },
     {
       "case_id": "hj_f30_a",
@@ -1971,7 +2176,10 @@
         "onset_raw": "Sep 26 1947",
         "csf_cells": "16"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.7
     },
     {
       "case_id": "hj_f30_b",
@@ -1997,7 +2205,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.7
     },
     {
       "case_id": "hj_f31_a",
@@ -2024,7 +2235,10 @@
         "onset_raw": "Jun 25 1944",
         "csf_cells": "NA"
       },
-      "notes": "Sis 12 P 1944; Sis 5 P 1948 (born Jul 16 1944)"
+      "notes": "Sis 12 P 1944; Sis 5 P 1948 (born Jul 16 1944)",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.81
     },
     {
       "case_id": "hj_f31_b",
@@ -2050,7 +2264,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.81
     },
     {
       "case_id": "hj_f32_a",
@@ -2077,7 +2294,10 @@
         "onset_raw": "Jun 1948",
         "csf_cells": "89"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10.97
     },
     {
       "case_id": "hj_f32_b",
@@ -2103,7 +2323,10 @@
         "onset_gap_days": 3,
         "csf_cells": "NA"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10.97
     },
     {
       "case_id": "hj_f33_a",
@@ -2130,7 +2353,10 @@
         "onset_raw": "Aug 15 1948",
         "csf_cells": "increased"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5.65
     },
     {
       "case_id": "hj_f33_b",
@@ -2156,7 +2382,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5.65
     },
     {
       "case_id": "hj_f34_a",
@@ -2183,7 +2412,10 @@
         "onset_raw": "Sep 29 1948",
         "csf_cells": "NA"
       },
-      "notes": "Bro 13 p"
+      "notes": "Bro 13 p",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7.38
     },
     {
       "case_id": "hj_f34_b",
@@ -2209,7 +2441,10 @@
         "onset_gap_days": 0,
         "csf_cells": "NA"
       },
-      "notes": "Bro 13 p"
+      "notes": "Bro 13 p",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7.38
     },
     {
       "case_id": "hj_f35_a",
@@ -2236,7 +2471,10 @@
         "onset_raw": "late Aug 1948",
         "csf_cells": "positive"
       },
-      "notes": "Sis 19 p"
+      "notes": "Sis 19 p",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.81
     },
     {
       "case_id": "hj_f35_b",
@@ -2262,7 +2500,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.81
     },
     {
       "case_id": "hj_f36_a",
@@ -2289,7 +2530,10 @@
         "onset_raw": "Aug 7 1948",
         "csf_cells": "110"
       },
-      "notes": "typo Aug 23 949 for 1949"
+      "notes": "typo Aug 23 949 for 1949",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6.86
     },
     {
       "case_id": "hj_f36_b",
@@ -2315,7 +2559,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6.86
     },
     {
       "case_id": "hj_f37_a",
@@ -2342,7 +2589,10 @@
         "onset_raw": "late Jun 1943",
         "csf_cells": "90"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.61
     },
     {
       "case_id": "hj_f37_b",
@@ -2368,7 +2618,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.61
     },
     {
       "case_id": "hj_f38_a",
@@ -2395,7 +2648,10 @@
         "onset_raw": "Jun 27 1948",
         "csf_cells": "182"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.24
     },
     {
       "case_id": "hj_f38_b",
@@ -2421,7 +2677,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.24
     },
     {
       "case_id": "hj_f39_a",
@@ -2448,7 +2707,10 @@
         "onset_raw": "late Feb 1942",
         "csf_cells": "not done"
       },
-      "notes": "onset age 8.34 yr (retained in Wyatt Table 5 <8 yr)"
+      "notes": "onset age 8.34 yr (retained in Wyatt Table 5 <8 yr)",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8.34
     },
     {
       "case_id": "hj_f39_b",
@@ -2474,7 +2736,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8.34
     },
     {
       "case_id": "hj_f40_a",
@@ -2501,7 +2766,10 @@
         "onset_raw": "Jul 27 1948",
         "csf_cells": "56"
       },
-      "notes": "impossible birth day 'Aug. 38, 1946'"
+      "notes": "impossible birth day 'Aug. 38, 1946'",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.92
     },
     {
       "case_id": "hj_f40_b",
@@ -2527,7 +2795,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.92
     },
     {
       "case_id": "hj_f41_a",
@@ -2554,7 +2825,10 @@
         "onset_raw": "Jul 1948",
         "csf_cells": "positive"
       },
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.05
     },
     {
       "case_id": "hj_f41_b",
@@ -2580,7 +2854,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.05
     },
     {
       "case_id": "hj_f42_a",
@@ -2607,7 +2884,10 @@
         "onset_raw": "Aug 18 1948",
         "csf_cells": "200"
       },
-      "notes": "younger twin pair age 1"
+      "notes": "younger twin pair age 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.48
     },
     {
       "case_id": "hj_f42_b",
@@ -2633,7 +2913,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.48
     },
     {
       "case_id": "hj_f43_a",
@@ -2660,7 +2943,10 @@
         "onset_raw": "A Jul 19 1948; B +~1wk",
         "csf_cells": "7"
       },
-      "notes": "double ascertained"
+      "notes": "double ascertained",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.65
     },
     {
       "case_id": "hj_f43_b",
@@ -2686,7 +2972,10 @@
         "onset_gap_days": 7,
         "csf_cells": "NA"
       },
-      "notes": "double ascertained"
+      "notes": "double ascertained",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.65
     },
     {
       "case_id": "hj_f44_a",
@@ -2713,7 +3002,10 @@
         "onset_raw": "Aug 7 1948",
         "csf_cells": "42"
       },
-      "notes": "congenital CP in Case A"
+      "notes": "congenital CP in Case A",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.26
     },
     {
       "case_id": "hj_f44_b",
@@ -2739,7 +3031,10 @@
         "onset_gap_days": "NA",
         "csf_cells": "NA"
       },
-      "notes": "Co-twin status 'n' in Table 1"
+      "notes": "Co-twin status 'n' in Table 1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.26
     },
     {
       "case_id": "hj_f45_a",
@@ -2766,7 +3061,10 @@
         "onset_raw": "A Jul 19 1948; B Jul 23 1948",
         "csf_cells": "positive"
       },
-      "notes": "double ascertained; Bro 10 P onset Jul 24 1948 (no weakness described)"
+      "notes": "double ascertained; Bro 10 P onset Jul 24 1948 (no weakness described)",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.75
     },
     {
       "case_id": "hj_f45_b",
@@ -2792,7 +3090,10 @@
         "onset_gap_days": 4,
         "csf_cells": "202"
       },
-      "notes": "double ascertained; Bro 10 P onset Jul 24 1948 (no weakness described)"
+      "notes": "double ascertained; Bro 10 P onset Jul 24 1948 (no weakness described)",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.75
     },
     {
       "case_id": "hj_f46_a",
@@ -2819,7 +3120,10 @@
         "onset_raw": "Jul 12 1948",
         "csf_cells": "100"
       },
-      "notes": "twins adopted, parents unknown"
+      "notes": "twins adopted, parents unknown",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2.45
     },
     {
       "case_id": "hj_f46_b",
@@ -2845,7 +3149,10 @@
         "onset_gap_days": -7,
         "csf_cells": "NA"
       },
-      "notes": "twins adopted, parents unknown"
+      "notes": "twins adopted, parents unknown",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2.45
     },
     {
       "case_id": "hj_f11_sib_b",

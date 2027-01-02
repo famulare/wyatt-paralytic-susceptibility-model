@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "yang_2003_egypt_cvdpv2_jvi",
   "pdf_sha256": "f7276d4aae970b41f40c8632a265428772580363ba65c43e3a659e54e6ffd9e2",
   "pdf_page_count": 13,
@@ -145,7 +145,10 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "PDF pp. 2, 4-5, 8 (J. Virol. pp. 8366, 8368-8369, 8372), Table 1",
-      "notes": "All 30 cVDPV2 isolates were obtained from patients with clinically confirmed paralytic poliomyelitis between September 1988 and February 1993; many were unimmunized with no history of recent OPV exposure."
+      "notes": "All 30 cVDPV2 isolates were obtained from patients with clinically confirmed paralytic poliomyelitis between September 1988 and February 1993; many were unimmunized with no history of recent OPV exposure.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "eg_cvdpv2_yr_1988",
@@ -170,7 +173,10 @@
       },
       "notes": "3 paralytic polio cases with specimens collected 7 Sep to 29 Oct 1988.",
       "obs_year_start": 1988,
-      "obs_year_end": 1988
+      "obs_year_end": 1988,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "eg_cvdpv2_yr_1989",
@@ -195,7 +201,10 @@
       },
       "notes": "5 paralytic polio cases with specimens collected 16 Apr to 20 Nov 1989.",
       "obs_year_start": 1989,
-      "obs_year_end": 1989
+      "obs_year_end": 1989,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "eg_cvdpv2_yr_1990",
@@ -220,7 +229,10 @@
       },
       "notes": "9 paralytic polio cases with specimens collected 6 Jan to 24 Nov 1990.",
       "obs_year_start": 1990,
-      "obs_year_end": 1990
+      "obs_year_end": 1990,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "eg_cvdpv2_yr_1991",
@@ -245,7 +257,10 @@
       },
       "notes": "5 paralytic polio cases with specimens collected 4 Apr to 27 Nov 1991 (including 2 cases with unrecorded governorate).",
       "obs_year_start": 1991,
-      "obs_year_end": 1991
+      "obs_year_end": 1991,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "eg_cvdpv2_yr_1992",
@@ -270,7 +285,10 @@
       },
       "notes": "7 paralytic polio cases in 1992 (exact day/month unknown for Sharqiya/92 and Minya/92; 5 Beni Suef cases collected 8 Aug to 19 Nov 1992).",
       "obs_year_start": 1992,
-      "obs_year_end": 1992
+      "obs_year_end": 1992,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "eg_cvdpv2_yr_1993",
@@ -295,7 +313,10 @@
       },
       "notes": "Last detected cVDPV2 case in Egypt (Beni Suef/93, paralysis onset February 1993, specimen 9 February 1993, near end of 1992 polio season).",
       "obs_year_start": 1993,
-      "obs_year_end": 1993
+      "obs_year_end": 1993,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "eg_cvdpv2_gov_giza",
@@ -319,7 +340,10 @@
         "map_code": "GZ",
         "years_observed": "1988-1991"
       },
-      "notes": "8 cases in Giza (1 in 1988, 1 in 1989, 4 in 1990, 2 in 1991); non-canonical orthogonal partition to prevent double-counting."
+      "notes": "8 cases in Giza (1 in 1988, 1 in 1989, 4 in 1990, 2 in 1991); non-canonical orthogonal partition to prevent double-counting.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "eg_cvdpv2_gov_qalyubiya",
@@ -343,7 +367,10 @@
         "map_code": "QL",
         "years_observed": "1988-1990"
       },
-      "notes": "7 cases in Qalyubiya (2 in 1988, 1 in 1989, 4 in 1990)."
+      "notes": "7 cases in Qalyubiya (2 in 1988, 1 in 1989, 4 in 1990).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "eg_cvdpv2_gov_beni_suef",
@@ -367,7 +394,10 @@
         "map_code": "BS",
         "years_observed": "1991-1993"
       },
-      "notes": "7 cases in Beni Suef (1 in Oct 1991, 5 in Aug-Nov 1992, 1 in Feb 1993)."
+      "notes": "7 cases in Beni Suef (1 in Oct 1991, 5 in Aug-Nov 1992, 1 in Feb 1993).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "eg_cvdpv2_gov_menufiya",
@@ -391,7 +421,10 @@
         "map_code": "MF",
         "years_observed": "1989"
       },
-      "notes": "2 cases in Menufiya (16 Apr 1989 and 28 Sep 1989)."
+      "notes": "2 cases in Menufiya (16 Apr 1989 and 28 Sep 1989).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "eg_cvdpv2_gov_cairo",
@@ -415,7 +448,10 @@
         "map_code": "CR",
         "years_observed": "1989"
       },
-      "notes": "1 case in Cairo (Cairo/89, 8 Jun 1989)."
+      "notes": "1 case in Cairo (Cairo/89, 8 Jun 1989).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "eg_cvdpv2_gov_fayyum",
@@ -439,7 +475,10 @@
         "map_code": "FY",
         "years_observed": "1990"
       },
-      "notes": "1 case in Fayyum (Fayyum/90-1, 6 Jan 1990)."
+      "notes": "1 case in Fayyum (Fayyum/90-1, 6 Jan 1990).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "eg_cvdpv2_gov_sharqiya",
@@ -463,7 +502,10 @@
         "map_code": "SQ (labeled SK on map graphic)",
         "years_observed": "1992"
       },
-      "notes": "1 case in Sharqiya (Sharqiya/92, exact collection day/month not recorded)."
+      "notes": "1 case in Sharqiya (Sharqiya/92, exact collection day/month not recorded).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "eg_cvdpv2_gov_minya",
@@ -487,7 +529,10 @@
         "map_code": "MY",
         "years_observed": "1992"
       },
-      "notes": "1 case in Minya (Minya/92, southern Egypt where OPV coverage and AFP surveillance were lower than in the rest of Egypt)."
+      "notes": "1 case in Minya (Minya/92, southern Egypt where OPV coverage and AFP surveillance were lower than in the rest of Egypt).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "eg_cvdpv2_gov_unrecorded",
@@ -511,7 +556,10 @@
         "isolates": "EGY/91-1, EGY/91-2",
         "years_observed": "1991"
       },
-      "notes": "Fig. 1 legend and p. 8370 state verbatim that 2 of the 30 cVDPV isolates were not mapped because their source governorates were not recorded (EGY/91-1 on 4 Apr 1991 and EGY/91-2 on 13 Jun 1991)."
+      "notes": "Fig. 1 legend and p. 8370 state verbatim that 2 of the 30 cVDPV isolates were not mapped because their source governorates were not recorded (EGY/91-1 on 4 Apr 1991 and EGY/91-2 on 13 Jun 1991).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "eg_cvdpv2_1994_2002_post_cessation_zero",
@@ -551,7 +599,10 @@
       "locator": "Table 1, PDF p. 4; Fig. 1, PDF p. 5; text PDF p. 8 (J. Virol. pp. 8368-8369, 8372)",
       "notes": "All 6 DR-reactive type 2 polioviruses isolated from AFP patients in Egypt after 1993 (Aswan/95, Behaira/97, Beni Suef/98, Giza/98, Alexandria/98, Sohag/00) were OPV-like Sabin 2 isolates rather than VDPVs.",
       "obs_year_start": 1995,
-      "obs_year_end": 2000
+      "obs_year_end": 2000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_serology": [],
@@ -677,7 +728,9 @@
         "specimen_date": "1988-09-07",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_02_qalyubiya_88_1",
@@ -694,7 +747,9 @@
         "specimen_date": "1988-09-22",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_03_qalyubiya_88_2",
@@ -711,7 +766,9 @@
         "specimen_date": "1988-10-29",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_04_menufiya_89_1",
@@ -728,7 +785,9 @@
         "specimen_date": "1989-04-16",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_05_cairo_89",
@@ -745,7 +804,9 @@
         "specimen_date": "1989-06-08",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_06_giza_89",
@@ -762,7 +823,9 @@
         "specimen_date": "1989-09-14",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_07_menufiya_89_2",
@@ -779,7 +842,9 @@
         "specimen_date": "1989-09-28",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_08_qalyubiya_89",
@@ -796,7 +861,9 @@
         "specimen_date": "1989-11-20",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_09_fayyum_90_1",
@@ -813,7 +880,9 @@
         "specimen_date": "1990-01-06",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_10_qalyubiya_90_1",
@@ -830,7 +899,9 @@
         "specimen_date": "1990-02-05",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_11_qalyubiya_90_2",
@@ -847,7 +918,9 @@
         "specimen_date": "1990-06-26",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_12_giza_90_1",
@@ -864,7 +937,9 @@
         "specimen_date": "1990-06-26",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_13_giza_90_2",
@@ -881,7 +956,9 @@
         "specimen_date": "1990-08-08",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_14_giza_90_3",
@@ -898,7 +975,9 @@
         "specimen_date": "1990-08-30",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_15_giza_90_4",
@@ -915,7 +994,9 @@
         "specimen_date": "1990-09-12",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_16_qalyubiya_90_3",
@@ -932,7 +1013,9 @@
         "specimen_date": "1990-11-11",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_17_qalyubiya_90_4",
@@ -949,7 +1032,9 @@
         "specimen_date": "1990-11-24",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_18_egy_91_1",
@@ -966,7 +1051,9 @@
         "specimen_date": "1991-04-04",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case; source governorate not recorded."
+      "notes": "Clinically confirmed paralytic polio case; source governorate not recorded.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_19_egy_91_2",
@@ -983,7 +1070,9 @@
         "specimen_date": "1991-06-13",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case; source governorate not recorded."
+      "notes": "Clinically confirmed paralytic polio case; source governorate not recorded.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_20_giza_91_1",
@@ -1000,7 +1089,9 @@
         "specimen_date": "1991-10-18",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_21_beni_suef_91",
@@ -1017,7 +1108,9 @@
         "specimen_date": "1991-10-30",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_22_giza_91_2",
@@ -1034,7 +1127,9 @@
         "specimen_date": "1991-11-27",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_23_sharqiya_92",
@@ -1051,7 +1146,9 @@
         "specimen_date": "1992",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case; exact day and month of specimen collection in 1992 not known."
+      "notes": "Clinically confirmed paralytic polio case; exact day and month of specimen collection in 1992 not known.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_24_minya_92",
@@ -1068,7 +1165,9 @@
         "specimen_date": "1992",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case from southern Egypt; exact day and month of specimen collection in 1992 not known."
+      "notes": "Clinically confirmed paralytic polio case from southern Egypt; exact day and month of specimen collection in 1992 not known.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_25_beni_suef_92_1",
@@ -1085,7 +1184,9 @@
         "specimen_date": "1992-08-08",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_26_beni_suef_92_2",
@@ -1102,7 +1203,9 @@
         "specimen_date": "1992-10-10",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_27_beni_suef_92_3",
@@ -1119,7 +1222,9 @@
         "specimen_date": "1992-11-02",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_28_beni_suef_92_4",
@@ -1136,7 +1241,9 @@
         "specimen_date": "1992-11-10",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_29_beni_suef_92_5",
@@ -1153,7 +1260,9 @@
         "specimen_date": "1992-11-19",
         "contributor": "TN"
       },
-      "notes": "Clinically confirmed paralytic polio case."
+      "notes": "Clinically confirmed paralytic polio case.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_cvdpv2_30_beni_suef_93",
@@ -1171,7 +1280,9 @@
         "paralysis_onset_month": "1993-02",
         "contributor": "TN"
       },
-      "notes": "Final detected cVDPV2 paralytic polio case in Egypt (onset February 1993, specimen 9 February 1993)."
+      "notes": "Final detected cVDPV2 paralytic polio case in Egypt (onset February 1993, specimen 9 February 1993).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_afp_opvl_01_aswan_95",
@@ -1189,7 +1300,9 @@
         "category_table1": "OPV-L",
         "contributor": "TN"
       },
-      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_afp_opvl_02_behaira_97",
@@ -1207,7 +1320,9 @@
         "category_table1": "OPV-L",
         "contributor": "TN"
       },
-      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_afp_opvl_03_beni_suef_98",
@@ -1225,7 +1340,9 @@
         "category_table1": "OPV-L",
         "contributor": "TN"
       },
-      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_afp_opvl_04_giza_98",
@@ -1243,7 +1360,9 @@
         "category_table1": "OPV-L",
         "contributor": "TN"
       },
-      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_afp_opvl_05_alexandria_98",
@@ -1261,7 +1380,9 @@
         "category_table1": "OPV-L",
         "contributor": "TN"
       },
-      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "eg_afp_opvl_06_sohag_00",
@@ -1279,7 +1400,9 @@
         "category_table1": "OPV-L",
         "contributor": "LEB"
       },
-      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate."
+      "notes": "Post-1993 AFP surveillance patient yielding OPV-like Sabin 2 isolate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "animal_and_molecular_phenotypes": [],

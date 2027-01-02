@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "wyatt_2015_malta_siblings",
   "pdf_sha256": "691c557a9fdb80214564dfd1392a6130a006391f2432f60e27b95ae8926db8cd",
   "pdf_page_count": 4,
@@ -70,7 +70,10 @@
       "case_share_pct": 100,
       "is_primary_extract": "TRUE",
       "locator": "pp.29,31",
-      "notes": "1,072 Maltese cases 1909-1964 (956 Malta + 116 Gozo = 1,072 exact). 1918 epidemic records missing; some British army-treated children unreported."
+      "notes": "1,072 Maltese cases 1909-1964 (956 Malta + 116 Gozo = 1,072 exact). 1918 epidemic records missing; some British army-treated children unreported.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mt_1909_1964_malta_island",
@@ -96,7 +99,8 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.31",
-      "notes": "956 cases on Malta island (54% related as sibs and 1st/2nd cousins)."
+      "notes": "956 cases on Malta island (54% related as sibs and 1st/2nd cousins).",
+      "time_basis": "period"
     },
     {
       "obs_id": "mt_1909_1964_gozo_island",
@@ -122,7 +126,8 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.31",
-      "notes": "116 cases on Gozo (67% related as sibs and 1st/2nd cousins; population ~1/10 of Malta)."
+      "notes": "116 cases on Gozo (67% related as sibs and 1st/2nd cousins; population ~1/10 of Malta).",
+      "time_basis": "period"
     },
     {
       "obs_id": "mt_1909_1938_subwindow",
@@ -150,7 +155,10 @@
       "locator": "p.29",
       "notes": "39 Maltese cases 1909-1938 (excludes missing 1918 epidemic records).",
       "obs_year_start": 1909,
-      "obs_year_end": 1938
+      "obs_year_end": 1938,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mt_1942_1943_maltese",
@@ -178,7 +186,8 @@
       "locator": "p.30",
       "notes": "Printed: about 430 Maltese cases in 1942-1943 in Malta and Gozo (Seddon report). Separate 58 cases among adult British servicemen cited p.31.",
       "obs_year_start": 1942,
-      "obs_year_end": 1943
+      "obs_year_end": 1943,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mt_1942_1943_uk_servicemen",
@@ -206,7 +215,8 @@
       "locator": "p.31",
       "notes": "Cited from Seddon 1942-1943 report; not part of the 1,072 Maltese case series.",
       "obs_year_start": 1942,
-      "obs_year_end": 1943
+      "obs_year_end": 1943,
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [],
@@ -704,7 +714,10 @@
       "pid_or_cofactor": "consang: maternal gp IV; related via maternal ggp to 630, mother's niece to 701",
       "is_primary_extract": "TRUE",
       "locator": "p.30,Table 1",
-      "notes": "14th different-epidemic pair (elder sib escaped 1942 epidemic, paralyzed at age 22; omitted from Abstract count of 13)."
+      "notes": "14th different-epidemic pair (elder sib escaped 1942 epidemic, paralyzed at age 22; omitted from Abstract count of 13).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 22
     },
     {
       "case_id": "mt_t1_p12_144",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jenkins_2010_nigeria_nejm",
   "pdf_sha256": "af389050471d619ebe5b232a00149f3bede27d34b0c6ed6200c0b06cee7ba31b",
   "pdf_page_count": 10,
@@ -94,7 +94,12 @@
         "age_missing_pct": 11,
         "denominator_note": "23,004 AFP cases reported Jan 2005 to Jun 2009"
       },
-      "notes": "Total WPV1 AFP cases Jan 1, 2005 to Jun 30, 2009; 4 dead at 60d follow-up (1678 missing, 2 lost)."
+      "notes": "Total WPV1 AFP cases Jan 1, 2005 to Jun 30, 2009; 4 dead at 60d follow-up (1678 missing, 2 lost).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_cvdpv2_total",
@@ -130,7 +135,12 @@
         "p_age_vs_wpv3": 0.74,
         "denominator_note": "23,004 AFP cases reported Jan 2005 to Jun 2009"
       },
-      "notes": "Total cVDPV2 AFP cases Jan 1, 2005 to Jun 30, 2009; 1 dead at 60d follow-up (114 missing, 1 lost)."
+      "notes": "Total cVDPV2 AFP cases Jan 1, 2005 to Jun 30, 2009; 1 dead at 60d follow-up (114 missing, 1 lost).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_wpv3_total",
@@ -164,7 +174,12 @@
         "age_missing_pct": 8,
         "denominator_note": "23,004 AFP cases reported Jan 2005 to Jun 2009"
       },
-      "notes": "Total WPV3 AFP cases Jan 1, 2005 to Jun 30, 2009; 6 dead at 60d follow-up (620 missing, 3 lost)."
+      "notes": "Total WPV3 AFP cases Jan 1, 2005 to Jun 30, 2009; 6 dead at 60d follow-up (620 missing, 3 lost).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_wpv1_sex_m",
@@ -186,7 +201,12 @@
       "case_share_pct": 56.0,
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Male share of WPV1 cases (p=0.04 vs cVDPV2)."
+      "notes": "Male share of WPV1 cases (p=0.04 vs cVDPV2).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_wpv1_sex_f",
@@ -208,7 +228,12 @@
       "case_share_pct": 43.0,
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Female share of WPV1 cases."
+      "notes": "Female share of WPV1 cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_wpv1_sex_unk",
@@ -230,7 +255,12 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Missing sex (<1 pct printed)."
+      "notes": "Missing sex (<1 pct printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_cvdpv2_sex_m",
@@ -252,7 +282,12 @@
       "case_share_pct": 62.0,
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Male share of cVDPV2 cases (p=0.04 vs WPV1; p=0.11 vs WPV3)."
+      "notes": "Male share of cVDPV2 cases (p=0.04 vs WPV1; p=0.11 vs WPV3).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_cvdpv2_sex_f",
@@ -274,7 +309,12 @@
       "case_share_pct": 36.0,
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Female share of cVDPV2 cases."
+      "notes": "Female share of cVDPV2 cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_cvdpv2_sex_unk",
@@ -296,7 +336,12 @@
       "case_share_pct": 2.0,
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Missing sex in cVDPV2 cases."
+      "notes": "Missing sex in cVDPV2 cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_wpv3_sex_m",
@@ -318,7 +363,12 @@
       "case_share_pct": 58.0,
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Male share of WPV3 cases (p=0.11 vs cVDPV2)."
+      "notes": "Male share of WPV3 cases (p=0.11 vs cVDPV2).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_wpv3_sex_f",
@@ -340,7 +390,12 @@
       "case_share_pct": 42.0,
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Female share of WPV3 cases."
+      "notes": "Female share of WPV3 cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_wpv3_sex_unk",
@@ -362,7 +417,12 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Missing sex (<1 pct printed)."
+      "notes": "Missing sex (<1 pct printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_wpv1_res60_total",
@@ -393,7 +453,12 @@
         "pct_among_yes_no_alive": 84.66,
         "p_vs_cvdpv2": 0.12
       },
-      "notes": "Table 1 prints 23 pct of N=2323; excluding missing/lost/dead, 541/639 (84.7 pct) had residual paralysis."
+      "notes": "Table 1 prints 23 pct of N=2323; excluding missing/lost/dead, 541/639 (84.7 pct) had residual paralysis.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "jk_cvdpv2_res60_total",
@@ -425,7 +490,12 @@
         "p_vs_wpv1": 0.12,
         "p_vs_wpv3": 0.06
       },
-      "notes": "Table 1 prints 46 pct of N=278; excluding missing/lost/dead, 129/162 (79.6 pct) had residual paralysis."
+      "notes": "Table 1 prints 46 pct of N=278; excluding missing/lost/dead, 129/162 (79.6 pct) had residual paralysis.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "jk_wpv3_res60_total",
@@ -456,7 +526,12 @@
         "pct_among_yes_no_alive": 86.05,
         "p_vs_cvdpv2": 0.06
       },
-      "notes": "Table 1 prints 35 pct of N=1059; excluding missing/lost/dead, 370/430 (86.0 pct) had residual paralysis."
+      "notes": "Table 1 prints 35 pct of N=1059; excluding missing/lost/dead, 370/430 (86.0 pct) had residual paralysis.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "jk_wpv1_cfr_60d_total",
@@ -485,7 +560,12 @@
         "followed_up_known_outcome_n": 643,
         "cfr_among_known_outcome_pct": 0.62
       },
-      "notes": "4 dead at 60d follow-up (printed <1 pct of 2323; 4/643 = 0.62 pct among cases with known 60d vital outcome)."
+      "notes": "4 dead at 60d follow-up (printed <1 pct of 2323; 4/643 = 0.62 pct among cases with known 60d vital outcome).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "jk_cvdpv2_cfr_60d_total",
@@ -514,7 +594,12 @@
         "followed_up_known_outcome_n": 163,
         "cfr_among_known_outcome_pct": 0.61
       },
-      "notes": "1 dead at 60d follow-up (printed <1 pct of 278; 1/163 = 0.61 pct among cases with known 60d vital outcome)."
+      "notes": "1 dead at 60d follow-up (printed <1 pct of 278; 1/163 = 0.61 pct among cases with known 60d vital outcome).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "jk_wpv3_cfr_60d_total",
@@ -543,7 +628,12 @@
         "followed_up_known_outcome_n": 436,
         "cfr_among_known_outcome_pct": 1.38
       },
-      "notes": "6 dead at 60d follow-up (printed 1 pct of 1059; 6/436 = 1.38 pct among cases with known 60d vital outcome)."
+      "notes": "6 dead at 60d follow-up (printed 1 pct of 1059; 6/436 = 1.38 pct among cases with known 60d vital outcome).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "jk_wpv1_cfr_60d_fu",
@@ -566,7 +656,11 @@
       "denominator_type": "clinical_cases_for_cfr",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Known 60d vital outcome denominator 541+98+4=643 (excludes 1678 missing and 2 lost to follow-up)."
+      "notes": "Known 60d vital outcome denominator 541+98+4=643 (excludes 1678 missing and 2 lost to follow-up).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "obs_id": "jk_cvdpv2_cfr_60d_fu",
@@ -589,7 +683,11 @@
       "denominator_type": "clinical_cases_for_cfr",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Known 60d vital outcome denominator 129+33+1=163 (excludes 114 missing and 1 lost to follow-up)."
+      "notes": "Known 60d vital outcome denominator 129+33+1=163 (excludes 114 missing and 1 lost to follow-up).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "obs_id": "jk_wpv3_cfr_60d_fu",
@@ -612,7 +710,11 @@
       "denominator_type": "clinical_cases_for_cfr",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Known 60d vital outcome denominator 370+60+6=436 (excludes 620 missing and 3 lost to follow-up)."
+      "notes": "Known 60d vital outcome denominator 370+60+6=436 (excludes 620 missing and 3 lost to follow-up).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "obs_id": "jk_ar_wpv1_susc",
@@ -639,7 +741,12 @@
         "ci95_hi_per_100k": 7.7,
         "metric_basis": "annualized_per_100k_susceptible_under5_common_districts"
       },
-      "notes": "Annual clinical attack rate per 100,000 susceptible children <5y in districts reporting all 3 poliovirus types."
+      "notes": "Annual clinical attack rate per 100,000 susceptible children <5y in districts reporting all 3 poliovirus types.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "jk_ar_cvdpv2_susc",
@@ -666,7 +773,12 @@
         "ci95_hi_per_100k": 3.6,
         "metric_basis": "annualized_per_100k_susceptible_under5_common_districts"
       },
-      "notes": "Annual clinical attack rate per 100,000 susceptible children <5y in districts reporting all 3 poliovirus types."
+      "notes": "Annual clinical attack rate per 100,000 susceptible children <5y in districts reporting all 3 poliovirus types.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "jk_ar_wpv3_susc",
@@ -693,7 +805,12 @@
         "ci95_hi_per_100k": 4.7,
         "metric_basis": "annualized_per_100k_susceptible_under5_common_districts"
       },
-      "notes": "Annual clinical attack rate per 100,000 susceptible children <5y in districts reporting all 3 poliovirus types."
+      "notes": "Annual clinical attack rate per 100,000 susceptible children <5y in districts reporting all 3 poliovirus types.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "jk_ar_wpv1_allu5",
@@ -720,7 +837,12 @@
         "ci95_hi_per_100k": 5.6,
         "metric_basis": "annualized_per_100k_all_under5_common_districts"
       },
-      "notes": "Annual clinical attack rate per 100,000 children <5y (susceptible and vaccinated combined) in common districts."
+      "notes": "Annual clinical attack rate per 100,000 children <5y (susceptible and vaccinated combined) in common districts.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "jk_ar_cvdpv2_allu5",
@@ -747,7 +869,12 @@
         "ci95_hi_per_100k": 1.6,
         "metric_basis": "annualized_per_100k_all_under5_common_districts"
       },
-      "notes": "Annual clinical attack rate per 100,000 children <5y (susceptible and vaccinated combined) in common districts."
+      "notes": "Annual clinical attack rate per 100,000 children <5y (susceptible and vaccinated combined) in common districts.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "jk_ar_wpv3_allu5",
@@ -774,7 +901,12 @@
         "ci95_hi_per_100k": 3.5,
         "metric_basis": "annualized_per_100k_all_under5_common_districts"
       },
-      "notes": "Annual clinical attack rate per 100,000 children <5y (susceptible and vaccinated combined) in common districts."
+      "notes": "Annual clinical attack rate per 100,000 children <5y (susceptible and vaccinated combined) in common districts.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "jk_cvdpv2_2009_h1",
@@ -797,7 +929,12 @@
       "locator": "p.8",
       "notes": "Text p.8 reports 138 cVDPV2 cases Jan to Jun 2009 (vs 10 cases Jul to Dec 2009 after May and Aug 2009 tOPV SIAs).",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "jk_cvdpv2_2009_h2",
@@ -820,7 +957,12 @@
       "locator": "p.8",
       "notes": "Post-study-window count noted in Discussion p.8: 10 cVDPV2 cases Jul to Dec 2009 (vs 138 Jan to Jun 2009).",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     }
   ],
   "human_serology": [],

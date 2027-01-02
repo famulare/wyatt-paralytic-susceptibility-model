@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "nissen_1947_st_helena_prsm",
   "pdf_sha256": "9b2604655db67fedc5e1ae4d824617e232be1dab986d462377e17fa76ff4c827",
   "pdf_page_count": 5,
@@ -444,7 +444,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "All recorded",
       "denominator_value": 5000,
-      "reported_pct": 4.4
+      "reported_pct": 4.4,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs2",
@@ -464,7 +467,10 @@
       "deaths_n": 11,
       "extra": {
         "corrected_rate_per_1000": 15.4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs3",
@@ -479,7 +485,10 @@
       "serotype_stratum": "unknown_pre1949",
       "denominator_type": "case_only_no_denom",
       "value_provenance": "printed_verbatim",
-      "notes": "Abortive"
+      "notes": "Abortive",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs4",
@@ -497,7 +506,10 @@
       "notes": "Fatal",
       "denominator_value": 77,
       "deaths_n": 11,
-      "reported_pct": 14.3
+      "reported_pct": 14.3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs5",
@@ -512,7 +524,10 @@
       "serotype_stratum": "unknown_pre1949",
       "denominator_type": "case_only_no_denom",
       "value_provenance": "printed_verbatim",
-      "notes": "Nonfatal only"
+      "notes": "Nonfatal only",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs6",
@@ -532,7 +547,12 @@
       "age_max_yr": 4,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs7",
@@ -552,7 +572,12 @@
       "age_max_yr": 4,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs8",
@@ -571,7 +596,12 @@
       "age_min_yr": 0,
       "age_max_yr": 4,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs9",
@@ -591,7 +621,12 @@
       "age_max_yr": 4,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs10",
@@ -610,7 +645,12 @@
       "age_min_yr": 0,
       "age_max_yr": 4,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs11",
@@ -630,7 +670,12 @@
       "age_max_yr": 9,
       "deaths_n": 1,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs12",
@@ -650,7 +695,12 @@
       "age_max_yr": 9,
       "deaths_n": 1,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs13",
@@ -669,7 +719,12 @@
       "age_min_yr": 5,
       "age_max_yr": 9,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs14",
@@ -689,7 +744,12 @@
       "age_max_yr": 9,
       "deaths_n": 1,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs15",
@@ -708,7 +768,12 @@
       "age_min_yr": 5,
       "age_max_yr": 9,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs16",
@@ -728,7 +793,12 @@
       "age_max_yr": 14,
       "deaths_n": 2,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs17",
@@ -748,7 +818,12 @@
       "age_max_yr": 14,
       "deaths_n": 2,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs18",
@@ -767,7 +842,12 @@
       "age_min_yr": 10,
       "age_max_yr": 14,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs19",
@@ -787,7 +867,12 @@
       "age_max_yr": 14,
       "deaths_n": 2,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs20",
@@ -806,7 +891,12 @@
       "age_min_yr": 10,
       "age_max_yr": 14,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs21",
@@ -826,7 +916,12 @@
       "age_max_yr": 19,
       "deaths_n": 5,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs22",
@@ -846,7 +941,12 @@
       "age_max_yr": 19,
       "deaths_n": 5,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs23",
@@ -865,7 +965,12 @@
       "age_min_yr": 15,
       "age_max_yr": 19,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs24",
@@ -885,7 +990,12 @@
       "age_max_yr": 19,
       "deaths_n": 5,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs25",
@@ -904,7 +1014,12 @@
       "age_min_yr": 15,
       "age_max_yr": 19,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs26",
@@ -924,7 +1039,12 @@
       "age_max_yr": 24,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs27",
@@ -944,7 +1064,12 @@
       "age_max_yr": 24,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs28",
@@ -963,7 +1088,12 @@
       "age_min_yr": 20,
       "age_max_yr": 24,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs29",
@@ -983,7 +1113,12 @@
       "age_max_yr": 24,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs30",
@@ -1002,7 +1137,12 @@
       "age_min_yr": 20,
       "age_max_yr": 24,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs31",
@@ -1022,7 +1162,12 @@
       "age_max_yr": 29,
       "deaths_n": 2,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs32",
@@ -1042,7 +1187,12 @@
       "age_max_yr": 29,
       "deaths_n": 2,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs33",
@@ -1061,7 +1211,12 @@
       "age_min_yr": 25,
       "age_max_yr": 29,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs34",
@@ -1081,7 +1236,12 @@
       "age_max_yr": 29,
       "deaths_n": 2,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs35",
@@ -1100,7 +1260,12 @@
       "age_min_yr": 25,
       "age_max_yr": 29,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs36",
@@ -1120,7 +1285,12 @@
       "age_max_yr": 34,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs37",
@@ -1140,7 +1310,12 @@
       "age_max_yr": 34,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs38",
@@ -1159,7 +1334,12 @@
       "age_min_yr": 30,
       "age_max_yr": 34,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs39",
@@ -1179,7 +1359,12 @@
       "age_max_yr": 34,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs40",
@@ -1198,7 +1383,12 @@
       "age_min_yr": 30,
       "age_max_yr": 34,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs41",
@@ -1218,7 +1408,12 @@
       "age_max_yr": 39,
       "deaths_n": 1,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs42",
@@ -1238,7 +1433,12 @@
       "age_max_yr": 39,
       "deaths_n": 1,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs43",
@@ -1257,7 +1457,12 @@
       "age_min_yr": 35,
       "age_max_yr": 39,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs44",
@@ -1277,7 +1482,12 @@
       "age_max_yr": 39,
       "deaths_n": 1,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs45",
@@ -1296,7 +1506,12 @@
       "age_min_yr": 35,
       "age_max_yr": 39,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs46",
@@ -1316,7 +1531,12 @@
       "age_max_yr": 44,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs47",
@@ -1336,7 +1556,12 @@
       "age_max_yr": 44,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs48",
@@ -1355,7 +1580,12 @@
       "age_min_yr": 40,
       "age_max_yr": 44,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs49",
@@ -1375,7 +1605,12 @@
       "age_max_yr": 44,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs50",
@@ -1394,7 +1629,12 @@
       "age_min_yr": 40,
       "age_max_yr": 44,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs51",
@@ -1414,7 +1654,12 @@
       "age_max_yr": 49,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs52",
@@ -1434,7 +1679,12 @@
       "age_max_yr": 49,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs53",
@@ -1453,7 +1703,12 @@
       "age_min_yr": 45,
       "age_max_yr": 49,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs54",
@@ -1473,7 +1728,12 @@
       "age_max_yr": 49,
       "deaths_n": 0,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs55",
@@ -1492,7 +1752,12 @@
       "age_min_yr": 45,
       "age_max_yr": 49,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs56",
@@ -1511,7 +1776,10 @@
       "sex_stratum": "male",
       "deaths_n": 3,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs57",
@@ -1530,7 +1798,10 @@
       "sex_stratum": "male",
       "deaths_n": 3,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs58",
@@ -1548,7 +1819,10 @@
       "notes": "Abortive",
       "sex_stratum": "male",
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs59",
@@ -1567,7 +1841,10 @@
       "sex_stratum": "male",
       "deaths_n": 3,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs60",
@@ -1585,7 +1862,10 @@
       "notes": "Nonfatal only",
       "sex_stratum": "male",
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs61",
@@ -1604,7 +1884,10 @@
       "sex_stratum": "female",
       "deaths_n": 8,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs62",
@@ -1623,7 +1906,10 @@
       "sex_stratum": "female",
       "deaths_n": 8,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs63",
@@ -1641,7 +1927,10 @@
       "notes": "Abortive",
       "sex_stratum": "female",
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs64",
@@ -1660,7 +1949,10 @@
       "sex_stratum": "female",
       "deaths_n": 8,
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs65",
@@ -1678,7 +1970,10 @@
       "notes": "Nonfatal only",
       "sex_stratum": "female",
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs66",
@@ -1701,7 +1996,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs67",
@@ -1724,7 +2022,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs68",
@@ -1746,7 +2047,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs69",
@@ -1769,7 +2073,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs70",
@@ -1791,7 +2098,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs71",
@@ -1814,7 +2124,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs72",
@@ -1837,7 +2150,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs73",
@@ -1859,7 +2175,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs74",
@@ -1882,7 +2201,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs75",
@@ -1904,7 +2226,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs76",
@@ -1927,7 +2252,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs77",
@@ -1950,7 +2278,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs78",
@@ -1972,7 +2303,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs79",
@@ -1995,7 +2329,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs80",
@@ -2017,7 +2354,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs81",
@@ -2040,7 +2380,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs82",
@@ -2063,7 +2406,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs83",
@@ -2085,7 +2431,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs84",
@@ -2108,7 +2457,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs85",
@@ -2130,7 +2482,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs86",
@@ -2153,7 +2508,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs87",
@@ -2176,7 +2534,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs88",
@@ -2198,7 +2559,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs89",
@@ -2221,7 +2585,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs90",
@@ -2243,7 +2610,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs91",
@@ -2266,7 +2636,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs92",
@@ -2289,7 +2662,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs93",
@@ -2311,7 +2687,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs94",
@@ -2334,7 +2713,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs95",
@@ -2356,7 +2738,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1945,
-      "obs_year_end": 1945
+      "obs_year_end": 1945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs96",
@@ -2379,7 +2764,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs97",
@@ -2402,7 +2790,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs98",
@@ -2424,7 +2815,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs99",
@@ -2447,7 +2841,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs100",
@@ -2469,7 +2866,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs101",
@@ -2492,7 +2892,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs102",
@@ -2515,7 +2918,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs103",
@@ -2537,7 +2943,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs104",
@@ -2560,7 +2969,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs105",
@@ -2582,7 +2994,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs106",
@@ -2605,7 +3020,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs107",
@@ -2628,7 +3046,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs108",
@@ -2650,7 +3071,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs109",
@@ -2673,7 +3097,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs110",
@@ -2695,7 +3122,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs111",
@@ -2718,7 +3148,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs112",
@@ -2741,7 +3174,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs113",
@@ -2763,7 +3199,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs114",
@@ -2786,7 +3225,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs115",
@@ -2808,7 +3250,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs116",
@@ -2831,7 +3276,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs117",
@@ -2854,7 +3302,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs118",
@@ -2876,7 +3327,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs119",
@@ -2899,7 +3353,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs120",
@@ -2921,7 +3378,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs121",
@@ -2944,7 +3404,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs1",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs122",
@@ -2967,7 +3430,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs2",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs123",
@@ -2989,7 +3455,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs3",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs124",
@@ -3012,7 +3481,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs4",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs125",
@@ -3034,7 +3506,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs5",
       "partition_axis": "week_ending",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs126",
@@ -3049,7 +3524,10 @@
       "serotype_stratum": "all_PV_untyped",
       "denominator_type": "case_only_no_denom",
       "value_provenance": "printed_verbatim",
-      "notes": "Unilateral transient or partial"
+      "notes": "Unilateral transient or partial",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs127",
@@ -3066,7 +3544,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "Remaining paralysis requiring orthopedic care",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs128",
@@ -3085,7 +3566,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs127",
       "partition_axis": "severity_units",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs129",
@@ -3104,7 +3588,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs127",
       "partition_axis": "severity_units",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs130",
@@ -3123,7 +3610,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs127",
       "partition_axis": "severity_units",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "nissen_1947_st_helena_prsm_obs131",
@@ -3142,7 +3632,10 @@
       "parent_obs_id": "nissen_1947_st_helena_prsm_obs127",
       "partition_axis": "severity_units",
       "obs_year_start": 1946,
-      "obs_year_end": 1946
+      "obs_year_end": 1946,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     }
   ],
   "case_line_lists": [
@@ -3188,7 +3681,9 @@
       "age_label_raw": "unknown",
       "clinical_endpoint": "paralytic_all",
       "sex_stratum": "unknown",
-      "notes": "Influenza admission, deltoid paresis"
+      "notes": "Influenza admission, deltoid paresis",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "nissen_1947_st_helena_prsm_case5",
@@ -3210,7 +3705,9 @@
       "age_label_raw": "unknown",
       "clinical_endpoint": "fatal",
       "sex_stratum": "female",
-      "notes": "Initially mild, died at home"
+      "notes": "Initially mild, died at home",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "nissen_1947_st_helena_prsm_case7",
@@ -3221,7 +3718,9 @@
       "age_label_raw": "unknown",
       "clinical_endpoint": "fatal",
       "sex_stratum": "unknown",
-      "notes": "Family isolated four days before onset. Admitted Nov 29, died Dec 1."
+      "notes": "Family isolated four days before onset. Admitted Nov 29, died Dec 1.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [

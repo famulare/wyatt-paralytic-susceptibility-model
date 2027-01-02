@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "mbaeyi_2017_middle_east_syria_mmwr",
   "pdf_sha256": "c86650dca1148a85fc67305f01e23b098289514ff52e1a22bf3cc0c82c981a4a",
   "pdf_page_count": 5,
@@ -108,7 +108,10 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.227,Fig.1",
-      "notes": "Total outbreak WPV1 cases (36 Syria + 2 Iraq), onset Jul 14, 2013 to Apr 7, 2014. Count printed in the text on p. 227."
+      "notes": "Total outbreak WPV1 cases (36 Syria + 2 Iraq), onset Jul 14, 2013 to Apr 7, 2014. Count printed in the text on p. 227.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_syr_subtot",
@@ -135,7 +138,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.227-228,Fig.1",
-      "notes": "Syria subtotal: 35 cases in 2013 + 1 case in Jan 2014. Count printed in the text on p. 227."
+      "notes": "Syria subtotal: 35 cases in 2013 + 1 case in Jan 2014. Count printed in the text on p. 227.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_irq_subtot",
@@ -162,7 +168,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.227-228,Fig.1",
-      "notes": "Iraq subtotal: 2 cases (Feb and Apr 2014), Baghdad-Resafa Governorate. Count printed in the text on p. 227."
+      "notes": "Iraq subtotal: 2 cases (Feb and Apr 2014), Baghdad-Resafa Governorate. Count printed in the text on p. 227.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_gov_deir_ez_zor",
@@ -195,7 +204,10 @@
         "text_spelling": "Deirez-Zour",
         "pct_of_syria_cases_printed": 69
       },
-      "notes": "Text p.228 reports 25 (69%) of Syria's 36 cases (25/36 = 69.4%)"
+      "notes": "Text p.228 reports 25 (69%) of Syria's 36 cases (25/36 = 69.4%)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_gov_aleppo",
@@ -226,7 +238,10 @@
         "country_iso3": "SYR",
         "governorate": "Aleppo"
       },
-      "notes": "Includes index case (Jul 14, 2013). Count printed in the text on p. 228."
+      "notes": "Includes index case (Jul 14, 2013). Count printed in the text on p. 228.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_gov_idleb",
@@ -258,7 +273,10 @@
         "governorate": "Idleb",
         "text_spelling": "Edleb"
       },
-      "notes": "Syria governorate. Count printed in the text on p. 228."
+      "notes": "Syria governorate. Count printed in the text on p. 228.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_gov_hasakeh",
@@ -290,7 +308,10 @@
         "governorate": "Al-Hasakeh",
         "text_spelling": "Hasakeh"
       },
-      "notes": "Syria governorate. Count printed in the text on p. 228."
+      "notes": "Syria governorate. Count printed in the text on p. 228.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_gov_hama",
@@ -321,7 +342,10 @@
         "country_iso3": "SYR",
         "governorate": "Hama"
       },
-      "notes": "Syria governorate. Count printed in the text on p. 228."
+      "notes": "Syria governorate. Count printed in the text on p. 228.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_gov_baghdad_resafa",
@@ -352,7 +376,10 @@
         "country_iso3": "IRQ",
         "governorate": "Baghdad-Resafa"
       },
-      "notes": "Iraq; onset Feb and Apr 2014 (last case Apr 7, 2014); closely linked to Syria WPV1. Count printed in the text on p. 228."
+      "notes": "Iraq; onset Feb and Apr 2014 (last case Apr 7, 2014); closely linked to Syria WPV1. Count printed in the text on p. 228.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_sex_male",
@@ -379,7 +406,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.227",
-      "notes": "Text: approximately two thirds (24 of 38) male; exact 24/38 = 63.2%"
+      "notes": "Text: approximately two thirds (24 of 38) male; exact 24/38 = 63.2%",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_sex_female",
@@ -406,7 +436,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.227",
-      "notes": "Derived complement 38 - 24 = 14"
+      "notes": "Derived complement 38 - 24 = 14",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_age_lt2",
@@ -433,7 +466,12 @@
       "case_share_pct": 74.0,
       "is_primary_extract": "TRUE",
       "locator": "p.227",
-      "notes": "Text: 74% of cases in children aged <2 years; integer count not printed (0.74 * 38 = 28.1)"
+      "notes": "Text: 74% of cases in children aged <2 years; integer count not printed (0.74 * 38 = 28.1)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_opv_0d",
@@ -460,7 +498,10 @@
       "case_share_pct": 58.0,
       "is_primary_extract": "TRUE",
       "locator": "p.227",
-      "notes": "Never received OPV via routine or SIA (zero-dose); integer count not printed"
+      "notes": "Never received OPV via routine or SIA (zero-dose); integer count not printed",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_opv_le3_printed",
@@ -487,7 +528,10 @@
       "case_share_pct": 37.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.227-228",
-      "notes": "Source typo overlap at 3 doses; see disc_syiq_opv_typo"
+      "notes": "Source typo overlap at 3 doses; see disc_syiq_opv_typo",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_opv_3d_printed",
@@ -514,7 +558,10 @@
       "case_share_pct": 5.0,
       "is_primary_extract": "TRUE",
       "locator": "p.228",
-      "notes": "Remaining 5% of cases; see disc_syiq_opv_typo (58 + 37 + 5 = 100%)"
+      "notes": "Remaining 5% of cases; see disc_syiq_opv_typo (58 + 37 + 5 = 100%)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "syiq_wpv1_2013_07",
@@ -547,7 +594,10 @@
       },
       "notes": "Syria index case (Jul 14, 2013)",
       "obs_year_start": 2013,
-      "obs_year_end": 2013
+      "obs_year_end": 2013,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "syiq_wpv1_2013_09",
@@ -580,7 +630,10 @@
       },
       "notes": "Syria Fig.1 bar height",
       "obs_year_start": 2013,
-      "obs_year_end": 2013
+      "obs_year_end": 2013,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "syiq_wpv1_2013_10",
@@ -613,7 +666,10 @@
       },
       "notes": "Syria Fig.1 peak bar",
       "obs_year_start": 2013,
-      "obs_year_end": 2013
+      "obs_year_end": 2013,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "syiq_wpv1_2013_11",
@@ -646,7 +702,10 @@
       },
       "notes": "Syria Fig.1 bar height",
       "obs_year_start": 2013,
-      "obs_year_end": 2013
+      "obs_year_end": 2013,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "syiq_wpv1_2013_12",
@@ -679,7 +738,10 @@
       },
       "notes": "Syria Fig.1 bar height (2013 sum = 35 matches text)",
       "obs_year_start": 2013,
-      "obs_year_end": 2013
+      "obs_year_end": 2013,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "syiq_wpv1_2014_01",
@@ -712,7 +774,9 @@
       },
       "notes": "Last Syria case (Jan 2014). Count printed in the text on p. 228.",
       "obs_year_start": 2014,
-      "obs_year_end": 2014
+      "obs_year_end": 2014,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "syiq_wpv1_2014_02",
@@ -745,7 +809,10 @@
       },
       "notes": "Iraq Baghdad-Resafa case 1",
       "obs_year_start": 2014,
-      "obs_year_end": 2014
+      "obs_year_end": 2014,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "syiq_wpv1_2014_04",
@@ -778,7 +845,10 @@
       },
       "notes": "Iraq Baghdad-Resafa last case (Apr 7, 2014)",
       "obs_year_start": 2014,
-      "obs_year_end": 2014
+      "obs_year_end": 2014,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     }
   ],
   "human_serology": [],

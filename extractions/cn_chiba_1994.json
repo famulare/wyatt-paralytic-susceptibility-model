@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cn_chiba_1994",
   "pdf_sha256": "e9de38f4177cf5fff6e02202e19296c1337e5bdebbdb3288e824117228a160b9",
   "pdf_page_count": 6,
@@ -123,7 +123,10 @@
         "lab_confirmation_prose": "NA",
         "specimens_obtained": 35,
         "specimen_count_source": "p.917"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "cn_chiba_1994_main_1991_afp",
@@ -143,7 +146,10 @@
       "extra": {
         "specimens_obtained": 136,
         "pct": 59
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "cn_chiba_1994_main_1991",
@@ -172,7 +178,10 @@
         "lab_confirmation_prose": 8,
         "specimens_obtained": 47,
         "specimen_count_source": "Total minus unavailable"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "cn_chiba_1994_main_1992_afp",
@@ -192,7 +201,10 @@
       "extra": {
         "specimens_obtained": 96,
         "pct": 74
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "cn_chiba_1994_main_1992",
@@ -221,7 +233,10 @@
         "lab_confirmation_prose": 11,
         "specimens_obtained": 21,
         "specimen_count_source": "Total minus unavailable"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "cn_chiba_1994_main_residual",
@@ -238,7 +253,10 @@
       "denominator_type": "case_only_no_denom",
       "obs_year_start": 1991,
       "obs_year_end": 1991,
-      "notes": "Confirmed solely by residual paralysis. Three further cases lost to follow-up."
+      "notes": "Confirmed solely by residual paralysis. Three further cases lost to follow-up.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "cn_chiba_1994_hospital_afp",
@@ -254,7 +272,12 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "age_min_yr": 0,
-      "age_max_yr": 12
+      "age_max_yr": 12,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "year"
     },
     {
       "obs_id": "cn_chiba_1994_hospital_polio",
@@ -270,7 +293,12 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "age_min_yr": 0,
-      "age_max_yr": 12
+      "age_max_yr": 12,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "year"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -291,7 +319,9 @@
       "obs_year_end": 1990,
       "n_tested": 35,
       "sampling_design_note": "Wild type 1 among confirmed cases with specimens. Tested denominator equals total minus unavailable.",
-      "notes": "See Table 3 footnote c."
+      "notes": "See Table 3 footnote c.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1990_vacc",
@@ -312,7 +342,9 @@
       "reported_pct": 2.8,
       "extra": {
         "pct_basis_all_confirmed": 284
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1990_Sabin1",
@@ -329,7 +361,9 @@
       "metric_type": "positive_case_isolates",
       "obs_year_start": 1990,
       "obs_year_end": 1990,
-      "notes": "Single vaccine type. Strain inferred from OPV context."
+      "notes": "Single vaccine type. Strain inferred from OPV context.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1990_Sabin2",
@@ -346,7 +380,9 @@
       "metric_type": "positive_case_isolates",
       "obs_year_start": 1990,
       "obs_year_end": 1990,
-      "notes": "Single vaccine type. Strain inferred from OPV context."
+      "notes": "Single vaccine type. Strain inferred from OPV context.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1990_Sabin3",
@@ -363,7 +399,9 @@
       "metric_type": "positive_case_isolates",
       "obs_year_start": 1990,
       "obs_year_end": 1990,
-      "notes": "Single vaccine type. Strain inferred from OPV context."
+      "notes": "Single vaccine type. Strain inferred from OPV context.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1991_wild",
@@ -382,7 +420,9 @@
       "obs_year_end": 1991,
       "n_tested": 47,
       "sampling_design_note": "Wild type 1 among confirmed cases with specimens. Tested denominator equals total minus unavailable.",
-      "notes": "See Table 3 footnote c."
+      "notes": "See Table 3 footnote c.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1991_vacc",
@@ -403,7 +443,9 @@
       "reported_pct": 8.4,
       "extra": {
         "pct_basis_all_confirmed": 95
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1991_Sabin2",
@@ -420,7 +462,9 @@
       "metric_type": "positive_case_isolates",
       "obs_year_start": 1991,
       "obs_year_end": 1991,
-      "notes": "Single vaccine type. Strain inferred from OPV context."
+      "notes": "Single vaccine type. Strain inferred from OPV context.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1991_Sabin3",
@@ -437,7 +481,9 @@
       "metric_type": "positive_case_isolates",
       "obs_year_start": 1991,
       "obs_year_end": 1991,
-      "notes": "Single vaccine type. Strain inferred from OPV context."
+      "notes": "Single vaccine type. Strain inferred from OPV context.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1991_mixed_PV",
@@ -454,7 +500,9 @@
       "metric_type": "positive_case_isolates",
       "obs_year_start": 1991,
       "obs_year_end": 1991,
-      "notes": "Vaccine types 2 and 3 together, one case."
+      "notes": "Vaccine types 2 and 3 together, one case.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1992_wild",
@@ -473,7 +521,9 @@
       "obs_year_end": 1992,
       "n_tested": 21,
       "sampling_design_note": "Wild type 1 among confirmed cases with specimens. Tested denominator equals total minus unavailable.",
-      "notes": "See Table 3 footnote c."
+      "notes": "See Table 3 footnote c.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1992_vacc",
@@ -494,7 +544,9 @@
       "reported_pct": 40,
       "extra": {
         "pct_basis_all_confirmed": 25
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1992_Sabin2",
@@ -511,7 +563,9 @@
       "metric_type": "positive_case_isolates",
       "obs_year_start": 1992,
       "obs_year_end": 1992,
-      "notes": "Single vaccine type. Strain inferred from OPV context."
+      "notes": "Single vaccine type. Strain inferred from OPV context.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1992_Sabin3",
@@ -528,7 +582,9 @@
       "metric_type": "positive_case_isolates",
       "obs_year_start": 1992,
       "obs_year_end": 1992,
-      "notes": "Single vaccine type. Strain inferred from OPV context."
+      "notes": "Single vaccine type. Strain inferred from OPV context.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cn_chiba_1994_main_1992_mixed_PV",
@@ -545,7 +601,9 @@
       "metric_type": "positive_case_isolates",
       "obs_year_start": 1992,
       "obs_year_end": 1992,
-      "notes": "Vaccine types 2 and 3 together, one case."
+      "notes": "Vaccine types 2 and 3 together, one case.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "source_discrepancies": [

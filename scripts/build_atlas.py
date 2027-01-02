@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Deterministic compiler and fail-closed validator for the Polio Phenotype Atlas
-kernel (v2.5).
+kernel (v3.0).
 
 Single source of truth:
   - schema/atlas_schema.json          (declarative relational spec)
@@ -236,12 +236,164 @@ def validate_digitizable_figures(errors: list[str], ctx: str, extra: dict) -> No
                 errors.append(f"{ctx}.extra.digitizable_figures[{i}].{bk}: expected boolean")
 
 
+AGE_SUPPORT_TABLES = {
+    "human_clinical_rates",
+    "human_serology",
+    "virological_surveillance_and_shedding",
+    "human_cofactors_and_ve",
+    "case_line_lists",
+}
+
+AGE_SUPPORT_CHECK_SQL = (
+    "CHECK(("
+    "(age_kind IS NULL AND age_lower_yr IS NULL AND age_upper_exclusive_yr IS NULL "
+    " AND source_age_unit IS NULL) "
+    "OR (age_kind = 'interval' AND age_lower_yr IS NOT NULL AND age_lower_yr >= 0 "
+    "    AND age_upper_exclusive_yr IS NOT NULL AND age_upper_exclusive_yr > age_lower_yr "
+    "    AND source_age_unit IS NOT NULL AND source_age_unit IN ('years','months')) "
+    "OR (age_kind = 'single_age' AND age_lower_yr IS NOT NULL AND age_lower_yr >= 0 "
+    "    AND age_upper_exclusive_yr IS NOT NULL AND abs(age_upper_exclusive_yr - age_lower_yr - 1.0) < 1e-9 "
+    "    AND source_age_unit IS NOT NULL AND source_age_unit = 'years') "
+    "OR (age_kind IN ('open_upper','exact_age') AND age_lower_yr IS NOT NULL AND age_lower_yr >= 0 "
+    "    AND age_upper_exclusive_yr IS NULL "
+    "    AND source_age_unit IS NOT NULL AND source_age_unit IN ('years','months')) "
+    "OR (age_kind IN ('total','not_applicable') AND age_lower_yr IS NULL "
+    "    AND age_upper_exclusive_yr IS NULL AND source_age_unit IS NOT NULL "
+    "    AND source_age_unit = 'not_applicable') "
+    "OR (age_kind = 'unknown' AND age_lower_yr IS NULL "
+    "    AND age_upper_exclusive_yr IS NULL AND source_age_unit IS NOT NULL "
+    "    AND source_age_unit = 'unknown')"
+    ") IS TRUE)"
+)
+
+DFP_HEATMAP_CHECK_SQL = (
+    "CHECK(("
+    "(representation_type IS NOT NULL AND representation_type = 'heatmap_cell' "
+    " AND grid_row_index IS NOT NULL AND grid_row_index >= 1 "
+    " AND grid_col_index IS NOT NULL AND grid_col_index >= 1 "
+    " AND grid_row_label IS NOT NULL AND length(trim(grid_row_label)) > 0 "
+    " AND grid_col_label IS NOT NULL AND length(trim(grid_col_label)) > 0 "
+    " AND ((grid_cell_category IS NOT NULL AND length(trim(grid_cell_category)) > 0 "
+    "       AND y_value IS NULL AND y_lower IS NULL AND y_upper IS NULL AND linked_obs_id IS NULL) "
+    "      OR (grid_cell_category IS NULL AND y_value IS NOT NULL))) "
+    "OR ((representation_type IS NULL OR representation_type != 'heatmap_cell') "
+    "    AND y_value IS NOT NULL AND grid_row_index IS NULL AND grid_col_index IS NULL "
+    "    AND grid_row_label IS NULL AND grid_col_label IS NULL AND grid_cell_category IS NULL)"
+    ") IS TRUE)"
+)
+
+
+def validate_age_support(errors: list[str], ctx: str, r: dict[str, str]) -> None:
+    ak = r.get("age_kind", "NA")
+    lo = parse_float(r.get("age_lower_yr", "NA"))
+    hi = parse_float(r.get("age_upper_exclusive_yr", "NA"))
+    unit = r.get("source_age_unit", "NA")
+    if ak == "NA":
+        if lo is not None or hi is not None or unit != "NA":
+            errors.append(f"{ctx}: age_lower_yr/age_upper_exclusive_yr/source_age_unit require age_kind")
+    elif ak == "interval":
+        if lo is None or lo < 0 or hi is None or hi <= lo:
+            errors.append(f"{ctx}: age_kind='interval' requires 0 <= age_lower_yr < age_upper_exclusive_yr (got {lo}, {hi})")
+        if unit not in {"years", "months"}:
+            errors.append(f"{ctx}: age_kind='interval' requires source_age_unit in ('years','months'), got {unit!r}")
+    elif ak == "single_age":
+        if lo is None or lo < 0 or hi is None or abs((hi - lo) - 1.0) >= 1e-9:
+            errors.append(f"{ctx}: age_kind='single_age' requires 0 <= age_lower_yr and width 1 year (got {lo}, {hi})")
+        if unit != "years":
+            errors.append(f"{ctx}: age_kind='single_age' requires source_age_unit='years', got {unit!r}")
+    elif ak in {"open_upper", "exact_age"}:
+        if lo is None or lo < 0 or hi is not None:
+            errors.append(f"{ctx}: age_kind={ak!r} requires age_lower_yr >= 0 and age_upper_exclusive_yr NA (got {lo}, {hi})")
+        if unit not in {"years", "months"}:
+            errors.append(f"{ctx}: age_kind={ak!r} requires source_age_unit in ('years','months'), got {unit!r}")
+    elif ak in {"total", "not_applicable"}:
+        if lo is not None or hi is not None:
+            errors.append(f"{ctx}: age_kind={ak!r} must have NA age_lower_yr and age_upper_exclusive_yr")
+        if unit != "not_applicable":
+            errors.append(f"{ctx}: age_kind={ak!r} requires source_age_unit='not_applicable', got {unit!r}")
+    elif ak == "unknown":
+        if lo is not None or hi is not None:
+            errors.append(f"{ctx}: age_kind='unknown' must have NA age_lower_yr and age_upper_exclusive_yr")
+        if unit != "unknown":
+            errors.append(f"{ctx}: age_kind='unknown' requires source_age_unit='unknown', got {unit!r}")
+
+
+def validate_heatmap_row(errors: list[str], ctx: str, r: dict[str, str]) -> None:
+    rep = r.get("representation_type", "NA")
+    ri = r.get("grid_row_index", "NA")
+    ci = r.get("grid_col_index", "NA")
+    rl = r.get("grid_row_label", "NA")
+    cl = r.get("grid_col_label", "NA")
+    cat = r.get("grid_cell_category", "NA")
+    yv = parse_float(r.get("y_value", "NA"))
+    yl = parse_float(r.get("y_lower", "NA"))
+    yu = parse_float(r.get("y_upper", "NA"))
+    linked = r.get("linked_obs_id", "NA")
+    if rep == "heatmap_cell":
+        try:
+            ri_ok = ri != "NA" and int(ri) >= 1
+        except ValueError:
+            ri_ok = False
+        try:
+            ci_ok = ci != "NA" and int(ci) >= 1
+        except ValueError:
+            ci_ok = False
+        if not ri_ok or not ci_ok:
+            errors.append(f"{ctx}: heatmap_cell requires integer grid_row_index >= 1 and grid_col_index >= 1")
+        if rl == "NA" or not rl.strip() or cl == "NA" or not cl.strip():
+            errors.append(f"{ctx}: heatmap_cell requires non-empty grid_row_label and grid_col_label")
+        has_cat = cat != "NA" and bool(cat.strip())
+        has_yv = yv is not None
+        if has_cat == has_yv:
+            errors.append(f"{ctx}: heatmap_cell requires exactly one of non-empty grid_cell_category or y_value")
+        if has_cat and (yl is not None or yu is not None or linked != "NA"):
+            errors.append(f"{ctx}: categorical heatmap_cell must have NA y_lower, y_upper, and linked_obs_id")
+    else:
+        if yv is None:
+            errors.append(f"{ctx}: non-heatmap digitized_figure_points row requires numeric y_value")
+        if any(v != "NA" for v in (ri, ci, rl, cl, cat)):
+            errors.append(f"{ctx}: grid_* columns are only valid when representation_type='heatmap_cell'")
+
+
 def validate_dfp_series(errors: list[str], rows: list[dict[str, str]]) -> None:
-    """Enforce unique series key and contiguous 1..N point_order per series."""
+    """Enforce unique series key, contiguous 1..N point_order per series, grid consistency, and 1:1 linked_obs_id."""
     seen: dict[tuple[str, str, str, str, str], str] = {}
+    seen_grid: dict[tuple[str, str, str, str, str], str] = {}
+    row_labels: dict[tuple[str, str, str, str], str] = {}
+    col_labels: dict[tuple[str, str, str, str], str] = {}
+    seen_linked: dict[str, str] = {}
     groups: dict[tuple[str, str, str, str], list[tuple[int, str]]] = defaultdict(list)
     for r in rows:
         fid_pk = r["fig_pt_id"]
+        linked = r.get("linked_obs_id", "NA")
+        if linked != "NA":
+            if linked in seen_linked:
+                errors.append(
+                    f"digitized_figure_points.{fid_pk}: duplicate linked_obs_id {linked!r} (conflicts with {seen_linked[linked]})"
+                )
+            else:
+                seen_linked[linked] = fid_pk
+        if r.get("representation_type") == "heatmap_cell":
+            ri, ci = r.get("grid_row_index", "NA"), r.get("grid_col_index", "NA")
+            rl, cl = r.get("grid_row_label", "NA"), r.get("grid_col_label", "NA")
+            if ri != "NA" and ci != "NA":
+                gpos = (r["source_id"], r["figure_id"], r["panel_id"], ri, ci)
+                if gpos in seen_grid:
+                    errors.append(
+                        f"digitized_figure_points.{fid_pk}: duplicate grid position {gpos} (conflicts with {seen_grid[gpos]})"
+                    )
+                else:
+                    seen_grid[gpos] = fid_pk
+                rkey = (r["source_id"], r["figure_id"], r["panel_id"], ri)
+                ckey = (r["source_id"], r["figure_id"], r["panel_id"], ci)
+                if row_labels.setdefault(rkey, rl) != rl:
+                    errors.append(
+                        f"digitized_figure_points.{fid_pk}: inconsistent grid_row_label {rl!r} != {row_labels[rkey]!r} at row {ri}"
+                    )
+                if col_labels.setdefault(ckey, cl) != cl:
+                    errors.append(
+                        f"digitized_figure_points.{fid_pk}: inconsistent grid_col_label {cl!r} != {col_labels[ckey]!r} at col {ci}"
+                    )
         try:
             po = int(r["point_order"])
         except ValueError:
@@ -534,6 +686,35 @@ def generate_json_schema(spec: dict) -> bytes:
         if tname == "digitized_figure_points":
             tprops["overlay_verified"] = {"const": "TRUE"}
             tprops["point_order"] = {"type": "integer", "minimum": 1}
+            tprops["grid_row_index"] = {"type": "integer", "minimum": 1}
+            tprops["grid_col_index"] = {"type": "integer", "minimum": 1}
+            row_def["allOf"] = [
+                {
+                    "if": {
+                        "required": ["representation_type"],
+                        "properties": {"representation_type": {"const": "heatmap_cell"}},
+                    },
+                    "then": {
+                        "required": ["grid_row_index", "grid_col_index", "grid_row_label", "grid_col_label"],
+                        "oneOf": [
+                            {"required": ["grid_cell_category"], "not": {"anyOf": [{"required": ["y_value"]}, {"required": ["y_lower"]}, {"required": ["y_upper"]}, {"required": ["linked_obs_id"]}]}},
+                            {"required": ["y_value"], "not": {"required": ["grid_cell_category"]}},
+                        ],
+                    },
+                    "else": {
+                        "required": ["y_value"],
+                        "not": {
+                            "anyOf": [
+                                {"required": ["grid_row_index"]},
+                                {"required": ["grid_col_index"]},
+                                {"required": ["grid_row_label"]},
+                                {"required": ["grid_col_label"]},
+                                {"required": ["grid_cell_category"]},
+                            ]
+                        },
+                    },
+                }
+            ]
         props[tspec["extraction_key"]] = arr_schema
 
     schema_obj = {
@@ -1059,6 +1240,8 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                 oys, oye = parse_float(r.get("obs_year_start", "NA")), parse_float(r.get("obs_year_end", "NA"))
                 if oys is not None and oye is not None and oys > oye:
                     errors.append(f"{ctx}: obs_year_start ({int(oys)}) > obs_year_end ({int(oye)})")
+            if tname in AGE_SUPPORT_TABLES:
+                validate_age_support(errors, ctx, r)
             if tname == "human_clinical_rates":
                 if r["parent_obs_id"] != "NA" and r["partition_axis"] == "NA":
                     errors.append(f"{ctx}.partition_axis: required (not 'NA') when parent_obs_id is set ({r['parent_obs_id']!r})")
@@ -1114,6 +1297,16 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                 if nl is not None and nt is not None and nl > nt:
                     errors.append(f"{ctx}: n_lesions ({nl}) > n_tested ({nt})")
             elif tname == "digitized_figure_points":
+                validate_heatmap_row(errors, ctx, r)
+                linked = r.get("linked_obs_id", "NA")
+                if linked != "NA":
+                    target = rows_by_pk["human_clinical_rates"].get(linked)
+                    if target is not None:
+                        for sc in ("source_id", "setting_id", "evidence_unit_id"):
+                            if target[sc] != r[sc]:
+                                errors.append(
+                                    f"{ctx}.linked_obs_id: target {linked!r} {sc}={target[sc]!r} != {r[sc]!r}"
+                                )
                 yv = parse_float(r["y_value"])
                 yl = parse_float(r["y_lower"])
                 yu = parse_float(r["y_upper"])
@@ -1290,7 +1483,12 @@ def build_sqlite(
                 if col.get("fk"):
                     ftable, fcol = col["fk"]
                     fk_defs.append(f'FOREIGN KEY ("{cname}") REFERENCES "{ftable}"("{fcol}")')
-            ddl = f'CREATE TABLE "{tname}" ({", ".join(col_defs + fk_defs)});'
+            checks: list[str] = []
+            if tname in AGE_SUPPORT_TABLES:
+                checks.append(AGE_SUPPORT_CHECK_SQL)
+            elif tname == "digitized_figure_points":
+                checks.append(DFP_HEATMAP_CHECK_SQL)
+            ddl = f'CREATE TABLE "{tname}" ({", ".join(col_defs + checks + fk_defs)});'
             conn.execute(ddl)
 
         # Insert rows in dependency-safe order (self-FK parents before children)
@@ -1333,6 +1531,8 @@ def build_sqlite(
             'CREATE INDEX idx_amp_category ON animal_and_molecular_phenotypes(assay_category);',
             'CREATE INDEX idx_dfp_setting ON digitized_figure_points(setting_id);',
             'CREATE INDEX idx_dfp_fig ON digitized_figure_points(source_id, figure_id, panel_id, series_label, point_order);',
+            'CREATE UNIQUE INDEX idx_dfp_linked_obs ON digitized_figure_points(linked_obs_id) WHERE linked_obs_id IS NOT NULL;',
+            'CREATE INDEX idx_dfp_grid ON digitized_figure_points(source_id, figure_id, panel_id, grid_row_index, grid_col_index);',
             'CREATE INDEX idx_disc_source ON source_discrepancies(source_id);',
         ]:
             conn.execute(idx_sql)

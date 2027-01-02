@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_cardenas_ayala_1988_sinaloa",
   "pdf_sha256": "7bcedbe7c120bcb1841810653f46bc4ffd3f18736f53f270795b4e667ff5a040",
   "pdf_page_count": 13,
@@ -211,7 +211,10 @@
       "row_granularity": "marginal_total",
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
-      "cases_n": 76
+      "cases_n": 76,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0002",
@@ -235,7 +238,12 @@
       "case_share_pct": 44.7,
       "extra": {
         "cumulative_pct": 44.7
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0003",
@@ -259,7 +267,12 @@
       "case_share_pct": 30.3,
       "extra": {
         "cumulative_pct": 75
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0004",
@@ -283,7 +296,12 @@
       "case_share_pct": 18.4,
       "extra": {
         "cumulative_pct": 93.4
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0005",
@@ -307,7 +325,12 @@
       "case_share_pct": 0,
       "extra": {
         "cumulative_pct": 93.4
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0006",
@@ -331,7 +354,12 @@
       "case_share_pct": 2.6,
       "extra": {
         "cumulative_pct": 96
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0007",
@@ -354,7 +382,11 @@
       "case_share_pct": 4,
       "extra": {
         "cumulative_pct": 100
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0008",
@@ -376,7 +408,10 @@
         "unknown_status": 3,
         "mapped": 61,
         "variable_residence": 11
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0009",
@@ -399,7 +434,10 @@
       "case_share_pct": 33.3,
       "extra": {
         "cumulative_pct": 33.3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0010",
@@ -422,7 +460,10 @@
       "case_share_pct": 23.2,
       "extra": {
         "cumulative_pct": 56.5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0011",
@@ -445,7 +486,10 @@
       "case_share_pct": 23.2,
       "extra": {
         "cumulative_pct": 79.7
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0012",
@@ -468,7 +512,10 @@
       "case_share_pct": 14.5,
       "extra": {
         "cumulative_pct": 94.2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0013",
@@ -491,7 +538,10 @@
       "case_share_pct": 5.8,
       "extra": {
         "cumulative_pct": 100
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0014",
@@ -513,7 +563,10 @@
         "share_pct": 39,
         "microregions": "over 700",
         "area": "Guasave"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0015",
@@ -535,7 +588,10 @@
         "serology_or_isolation": 3,
         "clinical_only": 8,
         "local_three_dose_coverage_min_pct": 10
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0016",
@@ -554,7 +610,10 @@
       "cases_n": 3,
       "extra": {
         "area": "Los Mochis"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0017",
@@ -573,7 +632,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Los Mochis"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0018",
@@ -592,7 +654,10 @@
       "cases_n": 6,
       "extra": {
         "area": "Los Mochis"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0019",
@@ -611,7 +676,10 @@
       "cases_n": 2,
       "extra": {
         "area": "Los Mochis"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0020",
@@ -630,7 +698,10 @@
       "cases_n": 3,
       "extra": {
         "area": "Los Mochis"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0021",
@@ -651,7 +722,10 @@
       "reported_rate_per_100k": 3.6,
       "extra": {
         "area": "Los Mochis"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0022",
@@ -670,7 +744,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Guasave"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0023",
@@ -689,7 +766,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Guasave"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0024",
@@ -708,7 +788,10 @@
       "cases_n": 19,
       "extra": {
         "area": "Guasave"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0025",
@@ -727,7 +810,10 @@
       "cases_n": 2,
       "extra": {
         "area": "Guasave"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0026",
@@ -746,7 +832,10 @@
       "cases_n": 3,
       "extra": {
         "area": "Guasave"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0027",
@@ -767,7 +856,10 @@
       "reported_rate_per_100k": 7.7,
       "extra": {
         "area": "Guasave"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0028",
@@ -786,7 +878,10 @@
       "cases_n": 1,
       "extra": {
         "area": "S. Alvarado"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0029",
@@ -805,7 +900,10 @@
       "cases_n": 1,
       "extra": {
         "area": "S. Alvarado"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0030",
@@ -824,7 +922,10 @@
       "cases_n": 1,
       "extra": {
         "area": "S. Alvarado"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0031",
@@ -843,7 +944,10 @@
       "cases_n": 1,
       "extra": {
         "area": "S. Alvarado"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0032",
@@ -862,7 +966,10 @@
       "cases_n": 0,
       "extra": {
         "area": "S. Alvarado"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0033",
@@ -883,7 +990,10 @@
       "reported_rate_per_100k": 2.3,
       "extra": {
         "area": "S. Alvarado"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0034",
@@ -902,7 +1012,10 @@
       "cases_n": 4,
       "extra": {
         "area": "Culiacán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0035",
@@ -921,7 +1034,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Culiacán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0036",
@@ -940,7 +1056,10 @@
       "cases_n": 11,
       "extra": {
         "area": "Culiacán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0037",
@@ -959,7 +1078,10 @@
       "cases_n": 12,
       "extra": {
         "area": "Culiacán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0038",
@@ -978,7 +1100,10 @@
       "cases_n": 4,
       "extra": {
         "area": "Culiacán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0039",
@@ -999,7 +1124,10 @@
       "reported_rate_per_100k": 4.4,
       "extra": {
         "area": "Culiacán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0040",
@@ -1018,7 +1146,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Mazatlán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0041",
@@ -1037,7 +1168,10 @@
       "cases_n": 0,
       "extra": {
         "area": "Mazatlán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0042",
@@ -1056,7 +1190,10 @@
       "cases_n": 2,
       "extra": {
         "area": "Mazatlán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0043",
@@ -1075,7 +1212,10 @@
       "cases_n": 0,
       "extra": {
         "area": "Mazatlán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0044",
@@ -1094,7 +1234,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Mazatlán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0045",
@@ -1115,7 +1258,10 @@
       "reported_rate_per_100k": 1.2,
       "extra": {
         "area": "Mazatlán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0046",
@@ -1134,7 +1280,10 @@
       "cases_n": 0,
       "extra": {
         "area": "Escuinapa"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0047",
@@ -1153,7 +1302,10 @@
       "cases_n": 0,
       "extra": {
         "area": "Escuinapa"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0048",
@@ -1172,7 +1324,10 @@
       "cases_n": 0,
       "extra": {
         "area": "Escuinapa"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0049",
@@ -1191,7 +1346,10 @@
       "cases_n": 0,
       "extra": {
         "area": "Escuinapa"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0050",
@@ -1210,7 +1368,10 @@
       "cases_n": 0,
       "extra": {
         "area": "Escuinapa"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0051",
@@ -1231,7 +1392,10 @@
       "reported_rate_per_100k": 0,
       "extra": {
         "area": "Escuinapa"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0052",
@@ -1250,7 +1414,10 @@
       "cases_n": 0,
       "extra": {
         "area": "Unknown"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0053",
@@ -1269,7 +1436,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Unknown"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0054",
@@ -1288,7 +1458,10 @@
       "cases_n": 6,
       "extra": {
         "area": "Unknown"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0055",
@@ -1307,7 +1480,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Unknown"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0056",
@@ -1326,7 +1502,10 @@
       "cases_n": 0,
       "extra": {
         "area": "Unknown"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0057",
@@ -1346,7 +1525,9 @@
       "cases_n": 8,
       "extra": {
         "area": "Unknown"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0058",
@@ -1365,7 +1546,9 @@
       "cases_n": 10,
       "extra": {
         "area": "Total"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0059",
@@ -1384,7 +1567,9 @@
       "cases_n": 5,
       "extra": {
         "area": "Total"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0060",
@@ -1403,7 +1588,9 @@
       "cases_n": 45,
       "extra": {
         "area": "Total"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0061",
@@ -1422,7 +1609,9 @@
       "cases_n": 18,
       "extra": {
         "area": "Total"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0062",
@@ -1441,7 +1630,9 @@
       "cases_n": 11,
       "extra": {
         "area": "Total"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0063",
@@ -1462,7 +1653,10 @@
       "reported_rate_per_100k": 4.2,
       "extra": {
         "area": "Total"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0064",
@@ -1477,7 +1671,10 @@
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "≥3",
-      "cases_n": 5
+      "cases_n": 5,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0065",
@@ -1492,7 +1689,10 @@
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "<3",
-      "cases_n": 13
+      "cases_n": 13,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0066",
@@ -1507,7 +1707,10 @@
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "all",
-      "cases_n": 18
+      "cases_n": 18,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0067",
@@ -1522,7 +1725,10 @@
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "≥3",
-      "cases_n": 42
+      "cases_n": 42,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0068",
@@ -1537,7 +1743,10 @@
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "<3",
-      "cases_n": 21
+      "cases_n": 21,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0069",
@@ -1552,7 +1761,10 @@
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "all",
-      "cases_n": 63
+      "cases_n": 63,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0070",
@@ -1570,7 +1782,9 @@
       "denominator_type": "resident_population",
       "extra": {
         "annual_per_million": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "es_cardenas_ayala_1988_sinaloa_c0071",
@@ -1588,7 +1802,9 @@
       "denominator_type": "resident_population",
       "extra": {
         "annual_per_million": 0.8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "source_discrepancies": [
@@ -1695,7 +1911,9 @@
           31.9,
           81.1
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "es_cardenas_ayala_1988_sinaloa_exp2",
@@ -1734,7 +1952,9 @@
           42
         ],
         "total": 63
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "digitized_figure_points": [

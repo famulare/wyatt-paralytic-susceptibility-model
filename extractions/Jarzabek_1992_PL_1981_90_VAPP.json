@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "Jarzabek_1992_PL_1981_90_VAPP",
   "pdf_sha256": "5833e55bd54bcd691b6026d0502a8a5a8040e43ee0430ae9a71b60a6978e6d90",
   "pdf_page_count": 7,
@@ -37,7 +37,10 @@
       "clinical_endpoint": "paralytic_all",
       "denominator_type": "case_only_no_denom",
       "serotype_stratum": "all_PV_untyped",
-      "cases_n": 21
+      "cases_n": 21,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pl92_s",
@@ -54,7 +57,10 @@
       "cases_n": 5,
       "parent_obs_id": "pl92_c1",
       "partition_axis": "vapp_exposure_class",
-      "vapp_exposure_class": "recipient"
+      "vapp_exposure_class": "recipient",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pl92_s",
@@ -71,7 +77,10 @@
       "cases_n": 13,
       "parent_obs_id": "pl92_c1",
       "partition_axis": "vapp_exposure_class",
-      "vapp_exposure_class": "contact"
+      "vapp_exposure_class": "contact",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pl92_s",
@@ -88,7 +97,10 @@
       "cases_n": 3,
       "parent_obs_id": "pl92_c1",
       "partition_axis": "vapp_exposure_class",
-      "vapp_exposure_class": "community_or_unknown"
+      "vapp_exposure_class": "community_or_unknown",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pl92_s",
@@ -165,7 +177,10 @@
         ],
         "serum_days": "7/28",
         "confirmation": "No"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.66667
     },
     {
       "setting_id": "pl92_s",
@@ -196,7 +211,10 @@
         ],
         "serum_days": "20/34",
         "confirmation": "V3"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.5
     },
     {
       "setting_id": "pl92_s",
@@ -227,7 +245,10 @@
         ],
         "serum_days": "8/34",
         "confirmation": "S1,2,3"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.58333
     },
     {
       "setting_id": "pl92_s",
@@ -258,7 +279,10 @@
         ],
         "serum_days": "2/20",
         "confirmation": "V,2,3+S2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.25
     },
     {
       "setting_id": "pl92_s",
@@ -289,7 +313,10 @@
         ],
         "serum_days": "10/25",
         "confirmation": "S2,3"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.33333
     },
     {
       "setting_id": "pl92_s",
@@ -320,7 +347,10 @@
         ],
         "serum_days": "8/22",
         "confirmation": "V2,S2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 25
     },
     {
       "setting_id": "pl92_s",
@@ -351,7 +381,10 @@
         ],
         "serum_days": "4/30",
         "confirmation": "V2,S2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.5
     },
     {
       "setting_id": "pl92_s",
@@ -382,7 +415,10 @@
         ],
         "serum_days": "16/33",
         "confirmation": "V3"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "setting_id": "pl92_s",
@@ -413,7 +449,10 @@
         ],
         "serum_days": "21/39",
         "confirmation": "V2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.83333
     },
     {
       "setting_id": "pl92_s",
@@ -444,7 +483,10 @@
         ],
         "serum_days": "4/26",
         "confirmation": "V2,S1,2,3"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.91667
     },
     {
       "setting_id": "pl92_s",
@@ -475,7 +517,10 @@
         ],
         "serum_days": "9/34",
         "confirmation": "S3"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.33333
     },
     {
       "setting_id": "pl92_s",
@@ -506,7 +551,10 @@
         ],
         "serum_days": "4/20",
         "confirmation": "S3"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.33333
     },
     {
       "setting_id": "pl92_s",
@@ -537,7 +585,10 @@
         ],
         "serum_days": "12/31",
         "confirmation": "No"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.91667
     },
     {
       "setting_id": "pl92_s",
@@ -568,7 +619,10 @@
         ],
         "serum_days": "30/46",
         "confirmation": "V2,S2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.91667
     },
     {
       "setting_id": "pl92_s",
@@ -599,7 +653,10 @@
         ],
         "serum_days": "36/56",
         "confirmation": "V2,S2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.5
     },
     {
       "setting_id": "pl92_s",
@@ -630,7 +687,10 @@
         ],
         "serum_days": "30/50",
         "confirmation": "V2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.66667
     },
     {
       "setting_id": "pl92_s",
@@ -661,7 +721,10 @@
         ],
         "serum_days": "12/39",
         "confirmation": "S2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.83333
     },
     {
       "setting_id": "pl92_s",
@@ -692,7 +755,10 @@
         ],
         "serum_days": "15/29",
         "confirmation": "S3"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.16667
     },
     {
       "setting_id": "pl92_s",
@@ -723,7 +789,10 @@
         ],
         "serum_days": "6/20",
         "confirmation": "V2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.16667
     },
     {
       "setting_id": "pl92_s",
@@ -754,7 +823,10 @@
         ],
         "serum_days": "7/17",
         "confirmation": "S3"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2.33333
     },
     {
       "setting_id": "pl92_s",
@@ -785,7 +857,10 @@
         ],
         "serum_days": "4/42",
         "confirmation": "S2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.41667
     },
     {
       "setting_id": "pl92_s",
@@ -855,7 +930,11 @@
       "extra": {
         "year": 1987
       },
-      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate."
+      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "setting_id": "pl92_s",
@@ -872,7 +951,11 @@
       "extra": {
         "year": 1987
       },
-      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate."
+      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "setting_id": "pl92_s",
@@ -889,7 +972,11 @@
       "extra": {
         "year": 1988
       },
-      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate."
+      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "setting_id": "pl92_s",
@@ -906,7 +993,11 @@
       "extra": {
         "year": 1989
       },
-      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate."
+      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "setting_id": "pl92_s",
@@ -923,7 +1014,11 @@
       "extra": {
         "year": 1989
       },
-      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate."
+      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "setting_id": "pl92_s",
@@ -940,7 +1035,11 @@
       "extra": {
         "year": 1989
       },
-      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate."
+      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "setting_id": "pl92_s",
@@ -957,7 +1056,11 @@
       "extra": {
         "year": 1989
       },
-      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate."
+      "notes": "Condition unrelated to poliomyelitis. Selected comparison isolate.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     }
   ],
   "source_discrepancies": [
@@ -1025,7 +1128,9 @@
       "target_agent": "any_PV",
       "n_positive": 11,
       "n_tested": 21,
-      "sampling_design_note": "All paralytic patients"
+      "sampling_design_note": "All paralytic patients",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pl92_s",
@@ -1042,7 +1147,9 @@
       "n_positive": 6,
       "n_tested": 16,
       "sampling_design_note": "Stools before day 14",
-      "reported_pct": 37
+      "reported_pct": 37,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pl92_s",
@@ -1058,7 +1165,9 @@
       "target_agent": "any_PV",
       "n_positive": 5,
       "n_tested": 5,
-      "sampling_design_note": "Stools after day 14"
+      "sampling_design_note": "Stools after day 14",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_serology": [
@@ -1075,7 +1184,9 @@
       "metric_type": "fourfold_rise_rate",
       "timing_relative_to_outbreak": "paired_conversion",
       "n_tested": 21,
-      "n_event": 14
+      "n_event": 14,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pl92_s",
@@ -1091,7 +1202,9 @@
       "timing_relative_to_outbreak": "paired_conversion",
       "n_tested": 10,
       "n_event": 6,
-      "subcohort_label": "unvaccinated_contacts_single_type_response"
+      "subcohort_label": "unvaccinated_contacts_single_type_response",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ]
 }

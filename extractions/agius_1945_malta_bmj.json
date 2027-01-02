@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "agius_1945_malta_bmj",
   "pdf_sha256": "998650ad711ac687dfb4e4afc1a05144634a72bf15e1fbe8f5d9c08138dffd09",
   "pdf_page_count": 5,
@@ -547,7 +547,10 @@
         "inclusive_cfr_pct": 9.0
       },
       "deaths_n": 15,
-      "cases_n": 426
+      "cases_n": 426,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age1",
@@ -565,7 +568,12 @@
       "age_max_yr": 0.25,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 8
+      "cases_n": 8,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 0.25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age2",
@@ -583,7 +591,12 @@
       "age_max_yr": 0.5,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 21
+      "cases_n": 21,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.25,
+      "age_upper_exclusive_yr": 0.5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age3",
@@ -601,7 +614,12 @@
       "age_max_yr": 0.75,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 21
+      "cases_n": 21,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 0.75,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age4",
@@ -619,7 +637,12 @@
       "age_max_yr": 1.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 19
+      "cases_n": 19,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age5",
@@ -637,7 +660,12 @@
       "age_max_yr": 1.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 69
+      "cases_n": 69,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age6",
@@ -655,7 +683,12 @@
       "age_max_yr": 2.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 114
+      "cases_n": 114,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age7",
@@ -673,7 +706,12 @@
       "age_max_yr": 3.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 109
+      "cases_n": 109,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age8",
@@ -691,7 +729,12 @@
       "age_max_yr": 4.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 72
+      "cases_n": 72,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age9",
@@ -709,7 +752,12 @@
       "age_max_yr": 5.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 33
+      "cases_n": 33,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age11",
@@ -727,7 +775,12 @@
       "age_max_yr": 10.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 23
+      "cases_n": 23,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age12",
@@ -745,7 +798,12 @@
       "age_max_yr": 20.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age13",
@@ -763,7 +821,12 @@
       "age_max_yr": 30.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age14",
@@ -781,7 +844,12 @@
       "age_max_yr": 40.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age15",
@@ -799,7 +867,12 @@
       "age_max_yr": 50.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_age16",
@@ -816,7 +889,11 @@
       "age_min_yr": 50.0,
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "age",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site0",
@@ -833,7 +910,10 @@
       "notes": "both legs",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 57
+      "cases_n": 57,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site1",
@@ -850,7 +930,10 @@
       "notes": "one leg",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 162
+      "cases_n": 162,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site2",
@@ -867,7 +950,10 @@
       "notes": "both legs trunk",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 40
+      "cases_n": 40,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site3",
@@ -884,7 +970,10 @@
       "notes": "one leg trunk",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 33
+      "cases_n": 33,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site4",
@@ -901,7 +990,10 @@
       "notes": "both arms",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 3
+      "cases_n": 3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site5",
@@ -918,7 +1010,10 @@
       "notes": "one arm",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 42
+      "cases_n": 42,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site6",
@@ -935,7 +1030,10 @@
       "notes": "one arm one leg",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 16
+      "cases_n": 16,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site7",
@@ -952,7 +1050,10 @@
       "notes": "one arm both legs",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 7
+      "cases_n": 7,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site8",
@@ -969,7 +1070,10 @@
       "notes": "both arms one leg",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site9",
@@ -986,7 +1090,10 @@
       "notes": "both arms both legs",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site10",
@@ -1003,7 +1110,10 @@
       "notes": "one arm both legs trunk",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 12
+      "cases_n": 12,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site11",
@@ -1020,7 +1130,10 @@
       "notes": "upper and lower limbs trunk",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 8
+      "cases_n": 8,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site12",
@@ -1037,7 +1150,10 @@
       "notes": "one arm one leg spinal",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site13",
@@ -1054,7 +1170,10 @@
       "notes": "one arm trunk",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 3
+      "cases_n": 3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site14",
@@ -1071,7 +1190,10 @@
       "notes": "trunk",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 4
+      "cases_n": 4,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site15",
@@ -1088,7 +1210,10 @@
       "notes": "face",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 29
+      "cases_n": 29,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_site16",
@@ -1105,7 +1230,10 @@
       "notes": "generalized weakness",
       "parent_obs_id": "agius_1945_malta_bmj_main_all",
       "partition_axis": "anatomical_distribution",
-      "cases_n": 6
+      "cases_n": 6,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_lower",
@@ -1121,7 +1249,10 @@
       "locator": "p. 761 Table I and text",
       "notes": "lower involvement including combinations",
       "case_share_pct": 79.5,
-      "cases_n": 339
+      "cases_n": 339,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_upper",
@@ -1137,7 +1268,10 @@
       "locator": "p. 761 Table I and text",
       "notes": "upper involvement including combinations",
       "case_share_pct": 22.3,
-      "cases_n": 95
+      "cases_n": 95,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_trunk",
@@ -1153,7 +1287,10 @@
       "locator": "p. 761 Table I and text",
       "notes": "trunk involvement including combinations",
       "case_share_pct": 23.9,
-      "cases_n": 102
+      "cases_n": 102,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_face",
@@ -1169,7 +1306,10 @@
       "locator": "p. 761 Table I and text",
       "notes": "face involvement including combinations",
       "case_share_pct": 11,
-      "cases_n": 47
+      "cases_n": 47,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_respiratory",
@@ -1184,7 +1324,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 761 Table I and text",
       "notes": "respiratory involvement including combinations",
-      "cases_n": 15
+      "cases_n": 15,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_sixth_nerve",
@@ -1199,7 +1342,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 761 Table I and text",
       "notes": "sixth_nerve involvement including combinations",
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_main_fatal",
@@ -1215,7 +1361,10 @@
       "locator": "p. 761",
       "reported_pct": 3.5,
       "denominator_value": 426,
-      "cases_n": 15
+      "cases_n": 15,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "agius_1945_malta_bmj_service_all",
@@ -1796,7 +1945,9 @@
       "cases_exposed": 4,
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
-      "locator": "p. 760"
+      "locator": "p. 760",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "agius_1945_malta_bmj_main_pertussis",
@@ -1809,7 +1960,9 @@
       "cases_exposed": 1,
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
-      "locator": "p. 760"
+      "locator": "p. 760",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "agius_1945_malta_bmj_main_antimony",
@@ -1822,7 +1975,9 @@
       "cases_exposed": 5,
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
-      "locator": "p. 760"
+      "locator": "p. 760",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [

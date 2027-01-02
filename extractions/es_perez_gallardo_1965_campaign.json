@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_perez_gallardo_1965_campaign",
   "pdf_sha256": "5663f6a18fbe051b485a19aca9b082881629cea0b1d277e141b2a36290c291d5",
   "pdf_page_count": 19,
@@ -66,7 +66,9 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -89,7 +91,9 @@
       "extra": {
         "week_start": 1,
         "week_end": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -112,7 +116,9 @@
       "extra": {
         "week_start": 5,
         "week_end": 8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -135,7 +141,9 @@
       "extra": {
         "week_start": 9,
         "week_end": 12
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -158,7 +166,9 @@
       "extra": {
         "week_start": 13,
         "week_end": 16
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -181,7 +191,9 @@
       "extra": {
         "week_start": 17,
         "week_end": 20
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -204,7 +216,9 @@
       "extra": {
         "week_start": 21,
         "week_end": 24
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -227,7 +241,9 @@
       "extra": {
         "week_start": 25,
         "week_end": 28
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -250,7 +266,9 @@
       "extra": {
         "week_start": 29,
         "week_end": 32
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -273,7 +291,9 @@
       "extra": {
         "week_start": 33,
         "week_end": 36
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -296,7 +316,9 @@
       "extra": {
         "week_start": 37,
         "week_end": 40
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -319,7 +341,9 @@
       "extra": {
         "week_start": 41,
         "week_end": 44
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -342,7 +366,9 @@
       "extra": {
         "week_start": 45,
         "week_end": 48
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -365,7 +391,9 @@
       "extra": {
         "week_start": 49,
         "week_end": 52
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -382,7 +410,9 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -405,7 +435,10 @@
       "extra": {
         "week_start": 1,
         "week_end": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -428,7 +461,10 @@
       "extra": {
         "week_start": 5,
         "week_end": 8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -451,7 +487,10 @@
       "extra": {
         "week_start": 9,
         "week_end": 12
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -474,7 +513,10 @@
       "extra": {
         "week_start": 13,
         "week_end": 16
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -497,7 +539,10 @@
       "extra": {
         "week_start": 17,
         "week_end": 20
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -520,7 +565,10 @@
       "extra": {
         "week_start": 21,
         "week_end": 24
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -543,7 +591,10 @@
       "extra": {
         "week_start": 25,
         "week_end": 28
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -566,7 +617,10 @@
       "extra": {
         "week_start": 29,
         "week_end": 32
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -589,7 +643,10 @@
       "extra": {
         "week_start": 33,
         "week_end": 36
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -612,7 +669,10 @@
       "extra": {
         "week_start": 37,
         "week_end": 40
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -635,7 +695,10 @@
       "extra": {
         "week_start": 41,
         "week_end": 44
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -658,7 +721,10 @@
       "extra": {
         "week_start": 45,
         "week_end": 48
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -681,7 +747,10 @@
       "extra": {
         "week_start": 49,
         "week_end": 52
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -698,7 +767,9 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -721,7 +792,10 @@
       "extra": {
         "week_start": 1,
         "week_end": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -744,7 +818,10 @@
       "extra": {
         "week_start": 5,
         "week_end": 8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -767,7 +844,10 @@
       "extra": {
         "week_start": 9,
         "week_end": 12
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -790,7 +870,10 @@
       "extra": {
         "week_start": 13,
         "week_end": 16
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -813,7 +896,10 @@
       "extra": {
         "week_start": 17,
         "week_end": 20
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -836,7 +922,10 @@
       "extra": {
         "week_start": 21,
         "week_end": 24
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -859,7 +948,10 @@
       "extra": {
         "week_start": 25,
         "week_end": 28
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -882,7 +974,10 @@
       "extra": {
         "week_start": 29,
         "week_end": 32
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -905,7 +1000,10 @@
       "extra": {
         "week_start": 33,
         "week_end": 36
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -928,7 +1026,10 @@
       "extra": {
         "week_start": 37,
         "week_end": 40
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -951,7 +1052,10 @@
       "extra": {
         "week_start": 41,
         "week_end": 44
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -974,7 +1078,10 @@
       "extra": {
         "week_start": 45,
         "week_end": 48
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -997,7 +1104,10 @@
       "extra": {
         "week_start": 49,
         "week_end": 52
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1014,7 +1124,9 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -1037,7 +1149,10 @@
       "extra": {
         "week_start": 1,
         "week_end": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1060,7 +1175,10 @@
       "extra": {
         "week_start": 5,
         "week_end": 8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1083,7 +1201,10 @@
       "extra": {
         "week_start": 9,
         "week_end": 12
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1106,7 +1227,10 @@
       "extra": {
         "week_start": 13,
         "week_end": 16
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1129,7 +1253,10 @@
       "extra": {
         "week_start": 17,
         "week_end": 20
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1152,7 +1279,10 @@
       "extra": {
         "week_start": 21,
         "week_end": 24
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1175,7 +1305,10 @@
       "extra": {
         "week_start": 25,
         "week_end": 28
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1198,7 +1331,10 @@
       "extra": {
         "week_start": 29,
         "week_end": 32
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1221,7 +1357,10 @@
       "extra": {
         "week_start": 33,
         "week_end": 36
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1244,7 +1383,10 @@
       "extra": {
         "week_start": 37,
         "week_end": 40
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1267,7 +1409,10 @@
       "extra": {
         "week_start": 41,
         "week_end": 44
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1290,7 +1435,10 @@
       "extra": {
         "week_start": 45,
         "week_end": 48
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1313,7 +1461,10 @@
       "extra": {
         "week_start": 49,
         "week_end": 52
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1336,7 +1487,10 @@
       "extra": {
         "week_start": 1,
         "week_end": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1359,7 +1513,10 @@
       "extra": {
         "week_start": 5,
         "week_end": 8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1382,7 +1539,10 @@
       "extra": {
         "week_start": 9,
         "week_end": 12
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1405,7 +1565,10 @@
       "extra": {
         "week_start": 13,
         "week_end": 16
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1428,7 +1591,10 @@
       "extra": {
         "week_start": 17,
         "week_end": 20
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1451,7 +1617,10 @@
       "extra": {
         "week_start": 21,
         "week_end": 24
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1474,7 +1643,10 @@
       "extra": {
         "week_start": 25,
         "week_end": 28
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1497,7 +1669,10 @@
       "extra": {
         "week_start": 29,
         "week_end": 32
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1520,7 +1695,10 @@
       "extra": {
         "week_start": 33,
         "week_end": 36
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1543,7 +1721,10 @@
       "extra": {
         "week_start": 37,
         "week_end": 40
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1560,7 +1741,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "setting_id": "pg_es",
@@ -1577,7 +1761,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "setting_id": "pg_es",
@@ -1594,7 +1781,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "setting_id": "pg_es",
@@ -1611,7 +1801,9 @@
       "age_label_raw": "all",
       "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -1628,7 +1820,9 @@
       "age_label_raw": "all",
       "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -1645,7 +1839,9 @@
       "age_label_raw": "all",
       "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -1662,7 +1858,9 @@
       "age_label_raw": "all",
       "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -1679,7 +1877,9 @@
       "age_label_raw": "all",
       "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -1696,7 +1896,9 @@
       "age_label_raw": "all",
       "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -1713,7 +1915,9 @@
       "age_label_raw": "all",
       "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -1730,7 +1934,9 @@
       "age_label_raw": "all",
       "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "pg_es",
@@ -1747,7 +1953,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1764,7 +1973,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1784,7 +1996,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "vaccinated",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1804,7 +2019,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "vaccinated",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1824,7 +2042,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "vaccinated",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1844,7 +2065,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "vaccinated",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1864,7 +2088,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1884,7 +2111,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1904,7 +2134,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1924,7 +2157,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1944,7 +2180,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1964,7 +2203,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -1984,7 +2226,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf0",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2255,7 +2500,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2272,7 +2520,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2292,7 +2543,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2332,7 +2586,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2352,7 +2609,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2392,7 +2652,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "second_only",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2412,7 +2675,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "second_only",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2452,7 +2718,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "second_only",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2472,7 +2741,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "second_only",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2492,7 +2764,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "both",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2512,7 +2787,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "both",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2532,7 +2810,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "both",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2552,7 +2833,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "both",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2572,7 +2856,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "both",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2592,7 +2879,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "first_only",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2632,7 +2922,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "first_only",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2652,7 +2945,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "first_only",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2792,7 +3088,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2812,7 +3111,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2832,7 +3134,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2852,7 +3157,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf2",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2869,7 +3177,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2886,7 +3197,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2906,7 +3220,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2926,7 +3243,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2946,7 +3266,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2966,7 +3289,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -2986,7 +3312,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "one",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3006,7 +3335,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "one",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3026,7 +3358,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "one",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3046,7 +3381,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "one",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3066,7 +3404,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "two",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3126,7 +3467,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "two",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3146,7 +3490,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3166,7 +3513,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3186,7 +3536,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf3",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3203,7 +3556,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3220,7 +3576,10 @@
       "age_label_raw": "all",
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3240,7 +3599,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3260,7 +3622,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3280,7 +3645,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3300,7 +3668,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3320,7 +3691,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "one",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3360,7 +3734,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "one",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3380,7 +3757,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "one",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3480,7 +3860,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "unknown",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3520,7 +3903,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "unknown",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3540,7 +3926,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "unknown",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "dose_x_serotype"
+      "partition_axis": "dose_x_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3560,7 +3949,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3580,7 +3972,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3600,7 +3995,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "total",
       "parent_obs_id": "pg_es_conf4",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3618,7 +4016,10 @@
       "row_granularity": "nested_subwindow",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
-      "dose_stratum": "vaccinated"
+      "dose_stratum": "vaccinated",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "pg_es",
@@ -3641,7 +4042,10 @@
         "one_dose": 11,
         "two_doses": 1,
         "unknown": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "source_discrepancies": [
@@ -5848,7 +6252,9 @@
           4,
           4
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -5871,7 +6277,9 @@
           256,
           4
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -5894,7 +6302,9 @@
           4,
           4
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -5917,7 +6327,9 @@
           1024,
           256
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -5940,7 +6352,9 @@
           4,
           64
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -5963,7 +6377,9 @@
           64,
           1024
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -5986,7 +6402,9 @@
           64,
           4
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6009,7 +6427,9 @@
           4,
           4
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6032,7 +6452,9 @@
           1024,
           1024
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6055,7 +6477,9 @@
           4,
           64
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6078,7 +6502,9 @@
           4,
           64
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6101,7 +6527,9 @@
           4,
           64
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6124,7 +6552,9 @@
           4,
           4
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6147,7 +6577,9 @@
           4,
           64
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6170,7 +6602,9 @@
           4,
           64
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6193,7 +6627,9 @@
           256,
           4
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6216,7 +6652,9 @@
           4,
           64
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6239,7 +6677,9 @@
           4,
           4
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6262,7 +6702,9 @@
           16,
           64
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6285,7 +6727,9 @@
           16,
           4
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6308,7 +6752,9 @@
           16,
           64
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6331,7 +6777,9 @@
           16,
           1024
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6354,7 +6802,9 @@
           256,
           64
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "human_serology": [
@@ -6382,7 +6832,9 @@
         "second": 64,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6408,7 +6860,9 @@
         "second": 4,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6434,7 +6888,9 @@
         "second": 4,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6460,7 +6916,9 @@
         "second": 256,
         "stool": "non_polio_ev",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6486,7 +6944,9 @@
         "second": 256,
         "stool": "non_polio_ev",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6512,7 +6972,9 @@
         "second": 4,
         "stool": "non_polio_ev",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6538,7 +7000,9 @@
         "second": 64,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6564,7 +7028,9 @@
         "second": 4,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6590,7 +7056,9 @@
         "second": 4,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6616,7 +7084,9 @@
         "second": 1024,
         "stool": "PV3",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6642,7 +7112,9 @@
         "second": 1024,
         "stool": "PV3",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6668,7 +7140,9 @@
         "second": 256,
         "stool": "PV3",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6694,7 +7168,9 @@
         "second": 16,
         "stool": "negative",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6720,7 +7196,9 @@
         "second": 4,
         "stool": "negative",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6746,7 +7224,9 @@
         "second": 64,
         "stool": "negative",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6772,7 +7252,9 @@
         "second": 16,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6798,7 +7280,9 @@
         "second": 64,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6824,7 +7308,9 @@
         "second": 1024,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6850,7 +7336,9 @@
         "second": 4,
         "stool": "PV2",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6876,7 +7364,9 @@
         "second": 64,
         "stool": "PV2",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6902,7 +7392,9 @@
         "second": 4,
         "stool": "PV2",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6928,7 +7420,9 @@
         "second": 256,
         "stool": "non_polio_ev",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6954,7 +7448,9 @@
         "second": 4,
         "stool": "non_polio_ev",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -6980,7 +7476,9 @@
         "second": 4,
         "stool": "non_polio_ev",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7006,7 +7504,9 @@
         "second": 64,
         "stool": "negative",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7032,7 +7532,9 @@
         "second": 1024,
         "stool": "negative",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7058,7 +7560,9 @@
         "second": 1024,
         "stool": "negative",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7084,7 +7588,9 @@
         "second": 256,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7110,7 +7616,9 @@
         "second": 4,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7136,7 +7644,9 @@
         "second": 64,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7162,7 +7672,9 @@
         "second": 1024,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7188,7 +7700,9 @@
         "second": 4,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7214,7 +7728,9 @@
         "second": 64,
         "stool": "PV1",
         "period": "Dec 1963-Jan 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7240,7 +7756,9 @@
         "second": 64,
         "stool": "PV1",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7266,7 +7784,9 @@
         "second": 4,
         "stool": "PV1",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7292,7 +7812,9 @@
         "second": 64,
         "stool": "PV1",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7318,7 +7840,9 @@
         "second": 64,
         "stool": "non_polio_ev",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7344,7 +7868,9 @@
         "second": 4,
         "stool": "non_polio_ev",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7370,7 +7896,9 @@
         "second": 4,
         "stool": "non_polio_ev",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7396,7 +7924,9 @@
         "second": 4,
         "stool": "negative",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7422,7 +7952,9 @@
         "second": 4,
         "stool": "negative",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7448,7 +7980,9 @@
         "second": 64,
         "stool": "negative",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7474,7 +8008,9 @@
         "second": 16,
         "stool": "PV3",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7500,7 +8036,9 @@
         "second": 4,
         "stool": "PV3",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7526,7 +8064,9 @@
         "second": 64,
         "stool": "PV3",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7552,7 +8092,9 @@
         "second": 4,
         "stool": "PV2",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7578,7 +8120,9 @@
         "second": 256,
         "stool": "PV2",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7604,7 +8148,9 @@
         "second": 4,
         "stool": "PV2",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7630,7 +8176,9 @@
         "second": 256,
         "stool": "negative",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7656,7 +8204,9 @@
         "second": 4,
         "stool": "negative",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7682,7 +8232,9 @@
         "second": 64,
         "stool": "negative",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7708,7 +8260,9 @@
         "second": 64,
         "stool": "negative",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7734,7 +8288,9 @@
         "second": 4,
         "stool": "negative",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7760,7 +8316,9 @@
         "second": 4,
         "stool": "negative",
         "period": "Feb-Mar 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7786,7 +8344,9 @@
         "second": 16,
         "stool": "negative",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7812,7 +8372,9 @@
         "second": 16,
         "stool": "negative",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7838,7 +8400,9 @@
         "second": 64,
         "stool": "negative",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7864,7 +8428,9 @@
         "second": 64,
         "stool": "negative",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7890,7 +8456,9 @@
         "second": 16,
         "stool": "negative",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7916,7 +8484,9 @@
         "second": 4,
         "stool": "negative",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7942,7 +8512,9 @@
         "second": 64,
         "stool": "PV3",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7968,7 +8540,9 @@
         "second": 16,
         "stool": "PV3",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -7994,7 +8568,9 @@
         "second": 64,
         "stool": "PV3",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -8020,7 +8596,9 @@
         "second": 4,
         "stool": "PV3",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -8046,7 +8624,9 @@
         "second": 16,
         "stool": "PV3",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -8072,7 +8652,9 @@
         "second": 1024,
         "stool": "PV3",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -8098,7 +8680,9 @@
         "second": 4,
         "stool": "non_polio_ev",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -8124,7 +8708,9 @@
         "second": 256,
         "stool": "non_polio_ev",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "pg_es",
@@ -8150,7 +8736,9 @@
         "second": 64,
         "stool": "non_polio_ev",
         "period": "Jun-Dec 1964"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "animal_and_molecular_phenotypes": [

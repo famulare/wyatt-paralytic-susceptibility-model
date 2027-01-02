@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "esteves_1988_opv_safety_enquiry",
   "pdf_sha256": "9e59faab464a03bd6fd447d1853b1fd76e5eba01c8b9f0a9e6ba25cb428de38b",
   "pdf_page_count": 8,
@@ -319,7 +319,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 0,
-      "denominator_value": 14820000
+      "denominator_value": 14820000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_1_early0",
@@ -337,7 +339,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_1_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_1_early1",
@@ -355,7 +359,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_1_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_1_apsp",
@@ -376,7 +382,10 @@
         "annual_rate_per_million": 0.0
       },
       "cases_n": 0,
-      "denominator_value": 15430000
+      "denominator_value": 15430000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_1_recipient",
@@ -399,7 +408,10 @@
       "cases_n": 0,
       "denominator_value": 7445000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_1_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_1_contact",
@@ -422,7 +434,10 @@
       "cases_n": 0,
       "denominator_value": 7445000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_1_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_1_community_or_unknown",
@@ -441,7 +456,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_1_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_2_decade",
@@ -463,7 +481,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 1,
-      "denominator_value": 5060000
+      "denominator_value": 5060000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_2_early0",
@@ -481,7 +501,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_2_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_2_early1",
@@ -499,7 +521,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 1,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_2_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_2_apsp",
@@ -520,7 +544,10 @@
         "annual_rate_per_million": 0.0
       },
       "cases_n": 0,
-      "denominator_value": 5110000
+      "denominator_value": 5110000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_2_recipient",
@@ -539,7 +566,10 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_2_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_2_contact",
@@ -558,7 +588,10 @@
       "vapp_exposure_class": "contact",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_2_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_2_community_or_unknown",
@@ -577,7 +610,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_2_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_3_decade",
@@ -599,7 +635,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 49,
-      "denominator_value": 49220000
+      "denominator_value": 49220000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_3_early0",
@@ -617,7 +655,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 20,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_3_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_3_early1",
@@ -635,7 +675,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 29,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_3_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_3_apsp",
@@ -656,7 +698,10 @@
         "annual_rate_per_million": 0.06
       },
       "cases_n": 15,
-      "denominator_value": 49650000
+      "denominator_value": 49650000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_3_recipient",
@@ -679,7 +724,10 @@
       "cases_n": 9,
       "denominator_value": 34428000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_3_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_3_contact",
@@ -702,7 +750,10 @@
       "cases_n": 4,
       "denominator_value": 34428000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_3_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_3_community_or_unknown",
@@ -721,7 +772,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 2,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_3_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_3_risk",
@@ -764,7 +818,11 @@
       "vapp_exposure_class": "recipient",
       "extra": {
         "risk_per_million": 0.96
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_4_decade",
@@ -786,7 +844,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 18,
-      "denominator_value": 10540000
+      "denominator_value": 10540000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_4_early0",
@@ -804,7 +864,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 8,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_4_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_4_early1",
@@ -822,7 +884,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 10,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_4_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_4_apsp",
@@ -843,7 +907,10 @@
         "annual_rate_per_million": 0.06
       },
       "cases_n": 2,
-      "denominator_value": 10680000
+      "denominator_value": 10680000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_4_recipient",
@@ -866,7 +933,10 @@
       "cases_n": 1,
       "denominator_value": 3958000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_4_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_4_contact",
@@ -889,7 +959,10 @@
       "cases_n": 1,
       "denominator_value": 3958000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_4_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_4_community_or_unknown",
@@ -908,7 +981,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_4_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_4_risk",
@@ -951,7 +1027,11 @@
       "vapp_exposure_class": "recipient",
       "extra": {
         "risk_per_million": 3.44
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_5_decade",
@@ -973,7 +1053,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 19,
-      "denominator_value": 110560000
+      "denominator_value": 110560000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_5_early0",
@@ -991,7 +1073,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 13,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_5_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_5_early1",
@@ -1009,7 +1093,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 6,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_5_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_5_apsp",
@@ -1030,7 +1116,10 @@
         "annual_rate_per_million": 0.02
       },
       "cases_n": 9,
-      "denominator_value": 119260000
+      "denominator_value": 119260000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_5_recipient",
@@ -1053,7 +1142,10 @@
       "cases_n": 5,
       "denominator_value": 18889000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_5_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_5_contact",
@@ -1076,7 +1168,10 @@
       "cases_n": 3,
       "denominator_value": 18889000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_5_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_5_community_or_unknown",
@@ -1095,7 +1190,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 1,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_5_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_5_risk",
@@ -1138,7 +1236,11 @@
       "vapp_exposure_class": "recipient",
       "extra": {
         "risk_per_million": 0.55
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_6_decade",
@@ -1160,7 +1262,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 0,
-      "denominator_value": 4010000
+      "denominator_value": 4010000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_6_early0",
@@ -1178,7 +1282,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_6_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_6_early1",
@@ -1196,7 +1302,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_6_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_6_apsp",
@@ -1217,7 +1325,10 @@
         "annual_rate_per_million": 0.0
       },
       "cases_n": 0,
-      "denominator_value": 4130000
+      "denominator_value": 4130000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_6_recipient",
@@ -1236,7 +1347,10 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_6_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_6_contact",
@@ -1255,7 +1369,10 @@
       "vapp_exposure_class": "contact",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_6_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_6_community_or_unknown",
@@ -1274,7 +1391,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_6_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_7_decade",
@@ -1296,7 +1416,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 164,
-      "denominator_value": 34020000
+      "denominator_value": 34020000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_7_early0",
@@ -1314,7 +1436,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 139,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_7_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_7_early1",
@@ -1332,7 +1456,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 25,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_7_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_7_apsp",
@@ -1353,7 +1479,10 @@
         "annual_rate_per_million": 0.05
       },
       "cases_n": 10,
-      "denominator_value": 36800000
+      "denominator_value": 36800000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_7_recipient",
@@ -1376,7 +1505,10 @@
       "cases_n": 1,
       "denominator_value": 19346000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_7_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_7_contact",
@@ -1399,7 +1531,10 @@
       "cases_n": 0,
       "denominator_value": 19346000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_7_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_7_community_or_unknown",
@@ -1418,7 +1553,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 9,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_7_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_7_risk",
@@ -1461,7 +1599,11 @@
       "vapp_exposure_class": "recipient",
       "extra": {
         "risk_per_million": 1.57
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_9_decade",
@@ -1483,7 +1625,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 12,
-      "denominator_value": 5210000
+      "denominator_value": 5210000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_9_early0",
@@ -1501,7 +1645,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 8,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_9_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_9_early1",
@@ -1519,7 +1665,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 4,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_9_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_9_apsp",
@@ -1540,7 +1688,10 @@
         "annual_rate_per_million": 0.08
       },
       "cases_n": 2,
-      "denominator_value": 5160000
+      "denominator_value": 5160000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_9_recipient",
@@ -1563,7 +1714,10 @@
       "cases_n": 0,
       "denominator_value": 3562000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_9_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_9_contact",
@@ -1586,7 +1740,10 @@
       "cases_n": 0,
       "denominator_value": 3562000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_9_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_9_community_or_unknown",
@@ -1605,7 +1762,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 2,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_9_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_9_risk",
@@ -1648,7 +1808,11 @@
       "vapp_exposure_class": "recipient",
       "extra": {
         "risk_per_million": 0.0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_10_decade",
@@ -1670,7 +1834,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 160,
-      "denominator_value": 213540000
+      "denominator_value": 213540000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_10_early0",
@@ -1688,7 +1854,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 93,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_10_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_10_early1",
@@ -1706,7 +1874,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 67,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_10_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_10_apsp",
@@ -1727,7 +1897,10 @@
         "annual_rate_per_million": 0.04
       },
       "cases_n": 43,
-      "denominator_value": 233700000
+      "denominator_value": 233700000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_10_recipient",
@@ -1750,7 +1923,10 @@
       "cases_n": 17,
       "denominator_value": 107413000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_10_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_10_contact",
@@ -1773,7 +1949,10 @@
       "cases_n": 20,
       "denominator_value": 107413000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_10_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_10_community_or_unknown",
@@ -1792,7 +1971,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 6,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_10_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_10_risk",
@@ -1835,7 +2017,11 @@
       "vapp_exposure_class": "recipient",
       "extra": {
         "risk_per_million": 0.87
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_11_decade",
@@ -1857,7 +2043,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 23,
-      "denominator_value": 22830000
+      "denominator_value": 22830000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_11_early0",
@@ -1875,7 +2063,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 11,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_11_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_11_early1",
@@ -1893,7 +2083,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 12,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_11_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_11_apsp",
@@ -1914,7 +2106,10 @@
         "annual_rate_per_million": 0.01
       },
       "cases_n": 1,
-      "denominator_value": 24910000
+      "denominator_value": 24910000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_11_recipient",
@@ -1937,7 +2132,10 @@
       "cases_n": 0,
       "denominator_value": 8148000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_11_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_11_contact",
@@ -1960,7 +2158,10 @@
       "cases_n": 1,
       "denominator_value": 8148000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_11_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_11_community_or_unknown",
@@ -1979,7 +2180,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_11_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_12_decade",
@@ -2001,7 +2205,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 87,
-      "denominator_value": 13650000
+      "denominator_value": 13650000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_12_early0",
@@ -2019,7 +2225,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 26,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_12_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_12_early1",
@@ -2037,7 +2245,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 61,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_12_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_12_apsp",
@@ -2058,7 +2268,10 @@
         "annual_rate_per_million": 0.0
       },
       "cases_n": 0,
-      "denominator_value": 14390000
+      "denominator_value": 14390000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_12_recipient",
@@ -2077,7 +2290,10 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_12_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_12_contact",
@@ -2096,7 +2312,10 @@
       "vapp_exposure_class": "contact",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_12_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_12_community_or_unknown",
@@ -2115,7 +2334,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_12_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_13_decade",
@@ -2137,7 +2359,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 0,
-      "denominator_value": 4710000
+      "denominator_value": 4710000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_13_early0",
@@ -2155,7 +2379,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_13_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_13_early1",
@@ -2173,7 +2399,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_13_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_13_apsp",
@@ -2194,7 +2422,10 @@
         "annual_rate_per_million": 0.33
       },
       "cases_n": 8,
-      "denominator_value": 4860000
+      "denominator_value": 4860000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_13_recipient",
@@ -2213,7 +2444,10 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_13_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_13_contact",
@@ -2232,7 +2466,10 @@
       "vapp_exposure_class": "contact",
       "cases_n": 0,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_13_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_13_community_or_unknown",
@@ -2251,7 +2488,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 8,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_13_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_13_1984",
@@ -2268,7 +2508,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp. 742–744",
       "notes": "Outbreak extension, eight already in Table 1.",
-      "cases_n": 8
+      "cases_n": 8,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_13_1985",
@@ -2285,7 +2528,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp. 742–744",
       "notes": "January, outside enquiry.",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_13_outbreak",
@@ -2310,7 +2556,10 @@
         "severe": 2,
         "fatal_age_years": 17
       },
-      "cases_n": 9
+      "cases_n": 9,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_decade",
@@ -2332,7 +2581,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 533,
-      "denominator_value": 488170000
+      "denominator_value": 488170000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_early0",
@@ -2350,7 +2601,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 318,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_early1",
@@ -2368,7 +2621,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 215,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_apsp",
@@ -2389,7 +2644,10 @@
         "annual_rate_per_million": 0.03
       },
       "cases_n": 90,
-      "denominator_value": 524080000
+      "denominator_value": 524080000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_recipient",
@@ -2408,7 +2666,10 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 33,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_contact",
@@ -2427,7 +2688,10 @@
       "vapp_exposure_class": "contact",
       "cases_n": 29,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_community_or_unknown",
@@ -2446,7 +2710,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 28,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_age0_0",
@@ -2465,7 +2732,12 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 23,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_recipient",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 0.5,
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_age0_1",
@@ -2484,7 +2756,12 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 6,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_recipient",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_age0_2",
@@ -2503,7 +2780,12 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 2,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_recipient",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_age0_3",
@@ -2522,7 +2804,12 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 1,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_recipient",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_age0_4",
@@ -2541,7 +2828,12 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 1,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_recipient",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 55,
+      "age_upper_exclusive_yr": 56,
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_age1_0",
@@ -2560,7 +2852,8 @@
       "vapp_exposure_class": "contact",
       "cases_n": 9,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_contact",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_age1_1",
@@ -2579,7 +2872,12 @@
       "vapp_exposure_class": "contact",
       "cases_n": 1,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_contact",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_age1_2",
@@ -2655,7 +2953,12 @@
       "vapp_exposure_class": "contact",
       "cases_n": 16,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_contact",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 55,
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_dose0",
@@ -2676,7 +2979,10 @@
       "notes": "Includes a previously unvaccinated man aged 55.",
       "cases_n": 30,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_recipient",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_dose1",
@@ -2697,7 +3003,10 @@
       "notes": "15 months old.",
       "cases_n": 1,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_recipient",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_dose2",
@@ -2718,7 +3027,10 @@
       "notes": "Hypogammaglobulinaemia, age two, onset day 12, PV1 alone.",
       "cases_n": 1,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_recipient",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_dose3",
@@ -2739,7 +3051,10 @@
       "notes": "Monovalent type 3.",
       "cases_n": 1,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_subtotal_recipient",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type0_0",
@@ -2760,7 +3075,10 @@
       },
       "vapp_exposure_class": "recipient",
       "notes": "Single isolates or mixed infections with PV3. Mixed includes five 2+3 and one triple. Tested vaccine-like strains by type 2, 10, 17.",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type0_1",
@@ -2781,7 +3099,10 @@
       },
       "vapp_exposure_class": "recipient",
       "notes": "Single isolates or mixed infections with PV3. Mixed includes five 2+3 and one triple. Tested vaccine-like strains by type 2, 10, 17.",
-      "cases_n": 6
+      "cases_n": 6,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type0_2",
@@ -2802,7 +3123,10 @@
       },
       "vapp_exposure_class": "recipient",
       "notes": "Single isolates or mixed infections with PV3. Mixed includes five 2+3 and one triple. Tested vaccine-like strains by type 2, 10, 17.",
-      "cases_n": 12
+      "cases_n": 12,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type0_3",
@@ -2823,7 +3147,10 @@
       },
       "vapp_exposure_class": "recipient",
       "notes": "Single isolates or mixed infections with PV3. Mixed includes five 2+3 and one triple. Tested vaccine-like strains by type 2, 10, 17.",
-      "cases_n": 7
+      "cases_n": 7,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type1_0",
@@ -2844,7 +3171,10 @@
       },
       "vapp_exposure_class": "contact",
       "notes": "Single isolates or mixed diagnoses including serology. Two isolates untested, remainder vaccine-like.",
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type1_1",
@@ -2865,7 +3195,10 @@
       },
       "vapp_exposure_class": "contact",
       "notes": "Single isolates or mixed diagnoses including serology. Two isolates untested, remainder vaccine-like.",
-      "cases_n": 9
+      "cases_n": 9,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type1_2",
@@ -2886,7 +3219,10 @@
       },
       "vapp_exposure_class": "contact",
       "notes": "Single isolates or mixed diagnoses including serology. Two isolates untested, remainder vaccine-like.",
-      "cases_n": 8
+      "cases_n": 8,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type1_3",
@@ -2907,7 +3243,10 @@
       },
       "vapp_exposure_class": "contact",
       "notes": "Single isolates or mixed diagnoses including serology. Two isolates untested, remainder vaccine-like.",
-      "cases_n": 6
+      "cases_n": 6,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type2_0",
@@ -2928,7 +3267,10 @@
       },
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Excludes No. 13. PV2 includes two serological diagnoses and PV3 includes three.",
-      "cases_n": 3
+      "cases_n": 3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type2_1",
@@ -2949,7 +3291,10 @@
       },
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Excludes No. 13. PV2 includes two serological diagnoses and PV3 includes three.",
-      "cases_n": 7
+      "cases_n": 7,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type2_2",
@@ -2970,7 +3315,10 @@
       },
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Excludes No. 13. PV2 includes two serological diagnoses and PV3 includes three.",
-      "cases_n": 5
+      "cases_n": 5,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_subtotal_type2_3",
@@ -2991,7 +3339,10 @@
       },
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Excludes No. 13. PV2 includes two serological diagnoses and PV3 includes three.",
-      "cases_n": 3
+      "cases_n": 3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_8_decade",
@@ -3013,7 +3364,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 165,
-      "denominator_value": 21250000
+      "denominator_value": 21250000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_8_early0",
@@ -3031,7 +3384,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 74,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_8_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_8_early1",
@@ -3049,7 +3404,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 91,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_8_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_8_apsp",
@@ -3072,7 +3429,10 @@
       "cases_n": 305,
       "denominator_value": 22550000,
       "case_share_pct": 77,
-      "notes": "Share of all 395 cases on p. 741. Page 744 gives 78%."
+      "notes": "Share of all 395 cases on p. 741. Page 744 gives 78%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_8_recipient",
@@ -3095,7 +3455,10 @@
       "cases_n": 42,
       "denominator_value": 8410000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_8_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_8_contact",
@@ -3118,7 +3481,10 @@
       "cases_n": 49,
       "denominator_value": 8410000,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_8_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_8_community_or_unknown",
@@ -3141,7 +3507,10 @@
       "notes": "Endemic cases from March 1980 to September 1982, within 1980–84 enquiry.",
       "extra": {
         "march_april_1980_cases": 41
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_8_wild",
@@ -3161,7 +3530,9 @@
         "subset_of": "esteves_1988_opv_safety_enquiry_8_community_or_unknown",
         "unvaccinated_pct": 86
       },
-      "cases_n": 184
+      "cases_n": 184,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_8_homes",
@@ -3181,7 +3552,11 @@
         "subset_of": "esteves_1988_opv_safety_enquiry_8_wild"
       },
       "notes": "Outbreaks in homes and institutions.",
-      "cases_n": 52
+      "cases_n": 52,
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1.5
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_8_topv0",
@@ -3247,7 +3622,9 @@
       },
       "notes": "Earlier WHO enquiry repeated here.",
       "cases_n": 698,
-      "denominator_value": 509420000
+      "denominator_value": 509420000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_total_early0",
@@ -3265,7 +3642,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 392,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_total_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_total_early1",
@@ -3283,7 +3662,9 @@
       "locator": "p. 740 Table 1",
       "cases_n": 306,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_total_decade",
-      "partition_axis": "period"
+      "partition_axis": "period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_total_apsp",
@@ -3304,7 +3685,10 @@
         "annual_rate_per_million": 0.14
       },
       "cases_n": 395,
-      "denominator_value": 546630000
+      "denominator_value": 546630000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "annual_average"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_total_recipient",
@@ -3323,7 +3707,10 @@
       "vapp_exposure_class": "recipient",
       "cases_n": 75,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_total_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_total_contact",
@@ -3342,7 +3729,10 @@
       "vapp_exposure_class": "contact",
       "cases_n": 78,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_total_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_total_community_or_unknown",
@@ -3361,7 +3751,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "cases_n": 242,
       "parent_obs_id": "esteves_1988_opv_safety_enquiry_total_apsp",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_total_risk",
@@ -3404,7 +3797,11 @@
       "vapp_exposure_class": "recipient",
       "extra": {
         "risk_per_million": 0.94
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_distributed_recipient",
@@ -3425,7 +3822,10 @@
         "risk_per_million_doses": 0.17
       },
       "cases_n": 32,
-      "denominator_value": 191786000
+      "denominator_value": 191786000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "esteves_1988_opv_safety_enquiry_distributed_contact",
@@ -3446,7 +3846,10 @@
         "risk_per_million_doses": 0.15
       },
       "cases_n": 28,
-      "denominator_value": 191786000
+      "denominator_value": 191786000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     }
   ],
   "source_discrepancies": [
@@ -3559,7 +3962,10 @@
       "vapp_exposure_class": "recipient",
       "vaccine_history": "First tOPV before travel, previously unvaccinated",
       "age_yr": 55,
-      "sex_stratum": "male"
+      "sex_stratum": "male",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 55
     },
     {
       "case_id": "esteves_1988_opv_safety_enquiry_second",
@@ -3571,7 +3977,10 @@
       "locator": "p. 742",
       "vapp_exposure_class": "recipient",
       "vaccine_history": "Second tOPV",
-      "age_yr": 1.25
+      "age_yr": 1.25,
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.25
     },
     {
       "case_id": "esteves_1988_opv_safety_enquiry_third",
@@ -3586,7 +3995,10 @@
       "age_yr": 2,
       "pid_or_cofactor": "Hypogammaglobulinaemia",
       "onset_interval_days": "12",
-      "isolated_serotype": "PV1"
+      "isolated_serotype": "PV1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "esteves_1988_opv_safety_enquiry_girl",
@@ -3599,7 +4011,10 @@
       "vapp_exposure_class": "contact",
       "vaccine_history": "One tOPV dose in early childhood",
       "age_yr": 14,
-      "sex_stratum": "female"
+      "sex_stratum": "female",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 14
     },
     {
       "case_id": "esteves_1988_opv_safety_enquiry_wild",
@@ -3613,7 +4028,9 @@
       "vaccine_history": "Four IPV then three OPV, last five years before onset",
       "pid_or_cofactor": "Immunodeficiency",
       "isolated_serotype": "PV1",
-      "marker_or_seq_summary": "Wild by oligonucleotide mapping and antigenic differentiation"
+      "marker_or_seq_summary": "Wild by oligonucleotide mapping and antigenic differentiation",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "esteves_1988_opv_safety_enquiry_fourth",
@@ -3626,7 +4043,9 @@
       "vapp_exposure_class": "community_or_unknown",
       "vaccine_history": "Four tOPV doses",
       "isolated_serotype": "PV3",
-      "notes": "Stable high titres to types 1 and 2."
+      "notes": "Stable high titres to types 1 and 2.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "esteves_1988_opv_safety_enquiry_recent",
@@ -3639,7 +4058,9 @@
       "vapp_exposure_class": "community_or_unknown",
       "vaccine_history": "Four tOPV doses, third one year earlier",
       "onset_interval_days": "2",
-      "notes": "No isolate, stable high titres to all three types."
+      "notes": "No isolate, stable high titres to all three types.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "esteves_1988_opv_safety_enquiry_fatal",
@@ -3655,7 +4076,10 @@
       "sex_stratum": "male",
       "residual_outcome": "Died",
       "notes": "Wild type 3 outbreak. Individual isolation status unspecified.",
-      "person_cluster_id": "fi84_hovi_pt4"
+      "person_cluster_id": "fi84_hovi_pt4",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17
     }
   ],
   "human_cofactors_and_ve": [
@@ -3673,7 +4097,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 742 Contact cases",
       "obs_year_start": 1980,
-      "obs_year_end": 1984
+      "obs_year_end": 1984,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ]
 }

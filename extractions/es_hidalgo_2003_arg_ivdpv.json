@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_hidalgo_2003_arg_ivdpv",
   "pdf_sha256": "46623845c42457de650458547f8a761c1a2cbc197b0e8fa798be5ba888e57936",
   "pdf_page_count": 3,
@@ -66,7 +66,12 @@
       "locator": "pp.1-2 (j.pp.570-571)",
       "notes": "Zero personal OPV history and no known contact with recent vaccinees; residual hypotrophy of left arm and both legs with skeletal deformities at 3-yr follow-up; EMG confirmed dorsal root ganglia damage.",
       "obs_year_start": 1998,
-      "obs_year_end": 1998
+      "obs_year_end": 1998,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "year"
     }
   ],
   "human_serology": [],
@@ -169,7 +174,10 @@
         "csf_protein_g_l": 1.49,
         "treatment": "monthly IV gamma-globulin"
       },
-      "notes": "No secondary cases detected in high-coverage (95-98%) community."
+      "notes": "No secondary cases detected in high-coverage (95-98%) community.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     }
   ],
   "animal_and_molecular_phenotypes": [

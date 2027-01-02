@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "alleman_2018_drc_cvdpv2_mmwr",
   "pdf_sha256": "ce4271af1b36043748b9da8fc1bcd0a03a289e794076a73da5897e8af5eb604c",
   "pdf_page_count": 6,
@@ -203,7 +203,10 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2,5,Table 1 (j.pp.300-301,304)",
-      "notes": "Total 2017 VDPV AFP cases in DRC as of March 8, 2018: 22 cVDPV2 (20 Haut Lomami area + 2 Maniema) + 1 aVDPV1 + 1 aVDPV2 + 1 VDPV2 pending classification."
+      "notes": "Total 2017 VDPV AFP cases in DRC as of March 8, 2018: 22 cVDPV2 (20 Haut Lomami area + 2 Maniema) + 1 aVDPV1 + 1 aVDPV2 + 1 VDPV2 pending classification.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "cd_2017_cvdpv2_hl_area",
@@ -230,7 +233,10 @@
       "case_share_pct": 80.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1,4-5,Fig. (j.pp.300,303-304)",
-      "notes": "Haut Lomami outbreak area cVDPV2 emergence: 7 in Haut Lomami (Malemba-Nkulu 1, Butumba 2, Lwamba 1, Mukanga 3; onset Feb 20-Jul 27, 2017) + 13 in Tanganyika (Ankoro and Manono; onset Sep 14-Dec 22, 2017). Count printed in the 2017 case summary on p. 300."
+      "notes": "Haut Lomami outbreak area cVDPV2 emergence: 7 in Haut Lomami (Malemba-Nkulu 1, Butumba 2, Lwamba 1, Mukanga 3; onset Feb 20-Jul 27, 2017) + 13 in Tanganyika (Ankoro and Manono; onset Sep 14-Dec 22, 2017). Count printed in the 2017 case summary on p. 300.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cd_2017_cvdpv2_maniema",
@@ -257,7 +263,9 @@
       "case_share_pct": 8.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2,Fig. (j.pp.300-302)",
-      "notes": "Maniema cVDPV2 emergence: Kindu (onset Mar 26, 2017) and Kunda (onset Apr 18, 2017); identical VP1 sequences (7 nt from Sabin 2). Count printed in the 2017 case summary on p. 300."
+      "notes": "Maniema cVDPV2 emergence: Kindu (onset Mar 26, 2017) and Kunda (onset Apr 18, 2017); identical VP1 sequences (7 nt from Sabin 2). Count printed in the 2017 case summary on p. 300.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "cd_2017_avdpv1_tanganyika",
@@ -284,7 +292,9 @@
       "case_share_pct": 4.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2,Fig. (j.pp.300-302)",
-      "notes": "Tanganyika aVDPV1 event in Ankoro health zone; onset Apr 1, 2017; 25 nt differences in VP1 from Sabin 1. Count printed in the 2017 case summary on p. 300."
+      "notes": "Tanganyika aVDPV1 event in Ankoro health zone; onset Apr 1, 2017; 25 nt differences in VP1 from Sabin 1. Count printed in the 2017 case summary on p. 300.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "cd_2017_avdpv2_lwamba",
@@ -311,7 +321,10 @@
       "case_share_pct": 4.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1,4,Fig. (j.pp.300,302-303)",
-      "notes": "Separate aVDPV2 emergence in Lwamba health zone, Haut Lomami; onset Nov 15, 2017. Count printed in the 2017 case summary on p. 300."
+      "notes": "Separate aVDPV2 emergence in Lwamba health zone, Haut Lomami; onset Nov 15, 2017. Count printed in the 2017 case summary on p. 300.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "cd_2017_vdpv2_pending_kabalo",
@@ -341,7 +354,10 @@
       "extra": {
         "printed_classification": "VDPV2 pending final classification"
       },
-      "notes": "VDPV2 case in Kabalo health zone, Tanganyika province; onset Dec 29, 2017; final classification pending. Count printed in the 2017 case summary on p. 300."
+      "notes": "VDPV2 case in Kabalo health zone, Tanganyika province; onset Dec 29, 2017; final classification pending. Count printed in the 2017 case summary on p. 300.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "cd_2017_prov_haut_lomami",
@@ -368,7 +384,8 @@
       "case_share_pct": 32.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.2,4,Table 1 (j.pp.301,303)",
-      "notes": "Haut Lomami 2017 total: 7 cVDPV2 (Malemba-Nkulu 1, Butumba 2, Lwamba 1, Mukanga 3) + 1 aVDPV2 (Lwamba)."
+      "notes": "Haut Lomami 2017 total: 7 cVDPV2 (Malemba-Nkulu 1, Butumba 2, Lwamba 1, Mukanga 3) + 1 aVDPV2 (Lwamba).",
+      "time_basis": "year"
     },
     {
       "obs_id": "cd_2017_prov_tanganyika",
@@ -395,7 +412,8 @@
       "case_share_pct": 60.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.2,4,Table 1 (j.pp.301,303)",
-      "notes": "Tanganyika 2017 total: 13 cVDPV2 (Ankoro and Manono) + 1 aVDPV1 (Ankoro) + 1 VDPV2 pending (Kabalo)."
+      "notes": "Tanganyika 2017 total: 13 cVDPV2 (Ankoro and Manono) + 1 aVDPV1 (Ankoro) + 1 VDPV2 pending (Kabalo).",
+      "time_basis": "year"
     },
     {
       "obs_id": "cd_2017_cvdpv2_hl_orig_7",
@@ -422,7 +440,8 @@
       "case_share_pct": 35.0,
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.303)",
-      "notes": "1 index (Malemba-Nkulu, Feb 20) + 6 additional (Butumba 2, Lwamba 1, Mukanga 3; Mar 8-Jul 27, 2017)."
+      "notes": "1 index (Malemba-Nkulu, Feb 20) + 6 additional (Butumba 2, Lwamba 1, Mukanga 3; Mar 8-Jul 27, 2017).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cd_2017_cvdpv2_tanganyika_13",
@@ -449,7 +468,8 @@
       "case_share_pct": 65.0,
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.303)",
-      "notes": "Ankoro and Manono health zones; genetically linked to Haut Lomami outbreak; onset Sep 14-Dec 22, 2017. Individual Ankoro vs Manono counts not printed in text."
+      "notes": "Ankoro and Manono health zones; genetically linked to Haut Lomami outbreak; onset Sep 14-Dec 22, 2017. Individual Ankoro vs Manono counts not printed in text.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cd_2004_2017_vdpv_total",

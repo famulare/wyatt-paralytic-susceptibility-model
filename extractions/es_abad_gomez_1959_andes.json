@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_abad_gomez_1959_andes",
   "pdf_sha256": "145bb7a3a820a19e253cc422cb91a5e6e84b2042a5f53ce151b16cb961656ab0",
   "pdf_page_count": 14,
@@ -244,7 +244,8 @@
       "locator": "pp.193,199",
       "visual_verified": "TRUE",
       "notes": "Occurred after 5 May 1958 in sectors not yet vaccinated",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "co_andes_pre_jan_mar58",
@@ -271,7 +272,8 @@
       "locator": "p.187",
       "visual_verified": "TRUE",
       "notes": "Jan-Mar 1958 pre-campaign wave; mean case age 1 yr",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "co_andes_pre_may58_tot",
@@ -298,7 +300,8 @@
       "locator": "pp.193-194",
       "visual_verified": "TRUE",
       "notes": "Confirmed cases before 5 May 1958; map case 1 dated Jun 1957",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [
@@ -324,7 +327,8 @@
       "visual_verified": "TRUE",
       "notes": "Unvaccinated household contacts 7-10 yr",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "co_andes_conv_c_pv2_all",
@@ -348,7 +352,8 @@
       "visual_verified": "TRUE",
       "notes": "Unvaccinated household contacts 7-10 yr",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "co_andes_conv_c_pv3_all",
@@ -372,7 +377,8 @@
       "visual_verified": "TRUE",
       "notes": "Unvaccinated household contacts 7-10 yr",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "co_andes_conv_pv1_all",
@@ -396,7 +402,8 @@
       "visual_verified": "TRUE",
       "notes": "4x rise all <1:1024 (41 excluded)",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "co_andes_conv_pv1_lt4",
@@ -421,7 +428,8 @@
       "notes": "Vaccine recipients baseline <1:4",
       "value_provenance": "printed_verbatim",
       "row_granularity": "nested_subcohort",
-      "subcohort_label": "vaccinees_baseline_titer_lt_1_4"
+      "subcohort_label": "vaccinees_baseline_titer_lt_1_4",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "co_andes_conv_pv2_all",
@@ -445,7 +453,8 @@
       "visual_verified": "TRUE",
       "notes": "4x rise all <1:1024 (93 excluded)",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "co_andes_conv_pv2_lt4",
@@ -470,7 +479,8 @@
       "notes": "Vaccine recipients baseline <1:4",
       "value_provenance": "printed_verbatim",
       "row_granularity": "nested_subcohort",
-      "subcohort_label": "vaccinees_baseline_titer_lt_1_4"
+      "subcohort_label": "vaccinees_baseline_titer_lt_1_4",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "co_andes_conv_pv3_all",
@@ -494,7 +504,8 @@
       "visual_verified": "TRUE",
       "notes": "4x rise all <1:1024 (13 excluded); text typo 91% for 1:4-1:16 vs 81%",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "co_andes_conv_pv3_lt4",
@@ -519,7 +530,8 @@
       "notes": "Vaccine recipients baseline <1:4",
       "value_provenance": "printed_verbatim",
       "row_granularity": "nested_subcohort",
-      "subcohort_label": "vaccinees_baseline_titer_lt_1_4"
+      "subcohort_label": "vaccinees_baseline_titer_lt_1_4",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "co_andes_pre_tn_10p",
@@ -543,7 +555,11 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tn_1y",
@@ -567,7 +583,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tn_2y",
@@ -591,7 +612,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tn_3y",
@@ -615,7 +641,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tn_4y",
@@ -639,7 +670,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tn_5_6y",
@@ -663,7 +699,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tn_6_11m",
@@ -687,7 +728,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tn_7_9y",
@@ -711,7 +757,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tn_tot",
@@ -736,7 +787,10 @@
       "notes": "Exact counts printed in total row",
       "row_granularity": "marginal_total",
       "subcohort_label": "all_ages_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tp_10p",
@@ -760,7 +814,11 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tp_1y",
@@ -784,7 +842,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tp_2y",
@@ -808,7 +871,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tp_3y",
@@ -832,7 +900,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tp_4y",
@@ -856,7 +929,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tp_5_6y",
@@ -880,7 +958,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tp_6_11m",
@@ -904,7 +987,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tp_7_9y",
@@ -928,7 +1016,12 @@
       "visual_verified": "TRUE",
       "notes": "Only % printed by age",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "survey"
     },
     {
       "sero_id": "co_andes_pre_tp_tot",
@@ -953,7 +1046,10 @@
       "notes": "Exact counts printed in total row",
       "row_granularity": "marginal_total",
       "subcohort_label": "all_ages_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     }
   ],
   "virological_surveillance_and_shedding": [],

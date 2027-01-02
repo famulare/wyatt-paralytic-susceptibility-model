@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "bertelsen1943_greenland_nosografi",
   "pdf_sha256": "242172c56204d986c88e9d434bf8319f177105cd52dbb210b3cd895b0a454521",
   "pdf_page_count": 246,
@@ -171,7 +171,10 @@
           "left leg": 1,
           "one arm": 2
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_prime",
@@ -192,7 +195,8 @@
       "obs_year_start": 1858,
       "obs_year_end": 1858,
       "parent_obs_id": "bert43_early",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_child",
@@ -215,7 +219,12 @@
       "parent_obs_id": "bert43_early",
       "partition_axis": "age",
       "age_min_yr": 12,
-      "age_max_yr": 12
+      "age_max_yr": 12,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 12,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_mine",
@@ -237,7 +246,8 @@
       "obs_year_end": 1913,
       "notes": "Two Ivigtût children in late September. Local Greenlandic population just under ten.",
       "age_min_yr": 5,
-      "age_max_yr": 7
+      "age_max_yr": 7,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_arsuk",
@@ -264,7 +274,12 @@
         "without_sequelae": 11
       },
       "age_min_yr": 2,
-      "age_max_yr": 13
+      "age_max_yr": 13,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_arsuk_alt",
@@ -284,7 +299,8 @@
       "locator": "PDF 153",
       "obs_year_start": 1913,
       "obs_year_end": 1913,
-      "notes": "Godthaab return for October. One survivor died of pneumonia in spring 1914, two had marked bilateral leg paralysis and three little impairment."
+      "notes": "Godthaab return for October. One survivor died of pneumonia in spring 1914, two had marked bilateral leg paralysis and three little impairment.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_arsuk_reg",
@@ -337,7 +353,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 155",
       "obs_year_start": 1914,
-      "obs_year_end": 1914
+      "obs_year_end": 1914,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukmale0",
@@ -360,7 +379,12 @@
       "parent_obs_id": "bert43_sukmale",
       "partition_axis": "age",
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukmale1",
@@ -383,7 +407,12 @@
       "parent_obs_id": "bert43_sukmale",
       "partition_axis": "age",
       "age_min_yr": 1,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukmale2",
@@ -406,7 +435,12 @@
       "parent_obs_id": "bert43_sukmale",
       "partition_axis": "age",
       "age_min_yr": 5,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukmale3",
@@ -429,7 +463,12 @@
       "parent_obs_id": "bert43_sukmale",
       "partition_axis": "age",
       "age_min_yr": 15,
-      "age_max_yr": 65
+      "age_max_yr": 65,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 65,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukfemale",
@@ -448,7 +487,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 155",
       "obs_year_start": 1914,
-      "obs_year_end": 1914
+      "obs_year_end": 1914,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukfemale0",
@@ -471,7 +513,12 @@
       "parent_obs_id": "bert43_sukfemale",
       "partition_axis": "age",
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukfemale1",
@@ -494,7 +541,12 @@
       "parent_obs_id": "bert43_sukfemale",
       "partition_axis": "age",
       "age_min_yr": 1,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukfemale2",
@@ -517,7 +569,12 @@
       "parent_obs_id": "bert43_sukfemale",
       "partition_axis": "age",
       "age_min_yr": 5,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukfemale3",
@@ -540,7 +597,12 @@
       "parent_obs_id": "bert43_sukfemale",
       "partition_axis": "age",
       "age_min_yr": 15,
-      "age_max_yr": 65
+      "age_max_yr": 65,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 65,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukall",
@@ -559,7 +621,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 155",
       "obs_year_start": 1914,
-      "obs_year_end": 1914
+      "obs_year_end": 1914,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukall0",
@@ -582,7 +647,12 @@
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "age",
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukall1",
@@ -605,7 +675,12 @@
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "age",
       "age_min_yr": 1,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukall2",
@@ -628,7 +703,12 @@
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "age",
       "age_min_yr": 5,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_sukall3",
@@ -651,7 +731,12 @@
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "age",
       "age_min_yr": 15,
-      "age_max_yr": 65
+      "age_max_yr": 65,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 65,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_adjusted",
@@ -675,7 +760,10 @@
       "extra": {
         "reported_mortality_per_1000": 41,
         "mean_age_at_death_yr": 9
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_wk140",
@@ -697,7 +785,9 @@
       "obs_year_end": 1914,
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "time",
-      "notes": "19 July–24 August, week 1"
+      "notes": "19 July–24 August, week 1",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "bert43_wk141",
@@ -719,7 +809,9 @@
       "obs_year_end": 1914,
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "time",
-      "notes": "19 July–24 August, week 2"
+      "notes": "19 July–24 August, week 2",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "bert43_wk142",
@@ -741,7 +833,9 @@
       "obs_year_end": 1914,
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "time",
-      "notes": "19 July–24 August, week 3"
+      "notes": "19 July–24 August, week 3",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "bert43_wk143",
@@ -763,7 +857,9 @@
       "obs_year_end": 1914,
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "time",
-      "notes": "19 July–24 August, week 4"
+      "notes": "19 July–24 August, week 4",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "bert43_wk144",
@@ -785,7 +881,9 @@
       "obs_year_end": 1914,
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "time",
-      "notes": "19 July–24 August, week 5"
+      "notes": "19 July–24 August, week 5",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "bert43_wk145",
@@ -807,7 +905,9 @@
       "obs_year_end": 1914,
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "time",
-      "notes": "19 July–24 August, week 6"
+      "notes": "19 July–24 August, week 6",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "bert43_wk146",
@@ -829,7 +929,9 @@
       "obs_year_end": 1914,
       "parent_obs_id": "bert43_sukall",
       "partition_axis": "time",
-      "notes": "Kangâmiut returnees eight weeks later"
+      "notes": "Kangâmiut returnees eight weeks later",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "bert43_town_death",
@@ -849,7 +951,8 @@
       "locator": "PDF 154",
       "obs_year_start": 1914,
       "obs_year_end": 1914,
-      "notes": "Sukkertoppen colony, 23 July after one day of illness."
+      "notes": "Sukkertoppen colony, 23 July after one day of illness.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_suklate",
@@ -869,7 +972,10 @@
       "locator": "PDF 156",
       "obs_year_start": 1914,
       "obs_year_end": 1914,
-      "notes": "At least six persons still showing sequelae of the 1914 epidemic identified by Hrolv in 1934."
+      "notes": "At least six persons still showing sequelae of the 1914 epidemic identified by Hrolv in 1934.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bert43_town14",
@@ -889,7 +995,8 @@
       "locator": "PDF 154",
       "obs_year_start": 1914,
       "obs_year_end": 1914,
-      "notes": "Sukkertoppen colony, two paralysed children on 24 July. A separate child died the preceding day."
+      "notes": "Sukkertoppen colony, two paralysed children on 24 July. A separate child died the preceding day.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_atang",
@@ -909,7 +1016,8 @@
       "locator": "PDF 154",
       "obs_year_start": 1914,
       "obs_year_end": 1914,
-      "notes": "Atangmik, 23 July. Both legs in one child, an arm in the other."
+      "notes": "Atangmik, 23 July. Both legs in one child, an arm in the other.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_god14",
@@ -929,7 +1037,10 @@
       "locator": "PDF 154–155",
       "obs_year_start": 1914,
       "obs_year_end": 1914,
-      "notes": "Two brothers from Atangmik plus one girl at Fiskenæsset."
+      "notes": "Two brothers from Atangmik plus one girl at Fiskenæsset.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_ege20",
@@ -949,7 +1060,10 @@
       "locator": "PDF 156",
       "obs_year_start": 1920,
       "obs_year_end": 1920,
-      "notes": "Pareses treated in autumn after July–August outbreak. Mostly young children and two young people."
+      "notes": "Pareses treated in autumn after July–August outbreak. Mostly young children and two young people.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_mild0",
@@ -969,7 +1083,10 @@
       "locator": "PDF 156",
       "obs_year_start": 1920,
       "obs_year_end": 1920,
-      "notes": "Jakobshavn. Summer, mild, no lasting impairment expected."
+      "notes": "Jakobshavn. Summer, mild, no lasting impairment expected.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_mild1",
@@ -989,7 +1106,10 @@
       "locator": "PDF 156",
       "obs_year_start": 1920,
       "obs_year_end": 1920,
-      "notes": "Christianshaab. Summer, mild, no lasting impairment expected."
+      "notes": "Christianshaab. Summer, mild, no lasting impairment expected.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_mild2",
@@ -1009,7 +1129,10 @@
       "locator": "PDF 156",
       "obs_year_start": 1920,
       "obs_year_end": 1920,
-      "notes": "Ritenbenk. Summer, mild, no lasting impairment expected."
+      "notes": "Ritenbenk. Summer, mild, no lasting impairment expected.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_mild3",
@@ -1029,7 +1152,10 @@
       "locator": "PDF 156",
       "obs_year_start": 1920,
       "obs_year_end": 1920,
-      "notes": "Ritenbenk. Very mild late-year case."
+      "notes": "Ritenbenk. Very mild late-year case.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastmale",
@@ -1048,7 +1174,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 157",
       "obs_year_start": 1925,
-      "obs_year_end": 1925
+      "obs_year_end": 1925,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastmale0",
@@ -1071,7 +1200,12 @@
       "parent_obs_id": "bert43_eastmale",
       "partition_axis": "age",
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastmale1",
@@ -1094,7 +1228,12 @@
       "parent_obs_id": "bert43_eastmale",
       "partition_axis": "age",
       "age_min_yr": 1,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastmale2",
@@ -1117,7 +1256,12 @@
       "parent_obs_id": "bert43_eastmale",
       "partition_axis": "age",
       "age_min_yr": 5,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastmale3",
@@ -1140,7 +1284,12 @@
       "parent_obs_id": "bert43_eastmale",
       "partition_axis": "age",
       "age_min_yr": 15,
-      "age_max_yr": 65
+      "age_max_yr": 65,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 65,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastfemale",
@@ -1159,7 +1308,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 157",
       "obs_year_start": 1925,
-      "obs_year_end": 1925
+      "obs_year_end": 1925,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastfemale0",
@@ -1182,7 +1334,12 @@
       "parent_obs_id": "bert43_eastfemale",
       "partition_axis": "age",
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastfemale1",
@@ -1205,7 +1362,12 @@
       "parent_obs_id": "bert43_eastfemale",
       "partition_axis": "age",
       "age_min_yr": 1,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastfemale2",
@@ -1228,7 +1390,12 @@
       "parent_obs_id": "bert43_eastfemale",
       "partition_axis": "age",
       "age_min_yr": 5,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastfemale3",
@@ -1251,7 +1418,12 @@
       "parent_obs_id": "bert43_eastfemale",
       "partition_axis": "age",
       "age_min_yr": 15,
-      "age_max_yr": 65
+      "age_max_yr": 65,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 65,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastall",
@@ -1274,7 +1446,10 @@
       "extra": {
         "mean_age_at_death_yr": 35,
         "reported_mortality_per_1000": 36
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastall0",
@@ -1297,7 +1472,12 @@
       "parent_obs_id": "bert43_eastall",
       "partition_axis": "age",
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastall1",
@@ -1320,7 +1500,12 @@
       "parent_obs_id": "bert43_eastall",
       "partition_axis": "age",
       "age_min_yr": 1,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastall2",
@@ -1343,7 +1528,12 @@
       "parent_obs_id": "bert43_eastall",
       "partition_axis": "age",
       "age_min_yr": 5,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastall3",
@@ -1366,7 +1556,12 @@
       "parent_obs_id": "bert43_eastall",
       "partition_axis": "age",
       "age_min_yr": 15,
-      "age_max_yr": 65
+      "age_max_yr": 65,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 65,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_eastres",
@@ -1396,7 +1591,10 @@
           "right arm and right leg": 1,
           "right arm and left leg": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bert43_pair",
@@ -1435,7 +1633,10 @@
           "minor": 17,
           "free_of_paresis": 17
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_known",
@@ -1455,7 +1656,10 @@
       "locator": "PDF 159",
       "obs_year_start": 1932,
       "obs_year_end": 1932,
-      "notes": "Age recorded."
+      "notes": "Age recorded.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_age0",
@@ -1478,7 +1682,12 @@
       "parent_obs_id": "bert43_pair",
       "partition_axis": "age_sex",
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_age1",
@@ -1501,7 +1710,12 @@
       "parent_obs_id": "bert43_pair",
       "partition_axis": "age_sex",
       "age_min_yr": 1,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_age2",
@@ -1524,7 +1738,12 @@
       "parent_obs_id": "bert43_pair",
       "partition_axis": "age_sex",
       "age_min_yr": 5,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_age3",
@@ -1547,7 +1766,12 @@
       "parent_obs_id": "bert43_pair",
       "partition_axis": "age_sex",
       "age_min_yr": 15,
-      "age_max_yr": 18
+      "age_max_yr": 18,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_age4",
@@ -1570,7 +1794,12 @@
       "parent_obs_id": "bert43_pair",
       "partition_axis": "age_sex",
       "age_min_yr": 15,
-      "age_max_yr": 18
+      "age_max_yr": 18,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_age5",
@@ -1591,7 +1820,8 @@
       "obs_year_start": 1932,
       "obs_year_end": 1932,
       "parent_obs_id": "bert43_pair",
-      "partition_axis": "age_sex"
+      "partition_axis": "age_sex",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_time0",
@@ -1613,7 +1843,10 @@
       "obs_year_end": 1932,
       "parent_obs_id": "bert43_pair",
       "partition_axis": "local_onset",
-      "notes": "First local week"
+      "notes": "First local week",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_time1",
@@ -1635,7 +1868,10 @@
       "obs_year_end": 1932,
       "parent_obs_id": "bert43_pair",
       "partition_axis": "local_onset",
-      "notes": "Later local weeks"
+      "notes": "Later local weeks",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "bert43_male",
@@ -1655,7 +1891,10 @@
       "locator": "PDF 160",
       "obs_year_start": 1932,
       "obs_year_end": 1932,
-      "notes": "Sex recorded for 43 patients."
+      "notes": "Sex recorded for 43 patients.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_female",
@@ -1675,7 +1914,10 @@
       "locator": "PDF 160",
       "obs_year_start": 1932,
       "obs_year_end": 1932,
-      "notes": "Sex recorded for 43 patients."
+      "notes": "Sex recorded for 43 patients.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_s32_0",
@@ -1700,7 +1942,10 @@
       "extra": {
         "place": "Atangmik",
         "first_case": "15/7"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_s32_0w1",
@@ -1725,7 +1970,10 @@
       "extra": {
         "place": "Atangmik",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_1",
@@ -1750,7 +1998,10 @@
       "extra": {
         "place": "Napassoq",
         "first_case": "21/6"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_s32_1w1",
@@ -1775,7 +2026,10 @@
       "extra": {
         "place": "Napassoq",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_1w4",
@@ -1800,7 +2054,10 @@
       "extra": {
         "place": "Napassoq",
         "local_week": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_1w5",
@@ -1825,7 +2082,10 @@
       "extra": {
         "place": "Napassoq",
         "local_week": 5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_1w6",
@@ -1850,7 +2110,10 @@
       "extra": {
         "place": "Napassoq",
         "local_week": 6
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_1w7",
@@ -1875,7 +2138,10 @@
       "extra": {
         "place": "Napassoq",
         "local_week": 7
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_2",
@@ -1900,7 +2166,10 @@
       "extra": {
         "place": "Kangerdluarssuk",
         "first_case": "NA"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_s32_3",
@@ -1925,7 +2194,10 @@
       "extra": {
         "place": "Ikamiut",
         "first_case": "21/6"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_s32_3w1",
@@ -1950,7 +2222,10 @@
       "extra": {
         "place": "Ikamiut",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_3w2",
@@ -1975,7 +2250,10 @@
       "extra": {
         "place": "Ikamiut",
         "local_week": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_4",
@@ -2000,7 +2278,10 @@
       "extra": {
         "place": "Sukkertoppen",
         "first_case": "16/6"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_s32_4w1",
@@ -2025,7 +2306,10 @@
       "extra": {
         "place": "Sukkertoppen",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_4w2",
@@ -2050,7 +2334,10 @@
       "extra": {
         "place": "Sukkertoppen",
         "local_week": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_4w3",
@@ -2075,7 +2362,10 @@
       "extra": {
         "place": "Sukkertoppen",
         "local_week": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_4w6",
@@ -2100,7 +2390,10 @@
       "extra": {
         "place": "Sukkertoppen",
         "local_week": 6
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_5",
@@ -2125,7 +2418,10 @@
       "extra": {
         "place": "Agpamiut",
         "first_case": "2/7"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_s32_5w1",
@@ -2150,7 +2446,10 @@
       "extra": {
         "place": "Agpamiut",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_5w2",
@@ -2175,7 +2474,10 @@
       "extra": {
         "place": "Agpamiut",
         "local_week": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_5w3",
@@ -2200,7 +2502,10 @@
       "extra": {
         "place": "Agpamiut",
         "local_week": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_6",
@@ -2225,7 +2530,10 @@
       "extra": {
         "place": "Timerdlît",
         "first_case": "3/7"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_s32_6w1",
@@ -2250,7 +2558,10 @@
       "extra": {
         "place": "Timerdlît",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_7",
@@ -2275,7 +2586,10 @@
       "extra": {
         "place": "Kangâmiut",
         "first_case": "1/7"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_s32_7w1",
@@ -2300,7 +2614,10 @@
       "extra": {
         "place": "Kangâmiut",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32_7w2",
@@ -2325,7 +2642,10 @@
       "extra": {
         "place": "Kangâmiut",
         "local_week": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32",
@@ -2353,7 +2673,10 @@
         "morbidity_per_1000": 36,
         "mortality_per_1000": 8,
         "dates": "16 June–7 August"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_s32w1",
@@ -2378,7 +2701,10 @@
       "extra": {
         "place": "Sukkertoppen-Distrikt",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32w2",
@@ -2403,7 +2729,10 @@
       "extra": {
         "place": "Sukkertoppen-Distrikt",
         "local_week": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32w3",
@@ -2428,7 +2757,10 @@
       "extra": {
         "place": "Sukkertoppen-Distrikt",
         "local_week": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32w4",
@@ -2453,7 +2785,10 @@
       "extra": {
         "place": "Sukkertoppen-Distrikt",
         "local_week": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32w5",
@@ -2478,7 +2813,10 @@
       "extra": {
         "place": "Sukkertoppen-Distrikt",
         "local_week": 5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32w6",
@@ -2503,7 +2841,10 @@
       "extra": {
         "place": "Sukkertoppen-Distrikt",
         "local_week": 6
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_s32w7",
@@ -2528,7 +2869,10 @@
       "extra": {
         "place": "Sukkertoppen-Distrikt",
         "local_week": 7
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32_0",
@@ -2553,7 +2897,10 @@
       "extra": {
         "place": "Itivdleq",
         "first_case": "NA"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32_1",
@@ -2578,7 +2925,10 @@
       "extra": {
         "place": "Sarqaq",
         "first_case": "6/8"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32_1w1",
@@ -2603,7 +2953,10 @@
       "extra": {
         "place": "Sarqaq",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32_2",
@@ -2628,7 +2981,10 @@
       "extra": {
         "place": "Ikerasârssuk",
         "first_case": "NA"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32_3",
@@ -2653,7 +3009,10 @@
       "extra": {
         "place": "Sarqardlît",
         "first_case": "NA"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32_4",
@@ -2678,7 +3037,10 @@
       "extra": {
         "place": "Sarfánguaq",
         "first_case": "1/8"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32_4w1",
@@ -2703,7 +3065,10 @@
       "extra": {
         "place": "Sarfánguaq",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32_4w2",
@@ -2728,7 +3093,10 @@
       "extra": {
         "place": "Sarfánguaq",
         "local_week": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32_5",
@@ -2753,7 +3121,10 @@
       "extra": {
         "place": "Ikerasak",
         "first_case": "NA"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32_6",
@@ -2778,7 +3149,10 @@
       "extra": {
         "place": "Umánârssuk",
         "first_case": "9/8"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32_6w1",
@@ -2803,7 +3177,10 @@
       "extra": {
         "place": "Umánârssuk",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32_7",
@@ -2828,7 +3205,10 @@
       "extra": {
         "place": "Qerrortussoq",
         "first_case": "7/8"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32_7w1",
@@ -2853,7 +3233,10 @@
       "extra": {
         "place": "Qerrortussoq",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32_7w4",
@@ -2878,7 +3261,10 @@
       "extra": {
         "place": "Qerrortussoq",
         "local_week": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32_8",
@@ -2903,7 +3289,10 @@
       "extra": {
         "place": "Holsteinsborg",
         "first_case": "19/7"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32_8w1",
@@ -2928,7 +3317,10 @@
       "extra": {
         "place": "Holsteinsborg",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32_8w2",
@@ -2953,7 +3345,10 @@
       "extra": {
         "place": "Holsteinsborg",
         "local_week": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32_9",
@@ -2978,7 +3373,10 @@
       "extra": {
         "place": "Isortoq",
         "first_case": "25/7"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32_9w1",
@@ -3003,7 +3401,10 @@
       "extra": {
         "place": "Isortoq",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32",
@@ -3031,7 +3432,10 @@
         "morbidity_per_1000": 28,
         "mortality_per_1000": 7,
         "dates": "19 July–2 September"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_h32w1",
@@ -3056,7 +3460,10 @@
       "extra": {
         "place": "Holsteinsborg-Distrikt",
         "local_week": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32w2",
@@ -3081,7 +3488,10 @@
       "extra": {
         "place": "Holsteinsborg-Distrikt",
         "local_week": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32w3",
@@ -3106,7 +3516,10 @@
       "extra": {
         "place": "Holsteinsborg-Distrikt",
         "local_week": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_h32w4",
@@ -3131,7 +3544,10 @@
       "extra": {
         "place": "Holsteinsborg-Distrikt",
         "local_week": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "bert43_late",
@@ -3151,7 +3567,8 @@
       "locator": "PDF 168",
       "obs_year_start": 1932,
       "obs_year_end": 1932,
-      "notes": "Two returning families, three siblings ill 1 September and fourth child next day. Matches Qerrortussoq week four. One death and three severe residual pareses after a 24-day gap."
+      "notes": "Two returning families, three siblings ill 1 September and fourth child next day. Matches Qerrortussoq week four. One death and three severe residual pareses after a 24-day gap.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_west",
@@ -3186,7 +3603,10 @@
           "Upernavik": 1248
         },
         "joint_sukkertoppen_holsteinsborg_persistent": 46
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_jul",
@@ -3212,7 +3632,10 @@
         "mean_population": 3792,
         "first_case": "9 March",
         "persistent_paralyses": "NA"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_fred",
@@ -3238,7 +3661,10 @@
         "mean_population": 1082,
         "first_case": "late September",
         "persistent_paralyses": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_god",
@@ -3264,7 +3690,10 @@
         "mean_population": 1458,
         "first_case": "4 January",
         "persistent_paralyses": 13
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_smean",
@@ -3290,7 +3719,10 @@
         "mean_population": 1551,
         "first_case": "16 June",
         "persistent_paralyses": "NA"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_hmean",
@@ -3316,7 +3748,10 @@
         "mean_population": 1030,
         "first_case": "19 July",
         "persistent_paralyses": "NA"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_ege",
@@ -3342,7 +3777,10 @@
         "mean_population": 1850,
         "first_case": "November",
         "persistent_paralyses": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_egeage0",
@@ -3366,7 +3804,12 @@
       "partition_axis": "age",
       "notes": "Agto, Akigsserniak and Ikerasak. At least 11, a couple doubtful. Four children still paralysed in March.",
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_egeage1",
@@ -3390,7 +3833,12 @@
       "partition_axis": "age",
       "notes": "Agto, Akigsserniak and Ikerasak. At least 11, a couple doubtful. Four children still paralysed in March.",
       "age_min_yr": 1,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_egeage2",
@@ -3414,7 +3862,12 @@
       "partition_axis": "age",
       "notes": "Agto, Akigsserniak and Ikerasak. At least 11, a couple doubtful. Four children still paralysed in March.",
       "age_min_yr": 5,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_janparesis",
@@ -3434,7 +3887,10 @@
       "locator": "PDF 163",
       "obs_year_start": 1933,
       "obs_year_end": 1933,
-      "notes": "Nine paralyses left after the January outbreak. Timing of residual examination unspecified."
+      "notes": "Nine paralyses left after the January outbreak. Timing of residual examination unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_jan",
@@ -3458,7 +3914,10 @@
       "extra": {
         "paralyses": 9,
         "approx_children": 60
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_summer",
@@ -3478,7 +3937,8 @@
       "locator": "PDF 164",
       "obs_year_start": 1933,
       "obs_year_end": 1933,
-      "notes": "Godthaab district outstations, summer."
+      "notes": "Godthaab district outstations, summer.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_out0",
@@ -3498,7 +3958,10 @@
       "locator": "PDF 164",
       "obs_year_start": 1933,
       "obs_year_end": 1933,
-      "notes": "Kornok, 24 May and following days"
+      "notes": "Kornok, 24 May and following days",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_out1",
@@ -3518,7 +3981,10 @@
       "locator": "PDF 164",
       "obs_year_start": 1933,
       "obs_year_end": 1933,
-      "notes": "Umanak, 29 May"
+      "notes": "Umanak, 29 May",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_out2",
@@ -3538,7 +4004,10 @@
       "locator": "PDF 164",
       "obs_year_start": 1933,
       "obs_year_end": 1933,
-      "notes": "Kapisigdlit, late May, paralysis reported"
+      "notes": "Kapisigdlit, late May, paralysis reported",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_out3",
@@ -3558,7 +4027,10 @@
       "locator": "PDF 164",
       "obs_year_start": 1933,
       "obs_year_end": 1933,
-      "notes": "Fiskenæsset, 14 June. One child died two days later, possible additional case."
+      "notes": "Fiskenæsset, 14 June. One child died two days later, possible additional case.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_out4",
@@ -3578,7 +4050,10 @@
       "locator": "PDF 164",
       "obs_year_start": 1933,
       "obs_year_end": 1933,
-      "notes": "Lichtenfels, 17–20 June"
+      "notes": "Lichtenfels, 17–20 June",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bert43_fyfemale",
@@ -3600,7 +4075,12 @@
       "obs_year_end": 1933,
       "notes": "Svendsen fiscal year report, 13 paralyses. Scope uncertain.",
       "age_min_yr": 1,
-      "age_max_yr": 18
+      "age_max_yr": 18,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 19,
+      "time_basis": "period"
     },
     {
       "obs_id": "bert43_fymale",
@@ -3622,7 +4102,12 @@
       "obs_year_end": 1933,
       "notes": "Svendsen fiscal year report, 13 paralyses. Scope uncertain.",
       "age_min_yr": 1,
-      "age_max_yr": 18
+      "age_max_yr": 18,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 19,
+      "time_basis": "period"
     }
   ],
   "case_line_lists": [
@@ -3636,7 +4121,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "Leg paresis requiring crutches",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 152"
+      "locator": "PDF 152",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7
     },
     {
       "case_id": "bert43_girl",
@@ -3648,7 +4136,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "Mild peroneal palsy",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 152"
+      "locator": "PDF 152",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "bert43_arsukboy5",
@@ -3660,7 +4151,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "Persistent bilateral lower limb paresis",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 152"
+      "locator": "PDF 152",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "bert43_arsukboy8",
@@ -3672,7 +4166,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "Persistent bilateral lower limb paresis",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 152"
+      "locator": "PDF 152",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8
     },
     {
       "case_id": "bert43_brother",
@@ -3684,7 +4181,10 @@
       "clinical_endpoint": "fatal",
       "residual_outcome": "Died",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 154"
+      "locator": "PDF 154",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "case_id": "bert43_younger",
@@ -3696,7 +4196,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "Transient right leg paresis",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 154"
+      "locator": "PDF 154",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6
     },
     {
       "case_id": "bert43_fish",
@@ -3708,7 +4211,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "Complete left arm paralysis at presentation",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 154"
+      "locator": "PDF 154",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7
     },
     {
       "case_id": "bert43_eastfirst",
@@ -3720,7 +4226,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "One leg paralysed",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 157"
+      "locator": "PDF 157",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 12
     },
     {
       "case_id": "bert43_face",
@@ -3744,7 +4253,10 @@
       "clinical_endpoint": "fatal",
       "residual_outcome": "Died",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 168"
+      "locator": "PDF 168",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "bert43_return8",
@@ -3756,7 +4268,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "Total right arm paralysis still present 1 January 1933",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 168"
+      "locator": "PDF 168",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8
     },
     {
       "case_id": "bert43_godfirst",
@@ -3768,7 +4283,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "Partial paralysis in both legs",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 163"
+      "locator": "PDF 163",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "case_id": "bert43_arsuk33",
@@ -3792,7 +4310,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "Both legs and partly both hands. Largely resolved the following year.",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 165"
+      "locator": "PDF 165",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "bert43_photo",
@@ -3804,7 +4325,10 @@
       "clinical_endpoint": "paralytic_all",
       "residual_outcome": "Wasted right arm",
       "is_primary_extract": "FALSE",
-      "locator": "PDF 153"
+      "locator": "PDF 153",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 50
     }
   ],
   "source_discrepancies": [

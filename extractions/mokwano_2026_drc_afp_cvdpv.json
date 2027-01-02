@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "mokwano_2026_drc_afp_cvdpv",
   "pdf_sha256": "69ffbd89ed9e5e308cd54fb7ffae0141c8575b4f2796ea1ce0df76bd83e3b5cb",
   "pdf_page_count": 22,
@@ -189,7 +189,10 @@
         ],
         "excluded": 9099,
         "unclassified": 177
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_confirmed",
@@ -209,7 +212,10 @@
         "other_afp": 9338,
         "classified_only_pct": 7.7
       },
-      "denominator_value": 10098
+      "denominator_value": 10098,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_compatible",
@@ -226,7 +232,10 @@
       "locator": "p. 20 Table 6.1",
       "extra": {
         "classified_only_pct": 0.6
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_demo0",
@@ -247,7 +256,12 @@
       },
       "denominator_value": 859,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_demo1",
@@ -268,7 +282,12 @@
       },
       "denominator_value": 7075,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_demo2",
@@ -289,7 +308,12 @@
       },
       "denominator_value": 1302,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 9.083333333333334,
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_demo3",
@@ -310,7 +334,12 @@
       },
       "denominator_value": 668,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 9.083333333333334,
+      "age_upper_exclusive_yr": 14.083333333333334,
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_demo4",
@@ -331,7 +360,11 @@
       },
       "denominator_value": 173,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "months",
+      "age_lower_yr": 14.083333333333334,
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_demo5",
@@ -352,7 +385,8 @@
       },
       "denominator_value": 21,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_demo6",
@@ -374,7 +408,10 @@
       "sex_stratum": "female",
       "denominator_value": 4365,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_demo7",
@@ -396,7 +433,10 @@
       "sex_stratum": "male",
       "denominator_value": 5733,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_type1",
@@ -413,7 +453,10 @@
       "locator": "p. 17 Table 4",
       "case_share_pct": 33.2,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_type2",
@@ -430,7 +473,10 @@
       "locator": "p. 17 Table 4",
       "case_share_pct": 66.7,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_type3",
@@ -447,7 +493,10 @@
       "locator": "p. 17 Table 4",
       "case_share_pct": 0.1,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_y2021_t2",
@@ -465,7 +514,10 @@
       "obs_year_start": 2021,
       "obs_year_end": 2021,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "year_serotype"
+      "partition_axis": "year_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_y2022_t1",
@@ -483,7 +535,10 @@
       "obs_year_start": 2022,
       "obs_year_end": 2022,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "year_serotype"
+      "partition_axis": "year_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_y2022_t2",
@@ -501,7 +556,10 @@
       "obs_year_start": 2022,
       "obs_year_end": 2022,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "year_serotype"
+      "partition_axis": "year_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_y2023_t1",
@@ -519,7 +577,10 @@
       "obs_year_start": 2023,
       "obs_year_end": 2023,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "year_serotype"
+      "partition_axis": "year_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_y2023_t2",
@@ -537,7 +598,10 @@
       "obs_year_start": 2023,
       "obs_year_end": 2023,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "year_serotype"
+      "partition_axis": "year_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_y2023_t3",
@@ -555,7 +619,10 @@
       "obs_year_start": 2023,
       "obs_year_end": 2023,
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "year_serotype"
+      "partition_axis": "year_serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_total_opv0",
@@ -577,7 +644,10 @@
         "all_afp": 1628
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "total_opv"
+      "partition_axis": "total_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_total_opv1",
@@ -599,7 +669,10 @@
         "all_afp": 783
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "total_opv"
+      "partition_axis": "total_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_total_opv2",
@@ -621,7 +694,10 @@
         "all_afp": 3079
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "total_opv"
+      "partition_axis": "total_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_total_opv3",
@@ -643,7 +719,10 @@
         "all_afp": 2785
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "total_opv"
+      "partition_axis": "total_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_total_opv4",
@@ -665,7 +744,10 @@
         "all_afp": 1823
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "total_opv"
+      "partition_axis": "total_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_campaign_opv0",
@@ -687,7 +769,10 @@
         "all_afp": 9508
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "campaign_opv"
+      "partition_axis": "campaign_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_campaign_opv1",
@@ -709,7 +794,10 @@
         "all_afp": 149
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "campaign_opv"
+      "partition_axis": "campaign_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_campaign_opv2",
@@ -731,7 +819,10 @@
         "all_afp": 109
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "campaign_opv"
+      "partition_axis": "campaign_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_campaign_opv3",
@@ -753,7 +844,10 @@
         "all_afp": 37
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "campaign_opv"
+      "partition_axis": "campaign_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_campaign_opv4",
@@ -775,7 +869,10 @@
         "all_afp": 295
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "campaign_opv"
+      "partition_axis": "campaign_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_routine_opv0",
@@ -797,7 +894,10 @@
         "all_afp": 2079
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "routine_opv"
+      "partition_axis": "routine_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_routine_opv1",
@@ -819,7 +919,10 @@
         "all_afp": 773
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "routine_opv"
+      "partition_axis": "routine_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_routine_opv2",
@@ -841,7 +944,10 @@
         "all_afp": 4260
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "routine_opv"
+      "partition_axis": "routine_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_routine_opv3",
@@ -863,7 +969,10 @@
         "all_afp": 74
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "routine_opv"
+      "partition_axis": "routine_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_routine_opv4",
@@ -885,7 +994,10 @@
         "all_afp": 2912
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "routine_opv"
+      "partition_axis": "routine_opv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_ipv0",
@@ -907,7 +1019,10 @@
         "all_afp": 6186
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "ipv"
+      "partition_axis": "ipv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_ipv1",
@@ -929,7 +1044,10 @@
         "all_afp": 87
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "ipv"
+      "partition_axis": "ipv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_ipv2",
@@ -951,7 +1069,10 @@
         "all_afp": 38
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "ipv"
+      "partition_axis": "ipv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_ipv3",
@@ -973,7 +1094,10 @@
         "all_afp": 3787
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "ipv"
+      "partition_axis": "ipv",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mok26_afp2021",
@@ -1025,7 +1149,10 @@
         "unclassified": 124
       },
       "parent_obs_id": "mok26_afp",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_conf2021",
@@ -1046,7 +1173,10 @@
         "classified_only_pct": 0.3
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_comp2021",
@@ -1064,7 +1194,10 @@
       "obs_year_start": 2021,
       "obs_year_end": 2021,
       "parent_obs_id": "mok26_compatible",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_afp2022",
@@ -1116,7 +1249,10 @@
         "unclassified": 22
       },
       "parent_obs_id": "mok26_afp",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_conf2022",
@@ -1137,7 +1273,10 @@
         "classified_only_pct": 11
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_comp2022",
@@ -1155,7 +1294,10 @@
       "obs_year_start": 2022,
       "obs_year_end": 2022,
       "parent_obs_id": "mok26_compatible",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_afp2023",
@@ -1207,7 +1349,10 @@
         "unclassified": 31
       },
       "parent_obs_id": "mok26_afp",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_conf2023",
@@ -1228,7 +1373,10 @@
         "classified_only_pct": 5.1
       },
       "parent_obs_id": "mok26_confirmed",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mok26_comp2023",
@@ -1246,7 +1394,10 @@
       "obs_year_start": 2023,
       "obs_year_end": 2023,
       "parent_obs_id": "mok26_compatible",
-      "partition_axis": "year"
+      "partition_axis": "year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -1455,7 +1606,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 16 Table 3",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e2",
@@ -1472,7 +1625,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e3",
@@ -1489,7 +1644,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e4",
@@ -1506,7 +1663,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e5",
@@ -1523,7 +1682,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e6",
@@ -1540,7 +1701,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e7",
@@ -1557,7 +1720,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e8",
@@ -1574,7 +1739,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e9",
@@ -1591,7 +1758,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e10",
@@ -1608,7 +1777,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e11",
@@ -1625,7 +1796,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "mok26_e12",
@@ -1642,7 +1815,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 18 Table 5",
-      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only."
+      "notes": "Other AFP notifications as comparison counts. Missing histories excluded. Descriptive contrast only.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [

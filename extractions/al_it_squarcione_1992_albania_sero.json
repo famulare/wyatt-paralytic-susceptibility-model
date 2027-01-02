@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "al_it_squarcione_1992_albania_sero",
   "pdf_sha256": "9ef8a3f3144c3e997f6e2ab29b3a353798265cf98a9ba3b42e8a77fbe2547ad1",
   "pdf_page_count": 4,
@@ -75,7 +75,12 @@
         "seronegative_pct": 22.9
       },
       "notes": "NA",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t1_pv1_11_20_yr",
@@ -110,7 +115,12 @@
         "seronegative_pct": 30.3
       },
       "notes": "NA",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t1_pv1_21_30_yr",
@@ -145,7 +155,12 @@
         "seronegative_pct": 18.2
       },
       "notes": "NA",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t1_pv1_gt30_yr",
@@ -180,7 +195,11 @@
         "seronegative_pct": 9.9
       },
       "notes": "NA",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t1_pv1_total_all_ages",
@@ -216,7 +235,10 @@
         "seronegative_pct_printed": 21.5
       },
       "notes": "Table 1 gives 312 positive among 397, leaving 85 seronegative (21.4% calculated). The Discussion on p.855 reports 21.5% seronegative, consistent with the complement of the printed 78.5% positive.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t2_pv2_1_10_yr",
@@ -251,7 +273,12 @@
         "seronegative_pct": 7.2
       },
       "notes": "NA",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t2_pv2_11_20_yr",
@@ -286,7 +313,12 @@
         "seronegative_pct": 18.9
       },
       "notes": "Verified directly against PDF p.854 Table 2 page image: prints Total No=99 (81.1%, 99/122), matching bin sum 20+30+30+10+7+0+2=99 and Table 4 (23 neg -> 99 pos). Value 85 appears in Table 1 (PV1).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t2_pv2_21_30_yr",
@@ -321,7 +353,12 @@
         "seronegative_pct": 23.1
       },
       "notes": "NA",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t2_pv2_gt30_yr",
@@ -356,7 +393,11 @@
         "seronegative_pct": 8.5
       },
       "notes": "NA",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t2_pv2_total_all_ages",
@@ -391,7 +432,10 @@
         "seronegative_pct": 15.9
       },
       "notes": "NA",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t3_pv3_1_10_yr",
@@ -566,7 +610,9 @@
         "seronegative_pct": 41.3
       },
       "notes": "NA",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "sero_id": "sq92_t4_tripleneg_1_10_yr",
@@ -624,7 +670,12 @@
       "extra": {
         "value_provenance": "arithmetic_sum_of_printed"
       },
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t4_tripleneg_11_20_yr",
@@ -682,7 +733,12 @@
       "extra": {
         "value_provenance": "arithmetic_sum_of_printed"
       },
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t4_tripleneg_21_30_yr",
@@ -740,7 +796,12 @@
       "extra": {
         "value_provenance": "arithmetic_sum_of_printed"
       },
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t4_tripleneg_gt30_yr",
@@ -798,7 +859,11 @@
       "extra": {
         "value_provenance": "arithmetic_sum_of_printed"
       },
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "time_basis": "survey"
     },
     {
       "sero_id": "sq92_t4_tripleneg_total_all_ages",
@@ -832,7 +897,9 @@
         "any_gap_ge1_n": 216,
         "triple_positive_n_derived": 181
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "sero_id": "sq92_t4_anygap_total_all_ages",
@@ -856,7 +923,10 @@
       "extra": {
         "value_provenance": "arithmetic_sum_of_printed"
       },
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     }
   ],
   "source_discrepancies": [

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "de_oliveira_2000_brazil_ije",
   "pdf_sha256": "a3cc116d3c762937b2bb4bc776abedfe2a0f16d656f90c410685a17fc3c71273",
   "pdf_page_count": 7,
@@ -85,7 +85,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2 (j.pp.757-758)",
       "notes": "Printed risk: 1 case per 13.03 million OPV doses administered (routine + biannual campaigns; denominator not printed directly, implied ~390.9M doses).",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "br_vapp_first_dose_risk",
@@ -138,7 +141,12 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table 1 (j.pp.758-759)",
-      "notes": "Printed incidence: 0.71 per 1,000,000 infants <1 yr (0.071 per 100k), or 1 case per 1,416,835 children <1 yr."
+      "notes": "Printed incidence: 0.71 per 1,000,000 infants <1 yr (0.071 per 100k), or 1 case per 1,416,835 children <1 yr.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_vapp_age_ge1y",
@@ -165,7 +173,11 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (j.p.759)",
-      "notes": "14 VAPP cases aged >=1 yr (6 exposed 4-40d prior, 8 not exposed)."
+      "notes": "14 VAPP cases aged >=1 yr (6 exposed 4-40d prior, 8 not exposed).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_vapp_exposed_4_40d",
@@ -192,7 +204,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (j.p.759)",
-      "notes": "Table 1 sum: <1y (7 fever + 1 no fever) + >=1y (4 fever + 2 no fever) = 14 exposed VAPP."
+      "notes": "Table 1 sum: <1y (7 fever + 1 no fever) + >=1y (4 fever + 2 no fever) = 14 exposed VAPP.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "br_vapp_unexposed_4_40d",
@@ -219,7 +234,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (j.p.759)",
-      "notes": "Table 1 sum: <1y (8 fever + 0 no fever) + >=1y (7 fever + 1 no fever) = 16 unexposed VAPP (defined by authors as contacts/outside window)."
+      "notes": "Table 1 sum: <1y (8 fever + 0 no fever) + >=1y (7 fever + 1 no fever) = 16 unexposed VAPP (defined by authors as contacts/outside window).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "br_afp_cohort_total",
@@ -245,7 +263,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.1-3,Table 1 (j.pp.757-759)",
       "notes": "3,343 in Table 1 + 313 missing fever variable = 3,656 total AFP.",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_serology": [],

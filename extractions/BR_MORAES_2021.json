@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_MORAES_2021",
   "pdf_sha256": "a33cb3814ef51aed547bcc166e4aac87c54dfa4b24694459c62408a9aa554fb9",
   "pdf_page_count": 6,
@@ -108,7 +108,10 @@
         "ci95_hi_pct": 10.4,
         "exact_pct": 7.21
       },
-      "notes": "Atomic stratum (no finer age/role breakdown for PV1). Note printed 7.5% typo vs 7.2% (24/333)."
+      "notes": "Atomic stratum (no finer age/role breakdown for PV1). Note printed 7.5% typo vs 7.2% (24/333).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_m21_pv1_pos_abstract",
@@ -160,7 +163,10 @@
         "ci95_hi_pct": 13.5,
         "exact_pct": 9.91
       },
-      "notes": "Atomic stratum (no finer age/role breakdown for PV2). True PV2 seropositivity is 300/333 = 90.1%, not Abstract 86.5%."
+      "notes": "Atomic stratum (no finer age/role breakdown for PV2). True PV2 seropositivity is 300/333 = 90.1%, not Abstract 86.5%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_m21_pv2_pos_abstract",
@@ -213,7 +219,10 @@
         "ci95_hi_pct": 36.7,
         "exact_pct": 31.23
       },
-      "notes": "Atomic stratum (no finer age/role breakdown for PV3). True PV3 seropositivity is 229/333 = 68.8%, not Abstract 63.3%."
+      "notes": "Atomic stratum (no finer age/role breakdown for PV3). True PV3 seropositivity is 229/333 = 68.8%, not Abstract 63.3%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_m21_pv3_pos_abstract",
@@ -266,7 +275,10 @@
         "ci95_lo_pct": 57.5,
         "ci95_hi_pct": 67.8
       },
-      "notes": "Exact 209/333 = 62.76%."
+      "notes": "Exact 209/333 = 62.76%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_m21_triple_pos_age_lt36",
@@ -386,7 +398,10 @@
         "ci95_lo_pct": 32.2,
         "ci95_hi_pct": 42.5
       },
-      "notes": "Exact 124/333 = 37.24%."
+      "notes": "Exact 124/333 = 37.24%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_m21_any_gap_age_lt36",
@@ -412,7 +427,12 @@
         "ci95_lo_pct": 29.2,
         "ci95_hi_pct": 43.6
       },
-      "notes": "Demoted to nested_subcohort because exact complement of br_m21_triple_pos_age_lt36."
+      "notes": "Demoted to nested_subcohort because exact complement of br_m21_triple_pos_age_lt36.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 36,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_m21_any_gap_age_ge36",
@@ -438,7 +458,12 @@
         "ci95_lo_pct": 30.5,
         "ci95_hi_pct": 46.3
       },
-      "notes": "Demoted to nested_subcohort because exact complement of br_m21_triple_pos_age_ge36."
+      "notes": "Demoted to nested_subcohort because exact complement of br_m21_triple_pos_age_ge36.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 36,
+      "age_upper_exclusive_yr": 51,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_m21_any_gap_nursing",
@@ -464,7 +489,12 @@
         "ci95_lo_pct": 30.8,
         "ci95_hi_pct": 45.1
       },
-      "notes": "Demoted to nested_subcohort to prevent double-counting."
+      "notes": "Demoted to nested_subcohort to prevent double-counting.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 51,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_m21_any_gap_physician",
@@ -490,7 +520,12 @@
         "ci95_lo_pct": 29.5,
         "ci95_hi_pct": 44.4
       },
-      "notes": "Demoted to nested_subcohort to prevent double-counting."
+      "notes": "Demoted to nested_subcohort to prevent double-counting.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 51,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_m21_triple_neg",
@@ -515,7 +550,10 @@
       "extra": {
         "implied_n_event": 17
       },
-      "notes": "Atomic stratum because no finer siblings exist for triple_negative."
+      "notes": "Atomic stratum because no finer siblings exist for triple_negative.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_m21_ipv_challenge_seroconv",

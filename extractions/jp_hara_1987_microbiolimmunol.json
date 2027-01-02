@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jp_hara_1987_microbiolimmunol",
   "pdf_sha256": "9f28b8b7eeadcf7172d5c79c252a4998812e0404dca96cc372cea8521857defe",
   "pdf_page_count": 10,
@@ -172,7 +172,10 @@
         "feces_collected": false,
         "clinical_diagnosis_raw": "Encephalomyelitis"
       },
-      "notes": "Last wild PV1 isolated in Japan (1984). Pediatrician denied poliomyelitis; authors note single OPV dose at 11 mo likely prevented paralytic disease. No epi link found to 80-NN-1; possibly imported wild strain."
+      "notes": "Last wild PV1 isolated in Japan (1984). Pediatrician denied poliomyelitis; authors note single OPV dose at 11 mo likely prevented paralytic disease. No epi link found to 80-NN-1; possibly imported wild strain.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7
     },
     {
       "case_id": "hara87_case_82_ai_1",
@@ -199,7 +202,10 @@
         "specimen": "feces",
         "clinical_diagnosis_raw": "Healthy"
       },
-      "notes": "Demonstrates prolonged intestinal replication (~4 mo) producing VP1 mobility shift and antigenic drift mimicking non-vaccine-like PV1 on serology; resolved as Sabin 1 derivative by RNase T1 oligonucleotide mapping."
+      "notes": "Demonstrates prolonged intestinal replication (~4 mo) producing VP1 mobility shift and antigenic drift mimicking non-vaccine-like PV1 on serology; resolved as Sabin 1 derivative by RNase T1 oligonucleotide mapping.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.5
     },
     {
       "case_id": "hara87_case_80_nn_1",
@@ -227,7 +233,10 @@
         "clinical_diagnosis_raw": "Paralytic illness",
         "prior_publication_ref": "Hara et al. 1983 (Ref 5, Microbiol Immunol 27:1057-1065)"
       },
-      "notes": "Japan's last indigenous/imported wild PV1 paralytic case (1980). Previously reported in Ref 5 (not currently in extractions/ directory); included here as first atlas record and also noted as 1980 non-vaccine-like PV1 in jp_shimojo_1984_revinfdis.json Table 1."
+      "notes": "Japan's last indigenous/imported wild PV1 paralytic case (1980). Previously reported in Ref 5 (not currently in extractions/ directory); included here as first atlas record and also noted as 1980 non-vaccine-like PV1 in jp_shimojo_1984_revinfdis.json Table 1.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7
     },
     {
       "case_id": "hara87_case_68_hk_1",
@@ -255,7 +264,10 @@
         "clinical_diagnosis_raw": "Paralytic illness",
         "prior_publication_ref": "Hara et al. 1983 (Ref 5, Microbiol Immunol 27:1057-1065)"
       },
-      "notes": "Wild PV1 paralytic case from Hokkaido 1968 (imported per Discussion p.333). Previously reported in Ref 5 (not in extractions/); also noted in jp_shimojo_1984_revinfdis.json Table 1."
+      "notes": "Wild PV1 paralytic case from Hokkaido 1968 (imported per Discussion p.333). Previously reported in Ref 5 (not in extractions/); also noted in jp_shimojo_1984_revinfdis.json Table 1.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.25
     },
     {
       "case_id": "hara87_case_04958_kuwait",
@@ -282,7 +294,9 @@
         "secondary_ref": "CDC MMWR 28:345 (1979); obtained from Dr. G. C. Schild",
         "related_outbreak": "resembled 1978-79 Netherlands-Canada-USA PV1 epidemic wild strains (per A. L. Van Wezel)"
       },
-      "notes": "External wild PV1 reference control; flagged non-primary."
+      "notes": "External wild PV1 reference control; flagged non-primary.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "animal_and_molecular_phenotypes": [

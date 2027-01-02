@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "li_2014_pid_7country_jid",
   "pdf_sha256": "7a44d3e038a85ba2e4c5e1f9a9c9443fc5ab9d5fad1fd7255aeb8b6ec44bcf90",
   "pdf_page_count": 5,
@@ -81,7 +81,8 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1, p.3 Table 1",
-      "notes": "Total poliovirus excretors among 562 enrolled PID patients (17/562 = 3.02%, printed 3%). 6/17 (35%) died while still excreting; 11/17 (65%) stopped spontaneously."
+      "notes": "Total poliovirus excretors among 562 enrolled PID patients (17/562 = 3.02%, printed 3%). 6/17 (35%) died while still excreting; 11/17 (65%) stopped spontaneously.",
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_exc_chn",
@@ -108,7 +109,12 @@
         "ivdpv_n": 0,
         "gt6mo_n": 0
       },
-      "notes": "Screening yield (non-paralytic cohort); kept is_canonical_partition=FALSE per QC11 because outcome is poliovirus excretion screening rather than paralytic disease."
+      "notes": "Screening yield (non-paralytic cohort); kept is_canonical_partition=FALSE per QC11 because outcome is poliovirus excretion screening rather than paralytic disease.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_exc_rus",
@@ -135,7 +141,12 @@
         "ivdpv_n": 0,
         "gt6mo_n": 0
       },
-      "notes": "Zero excretors identified among 136 enrolled PID patients (27 CVID)."
+      "notes": "Zero excretors identified among 136 enrolled PID patients (27 CVID).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 42,
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_exc_tun",
@@ -162,7 +173,12 @@
         "ivdpv_n": 0,
         "gt6mo_n": 0
       },
-      "notes": "6/82 PID patients excreted Sabin-like poliovirus; 0 iVDPV, 0 >6 mo."
+      "notes": "6/82 PID patients excreted Sabin-like poliovirus; 0 iVDPV, 0 >6 mo.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 42,
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_exc_phl",
@@ -189,7 +205,12 @@
         "ivdpv_n": 0,
         "gt6mo_n": 0
       },
-      "notes": "1/70 PID patients excreted poliovirus; 0 iVDPV, 0 >6 mo."
+      "notes": "1/70 PID patients excreted poliovirus; 0 iVDPV, 0 >6 mo.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 42,
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_exc_lka",
@@ -216,7 +237,12 @@
         "ivdpv_n": 2,
         "gt6mo_n": 1
       },
-      "notes": "5/51 PID patients excreted poliovirus, including both iVDPV cases (1 CVID >6 mo paralyzed at diagnosis; 1 SCID who died after 1 positive sample)."
+      "notes": "5/51 PID patients excreted poliovirus, including both iVDPV cases (1 CVID >6 mo paralyzed at diagnosis; 1 SCID who died after 1 positive sample).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 42,
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_exc_irn",
@@ -243,7 +269,12 @@
         "ivdpv_n": 0,
         "gt6mo_n": 0
       },
-      "notes": "1/43 PID patients excreted poliovirus; 0 iVDPV, 0 >6 mo."
+      "notes": "1/43 PID patients excreted poliovirus; 0 iVDPV, 0 >6 mo.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 42,
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_exc_bgd",
@@ -270,7 +301,12 @@
         "ivdpv_n": 0,
         "gt6mo_n": 0
       },
-      "notes": "1/13 PID patients excreted poliovirus; 0 CVID enrolled, 0 iVDPV, 0 >6 mo."
+      "notes": "1/13 PID patients excreted poliovirus; 0 CVID enrolled, 0 iVDPV, 0 >6 mo.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 42,
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_fatal_excretors",
@@ -291,7 +327,10 @@
       "reported_pct": 35.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3, Results",
-      "notes": "6/17 (35.3%, printed 35%) died during study period while still excreting poliovirus (attributed to PID severity). Non-canonical per QC11."
+      "notes": "6/17 (35.3%, printed 35%) died during study period while still excreting poliovirus (attributed to PID severity). Non-canonical per QC11.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "li14_pid_dx_cvid",
@@ -311,7 +350,8 @@
       "case_share_pct": 12.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 2",
-      "notes": "2/17 (12%) excretors had CVID; 2/98 CVID enrolled excreted poliovirus (1/98 prolonged >6 mo)."
+      "notes": "2/17 (12%) excretors had CVID; 2/98 CVID enrolled excreted poliovirus (1/98 prolonged >6 mo).",
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_pid_dx_scid",
@@ -330,7 +370,8 @@
       "case_share_pct": 24.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 2",
-      "notes": "4/17 (24%) excretors had SCID."
+      "notes": "4/17 (24%) excretors had SCID.",
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_pid_dx_xla",
@@ -349,7 +390,8 @@
       "case_share_pct": 12.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 2",
-      "notes": "2/17 (12%) excretors had XLA."
+      "notes": "2/17 (12%) excretors had XLA.",
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_pid_dx_other",
@@ -368,7 +410,8 @@
       "case_share_pct": 35.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 2",
-      "notes": "6/17 (35%) excretors had other PID diagnoses."
+      "notes": "6/17 (35%) excretors had other PID diagnoses.",
+      "time_basis": "survey"
     },
     {
       "obs_id": "li14_pid_dx_unk",
@@ -387,7 +430,8 @@
       "case_share_pct": 18.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3, Table 2",
-      "notes": "3/17 (18%) excretors had unknown PID subtype."
+      "notes": "3/17 (18%) excretors had unknown PID subtype.",
+      "time_basis": "survey"
     }
   ],
   "human_serology": [],

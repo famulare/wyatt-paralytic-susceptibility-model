@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "oreilly_2012_pakistan_afghanistan_lancet",
   "pdf_sha256": "d696e1990a5ed1cac3ea5002e01bd6b960cc3a6b9271e4bf82da5f89180c5872",
   "pdf_page_count": 8,
@@ -237,7 +237,12 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2 (journal pp.491-492)",
-      "notes": "Total AFP children analyzed 1 Jan 2001 to 31 Dec 2011 in Pakistan and Afghanistan"
+      "notes": "Total AFP children analyzed 1 Jan 2001 to 31 Dec 2011 in Pakistan and Afghanistan",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "pkaf_o12_wpv1_total",
@@ -275,7 +280,12 @@
         "ctrl_mean_opv_doses": 7.4,
         "ctrl_sd_opv_doses": 5.9
       },
-      "notes": "Pooled Pakistan (710) + Afghanistan (173) = 883 WPV1 cases"
+      "notes": "Pooled Pakistan (710) + Afghanistan (173) = 883 WPV1 cases",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "pkaf_o12_wpv3_total",
@@ -301,7 +311,12 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.1,5 (journal pp.491,495)",
-      "notes": "Pooled Pakistan (216) + Afghanistan (56) = 272 WPV3 cases"
+      "notes": "Pooled Pakistan (216) + Afghanistan (56) = 272 WPV3 cases",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "pk_o12_wpv1_total",
@@ -339,7 +354,12 @@
         "ctrl_mean_opv_doses": 6.7,
         "ctrl_sd_opv_doses": 5.4
       },
-      "notes": "Pakistan marginal total for 5 GPEI regions"
+      "notes": "Pakistan marginal total for 5 GPEI regions",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "pk_o12_wpv1_balochistan",
@@ -378,7 +398,12 @@
         "ctrl_mean_opv_doses": 3.9,
         "ctrl_sd_opv_doses": 4.2
       },
-      "notes": "Canonical Pakistan regional WPV1 stratum"
+      "notes": "Canonical Pakistan regional WPV1 stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "pk_o12_wpv1_fata",
@@ -417,7 +442,12 @@
         "ctrl_mean_opv_doses": 5.0,
         "ctrl_sd_opv_doses": 5.8
       },
-      "notes": "Canonical Pakistan regional WPV1 stratum"
+      "notes": "Canonical Pakistan regional WPV1 stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "pk_o12_wpv1_kp",
@@ -456,7 +486,12 @@
         "ctrl_mean_opv_doses": 6.9,
         "ctrl_sd_opv_doses": 5.4
       },
-      "notes": "Canonical Pakistan regional WPV1 stratum"
+      "notes": "Canonical Pakistan regional WPV1 stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "pk_o12_wpv1_punjab_plus",
@@ -495,7 +530,12 @@
         "ctrl_mean_opv_doses": 7.9,
         "ctrl_sd_opv_doses": 6.0
       },
-      "notes": "Canonical Pakistan regional WPV1 stratum"
+      "notes": "Canonical Pakistan regional WPV1 stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "pk_o12_wpv1_sindh",
@@ -534,7 +574,12 @@
         "ctrl_mean_opv_doses": 8.2,
         "ctrl_sd_opv_doses": 4.6
       },
-      "notes": "Canonical Pakistan regional WPV1 stratum"
+      "notes": "Canonical Pakistan regional WPV1 stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "pk_o12_wpv3_total",
@@ -560,7 +605,12 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.1,5 (journal pp.491,495)",
-      "notes": "Pakistan WPV3 total 2001-2011"
+      "notes": "Pakistan WPV3 total 2001-2011",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "pk_o12_wpv3_2011_khyber",
@@ -591,7 +641,12 @@
         "parent_obs_note": "Nested subset of pk_o12_wpv3_total"
       },
       "obs_year_start": 2011,
-      "obs_year_end": 2011
+      "obs_year_end": 2011,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "af_o12_wpv1_total",
@@ -629,7 +684,12 @@
         "ctrl_mean_opv_doses": 9.2,
         "ctrl_sd_opv_doses": 6.8
       },
-      "notes": "Afghanistan marginal total for 2 GPEI regions"
+      "notes": "Afghanistan marginal total for 2 GPEI regions",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "af_o12_wpv1_southern",
@@ -668,7 +728,12 @@
         "ctrl_mean_opv_doses": 8.2,
         "ctrl_sd_opv_doses": 6.5
       },
-      "notes": "Canonical Afghanistan regional WPV1 stratum"
+      "notes": "Canonical Afghanistan regional WPV1 stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "af_o12_wpv1_other",
@@ -707,7 +772,12 @@
         "ctrl_mean_opv_doses": 15.4,
         "ctrl_sd_opv_doses": 5.0
       },
-      "notes": "Canonical Afghanistan regional WPV1 stratum"
+      "notes": "Canonical Afghanistan regional WPV1 stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "af_o12_wpv3_total",
@@ -733,7 +803,12 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.1,5 (journal pp.491,495)",
-      "notes": "Afghanistan WPV3 total 2001-2011"
+      "notes": "Afghanistan WPV3 total 2001-2011",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "af_o12_cvdpv2_2010_2011",
@@ -761,7 +836,12 @@
       "locator": "p.2 (journal p.492)",
       "notes": "Excluded from WPV case-control analysis; no other cVDPV reported in Afghanistan or Pakistan during 2001-2011",
       "obs_year_start": 2010,
-      "obs_year_end": 2011
+      "obs_year_end": 2011,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     }
   ],
   "human_serology": [],

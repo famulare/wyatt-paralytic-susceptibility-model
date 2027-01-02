@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "grassly_2007_india_lancet",
   "pdf_sha256": "190c6e508d0cef52728819c208270abd0cc65701cf0d814d0545353836d977fe",
   "pdf_page_count": 7,
@@ -148,7 +148,12 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4 (journal p.1359)",
-      "notes": "Total AFP cases identified in NPSP database 1 Jan 1997 to 31 Dec 2006"
+      "notes": "Total AFP cases identified in NPSP database 1 Jan 1997 to 31 Dec 2006",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_afp_compat_excl",
@@ -174,7 +179,12 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4 (journal p.1359)",
-      "notes": "Excluded: lacked 2 adequate stool samples and had residual paralysis compatible with polio"
+      "notes": "Excluded: lacked 2 adequate stool samples and had residual paralysis compatible with polio",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_total",
@@ -200,7 +210,12 @@
       "case_share_pct": 100,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (journal p.1358), Table 1",
-      "notes": "Canonical WPV1 total 1997-2006 with complete dose information; supersedes grassly_2006 (4,421 in 1997-2005)"
+      "notes": "Canonical WPV1 total 1997-2006 with complete dose information; supersedes grassly_2006 (4,421 in 1997-2005)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_age_lt1",
@@ -226,7 +241,12 @@
       "case_share_pct": 37,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (journal p.1358), Table 1",
-      "notes": "Canonical age partition for 4,966 WPV1 cases; printed share 37 pct"
+      "notes": "Canonical age partition for 4,966 WPV1 cases; printed share 37 pct",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_age_1_2",
@@ -252,7 +272,12 @@
       "case_share_pct": 50,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (journal p.1358), Table 1",
-      "notes": "Canonical age partition for 4,966 WPV1 cases; completed years 1-2 (upper bound 3.0)"
+      "notes": "Canonical age partition for 4,966 WPV1 cases; completed years 1-2 (upper bound 3.0)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_age_3_4",
@@ -278,7 +303,12 @@
       "case_share_pct": 9,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (journal p.1358), Table 1",
-      "notes": "Canonical age partition for 4,966 WPV1 cases; completed years 3-4 (upper bound 5.0)"
+      "notes": "Canonical age partition for 4,966 WPV1 cases; completed years 3-4 (upper bound 5.0)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_age_5plus",
@@ -304,7 +334,12 @@
       "case_share_pct": 4,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (journal p.1358), Table 1",
-      "notes": "Canonical age partition for 4,966 WPV1 cases; AFP surveillance cap <15 yr"
+      "notes": "Canonical age partition for 4,966 WPV1 cases; AFP surveillance cap <15 yr",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_loc_up",
@@ -333,7 +368,12 @@
       "extra": {
         "location": "Uttar Pradesh"
       },
-      "notes": "Non-canonical secondary partition (age_yr_wpv1_all chosen as canonical)"
+      "notes": "Non-canonical secondary partition (age_yr_wpv1_all chosen as canonical)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_loc_bihar",
@@ -362,7 +402,12 @@
       "extra": {
         "location": "Bihar"
       },
-      "notes": "Non-canonical secondary partition (age_yr_wpv1_all chosen as canonical)"
+      "notes": "Non-canonical secondary partition (age_yr_wpv1_all chosen as canonical)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_loc_roi",
@@ -391,7 +436,12 @@
       "extra": {
         "location": "Rest of India"
       },
-      "notes": "Non-canonical secondary partition (age_yr_wpv1_all chosen as canonical)"
+      "notes": "Non-canonical secondary partition (age_yr_wpv1_all chosen as canonical)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_per_97_01",
@@ -420,7 +470,12 @@
       "extra": {
         "period": "1997-2001"
       },
-      "notes": "Non-canonical period partition (age_yr_wpv1_all chosen as canonical)"
+      "notes": "Non-canonical period partition (age_yr_wpv1_all chosen as canonical)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_per_02_06",
@@ -449,7 +504,12 @@
       "extra": {
         "period": "2002-2006"
       },
-      "notes": "Non-canonical period partition (age_yr_wpv1_all chosen as canonical)"
+      "notes": "Non-canonical period partition (age_yr_wpv1_all chosen as canonical)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_matched_total",
@@ -485,7 +545,12 @@
         "all_cases_exposed_mopv1_routine3": 479,
         "all_cases_exposed_mopv1_routine3_pct": 10
       },
-      "notes": "Nested subset of 4,966 WPV1 cases matched 1:1 to non-polio AFP controls"
+      "notes": "Nested subset of 4,966 WPV1 cases matched 1:1 to non-polio AFP controls",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_m_age_lt1",
@@ -511,7 +576,12 @@
       "case_share_pct": 41,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (journal p.1358), Table 1",
-      "notes": "Nested matched subset; printed pct shares across age sum to 101 pct due to rounding"
+      "notes": "Nested matched subset; printed pct shares across age sum to 101 pct due to rounding",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_m_age_1_2",
@@ -537,7 +607,12 @@
       "case_share_pct": 51,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (journal p.1358), Table 1",
-      "notes": "Nested matched subset"
+      "notes": "Nested matched subset",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_m_age_3_4",
@@ -563,7 +638,12 @@
       "case_share_pct": 7,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (journal p.1358), Table 1",
-      "notes": "Nested matched subset"
+      "notes": "Nested matched subset",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_m_age_5plus",
@@ -589,7 +669,12 @@
       "case_share_pct": 2,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (journal p.1358), Table 1",
-      "notes": "Nested matched subset"
+      "notes": "Nested matched subset",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_m_loc_up",
@@ -618,7 +703,12 @@
       "extra": {
         "location": "Uttar Pradesh"
       },
-      "notes": "Nested matched subset"
+      "notes": "Nested matched subset",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_m_loc_bihar",
@@ -647,7 +737,12 @@
       "extra": {
         "location": "Bihar"
       },
-      "notes": "Nested matched subset"
+      "notes": "Nested matched subset",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_m_loc_roi",
@@ -676,7 +771,12 @@
       "extra": {
         "location": "Rest of India"
       },
-      "notes": "Nested matched subset"
+      "notes": "Nested matched subset",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_m_per_97_01",
@@ -705,7 +805,12 @@
       "extra": {
         "period": "1997-2001"
       },
-      "notes": "Nested matched subset"
+      "notes": "Nested matched subset",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "in_g07_wpv1_m_per_02_06",
@@ -734,7 +839,12 @@
       "extra": {
         "period": "2002-2006"
       },
-      "notes": "Nested matched subset"
+      "notes": "Nested matched subset",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     }
   ],
   "human_serology": [],

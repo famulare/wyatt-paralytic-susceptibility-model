@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "reichler_1997_jordan_jid",
   "pdf_sha256": "d3e715bec202be9296429586dde99017b3bd95ff086cbdf6a271a657e9a454b7",
   "pdf_page_count": 10,
@@ -150,7 +150,12 @@
         "cases_ge3_opv": 17,
         "cases_unknown_vax": 3
       },
-      "notes": "Total 37 paralytic cases Nov 1991 - Mar 1992; 5 deaths; 33/37 (89%) <36 mo; Case count printed in outbreak text."
+      "notes": "Total 37 paralytic cases Nov 1991 - Mar 1992; 5 deaths; 33/37 (89%) <36 mo; Case count printed in outbreak text.",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.08333333333333333,
+      "age_upper_exclusive_yr": 9.083333333333334,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jo91_in_jv_18",
@@ -173,7 +178,8 @@
         "printed_attack_rate_per_100k": 13,
         "fig5_lt5_rate_approx_per_100k": 78
       },
-      "notes": "Case count printed in outbreak text."
+      "notes": "Case count printed in outbreak text.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jo91_near_jv_9",
@@ -192,7 +198,8 @@
       "case_share_pct": 24.32,
       "is_primary_extract": "TRUE",
       "locator": "pp.S63,S65,Fig.2",
-      "notes": "Case count printed in outbreak text."
+      "notes": "Case count printed in outbreak text.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jo91_outside_jv_10",
@@ -213,7 +220,8 @@
       "locator": "p.S65,Fig.2",
       "extra": {
         "printed_attack_rate_per_100k": 0.5
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jo91_age_lt36m_33",
@@ -233,7 +241,12 @@
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 89.0,
       "is_primary_extract": "TRUE",
-      "locator": "p.S63"
+      "locator": "p.S63",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jo91_jv_plus_near_27",
@@ -252,7 +265,8 @@
       "case_share_pct": 75.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.S62-S63,S65",
-      "notes": "Printed 27 (75%); computed 27/37 = 73.0% (logged in source_discrepancies)."
+      "notes": "Printed 27 (75%); computed 27/37 = 73.0% (logged in source_discrepancies).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jo91_jordanian_33",
@@ -274,7 +288,8 @@
       "extra": {
         "jv_attack_rate_per_100k": 11
       },
-      "notes": "Printed 33 (92%); computed 33/37 = 89.2% (33/36 = 91.7% if 1 nationality unspecified)."
+      "notes": "Printed 33 (92%); computed 33/37 = 89.2% (33/36 = 91.7% if 1 nationality unspecified).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jo91_pakistani_3",
@@ -316,7 +331,10 @@
       "denominator_type": "clinical_cases_for_cfr",
       "reported_pct": 14.0,
       "is_primary_extract": "TRUE",
-      "locator": "p.S63"
+      "locator": "p.S63",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [
@@ -340,7 +358,12 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.S63-S64,S66,Fig.3",
       "notes": "Percentage printed in text.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2.0833333333333335,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jo91_pv1_jv_case_towns_feb92",
@@ -428,7 +451,8 @@
       "sampling_design_note": "11 with >=3 OPV + 6 with <3 OPV; all 17 had titer >=32 in Fig. 3.",
       "is_primary_extract": "TRUE",
       "locator": "pp.S63,S66,Fig.3",
-      "value_provenance": "digitized_from_figure_exact"
+      "value_provenance": "digitized_from_figure_exact",
+      "time_basis": "survey"
     },
     {
       "sero_id": "jo91_pv1_bedouin_feb92",
@@ -449,7 +473,12 @@
       "sampling_design_note": "Fig. 3 exact bar count: 3/18 <8 (2 with >=3 OPV, 1 with <3 OPV); bar sum = 18.",
       "is_primary_extract": "TRUE",
       "locator": "pp.S63,S66,Fig.3",
-      "value_provenance": "digitized_from_figure_exact"
+      "value_provenance": "digitized_from_figure_exact",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5833333333333334,
+      "age_upper_exclusive_yr": 3.0833333333333335,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jo91_pv1_pakistani_feb92",
@@ -491,7 +520,12 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.S62,S65,S68,Fig.5",
       "notes": "Percentage printed in abstract and Fig. 5 caption.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2.0833333333333335,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jo91_pv3_other_3opv",
@@ -516,7 +550,12 @@
         "p_vs_jv": "<0.06"
       },
       "notes": "Percentage printed in abstract and Fig. 5 caption.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5833333333333334,
+      "age_upper_exclusive_yr": 1.0833333333333333,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jo91_pv3_jv_5opv",
@@ -537,7 +576,8 @@
         "gain_3_to_5_doses_pct": 6
       },
       "notes": "Percentage printed in abstract and Fig. 5 caption.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "time_basis": "survey"
     },
     {
       "sero_id": "jo91_pv3_other_5opv",
@@ -563,7 +603,8 @@
         "gain_3_to_5_doses_pct": 17
       },
       "notes": "Percentage printed in abstract and Fig. 5 caption.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "time_basis": "survey"
     },
     {
       "sero_id": "jo91_fig5_maan_3opv",
@@ -931,7 +972,9 @@
         "unknown_vax_cases": 3,
         "total_cases": 37
       },
-      "notes": "17 (50%) of 34 patients with known immunization history received >=3 OPV doses."
+      "notes": "17 (50%) of 34 patients with known immunization history received >=3 OPV doses.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "jo91_ve_overall_96",
@@ -945,7 +988,9 @@
       "reported_effect_value": 96.0,
       "value_provenance": "author_estimated",
       "is_primary_extract": "TRUE",
-      "locator": "p.S66"
+      "locator": "p.S66",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "jo91_ve_jv_94",
@@ -959,7 +1004,9 @@
       "reported_effect_value": 94.0,
       "value_provenance": "author_estimated",
       "is_primary_extract": "TRUE",
-      "locator": "p.S66"
+      "locator": "p.S66",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "jo91_ve_outside_jv_98",
@@ -973,7 +1020,9 @@
       "reported_effect_value": 98.0,
       "value_provenance": "author_estimated",
       "is_primary_extract": "TRUE",
-      "locator": "p.S66"
+      "locator": "p.S66",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [],

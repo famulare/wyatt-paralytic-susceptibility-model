@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "henderson_1964_us_vapp_jama",
   "pdf_sha256": "3e48572ae5156ab223c35c4a48c1eff00f78397186e8efe258fe969071f69b22",
   "pdf_page_count": 8,
@@ -158,7 +158,10 @@
         "doses_distributed": 103987000,
         "printed_per_million": 0.17,
         "exact_per_million": 0.1767
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "h64_s1_0_4",
@@ -367,7 +370,10 @@
       "notes": "Pooled 40+ yr rate printed as 0.22/M.",
       "extra": {
         "pct_of_vaccine": 10.0
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 50
     },
     {
       "obs_id": "h64_s1_5_14_pool",
@@ -469,7 +475,10 @@
         "doses_distributed": 93453000,
         "printed_per_million": 0.02,
         "exact_per_million": 0.0238
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "h64_s3_tot",
@@ -500,7 +509,10 @@
         "doses_distributed": 98838000,
         "printed_per_million": 0.4,
         "exact_per_million": 0.4047
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "h64_s3_0_4",
@@ -709,7 +721,10 @@
       "notes": "Pooled 40+ yr rate printed as 0.42/M.",
       "extra": {
         "pct_of_vaccine": 10.0
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 50
     },
     {
       "obs_id": "h64_s3_5_14_pool",
@@ -805,7 +820,11 @@
       "extra": {
         "probable_n": 2,
         "ipv_0_n": 4
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "h64_compat_grand_tot",
@@ -833,7 +852,10 @@
         "female_n": 11,
         "age_15p_n": 44,
         "age_lt15_n": 13
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "h64_contact_s3_all",
@@ -855,7 +877,10 @@
       "reported_rate_per_100k": 0.00337,
       "is_primary_extract": "TRUE",
       "locator": "p.47",
-      "notes": "2 household contacts (18 mo child, 29 yr male) + 1 close contact (6 mo child) of Type III vaccinees; 0 for Type I and Type II. Non-canonical so recipient canonical view stays pure (57 cases). Individual cases in case_line_lists."
+      "notes": "2 household contacts (18 mo child, 29 yr male) + 1 close contact (6 mo child) of Type III vaccinees; 0 for Type I and Type II. Non-canonical so recipient canonical view stays pure (57 cases). Individual cases in case_line_lists.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "h64_epid_area_tot",
@@ -883,7 +908,10 @@
         "female_n": 17,
         "age_15p_n": 6,
         "lt12d_n": 27
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "h64_t7_1962_lt15",
@@ -908,7 +936,12 @@
       "locator": "p.46,Table 7",
       "notes": "6/274 = 2.19% (printed 2%); denominator is total residual-paralysis cases with known onset.",
       "obs_year_start": 1962,
-      "obs_year_end": 1962
+      "obs_year_end": 1962,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "h64_t7_1962_15p",
@@ -932,7 +965,11 @@
       "locator": "p.46,Table 7",
       "notes": "19/98 = 19.39% (printed 19%).",
       "obs_year_start": 1962,
-      "obs_year_end": 1962
+      "obs_year_end": 1962,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "h64_t7_1963_lt15",
@@ -957,7 +994,12 @@
       "locator": "p.46,Table 7",
       "notes": "4/147 = 2.72% (printed 3%).",
       "obs_year_start": 1963,
-      "obs_year_end": 1963
+      "obs_year_end": 1963,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "h64_t7_1963_15p",
@@ -981,7 +1023,11 @@
       "locator": "p.46,Table 7",
       "notes": "14/42 = 33.3% (printed 33%).",
       "obs_year_start": 1963,
-      "obs_year_end": 1963
+      "obs_year_end": 1963,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "h64_t7_1964_lt15",
@@ -1006,7 +1052,12 @@
       "locator": "p.46,Table 7",
       "notes": "2/21 = 9.52% (printed 10%).",
       "obs_year_start": 1964,
-      "obs_year_end": 1964
+      "obs_year_end": 1964,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "h64_t7_1964_15p",
@@ -1030,7 +1081,11 @@
       "locator": "p.46,Table 7",
       "notes": "10/14 = 71.4% (printed 71%).",
       "obs_year_start": 1964,
-      "obs_year_end": 1964
+      "obs_year_end": 1964,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     }
   ],
   "human_serology": [],
@@ -1052,7 +1107,9 @@
       "notes": "Read visually from 3-day histogram (note compatibility criterion requires illness onset >=4 d).",
       "extra": {
         "total_nonepidemic_cases_n": 57
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "h64_onset_ne_6_9",
@@ -1070,7 +1127,9 @@
       "notes": "Read visually from Fig 5.",
       "extra": {
         "total_nonepidemic_cases_n": 57
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "h64_onset_ne_9_12",
@@ -1088,7 +1147,9 @@
       "notes": "Peak 3-day bin; text p.45/48 states peak range 7-21 d.",
       "extra": {
         "total_nonepidemic_cases_n": 57
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "h64_onset_ne_12_15",
@@ -1106,7 +1167,9 @@
       "notes": "Read visually from Fig 5.",
       "extra": {
         "total_nonepidemic_cases_n": 57
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "h64_onset_ne_15_18",
@@ -1124,7 +1187,9 @@
       "notes": "Verified from Fig. 5 pixel-overlay count (updated in Tier 1B QC from pre-v2.4 eyeball).",
       "extra": {
         "total_nonepidemic_cases_n": 57
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "h64_onset_ne_18_21",
@@ -1142,7 +1207,9 @@
       "notes": "Verified from Fig. 5 pixel-overlay count (updated in Tier 1B QC from pre-v2.4 eyeball).",
       "extra": {
         "total_nonepidemic_cases_n": 57
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "h64_onset_ne_21_24",
@@ -1160,7 +1227,9 @@
       "notes": "Verified from Fig. 5 pixel-overlay count (updated in Tier 1B QC from pre-v2.4 eyeball).",
       "extra": {
         "total_nonepidemic_cases_n": 57
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "h64_onset_ne_24_27",
@@ -1178,7 +1247,9 @@
       "notes": "Read visually from Fig 5.",
       "extra": {
         "total_nonepidemic_cases_n": 57
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "h64_onset_ne_27_30",
@@ -1196,7 +1267,9 @@
       "notes": "Sum check across all 9 bins: 2+10+12+7+7+9+4+4+2 = 57 exact.",
       "extra": {
         "total_nonepidemic_cases_n": 57
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "h64_onset_ep_lt12_vs_ge12",
@@ -1216,7 +1289,9 @@
       "notes": "Fig 5 3-day epidemic bins: 0-3:11, 3-6:7, 6-9:6, 9-12:3 (sum 27); 12-15:2, 15-18:2, 18-21:1, 21-24:3, 24-27:1 (sum 9).",
       "extra": {
         "total_epidemic_cases_n": 36
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "h64_ipv_0_vs_3p",
@@ -1238,7 +1313,9 @@
         "total_vapp_cases_n": 57,
         "ipv_1_2_n": 2,
         "ipv_unknown_n": 5
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -1256,7 +1333,10 @@
       "isolated_serotype": "Sabin3 (exposure)",
       "is_primary_extract": "TRUE",
       "locator": "p.47",
-      "notes": "Within 30 d after primary Type III vaccine administration."
+      "notes": "Within 30 d after primary Type III vaccine administration.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.5
     },
     {
       "case_id": "h64_contact_case_2",
@@ -1272,7 +1352,10 @@
       "isolated_serotype": "Sabin3 (exposure)",
       "is_primary_extract": "TRUE",
       "locator": "p.47",
-      "notes": "Within 30 d after primary Type III vaccine administration."
+      "notes": "Within 30 d after primary Type III vaccine administration.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 29
     },
     {
       "case_id": "h64_contact_case_3",
@@ -1287,7 +1370,10 @@
       "isolated_serotype": "Sabin3 (exposure)",
       "is_primary_extract": "TRUE",
       "locator": "p.47",
-      "notes": "Additional non-household close-association contact case."
+      "notes": "Additional non-household close-association contact case.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5
     }
   ],
   "animal_and_molecular_phenotypes": [],

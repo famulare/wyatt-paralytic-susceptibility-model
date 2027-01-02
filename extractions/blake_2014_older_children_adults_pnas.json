@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "blake_2014_older_children_adults_pnas",
   "pdf_sha256": "c46f91c55bd2b79fddb673466df53c820f81b353d962ae92b190086fcb7d2571",
   "pdf_page_count": 15,
@@ -859,7 +859,9 @@
         ],
         "indep_monitoring_cov_pct": 62
       },
-      "notes": "Very low estimated per-campaign mOPV1 effectiveness in ROC (0.4%, 95% CI 0.0-14.0%)."
+      "notes": "Very low estimated per-campaign mOPV1 effectiveness in ROC (0.4%, 95% CI 0.0-14.0%).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "blake_cg_mopv1_ve_spatial",
@@ -885,7 +887,9 @@
       "extra": {
         "model": "Sensitivity: 2-population spatial (Kouilou vs rest of south)"
       },
-      "notes": "Sensitivity estimate."
+      "notes": "Sensitivity estimate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "blake_cg_mopv1_ve_excl_last2",
@@ -911,7 +915,9 @@
       "extra": {
         "model": "Sensitivity: excluding last 2 cases"
       },
-      "notes": "Sensitivity estimate."
+      "notes": "Sensitivity estimate.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [],

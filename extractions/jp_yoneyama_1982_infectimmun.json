@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jp_yoneyama_1982_infectimmun",
   "pdf_sha256": "ba3ea4f2788f4828ad63ed259ae1dba94245eafae712b98edc6ce133d4edd2c5",
   "pdf_page_count": 8,
@@ -172,7 +172,10 @@
       "extra": {
         "overlap_note": "Same patient as jp_abo_1979_eurjpediatr and jp_hara_1981_microbiolimmunol; shared person_cluster_id jp_sapporo_1974_kw_agamma"
       },
-      "notes": "Flagged non-primary to prevent double-counting Abo 1979; contributes secretory IgA treatment date/dose and 18-V antigenic shift."
+      "notes": "Flagged non-primary to prevent double-counting Abo 1979; contributes secretory IgA treatment date/dose and 18-V antigenic shift.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 2.88
     },
     {
       "case_id": "jp_yoneyama_1982_strain12_hokkaido72_1",
@@ -193,7 +196,9 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.47-48,Table 1 (PDF pp.2-3)",
-      "notes": "Original code format: place-year-isolate number (Hokkaido, 1972, isolate 1)."
+      "notes": "Original code format: place-year-isolate number (Hokkaido, 1972, isolate 1).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "jp_yoneyama_1982_strain20_osaka80_1",
@@ -214,7 +219,9 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.47-48,Table 1 (PDF pp.2-3)",
-      "notes": "Original code: Osaka, 1980, isolate 1."
+      "notes": "Original code: Osaka, 1980, isolate 1.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "jp_yoneyama_1982_strain26_toyama77_2",
@@ -235,7 +242,9 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.47-48,Table 1 (PDF pp.2-3)",
-      "notes": "Healthy vaccinee comparator; original code Toyama, 1977, isolate 2."
+      "notes": "Healthy vaccinee comparator; original code Toyama, 1977, isolate 2.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "jp_yoneyama_1982_strain27_akita79_1",
@@ -256,7 +265,9 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.47-48,Table 1 (PDF pp.2-3)",
-      "notes": "Healthy vaccinee comparator; original code Akita, 1979, isolate 1."
+      "notes": "Healthy vaccinee comparator; original code Akita, 1979, isolate 1.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "animal_and_molecular_phenotypes": [

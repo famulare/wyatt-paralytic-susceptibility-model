@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "tw_cdc_1982",
   "pdf_sha256": "a60a8e68b835d16ca3a97b7c4dd815fe53a63d082ff7ae256da260c25db7d6b4",
   "pdf_page_count": 12,
@@ -44,7 +44,10 @@
       "cases_n": 388,
       "extra": {
         "superseded_or_overlap_with": "kim_farley_1984_taiwan_lancet"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "tw_cdc82_nat",
@@ -63,7 +66,12 @@
         "superseded_or_overlap_with": "kim_farley_1984_taiwan_lancet"
       },
       "parent_obs_id": "tw_cdc82_nat_early",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "tw_cdc82_nat",
@@ -82,7 +90,12 @@
         "superseded_or_overlap_with": "kim_farley_1984_taiwan_lancet"
       },
       "parent_obs_id": "tw_cdc82_nat_early",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "tw_cdc82_nat",
@@ -103,7 +116,10 @@
       "dose_stratum": "0",
       "notes": "Among 71% with known vaccination status.",
       "parent_obs_id": "tw_cdc82_nat_early",
-      "partition_axis": "dose_known_history"
+      "partition_axis": "dose_known_history",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "tw_cdc82_nat",
@@ -124,7 +140,10 @@
       "dose_stratum": "1–2",
       "notes": "Among 71% with known vaccination status.",
       "parent_obs_id": "tw_cdc82_nat_early",
-      "partition_axis": "dose_known_history"
+      "partition_axis": "dose_known_history",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "tw_cdc82_nat",
@@ -145,7 +164,10 @@
       "dose_stratum": "≥3",
       "notes": "Among 71% with known vaccination status.",
       "parent_obs_id": "tw_cdc82_nat_early",
-      "partition_axis": "dose_known_history"
+      "partition_axis": "dose_known_history",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -163,7 +185,9 @@
       "is_primary_extract": "TRUE",
       "row_granularity": "atomic_stratum",
       "value_provenance": "printed_verbatim",
-      "notes": "29 isolates from 48 patients tested. Specimen site unspecified. Numerator counts viruses, not distinct patients."
+      "notes": "29 isolates from 48 patients tested. Specimen site unspecified. Numerator counts viruses, not distinct patients.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "source_discrepancies": [

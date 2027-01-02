@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jp_iasr_2016_2023_polio",
   "pdf_sha256": "4ec89021c06705b3d42d22c5693d46723649acea29266bf09fa1ecf679480c1b",
   "pdf_page_count": 44,
@@ -242,7 +242,10 @@
         "diagnosis_year": 2013,
         "classification": "VAPP"
       },
-      "vapp_exposure_class": "community_or_unknown"
+      "vapp_exposure_class": "community_or_unknown",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_national",
@@ -262,7 +265,9 @@
       "extra": {
         "window": "After the 2013 diagnosis through publication",
         "notifications": "All confirmed polio"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_afp",
@@ -371,7 +376,12 @@
         "no_pathogen_pct": 44,
         "unknown_pathogen_pct": 76,
         "four_specimen_pct_among_lab_info": 36
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_afp",
@@ -467,7 +477,12 @@
           "abnormal_spinal_imaging": 30,
           "pathogen_detected": 26
         }
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_afp",
@@ -563,7 +578,12 @@
           "abnormal_spinal_imaging": 30,
           "pathogen_detected": 21
         }
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_afp",
@@ -595,7 +615,11 @@
         }
       },
       "parent_obs_id": "jp_iasr_2016_2023_polio_c3",
-      "partition_axis": "diagnosis_year"
+      "partition_axis": "diagnosis_year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_afp",
@@ -627,7 +651,11 @@
         }
       },
       "parent_obs_id": "jp_iasr_2016_2023_polio_c3",
-      "partition_axis": "diagnosis_year"
+      "partition_axis": "diagnosis_year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_afp",
@@ -659,7 +687,11 @@
         }
       },
       "parent_obs_id": "jp_iasr_2016_2023_polio_c3",
-      "partition_axis": "diagnosis_year"
+      "partition_axis": "diagnosis_year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_afp",
@@ -691,7 +723,11 @@
         }
       },
       "parent_obs_id": "jp_iasr_2016_2023_polio_c3",
-      "partition_axis": "diagnosis_year"
+      "partition_axis": "diagnosis_year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_afp",
@@ -723,7 +759,11 @@
         }
       },
       "parent_obs_id": "jp_iasr_2016_2023_polio_c3",
-      "partition_axis": "diagnosis_year"
+      "partition_axis": "diagnosis_year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_afp",
@@ -755,7 +795,11 @@
         }
       },
       "parent_obs_id": "jp_iasr_2016_2023_polio_c3",
-      "partition_axis": "diagnosis_year"
+      "partition_axis": "diagnosis_year",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_afp2015",
@@ -776,7 +820,8 @@
         "wheezing": 4,
         "ev_d68": 4,
         "both": 1
-      }
+      },
+      "time_basis": "year"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -797,7 +842,9 @@
         "country_counts": {
           "DOM_HTI": 12
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -819,7 +866,9 @@
           "PHL": 3,
           "DOM_HTI": 9
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -838,7 +887,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -857,7 +908,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -878,7 +931,9 @@
         "country_counts": {
           "CHN": 2
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -899,7 +954,9 @@
         "country_counts": {
           "IDN": 46
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -920,7 +977,9 @@
         "country_counts": {
           "MMR": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -941,7 +1000,9 @@
         "country_counts": {
           "MMR": 4
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -960,7 +1021,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -979,7 +1042,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -998,7 +1063,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1019,7 +1086,9 @@
         "country_counts": {
           "MOZ": 2
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1038,7 +1107,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1057,7 +1128,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1078,7 +1151,9 @@
         "country_counts": {
           "MDG": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1101,7 +1176,9 @@
           "MDG": 10,
           "UKR": 2
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1120,7 +1197,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1141,7 +1220,9 @@
         "country_counts": {
           "MDG": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1162,7 +1243,9 @@
         "country_counts": {
           "MDG": 4
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1181,7 +1264,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1200,7 +1285,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1222,7 +1309,9 @@
           "NGA": 3,
           "MDG": 3
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1244,7 +1333,9 @@
           "NGA": 22,
           "NER": 2
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1265,7 +1356,9 @@
         "country_counts": {
           "NGA": 71
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1289,7 +1382,9 @@
           "COD": 13,
           "ETH": 3
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1315,7 +1410,9 @@
           "IND": 15,
           "ETH": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1342,7 +1439,9 @@
           "COD": 18,
           "IND": 2
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1368,7 +1467,9 @@
           "COD": 11,
           "YEM": 9
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1396,7 +1497,9 @@
           "COD": 17,
           "CHN": 2
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1423,7 +1526,9 @@
           "AFG": 3,
           "SOM": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1447,7 +1552,9 @@
           "PAK": 22,
           "SSD": 2
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1471,7 +1578,9 @@
           "NGA": 1,
           "PAK": 2
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1490,7 +1599,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1509,7 +1620,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1528,7 +1641,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1547,7 +1662,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1566,7 +1683,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1587,7 +1706,9 @@
         "country_counts": {
           "KHM": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1608,7 +1729,9 @@
         "country_counts": {
           "KHM": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1627,7 +1750,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1646,7 +1771,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1667,7 +1794,9 @@
         "country_counts": {
           "ETH": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1688,7 +1817,9 @@
         "country_counts": {
           "ETH": 5
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1707,7 +1838,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1728,7 +1861,9 @@
         "country_counts": {
           "YEM": 3
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1749,7 +1884,9 @@
         "country_counts": {
           "YEM": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1768,7 +1905,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1787,7 +1926,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1808,7 +1949,9 @@
         "country_counts": {
           "LAO": 3
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1827,7 +1970,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1849,7 +1994,9 @@
           "IDN": 1,
           "PNG": 26
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1872,7 +2019,9 @@
           "PHL": 2,
           "MYS": 3
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1896,7 +2045,9 @@
           "MOZ": 1,
           "YEM": 31
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1918,7 +2069,9 @@
           "MDG": 13,
           "YEM": 3
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1943,7 +2096,9 @@
           "MWI": 4,
           "COG": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1965,7 +2120,9 @@
           "NGA": 1,
           "PAK": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -1987,7 +2144,9 @@
           "COD": 22,
           "SYR": 74
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2012,7 +2171,9 @@
           "MOZ": 1,
           "SOM": 6
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2047,7 +2208,9 @@
           "CHN": 1,
           "PHL": 12
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2091,7 +2254,9 @@
           "AFG": 308,
           "TJK": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2133,7 +2298,9 @@
           "YEM": 66,
           "UKR": 2
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2173,7 +2340,9 @@
           "USA": 1,
           "IDN": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2192,7 +2361,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2211,7 +2382,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2232,7 +2405,9 @@
         "country_counts": {
           "SOM": 7
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2251,7 +2426,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2270,7 +2447,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2289,7 +2468,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Worldwide"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2310,7 +2491,9 @@
         "country_counts": {
           "ISR": 1
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2360,7 +2543,9 @@
         "nonendemic": 309,
         "affected_countries": 16,
         "endemic_countries": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2380,7 +2565,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2400,7 +2587,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2450,7 +2639,9 @@
         "nonendemic": 6,
         "affected_countries": 5,
         "endemic_countries": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2470,7 +2661,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2490,7 +2683,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2540,7 +2735,9 @@
         "nonendemic": 256,
         "affected_countries": 8,
         "endemic_countries": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2560,7 +2757,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2580,7 +2779,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2630,7 +2831,9 @@
         "nonendemic": 19,
         "affected_countries": 9,
         "endemic_countries": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2650,7 +2853,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2670,7 +2875,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2720,7 +2927,9 @@
         "nonendemic": 0,
         "affected_countries": 2,
         "endemic_countries": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2740,7 +2949,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2760,7 +2971,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2810,7 +3023,9 @@
         "nonendemic": 0,
         "affected_countries": 0,
         "endemic_countries": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2830,7 +3045,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2850,7 +3067,9 @@
       "extra": {
         "strain": "WPV",
         "as_of": "2016-01-19"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2871,7 +3090,9 @@
         "country": "PAK",
         "strain": "WPV1",
         "wpv1_other_sources": 84
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2892,7 +3113,9 @@
         "country": "PAK",
         "strain": "WPV1",
         "wpv1_other_sources": 62
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2913,7 +3136,9 @@
         "country": "PAK",
         "strain": "WPV1",
         "wpv1_other_sources": 110
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2934,7 +3159,9 @@
         "country": "PAK",
         "strain": "WPV1",
         "wpv1_other_sources": 141
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2955,7 +3182,9 @@
         "country": "PAK",
         "strain": "WPV1",
         "wpv1_other_sources": 405
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2976,7 +3205,9 @@
         "country": "PAK",
         "strain": "WPV1",
         "wpv1_other_sources": 455
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -2997,7 +3228,9 @@
         "country": "PAK",
         "strain": "WPV1",
         "wpv1_other_sources": 65
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3018,7 +3251,9 @@
         "country": "PAK",
         "strain": "WPV1",
         "wpv1_other_sources": 41
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3039,7 +3274,9 @@
         "country": "AFG",
         "strain": "WPV1",
         "wpv1_other_sources": 20
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3060,7 +3297,9 @@
         "country": "AFG",
         "strain": "WPV1",
         "wpv1_other_sources": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3081,7 +3320,9 @@
         "country": "AFG",
         "strain": "WPV1",
         "wpv1_other_sources": 42
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3102,7 +3343,9 @@
         "country": "AFG",
         "strain": "WPV1",
         "wpv1_other_sources": 83
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3123,7 +3366,9 @@
         "country": "AFG",
         "strain": "WPV1",
         "wpv1_other_sources": 60
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3144,7 +3389,9 @@
         "country": "AFG",
         "strain": "WPV1",
         "wpv1_other_sources": 49
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3165,7 +3412,9 @@
         "country": "AFG",
         "strain": "WPV1",
         "wpv1_other_sources": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3186,7 +3435,9 @@
         "country": "AFG",
         "strain": "WPV1",
         "wpv1_other_sources": 22
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3206,7 +3457,9 @@
       "extra": {
         "country": "NGA",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3227,7 +3480,9 @@
         "country": "NGA",
         "strain": "WPV1",
         "wpv1_other_sources": 14
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3247,7 +3502,9 @@
       "extra": {
         "country": "NGA",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3267,7 +3524,9 @@
       "extra": {
         "country": "NGA",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3287,7 +3546,9 @@
       "extra": {
         "country": "NGA",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3307,7 +3568,9 @@
       "extra": {
         "country": "NGA",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3327,7 +3590,9 @@
       "extra": {
         "country": "NGA",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3347,7 +3612,9 @@
       "extra": {
         "country": "NGA",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3367,7 +3634,9 @@
       "extra": {
         "country": "MOZ",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3387,7 +3656,9 @@
       "extra": {
         "country": "MOZ",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3407,7 +3678,9 @@
       "extra": {
         "country": "MOZ",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3427,7 +3700,9 @@
       "extra": {
         "country": "MOZ",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3447,7 +3722,9 @@
       "extra": {
         "country": "MOZ",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3467,7 +3744,9 @@
       "extra": {
         "country": "MOZ",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3487,7 +3766,9 @@
       "extra": {
         "country": "MWI",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3507,7 +3788,9 @@
       "extra": {
         "country": "MWI",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3527,7 +3810,9 @@
       "extra": {
         "country": "MWI",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3547,7 +3832,9 @@
       "extra": {
         "country": "MWI",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3567,7 +3854,9 @@
       "extra": {
         "country": "MWI",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3587,7 +3876,9 @@
       "extra": {
         "country": "MWI",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3607,7 +3898,9 @@
       "extra": {
         "country": "IRN",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3627,7 +3920,9 @@
       "extra": {
         "country": "IRN",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3648,7 +3943,9 @@
         "country": "IRN",
         "strain": "WPV1",
         "wpv1_other_sources": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3668,7 +3965,9 @@
       "extra": {
         "country": "IRN",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3688,7 +3987,9 @@
       "extra": {
         "country": "IRN",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3708,7 +4009,9 @@
       "extra": {
         "country": "IRN",
         "strain": "WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3727,7 +4030,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Global WPV1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3746,7 +4051,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Global circulating VDPV"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3766,7 +4073,9 @@
       "extra": {
         "country": "PAK",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3786,7 +4095,9 @@
       "extra": {
         "country": "MOZ",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3806,7 +4117,9 @@
       "extra": {
         "country": "AFG",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3826,7 +4139,9 @@
       "extra": {
         "country": "COD",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3846,7 +4161,9 @@
       "extra": {
         "country": "MOZ",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3866,7 +4183,9 @@
       "extra": {
         "country": "MDG",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3886,7 +4205,9 @@
       "extra": {
         "country": "MWI",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3906,7 +4227,9 @@
       "extra": {
         "country": "COG",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3926,7 +4249,9 @@
       "extra": {
         "country": "COD",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3946,7 +4271,9 @@
       "extra": {
         "country": "YEM",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3966,7 +4293,9 @@
       "extra": {
         "country": "TCD",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -3986,7 +4315,9 @@
       "extra": {
         "country": "NGA",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4006,7 +4337,9 @@
       "extra": {
         "country": "BEN",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4026,7 +4359,9 @@
       "extra": {
         "country": "CAF",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4046,7 +4381,9 @@
       "extra": {
         "country": "NER",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4066,7 +4403,9 @@
       "extra": {
         "country": "IDN",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4086,7 +4425,9 @@
       "extra": {
         "country": "SOM",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4106,7 +4447,9 @@
       "extra": {
         "country": "CMR",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4126,7 +4469,9 @@
       "extra": {
         "country": "GHA",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4146,7 +4491,9 @@
       "extra": {
         "country": "DZA",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4166,7 +4513,9 @@
       "extra": {
         "country": "MLI",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4186,7 +4535,9 @@
       "extra": {
         "country": "CIV",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4206,7 +4557,9 @@
       "extra": {
         "country": "ISR",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4226,7 +4579,9 @@
       "extra": {
         "country": "BDI",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4246,7 +4601,9 @@
       "extra": {
         "country": "SDN",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4266,7 +4623,9 @@
       "extra": {
         "country": "TGO",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4286,7 +4645,9 @@
       "extra": {
         "country": "USA",
         "window": "May 2022 to 23 May 2023"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4305,7 +4666,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "region": "Western Pacific"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4324,7 +4687,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "region": "Western Pacific"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4345,7 +4710,9 @@
         "country": "PHL",
         "detections": 3,
         "nt_changes": "28"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4366,7 +4733,9 @@
         "country": "CHN",
         "detections": 6,
         "nt_changes": "9-11"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4387,7 +4756,9 @@
         "country": "KHM",
         "detections": 2,
         "nt_changes": "17-22"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4408,7 +4779,9 @@
         "country": "CHN",
         "detections": 8,
         "nt_changes": "13-20"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4429,7 +4802,9 @@
         "country": "CHN",
         "detections": 3,
         "nt_changes": "5-6"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4450,7 +4825,9 @@
         "country": "CHN",
         "detections": 4,
         "nt_changes": "8-11"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4471,7 +4848,9 @@
         "country": "LAO",
         "detections": 36,
         "nt_changes": "21-35"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4492,7 +4871,9 @@
         "country": "PNG",
         "detections": 41,
         "nt_changes": "13-24"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4513,7 +4894,9 @@
         "country": "CHN",
         "detections": 5,
         "nt_changes": "13-33"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4534,7 +4917,9 @@
         "country": "PHL",
         "detections": 17,
         "nt_changes": "30-40"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4555,7 +4940,9 @@
         "country": "MYS",
         "detections": 14,
         "nt_changes": "31-37"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4576,7 +4963,9 @@
         "country": "PHL",
         "detections": 43,
         "nt_changes": "61-72"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4602,7 +4991,9 @@
           4
         ],
         "district_opv3_pct_2009_2014": "40–66"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4625,7 +5016,9 @@
         "wpv_confirmed": 21,
         "opv_rounds": 5,
         "doses": 43000000
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4687,7 +5080,9 @@
       "extra": {
         "country": "ISR",
         "window": "Feb 2013–March 2014"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4706,7 +5101,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "country": "GBR"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4780,7 +5177,9 @@
       "extra": {
         "endemic_countries": 125,
         "scope": "Global estimate, also described as at least 350000 on p. 25"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4800,7 +5199,9 @@
       "extra": {
         "endemic_countries": 7,
         "scope": "Global"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4819,7 +5220,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "scope": "Global map as of 19 January 2016. Also p. 23."
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4840,7 +5243,9 @@
         "country": "CHN",
         "window": "Oct 2011 to Feb 2012, Aba, Sichuan",
         "response": "Three rounds under 15 in Aba and two under five in surrounding areas."
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -4859,7 +5264,9 @@
       "denominator_type": "case_only_no_denom",
       "extra": {
         "window": "December 2014 through June 2015, WHO review as published in 2015, superseded by p. 9."
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_serology": [
@@ -4882,7 +5289,12 @@
       "age_min_yr": 0,
       "age_max_yr": 1,
       "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2.",
-      "subcohort_label": "fy2011_2012_pre_sipv"
+      "subcohort_label": "fy2011_2012_pre_sipv",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_sero11",
@@ -4903,7 +5315,12 @@
       "age_min_yr": 0,
       "age_max_yr": 1,
       "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2.",
-      "subcohort_label": "fy2011_2012_pre_sipv"
+      "subcohort_label": "fy2011_2012_pre_sipv",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_sero11",
@@ -4924,7 +5341,12 @@
       "age_min_yr": 0,
       "age_max_yr": 1,
       "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2.",
-      "subcohort_label": "fy2011_2012_pre_sipv"
+      "subcohort_label": "fy2011_2012_pre_sipv",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_sero11",
@@ -4945,7 +5367,12 @@
       "age_min_yr": 0,
       "age_max_yr": 1,
       "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2.",
-      "subcohort_label": "fy2013_2014_post_sipv"
+      "subcohort_label": "fy2013_2014_post_sipv",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_sero11",
@@ -4966,7 +5393,12 @@
       "age_min_yr": 0,
       "age_max_yr": 1,
       "notes": "Pooled fiscal years. Overlaps single-age points in Fig. 2.",
-      "subcohort_label": "fy2013_2014_post_sipv"
+      "subcohort_label": "fy2013_2014_post_sipv",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -4989,7 +5421,9 @@
         "fiscal_year": 2013,
         "program_labs": 8,
         "research_labs": 5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_national",
@@ -5018,7 +5452,9 @@
         "site": "Q, Kyushu",
         "sampling": "Monthly with varying observation intervals"
       },
-      "n_tested": 19
+      "n_tested": 19,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5040,7 +5476,9 @@
           "LAO": 4
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5060,7 +5498,9 @@
       "extra": {
         "scope": "Worldwide",
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5082,7 +5522,9 @@
           "PNG": 8
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5106,7 +5548,9 @@
           "PHL": 1
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5128,7 +5572,9 @@
           "MYS": 1
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5150,7 +5596,9 @@
           "MDG": 25
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5175,7 +5623,9 @@
           "MWI": 1
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5195,7 +5645,9 @@
       "extra": {
         "scope": "Worldwide",
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5215,7 +5667,9 @@
       "extra": {
         "scope": "Worldwide",
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5237,7 +5691,9 @@
           "PNG": 7
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5260,7 +5716,9 @@
           "MYS": 12
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5282,7 +5740,9 @@
           "MYS": 9
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5304,7 +5764,9 @@
           "MDG": 31
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5326,7 +5788,9 @@
           "MDG": 106
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5349,7 +5813,9 @@
           "SYR": 1
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5372,7 +5838,9 @@
           "SYR": 66
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5398,7 +5866,9 @@
           "SOM": 3
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5433,7 +5903,9 @@
           "PHL": 7
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5476,7 +5948,9 @@
           "KEN": 1
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5513,7 +5987,9 @@
           "MRT": 4
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5544,7 +6020,9 @@
           "IDN": 3
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5567,7 +6045,9 @@
           "PAK": 4
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5590,7 +6070,9 @@
           "SOM": 2
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5614,7 +6096,9 @@
           "KEN": 1
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5646,7 +6130,9 @@
           "MYS": 3
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5692,7 +6178,9 @@
           "IRN": 3
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5737,7 +6225,9 @@
           "DJI": 7
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5781,7 +6271,9 @@
           "GBR": 6
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5801,7 +6293,9 @@
       "extra": {
         "scope": "Worldwide",
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5821,7 +6315,9 @@
       "extra": {
         "scope": "Worldwide",
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5843,7 +6339,9 @@
           "SOM": 2
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5863,7 +6361,9 @@
       "extra": {
         "scope": "Worldwide",
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5885,7 +6385,9 @@
           "CHN": 1
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5905,7 +6407,9 @@
       "extra": {
         "scope": "Worldwide",
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5927,7 +6431,9 @@
           "ISR": 3
         },
         "source": "Contacts, asymptomatic people or nearby residents"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5947,7 +6453,9 @@
       "extra": {
         "scope": "Worldwide",
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5967,7 +6475,9 @@
       "extra": {
         "scope": "Worldwide",
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -5989,7 +6499,9 @@
           "SOM": 11
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6009,7 +6521,9 @@
       "extra": {
         "scope": "Worldwide",
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6031,7 +6545,9 @@
           "ISR": 1
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6055,7 +6571,9 @@
           "PSE": 7
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6078,7 +6596,9 @@
           "PSE": 9
         },
         "source": "Environment"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6100,7 +6620,9 @@
         "detections": 6,
         "nt_changes": "9-11",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6122,7 +6644,9 @@
         "detections": 8,
         "nt_changes": "13-20",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6144,7 +6668,9 @@
         "detections": 3,
         "nt_changes": "5-6",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6166,7 +6692,9 @@
         "detections": 4,
         "nt_changes": "8-11",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6188,7 +6716,9 @@
         "detections": 36,
         "nt_changes": "21-35",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6210,7 +6740,9 @@
         "detections": 41,
         "nt_changes": "13-24",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6231,7 +6763,9 @@
         "country": "PNG",
         "detections": 41,
         "nt_changes": "13-24"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6253,7 +6787,9 @@
         "detections": 5,
         "nt_changes": "13-33",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6274,7 +6810,9 @@
         "country": "CHN",
         "detections": 5,
         "nt_changes": "13-33"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6296,7 +6834,9 @@
         "detections": 17,
         "nt_changes": "30-40",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6317,7 +6857,9 @@
         "country": "PHL",
         "detections": 17,
         "nt_changes": "30-40"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6339,7 +6881,9 @@
         "detections": 14,
         "nt_changes": "31-37",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6360,7 +6904,9 @@
         "country": "MYS",
         "detections": 14,
         "nt_changes": "31-37"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6382,7 +6928,9 @@
         "detections": 43,
         "nt_changes": "61-72",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6403,7 +6951,9 @@
         "country": "PHL",
         "detections": 43,
         "nt_changes": "61-72"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6424,7 +6974,9 @@
         "country": "MYS",
         "detections": 8,
         "nt_changes": "60-69"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6446,7 +6998,9 @@
         "detections": 2,
         "nt_changes": "16-18",
         "source": "Other human"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6467,7 +7021,9 @@
         "country": "CHN",
         "detections": 2,
         "nt_changes": "16-18"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6489,7 +7045,9 @@
         "approx_stools": 220,
         "as_of": "2016-01-17",
         "source": "AFP and contacts"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6510,7 +7068,9 @@
         "country": "LAO",
         "source": "contacts",
         "ages": "4 months to 35 years, median 8"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6532,7 +7092,9 @@
         "wpv_total": 48,
         "afp": 21,
         "source": "Asymptomatic people (p. 29)"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6553,7 +7115,9 @@
         "country": "ISR",
         "unit": "WPV isolates",
         "ipv_pct_min": 95
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "jp_iasr_2016_2023_polio_world",
@@ -6573,7 +7137,9 @@
       "extra": {
         "country": "PHL",
         "source": "Contact"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "digitized_figure_points": [
@@ -19255,7 +19821,9 @@
         "obs_year_end": 2012
       },
       "vapp_exposure_class": "community_or_unknown",
-      "notes": "Onset 2012, diagnosed 2013."
+      "notes": "Onset 2012, diagnosed 2013.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "jp_iasr_2016_2023_polio_case2",
@@ -19302,7 +19870,10 @@
       },
       "residual_outcome": "Died",
       "age_yr": 4,
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     },
     {
       "case_id": "jp_iasr_2016_2023_polio_case5",
@@ -19319,7 +19890,10 @@
       },
       "residual_outcome": "Died",
       "age_yr": 8,
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8
     },
     {
       "case_id": "jp_iasr_2016_2023_polio_case6",
@@ -19335,7 +19909,10 @@
         "obs_year_end": 2015
       },
       "age_yr": 14,
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 14
     },
     {
       "case_id": "jp_iasr_2016_2023_polio_case7",
@@ -19351,7 +19928,10 @@
         "obs_year_end": 2015
       },
       "age_yr": 15,
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "case_id": "jp_iasr_2016_2023_polio_case8",
@@ -19367,7 +19947,10 @@
         "obs_year_end": 2015
       },
       "age_yr": 40,
-      "isolated_serotype": "cVDPV1"
+      "isolated_serotype": "cVDPV1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 40
     },
     {
       "case_id": "jp_iasr_2016_2023_polio_case9",
@@ -19384,7 +19967,10 @@
       },
       "age_yr": 2,
       "isolated_serotype": "PV1",
-      "sex_stratum": "female"
+      "sex_stratum": "female",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "jp_iasr_2016_2023_polio_case10",
@@ -19400,7 +19986,10 @@
         "obs_year_end": 2007
       },
       "age_yr": 22,
-      "isolated_serotype": "PV1"
+      "isolated_serotype": "PV1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 22
     },
     {
       "case_id": "jp_iasr_2016_2023_polio_case11",
@@ -19417,7 +20006,10 @@
       },
       "age_yr": 3,
       "vaccine_history": "Unvaccinated",
-      "isolated_serotype": "cVDPV3"
+      "isolated_serotype": "cVDPV3",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "jp_iasr_2016_2023_polio_case12",

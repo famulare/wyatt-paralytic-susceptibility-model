@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_BIELLIK_1992",
   "pdf_sha256": "33863b662b6c96e5e26dc537ae3d242797163ddb09b0a533a8167ff66ac6442e",
   "pdf_page_count": 6,
@@ -206,7 +206,9 @@
       "age_label_raw": "All ages",
       "sex_stratum": "all",
       "serotype_stratum": "all_PV_untyped",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "BR_BIELLIK_1992_y1987",
@@ -232,7 +234,9 @@
           "cases_n": 530,
           "value_provenance": "printed_verbatim"
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "BR_BIELLIK_1992_confirm1987",
@@ -250,7 +254,10 @@
       "denominator_type": "case_only_no_denom",
       "obs_year_start": 1987,
       "obs_year_end": 1987,
-      "notes": "Broad programme criteria before 1990 See BR_BIELLIK_1992_y1987 for corresponding AFP denominator and discarded reports."
+      "notes": "Broad programme criteria before 1990 See BR_BIELLIK_1992_y1987 for corresponding AFP denominator and discarded reports.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "BR_BIELLIK_1992_y1988",
@@ -276,7 +283,9 @@
           "cases_n": 790,
           "value_provenance": "printed_verbatim"
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "BR_BIELLIK_1992_confirm1988",
@@ -294,7 +303,10 @@
       "denominator_type": "case_only_no_denom",
       "obs_year_start": 1988,
       "obs_year_end": 1988,
-      "notes": "Broad programme criteria before 1990 See BR_BIELLIK_1992_y1988 for corresponding AFP denominator and discarded reports."
+      "notes": "Broad programme criteria before 1990 See BR_BIELLIK_1992_y1988 for corresponding AFP denominator and discarded reports.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "BR_BIELLIK_1992_wild",
@@ -390,7 +402,10 @@
           "Final increased reflexes absent": 97.1,
           "Final unaltered sensitivity": 94.9
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "BR_BIELLIK_1992_sequelae",
@@ -486,7 +501,10 @@
           "Final increased reflexes absent": 93.8,
           "Final unaltered sensitivity": 89.5
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "BR_BIELLIK_1992_absent_or_unknown",
@@ -582,7 +600,10 @@
           "Final increased reflexes absent": 100,
           "Final unaltered sensitivity": 100
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "BR_BIELLIK_1992_contact",
@@ -678,7 +699,10 @@
           "Final increased reflexes absent": 100,
           "Final unaltered sensitivity": 100
         }
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "BR_BIELLIK_1992_comparison",
@@ -705,7 +729,12 @@
           "cases_n": 472,
           "value_provenance": "printed_verbatim"
         }
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "BR_BIELLIK_1992_selected0",
@@ -724,7 +753,12 @@
       "age_max_yr": 9,
       "notes": "Restricted diagnostic comparison, complete specimens and timely investigation. See BR_BIELLIK_1992_comparison for corresponding AFP denominator and discarded reports.",
       "parent_obs_id": "BR_BIELLIK_1992_comparison",
-      "partition_axis": "reference_status"
+      "partition_axis": "reference_status",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     }
   ],
   "human_serology": [
@@ -741,7 +775,10 @@
       "serotype_tested": "any_PV",
       "timing_relative_to_outbreak": "paired_conversion",
       "reported_pct": 29.2,
-      "sampling_design_note": "All reference positives including contact isolation. Percentages exclude missing values by item. Tested denominator unspecified."
+      "sampling_design_note": "All reference positives including contact isolation. Percentages exclude missing values by item. Tested denominator unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "sero_id": "BR_BIELLIK_1992_sequelae",
@@ -756,7 +793,10 @@
       "serotype_tested": "any_PV",
       "timing_relative_to_outbreak": "paired_conversion",
       "reported_pct": 37.9,
-      "sampling_design_note": "Patient isolation, sequelae at 60 days. Percentages exclude missing values by item. Tested denominator unspecified."
+      "sampling_design_note": "Patient isolation, sequelae at 60 days. Percentages exclude missing values by item. Tested denominator unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "sero_id": "BR_BIELLIK_1992_absent_or_unknown",
@@ -771,7 +811,10 @@
       "serotype_tested": "any_PV",
       "timing_relative_to_outbreak": "paired_conversion",
       "reported_pct": 17.6,
-      "sampling_design_note": "Patient isolation, sequelae absent or unknown. Percentages exclude missing values by item. Tested denominator unspecified."
+      "sampling_design_note": "Patient isolation, sequelae absent or unknown. Percentages exclude missing values by item. Tested denominator unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "sero_id": "BR_BIELLIK_1992_contact",
@@ -786,7 +829,10 @@
       "serotype_tested": "any_PV",
       "timing_relative_to_outbreak": "paired_conversion",
       "reported_pct": 0,
-      "sampling_design_note": "Isolation in contact(s). Percentages exclude missing values by item. Tested denominator unspecified."
+      "sampling_design_note": "Isolation in contact(s). Percentages exclude missing values by item. Tested denominator unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "source_discrepancies": [
@@ -845,7 +891,9 @@
         "one_to_two_pct": 16.9,
         "three_or_more_pct": 45.8
       },
-      "notes": "Missing observations excluded. No dose counts inferred."
+      "notes": "Missing observations excluded. No dose counts inferred.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ]
 }

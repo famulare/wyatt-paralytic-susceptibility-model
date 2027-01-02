@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "kinnunen_1986_finland_pv3",
   "pdf_sha256": "e24d481dbf7efe474ab7cd4ec5a2d7da70ff3761525e8da52f7142d8d2d7da4c",
   "pdf_page_count": 2,
@@ -110,7 +110,12 @@
       "case_share_pct": 100,
       "is_primary_extract": "TRUE",
       "locator": "p.190",
-      "notes": "All 10 CNS cases (3 females, 7 males) in Finland 1984-1985 WPV3 outbreak. Non-canonical summary; canonical Finland 1984-85 counts live in hovi_1986_finland_lancet."
+      "notes": "All 10 CNS cases (3 females, 7 males) in Finland 1984-1985 WPV3 outbreak. Non-canonical summary; canonical Finland 1984-85 counts live in hovi_1986_finland_lancet.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 49,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "fi_8485_paralytic",
@@ -136,7 +141,8 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.190",
-      "notes": "9 sporadic paralytic poliomyelitis cases caused by PV3. Non-canonical summary; canonical Finland 1984-85 counts live in hovi_1986_finland_lancet."
+      "notes": "9 sporadic paralytic poliomyelitis cases caused by PV3. Non-canonical summary; canonical Finland 1984-85 counts live in hovi_1986_finland_lancet.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "fi_8485_meningitis",
@@ -162,7 +168,8 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.190",
-      "notes": "1 case of aseptic meningitis; authors note unexceptionally high paralytic-to-nonparalytic ratio. Non-canonical summary; canonical Finland 1984-85 counts live in hovi_1986_finland_lancet."
+      "notes": "1 case of aseptic meningitis; authors note unexceptionally high paralytic-to-nonparalytic ratio. Non-canonical summary; canonical Finland 1984-85 counts live in hovi_1986_finland_lancet.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "fi_8485_sex_female",
@@ -188,7 +195,8 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.190",
-      "notes": "3 females among 10 CNS cases."
+      "notes": "3 females among 10 CNS cases.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "fi_8485_sex_male",
@@ -214,7 +222,8 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.190",
-      "notes": "7 males among 10 CNS cases."
+      "notes": "7 males among 10 CNS cases.",
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [],
@@ -390,7 +399,9 @@
         "pct_shared": 56.25,
         "pct_not_shared": 43.75
       },
-      "notes": "Recounted from Fig. 1 parental haplotypes: Fam 1 (4 paralyzed [ac,bc,ad,bc] vs 1 healthy [ac]) = 2+1+1+1 = 5/8 shared; Fam 2 (2 paralyzed [ac,bd] vs 2 healthy [ad,ac]) = 1+2+1+0 = 4/8 shared; total = 9/16 shared (56.3%), 7/16 not shared (43.8%). Note Fam 2 paralyzed child 3 prints DR1 on A2,B15 haplotype (blank DR on healthy child 2 A2,B15); treating DR1 as distinct does not alter A/B parental haplotype identity d vs c."
+      "notes": "Recounted from Fig. 1 parental haplotypes: Fam 1 (4 paralyzed [ac,bc,ad,bc] vs 1 healthy [ac]) = 2+1+1+1 = 5/8 shared; Fam 2 (2 paralyzed [ac,bd] vs 2 healthy [ad,ac]) = 1+2+1+0 = 4/8 shared; total = 9/16 shared (56.3%), 7/16 not shared (43.8%). Note Fam 2 paralyzed child 3 prints DR1 on A2,B15 haplotype (blank DR on healthy child 2 A2,B15); treating DR1 as distinct does not alter A/B parental haplotype identity d vs c.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [

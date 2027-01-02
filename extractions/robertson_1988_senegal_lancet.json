@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "robertson_1988_senegal_lancet",
   "pdf_sha256": "094e2ad55de1358f00543c0c09c7196913b4ba7f713f7aceff85eb54cb3c4dcc",
   "pdf_page_count": 3,
@@ -197,7 +197,10 @@
         "period": "Feb 1986-May 1987",
         "unknown_onset_month_n": 31
       },
-      "notes": "National Senegal probable paralytic cases; crude attack rate printed as 10 per 100,000"
+      "notes": "National Senegal probable paralytic cases; crude attack rate printed as 10 per 100,000",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "rob88_kolda_total",
@@ -228,7 +231,10 @@
         "period": "Apr 1986-Feb 1987",
         "peak_month": "August 1986"
       },
-      "notes": "Confirmed paralytic cases with residual paralysis >=60 d in Kolda region (1986 est. pop 550,000)"
+      "notes": "Confirmed paralytic cases with residual paralysis >=60 d in Kolda region (1986 est. pop 550,000)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "rob88_kolda_age_lt2",
@@ -256,7 +262,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2,col.2",
       "extra": {},
-      "notes": "50 of 89 cases (56%) aged <2 yr"
+      "notes": "50 of 89 cases (56%) aged <2 yr",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "rob88_kolda_age_2_4",
@@ -284,7 +295,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2,col.2",
       "extra": {},
-      "notes": "Exact difference from printed text totals (85 aged <5 minus 50 aged <2)"
+      "notes": "Exact difference from printed text totals (85 aged <5 minus 50 aged <2)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "rob88_kolda_age_5_7",
@@ -312,7 +328,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2,col.2;p.2,Fig.3",
       "extra": {},
-      "notes": "Exact difference from printed text totals (89 total minus 85 aged <5); upper age 7 yr from Fig 3"
+      "notes": "Exact difference from printed text totals (89 total minus 85 aged <5); upper age 7 yr from Fig 3",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "rob88_kolda_age_lt5",
@@ -340,7 +361,11 @@
       "is_primary_extract": "FALSE",
       "locator": "p.2,col.2",
       "extra": {},
-      "notes": "Printed nested subwindow (85 of 89 = 96% aged <5 yr)"
+      "notes": "Printed nested subwindow (85 of 89 = 96% aged <5 yr)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5
     },
     {
       "obs_id": "rob88_kolda_male_share",

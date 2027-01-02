@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cdc_1979_1997_amish_mmwr",
   "pdf_sha256": "d07b796eadffa1856f279c9888cc1c77fd39440866d3c02c64f26d9e24727c6c",
   "pdf_page_count": 32,
@@ -70,7 +70,10 @@
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
-      "cases_n": 17
+      "cases_n": 17,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_group0",
@@ -87,7 +90,10 @@
       "notes": "Unvaccinated Amish",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_jul",
       "partition_axis": "exposure_x_endpoint",
-      "cases_n": 14
+      "cases_n": 14,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_group1",
@@ -104,7 +110,10 @@
       "notes": "Unvaccinated non-Amish, nonparalytic",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_jul",
       "partition_axis": "exposure_x_endpoint",
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_group2",
@@ -121,7 +130,10 @@
       "notes": "Amish infant, recent types 1 and 2 infection",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_jul",
       "partition_axis": "exposure_x_endpoint",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_Pennsylvania",
@@ -138,7 +150,10 @@
       "notes": "Pennsylvania",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_jul",
       "partition_axis": "geography",
-      "cases_n": 8
+      "cases_n": 8,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_Iowa",
@@ -155,7 +170,10 @@
       "notes": "Iowa",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_jul",
       "partition_axis": "geography",
-      "cases_n": 3
+      "cases_n": 3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_Wisconsin",
@@ -172,7 +190,10 @@
       "notes": "Wisconsin",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_jul",
       "partition_axis": "geography",
-      "cases_n": 3
+      "cases_n": 3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_Missouri",
@@ -189,7 +210,10 @@
       "notes": "Missouri",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_jul",
       "partition_axis": "geography",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_Canada",
@@ -206,7 +230,10 @@
       "notes": "Canada",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_jul",
       "partition_axis": "geography",
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_wild",
@@ -222,7 +249,10 @@
       "denominator_type": "case_only_no_denom",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_jul",
       "partition_axis": "typing",
-      "cases_n": 16
+      "cases_n": 16,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_may",
@@ -239,7 +269,10 @@
       "extra": {
         "suspected": 3
       },
-      "cases_n": 5
+      "cases_n": 5,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_us",
@@ -253,7 +286,10 @@
       "row_granularity": "marginal_total",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
-      "cases_n": 15
+      "cases_n": 15,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_us0",
@@ -271,7 +307,10 @@
       "notes": "Amish paralytic",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_us",
       "partition_axis": "clinical_form",
-      "cases_n": 10
+      "cases_n": 10,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_us1",
@@ -289,7 +328,10 @@
       "notes": "Amish transient paralysis",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_us",
       "partition_axis": "clinical_form",
-      "cases_n": 3
+      "cases_n": 3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_us2",
@@ -307,7 +349,10 @@
       "notes": "Mennonite nonparalytic",
       "parent_obs_id": "cdc_1979_1997_amish_mmwr_us",
       "partition_axis": "clinical_form",
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_pa",
@@ -322,7 +367,10 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "notes": "US total as of May 22, three Amish. Pennsylvania reported the additional case.",
-      "cases_n": 4
+      "cases_n": 4,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_1979_1997_amish_mmwr_mifflin",
@@ -337,7 +385,10 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "notes": "Recent Amish cases, Mifflin County.",
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "case_line_lists": [
@@ -369,7 +420,10 @@
         "onset": "1979-04-30",
         "hospitalized": "1979-05-08",
         "stool_confirmed": "1979-05-14"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 36
     },
     {
       "case_id": "cdc_1979_1997_amish_mmwr_on25",
@@ -383,7 +437,10 @@
       "sex_stratum": "female",
       "isolated_serotype": "PV1",
       "vaccine_history": "unvaccinated",
-      "notes": "Right lower limb weakness, hospitalized May 13. Brother hospitalized same day with similar illness."
+      "notes": "Right lower limb weakness, hospitalized May 13. Brother hospitalized same day with similar illness.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 25
     },
     {
       "case_id": "cdc_1979_1997_amish_mmwr_mother",
@@ -394,7 +451,9 @@
       "age_label_raw": "unknown",
       "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "PV1",
-      "sex_stratum": "female"
+      "sex_stratum": "female",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "cdc_1979_1997_amish_mmwr_sister",
@@ -405,7 +464,9 @@
       "age_label_raw": "unknown",
       "clinical_endpoint": "unaffected_control",
       "isolated_serotype": "PV1",
-      "sex_stratum": "female"
+      "sex_stratum": "female",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [
@@ -437,7 +498,9 @@
       "value_provenance": "printed_verbatim",
       "notes": "At least eight probable enteroviruses, unvaccinated Wisconsin family. No type assigned.",
       "n_tested": 20,
-      "n_positive": 8
+      "n_positive": 8,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "cdc_1979_1997_amish_mmwr_pa36stool",

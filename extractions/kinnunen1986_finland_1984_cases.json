@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "kinnunen1986_finland_1984_cases",
   "pdf_sha256": "d06c73d4bb2277f94ee844115d04af5564546346602279f5f8dffc4060b30aa1",
   "pdf_page_count": 5,
@@ -149,7 +149,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.16 (PDF p.3)",
-      "notes": "Two additional probable cases registered without adequate virological documentation (not included in Table I or Hovi canonical 10). Non-canonical."
+      "notes": "Two additional probable cases registered without adequate virological documentation (not included in Table I or Hovi canonical 10). Non-canonical.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "fi84_kin_facial_paralysis_2",
@@ -167,7 +168,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.17 (PDF p.4)",
-      "notes": "Two peripheral facial paralysis cases with PV3 isolated from stool; authors note uncertain etiological association (possible trigger). Non-canonical."
+      "notes": "Two peripheral facial paralysis cases with PV3 isolated from stool; authors note uncertain etiological association (possible trigger). Non-canonical.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "fi84_kin_region_south_5",
@@ -185,7 +187,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.17 (PDF p.4)",
-      "notes": "Unique regional breakdown of the 9 paralytic cases (5 South + 1 Middle + 3 North = 9). Non-canonical to avoid double-counting hovi_1986_finland_lancet."
+      "notes": "Unique regional breakdown of the 9 paralytic cases (5 South + 1 Middle + 3 North = 9). Non-canonical to avoid double-counting hovi_1986_finland_lancet.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "fi84_kin_region_middle_1",
@@ -203,7 +208,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.17 (PDF p.4)",
-      "notes": "Unique regional breakdown of the 9 paralytic cases (5 South + 1 Middle + 3 North = 9). Non-canonical."
+      "notes": "Unique regional breakdown of the 9 paralytic cases (5 South + 1 Middle + 3 North = 9). Non-canonical.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "fi84_kin_region_north_3",
@@ -221,7 +229,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.17 (PDF p.4)",
-      "notes": "Unique regional breakdown of the 9 paralytic cases (5 South + 1 Middle + 3 North = 9). Non-canonical."
+      "notes": "Unique regional breakdown of the 9 paralytic cases (5 South + 1 Middle + 3 North = 9). Non-canonical.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [],
@@ -250,7 +261,10 @@
         "retrospective_gbs_diagnosis": true,
         "hovi_case_id": "fi84_hovi_pt1",
         "hovi_outcome": "used walking sticks by end of 1985"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 48
     },
     {
       "case_id": "fi84_kin_case2",
@@ -274,7 +288,10 @@
         "retrospective_gbs_diagnosis": true,
         "hovi_case_id": "fi84_hovi_pt2",
         "hovi_outcome": "moderate paraparesis"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 28
     },
     {
       "case_id": "fi84_kin_case3",
@@ -297,7 +314,10 @@
         "acute_symptoms": "Meningism, tetraparesis, respiratory paralysis",
         "hovi_case_id": "fi84_hovi_pt4",
         "last_ipv_year_conflict_with_hovi": "1983 (Kinnunen) vs 1982 (Hovi)"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17
     },
     {
       "case_id": "fi84_kin_case4",
@@ -321,7 +341,10 @@
         "hovi_case_id": "fi84_hovi_pt5",
         "hovi_outcome": "recovered fully",
         "limb_mismatch_note": "Acute right arm vs 5-mo residual left leg in printed Table I"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     },
     {
       "case_id": "fi84_kin_case5",
@@ -344,7 +367,10 @@
         "acute_symptoms": "Respiratory infection, fever, paresis of right leg",
         "hovi_case_id": "fi84_hovi_pt6",
         "hovi_outcome": "moderate paraparesis"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 12
     },
     {
       "case_id": "fi84_kin_case6",
@@ -367,7 +393,10 @@
         "acute_symptoms": "Asymmetric flaccid paraparesis",
         "hovi_case_id": "fi84_hovi_pt7",
         "hovi_outcome": "used walking sticks by end of 1985"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 31
     },
     {
       "case_id": "fi84_kin_case7",
@@ -390,7 +419,10 @@
         "acute_symptoms": "Respiratory infection, paresis of right arm",
         "hovi_case_id": "fi84_hovi_pt8",
         "hovi_outcome": "recovered fully"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 26
     },
     {
       "case_id": "fi84_kin_case8",
@@ -413,7 +445,10 @@
         "acute_symptoms": "Respiratory infection, paralysis of arms, respiratory paralysis",
         "hovi_case_id": "fi84_hovi_pt9",
         "hovi_outcome": "in hospital end of 1985, moderate tetraparesis, periodic respirator"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 33
     },
     {
       "case_id": "fi84_kin_case9",
@@ -436,7 +471,10 @@
         "acute_symptoms": "Respiratory infection, meningism, paraparesis, ataxia",
         "hovi_case_id": "fi84_hovi_pt10",
         "hovi_outcome": "recovered fully"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 28
     }
   ],
   "animal_and_molecular_phenotypes": [],

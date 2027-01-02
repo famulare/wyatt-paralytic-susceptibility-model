@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "le_menach_2011_congo_eid",
   "pdf_sha256": "9cdbe373cdb5395ca6130957f706109024dfe971525476eb208e7531c0d3a2b2",
   "pdf_page_count": 4,
@@ -429,7 +429,12 @@
           91.4
         ]
       },
-      "notes": "Unique cumulative age-specific AFP rate per 100,000 (Pointe-Noire, projected 2010 pop); exact age-group denominator not printed."
+      "notes": "Unique cumulative age-specific AFP rate per 100,000 (Pointe-Noire, projected 2010 pop); exact age-group denominator not printed.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "lm2011_afp_rate_5_9",
@@ -465,7 +470,12 @@
           84.7
         ]
       },
-      "notes": "Unique cumulative age-specific AFP rate per 100,000."
+      "notes": "Unique cumulative age-specific AFP rate per 100,000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "lm2011_afp_rate_10_14",
@@ -501,7 +511,12 @@
           75.5
         ]
       },
-      "notes": "Unique cumulative age-specific AFP rate per 100,000."
+      "notes": "Unique cumulative age-specific AFP rate per 100,000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "lm2011_afp_rate_15_19",
@@ -537,7 +552,12 @@
           56.2
         ]
       },
-      "notes": "Unique cumulative age-specific AFP rate per 100,000."
+      "notes": "Unique cumulative age-specific AFP rate per 100,000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "lm2011_afp_rate_20_24",
@@ -573,7 +593,12 @@
           53.2
         ]
       },
-      "notes": "Peak age-specific cumulative AFP rate per 100,000 (1986-1990 birth cohort)."
+      "notes": "Peak age-specific cumulative AFP rate per 100,000 (1986-1990 birth cohort).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "lm2011_afp_rate_25_29",
@@ -609,7 +634,12 @@
           59.6
         ]
       },
-      "notes": "Unique cumulative age-specific AFP rate per 100,000."
+      "notes": "Unique cumulative age-specific AFP rate per 100,000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "lm2011_afp_rate_gt29",
@@ -645,7 +675,11 @@
           37.3
         ]
       },
-      "notes": "Unique cumulative age-specific AFP rate per 100,000."
+      "notes": "Unique cumulative age-specific AFP rate per 100,000.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [],

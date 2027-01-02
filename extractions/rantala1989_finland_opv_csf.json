@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "rantala1989_finland_opv_csf",
   "pdf_sha256": "0f529d81de62a4c56267bd67c9abd41e3376a52285322b177f88c8eb9ae67249",
   "pdf_page_count": 4,
@@ -176,7 +176,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.174 (PDF p.2)",
       "notes": "Individual neutralizing antibody titer (n=1); concurrent Influenza A antibody rose from 4 to 64.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 7.75,
+      "age_upper_exclusive_yr": 7.833333333333333,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "rant89_case_pv2_titer",
@@ -197,7 +202,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.174 (PDF p.2)",
       "notes": "Individual neutralizing antibody titer (n=1).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 7.75,
+      "age_upper_exclusive_yr": 7.833333333333333,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "rant89_case_pv3_titer",
@@ -218,7 +228,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.174 (PDF p.2)",
       "notes": "Individual neutralizing antibody titer (n=1); lower than PV1 (256) and PV2 (2048), attributed to poor historical Finnish IPV type 3 antigenicity.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 7.75,
+      "age_upper_exclusive_yr": 7.833333333333333,
+      "time_basis": "follow_up"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -309,7 +324,10 @@
         "admission_date": "1985-03-26",
         "opv_date": "1985-02-20",
         "fever_max_c": 39
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 7.75
     }
   ],
   "animal_and_molecular_phenotypes": [

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_SCHATZMAYR_1968",
   "pdf_sha256": "a41e9c4a17f58d322da54e0d05dfd751b0d714536a04241271b0f01089b5f605",
   "pdf_page_count": 8,
@@ -121,7 +121,12 @@
       "extra": {
         "origin_state": "Guanabara"
       },
-      "notes": "Unique GB vs RJ x age split (not in BR_SCHATZMAYR_1972); non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split (not in BR_SCHATZMAYR_1972); non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 0.5,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_rj_lt6m",
@@ -143,7 +148,12 @@
       "extra": {
         "origin_state": "Rio de Janeiro State"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 0.5,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_gb_6_12m",
@@ -165,7 +175,8 @@
       "extra": {
         "origin_state": "Guanabara"
       },
-      "notes": "Printed label >6 m. (6-11 mo, between <6 m. and 1 ano)."
+      "notes": "Printed label >6 m. (6-11 mo, between <6 m. and 1 ano).",
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_rj_6_12m",
@@ -187,7 +198,8 @@
       "extra": {
         "origin_state": "Rio de Janeiro State"
       },
-      "notes": "Printed label >6 m. (6-11 mo, between <6 m. and 1 ano)."
+      "notes": "Printed label >6 m. (6-11 mo, between <6 m. and 1 ano).",
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_gb_1y",
@@ -209,7 +221,12 @@
       "extra": {
         "origin_state": "Guanabara"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_rj_1y",
@@ -231,7 +248,12 @@
       "extra": {
         "origin_state": "Rio de Janeiro State"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_gb_2y",
@@ -253,7 +275,12 @@
       "extra": {
         "origin_state": "Guanabara"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_rj_2y",
@@ -275,7 +302,12 @@
       "extra": {
         "origin_state": "Rio de Janeiro State"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_gb_3y",
@@ -297,7 +329,12 @@
       "extra": {
         "origin_state": "Guanabara"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_rj_3y",
@@ -319,7 +356,12 @@
       "extra": {
         "origin_state": "Rio de Janeiro State"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_gb_4y",
@@ -341,7 +383,12 @@
       "extra": {
         "origin_state": "Guanabara"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_rj_4y",
@@ -363,7 +410,12 @@
       "extra": {
         "origin_state": "Rio de Janeiro State"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_gb_5y",
@@ -385,7 +437,12 @@
       "extra": {
         "origin_state": "Guanabara"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_rj_5y",
@@ -407,7 +464,12 @@
       "extra": {
         "origin_state": "Rio de Janeiro State"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_gb_gt5y",
@@ -429,7 +491,11 @@
       "extra": {
         "origin_state": "Guanabara"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_s68_t2_rj_gt5y",
@@ -451,7 +517,11 @@
       "extra": {
         "origin_state": "Rio de Janeiro State"
       },
-      "notes": "Unique GB vs RJ x age split; non-canonical overlap."
+      "notes": "Unique GB vs RJ x age split; non-canonical overlap.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "time_basis": "period"
     }
   ],
   "human_serology": [],

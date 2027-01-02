@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cn_cdc_2000",
   "pdf_sha256": "1a2c9a6ef4872f1665981cb93119cd3ac49388000a0d8fc98c9d1cfca543903a",
   "pdf_page_count": 22,
@@ -66,7 +66,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "pp. 113–114",
-      "notes": "Additional polio cases in active searches and retrospective review, excluding index."
+      "notes": "Additional polio cases in active searches and retrospective review, excluding index.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_serology": [],
@@ -125,7 +127,10 @@
         "travel": "No reported travel outside Xunhua by boy or immediate family in preceding two months.",
         "group": "Sala"
       },
-      "person_cluster_id": "cn_qinghai_1999_xunhua_boy"
+      "person_cluster_id": "cn_qinghai_1999_xunhua_boy",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.33333
     }
   ],
   "animal_and_molecular_phenotypes": [],

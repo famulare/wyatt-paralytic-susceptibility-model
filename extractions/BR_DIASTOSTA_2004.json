@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_DIASTOSTA_2004",
   "pdf_sha256": "683b1683fec4492784abbb659cd89bb0087f29830780b8ecb79dc9173e6b0a15",
   "pdf_page_count": 7,
@@ -185,7 +185,9 @@
       "locator": "p.415 (PDF p.2)",
       "notes": "Unique 1989 AFP notification count (prior to 1990 shift to <15 yr surveillance cutoff).",
       "obs_year_start": 1989,
-      "obs_year_end": 1989
+      "obs_year_end": 1989,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "br_dt04_compatible_62",
@@ -266,7 +268,12 @@
       "case_share_pct": 56.7,
       "is_primary_extract": "TRUE",
       "locator": "p.417,Table 1 (PDF p.4)",
-      "notes": "Table 1 prints 17 (56.7%); Table 2 line list has 16 aged <12 mo plus 1 aged exactly 1y (Case 10a). Non-canonical because total 30 VAPP is canonical in de_oliveira_2000_brazil_ije."
+      "notes": "Table 1 prints 17 (56.7%); Table 2 line list has 16 aged <12 mo plus 1 aged exactly 1y (Case 10a). Non-canonical because total 30 VAPP is canonical in de_oliveira_2000_brazil_ije.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_dt04_t1_age_1_2",
@@ -293,7 +300,12 @@
       "case_share_pct": 20.0,
       "is_primary_extract": "TRUE",
       "locator": "p.417,Table 1 (PDF p.4)",
-      "notes": "Unique finer age bin (Table 1 vs binary split in de_oliveira_2000_brazil_ije); conflicts with Table 2 count of 5 aged 12-23 mo."
+      "notes": "Unique finer age bin (Table 1 vs binary split in de_oliveira_2000_brazil_ije); conflicts with Table 2 count of 5 aged 12-23 mo.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_dt04_t1_age_2_3",
@@ -320,7 +332,12 @@
       "case_share_pct": 6.7,
       "is_primary_extract": "TRUE",
       "locator": "p.417,Table 1 (PDF p.4)",
-      "notes": "Unique finer age bin (Table 1); conflicts with Table 2 count of 4 aged 24-35 mo."
+      "notes": "Unique finer age bin (Table 1); conflicts with Table 2 count of 4 aged 24-35 mo.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_dt04_t1_age_3_4",
@@ -347,7 +364,12 @@
       "case_share_pct": 10.0,
       "is_primary_extract": "TRUE",
       "locator": "p.417,Table 1 (PDF p.4)",
-      "notes": "Unique finer age bin (Table 1); matches Table 2 count of 3 aged 36-47 mo."
+      "notes": "Unique finer age bin (Table 1); matches Table 2 count of 3 aged 36-47 mo.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_dt04_t1_age_4",
@@ -374,7 +396,12 @@
       "case_share_pct": 3.3,
       "is_primary_extract": "TRUE",
       "locator": "p.417,Table 1 (PDF p.4)",
-      "notes": "Matches Case 15 (4y4m)."
+      "notes": "Matches Case 15 (4y4m).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_dt04_t1_age_8",
@@ -401,7 +428,12 @@
       "case_share_pct": 3.3,
       "is_primary_extract": "TRUE",
       "locator": "p.417,Table 1 (PDF p.4)",
-      "notes": "Matches Case 12 (8y4m). Text p.415 rounds 1/30 (3.33%) to 4%."
+      "notes": "Matches Case 12 (8y4m). Text p.415 rounds 1/30 (3.33%) to 4%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_dt04_fig1_1989",
@@ -430,7 +462,10 @@
       "locator": "pp.415-416,Fig.1 (PDF pp.2-3)",
       "notes": "Also printed verbatim in text p.415 (10 VAPP out of 917 AFP in 1989); denominator_value is 1989 AFP notifications.",
       "obs_year_start": 1989,
-      "obs_year_end": 1989
+      "obs_year_end": 1989,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "br_dt04_fig1_1990",
@@ -459,7 +494,12 @@
       "locator": "p.416,Fig.1 (PDF p.3)",
       "notes": "Bucket 1 exact integer bar height from Fig 1.",
       "obs_year_start": 1990,
-      "obs_year_end": 1990
+      "obs_year_end": 1990,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_dt04_fig1_1991",
@@ -488,7 +528,12 @@
       "locator": "p.416,Fig.1 (PDF p.3)",
       "notes": "Bucket 1 exact integer bar height from Fig 1.",
       "obs_year_start": 1991,
-      "obs_year_end": 1991
+      "obs_year_end": 1991,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_dt04_fig1_1992",
@@ -517,7 +562,12 @@
       "locator": "p.416,Fig.1 (PDF p.3)",
       "notes": "Bucket 1 exact integer bar height from Fig 1.",
       "obs_year_start": 1992,
-      "obs_year_end": 1992
+      "obs_year_end": 1992,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_dt04_fig1_1993",
@@ -546,7 +596,12 @@
       "locator": "p.416,Fig.1 (PDF p.3)",
       "notes": "Bucket 1 exact integer bar height from Fig 1; matches text p.415 (two cases in 1993).",
       "obs_year_start": 1993,
-      "obs_year_end": 1993
+      "obs_year_end": 1993,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_dt04_fig1_1994",
@@ -575,7 +630,12 @@
       "locator": "p.416,Fig.1 (PDF p.3)",
       "notes": "Bucket 1 exact integer bar height from Fig 1; matches text p.415 (two cases in 1994).",
       "obs_year_start": 1994,
-      "obs_year_end": 1994
+      "obs_year_end": 1994,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_dt04_fig1_1995",
@@ -604,7 +664,12 @@
       "locator": "p.416,Fig.1 (PDF p.3)",
       "notes": "Bucket 1 exact integer bar height from Fig 1; sum 10+6+3+4+2+2+3 = 30.",
       "obs_year_start": 1995,
-      "obs_year_end": 1995
+      "obs_year_end": 1995,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     }
   ],
   "human_serology": [],
@@ -774,7 +839,10 @@
         "cohort_period": "1989",
         "communicant_virus": "P2"
       },
-      "notes": "Table 2 row 1 (a-suffix denotes 1989 subset)."
+      "notes": "Table 2 row 1 (a-suffix denotes 1989 subset).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.5
     },
     {
       "case_id": "br_dt04_ll_1",
@@ -799,7 +867,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "P3"
       },
-      "notes": "Table 2 row 2."
+      "notes": "Table 2 row 2.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "br_dt04_ll_9",
@@ -824,7 +895,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "P3"
       },
-      "notes": "Table 2 row 3."
+      "notes": "Table 2 row 3.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.17
     },
     {
       "case_id": "br_dt04_ll_15",
@@ -849,7 +923,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "P2"
       },
-      "notes": "Table 2 row 4."
+      "notes": "Table 2 row 4.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.33
     },
     {
       "case_id": "br_dt04_ll_20",
@@ -874,7 +951,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "P3"
       },
-      "notes": "Table 2 row 5."
+      "notes": "Table 2 row 5.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.58
     },
     {
       "case_id": "br_dt04_ll_6",
@@ -899,7 +979,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 6."
+      "notes": "Table 2 row 6.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.33
     },
     {
       "case_id": "br_dt04_ll_4",
@@ -926,7 +1009,10 @@
         "stool2_virus": "P1,P2,P3",
         "communicant_virus": "P2"
       },
-      "notes": "Table 2 row 7."
+      "notes": "Table 2 row 7.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "br_dt04_ll_5",
@@ -953,7 +1039,10 @@
         "stool2_virus": "P1,P2,P3",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 8."
+      "notes": "Table 2 row 8.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.33
     },
     {
       "case_id": "br_dt04_ll_10",
@@ -978,7 +1067,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 9."
+      "notes": "Table 2 row 9.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2.42
     },
     {
       "case_id": "br_dt04_ll_16",
@@ -1003,7 +1095,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 10."
+      "notes": "Table 2 row 10.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.75
     },
     {
       "case_id": "br_dt04_ll_17",
@@ -1029,7 +1124,10 @@
         "im_injection_raw": "Same day OPV",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 11."
+      "notes": "Table 2 row 11.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.92
     },
     {
       "case_id": "br_dt04_ll_18",
@@ -1054,7 +1152,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 12."
+      "notes": "Table 2 row 12.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.25
     },
     {
       "case_id": "br_dt04_ll_8",
@@ -1079,7 +1180,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 13; footnote # notes fever associated with varicella infection with undocumented exact timing."
+      "notes": "Table 2 row 13; footnote # notes fever associated with varicella infection with undocumented exact timing.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.58
     },
     {
       "case_id": "br_dt04_ll_14",
@@ -1105,7 +1209,10 @@
         "im_injection_raw": "Gentamicine",
         "communicant_virus": "P2"
       },
-      "notes": "Table 2 row 14."
+      "notes": "Table 2 row 14.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.67
     },
     {
       "case_id": "br_dt04_ll_2",
@@ -1130,7 +1237,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 15."
+      "notes": "Table 2 row 15.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "br_dt04_ll_3",
@@ -1155,7 +1265,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 16."
+      "notes": "Table 2 row 16.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.83
     },
     {
       "case_id": "br_dt04_ll_7",
@@ -1181,7 +1294,10 @@
         "im_injection_raw": "Peniciline",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 17."
+      "notes": "Table 2 row 17.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.67
     },
     {
       "case_id": "br_dt04_ll_11",
@@ -1206,7 +1322,10 @@
         "cohort_period": "1990-1995",
         "communicant_virus": "No polio"
       },
-      "notes": "Table 2 row 18."
+      "notes": "Table 2 row 18.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.83
     },
     {
       "case_id": "br_dt04_ll_12",
@@ -1233,7 +1352,10 @@
         "csf_only_isolation": true,
         "communicant_virus": "P3"
       },
-      "notes": "Table 2 row 19; footnote states virus not isolated in stool, only in CSF (and P3 in a communicant)."
+      "notes": "Table 2 row 19; footnote states virus not isolated in stool, only in CSF (and P3 in a communicant).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8.33
     },
     {
       "case_id": "br_dt04_ll_13",
@@ -1259,7 +1381,10 @@
         "im_injection_raw": "TDW",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 20; TDW = tetanus, diphtheria, whooping-cough."
+      "notes": "Table 2 row 20; TDW = tetanus, diphtheria, whooping-cough.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.5
     },
     {
       "case_id": "br_dt04_ll_19",
@@ -1287,7 +1412,10 @@
         "stool2_virus": "P2",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 21."
+      "notes": "Table 2 row 21.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.33
     },
     {
       "case_id": "br_dt04_ll_1a",
@@ -1312,7 +1440,10 @@
         "cohort_period": "1989",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 22 (a-suffix denotes 1989 subset)."
+      "notes": "Table 2 row 22 (a-suffix denotes 1989 subset).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.67
     },
     {
       "case_id": "br_dt04_ll_2a",
@@ -1337,7 +1468,10 @@
         "cohort_period": "1989",
         "communicant_virus": "P2"
       },
-      "notes": "Table 2 row 23 (a-suffix denotes 1989 subset)."
+      "notes": "Table 2 row 23 (a-suffix denotes 1989 subset).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.5
     },
     {
       "case_id": "br_dt04_ll_4a",
@@ -1362,7 +1496,10 @@
         "cohort_period": "1989",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 24 (a-suffix denotes 1989 subset)."
+      "notes": "Table 2 row 24 (a-suffix denotes 1989 subset).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.92
     },
     {
       "case_id": "br_dt04_ll_5a",
@@ -1387,7 +1524,10 @@
         "cohort_period": "1989",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 25 (a-suffix denotes 1989 subset)."
+      "notes": "Table 2 row 25 (a-suffix denotes 1989 subset).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "br_dt04_ll_6a",
@@ -1412,7 +1552,10 @@
         "cohort_period": "1989",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 26 (a-suffix denotes 1989 subset)."
+      "notes": "Table 2 row 26 (a-suffix denotes 1989 subset).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.67
     },
     {
       "case_id": "br_dt04_ll_7a",
@@ -1437,7 +1580,10 @@
         "cohort_period": "1989",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 27 (a-suffix denotes 1989 subset)."
+      "notes": "Table 2 row 27 (a-suffix denotes 1989 subset).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.25
     },
     {
       "case_id": "br_dt04_ll_8a",
@@ -1462,7 +1608,10 @@
         "cohort_period": "1989",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 28 (a-suffix denotes 1989 subset)."
+      "notes": "Table 2 row 28 (a-suffix denotes 1989 subset).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 0.33
     },
     {
       "case_id": "br_dt04_ll_9a",
@@ -1488,7 +1637,10 @@
         "im_injection_raw": "First day prodrome",
         "communicant_virus": "NA"
       },
-      "notes": "Table 2 row 29 (a-suffix denotes 1989 subset)."
+      "notes": "Table 2 row 29 (a-suffix denotes 1989 subset).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.67
     },
     {
       "case_id": "br_dt04_ll_10a",
@@ -1513,7 +1665,10 @@
         "cohort_period": "1989",
         "communicant_virus": "P2"
       },
-      "notes": "Table 2 row 30 (a-suffix denotes 1989 subset)."
+      "notes": "Table 2 row 30 (a-suffix denotes 1989 subset).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     }
   ],
   "animal_and_molecular_phenotypes": [],

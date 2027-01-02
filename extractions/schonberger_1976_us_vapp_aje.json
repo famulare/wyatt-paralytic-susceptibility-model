@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "schonberger_1976_us_vapp_aje",
   "pdf_sha256": "f86ec2160830f9294abc774dd0bf56ab9ae4998b19e48cbcf71e221e775879f2",
   "pdf_page_count": 10,
@@ -140,7 +140,10 @@
         "printed_per_million": 0.147,
         "male_n": 11,
         "female_n": 5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_mopv2_rec",
@@ -168,7 +171,10 @@
         "printed_per_million": 0.019,
         "male_n": 2,
         "female_n": 0
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_mopv3_rec",
@@ -196,7 +202,10 @@
         "printed_per_million": 0.381,
         "male_n": 32,
         "female_n": 8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_allmopv_rec",
@@ -222,7 +231,10 @@
       "notes": "Subtotal of 16+2+40 = 58. Table 4 prints 0.182 per million.",
       "extra": {
         "printed_per_million": 0.182
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_topv_rec",
@@ -250,7 +262,10 @@
         "printed_per_million": 0.177,
         "male_n": 4,
         "female_n": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_allopv_rec",
@@ -278,7 +293,10 @@
         "male_n": 49,
         "female_n": 14,
         "age_ge15_n": 48
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_mopv1_cont",
@@ -304,7 +322,10 @@
       "notes": "Non-canonical: overlaps henderson_1964_us_vapp_jama (which attributes all 3 pre-1965 contacts to Sabin3; see disc_s76_vs_h64_pre65_contacts). Footnote dagger: Type 3 also implicated.",
       "extra": {
         "printed_per_million": 0.009
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_mopv2_cont",
@@ -327,7 +348,10 @@
       "reported_rate_per_100k": 0,
       "is_primary_extract": "TRUE",
       "locator": "p.208,Table 4",
-      "notes": "Zero contact cases reported for MOPV-2 in 1961-64."
+      "notes": "Zero contact cases reported for MOPV-2 in 1961-64.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_mopv3_cont",
@@ -353,7 +377,10 @@
       "notes": "Non-canonical: overlaps henderson_1964_us_vapp_jama. Table 4 prints 0.019 per million.",
       "extra": {
         "printed_per_million": 0.019
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_allmopv_cont",
@@ -379,7 +406,10 @@
       "notes": "Table 4 prints 0.009 per million.",
       "extra": {
         "printed_per_million": 0.009
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_topv_cont",
@@ -402,7 +432,10 @@
       "reported_rate_per_100k": 0,
       "is_primary_extract": "TRUE",
       "locator": "p.208,Table 4",
-      "notes": "Zero TOPV contact cases in 1961-64."
+      "notes": "Zero TOPV contact cases in 1961-64.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_61_64_allopv_cont",
@@ -427,7 +460,10 @@
       "notes": "2 household contacts + 1 next-door neighbor. Table 4 prints 0.009 per million.",
       "extra": {
         "printed_per_million": 0.009
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_mopv1_rec",
@@ -453,7 +489,10 @@
       "notes": "Canonical 1965-72 US partition (non-overlapping henderson_1964). Table 4 prints 0.114 per million.",
       "extra": {
         "printed_per_million": 0.114
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_mopv2_rec",
@@ -476,7 +515,10 @@
       "reported_rate_per_100k": 0,
       "is_primary_extract": "TRUE",
       "locator": "p.208,Table 4",
-      "notes": "Canonical 1965-72 US partition. Zero MOPV-2 recipient cases."
+      "notes": "Canonical 1965-72 US partition. Zero MOPV-2 recipient cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_mopv3_rec",
@@ -502,7 +544,10 @@
       "notes": "Canonical 1965-72 US partition. Table 4 prints 0.804 per million. 4 of 6 cases occurred after 1966.",
       "extra": {
         "printed_per_million": 0.804
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_allmopv_rec",
@@ -528,7 +573,10 @@
       "notes": "Subtotal 1+0+6 = 7. Table 4 prints 0.302 per million. None of the 7 had previously received MOPV-2 (p.210).",
       "extra": {
         "printed_per_million": 0.302
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_topv_rec",
@@ -554,7 +602,10 @@
       "notes": "Canonical 1965-72 US partition. Table 4 prints 0.049 per million.",
       "extra": {
         "printed_per_million": 0.049
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_allopv_rec",
@@ -581,7 +632,10 @@
         "printed_per_million": 0.078,
         "male_n": 13,
         "female_n": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_mopv1_cont",
@@ -607,7 +661,10 @@
       "notes": "Canonical 1965-72 US partition. Table 4 prints 0.228 per million.",
       "extra": {
         "printed_per_million": 0.228
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_mopv2_cont",
@@ -633,7 +690,10 @@
       "notes": "Canonical 1965-72 US partition. Table 4 prints 0.287 per million.",
       "extra": {
         "printed_per_million": 0.287
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_mopv3_cont",
@@ -656,7 +716,10 @@
       "reported_rate_per_100k": 0,
       "is_primary_extract": "TRUE",
       "locator": "p.208,Table 4",
-      "notes": "Canonical 1965-72 US partition. Zero MOPV-3 contact cases in 1965-72."
+      "notes": "Canonical 1965-72 US partition. Zero MOPV-3 contact cases in 1965-72.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_allmopv_cont",
@@ -682,7 +745,10 @@
       "notes": "Subtotal 2+2+0 = 4. Table 4 prints 0.172 per million.",
       "extra": {
         "printed_per_million": 0.172
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_topv_cont",
@@ -708,7 +774,10 @@
       "notes": "Canonical 1965-72 US partition. Table 4 prints 0.181 per million.",
       "extra": {
         "printed_per_million": 0.181
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t4_65_72_unk_cont",
@@ -730,7 +799,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.206,208,Tables 2,4",
-      "notes": "Two contact cases aged 0-4 yr for whom type of OPV administered to recipient was unknown (Table 4 footnote double-dagger)."
+      "notes": "Two contact cases aged 0-4 yr for whom type of OPV administered to recipient was unknown (Table 4 footnote double-dagger).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t4_65_72_allopv_cont",
@@ -757,7 +831,10 @@
         "printed_per_million": 0.19,
         "household_n": 28,
         "non_household_n": 11
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "s76_t1_61_64_0_4",
@@ -788,7 +865,12 @@
         "topv_n": 1,
         "male_n": 6,
         "female_n": 3
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t1_61_64_5_9",
@@ -819,7 +901,12 @@
         "topv_n": 0,
         "male_n": 3,
         "female_n": 1
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t1_61_64_10_14",
@@ -850,7 +937,12 @@
         "topv_n": 0,
         "male_n": 0,
         "female_n": 2
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t1_61_64_15_19",
@@ -881,7 +973,12 @@
         "topv_n": 0,
         "male_n": 8,
         "female_n": 1
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t1_61_64_20_29",
@@ -912,7 +1009,12 @@
         "topv_n": 0,
         "male_n": 6,
         "female_n": 1
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t1_61_64_30_39",
@@ -943,7 +1045,12 @@
         "topv_n": 1,
         "male_n": 13,
         "female_n": 1
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t1_61_64_40p",
@@ -973,7 +1080,11 @@
         "topv_n": 3,
         "male_n": 13,
         "female_n": 5
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t1_65_72_0_4",
@@ -1004,7 +1115,12 @@
         "topv_n": 7,
         "male_n": 11,
         "female_n": 3
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t1_65_72_15_19",
@@ -1035,7 +1151,12 @@
         "topv_n": 1,
         "male_n": 1,
         "female_n": 0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t1_65_72_40p",
@@ -1065,7 +1186,11 @@
         "topv_n": 1,
         "male_n": 1,
         "female_n": 0
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t2_cont_tot",
@@ -1096,7 +1221,10 @@
         "female_n": 20,
         "household_n": 30,
         "non_household_n": 12
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t2_cont_0_4",
@@ -1128,7 +1256,12 @@
         "unknown_n": 2,
         "male_n": 8,
         "female_n": 7
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t2_cont_5_9",
@@ -1156,7 +1289,12 @@
         "topv_n": 3,
         "male_n": 1,
         "female_n": 2
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t2_cont_15_19",
@@ -1184,7 +1322,12 @@
         "topv_n": 1,
         "male_n": 1,
         "female_n": 0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t2_cont_20_29",
@@ -1214,7 +1357,12 @@
         "topv_n": 8,
         "male_n": 4,
         "female_n": 6
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t2_cont_30_39",
@@ -1243,7 +1391,12 @@
         "topv_n": 11,
         "male_n": 8,
         "female_n": 4
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "period"
     },
     {
       "obs_id": "s76_t2_cont_40p",
@@ -1270,7 +1423,11 @@
         "topv_n": 1,
         "male_n": 0,
         "female_n": 1
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "time_basis": "period"
     }
   ],
   "human_serology": [
@@ -1427,7 +1584,9 @@
         "hh_gt30d_cases": 6,
         "nonhh_contact_cases_total": 12,
         "nonhh_gt30d_cases": 7
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "s76_cof_cont_t3_interval_4_20",
@@ -1442,7 +1601,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.207,Table 3",
-      "notes": "Among 8 contact cases with onset 4-20 d post-vaccine, PV2 incriminated in 6 and PV3 in 0."
+      "notes": "Among 8 contact cases with onset 4-20 d post-vaccine, PV2 incriminated in 6 and PV3 in 0.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "s76_cof_cont_t3_interval_21_40",
@@ -1457,7 +1618,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.207,Table 3",
-      "notes": "Among 28 contact cases with onset 21-40 d post-vaccine: PV1=4, PV2=11, PV3=12, Unk=1."
+      "notes": "Among 28 contact cases with onset 21-40 d post-vaccine: PV1=4, PV2=11, PV3=12, Unk=1.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "s76_cof_cont_t3_interval_41_60",
@@ -1472,7 +1635,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.207,Table 3",
-      "notes": "Among 6 contact cases with onset 41-60 d post-vaccine: PV1=2, PV2=0, PV3=4, Unk=0. Overall Table 3 totals (n=42): PV1=7, PV2=17, PV3=16, Unk=2."
+      "notes": "Among 6 contact cases with onset 41-60 d post-vaccine: PV1=2, PV2=0, PV3=4, Unk=0. Overall Table 3 totals (n=42): PV1=7, PV2=17, PV3=16, Unk=2.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "s76_cof_cont_pv3_prior_rec_3types",
@@ -1495,7 +1660,9 @@
         "prior_all3_non_pv3_cases": 1,
         "not_all3_contact_cases_total": 13,
         "not_all3_non_pv3_cases": 10
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "s76_cof_cont_adult_vs_child_hh",
@@ -1518,7 +1685,9 @@
         "adult_nonhh_cases": 1,
         "child_contact_cases_total": 18,
         "child_nonhh_cases": 11
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "s76_cof_rec_post64_ipv0",
@@ -1539,7 +1708,9 @@
       "extra": {
         "total_recipient_cases_post1964_n": 22,
         "other_cases_n": 3
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [

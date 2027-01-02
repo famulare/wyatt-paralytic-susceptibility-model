@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "macklin_2020_ivdpv_mmwr",
   "pdf_sha256": "6d1795dce5c452de8e8bd0b9dc93b950ae7eebb64c646bad5eb6c13f4d686c49",
   "pdf_page_count": 5,
@@ -164,7 +164,10 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1, p.2 Table 1",
-      "notes": "Cumulative WHO iVDPV registry 1961-2019 (overlaps macklin_2017 n=101 through Jul 2016; broader all-duration inclusion). Non-canonical to prevent double-counting with macklin_2017."
+      "notes": "Cumulative WHO iVDPV registry 1961-2019 (overlaps macklin_2017 n=101 through Jul 2016; broader all-duration inclusion). Non-canonical to prevent double-counting with macklin_2017.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mk20_t1_s1",
@@ -183,7 +186,10 @@
       "case_share_pct": 18.1,
       "is_primary_extract": "TRUE",
       "locator": "p.2, Table 1",
-      "notes": "Overlaps macklin_2017 (iVDPV1=15 through Jul 2016)."
+      "notes": "Overlaps macklin_2017 (iVDPV1=15 through Jul 2016).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mk20_t1_s2",
@@ -202,7 +208,10 @@
       "case_share_pct": 55.7,
       "is_primary_extract": "TRUE",
       "locator": "p.2, Table 1",
-      "notes": "Overlaps macklin_2017 (iVDPV2=68 through Jul 2016)."
+      "notes": "Overlaps macklin_2017 (iVDPV2=68 through Jul 2016).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mk20_t1_s3",
@@ -221,7 +230,10 @@
       "case_share_pct": 22.1,
       "is_primary_extract": "TRUE",
       "locator": "p.2, Table 1",
-      "notes": "Overlaps macklin_2017 (iVDPV3=13 through Jul 2016)."
+      "notes": "Overlaps macklin_2017 (iVDPV3=13 through Jul 2016).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mk20_t1_s12",
@@ -243,7 +255,10 @@
       "extra": {
         "serotypes_mixed": "PV1+PV2"
       },
-      "notes": "Overlaps macklin_2017 (PV1+2=2 through Jul 2016)."
+      "notes": "Overlaps macklin_2017 (PV1+2=2 through Jul 2016).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mk20_t1_s23",
@@ -265,7 +280,10 @@
       "extra": {
         "serotypes_mixed": "PV2+PV3"
       },
-      "notes": "Matches macklin_2017 (PV2+3=3 through Jul 2016)."
+      "notes": "Matches macklin_2017 (PV2+3=3 through Jul 2016).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mk20_t1_sex_m",
@@ -285,7 +303,10 @@
       "case_share_pct": 59.4,
       "is_primary_extract": "TRUE",
       "locator": "p.2, Table 1",
-      "notes": "Printed 59.4% vs 85/149=57.0%; flagged in mk20_disc_sex_pct."
+      "notes": "Printed 59.4% vs 85/149=57.0%; flagged in mk20_disc_sex_pct.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mk20_t1_sex_f",
@@ -305,7 +326,10 @@
       "case_share_pct": 40.6,
       "is_primary_extract": "TRUE",
       "locator": "p.2, Table 1",
-      "notes": "Printed 40.6% vs 64/149=43.0%; flagged in mk20_disc_sex_pct."
+      "notes": "Printed 40.6% vs 64/149=43.0%; flagged in mk20_disc_sex_pct.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mk20_t1_fatal",
@@ -326,7 +350,10 @@
       "reported_pct": 43.6,
       "is_primary_extract": "TRUE",
       "locator": "p.2, Table 1",
-      "notes": "65/149 (43.6%) died; QC11 fatal CFR always non-canonical."
+      "notes": "65/149 (43.6%) died; QC11 fatal CFR always non-canonical.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "mk20_fig_2010_s2",
@@ -343,7 +370,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3, Figure",
-      "notes": "Pre-switch 2010 bar; overlaps macklin_2017."
+      "notes": "Pre-switch 2010 bar; overlaps macklin_2017.",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_fig_2011_tot",
@@ -366,7 +394,8 @@
         "s3": 7,
         "mixed": 1
       },
-      "notes": "Exact vector bar sum for 2011; overlaps macklin_2017."
+      "notes": "Exact vector bar sum for 2011; overlaps macklin_2017.",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_fig_2012_tot",
@@ -389,7 +418,8 @@
         "s3": 0,
         "mixed": 2
       },
-      "notes": "Exact vector bar sum for 2012; overlaps macklin_2017."
+      "notes": "Exact vector bar sum for 2012; overlaps macklin_2017.",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_fig_2013_tot",
@@ -412,7 +442,8 @@
         "s3": 0,
         "mixed": 1
       },
-      "notes": "Exact vector bar sum for 2013; overlaps macklin_2017."
+      "notes": "Exact vector bar sum for 2013; overlaps macklin_2017.",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_fig_2014_tot",
@@ -435,7 +466,8 @@
         "s3": 3,
         "mixed": 0
       },
-      "notes": "Exact vector bar sum for 2014; overlaps macklin_2017."
+      "notes": "Exact vector bar sum for 2014; overlaps macklin_2017.",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_fig_2015_tot",
@@ -458,7 +490,8 @@
         "s3": 3,
         "mixed": 0
       },
-      "notes": "Exact vector bar sum for 2015; overlaps macklin_2017."
+      "notes": "Exact vector bar sum for 2015; overlaps macklin_2017.",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_fig_2016_tot",
@@ -481,7 +514,8 @@
         "s3": 1,
         "mixed": 0
       },
-      "notes": "Exact vector bar sum for 2016; partially overlaps macklin_2017 cutoff (Jul 2016)."
+      "notes": "Exact vector bar sum for 2016; partially overlaps macklin_2017 cutoff (Jul 2016).",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_post_2017_2019_tot",
@@ -522,7 +556,10 @@
       "locator": "p.3, Figure",
       "notes": "Non-overlapping post-switch update (2017 iVDPV1).",
       "obs_year_start": 2017,
-      "obs_year_end": 2017
+      "obs_year_end": 2017,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_2017_s2",
@@ -542,7 +579,10 @@
       "locator": "p.3, Figure",
       "notes": "Non-overlapping post-switch update (2017 iVDPV2).",
       "obs_year_start": 2017,
-      "obs_year_end": 2017
+      "obs_year_end": 2017,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_2017_s3",
@@ -562,7 +602,10 @@
       "locator": "p.3, Figure",
       "notes": "Non-overlapping post-switch update (2017 iVDPV3).",
       "obs_year_start": 2017,
-      "obs_year_end": 2017
+      "obs_year_end": 2017,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_2018_s1",
@@ -582,7 +625,10 @@
       "locator": "p.3, Figure",
       "notes": "Non-overlapping post-switch update (2018 iVDPV1; includes 6 in Jul-Dec 2018 Table 2).",
       "obs_year_start": 2018,
-      "obs_year_end": 2018
+      "obs_year_end": 2018,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_2018_s3",
@@ -602,7 +648,10 @@
       "locator": "p.3, Figure",
       "notes": "Non-overlapping post-switch update (2018 iVDPV3; includes 3 in Jul-Dec 2018 Table 2).",
       "obs_year_start": 2018,
-      "obs_year_end": 2018
+      "obs_year_end": 2018,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_2019_s1",
@@ -622,7 +671,10 @@
       "locator": "p.3, Figure & Table 2",
       "notes": "Non-overlapping post-switch update (2019 iVDPV1; matches Table 2 exact count).",
       "obs_year_start": 2019,
-      "obs_year_end": 2019
+      "obs_year_end": 2019,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_2019_s2",
@@ -642,7 +694,10 @@
       "locator": "p.3, Figure & Table 2",
       "notes": "Non-overlapping post-switch update (Philippines 2019 iVDPV2; matches Table 2).",
       "obs_year_start": 2019,
-      "obs_year_end": 2019
+      "obs_year_end": 2019,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_2019_s3",
@@ -662,7 +717,10 @@
       "locator": "p.3, Figure & Table 2",
       "notes": "Non-overlapping post-switch update (2019 iVDPV3; matches Table 2 exact count).",
       "obs_year_start": 2019,
-      "obs_year_end": 2019
+      "obs_year_end": 2019,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "mk20_afp_yes",
@@ -681,7 +739,10 @@
       "case_share_pct": 63.8,
       "is_primary_extract": "TRUE",
       "locator": "p.914 (PDF p.2), Table 1",
-      "notes": "Canonical cumulative 1961-2019 WHO iVDPV registry AFP cases (excludes 51 non-AFP carriers and 3 unknown per QC11/QC13)."
+      "notes": "Canonical cumulative 1961-2019 WHO iVDPV registry AFP cases (excludes 51 non-AFP carriers and 3 unknown per QC11/QC13).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mk20_afp_no",
@@ -700,7 +761,10 @@
       "case_share_pct": 34.2,
       "is_primary_extract": "TRUE",
       "locator": "p.914 (PDF p.2), Table 1",
-      "notes": "Non-paralytic (non-AFP) iVDPV excretors; kept non-canonical per QC11/QC13."
+      "notes": "Non-paralytic (non-AFP) iVDPV excretors; kept non-canonical per QC11/QC13.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "mk20_afp_unk",
@@ -719,7 +783,10 @@
       "case_share_pct": 2.0,
       "is_primary_extract": "TRUE",
       "locator": "p.914 (PDF p.2), Table 1",
-      "notes": "Unknown AFP status in WHO iVDPV registry; kept non-canonical per QC11/QC13."
+      "notes": "Unknown AFP status in WHO iVDPV registry; kept non-canonical per QC11/QC13.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_serology": [],
@@ -741,7 +808,10 @@
       "residual_outcome": "Stopped excreting (est 21 mo)",
       "pid_or_cofactor": "AGG; nat OPV3 cov 84%",
       "is_primary_extract": "TRUE",
-      "locator": "p.2 text, p.3 Table 2"
+      "locator": "p.2 text, p.3 Table 2",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75
     },
     {
       "case_id": "mk20_t2_02_egy_2018_cid_s3",
@@ -847,7 +917,10 @@
       "residual_outcome": "Died (est 6 mo)",
       "pid_or_cofactor": "SCID; nat OPV3 cov 99%",
       "is_primary_extract": "TRUE",
-      "locator": "p.2 text, p.3 Table 2"
+      "locator": "p.2 text, p.3 Table 2",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.67
     },
     {
       "case_id": "mk20_t2_09_irn_2018_bcell_afp",
@@ -863,7 +936,10 @@
       "residual_outcome": "Alive and excreting as of Apr 2020 (est 22 mo)",
       "pid_or_cofactor": "B-cell deficiency; nat OPV3 cov 99%",
       "is_primary_extract": "TRUE",
-      "locator": "p.2 text, p.3 Table 2"
+      "locator": "p.2 text, p.3 Table 2",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.92
     },
     {
       "case_id": "mk20_t2_10_egy_2019_unk",
@@ -940,7 +1016,10 @@
       "residual_outcome": "Alive and excreting (est 10 mo)",
       "pid_or_cofactor": "AGG; nat OPV3 cov 99%",
       "is_primary_extract": "TRUE",
-      "locator": "p.2 text, p.3 Table 2"
+      "locator": "p.2 text, p.3 Table 2",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.58
     },
     {
       "case_id": "mk20_t2_15_phl_2019_afp_s2",
@@ -957,7 +1036,10 @@
       "residual_outcome": "Alive and excreting Sep 2019-May 2020 (est 60 mo)",
       "pid_or_cofactor": "Hypokalemia, infectious diarrhea, severe malnutrition, reduced Ab, complex immune disorder; nat OPV3 cov 66%",
       "is_primary_extract": "TRUE",
-      "locator": "p.2 & p.4 text, p.3 Table 2"
+      "locator": "p.2 & p.4 text, p.3 Table 2",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "mk20_t2_16_tun_2019_mhc2_afp",
@@ -974,7 +1056,10 @@
       "residual_outcome": "Stopped excreting by Mar 2020 (est 18 mo)",
       "pid_or_cofactor": "HLA class II deficiency; nat OPV3 cov 97%",
       "is_primary_extract": "TRUE",
-      "locator": "p.3 Table 2, p.4 text"
+      "locator": "p.3 Table 2, p.4 text",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75
     }
   ],
   "animal_and_molecular_phenotypes": [],

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jp_abo_1979_eurjpediatr",
   "pdf_sha256": "6dd8df85d3d24136dae754a4e84036e5572c6526a7703fc584c4530138a42572",
   "pdf_page_count": 6,
@@ -301,7 +301,10 @@
           "dob_to_admission": 1053
         }
       },
-      "notes": "Primary clinical record for the shared Sapporo patient cluster jp_sapporo_1974_kw_agamma."
+      "notes": "Primary clinical record for the shared Sapporo patient cluster jp_sapporo_1974_kw_agamma.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 2.88
     },
     {
       "case_id": "jp_abo_1979_hist_1968_sapporo_pv1",
@@ -322,7 +325,10 @@
       "pid_or_cofactor": "Immunocompetent; mounted PV1 serum neutralizing Ab; no epidemiological link to wild importation",
       "is_primary_extract": "FALSE",
       "locator": "p.15 (PDF p.5)",
-      "notes": "Contextual prior case cited in Discussion only; admitted Sapporo Medical College Hospital March 1968."
+      "notes": "Contextual prior case cited in Discussion only; admitted Sapporo Medical College Hospital March 1968.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "jp_abo_1979_hist_1971_akita_pv3",
@@ -343,7 +349,10 @@
       "pid_or_cofactor": "Immunocompetent; mounted PV3 serum neutralizing Ab; no epidemiological link to wild importation",
       "is_primary_extract": "FALSE",
       "locator": "p.15 (PDF p.5)",
-      "notes": "Contextual prior case cited in Discussion only; admitted Akita Red Cross Hospital March 1971."
+      "notes": "Contextual prior case cited in Discussion only; admitted Akita Red Cross Hospital March 1971.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     }
   ],
   "animal_and_molecular_phenotypes": [

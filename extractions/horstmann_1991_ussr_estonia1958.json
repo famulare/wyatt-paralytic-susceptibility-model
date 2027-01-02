@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "horstmann_1991_ussr_estonia1958",
   "pdf_sha256": "bfd5b000c6ebd8fe8684a49376d97ef33826aec35c4754df0650c585ed5b14a8",
   "pdf_page_count": 14,
@@ -202,7 +202,10 @@
       "notes": "Cited from Dr. O.V. Baroian report; population not printed.",
       "obs_year_start": 1929,
       "obs_year_end": 1929,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "person_time"
     },
     {
       "obs_id": "horst91_su_1954",
@@ -220,7 +223,10 @@
       "notes": "Cited from Baroian report.",
       "obs_year_start": 1954,
       "obs_year_end": 1954,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "person_time"
     },
     {
       "obs_id": "horst91_su_1955",
@@ -238,7 +244,10 @@
       "notes": "Cited from Baroian report.",
       "obs_year_start": 1955,
       "obs_year_end": 1955,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "person_time"
     },
     {
       "obs_id": "horst91_su_1957",
@@ -256,7 +265,10 @@
       "notes": "Cited from Baroian report.",
       "obs_year_start": 1957,
       "obs_year_end": 1957,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "person_time"
     },
     {
       "obs_id": "horst91_est_1958_all",
@@ -278,7 +290,10 @@
       "notes": "Largest recorded Estonian epidemic. Exact case count NOT printed (89/100k x 1.1M = ~979 implied). Text notes 20-30% of cases in adults >20 yr.",
       "obs_year_start": 1958,
       "obs_year_end": 1958,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "horst91_tash_1959_all",
@@ -295,7 +310,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp. 507-508 (PDF pp. 9-10)",
       "notes": "Text prints 'approximately 400 cases' total; Jan 1959 census population 911,000.",
-      "value_provenance": "author_estimated"
+      "value_provenance": "author_estimated",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "horst91_tash_1959_lt4_share",
@@ -313,7 +331,12 @@
       "is_primary_extract": "TRUE",
       "locator": "pp. 507-508 (PDF pp. 9-10)",
       "notes": "80% of ~400 cases occurred in children under 4 yr.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "horst91_lva_1956_all",
@@ -347,7 +370,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 511 (PDF p. 13)",
       "notes": "14 paralytic cases scattered throughout Latvia during June-October 1959 after April-May OPV campaign.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_serology": [
@@ -447,7 +473,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 511 (PDF p. 13)",
       "notes": "Post-vaccinal survey of 500 not yet available.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "time_basis": "survey"
     },
     {
       "sero_id": "horst91_lva_pre_pv2_neg",
@@ -464,7 +491,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 511 (PDF p. 13)",
       "notes": "Approximate reported %.",
-      "value_provenance": "author_estimated"
+      "value_provenance": "author_estimated",
+      "time_basis": "survey"
     },
     {
       "sero_id": "horst91_lva_pre_pv3_neg",
@@ -481,7 +509,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 511 (PDF p. 13)",
       "notes": "Approximate reported %.",
-      "value_provenance": "author_estimated"
+      "value_provenance": "author_estimated",
+      "time_basis": "survey"
     }
   ],
   "source_discrepancies": [

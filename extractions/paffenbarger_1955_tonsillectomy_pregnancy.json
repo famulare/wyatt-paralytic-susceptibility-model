@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "paffenbarger_1955_tonsillectomy_pregnancy",
   "pdf_sha256": "f8957ee1abf673dd9ac5bf4f2f537b673d491e54cc0c599df2dd9210f75f384e",
   "pdf_page_count": 13,
@@ -83,7 +83,10 @@
       "deaths_n": 14,
       "denominator_value": 49000,
       "reported_rate_per_100k": 436.0,
-      "notes": "Non-canonical overlap with bodian_1954_households (bod54_roch_outbreak_comb). Printed rate 436/100k (215/49000=438.8; 215/49300=436.1)."
+      "notes": "Non-canonical overlap with bodian_1954_households (bod54_roch_outbreak_comb). Printed rate 436/100k (215/49000=438.8; 215/49300=436.1).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "paf55_outbreak_par",
@@ -100,7 +103,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp. 856-857; Table 3 p. 860",
       "parent_obs_id": "paf55_outbreak_comb",
-      "notes": "Revised from Bodian 1954 hospital-discharge 161 paralytic (+8 shifted from nonparalytic after 6-9 mo muscle eval): 66 bulbar/bulbospinal + 103 spinal alone."
+      "notes": "Revised from Bodian 1954 hospital-discharge 161 paralytic (+8 shifted from nonparalytic after 6-9 mo muscle eval): 66 bulbar/bulbospinal + 103 spinal alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "paf55_outbreak_bul",
@@ -119,7 +125,10 @@
       "parent_obs_id": "paf55_outbreak_par",
       "deaths_n": 14,
       "case_share_pct": 30.7,
-      "notes": "Includes all 14 fatal cases (p. 856: bulbar happen to include all fatal cases). Non-canonical due to overlap with bod54_roch_outbreak_comb."
+      "notes": "Includes all 14 fatal cases (p. 856: bulbar happen to include all fatal cases). Non-canonical due to overlap with bod54_roch_outbreak_comb.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "paf55_outbreak_spi",
@@ -137,7 +146,10 @@
       "locator": "Table 3 p. 860",
       "parent_obs_id": "paf55_outbreak_par",
       "case_share_pct": 47.9,
-      "notes": "Spinal alone (mutually exclusive of bulbar) after 6-9 mo muscle evaluation."
+      "notes": "Spinal alone (mutually exclusive of bulbar) after 6-9 mo muscle evaluation.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "paf55_outbreak_np",
@@ -155,7 +167,10 @@
       "locator": "Table 3 p. 860; p. 857",
       "parent_obs_id": "paf55_outbreak_comb",
       "case_share_pct": 21.4,
-      "notes": "Revised from Bodian 1954 hospital-discharge 54 nonparalytic (-8 shifted to paralytic after 6-9 mo muscle eval)."
+      "notes": "Revised from Bodian 1954 hospital-discharge 54 nonparalytic (-8 shifted to paralytic after 6-9 mo muscle eval).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "paf55_outbreak_fatal",
@@ -173,7 +188,9 @@
       "locator": "p. 856; Table 3",
       "parent_obs_id": "paf55_outbreak_bul",
       "deaths_n": 14,
-      "notes": "All 14 fatal cases had bulbar involvement; overlaps bod54_roch_outbreak_fatal (4 fatal aged 0-14 yr, of whom 3 tonsillectomized)."
+      "notes": "All 14 fatal cases had bulbar involvement; overlaps bod54_roch_outbreak_fatal (4 fatal aged 0-14 yr, of whom 3 tonsillectomized).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "paf55_t1_age_0_4",
@@ -192,7 +209,12 @@
       "parent_obs_id": "paf55_outbreak_comb",
       "age_min_yr": 0,
       "age_max_yr": 4,
-      "notes": "Non-canonical age split of the 215 Olmsted 1952 cases."
+      "notes": "Non-canonical age split of the 215 Olmsted 1952 cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "paf55_t1_age_5_14",
@@ -211,7 +233,12 @@
       "parent_obs_id": "paf55_outbreak_comb",
       "age_min_yr": 5,
       "age_max_yr": 14,
-      "notes": "Non-canonical age split of the 215 Olmsted 1952 cases."
+      "notes": "Non-canonical age split of the 215 Olmsted 1952 cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "paf55_t1_age_15_24",
@@ -230,7 +257,12 @@
       "parent_obs_id": "paf55_outbreak_comb",
       "age_min_yr": 15,
       "age_max_yr": 24,
-      "notes": "Non-canonical age split of the 215 Olmsted 1952 cases."
+      "notes": "Non-canonical age split of the 215 Olmsted 1952 cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "paf55_t1_age_25p",
@@ -248,7 +280,11 @@
       "locator": "Table 1, p. 859",
       "parent_obs_id": "paf55_outbreak_comb",
       "age_min_yr": 25,
-      "notes": "Non-canonical age split of the 215 Olmsted 1952 cases."
+      "notes": "Non-canonical age split of the 215 Olmsted 1952 cases.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "paf55_t5_q1_np_0_4",
@@ -274,7 +310,12 @@
         "quartile_subtype_total": 7,
         "observed_pct_in_quartile": 13,
         "expected_pct_in_quartile": 22
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q1_np_5_14",
@@ -300,7 +341,12 @@
         "quartile_subtype_total": 7,
         "observed_pct_in_quartile": 13,
         "expected_pct_in_quartile": 22
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q1_np_15p",
@@ -325,7 +371,11 @@
         "quartile_subtype_total": 7,
         "observed_pct_in_quartile": 13,
         "expected_pct_in_quartile": 22
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q1_spi_0_4",
@@ -351,7 +401,12 @@
         "quartile_subtype_total": 31,
         "observed_pct_in_quartile": 57,
         "expected_pct_in_quartile": 50
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q1_spi_5_14",
@@ -377,7 +432,12 @@
         "quartile_subtype_total": 31,
         "observed_pct_in_quartile": 57,
         "expected_pct_in_quartile": 50
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q1_spi_15p",
@@ -402,7 +462,11 @@
         "quartile_subtype_total": 31,
         "observed_pct_in_quartile": 57,
         "expected_pct_in_quartile": 50
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q1_bul_0_4",
@@ -428,7 +492,12 @@
         "quartile_subtype_total": 16,
         "observed_pct_in_quartile": 30,
         "expected_pct_in_quartile": 28
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q1_bul_5_14",
@@ -454,7 +523,12 @@
         "quartile_subtype_total": 16,
         "observed_pct_in_quartile": 30,
         "expected_pct_in_quartile": 28
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q1_bul_15p",
@@ -479,7 +553,11 @@
         "quartile_subtype_total": 16,
         "observed_pct_in_quartile": 30,
         "expected_pct_in_quartile": 28
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q2_np_0_4",
@@ -505,7 +583,12 @@
         "quartile_subtype_total": 12,
         "observed_pct_in_quartile": 22,
         "expected_pct_in_quartile": 22
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q2_np_5_14",
@@ -531,7 +614,12 @@
         "quartile_subtype_total": 12,
         "observed_pct_in_quartile": 22,
         "expected_pct_in_quartile": 22
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q2_np_15p",
@@ -556,7 +644,11 @@
         "quartile_subtype_total": 12,
         "observed_pct_in_quartile": 22,
         "expected_pct_in_quartile": 22
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q2_spi_0_4",
@@ -582,7 +674,12 @@
         "quartile_subtype_total": 21,
         "observed_pct_in_quartile": 38,
         "expected_pct_in_quartile": 47
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q2_spi_5_14",
@@ -608,7 +705,12 @@
         "quartile_subtype_total": 21,
         "observed_pct_in_quartile": 38,
         "expected_pct_in_quartile": 47
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q2_spi_15p",
@@ -633,7 +735,11 @@
         "quartile_subtype_total": 21,
         "observed_pct_in_quartile": 38,
         "expected_pct_in_quartile": 47
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q2_bul_0_4",
@@ -659,7 +765,12 @@
         "quartile_subtype_total": 22,
         "observed_pct_in_quartile": 40,
         "expected_pct_in_quartile": 31
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q2_bul_5_14",
@@ -685,7 +796,12 @@
         "quartile_subtype_total": 22,
         "observed_pct_in_quartile": 40,
         "expected_pct_in_quartile": 31
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q2_bul_15p",
@@ -710,7 +826,11 @@
         "quartile_subtype_total": 22,
         "observed_pct_in_quartile": 40,
         "expected_pct_in_quartile": 31
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q3_np_0_4",
@@ -736,7 +856,12 @@
         "quartile_subtype_total": 15,
         "observed_pct_in_quartile": 28,
         "expected_pct_in_quartile": 21
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q3_np_5_14",
@@ -762,7 +887,12 @@
         "quartile_subtype_total": 15,
         "observed_pct_in_quartile": 28,
         "expected_pct_in_quartile": 21
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q3_np_15p",
@@ -787,7 +917,11 @@
         "quartile_subtype_total": 15,
         "observed_pct_in_quartile": 28,
         "expected_pct_in_quartile": 21
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q3_spi_0_4",
@@ -813,7 +947,12 @@
         "quartile_subtype_total": 27,
         "observed_pct_in_quartile": 51,
         "expected_pct_in_quartile": 49
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q3_spi_5_14",
@@ -839,7 +978,12 @@
         "quartile_subtype_total": 27,
         "observed_pct_in_quartile": 51,
         "expected_pct_in_quartile": 49
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q3_spi_15p",
@@ -864,7 +1008,11 @@
         "quartile_subtype_total": 27,
         "observed_pct_in_quartile": 51,
         "expected_pct_in_quartile": 49
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q3_bul_0_4",
@@ -890,7 +1038,12 @@
         "quartile_subtype_total": 11,
         "observed_pct_in_quartile": 21,
         "expected_pct_in_quartile": 30
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q3_bul_5_14",
@@ -916,7 +1069,12 @@
         "quartile_subtype_total": 11,
         "observed_pct_in_quartile": 21,
         "expected_pct_in_quartile": 30
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q3_bul_15p",
@@ -941,7 +1099,11 @@
         "quartile_subtype_total": 11,
         "observed_pct_in_quartile": 21,
         "expected_pct_in_quartile": 30
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q4_np_0_4",
@@ -967,7 +1129,12 @@
         "quartile_subtype_total": 12,
         "observed_pct_in_quartile": 23,
         "expected_pct_in_quartile": 21
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q4_np_5_14",
@@ -993,7 +1160,12 @@
         "quartile_subtype_total": 12,
         "observed_pct_in_quartile": 23,
         "expected_pct_in_quartile": 21
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q4_np_15p",
@@ -1018,7 +1190,11 @@
         "quartile_subtype_total": 12,
         "observed_pct_in_quartile": 23,
         "expected_pct_in_quartile": 21
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q4_spi_0_4",
@@ -1044,7 +1220,12 @@
         "quartile_subtype_total": 24,
         "observed_pct_in_quartile": 45,
         "expected_pct_in_quartile": 46
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q4_spi_5_14",
@@ -1070,7 +1251,12 @@
         "quartile_subtype_total": 24,
         "observed_pct_in_quartile": 45,
         "expected_pct_in_quartile": 46
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q4_spi_15p",
@@ -1095,7 +1281,11 @@
         "quartile_subtype_total": 24,
         "observed_pct_in_quartile": 45,
         "expected_pct_in_quartile": 46
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q4_bul_0_4",
@@ -1121,7 +1311,12 @@
         "quartile_subtype_total": 17,
         "observed_pct_in_quartile": 32,
         "expected_pct_in_quartile": 33
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q4_bul_5_14",
@@ -1147,7 +1342,12 @@
         "quartile_subtype_total": 17,
         "observed_pct_in_quartile": 32,
         "expected_pct_in_quartile": 33
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "paf55_t5_q4_bul_15p",
@@ -1172,7 +1372,11 @@
         "quartile_subtype_total": 17,
         "observed_pct_in_quartile": 32,
         "expected_pct_in_quartile": 33
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     }
   ],
   "human_cofactors_and_ve": [
@@ -1404,7 +1608,9 @@
         "case_pct": 31,
         "control_pct": 31,
         "age_adj_control_pct": 23
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t1_srv_tot",
@@ -1428,7 +1634,9 @@
         "case_pct": 31,
         "control_pct": 34,
         "age_adj_control_pct": 22
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t2_cnt_prof",
@@ -1451,7 +1659,9 @@
       "extra": {
         "case_obs_pct": 47,
         "contact_age_adj_pct": 39
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t2_srv_prof",
@@ -1474,7 +1684,9 @@
       "extra": {
         "case_obs_pct": 47,
         "survey_age_adj_pct": 36
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t2_cnt_cler",
@@ -1497,7 +1709,9 @@
       "extra": {
         "case_obs_pct": 27,
         "contact_age_adj_pct": 24
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t2_srv_cler",
@@ -1520,7 +1734,9 @@
       "extra": {
         "case_obs_pct": 27,
         "survey_age_adj_pct": 25
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t2_cnt_semi",
@@ -1543,7 +1759,9 @@
       "extra": {
         "case_obs_pct": 23,
         "contact_age_adj_pct": 14
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t2_srv_semi",
@@ -1566,7 +1784,9 @@
       "extra": {
         "case_obs_pct": 23,
         "survey_age_adj_pct": 14
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t2_cnt_farm",
@@ -1589,7 +1809,9 @@
       "extra": {
         "case_obs_pct": 22,
         "contact_age_adj_pct": 14
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t2_srv_farm",
@@ -1612,7 +1834,9 @@
       "extra": {
         "case_obs_pct": 22,
         "survey_age_adj_pct": 15
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t3_bul",
@@ -1633,7 +1857,9 @@
       "extra": {
         "age_adj_to_bulbar_pct": null,
         "total_n": 66
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t3_spi",
@@ -1654,7 +1880,9 @@
       "extra": {
         "age_adj_to_bulbar_pct": 27,
         "total_n": 103
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t3_np",
@@ -1675,7 +1903,9 @@
       "extra": {
         "age_adj_to_bulbar_pct": 28,
         "total_n": 46
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t3_cnt",
@@ -1696,7 +1926,9 @@
       "extra": {
         "age_adj_to_bulbar_pct": 25,
         "total_n": 3297
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t3_srv",
@@ -1717,7 +1949,9 @@
       "extra": {
         "age_adj_to_bulbar_pct": 25,
         "total_n": 2184
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t3_bul_vs_nonbul",
@@ -1741,7 +1975,9 @@
         "bulbar_pct": 48,
         "nonbulbar_crude_pct": 22.8,
         "nonbulbar_age_adj_pct": 27
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t4_bul",
@@ -1924,7 +2160,9 @@
       "notes": "Age-adjusted rate in nontonsillectomized = 226 per 100,000 (crude 149/32,400 = 459.9; age-adj accounts for older age of tonsillectomized population).",
       "extra": {
         "unexposed_age_adj_rate_per_100k": 226
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_pop_ar_bul",
@@ -1948,7 +2186,9 @@
         "unexposed_age_adj_rate_per_100k": 63,
         "expected_exposed_cases": 11,
         "excess_exposed_cases": 21
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_pop_mort_bul",
@@ -1972,7 +2212,9 @@
         "unexposed_age_adj_rate_per_100k": 24,
         "expected_exposed_deaths": 4,
         "excess_exposed_deaths": 3
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t6_prof",
@@ -1996,7 +2238,9 @@
         "bulbar_expected_n": 8.0,
         "nonbulbar_obs_pct": 40,
         "nonbulbar_age_adj_pct": 47
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t6_cler",
@@ -2020,7 +2264,9 @@
         "bulbar_expected_n": 5.2,
         "nonbulbar_obs_pct": 21,
         "nonbulbar_age_adj_pct": 40
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t6_semi",
@@ -2044,7 +2290,9 @@
         "bulbar_expected_n": 1.4,
         "nonbulbar_obs_pct": 10,
         "nonbulbar_age_adj_pct": 7
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t6_farm",
@@ -2068,7 +2316,9 @@
         "bulbar_expected_n": 2.8,
         "nonbulbar_obs_pct": 15,
         "nonbulbar_age_adj_pct": 19
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_im_antigen_1mo",
@@ -2091,7 +2341,9 @@
         "recent_im_among_nt": 2,
         "initial_penicillin_pct_t": 9,
         "initial_penicillin_pct_nt": 8
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "paf55_t7_preg_cnt_15_24",

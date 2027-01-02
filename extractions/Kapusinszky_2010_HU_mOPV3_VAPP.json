@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "Kapusinszky_2010_HU_mOPV3_VAPP",
   "pdf_sha256": "73ae48025eb5407cd8ba1b8fa6ff8bbbab8f4526f6deb8e0e9a73d5599fe5dcf",
   "pdf_page_count": 7,
@@ -121,7 +121,10 @@
       "locator": "p.213 (PDF p.3)",
       "notes": "Non-canonical: 5 PV1 + 1 PV2 + 8 PV3 + 19 negative + 3 not tested = 36 (compare Domok 1984 citing 38 cases in 1960).",
       "obs_year_start": 1960,
-      "obs_year_end": 1960
+      "obs_year_end": 1960,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "kap10_1960_pv1",
@@ -145,7 +148,8 @@
       },
       "notes": "Non-canonical 1960 breakdown.",
       "obs_year_start": 1960,
-      "obs_year_end": 1960
+      "obs_year_end": 1960,
+      "time_basis": "year"
     },
     {
       "obs_id": "kap10_1960_pv2",
@@ -166,7 +170,8 @@
       "locator": "p.213 (PDF p.3)",
       "notes": "Non-canonical 1960 breakdown.",
       "obs_year_start": 1960,
-      "obs_year_end": 1960
+      "obs_year_end": 1960,
+      "time_basis": "year"
     },
     {
       "obs_id": "kap10_1960_pv3",
@@ -190,7 +195,8 @@
       },
       "notes": "Non-canonical 1960 breakdown.",
       "obs_year_start": 1960,
-      "obs_year_end": 1960
+      "obs_year_end": 1960,
+      "time_basis": "year"
     },
     {
       "obs_id": "kap10_1960_neg",
@@ -210,7 +216,8 @@
       "locator": "p.213 (PDF p.3)",
       "notes": "Non-canonical 1960 breakdown: specimens negative for poliovirus.",
       "obs_year_start": 1960,
-      "obs_year_end": 1960
+      "obs_year_end": 1960,
+      "time_basis": "year"
     },
     {
       "obs_id": "kap10_1960_untested",
@@ -230,7 +237,8 @@
       "locator": "p.213 (PDF p.3)",
       "notes": "Non-canonical 1960 breakdown: specimens not tested.",
       "obs_year_start": 1960,
-      "obs_year_end": 1960
+      "obs_year_end": 1960,
+      "time_basis": "year"
     },
     {
       "obs_id": "kap10_1961_1990_tot",
@@ -381,7 +389,10 @@
         "county": "Vas",
         "diagnosis_raw": "Poliomyelitis",
         "year": 1960
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4.5
     },
     {
       "case_id": "kap10_pt02",
@@ -402,7 +413,10 @@
         "county": "Baranya",
         "diagnosis_raw": "Poliomyelitis",
         "year": 1960
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     },
     {
       "case_id": "kap10_pt03",
@@ -423,7 +437,10 @@
         "county": "Veszprem",
         "diagnosis_raw": "Poliomyelitis",
         "year": 1960
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "case_id": "kap10_pt04",
@@ -445,7 +462,10 @@
         "diagnosis_raw": "Poliomyelitis",
         "year": 1960,
         "n_isolates": 2
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.92
     },
     {
       "case_id": "kap10_pt05",
@@ -466,7 +486,10 @@
         "county": "Fejer",
         "diagnosis_raw": "Poliomyelitis",
         "year": 1960
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5
     },
     {
       "case_id": "kap10_pt06",
@@ -487,7 +510,10 @@
         "county": "Borsod",
         "diagnosis_raw": "Poliomyelitis",
         "year": 1960
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75
     },
     {
       "case_id": "kap10_pt07",
@@ -509,7 +535,10 @@
         "diagnosis_raw": "Poliomyelitis",
         "year": 1960,
         "n_isolates": 2
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.67
     },
     {
       "case_id": "kap10_pt08",
@@ -530,7 +559,10 @@
         "county": "Baranya",
         "diagnosis_raw": "Poliomyelitis",
         "year": 1960
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "kap10_pt09",
@@ -551,7 +583,10 @@
         "county": "Bacs-Kiskun",
         "diagnosis_raw": "Limb paresis",
         "year": 1961
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75
     },
     {
       "case_id": "kap10_pt10",
@@ -574,7 +609,10 @@
         "diagnosis_raw": "Flaccid paralysis",
         "year": 1961,
         "recombinant_3d": "Sabin 3 / Sabin 1"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5
     },
     {
       "case_id": "kap10_pt11",
@@ -596,7 +634,10 @@
         "diagnosis_raw": "Poliomyelitis",
         "year": 1961,
         "n_isolates": 2
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.92
     },
     {
       "case_id": "kap10_pt12",
@@ -617,7 +658,10 @@
         "county": "Gyor-Sopron",
         "diagnosis_raw": "Poliomyelitis",
         "year": 1962
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.92
     },
     {
       "case_id": "kap10_pt13",
@@ -638,7 +682,10 @@
         "county": "Fejer",
         "diagnosis_raw": "Poliomyelitis",
         "year": 1962
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.58
     },
     {
       "case_id": "kap10_pt14",
@@ -659,7 +706,10 @@
         "county": "Tolna",
         "diagnosis_raw": "Poliomyelitis",
         "year": 1962
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "case_id": "kap10_pt15",
@@ -680,7 +730,10 @@
         "county": "Pest",
         "diagnosis_raw": "Poliomyelitis",
         "year": 1967
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.42
     }
   ],
   "animal_and_molecular_phenotypes": [

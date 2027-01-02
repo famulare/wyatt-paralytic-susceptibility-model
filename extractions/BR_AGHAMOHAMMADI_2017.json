@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_AGHAMOHAMMADI_2017",
   "pdf_sha256": "c0ae33ba9347dd12ceb434b206066baf68dd03fb5857b7584710ffb8bf12ad97",
   "pdf_page_count": 10,
@@ -305,7 +305,10 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4, Table 2",
-      "notes": "Past medical history of paralytic disease (not linked to active PV/iVDPV shedding at sampling; p.8 notes non-polio differential diagnoses in PID)."
+      "notes": "Past medical history of paralytic disease (not linked to active PV/iVDPV shedding at sampling; p.8 notes non-polio differential diagnoses in PID).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "obs_id": "agha17_hx_par_cvid",
@@ -332,7 +335,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4, Table 2",
-      "notes": "Past medical history of paralytic disease in CVID subgroup; 1.25% printed verbatim p.4."
+      "notes": "Past medical history of paralytic disease in CVID subgroup; 1.25% printed verbatim p.4.",
+      "time_basis": "survey"
     },
     {
       "obs_id": "agha17_hx_par_agamma",
@@ -359,7 +363,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4, Table 2",
-      "notes": "Past medical history of paralytic disease in agammaglobulinemia subgroup; 4% printed verbatim p.4."
+      "notes": "Past medical history of paralytic disease in agammaglobulinemia subgroup; 4% printed verbatim p.4.",
+      "time_basis": "survey"
     },
     {
       "obs_id": "agha17_hx_par_scid",
@@ -386,7 +391,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4, Table 2",
-      "notes": "Zero prior paralytic disease reported in SCID subgroup."
+      "notes": "Zero prior paralytic disease reported in SCID subgroup.",
+      "time_basis": "survey"
     },
     {
       "obs_id": "agha17_hx_par_mhcii",
@@ -413,7 +419,8 @@
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.4, Table 2",
-      "notes": "Zero prior paralytic disease reported in MHC class II deficiency subgroup."
+      "notes": "Zero prior paralytic disease reported in MHC class II deficiency subgroup.",
+      "time_basis": "survey"
     }
   ],
   "human_serology": [],
@@ -960,7 +967,9 @@
         "ab_mean_age_yr_text": "9.2 (7.3)",
         "age_diff_p": 0.044
       },
-      "notes": "Text prints 10-fold increased risk of excreting poliovirus (10.7% vs 1.0%, p<0.001); all 5 iVDPVs occurred in combined immunodeficiency (5/65 vs 0/570)."
+      "notes": "Text prints 10-fold increased risk of excreting poliovirus (10.7% vs 1.0%, p<0.001); all 5 iVDPVs occurred in combined immunodeficiency (5/65 vs 0/570).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "agha17_npev_sex",
@@ -989,7 +998,9 @@
         "outcome_agent": "non_polio_ev",
         "note": "Non-significant difference reported on p.5; counts from Table 4 and Table 2"
       },
-      "notes": "No difference in NPEV prevalence by gender (5.1% males vs 3.6% females)."
+      "notes": "No difference in NPEV prevalence by gender (5.1% males vs 3.6% females).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "agha17_mhcii_vs_other_npev",
@@ -1018,7 +1029,9 @@
         "exposed_pct": 27.27,
         "unexposed_pct": 4.33
       },
-      "notes": "Higher prevalence of NPEV in MHC II deficient patients vs other PIDs (p=0.012)."
+      "notes": "Higher prevalence of NPEV in MHC II deficient patients vs other PIDs (p=0.012).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -1040,7 +1053,10 @@
       "pid_or_cofactor": "CVID; Tunisia",
       "is_primary_extract": "TRUE",
       "locator": "p.5, Table 3",
-      "notes": "Non-paralytic excreter."
+      "notes": "Non-paralytic excreter.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7
     },
     {
       "case_id": "agha17_t3_12_007",
@@ -1065,7 +1081,10 @@
         "excretion_months_table3": 5,
         "ref_link": "Driss et al. 2014 JCM (Ref 17)"
       },
-      "notes": "Explicitly linked to Ref 17 Driss et al. 2014 (sibling/community reinfection episodes). Non-paralytic."
+      "notes": "Explicitly linked to Ref 17 Driss et al. 2014 (sibling/community reinfection episodes). Non-paralytic.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 11
     },
     {
       "case_id": "agha17_t3_12_025",
@@ -1085,7 +1104,10 @@
       "pid_or_cofactor": "MHC class II deficiency; Tunisia",
       "is_primary_extract": "TRUE",
       "locator": "p.5, Table 3",
-      "notes": "Non-paralytic excreter."
+      "notes": "Non-paralytic excreter.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7
     },
     {
       "case_id": "agha17_t3_14_057",
@@ -1105,7 +1127,10 @@
       "pid_or_cofactor": "Agammaglobulinemia; Iran",
       "is_primary_extract": "TRUE",
       "locator": "p.5, Table 3",
-      "notes": "Non-paralytic excreter."
+      "notes": "Non-paralytic excreter.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6
     },
     {
       "case_id": "agha17_t3_14_108",
@@ -1131,7 +1156,10 @@
         "excretion_months_text_p6": 5,
         "pid_gene": "CIITA"
       },
-      "notes": "Discrepancy between Table 3 (10 mo) and text p.6 (5 mo) logged in source_discrepancies. Non-paralytic."
+      "notes": "Discrepancy between Table 3 (10 mo) and text p.6 (5 mo) logged in source_discrepancies. Non-paralytic.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.83
     },
     {
       "case_id": "agha17_t3_14_116",
@@ -1155,7 +1183,10 @@
         "vp1_pct_divergence": 0.6,
         "pid_gene": "ADA"
       },
-      "notes": "Classified as iVDPV by authors despite 0.6% sitting at the >0.6% threshold. Non-paralytic."
+      "notes": "Classified as iVDPV by authors despite 0.6% sitting at the >0.6% threshold. Non-paralytic.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.25
     },
     {
       "case_id": "agha17_t3_14_117",
@@ -1179,7 +1210,10 @@
         "vp1_pct_divergence": 1.0,
         "pid_gene": "RAG1"
       },
-      "notes": "Non-paralytic excreter."
+      "notes": "Non-paralytic excreter.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "case_id": "agha17_t3_26_012",
@@ -1199,7 +1233,10 @@
       "pid_or_cofactor": "CVID; Ankara, Turkey",
       "is_primary_extract": "TRUE",
       "locator": "p.5, Table 3",
-      "notes": "Non-paralytic excreter; likely secondary exposure given 7 yr since last OPV and 0 changes."
+      "notes": "Non-paralytic excreter; likely secondary exposure given 7 yr since last OPV and 0 changes.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 22
     },
     {
       "case_id": "agha17_t3_27_030",
@@ -1219,7 +1256,10 @@
       "pid_or_cofactor": "MHC class II deficiency; Ankara, Turkey",
       "is_primary_extract": "TRUE",
       "locator": "p.5, Table 3",
-      "notes": "Not counted among the 5 iVDPVs; sequence pending at publication."
+      "notes": "Not counted among the 5 iVDPVs; sequence pending at publication.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2.5
     },
     {
       "case_id": "agha17_t3_20_003",
@@ -1239,7 +1279,10 @@
       "pid_or_cofactor": "Agammaglobulinemia; Istanbul, Turkey",
       "is_primary_extract": "TRUE",
       "locator": "p.5, Table 3",
-      "notes": "Non-paralytic excreter."
+      "notes": "Non-paralytic excreter.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.67
     },
     {
       "case_id": "agha17_t3_11_031",
@@ -1263,7 +1306,10 @@
         "vp1_nt_changes": 15,
         "pid_gene": "RAG1"
       },
-      "notes": "Highest VP1 divergence in study; only iVDPV3. Non-paralytic."
+      "notes": "Highest VP1 divergence in study; only iVDPV3. Non-paralytic.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.92
     },
     {
       "case_id": "agha17_t3_19_021",
@@ -1283,7 +1329,10 @@
       "pid_or_cofactor": "CVID; Yekaterinburg, Russia",
       "is_primary_extract": "TRUE",
       "locator": "p.5, Table 3",
-      "notes": "Non-paralytic excreter."
+      "notes": "Non-paralytic excreter.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 13
     },
     {
       "case_id": "agha17_t3_19_023",
@@ -1303,7 +1352,10 @@
       "pid_or_cofactor": "Agammaglobulinemia; Yekaterinburg, Russia",
       "is_primary_extract": "TRUE",
       "locator": "p.5, Table 3",
-      "notes": "Non-paralytic excreter."
+      "notes": "Non-paralytic excreter.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6.5
     }
   ],
   "animal_and_molecular_phenotypes": [],

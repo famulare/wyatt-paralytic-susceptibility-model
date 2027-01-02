@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "grassly_2009_india_mucosal_jid",
   "pdf_sha256": "fca7b4a6eca82a0731bc4122a5fd47e5f609103d94095c25f031ffbf835075bd",
   "pdf_page_count": 8,
@@ -127,7 +127,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "Methods p.796",
-      "notes": "665 AFP cases under review by National Expert Review Committee for Case Classification as possible VAPP (vaccine PV in >=1 stool + paralysis onset after last OPV + residual paralysis at follow-up); excluded from mucosal VE regression."
+      "notes": "665 AFP cases under review by National Expert Review Committee for Case Classification as possible VAPP (vaccine PV in >=1 stool + paralysis onset after last OPV + residual paralysis at follow-up); excluded from mucosal VE regression.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     }
   ],
   "virological_surveillance_and_shedding": [

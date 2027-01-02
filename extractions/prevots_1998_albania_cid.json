@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "prevots_1998_albania_cid",
   "pdf_sha256": "e23201e9dc599b01efa342d281683cb44893c2bab61bf36379cbb078a73cac21",
   "pdf_page_count": 8,
@@ -233,7 +233,12 @@
       "reported_rate_per_100k": 13.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.4-6,Table 2,Fig. 4 (j.pp.421-423)",
-      "notes": "Unique age-specific count + printed attack rate (13/100,000). Text p.422 says all <1 yr patients were <6 mo; note index 12-mo-old VAPP case on p.421."
+      "notes": "Unique age-specific count + printed attack rate (13/100,000). Text p.422 says all <1 yr patients were <6 mo; note index 12-mo-old VAPP case on p.421.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_age_1_4",
@@ -296,7 +301,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.4-6,Table 2,Fig. 4 (j.pp.421-423)",
-      "notes": "Unique Table 2 count; text prints range 5.7-6.1/100,000 across 11-14, 15-18, and 26-36 y."
+      "notes": "Unique Table 2 count; text prints range 5.7-6.1/100,000 across 11-14, 15-18, and 26-36 y.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_age_15_18",
@@ -317,7 +327,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.4-6,Table 2,Fig. 4 (j.pp.421-423)",
-      "notes": "Unique Table 2 count; text prints range 5.7-6.1/100,000 across 11-14, 15-18, and 26-36 y."
+      "notes": "Unique Table 2 count; text prints range 5.7-6.1/100,000 across 11-14, 15-18, and 26-36 y.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 19,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_age_19_25",
@@ -339,7 +354,12 @@
       "reported_rate_per_100k": 10.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.2,4-6,Table 2,Fig. 4 (j.pp.419,421-423)",
-      "notes": "Unique Table 2 count + printed peak adult attack rate (10/100,000); 2-dose MOPV cohort stored 1-6 wk without refrigeration."
+      "notes": "Unique Table 2 count + printed peak adult attack rate (10/100,000); 2-dose MOPV cohort stored 1-6 wk without refrigeration.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 19,
+      "age_upper_exclusive_yr": 26,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_age_26_36",
@@ -360,7 +380,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.4-6,Table 2,Fig. 4 (j.pp.421-423)",
-      "notes": "Unique Table 2 count; text prints range 5.7-6.1/100,000 across 11-14, 15-18, and 26-36 y."
+      "notes": "Unique Table 2 count; text prints range 5.7-6.1/100,000 across 11-14, 15-18, and 26-36 y.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 26,
+      "age_upper_exclusive_yr": 37,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_age_37_51",
@@ -382,7 +407,12 @@
       "reported_rate_per_100k": 1.3,
       "is_primary_extract": "TRUE",
       "locator": "pp.4-6,Table 2,Fig. 4 (j.pp.421-423)",
-      "notes": "Unique Table 2 count + printed attack rate (1.3/100,000)."
+      "notes": "Unique Table 2 count + printed attack rate (1.3/100,000).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 37,
+      "age_upper_exclusive_yr": 52,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_age_1_10_rate",
@@ -404,7 +434,12 @@
       "reported_rate_per_100k": 1.7,
       "is_primary_extract": "TRUE",
       "locator": "p.5 (j.p.422)",
-      "notes": "Sum of Table 2 1-4 y (5) + 5-10 y (8) = 13; printed attack rate 1.7/100,000."
+      "notes": "Sum of Table 2 1-4 y (5) + 5-10 y (8) = 13; printed attack rate 1.7/100,000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_age_11_36_share",
@@ -426,7 +461,12 @@
       "case_share_pct": 78.0,
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.421)",
-      "notes": "Matches Table 2 sum 19+14+38+36 = 107 (77.5%, printed 78%)."
+      "notes": "Matches Table 2 sum 19+14+38+36 = 107 (77.5%, printed 78%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 37,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_sex_male",
@@ -446,7 +486,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.6 (j.p.423)",
-      "notes": "Unique exact sex counts (9 deaths / 98 male = 9.2%, printed 9%)."
+      "notes": "Unique exact sex counts (9 deaths / 98 male = 9.2%, printed 9%).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_sex_female",
@@ -466,7 +509,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.6 (j.p.423)",
-      "notes": "Unique exact sex counts (7 deaths / 40 female = 17.5%, printed 18%)."
+      "notes": "Unique exact sex counts (7 deaths / 40 female = 17.5%, printed 18%).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_cfr_total_16",
@@ -533,7 +579,12 @@
       "reported_pct": 15.0,
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 2 (j.p.423)",
-      "notes": "5/33 = 15.2% (matches Table 2: 19+14=33)."
+      "notes": "5/33 = 15.2% (matches Table 2: 19+14=33).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 19,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_cfr_19_25",
@@ -556,7 +607,12 @@
       "reported_pct": 18.0,
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 2 (j.p.423)",
-      "notes": "Text prints 'Seven (18%) of 33' (typo for 38 from Table 2; 7/38=18.4%, whereas 7/33=21.2%; flagged in source_discrepancies)."
+      "notes": "Text prints 'Seven (18%) of 33' (typo for 38 from Table 2; 7/38=18.4%, whereas 7/33=21.2%; flagged in source_discrepancies).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 19,
+      "age_upper_exclusive_yr": 26,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_cfr_gt26",
@@ -579,7 +635,8 @@
       "reported_pct": 9.0,
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 2 (j.p.423)",
-      "notes": "4/44 = 9.1% (matches Table 2: 36+8=44)."
+      "notes": "4/44 = 9.1% (matches Table 2: 36+8=44).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_cfr_first69",
@@ -600,7 +657,8 @@
       "reported_pct": 16.0,
       "is_primary_extract": "TRUE",
       "locator": "p.6 (j.p.423)",
-      "notes": "11/69 = 15.9% (printed 16%) in first half of outbreak."
+      "notes": "11/69 = 15.9% (printed 16%) in first half of outbreak.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al96p_cfr_last69",
@@ -621,7 +679,8 @@
       "reported_pct": 7.0,
       "is_primary_extract": "TRUE",
       "locator": "p.6 (j.p.423)",
-      "notes": "5/69 = 7.2% (printed 7%) in second half of outbreak."
+      "notes": "5/69 = 7.2% (printed 7%) in second half of outbreak.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "al77_78_outbreak_78",

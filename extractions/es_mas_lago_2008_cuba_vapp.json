@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_mas_lago_2008_cuba_vapp",
   "pdf_sha256": "5bd4826665901d898ee872098f974a0481604520305e336be19a3dc43c924d0e",
   "pdf_page_count": 14,
@@ -181,7 +181,12 @@
       "locator": "p.13,Table 3",
       "visual_verified": "TRUE",
       "notes": "1 in 741,886 (7,418,855 <1y x 2 doses)",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "event"
     },
     {
       "obs_id": "cu_vapp_d1_1992",
@@ -210,7 +215,12 @@
       "notes": "1 in 52,140 (11.8x sporadic); 10 Mar-9 Apr 1992, 19-25d post-tOPV",
       "is_canonical_partition": "FALSE",
       "obs_year_start": 1992,
-      "obs_year_end": 1992
+      "obs_year_end": 1992,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "event"
     },
     {
       "obs_id": "cu_vapp_d1_89_92",
@@ -237,7 +247,12 @@
       "locator": "p.13,Table 3",
       "visual_verified": "TRUE",
       "notes": "1 in 84,670 (7.2x sporadic)",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "event"
     },
     {
       "obs_id": "cu_vapp_d1_90_92",
@@ -264,7 +279,12 @@
       "locator": "p.13,Table 3",
       "visual_verified": "TRUE",
       "notes": "1 in 83,202",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "event"
     },
     {
       "obs_id": "cu_vapp_d1_93_06",
@@ -291,7 +311,12 @@
       "locator": "p.13,Table 3",
       "visual_verified": "TRUE",
       "notes": "1 in 483,365; post-surge reversion",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "event"
     },
     {
       "obs_id": "cu_vapp_d1_all",
@@ -318,7 +343,12 @@
       "locator": "p.13,Table 3",
       "visual_verified": "TRUE",
       "notes": "1 in 379,888",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "event"
     },
     {
       "obs_id": "cu_vapp_d1_spor",
@@ -345,7 +375,12 @@
       "locator": "p.13,Table 3",
       "visual_verified": "TRUE",
       "notes": "1 in 612,864; text p.7 says 10 dose-1 while Table 3 divides by 11",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "event"
     },
     {
       "obs_id": "cu_vapp_sero_s1",
@@ -374,7 +409,12 @@
       "notes": "Serotype breakdown of 20 VAPP cases (PV2 vs PV3 p<0.05)",
       "case_share_pct": 5.0,
       "partition_axis": "serotype_1963_2006",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "cu_vapp_sero_s2",
@@ -403,7 +443,12 @@
       "notes": "Serotype breakdown of 20 VAPP cases (PV2 vs PV3 p<0.05)",
       "case_share_pct": 70.0,
       "partition_axis": "serotype_1963_2006",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "cu_vapp_sero_s23",
@@ -432,7 +477,12 @@
       "notes": "Sabin2+Sabin3 mixed",
       "case_share_pct": 5.0,
       "partition_axis": "serotype_1963_2006",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "cu_vapp_sero_s3",
@@ -461,7 +511,12 @@
       "notes": "Serotype breakdown of 20 VAPP cases (PV2 vs PV3 p<0.05)",
       "case_share_pct": 20.0,
       "partition_axis": "serotype_1963_2006",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     }
   ],
   "human_serology": [

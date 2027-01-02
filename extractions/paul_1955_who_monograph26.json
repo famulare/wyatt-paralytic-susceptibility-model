@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "paul_1955_who_monograph26",
   "pdf_sha256": "a17331655966a4a37803a0716f64578bca1c212af77a68e0e179cf9ce5f7c83e",
   "pdf_page_count": 21,
@@ -6653,7 +6653,9 @@
       "extra": {
         "ratio": "1 in 100 or fewer",
         "conclusion": "about 1 in 100"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "paul55_northeast",
@@ -6691,7 +6693,9 @@
         "sewage_catchment_population": 625000,
         "city": "New York City",
         "estimated_clinical_to_silent": "about 1:1000"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "paul55_estimate12",
@@ -6707,7 +6711,9 @@
       "row_granularity": "marginal_total",
       "extra": {
         "clinical_to_silent": "1:100"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "paul55_estimate24",
@@ -6723,7 +6729,9 @@
       "row_granularity": "marginal_total",
       "extra": {
         "clinical_to_silent": "1:200"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "paul55_frank0",
@@ -6877,7 +6885,9 @@
         "attack_rate_raw": "almost 60%",
         "superseded_or_overlap_with": "peart_1949_chesterfield / peart_t2_total",
         "lowest_attack_rate": "infants"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -6893,7 +6903,9 @@
       "timing_relative_to_outbreak": "longitudinal_followup",
       "row_granularity": "marginal_total",
       "value_provenance": "author_estimated",
-      "notes": "Oropharynx about one week from onset"
+      "notes": "Oropharynx about one week from onset",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "paul55_intestinal",
@@ -6907,7 +6919,9 @@
       "timing_relative_to_outbreak": "longitudinal_followup",
       "row_granularity": "marginal_total",
       "value_provenance": "author_estimated",
-      "notes": "Three to six weeks or longer, up to 17 weeks from onset"
+      "notes": "Three to six weeks or longer, up to 17 weeks from onset",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "paul55_ny",

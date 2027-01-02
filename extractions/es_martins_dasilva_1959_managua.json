@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_martins_dasilva_1959_managua",
   "pdf_sha256": "19f89dea21c616e899f9f1e360ae581419d8810d538a8a82334d7481529d58a8",
   "pdf_page_count": 13,
@@ -231,7 +231,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 Dept of Managua (total 107, 44.1/100k)",
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_dept_15_19y",
@@ -259,7 +264,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 Dept of Managua (total 107, 44.1/100k)",
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_dept_1y",
@@ -287,7 +297,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 Dept of Managua (total 107, 44.1/100k)",
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_dept_20_29y",
@@ -315,7 +330,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 Dept of Managua (total 107, 44.1/100k)",
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_dept_2y",
@@ -343,7 +363,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 Dept of Managua (total 107, 44.1/100k)",
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_dept_30p",
@@ -371,7 +396,11 @@
       "visual_verified": "TRUE",
       "notes": "1958 Dept of Managua (total 107, 44.1/100k)",
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_dept_3y",
@@ -399,7 +428,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 Dept of Managua (total 107, 44.1/100k)",
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_dept_4y",
@@ -427,7 +461,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 Dept of Managua (total 107, 44.1/100k)",
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_dept_5_9y",
@@ -455,7 +494,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 Dept of Managua (total 107, 44.1/100k)",
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_dept_lt1",
@@ -483,7 +527,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 Dept of Managua (total 107, 44.1/100k)",
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_dept_tot",
@@ -512,7 +561,10 @@
       "notes": "Dept of Managua",
       "case_share_pct": 100,
       "partition_axis": "dept_managua_age_subset",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_est_inf_lt2",
@@ -539,7 +591,11 @@
       "locator": "pp.211-212",
       "visual_verified": "TRUE",
       "notes": "Author reconstruction: ~53% of ~7,700 susceptibles infected => ~1:45 paralytic ratio",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2
     },
     {
       "obs_id": "ni_man58_nic_10_14y",
@@ -567,7 +623,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 wild PV2 epidemic Nicaragua national (total 254, 18 deaths, 18.4/100k)",
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_nic_15_19y",
@@ -595,7 +656,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 wild PV2 epidemic Nicaragua national (total 254, 18 deaths, 18.4/100k)",
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_nic_1y",
@@ -623,7 +689,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 wild PV2 epidemic Nicaragua national (total 254, 18 deaths, 18.4/100k)",
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_nic_20_29y",
@@ -651,7 +722,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 wild PV2 epidemic Nicaragua national (total 254, 18 deaths, 18.4/100k)",
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_nic_2y",
@@ -679,7 +755,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 wild PV2 epidemic Nicaragua national (total 254, 18 deaths, 18.4/100k)",
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_nic_30p",
@@ -707,7 +788,11 @@
       "visual_verified": "TRUE",
       "notes": "1958 wild PV2 epidemic Nicaragua national (total 254, 18 deaths, 18.4/100k)",
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_nic_3y",
@@ -735,7 +820,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 wild PV2 epidemic Nicaragua national (total 254, 18 deaths, 18.4/100k)",
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_nic_4y",
@@ -763,7 +853,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 wild PV2 epidemic Nicaragua national (total 254, 18 deaths, 18.4/100k)",
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_nic_5_9y",
@@ -791,7 +886,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 wild PV2 epidemic Nicaragua national (total 254, 18 deaths, 18.4/100k)",
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_nic_lt1",
@@ -819,7 +919,12 @@
       "visual_verified": "TRUE",
       "notes": "1958 wild PV2 epidemic Nicaragua national (total 254, 18 deaths, 18.4/100k)",
       "partition_axis": "national_age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "year"
     },
     {
       "obs_id": "ni_man58_nic_tot",
@@ -848,7 +953,10 @@
       "notes": "Alcocer 1961 Cuadro 4 prints 256 (18.6/100k)",
       "case_share_pct": 100,
       "partition_axis": "national_age",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     }
   ],
   "human_serology": [
@@ -874,7 +982,12 @@
       "visual_verified": "TRUE",
       "notes": "Baseline <1:4 converting to >=1:4",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "ni_man58_conv_pv2",
@@ -898,7 +1011,12 @@
       "visual_verified": "TRUE",
       "notes": "Baseline <1:4 converting to >=1:4",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "ni_man58_conv_pv3",
@@ -922,7 +1040,12 @@
       "visual_verified": "TRUE",
       "notes": "Baseline <1:4 converting to >=1:4",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "ni_man58_pre_pv1",
@@ -1042,7 +1165,12 @@
       "visual_verified": "TRUE",
       "notes": "Printed 342 in Cuadro 6 total (row sum=338)",
       "value_provenance": "arithmetic_sum_of_printed",
-      "row_granularity": "marginal_total"
+      "row_granularity": "marginal_total",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     }
   ],
   "virological_surveillance_and_shedding": [],

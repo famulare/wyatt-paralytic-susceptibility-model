@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "vonmagnus1955_denmark_ipv",
   "pdf_sha256": "c54382c4d93485988620bf90ef34fe94780ea42814ffdc1f572c0730a629e4f5",
   "pdf_page_count": 8,
@@ -168,7 +168,10 @@
       },
       "notes": "Finer annual split of 1952-1953 epidemic (2,450 + 684 = 3,134 vs 3,100 in vonmagnus1984). Flagged is_canonical_partition=FALSE to prevent double-counting with vonmagnus1984.dk_1952_53_epidemic in v_atomic_clinical_rates.",
       "obs_year_start": 1952,
-      "obs_year_end": 1952
+      "obs_year_end": 1952,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "dk55_1953_paralytic",
@@ -200,7 +203,9 @@
       },
       "notes": "Finer annual split of 1952-1953 epidemic. Flagged is_canonical_partition=FALSE to prevent double-counting with vonmagnus1984.dk_1952_53_epidemic.",
       "obs_year_start": 1953,
-      "obs_year_end": 1953
+      "obs_year_end": 1953,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "dk55_1952_jun_1953_apr_wave",
@@ -230,7 +235,10 @@
       "extra": {
         "source_part": "Part II (Tulinius S & Henningsen EJ)"
       },
-      "notes": "Overlaps calendar 1952 (2,450) and early 1953 (684); flagged nested_subwindow and is_canonical_partition=FALSE."
+      "notes": "Overlaps calendar 1952 (2,450) and early 1953 (684); flagged nested_subwindow and is_canonical_partition=FALSE.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "dk55_1952_under15_share",
@@ -263,7 +271,12 @@
       },
       "notes": "Printed as '70 per cent of the cases occurred among children below the age of 15' in 1952.",
       "obs_year_start": 1952,
-      "obs_year_end": 1952
+      "obs_year_end": 1952,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "dk55_1952_53_bulbar_share",
@@ -295,7 +308,10 @@
       },
       "notes": "Printed as 'about 20 per cent of the paralytic cases were bulbar'.",
       "obs_year_start": 1952,
-      "obs_year_end": 1953
+      "obs_year_end": 1953,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "dk55_1952_53_bulbar_cfr",
@@ -327,7 +343,8 @@
       },
       "notes": "Printed as 'the fatality rate of bulbar cases was 50 per cent'. Flagged is_canonical_partition=FALSE so CFR is never mixed with incidence counts.",
       "obs_year_start": 1952,
-      "obs_year_end": 1953
+      "obs_year_end": 1953,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "dk55_1954_paralytic",
@@ -357,7 +374,10 @@
       "extra": {},
       "notes": "New year not reported in vonmagnus1984_denmark_ipv_opv.",
       "obs_year_start": 1954,
-      "obs_year_end": 1954
+      "obs_year_end": 1954,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "dk55_1955_apr_sep_reported",
@@ -387,7 +407,10 @@
       "extra": {},
       "notes": "11 initially reported paralytic cases Apr-Sep 1955; revised down to 7 clinically maintained cases (see dk55_1955_apr_sep_confirmed).",
       "obs_year_start": 1955,
-      "obs_year_end": 1955
+      "obs_year_end": 1955,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "dk55_1955_apr_sep_confirmed",
@@ -421,7 +444,9 @@
       },
       "notes": "7 clinically maintained paralytic cases Apr-Sep 1955 (0 in vaccinated children); 4 excreted poliovirus (2 PV1, 1 PV2, 1 PV3).",
       "obs_year_start": 1955,
-      "obs_year_end": 1955
+      "obs_year_end": 1955,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "dk55_1955_vaccinated_safety",
@@ -482,7 +507,12 @@
       "extra": {},
       "notes": "Unique baseline pre-IPV serology; zero overlap with vonmagnus1984.",
       "obs_year_start": 1955,
-      "obs_year_end": 1955
+      "obs_year_end": 1955,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "survey"
     },
     {
       "sero_id": "dk55_base_8y_triple_pos",
@@ -508,7 +538,12 @@
       "extra": {},
       "notes": "Unique baseline pre-IPV serology; zero overlap with vonmagnus1984.",
       "obs_year_start": 1955,
-      "obs_year_end": 1955
+      "obs_year_end": 1955,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "survey"
     },
     {
       "sero_id": "dk55_post2_pv1_all_neg",
@@ -534,7 +569,12 @@
       "extra": {
         "exact_ratio_pct": 60.4
       },
-      "notes": "Marginal total across the 4 prior-Ab strata in Fig. 4 (4+9+5+11 = 29; 12+10+14+12 = 48). The text on p. 231 reports 29/48 (60%)."
+      "notes": "Marginal total across the 4 prior-Ab strata in Fig. 4 (4+9+5+11 = 29; 12+10+14+12 = 48). The text on p. 231 reports 29/48 (60%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "dk55_post2_pv2_neg",
@@ -560,7 +600,12 @@
       "extra": {
         "exact_ratio_pct": 96.3
       },
-      "notes": "Printed as 'all but one ... 96 per cent'."
+      "notes": "Printed as 'all but one ... 96 per cent'.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "dk55_post2_pv3_neg",
@@ -584,7 +629,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.231 (PDF p.6),Fig 3",
       "extra": {},
-      "notes": "Printed as 'all 23 children ... 100 per cent'."
+      "notes": "Printed as 'all 23 children ... 100 per cent'.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "dk55_fig4_pv1_000",

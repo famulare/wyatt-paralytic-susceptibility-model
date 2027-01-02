@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "przesmycki_1962_poland_chat_part1",
   "pdf_sha256": "087ffd58e570cac3fe59d5cdf624ff73f3df653b503137ec1855bf8990989bae",
   "pdf_page_count": 11,
@@ -120,7 +120,8 @@
       "notes": "4-lab pooled homotypic conversion",
       "row_granularity": "atomic_stratum",
       "subcohort_label": "4lab_all_seroneg_table6",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t6_pv2",
@@ -145,7 +146,8 @@
       "notes": "Unadministered PV2 (cross-reaction/Salk priming)",
       "row_granularity": "atomic_stratum",
       "subcohort_label": "4lab_all_seroneg_table6",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t6_pv3",
@@ -170,7 +172,8 @@
       "notes": "4-lab pooled homotypic conversion",
       "row_granularity": "atomic_stratum",
       "subcohort_label": "4lab_all_seroneg_table6",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t7_pv1",
@@ -270,7 +273,12 @@
       "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "2lab_age_subset_table8",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t8_1_3_p2",
@@ -295,7 +303,12 @@
       "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "2lab_age_subset_table8",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t8_1_3_p3",
@@ -320,7 +333,12 @@
       "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "2lab_age_subset_table8",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t8_4_7_p1",
@@ -345,7 +363,12 @@
       "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "2lab_age_subset_table8",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t8_4_7_p2",
@@ -370,7 +393,12 @@
       "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "2lab_age_subset_table8",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t8_4_7_p3",
@@ -395,7 +423,12 @@
       "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "2lab_age_subset_table8",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t8_8_14_p1",
@@ -420,7 +453,12 @@
       "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "2lab_age_subset_table8",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t8_8_14_p2",
@@ -445,7 +483,12 @@
       "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "2lab_age_subset_table8",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pl_p1_t8_8_14_p3",
@@ -470,7 +513,12 @@
       "notes": "Warsaw+Lublin; T8 vs T6 PV2/PV3 sums differ slightly",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "2lab_age_subset_table8",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     }
   ],
   "virological_surveillance_and_shedding": [

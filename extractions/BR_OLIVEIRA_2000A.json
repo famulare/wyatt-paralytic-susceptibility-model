@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_OLIVEIRA_2000A",
   "pdf_sha256": "cab9a04d47feb0b43bbcd442ca5ef4524ddc60f130889784e880a33ea269337c",
   "pdf_page_count": 6,
@@ -238,7 +238,10 @@
       "case_share_pct": 43.3,
       "is_primary_extract": "TRUE",
       "locator": "p.221,Table 2 (PDF p.3)",
-      "notes": "Unique sex split (not in IJE companion); kept non-canonical because total 30 VAPP is canonical in de_oliveira_2000_brazil_ije."
+      "notes": "Unique sex split (not in IJE companion); kept non-canonical because total 30 VAPP is canonical in de_oliveira_2000_brazil_ije.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "br_o2000a_vapp_female",
@@ -265,7 +268,10 @@
       "case_share_pct": 56.7,
       "is_primary_extract": "TRUE",
       "locator": "p.221,Table 2 (PDF p.3)",
-      "notes": "Derived complement (30 - 13 = 17 female); kept non-canonical because total 30 VAPP is canonical in de_oliveira_2000_brazil_ije."
+      "notes": "Derived complement (30 - 13 = 17 female); kept non-canonical because total 30 VAPP is canonical in de_oliveira_2000_brazil_ije.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_serology": [],

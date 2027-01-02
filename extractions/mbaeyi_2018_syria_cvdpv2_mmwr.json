@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "mbaeyi_2018_syria_cvdpv2_mmwr",
   "pdf_sha256": "96d3e5906af6b875341c0d71f88a0bbbb2bd794d79a25835616d56f4760507a3",
   "pdf_page_count": 5,
@@ -99,7 +99,10 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "obs_year_start": 2017,
-      "obs_year_end": 2017
+      "obs_year_end": 2017,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_age0",
@@ -120,7 +123,12 @@
       "age_max_yr": 0.916667,
       "case_share_pct": 35,
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_age1",
@@ -141,7 +149,12 @@
       "age_max_yr": 1.916667,
       "case_share_pct": 47,
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_age2",
@@ -162,7 +175,12 @@
       "age_max_yr": 4.916667,
       "case_share_pct": 15,
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_age3",
@@ -183,7 +201,11 @@
       "age_max_yr": "NA",
       "case_share_pct": 3,
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_dose0",
@@ -203,7 +225,10 @@
       "dose_stratum": "OPV 0",
       "case_share_pct": 41,
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_dose1",
@@ -223,7 +248,10 @@
       "dose_stratum": "OPV 1–2",
       "case_share_pct": 43,
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_dose2",
@@ -243,7 +271,10 @@
       "dose_stratum": "OPV ≥3",
       "case_share_pct": 16,
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_female",
@@ -264,7 +295,10 @@
       "case_share_pct": 62,
       "notes": "Printed female count",
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_male",
@@ -285,7 +319,10 @@
       "case_share_pct": "NA",
       "notes": "74 minus 46 females",
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_deir",
@@ -305,7 +342,10 @@
       "case_share_pct": 96,
       "notes": "Deir-ez-Zor governorate",
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "governorate"
+      "partition_axis": "governorate",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_district0",
@@ -328,7 +368,10 @@
         "district": "Mayadeen"
       },
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_district1",
@@ -351,7 +394,10 @@
         "district": "Boukamal"
       },
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_district2",
@@ -374,7 +420,10 @@
         "district": "Deir-ez-Zor"
       },
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_district3",
@@ -397,7 +446,10 @@
         "district": "Tell Abyad"
       },
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_district4",
@@ -420,7 +472,10 @@
         "district": "Thawra"
       },
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_district5",
@@ -443,7 +498,10 @@
         "district": "Tadmour"
       },
       "parent_obs_id": "mbaeyi_2018_syria_cvdpv2_mmwr_all",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "human_cofactors_and_ve": [
@@ -461,7 +519,9 @@
       "serotype_stratum": "cVDPV2",
       "value_provenance": "printed_verbatim",
       "obs_year_start": 2017,
-      "obs_year_end": 2017
+      "obs_year_end": 2017,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -479,7 +539,10 @@
       "extra": {
         "onset": "2017-03-03",
         "district": "Mayadeen"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.833333
     },
     {
       "case_id": "mbaeyi_2018_syria_cvdpv2_mmwr_latest",
@@ -495,7 +558,10 @@
       "extra": {
         "onset": "2017-09-21",
         "district": "Boukamal"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.416667
     }
   ],
   "virological_surveillance_and_shedding": [

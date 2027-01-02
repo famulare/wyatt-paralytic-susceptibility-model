@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cn_vapp_jiangsu_gao_2021",
   "pdf_sha256": "d43bccd554ce664dd2e53b4a4366dee8457047ae7fbe07aca5033e59425690b8",
   "pdf_page_count": 8,
@@ -119,7 +119,10 @@
         "outcome_sequela_n": 2,
         "contact_vapp_n": 0
       },
-      "notes": "Both VAPP cases were recipients in 2018 with limb disability sequelae; both yielded Sabin type 3. Table 2 prints 0.02/100k and text prints 0.2/million. Discussion cites secondary rates: China 2017 bOPV 0.1/M (ref 21), China 2010-2015 tOPV recipient 0.4/M (ref 29), global 1/2.9M (ref 19)."
+      "notes": "Both VAPP cases were recipients in 2018 with limb disability sequelae; both yielded Sabin type 3. Table 2 prints 0.02/100k and text prints 0.2/million. Discussion cites secondary rates: China 2017 bOPV 0.1/M (ref 21), China 2010-2015 tOPV recipient 0.4/M (ref 29), global 1/2.9M (ref 19).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "cn_js_bopv_vapp_sabin3",
@@ -150,7 +153,10 @@
         "case1_schedule": "1 IPV + 1 bOPV",
         "case2_schedule": "3 tOPV + 1 bOPV booster"
       },
-      "notes": "Both recipient VAPP cases isolated Sabin type 3 poliovirus."
+      "notes": "Both recipient VAPP cases isolated Sabin type 3 poliovirus.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     }
   ],
   "human_serology": [],
@@ -185,7 +191,10 @@
         "fever_onset_date": "2018-09-16",
         "paralysis_date": "2018-09-24"
       },
-      "notes": "Recipient VAPP following 1 IPV + 1 bOPV sequential schedule; shows 1 IPV did not completely eliminate VAPP."
+      "notes": "Recipient VAPP following 1 IPV + 1 bOPV sequential schedule; shows 1 IPV did not completely eliminate VAPP.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.38
     },
     {
       "case_id": "cn_js_vapp_case2",
@@ -219,7 +228,10 @@
         "fever_onset_date": "2018-09-25",
         "paralysis_date": "2018-09-28"
       },
-      "notes": "Rare recipient VAPP after 4th (booster) OPV dose."
+      "notes": "Rare recipient VAPP after 4th (booster) OPV dose.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 4.07
     }
   ],
   "animal_and_molecular_phenotypes": [],

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "NL_Bijkerk1979_NTvG_1978Outbreak",
   "pdf_sha256": "319eca1d95511d265eeefdeff973255019dd7b2b034642c5e30d5f8a17a69022",
   "pdf_page_count": 15,
@@ -215,7 +215,10 @@
         "paralytic_n": 80,
         "nonparalytic_n": 30
       },
-      "notes": "Canonical primary total for the 1978 Netherlands WPV1 epidemic. All 110 notified cases were unvaccinated orthodox Protestant religious objectors (0 cases in IPV-vaccinated population)."
+      "notes": "Canonical primary total for the 1978 Netherlands WPV1 epidemic. All 110 notified cases were unvaccinated orthodox Protestant religious objectors (0 cases in IPV-vaccinated population).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_lt1_m_spinal",
@@ -237,7 +240,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_lt1_f_bulbar_bs",
@@ -263,7 +271,12 @@
         "bulbar_n": 1,
         "bulbospinal_n": 0
       },
-      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra. Footnote marks 1 fatal case in <1 yr female bulbar."
+      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra. Footnote marks 1 fatal case in <1 yr female bulbar.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_1_4_m_spinal",
@@ -285,7 +298,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_1_4_f_spinal",
@@ -307,7 +325,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_1_4_f_bulbar_bs",
@@ -333,7 +356,12 @@
         "bulbar_n": 1,
         "bulbospinal_n": 1
       },
-      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra."
+      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_1_4_f_nonpar",
@@ -358,7 +386,12 @@
       "extra": {
         "derived_as": "alle_vormen_minus_spinaal_bulbair_spinobulbair"
       },
-      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4."
+      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_5_9_m_spinal",
@@ -380,7 +413,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_5_9_m_bulbar_bs",
@@ -406,7 +444,12 @@
         "bulbar_n": 0,
         "bulbospinal_n": 1
       },
-      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra."
+      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_5_9_m_nonpar",
@@ -431,7 +474,12 @@
       "extra": {
         "derived_as": "alle_vormen_minus_spinaal_bulbair_spinobulbair"
       },
-      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4."
+      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_5_9_f_spinal",
@@ -453,7 +501,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_5_9_f_bulbar_bs",
@@ -479,7 +532,12 @@
         "bulbar_n": 1,
         "bulbospinal_n": 0
       },
-      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra."
+      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_5_9_f_nonpar",
@@ -504,7 +562,12 @@
       "extra": {
         "derived_as": "alle_vormen_minus_spinaal_bulbair_spinobulbair"
       },
-      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4."
+      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_10_14_m_spinal",
@@ -526,7 +589,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_10_14_m_bulbar_bs",
@@ -552,7 +620,12 @@
         "bulbar_n": 1,
         "bulbospinal_n": 0
       },
-      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra."
+      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_10_14_m_nonpar",
@@ -577,7 +650,12 @@
       "extra": {
         "derived_as": "alle_vormen_minus_spinaal_bulbair_spinobulbair"
       },
-      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4."
+      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_10_14_f_spinal",
@@ -599,7 +677,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_10_14_f_bulbar_bs",
@@ -625,7 +708,12 @@
         "bulbar_n": 1,
         "bulbospinal_n": 0
       },
-      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra."
+      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_10_14_f_nonpar",
@@ -650,7 +738,12 @@
       "extra": {
         "derived_as": "alle_vormen_minus_spinaal_bulbair_spinobulbair"
       },
-      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4."
+      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_15_19_m_spinal",
@@ -672,7 +765,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_15_19_m_bulbar_bs",
@@ -698,7 +796,12 @@
         "bulbar_n": 1,
         "bulbospinal_n": 1
       },
-      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra."
+      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_15_19_m_nonpar",
@@ -723,7 +826,12 @@
       "extra": {
         "derived_as": "alle_vormen_minus_spinaal_bulbair_spinobulbair"
       },
-      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4."
+      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_15_19_f_spinal",
@@ -745,7 +853,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_15_19_f_bulbar_bs",
@@ -771,7 +884,12 @@
         "bulbar_n": 0,
         "bulbospinal_n": 1
       },
-      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra."
+      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_20_24_m_spinal",
@@ -793,7 +911,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_20_24_m_bulbar_bs",
@@ -819,7 +942,12 @@
         "bulbar_n": 1,
         "bulbospinal_n": 1
       },
-      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra."
+      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_20_24_f_spinal",
@@ -841,7 +969,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_20_24_f_nonpar",
@@ -866,7 +999,12 @@
       "extra": {
         "derived_as": "alle_vormen_minus_spinaal_bulbair_spinobulbair"
       },
-      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4."
+      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_25_34_m_spinal",
@@ -888,7 +1026,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_25_34_m_nonpar",
@@ -913,7 +1056,12 @@
       "extra": {
         "derived_as": "alle_vormen_minus_spinaal_bulbair_spinobulbair"
       },
-      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4."
+      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_25_34_f_spinal",
@@ -935,7 +1083,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_25_34_f_bulbar_bs",
@@ -961,7 +1114,12 @@
         "bulbar_n": 0,
         "bulbospinal_n": 1
       },
-      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra."
+      "notes": "Bulbar and bulbospinal combined to match schema enum; exact printed split in extra.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_25_34_f_nonpar",
@@ -986,7 +1144,12 @@
       "extra": {
         "derived_as": "alle_vormen_minus_spinaal_bulbair_spinobulbair"
       },
-      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4."
+      "notes": "Non-paralytic count derived by subtracting spinal, bulbar, and bulbospinal from Alle vormen in Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_35_44_m_spinal",
@@ -1008,7 +1171,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_35_44_f_spinal",
@@ -1030,7 +1198,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.1704 Tabel 4",
-      "notes": "Spinal paralytic case count from Tabel 4."
+      "notes": "Spinal paralytic case count from Tabel 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t4_ge45_all",
@@ -1079,7 +1252,9 @@
         "female_n": 32
       },
       "notes": "Non-canonical endpoint summary marginal (canonical partition is age_sex_endpoint under nl78_bij_tot_all).",
-      "case_share_pct": 73
+      "case_share_pct": 73,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nl78_bij_sum_spinal",
@@ -1104,7 +1279,9 @@
         "male_n": 42,
         "female_n": 25
       },
-      "notes": "Non-canonical endpoint summary marginal (canonical partition is age_sex_endpoint under nl78_bij_tot_all)."
+      "notes": "Non-canonical endpoint summary marginal (canonical partition is age_sex_endpoint under nl78_bij_tot_all).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nl78_bij_sum_bulbar_bs",
@@ -1132,7 +1309,9 @@
         "male_n": 6,
         "female_n": 7
       },
-      "notes": "Non-canonical endpoint summary marginal (canonical partition is age_sex_endpoint under nl78_bij_tot_all)."
+      "notes": "Non-canonical endpoint summary marginal (canonical partition is age_sex_endpoint under nl78_bij_tot_all).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nl78_bij_sum_nonpar",
@@ -1157,7 +1336,9 @@
         "female_n": 12
       },
       "notes": "Non-canonical endpoint summary marginal (canonical partition is age_sex_endpoint under nl78_bij_tot_all).",
-      "case_share_pct": 27
+      "case_share_pct": 27,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nl78_bij_cfr_paralytic",
@@ -1183,7 +1364,10 @@
         "exact_cfr_pct": 1.25,
         "fatal_case_profile": "premature female infant aged 3 months"
       },
-      "notes": "Case-fatality proportion among 80 paralytic cases (printed 1%, exact 1/80 = 1.25%)."
+      "notes": "Case-fatality proportion among 80 paralytic cases (printed 1%, exact 1/80 = 1.25%).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_virol_confirmed",
@@ -1208,7 +1392,9 @@
       "extra": {
         "unconfirmed_case": "14-yr-old girl, Hooglanderveen (Amersfoort), onset 1978-04-15, reported 4 wk late, epi-linked"
       },
-      "notes": "109 of 110 notified cases had stool-isolated wild PV1."
+      "notes": "109 of 110 notified cases had stool-isolated wild PV1.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nl78_bij_t8_ggn_lt27",
@@ -1240,7 +1426,12 @@
         "cases_all_ages": 65,
         "source_caveat": "Denominators estimated from church yearbooks by A. P. Wisse; paper footnotes rates per 1000 as very rough estimates."
       },
-      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 14.0 per 1000."
+      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 14.0 per 1000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 27,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t8_ggn_gt27",
@@ -1294,7 +1485,12 @@
         "cases_all_ages": 7,
         "source_caveat": "Denominators estimated from church yearbooks by A. P. Wisse; paper footnotes rates per 1000 as very rough estimates."
       },
-      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 7.0 per 1000."
+      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 7.0 per 1000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 27,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t8_ogg_lt27",
@@ -1326,7 +1522,12 @@
         "cases_all_ages": 11,
         "source_caveat": "Denominators estimated from church yearbooks by A. P. Wisse; paper footnotes rates per 1000 as very rough estimates."
       },
-      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 2.8 per 1000."
+      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 2.8 per 1000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 27,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t8_ggnna_lt27",
@@ -1358,7 +1559,12 @@
         "cases_all_ages": 12,
         "source_caveat": "Denominators estimated from church yearbooks by A. P. Wisse; paper footnotes rates per 1000 as very rough estimates."
       },
-      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 0.5 per 1000."
+      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 0.5 per 1000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 27,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t8_ggnna_gt27",
@@ -1412,7 +1618,12 @@
         "cases_all_ages": 14,
         "source_caveat": "Denominators estimated from church yearbooks by A. P. Wisse; paper footnotes rates per 1000 as very rough estimates."
       },
-      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 0.4 per 1000."
+      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 0.4 per 1000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 27,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t8_geref_bond_gt27",
@@ -1466,7 +1677,12 @@
         "cases_all_ages": 1,
         "source_caveat": "Denominators estimated from church yearbooks by A. P. Wisse; paper footnotes rates per 1000 as very rough estimates."
       },
-      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 0.2 per 1000."
+      "notes": "Church-denomination attack rate (<27 yr unvaccinated, rough estimate): 0.2 per 1000.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 27,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_t8_total_lt27",
@@ -1544,7 +1760,10 @@
         "province": "Gelderland",
         "n_places": 22
       },
-      "notes": "Province case count (Gelderland): 46 cases in 22 municipalities."
+      "notes": "Province case count (Gelderland): 46 cases in 22 municipalities.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_prov_zuid_holland",
@@ -1567,7 +1786,10 @@
         "province": "Zuid-Holland",
         "n_places": 22
       },
-      "notes": "Province case count (Zuid-Holland): 39 cases in 22 municipalities."
+      "notes": "Province case count (Zuid-Holland): 39 cases in 22 municipalities.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_prov_zeeland",
@@ -1590,7 +1812,10 @@
         "province": "Zeeland",
         "n_places": 9
       },
-      "notes": "Province case count (Zeeland): 12 cases in 9 municipalities."
+      "notes": "Province case count (Zeeland): 12 cases in 9 municipalities.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_prov_utrecht",
@@ -1613,7 +1838,10 @@
         "province": "Utrecht",
         "n_places": 5
       },
-      "notes": "Province case count (Utrecht): 7 cases in 5 municipalities."
+      "notes": "Province case count (Utrecht): 7 cases in 5 municipalities.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_prov_overijssel",
@@ -1636,7 +1864,10 @@
         "province": "Overijssel",
         "n_places": 3
       },
-      "notes": "Province case count (Overijssel): 3 cases in 3 municipalities."
+      "notes": "Province case count (Overijssel): 3 cases in 3 municipalities.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_prov_noord_brabant",
@@ -1659,7 +1890,10 @@
         "province": "Noord-Brabant",
         "n_places": 1
       },
-      "notes": "Province case count (Noord-Brabant): 3 cases in 1 municipalities."
+      "notes": "Province case count (Noord-Brabant): 3 cases in 1 municipalities.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_covband_40_49",
@@ -1682,7 +1916,10 @@
         "coverage_band_1971_1975_cohorts": "40-49% coverage",
         "n_places": 2
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 40-49% coverage (2 places). Case count printed in Fig. 5 by coverage band."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 40-49% coverage (2 places). Case count printed in Fig. 5 by coverage band.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_covband_50_59",
@@ -1705,7 +1942,10 @@
         "coverage_band_1971_1975_cohorts": "50-59% coverage",
         "n_places": 2
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 50-59% coverage (2 places). Case count printed in Fig. 5 by coverage band."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 50-59% coverage (2 places). Case count printed in Fig. 5 by coverage band.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_covband_60_69",
@@ -1728,7 +1968,10 @@
         "coverage_band_1971_1975_cohorts": "60-69% coverage",
         "n_places": 4
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 60-69% coverage (4 places). Case count printed in Fig. 5 by coverage band."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 60-69% coverage (4 places). Case count printed in Fig. 5 by coverage band.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_covband_70_79",
@@ -1751,7 +1994,10 @@
         "coverage_band_1971_1975_cohorts": "70-79% coverage",
         "n_places": 3
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 70-79% coverage (3 places). Case count printed in Fig. 5 by coverage band."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 70-79% coverage (3 places). Case count printed in Fig. 5 by coverage band.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_covband_80_89",
@@ -1774,7 +2020,10 @@
         "coverage_band_1971_1975_cohorts": "80-89% coverage",
         "n_places": 18
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 80-89% coverage (18 places). Case count printed in Fig. 5 by coverage band."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 80-89% coverage (18 places). Case count printed in Fig. 5 by coverage band.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_covband_90_94",
@@ -1797,7 +2046,10 @@
         "coverage_band_1971_1975_cohorts": "90-94% coverage",
         "n_places": 19
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 90-94% coverage (19 places). Case count printed in Fig. 5 by coverage band."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage 90-94% coverage (19 places). Case count printed in Fig. 5 by coverage band.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl78_bij_covband_ge95",
@@ -1820,7 +2072,10 @@
         "coverage_band_1971_1975_cohorts": ">=95% coverage",
         "n_places": 14
       },
-      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage >=95% coverage (14 places). Case count printed in Fig. 5 by coverage band."
+      "notes": "Cases occurring in municipalities with mean 1971-1975 cohort coverage >=95% coverage (14 places). Case count printed in Fig. 5 by coverage band.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl56_bij_tot_all",
@@ -1842,7 +2097,9 @@
       "extra": {
         "pct_gt4_yr_printed": 43
       },
-      "notes": "Pre-IPV 1956 Netherlands epidemic baseline cited for age-shift comparison in Tabel 9 and Fig. 1A. Case total printed in Tabel 9."
+      "notes": "Pre-IPV 1956 Netherlands epidemic baseline cited for age-shift comparison in Tabel 9 and Fig. 1A. Case total printed in Tabel 9.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nl56_bij_t9_lt1",
@@ -1992,7 +2249,9 @@
         "rate_note": "Fig. 1B national rate 0.30 per 100k vs Schaap 1984 Fig. 1 rate 0.27 per 100k",
         "pct_gt4_yr_printed": 80
       },
-      "notes": "Non-canonical reference copy of Staphorst 1971 (owned by NL_Bijkerk1972_NTvG_Staphorst1971 and van_eden_1983_staphorst_hla). Case total printed in Tabel 9."
+      "notes": "Non-canonical reference copy of Staphorst 1971 (owned by NL_Bijkerk1972_NTvG_Staphorst1971 and van_eden_1983_staphorst_hla). Case total printed in Tabel 9.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nl71_staph_bij_t9_lt1",
@@ -2151,7 +2410,9 @@
         "bulbospinal_n": 8,
         "bulbospinal_pct": 29
       },
-      "notes": "Non-canonical Staphorst 1971 paralytic severity comparison."
+      "notes": "Non-canonical Staphorst 1971 paralytic severity comparison.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nl71_staph_bij_t10_cfr",
@@ -2173,7 +2434,9 @@
       "reported_pct": 18,
       "is_primary_extract": "FALSE",
       "locator": "p.1713 Tabel 10",
-      "notes": "Non-canonical Staphorst 1971 CFR among paralytic cases (5/28 = 17.9%, printed 18%)."
+      "notes": "Non-canonical Staphorst 1971 CFR among paralytic cases (5/28 = 17.9%, printed 18%).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -3306,7 +3569,10 @@
         "onset_date": "1978-04-15",
         "epi_link": "contacts in Veluwe affected area; member of affected Reformed denomination"
       },
-      "notes": "Only case among the 110 not virologically confirmed."
+      "notes": "Only case among the 110 not virologically confirmed.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 14
     },
     {
       "case_id": "nl78_bij_case_fatal_infant",
@@ -3322,7 +3588,10 @@
       "pid_or_cofactor": "premature birth",
       "is_primary_extract": "TRUE",
       "locator": "p.1702 text; p.1704 Tabel 4 footnote",
-      "notes": "Sole death during the 1978 epidemic (bulbar form in Tabel 4)."
+      "notes": "Sole death during the 1978 epidemic (bulbar form in Tabel 4).",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.25
     },
     {
       "case_id": "nl78_bij_case_meerkerk_excluded",
@@ -3342,7 +3611,10 @@
         "symptoms": "fever, headache, possible mild transient peroneal paresis",
         "excluded_from_110": true
       },
-      "notes": "Excluded from official 110 registered cases despite PV1-positive stool."
+      "notes": "Excluded from official 110 registered cases despite PV1-positive stool.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17
     }
   ],
   "source_discrepancies": [

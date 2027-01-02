@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cdc_2000_cape_verde_mmwr",
   "pdf_sha256": "5b363ca1199e60234a9f6520e1aa1388e393ad9c635624c3f48520314ed10e97",
   "pdf_page_count": 24,
@@ -42,7 +42,10 @@
       "extra": {
         "cfr_pct": 21,
         "superseded_or_overlap_with": "CV_WHO_2000"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_2000_cape_verde_mmwr_age0",
@@ -67,7 +70,12 @@
       "extra": {
         "cfr_pct": "NA",
         "superseded_or_overlap_with": "CV_WHO_2000"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_2000_cape_verde_mmwr_age1",
@@ -92,7 +100,12 @@
       "extra": {
         "cfr_pct": 20,
         "superseded_or_overlap_with": "CV_WHO_2000"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_2000_cape_verde_mmwr_age2",
@@ -117,7 +130,11 @@
       "extra": {
         "cfr_pct": 57,
         "superseded_or_overlap_with": "CV_WHO_2000"
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_2000_cape_verde_mmwr_island0",
@@ -138,7 +155,10 @@
       "extra": {
         "island": "Santiago",
         "superseded_or_overlap_with": "CV_WHO_2000"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_2000_cape_verde_mmwr_island1",
@@ -159,7 +179,10 @@
       "extra": {
         "island": "Maio",
         "superseded_or_overlap_with": "CV_WHO_2000"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_2000_cape_verde_mmwr_island2",
@@ -180,7 +203,10 @@
       "extra": {
         "island": "Sal",
         "superseded_or_overlap_with": "CV_WHO_2000"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_2000_cape_verde_mmwr_island3",
@@ -201,7 +227,10 @@
       "extra": {
         "island": "São Vicente",
         "superseded_or_overlap_with": "CV_WHO_2000"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_2000_cape_verde_mmwr_wpv1",
@@ -222,7 +251,10 @@
       "notes": "Preliminary identification among 33 reports. Number tested and specimen type unspecified.",
       "extra": {
         "superseded_or_overlap_with": "CV_WHO_2000"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_2000_cape_verde_mmwr_known",
@@ -240,7 +272,10 @@
       "denominator_type": "case_only_no_denom",
       "parent_obs_id": "cdc_2000_cape_verde_mmwr_all",
       "partition_axis": "history_available",
-      "notes": "Known immunization history"
+      "notes": "Known immunization history",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cdc_2000_cape_verde_mmwr_full",
@@ -259,7 +294,10 @@
       "parent_obs_id": "cdc_2000_cape_verde_mmwr_known",
       "partition_axis": "dose_stratum",
       "dose_stratum": "Fully immunized",
-      "case_share_pct": 39
+      "case_share_pct": 39,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "case_line_lists": [
@@ -277,7 +315,10 @@
       "extra": {
         "onset": "2000-08-16"
       },
-      "person_cluster_id": "cv_praia_2000_index_2yo"
+      "person_cluster_id": "cv_praia_2000_index_2yo",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     }
   ],
   "source_discrepancies": [

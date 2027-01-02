@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_STEWIEN_1977B",
   "pdf_sha256": "121302950b952b03b00ff7594926e879a7bbb17bceb6b7aa7d77cfe8b2ccddfd",
   "pdf_page_count": 7,
@@ -127,7 +127,11 @@
         "cum_cases": 48,
         "cum_pct": 42.1
       },
-      "notes": "Unique printed morbidity rate per 100k (population denominator unprinted); non-canonical due to 1972-vs-1973 conflict."
+      "notes": "Unique printed morbidity rate per 100k (population denominator unprinted); non-canonical due to 1972-vs-1973 conflict.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1
     },
     {
       "obs_id": "br_s77b_t2_1y",
@@ -367,7 +371,10 @@
         "cum_cases": 114,
         "cum_pct": 100.0
       },
-      "notes": "Non-canonical overlap and 1972-vs-1973 conflict."
+      "notes": "Non-canonical overlap and 1972-vs-1973 conflict.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     }
   ],
   "human_serology": [
@@ -396,7 +403,12 @@
         "t_mid": 0.5,
         "catalytic_pred": 0.5304
       },
-      "notes": "Exact 76/187 = 40.64%."
+      "notes": "Exact 76/187 = 40.64%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_s77b_t1_pv1_1_3",
@@ -423,7 +435,12 @@
         "t_mid": 2.0,
         "catalytic_pred": 0.5866
       },
-      "notes": "Exact 106/168 = 63.10%."
+      "notes": "Exact 106/168 = 63.10%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_s77b_t1_pv1_3_6",
@@ -450,7 +467,12 @@
         "t_mid": 4.5,
         "catalytic_pred": 0.6657
       },
-      "notes": "Exact 94/137 = 68.61%."
+      "notes": "Exact 94/137 = 68.61%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_s77b_t1_pv1_6_10",
@@ -477,7 +499,12 @@
         "t_mid": 8.0,
         "catalytic_pred": 0.7518
       },
-      "notes": "Exact 116/154 = 75.32%."
+      "notes": "Exact 116/154 = 75.32%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_s77b_t1_pv2_0_1",
@@ -504,7 +531,12 @@
         "t_mid": 0.5,
         "catalytic_pred": 0.6041
       },
-      "notes": "Exact 91/187 = 48.66%."
+      "notes": "Exact 91/187 = 48.66%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_s77b_t1_pv2_1_3",
@@ -531,7 +563,12 @@
         "t_mid": 2.0,
         "catalytic_pred": 0.6436
       },
-      "notes": "Exact 115/168 = 68.45%."
+      "notes": "Exact 115/168 = 68.45%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_s77b_t1_pv2_3_6",
@@ -558,7 +595,12 @@
         "t_mid": 4.5,
         "catalytic_pred": 0.7008
       },
-      "notes": "Exact 95/137 = 69.34%."
+      "notes": "Exact 95/137 = 69.34%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_s77b_t1_pv2_6_10",
@@ -586,7 +628,12 @@
         "catalytic_pred_printed": 0.7648,
         "catalytic_pred_recomputed": 0.7658
       },
-      "notes": "Exact 115/154 = 74.68%."
+      "notes": "Exact 115/154 = 74.68%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "survey"
     }
   ],
   "virological_surveillance_and_shedding": [],

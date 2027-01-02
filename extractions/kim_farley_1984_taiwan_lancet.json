@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "kim_farley_1984_taiwan_lancet",
   "pdf_sha256": "84a4e2bef73a7c497c56b42666ab365c636d4dd778ca8d3e6fcc08ef812bf535",
   "pdf_page_count": 3,
@@ -175,7 +175,10 @@
         "outbreak_window": "1982-05-29 to 1982-10-26"
       },
       "notes": "Printed 5.8/100,000 vs 1031/18,000,000 = 5.73 (logged in source_discrepancies).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tw_kf84_nat_par_lt2",
@@ -194,7 +197,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1323 (PDF p. 2), Results",
       "notes": "63% of 1,031 cases (~650 cases implied, not printed); <2 yr population denominator not printed.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tw_kf84_nat_fatal_cfr",
@@ -213,7 +221,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1323 (PDF p. 2), Results",
       "notes": "95 deaths / 1,031 paralytic cases = 9.21% (printed as 9%).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tw_kf84_yunlin_par_all",
@@ -229,7 +240,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1322 Methods; p. 1323 Results",
       "notes": "Highest county attack rate in Taiwan 1982; county numerator/denominator not printed.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tw_kf84_chiayi_par_all",
@@ -245,7 +259,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1322 (PDF p. 1), Methods",
       "notes": "Contiguous low-attack-rate county; numerator/denominator not printed.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -282,7 +299,9 @@
       "extra": {
         "known_status_pct_of_1031": 86
       },
-      "notes": "Exact integer counts not printed; percentages of the 86% with known vaccination status."
+      "notes": "Exact integer counts not printed; percentages of the 86% with known vaccination status.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "tw_kf84_nat_case_1d",
@@ -299,7 +318,9 @@
       "extra": {
         "known_status_pct_of_1031": 86
       },
-      "notes": "Exact integer counts not printed."
+      "notes": "Exact integer counts not printed.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "tw_kf84_nat_case_2d",
@@ -316,7 +337,9 @@
       "extra": {
         "known_status_pct_of_1031": 86
       },
-      "notes": "Exact integer counts not printed."
+      "notes": "Exact integer counts not printed.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "tw_kf84_nat_case_3plus",
@@ -333,7 +356,9 @@
       "extra": {
         "known_status_pct_of_1031": 86
       },
-      "notes": "Exact integer counts not printed."
+      "notes": "Exact integer counts not printed.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "tw_kf84_ve_1dose",

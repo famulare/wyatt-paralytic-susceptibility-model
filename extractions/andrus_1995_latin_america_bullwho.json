@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "andrus_1995_latin_america_bullwho",
   "pdf_sha256": "8265b99d04c598362b5b368449f658832d6c6f15b48852e6a84d2c6e9692f9e3",
   "pdf_page_count": 8,
@@ -907,7 +907,10 @@
       "cases_n": 6043,
       "vapp_exposure_class": "NA",
       "is_primary_extract": "TRUE",
-      "locator": "p. 35 Results"
+      "locator": "p. 35 Results",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_yes",
@@ -926,7 +929,10 @@
       "case_share_pct": 24,
       "notes": "Neurological sequelae at day 60: yes",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_afp",
-      "partition_axis": "sequelae"
+      "partition_axis": "sequelae",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_no",
@@ -945,7 +951,10 @@
       "case_share_pct": 43,
       "notes": "Neurological sequelae at day 60: no",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_afp",
-      "partition_axis": "sequelae"
+      "partition_axis": "sequelae",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown",
@@ -964,7 +973,10 @@
       "case_share_pct": 33,
       "notes": "Neurological sequelae at day 60: unknown",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_afp",
-      "partition_axis": "sequelae"
+      "partition_axis": "sequelae",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_yes_wild",
@@ -981,7 +993,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 35",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_yes",
-      "partition_axis": "wild_status"
+      "partition_axis": "wild_status",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_yes_remaining",
@@ -998,7 +1013,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 35",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_yes",
-      "partition_axis": "wild_status"
+      "partition_axis": "wild_status",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_wild",
@@ -1015,7 +1033,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 37",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown",
-      "partition_axis": "wild_status"
+      "partition_axis": "wild_status",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_remaining",
@@ -1032,7 +1053,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 37",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown",
-      "partition_axis": "wild_status"
+      "partition_axis": "wild_status",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_interval30",
@@ -1057,7 +1081,10 @@
         "uncorrected": "TRUE"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_yes_remaining",
-      "partition_axis": "interval"
+      "partition_axis": "interval",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_interval35",
@@ -1082,7 +1109,10 @@
         "uncorrected": "TRUE"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_yes_remaining",
-      "partition_axis": "interval"
+      "partition_axis": "interval",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_interval40",
@@ -1109,7 +1139,10 @@
         "first_dose_million_per_case": 1.0
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_yes_remaining",
-      "partition_axis": "interval"
+      "partition_axis": "interval",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_interval45",
@@ -1134,7 +1167,10 @@
         "uncorrected": "TRUE"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_yes_remaining",
-      "partition_axis": "interval"
+      "partition_axis": "interval",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_other_afp",
@@ -1150,7 +1186,10 @@
       "vapp_exposure_class": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p. 36",
-      "notes": "Known sequelae excluding recipients and wild."
+      "notes": "Known sequelae excluding recipients and wild.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_contact_raw",
@@ -1177,7 +1216,10 @@
         "fever_pct": 59
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_other_afp",
-      "partition_axis": "vaccine_isolate"
+      "partition_axis": "vaccine_isolate",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_interval40_gbs",
@@ -1201,7 +1243,10 @@
         "age_known": 36,
         "fever": 14,
         "fever_known": 36
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_interval40_compatible",
@@ -1225,7 +1270,10 @@
         "age_known": 28,
         "fever": 21,
         "fever_known": 29
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_interval40_tumour",
@@ -1243,7 +1291,10 @@
       "locator": "pp. 35–37",
       "notes": "Uncorrected candidate diagnosis: tumour",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_interval40",
-      "partition_axis": "diagnosis"
+      "partition_axis": "diagnosis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_interval40_trauma",
@@ -1261,7 +1312,10 @@
       "locator": "pp. 35–37",
       "notes": "Uncorrected candidate diagnosis: trauma",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_interval40",
-      "partition_axis": "diagnosis"
+      "partition_axis": "diagnosis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_interval40_other",
@@ -1279,7 +1333,10 @@
       "locator": "pp. 35–37",
       "notes": "Uncorrected candidate diagnosis: other",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_interval40",
-      "partition_axis": "diagnosis"
+      "partition_axis": "diagnosis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_interval40_unknown",
@@ -1297,7 +1354,10 @@
       "locator": "pp. 35–37",
       "notes": "Uncorrected candidate diagnosis: unknown",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_interval40",
-      "partition_axis": "diagnosis"
+      "partition_axis": "diagnosis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_contact_raw_gbs",
@@ -1321,7 +1381,10 @@
         "age_known": 29,
         "fever": 15,
         "fever_known": 29
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_contact_raw_compatible",
@@ -1345,7 +1408,10 @@
         "age_known": 21,
         "fever": 16,
         "fever_known": 21
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_contact_raw_tumour",
@@ -1363,7 +1429,10 @@
       "locator": "pp. 35–37",
       "notes": "Uncorrected candidate diagnosis: tumour",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_contact_raw",
-      "partition_axis": "diagnosis"
+      "partition_axis": "diagnosis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_contact_raw_trauma",
@@ -1381,7 +1450,10 @@
       "locator": "pp. 35–37",
       "notes": "Uncorrected candidate diagnosis: trauma",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_contact_raw",
-      "partition_axis": "diagnosis"
+      "partition_axis": "diagnosis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_contact_raw_transverse_myelitis",
@@ -1399,7 +1471,10 @@
       "locator": "pp. 35–37",
       "notes": "Uncorrected candidate diagnosis: transverse_myelitis",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_contact_raw",
-      "partition_axis": "diagnosis"
+      "partition_axis": "diagnosis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_contact_raw_other",
@@ -1417,7 +1492,10 @@
       "locator": "pp. 35–37",
       "notes": "Uncorrected candidate diagnosis: other",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_contact_raw",
-      "partition_axis": "diagnosis"
+      "partition_axis": "diagnosis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_contact_raw_unknown",
@@ -1435,7 +1513,10 @@
       "locator": "pp. 35–37",
       "notes": "Uncorrected candidate diagnosis: unknown",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_contact_raw",
-      "partition_axis": "diagnosis"
+      "partition_axis": "diagnosis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_base",
@@ -1460,7 +1541,9 @@
         "assumed_wastage_pct": 30
       },
       "notes": "Estimated administered doses calculated as 431611000 × 0.70. Printed reciprocal risk retained independently.",
-      "denominator_value": 302127700
+      "denominator_value": 302127700,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_base_recipient",
@@ -1487,7 +1570,9 @@
       "notes": "Estimated administered doses calculated as 431611000 × 0.70. Printed reciprocal risk retained independently.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
       "partition_axis": "vapp_exposure_class",
-      "denominator_value": 302127700
+      "denominator_value": 302127700,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_base_contact",
@@ -1514,7 +1599,9 @@
       "notes": "Estimated administered doses calculated as 431611000 × 0.70. Printed reciprocal risk retained independently.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 302127700
+      "denominator_value": 302127700,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_base_first",
@@ -1541,7 +1628,9 @@
       "notes": "Printed cohort before wastage adjustment. Reciprocal risk reported separately.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 39663000
+      "denominator_value": 39663000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_base_subsequent",
@@ -1569,7 +1658,9 @@
       "notes": "Distributed doses minus birth cohort before wastage. Reciprocal risk reported separately.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 391948000
+      "denominator_value": 391948000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_known_diagnosis",
@@ -1594,7 +1685,9 @@
         "assumed_wastage_pct": 30
       },
       "notes": "Estimated administered doses calculated as 431611000 × 0.70. Printed reciprocal risk retained independently.",
-      "denominator_value": 302127700
+      "denominator_value": 302127700,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_known_diagnosis_recipient",
@@ -1621,7 +1714,9 @@
       "notes": "Estimated administered doses calculated as 431611000 × 0.70. Printed reciprocal risk retained independently.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_known_diagnosis",
       "partition_axis": "vapp_exposure_class",
-      "denominator_value": 302127700
+      "denominator_value": 302127700,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_known_diagnosis_contact",
@@ -1648,7 +1743,9 @@
       "notes": "Estimated administered doses calculated as 431611000 × 0.70. Printed reciprocal risk retained independently.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_known_diagnosis",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 302127700
+      "denominator_value": 302127700,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_known_diagnosis_first",
@@ -1675,7 +1772,9 @@
       "notes": "Printed cohort before wastage adjustment. Reciprocal risk reported separately.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_known_diagnosis",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 39663000
+      "denominator_value": 39663000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_known_diagnosis_subsequent",
@@ -1703,7 +1802,9 @@
       "notes": "Distributed doses minus birth cohort before wastage. Reciprocal risk reported separately.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_known_diagnosis",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 391948000
+      "denominator_value": 391948000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_unknown_diagnosis",
@@ -1728,7 +1829,9 @@
         "assumed_wastage_pct": 30
       },
       "notes": "Estimated administered doses calculated as 431611000 × 0.70. Printed reciprocal risk retained independently.",
-      "denominator_value": 302127700
+      "denominator_value": 302127700,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_unknown_diagnosis_recipient",
@@ -1755,7 +1858,9 @@
       "notes": "Estimated administered doses calculated as 431611000 × 0.70. Printed reciprocal risk retained independently.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_unknown_diagnosis",
       "partition_axis": "vapp_exposure_class",
-      "denominator_value": 302127700
+      "denominator_value": 302127700,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_unknown_diagnosis_contact",
@@ -1782,7 +1887,9 @@
       "notes": "Estimated administered doses calculated as 431611000 × 0.70. Printed reciprocal risk retained independently.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_unknown_diagnosis",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 302127700
+      "denominator_value": 302127700,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_unknown_diagnosis_first",
@@ -1809,7 +1916,9 @@
       "notes": "Printed cohort before wastage adjustment. Reciprocal risk reported separately.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_unknown_diagnosis",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 39663000
+      "denominator_value": 39663000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_unknown_diagnosis_subsequent",
@@ -1837,7 +1946,9 @@
       "notes": "Distributed doses minus birth cohort before wastage. Reciprocal risk reported separately.",
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown_sequelae_unknown_diagnosis",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 391948000
+      "denominator_value": 391948000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_mexico",
@@ -1857,7 +1968,10 @@
         "country": "Mexico"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_guatemala",
@@ -1877,7 +1991,10 @@
         "country": "Guatemala"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_el_salvador",
@@ -1897,7 +2014,10 @@
         "country": "El Salvador"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_cuba",
@@ -1917,7 +2037,10 @@
         "country": "Cuba"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_colombia",
@@ -1937,7 +2060,10 @@
         "country": "Colombia"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_venezuela",
@@ -1957,7 +2083,10 @@
         "country": "Venezuela"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_ecuador",
@@ -1977,7 +2106,10 @@
         "country": "Ecuador"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_peru",
@@ -1997,7 +2129,10 @@
         "country": "Peru"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_brazil",
@@ -2017,7 +2152,10 @@
         "country": "Brazil"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_chile",
@@ -2037,7 +2175,10 @@
         "country": "Chile"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_uruguay",
@@ -2057,7 +2198,10 @@
         "country": "Uruguay"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_map_argentina",
@@ -2077,7 +2221,10 @@
         "country": "Argentina"
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_base",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "andrus_1995_latin_america_bullwho_unknown_exposed",
@@ -2102,7 +2249,10 @@
         "unknown": 25
       },
       "parent_obs_id": "andrus_1995_latin_america_bullwho_unknown_remaining",
-      "partition_axis": "interval"
+      "partition_axis": "interval",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_cofactors_and_ve": [
@@ -2118,7 +2268,9 @@
       "contrast_design": "case_only_split",
       "cases_exposed": 24,
       "cases_unexposed": 61,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "andrus_1995_latin_america_bullwho_cof_unknown_sequelae_known_diagnosis",
@@ -2132,7 +2284,9 @@
       "contrast_design": "case_only_split",
       "cases_exposed": 25,
       "cases_unexposed": 64,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "andrus_1995_latin_america_bullwho_cof_unknown_sequelae_unknown_diagnosis",
@@ -2146,7 +2300,9 @@
       "contrast_design": "case_only_split",
       "cases_exposed": 27,
       "cases_unexposed": 87,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -2167,7 +2323,9 @@
       "extra": {
         "case_group_n": 125,
         "classification": "Any vaccine isolate"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_recipient_all_PV1",
@@ -2186,7 +2344,9 @@
       "extra": {
         "case_group_n": 125,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_recipient_all_PV2",
@@ -2205,7 +2365,9 @@
       "extra": {
         "case_group_n": 125,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_recipient_all_PV3",
@@ -2224,7 +2386,9 @@
       "extra": {
         "case_group_n": 125,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_recipient_all_mixed_PV",
@@ -2247,7 +2411,9 @@
         "pv23": 1,
         "pv13": 0,
         "pv123": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_recipient_corrected_any_PV",
@@ -2266,7 +2432,9 @@
       "extra": {
         "case_group_n": 85,
         "classification": "Any vaccine isolate"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_recipient_corrected_PV1",
@@ -2285,7 +2453,9 @@
       "extra": {
         "case_group_n": 85,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_recipient_corrected_PV2",
@@ -2304,7 +2474,9 @@
       "extra": {
         "case_group_n": 85,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_recipient_corrected_PV3",
@@ -2323,7 +2495,9 @@
       "extra": {
         "case_group_n": 85,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_recipient_corrected_mixed_PV",
@@ -2346,7 +2520,9 @@
         "pv23": 1,
         "pv13": 0,
         "pv123": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_contact_all_any_PV",
@@ -2365,7 +2541,9 @@
       "extra": {
         "case_group_n": 90,
         "classification": "Any vaccine isolate"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_contact_all_PV1",
@@ -2384,7 +2562,9 @@
       "extra": {
         "case_group_n": 90,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_contact_all_PV2",
@@ -2403,7 +2583,9 @@
       "extra": {
         "case_group_n": 90,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_contact_all_PV3",
@@ -2422,7 +2604,9 @@
       "extra": {
         "case_group_n": 90,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_contact_all_mixed_PV",
@@ -2445,7 +2629,9 @@
         "pv23": 3,
         "pv13": 3,
         "pv123": 8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_contact_corrected_any_PV",
@@ -2464,7 +2650,9 @@
       "extra": {
         "case_group_n": 54,
         "classification": "Any vaccine isolate"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_contact_corrected_PV1",
@@ -2483,7 +2671,9 @@
       "extra": {
         "case_group_n": 54,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_contact_corrected_PV2",
@@ -2502,7 +2692,9 @@
       "extra": {
         "case_group_n": 54,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_contact_corrected_PV3",
@@ -2521,7 +2713,9 @@
       "extra": {
         "case_group_n": 54,
         "classification": "Single type"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "andrus_1995_latin_america_bullwho_v_contact_corrected_mixed_PV",
@@ -2544,7 +2738,9 @@
         "pv23": 1,
         "pv13": 1,
         "pv123": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "source_discrepancies": [

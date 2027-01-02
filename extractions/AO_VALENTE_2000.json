@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "AO_VALENTE_2000",
   "pdf_sha256": "440b320fea57090ebac4d510e4d0653e55424dd4ad754848f05ae14ad7a470d5",
   "pdf_page_count": 8,
@@ -114,7 +114,10 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1-3,Fig. 1 (j.pp.339-341)",
-      "notes": "Confirmed outbreak definition 1 Mar-30 May 1999 (abstract prints 28 May). Mix of WPV3 (predominant) and WPV1. Total printed in the abstract."
+      "notes": "Confirmed outbreak definition 1 Mar-30 May 1999 (abstract prints 28 May). Mix of WPV3 (predominant) and WPV1. Total printed in the abstract.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_prov_luanda",
@@ -136,7 +139,10 @@
       "case_share_pct": 91.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Fig. 1 (j.pp.340-341)",
-      "notes": "Luanda Province: 33 WPV3, 7 WPV1, 1 mixed WPV1+3 on Fig. 1 map. Case count printed in the text on p. 341."
+      "notes": "Luanda Province: 33 WPV3, 7 WPV1, 1 mixed WPV1+3 on Fig. 1 map. Case count printed in the text on p. 341.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_prov_benguela",
@@ -157,7 +163,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Fig. 1 (j.pp.340-341)",
-      "notes": "Benguela city/Province: 2 WPV3, 1 mixed WPV1+3 on Fig. 1 map. Case count printed in the text on p. 341."
+      "notes": "Benguela city/Province: 2 WPV3, 1 mixed WPV1+3 on Fig. 1 map. Case count printed in the text on p. 341.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_prov_bengo",
@@ -178,7 +187,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Fig. 1 (j.pp.340-341)",
-      "notes": "Dande district, Bengo Province: 4 WPV3, 1 WPV1 on Fig. 1 map; 14/16 occurred 1 Apr-12 May 1999. Case count printed in the text on p. 341."
+      "notes": "Dande district, Bengo Province: 4 WPV3, 1 WPV1 on Fig. 1 map; 14/16 occurred 1 Apr-12 May 1999. Case count printed in the text on p. 341.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_prov_cabinda",
@@ -199,7 +211,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Fig. 1 (j.pp.340-341)",
-      "notes": "Cabinda district, Cabinda Province: 1 WPV3 isolated (only WPV3 in Cabinda). Case count printed in the text on p. 341."
+      "notes": "Cabinda district, Cabinda Province: 1 WPV3 isolated (only WPV3 in Cabinda). Case count printed in the text on p. 341.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_age_lt3y_share",
@@ -221,7 +236,12 @@
       "case_share_pct": 72.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1 (j.p.339)",
-      "notes": "Abstract: 788 of 1093 (72%) were younger than 3 years (exact integer count)."
+      "notes": "Abstract: 788 of 1093 (72%) were younger than 3 years (exact integer count).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_age_lt1y_pct",
@@ -243,7 +263,12 @@
       "case_share_pct": 17.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "Text prints percentage only (17%)."
+      "notes": "Text prints percentage only (17%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_age_1_4y_pct",
@@ -265,7 +290,12 @@
       "case_share_pct": 74.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "Text prints percentage only (74%)."
+      "notes": "Text prints percentage only (74%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_age_5_15y_pct",
@@ -287,7 +317,12 @@
       "case_share_pct": 9.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "Text prints 9% aged 5-15 yr (17+74+9=100%), omitting >15 yr despite max age 22 yr; see source_discrepancies."
+      "notes": "Text prints 9% aged 5-15 yr (17+74+9=100%), omitting >15 yr despite max age 22 yr; see source_discrepancies.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_luanda_muni_maianga",
@@ -309,7 +344,10 @@
       "reported_rate_per_100k": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "Paper prints incidence 2.3 per 100,000 total population, which appears implausibly low by ~10-100x (probable unit error); left NA in reported_rate_per_100k and flagged in source_discrepancies."
+      "notes": "Paper prints incidence 2.3 per 100,000 total population, which appears implausibly low by ~10-100x (probable unit error); left NA in reported_rate_per_100k and flagged in source_discrepancies.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_luanda_muni_cazenga",
@@ -329,7 +367,10 @@
       "reported_rate_per_100k": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "Paper prints incidence 0.9 per 100,000 total population (probable unit error; see source_discrepancies)."
+      "notes": "Paper prints incidence 0.9 per 100,000 total population (probable unit error; see source_discrepancies).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_luanda_muni_sambizanga",
@@ -349,7 +390,10 @@
       "reported_rate_per_100k": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "Paper prints incidence 0.9 per 100,000 total population (probable unit error; see source_discrepancies)."
+      "notes": "Paper prints incidence 0.9 per 100,000 total population (probable unit error; see source_discrepancies).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_luanda_muni_viana",
@@ -369,7 +413,10 @@
       "reported_rate_per_100k": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "Paper prints incidence 0.9 per 100,000 total population (probable unit error; see source_discrepancies)."
+      "notes": "Paper prints incidence 0.9 per 100,000 total population (probable unit error; see source_discrepancies).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_jan_aug_afp_total",
@@ -388,7 +435,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table 1 (j.p.341)",
-      "notes": "Table 1 total AFP Jan-Aug 1999 (includes 1093 outbreak cases Mar-May plus 16 outside outbreak window); 81 with stools, 50 WPV confirmed."
+      "notes": "Table 1 total AFP Jan-Aug 1999 (includes 1093 outbreak cases Mar-May plus 16 outside outbreak window); 81 with stools, 50 WPV confirmed.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ao99_dose_0_pct",
@@ -409,7 +459,8 @@
       "case_share_pct": 23.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3 (j.pp.339,341)",
-      "notes": "46% of 1093 had unknown status; n=590 known (Abstract). 23% 0 doses."
+      "notes": "46% of 1093 had unknown status; n=590 known (Abstract). 23% 0 doses.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_dose_1_pct",
@@ -430,7 +481,8 @@
       "case_share_pct": 11.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "11% 1 OPV dose among 590 with known status."
+      "notes": "11% 1 OPV dose among 590 with known status.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_dose_2_pct",
@@ -451,7 +503,8 @@
       "case_share_pct": 20.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "20% 2 OPV doses among 590 with known status (0-2 doses = 54%, matching Abstract)."
+      "notes": "20% 2 OPV doses among 590 with known status (0-2 doses = 54%, matching Abstract).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_dose_3_pct",
@@ -472,7 +525,8 @@
       "case_share_pct": 27.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "27% 3 OPV doses among 590 with known status."
+      "notes": "27% 3 OPV doses among 590 with known status.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99_dose_gt3_pct",
@@ -493,7 +547,8 @@
       "case_share_pct": 19.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "19% >3 OPV doses among 590 with known status."
+      "notes": "19% >3 OPV doses among 590 with known status.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao92_clinical_polio",
@@ -735,7 +790,9 @@
       "isolated_serotype": "PV3_wild",
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.341)",
-      "notes": "First WPV3 isolation in Luanda AFP patient; paralysis onset 3 March 1999."
+      "notes": "First WPV3 isolation in Luanda AFP patient; paralysis onset 3 March 1999.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "animal_and_molecular_phenotypes": [],

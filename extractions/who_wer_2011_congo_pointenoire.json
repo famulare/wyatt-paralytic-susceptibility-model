@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "who_wer_2011_congo_pointenoire",
   "pdf_sha256": "621a8d76578485cb1af02e8b0a9c8ba9c83185e457baa8c0182f215ba59779fb",
   "pdf_page_count": 2,
@@ -41,7 +41,10 @@
       "serotype_stratum": "all_PV_untyped",
       "clinical_endpoint": "afp_declared_all_causes",
       "is_canonical_partition": "FALSE",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c2",
@@ -60,7 +63,10 @@
       "deaths_n": 187,
       "notes": "Kouilou and Pointe Noire only. AFP CFR 40%.",
       "parent_obs_id": "wer11_c1",
-      "partition_axis": "department"
+      "partition_axis": "department",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c3",
@@ -78,7 +84,10 @@
       "sex_stratum": "male",
       "case_share_pct": 68,
       "parent_obs_id": "wer11_c2",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c4",
@@ -96,7 +105,11 @@
       "sex_stratum": "male",
       "age_min_yr": 16,
       "parent_obs_id": "wer11_c3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c5",
@@ -114,7 +127,10 @@
       "case_share_pct": 28,
       "notes": "Known vaccination history nationally.",
       "parent_obs_id": "wer11_c1",
-      "partition_axis": "history_known"
+      "partition_axis": "history_known",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c6",
@@ -132,7 +148,10 @@
       "dose_stratum": "at_least_1",
       "case_share_pct": 73,
       "parent_obs_id": "wer11_c5",
-      "partition_axis": "opv_at_least_1"
+      "partition_axis": "opv_at_least_1",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c7",
@@ -150,7 +169,10 @@
       "dose_stratum": "at_least_3",
       "case_share_pct": 50,
       "parent_obs_id": "wer11_c5",
-      "partition_axis": "opv_at_least_3"
+      "partition_axis": "opv_at_least_3",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c8",
@@ -168,7 +190,10 @@
       "deaths_n": 190,
       "notes": "No stool available.",
       "parent_obs_id": "wer11_c1",
-      "partition_axis": "stool_availability"
+      "partition_axis": "stool_availability",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c9",
@@ -186,7 +211,10 @@
       "case_share_pct": 19,
       "notes": "Adequate specimens.",
       "parent_obs_id": "wer11_c1",
-      "partition_axis": "stool_availability"
+      "partition_axis": "stool_availability",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c10",
@@ -201,7 +229,10 @@
       "clinical_endpoint": "afp_confirmed_polio",
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
-      "notes": "Includes 317 compatible by outbreak association."
+      "notes": "Includes 317 compatible by outbreak association.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c11",
@@ -221,7 +252,10 @@
       },
       "notes": "Virologically confirmed. Percentage of 560 national AFP.",
       "parent_obs_id": "wer11_c10",
-      "partition_axis": "confirmation"
+      "partition_axis": "confirmation",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wer11_c12",
@@ -238,7 +272,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "Expert review. Outbreak linkage only.",
       "parent_obs_id": "wer11_c10",
-      "partition_axis": "confirmation"
+      "partition_axis": "confirmation",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -255,7 +292,9 @@
       "specimen_type": "stool_isolation",
       "metric_type": "isolation_yield",
       "timing_relative_to_outbreak": "acute",
-      "sampling_design_note": "WPV1 confirmed among 560 national AFP. 328 had no stool so 560 is not a tested denominator."
+      "sampling_design_note": "WPV1 confirmed among 560 national AFP. 328 had no stool so 560 is not a tested denominator.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ]
 }

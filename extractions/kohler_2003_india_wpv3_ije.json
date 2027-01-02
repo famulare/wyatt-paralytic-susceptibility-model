@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "kohler_2003_india_wpv3_ije",
   "pdf_sha256": "dcd8dd36dec74179cda7202c97768187571fdbfcabb08028669cab8b86e674cf",
   "pdf_page_count": 8,
@@ -136,7 +136,12 @@
       "locator": "p.3 (j.p.274) col 1",
       "notes": "Total classified poliomyelitis cases in India in 1999 (1126 virologically confirmed + 1690 clinically classified). Four states (UP, Bihar, Delhi, West Bengal) accounted for 88% of all 1999 polio cases.",
       "obs_year_start": 1999,
-      "obs_year_end": 1999
+      "obs_year_end": 1999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "ko03_1999_nonpolio_afp",
@@ -178,7 +183,12 @@
       "locator": "p.1 (j.p.272); p.3 (j.p.274) col 1",
       "notes": "Virologically confirmed wild poliovirus cases in India in 1999 (40.0% of 2816 total polio). Serotype shares printed as P3 64%, P1 34% (printed typo n = 34%), P2 1%, P1+P3 mixture 1% (12 cases); body col 2 prints P3 total = 730 (65%) including 12 mixtures vs abstract 719 (64%).",
       "obs_year_start": 1999,
-      "obs_year_end": 1999
+      "obs_year_end": 1999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "ko03_1999_polio_compat",
@@ -199,7 +209,12 @@
       "locator": "p.3 (j.p.274) col 1",
       "notes": "Clinically classified (compatible) poliomyelitis cases in India in 1999 (60.0% of 2816 total polio).",
       "obs_year_start": 1999,
-      "obs_year_end": 1999
+      "obs_year_end": 1999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "ko03_1999_wpv3_body",
@@ -240,7 +255,8 @@
       },
       "notes": "Body count of 1999 WPV3 cases including 12 P1+P3 mixtures (730/1126 = 64.8%, printed 65%). Abstract prints 719 (64%) which differs from 730-12=718 by 1 case. Peak occurred in Sep-Oct 1999. Compare WPV1 median age 18 mo (range 1 mo-12 yr).",
       "obs_year_start": 1999,
-      "obs_year_end": 1999
+      "obs_year_end": 1999,
+      "time_basis": "year"
     },
     {
       "obs_id": "ko03_1999_wpv3_abstract",
@@ -280,7 +296,10 @@
       "locator": "p.3 (j.p.274) col 1-2",
       "notes": "All 12 mixture cases in 1999 were PV1+PV3 in Uttar Pradesh (10 districts); 12/1126 = 1.07%.",
       "obs_year_start": 1999,
-      "obs_year_end": 1999
+      "obs_year_end": 1999,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ko03_1999_wpv3_feb_apr",
@@ -319,7 +338,10 @@
       "locator": "p.3 (j.p.274) col 2",
       "notes": "Paper prints 86% with residual paralysis at 60 days without printing integer numerator or exact follow-up denominator (out of 730 WPV3 cases).",
       "obs_year_start": 1999,
-      "obs_year_end": 1999
+      "obs_year_end": 1999,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "ko03_1998_viro_all",
@@ -338,7 +360,12 @@
       "locator": "p.3 (j.p.274) col 1",
       "notes": "Total virologically confirmed wild poliovirus cases in India in 1998 (includes 32 mixture cases).",
       "obs_year_start": 1998,
-      "obs_year_end": 1998
+      "obs_year_end": 1998,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "ko03_1998_wpv3",
@@ -360,7 +387,12 @@
       "locator": "p.3 (j.p.274) col 2",
       "notes": "190/1934 = 9.82% (printed 10%) of all virologically confirmed cases in 1998.",
       "obs_year_start": 1998,
-      "obs_year_end": 1998
+      "obs_year_end": 1998,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "ko03_1998_mixtures",
@@ -400,7 +432,12 @@
       "locator": "p.3 (j.p.274) col 1; p.5 (j.p.276) col 2",
       "notes": "Total virologically confirmed wild poliovirus cases in India in 2000 (reported through 31 Dec 2000).",
       "obs_year_start": 2000,
-      "obs_year_end": 2000
+      "obs_year_end": 2000,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "ko03_2000_wpv3",
@@ -422,7 +459,12 @@
       "locator": "p.5 (j.p.276) col 2",
       "notes": "127/265 = 47.92% (printed 48%) of all virologically confirmed cases in 2000 through 31 Dec 2000.",
       "obs_year_start": 2000,
-      "obs_year_end": 2000
+      "obs_year_end": 2000,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "ko03_cc_eligible",
@@ -469,7 +511,12 @@
         "card_n": 19,
         "card_pct": 40
       },
-      "notes": "48/60 (80%) eligible cases enrolled in July 2000 case-control study (sub-window nested inside national 2000 WPV3 total of 127)."
+      "notes": "48/60 (80%) eligible cases enrolled in July 2000 case-control study (sub-window nested inside national 2000 WPV3 total of 127).",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "period"
     },
     {
       "obs_id": "ko03_cc_deaths",
@@ -490,7 +537,12 @@
       "denominator_type": "clinical_cases_for_cfr",
       "is_primary_extract": "TRUE",
       "locator": "p.4 (j.p.275) col 1",
-      "notes": "3 of 48 enrolled WPV3 cases died between initial case investigation and July 2000 interview (3/48 = 6.25%; cause of death unknown). All controls alive by definition. Non-canonical per QC11."
+      "notes": "3 of 48 enrolled WPV3 cases died between initial case investigation and July 2000 interview (3/48 = 6.25%; cause of death unknown). All controls alive by definition. Non-canonical per QC11.",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5.583333333333333,
+      "time_basis": "follow_up"
     }
   ],
   "virological_surveillance_and_shedding": [

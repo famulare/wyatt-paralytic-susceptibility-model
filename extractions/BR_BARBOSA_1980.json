@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_BARBOSA_1980",
   "pdf_sha256": "6d7562b6826d190eb417547b41a0c892203e06ea36c0c1f1d756f5c2ed106185",
   "pdf_page_count": 12,
@@ -130,7 +130,10 @@
       },
       "notes": "Officially registered paralytic polio cases, Municipality (Capital) of Sao Paulo, 1967-1977",
       "obs_year_start": 1967,
-      "obs_year_end": 1977
+      "obs_year_end": 1977,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "br_sp_city_1967_1977_lt1",
@@ -163,7 +166,12 @@
       },
       "notes": "NA",
       "obs_year_start": 1967,
-      "obs_year_end": 1977
+      "obs_year_end": 1977,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_sp_city_1967_1977_1y",
@@ -196,7 +204,12 @@
       },
       "notes": "NA",
       "obs_year_start": 1967,
-      "obs_year_end": 1977
+      "obs_year_end": 1977,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_sp_city_1967_1977_2y",
@@ -229,7 +242,12 @@
       },
       "notes": "NA",
       "obs_year_start": 1967,
-      "obs_year_end": 1977
+      "obs_year_end": 1977,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_sp_city_1967_1977_3y",
@@ -262,7 +280,12 @@
       },
       "notes": "NA",
       "obs_year_start": 1967,
-      "obs_year_end": 1977
+      "obs_year_end": 1977,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_sp_city_1967_1977_4y",
@@ -295,7 +318,12 @@
       },
       "notes": "NA",
       "obs_year_start": 1967,
-      "obs_year_end": 1977
+      "obs_year_end": 1977,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_sp_city_1967_1977_0_5y_sub",
@@ -362,7 +390,12 @@
       },
       "notes": "Printed 2.7%; exact 36/1305 = 2.76%",
       "obs_year_start": 1967,
-      "obs_year_end": 1977
+      "obs_year_end": 1977,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_sp_city_1967_1977_10_15y",
@@ -428,7 +461,11 @@
       },
       "notes": "NA",
       "obs_year_start": 1967,
-      "obs_year_end": 1977
+      "obs_year_end": 1977,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "br_sp_city_yr_1960",
@@ -668,7 +705,12 @@
       },
       "notes": "Tabela 4: Santa Cecilia, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_santa_cecilia",
@@ -702,7 +744,12 @@
       },
       "notes": "Tabela 4: Santa Cecilia, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_santa_cecilia",
@@ -736,7 +783,12 @@
       },
       "notes": "Tabela 4: Santa Cecilia, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_santa_cecilia",
@@ -770,7 +822,12 @@
       },
       "notes": "Tabela 4: Santa Cecilia, 1976, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1973_belenzinho",
@@ -804,7 +861,12 @@
       },
       "notes": "Tabela 4: Belenzinho, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_belenzinho",
@@ -872,7 +934,12 @@
       },
       "notes": "Tabela 4: Belenzinho, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_belenzinho",
@@ -906,7 +973,12 @@
       },
       "notes": "Tabela 4: Belenzinho, 1976, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1973_vila_mariana",
@@ -940,7 +1012,12 @@
       },
       "notes": "Tabela 4: Vila Mariana, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_vila_mariana",
@@ -974,7 +1051,12 @@
       },
       "notes": "Tabela 4: Vila Mariana, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_vila_mariana",
@@ -1008,7 +1090,12 @@
       },
       "notes": "Tabela 4: Vila Mariana, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_vila_mariana",
@@ -1076,7 +1163,12 @@
       },
       "notes": "Tabela 4: Vila Maria, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_vila_maria",
@@ -1110,7 +1202,12 @@
       },
       "notes": "Tabela 4: Vila Maria, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_vila_maria",
@@ -1144,7 +1241,12 @@
       },
       "notes": "Tabela 4: Vila Maria, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_vila_maria",
@@ -1212,7 +1314,12 @@
       },
       "notes": "Tabela 4: Jabaquara, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_jabaquara",
@@ -1246,7 +1353,12 @@
       },
       "notes": "Tabela 4: Jabaquara, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_jabaquara",
@@ -1280,7 +1392,12 @@
       },
       "notes": "Tabela 4: Jabaquara, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_jabaquara",
@@ -1314,7 +1431,12 @@
       },
       "notes": "Tabela 4: Jabaquara, 1976, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1973_nossa_senhora_do_o",
@@ -1348,7 +1470,12 @@
       },
       "notes": "Tabela 4: Nossa Senhora do O, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_nossa_senhora_do_o",
@@ -1382,7 +1509,12 @@
       },
       "notes": "Tabela 4: Nossa Senhora do O, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_nossa_senhora_do_o",
@@ -1416,7 +1548,12 @@
       },
       "notes": "Tabela 4: Nossa Senhora do O, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_nossa_senhora_do_o",
@@ -1450,7 +1587,12 @@
       },
       "notes": "Tabela 4: Nossa Senhora do O, 1976, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1973_vila_prudente",
@@ -1484,7 +1626,12 @@
       },
       "notes": "Tabela 4: Vila Prudente, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_vila_prudente",
@@ -1518,7 +1665,12 @@
       },
       "notes": "Tabela 4: Vila Prudente, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_vila_prudente",
@@ -1552,7 +1704,12 @@
       },
       "notes": "Tabela 4: Vila Prudente, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_vila_prudente",
@@ -1586,7 +1743,12 @@
       },
       "notes": "Tabela 4: Vila Prudente, 1976, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1973_lapa",
@@ -1620,7 +1782,12 @@
       },
       "notes": "Tabela 4: Lapa, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_lapa",
@@ -1654,7 +1821,12 @@
       },
       "notes": "Tabela 4: Lapa, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_lapa",
@@ -1688,7 +1860,12 @@
       },
       "notes": "Tabela 4: Lapa, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_lapa",
@@ -1756,7 +1933,12 @@
       },
       "notes": "Tabela 4: Tucuruvi, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_tucuruvi",
@@ -1790,7 +1972,12 @@
       },
       "notes": "Tabela 4: Tucuruvi, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_tucuruvi",
@@ -1824,7 +2011,12 @@
       },
       "notes": "Tabela 4: Tucuruvi, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_tucuruvi",
@@ -1858,7 +2050,12 @@
       },
       "notes": "Tabela 4: Tucuruvi, 1976, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1973_penha_de_franca",
@@ -1892,7 +2089,12 @@
       },
       "notes": "Tabela 4: Penha de Franca, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_penha_de_franca",
@@ -1926,7 +2128,12 @@
       },
       "notes": "Tabela 4: Penha de Franca, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_penha_de_franca",
@@ -1960,7 +2167,12 @@
       },
       "notes": "Tabela 4: Penha de Franca, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_penha_de_franca",
@@ -1994,7 +2206,12 @@
       },
       "notes": "Tabela 4: Penha de Franca, 1976, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1973_butanta",
@@ -2028,7 +2245,12 @@
       },
       "notes": "Tabela 4: Butanta, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_butanta",
@@ -2062,7 +2284,12 @@
       },
       "notes": "Tabela 4: Butanta, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_butanta",
@@ -2096,7 +2323,12 @@
       },
       "notes": "Tabela 4: Butanta, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_butanta",
@@ -2130,7 +2362,12 @@
       },
       "notes": "Tabela 4: Butanta, 1976, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1973_sao_miguel_paulista",
@@ -2164,7 +2401,12 @@
       },
       "notes": "Tabela 4: Sao Miguel Paulista, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_sao_miguel_paulista",
@@ -2198,7 +2440,12 @@
       },
       "notes": "Tabela 4: Sao Miguel Paulista, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_sao_miguel_paulista",
@@ -2232,7 +2479,12 @@
       },
       "notes": "Tabela 4: Sao Miguel Paulista, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_sao_miguel_paulista",
@@ -2266,7 +2518,12 @@
       },
       "notes": "Tabela 4: Sao Miguel Paulista, 1976, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1973_santo_amaro",
@@ -2300,7 +2557,12 @@
       },
       "notes": "Tabela 4: Santo Amaro, 1973, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1973,
-      "obs_year_end": 1973
+      "obs_year_end": 1973,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1974_santo_amaro",
@@ -2334,7 +2596,12 @@
       },
       "notes": "Tabela 4: Santo Amaro, 1974, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1974,
-      "obs_year_end": 1974
+      "obs_year_end": 1974,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1975_santo_amaro",
@@ -2368,7 +2635,12 @@
       },
       "notes": "Tabela 4: Santo Amaro, 1975, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1975,
-      "obs_year_end": 1975
+      "obs_year_end": 1975,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     },
     {
       "obs_id": "br_sp_city_t4_1976_santo_amaro",
@@ -2402,7 +2674,12 @@
       },
       "notes": "Tabela 4: Santo Amaro, 1976, ages 0-10 yr (population denominator not printed)",
       "obs_year_start": 1976,
-      "obs_year_end": 1976
+      "obs_year_end": 1976,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "year"
     }
   ],
   "human_serology": [],
@@ -2434,7 +2711,9 @@
       "obs_year_start": 1972,
       "obs_year_end": 1972,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1972_pv2",
@@ -2463,7 +2742,9 @@
       "obs_year_start": 1972,
       "obs_year_end": 1972,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1972_pv3",
@@ -2492,7 +2773,9 @@
       "obs_year_start": 1972,
       "obs_year_end": 1972,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1972_any_pv_yield",
@@ -2521,7 +2804,9 @@
       "obs_year_start": 1972,
       "obs_year_end": 1972,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1973_pv1",
@@ -2550,7 +2835,9 @@
       "obs_year_start": 1973,
       "obs_year_end": 1973,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1973_pv2",
@@ -2579,7 +2866,9 @@
       "obs_year_start": 1973,
       "obs_year_end": 1973,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1973_pv3",
@@ -2608,7 +2897,9 @@
       "obs_year_start": 1973,
       "obs_year_end": 1973,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1973_any_pv_yield",
@@ -2637,7 +2928,9 @@
       "obs_year_start": 1973,
       "obs_year_end": 1973,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1974_pv1",
@@ -2666,7 +2959,9 @@
       "obs_year_start": 1974,
       "obs_year_end": 1974,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1974_pv2",
@@ -2695,7 +2990,9 @@
       "obs_year_start": 1974,
       "obs_year_end": 1974,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1974_pv3",
@@ -2724,7 +3021,9 @@
       "obs_year_start": 1974,
       "obs_year_end": 1974,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1974_any_pv_yield",
@@ -2753,7 +3052,9 @@
       "obs_year_start": 1974,
       "obs_year_end": 1974,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1975_pv1",
@@ -2782,7 +3083,9 @@
       "obs_year_start": 1975,
       "obs_year_end": 1975,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1975_pv2",
@@ -2811,7 +3114,9 @@
       "obs_year_start": 1975,
       "obs_year_end": 1975,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1975_pv3",
@@ -2840,7 +3145,9 @@
       "obs_year_start": 1975,
       "obs_year_end": 1975,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1975_any_pv_yield",
@@ -2869,7 +3176,9 @@
       "obs_year_start": 1975,
       "obs_year_end": 1975,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1976_pv1",
@@ -2898,7 +3207,9 @@
       "obs_year_start": 1976,
       "obs_year_end": 1976,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1976_pv2",
@@ -2927,7 +3238,9 @@
       "obs_year_start": 1976,
       "obs_year_end": 1976,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1976_pv3",
@@ -2956,7 +3269,9 @@
       "obs_year_start": 1976,
       "obs_year_end": 1976,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1976_any_pv_yield",
@@ -2985,7 +3300,9 @@
       "obs_year_start": 1976,
       "obs_year_end": 1976,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1972_1976_pv1",
@@ -3014,7 +3331,9 @@
       "obs_year_start": 1972,
       "obs_year_end": 1976,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "marginal_total"
+      "row_granularity": "marginal_total",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1972_1976_pv2",
@@ -3043,7 +3362,9 @@
       "obs_year_start": 1972,
       "obs_year_end": 1976,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "marginal_total"
+      "row_granularity": "marginal_total",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1972_1976_pv3",
@@ -3072,7 +3393,9 @@
       "obs_year_start": 1972,
       "obs_year_end": 1976,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "marginal_total"
+      "row_granularity": "marginal_total",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "br_sp_city_t2_1972_1976_any_pv_yield",
@@ -3101,7 +3424,9 @@
       "obs_year_start": 1972,
       "obs_year_end": 1976,
       "value_provenance": "printed_verbatim",
-      "row_granularity": "marginal_total"
+      "row_granularity": "marginal_total",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_cofactors_and_ve": [
@@ -3131,7 +3456,9 @@
         "period": "1970-1977",
         "vaccine": "trivalent Sabin OPV"
       },
-      "notes": "exact 441/777 = 56.76%"
+      "notes": "exact 441/777 = 56.76%",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "br_sp_city_t3_dose_1",
@@ -3159,7 +3486,9 @@
         "period": "1970-1977",
         "vaccine": "trivalent Sabin OPV"
       },
-      "notes": "exact 178/777 = 22.91%"
+      "notes": "exact 178/777 = 22.91%",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "br_sp_city_t3_dose_2",
@@ -3187,7 +3516,9 @@
         "period": "1970-1977",
         "vaccine": "trivalent Sabin OPV"
       },
-      "notes": "exact 89/777 = 11.45%"
+      "notes": "exact 89/777 = 11.45%",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "br_sp_city_t3_dose_3",
@@ -3215,7 +3546,9 @@
         "period": "1970-1977",
         "vaccine": "trivalent Sabin OPV"
       },
-      "notes": "exact 60/777 = 7.72%"
+      "notes": "exact 60/777 = 7.72%",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "br_sp_city_t3_dose_4plus",
@@ -3243,7 +3576,9 @@
         "period": "1970-1977",
         "vaccine": "trivalent Sabin OPV"
       },
-      "notes": "exact 9/777 = 1.16%"
+      "notes": "exact 9/777 = 1.16%",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "br_sp_city_t3_dose_ge1_summary",
@@ -3271,7 +3606,9 @@
         "period": "1970-1977",
         "vaccine": "trivalent Sabin OPV"
       },
-      "notes": "exact 336/777 = 43.24%; sum of rounded printed pcts = 43.3%"
+      "notes": "exact 336/777 = 43.24%; sum of rounded printed pcts = 43.3%",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "br_sp_city_t3_dose_ge3_summary",
@@ -3299,7 +3636,9 @@
         "period": "1970-1977",
         "vaccine": "trivalent Sabin OPV"
       },
-      "notes": "exact 69/777 = 8.88%; sum of rounded printed pcts = 8.9%"
+      "notes": "exact 69/777 = 8.88%; sum of rounded printed pcts = 8.9%",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [],

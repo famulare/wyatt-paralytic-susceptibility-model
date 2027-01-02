@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "nathanson_2010_epidemiology_deconstructed",
   "pdf_sha256": "88b96c079c54fd43abe99ad59479089282514d872aea311fe763171e8bfb8453",
   "pdf_page_count": 17,
@@ -515,7 +515,8 @@
       },
       "notes": "Duplicate secondary copy of Nathanson & Martin 1979 Table 1.",
       "obs_year_start": 1947,
-      "obs_year_end": 1953
+      "obs_year_end": 1953,
+      "time_basis": "person_time"
     },
     {
       "obs_id": "nk10_t2_cas_moroccan_1947_53",
@@ -541,7 +542,8 @@
       },
       "notes": "Duplicate secondary copy of Nathanson & Martin 1979 Table 1.",
       "obs_year_start": 1947,
-      "obs_year_end": 1953
+      "obs_year_end": 1953,
+      "time_basis": "person_time"
     },
     {
       "obs_id": "nk10_t3_nc48_lt1",
@@ -2254,7 +2256,9 @@
         "n_case_control_matches": 1174,
         "primary_ref": "Jenkins et al. NEJM 2008;359:1666-1674 (Ref 77)"
       },
-      "notes": "Secondary VE estimate from Jenkins et al. 2008 (distinct from Atlas jenkins_2010_nigeria_nejm)."
+      "notes": "Secondary VE estimate from Jenkins et al. 2008 (distinct from Atlas jenkins_2010_nigeria_nejm).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "nk10_t8_nga_mopv1_pv1",
@@ -2275,7 +2279,9 @@
         "n_case_control_matches": 1174,
         "primary_ref": "Jenkins et al. NEJM 2008;359:1666-1674 (Ref 77)"
       },
-      "notes": "Secondary VE estimate from Jenkins et al. 2008."
+      "notes": "Secondary VE estimate from Jenkins et al. 2008.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "nk10_t8_nga_topv_pv3",
@@ -2297,7 +2303,9 @@
         "primary_ref": "Jenkins et al. NEJM 2008;359:1666-1674 (Ref 77)",
         "mopv3_note": "Insufficient use of mOPV3 for reliable estimation"
       },
-      "notes": "Secondary VE estimate from Jenkins et al. 2008."
+      "notes": "Secondary VE estimate from Jenkins et al. 2008.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [

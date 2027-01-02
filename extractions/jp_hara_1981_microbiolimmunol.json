@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jp_hara_1981_microbiolimmunol",
   "pdf_sha256": "aae8da2e2ed3706d54481002acf7ca2e315d875aeef022bbaf11c29ee3639caa",
   "pdf_page_count": 9,
@@ -158,7 +158,10 @@
       "extra": {
         "overlap_note": "Same patient as jp_abo_1979_eurjpediatr Case K.W.; linked via person_cluster_id jp_sapporo_1974_kw_agamma and flagged non-primary to prevent double-counting"
       },
-      "notes": "Updates Abo 1979 with complete 1976-1980 longitudinal stool shedding series and viral clearance date."
+      "notes": "Updates Abo 1979 with complete 1976-1980 longitudinal stool shedding series and viral clearance date.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 2.88
     }
   ],
   "animal_and_molecular_phenotypes": [

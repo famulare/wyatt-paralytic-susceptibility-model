@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "AO_CDC_1999",
   "pdf_sha256": "d16cb20a00b4f224bf099009610662cd8f53a3bad26d0ffe6dc435f11cf4b844",
   "pdf_page_count": 24,
@@ -53,7 +53,8 @@
         "superseded_or_overlap_with": "AO_VALENTE_2000",
         "report": "Luanda Pediatric Hospital",
         "as_of": "1999-03-23"
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99cdc_early_0403",
@@ -73,7 +74,8 @@
         "superseded_or_overlap_with": "AO_VALENTE_2000",
         "report": "Luanda and neighboring Bengo",
         "as_of": "1999-04-03"
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99cdc_early_0411",
@@ -93,7 +95,8 @@
         "superseded_or_overlap_with": "AO_VALENTE_2000",
         "report": "outbreak update",
         "as_of": "1999-04-11"
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99cdc_early_0425",
@@ -113,7 +116,8 @@
         "superseded_or_overlap_with": "AO_VALENTE_2000",
         "report": "outbreak update",
         "as_of": "1999-04-25"
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99cdc_early_benguela",
@@ -133,7 +137,12 @@
         "superseded_or_overlap_with": "AO_VALENTE_2000",
         "report": "Benguela field investigation, approximately 480 km south of Luanda",
         "as_of": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99cdc_early_dose_le2",
@@ -154,7 +163,8 @@
       "case_share_pct": 90,
       "extra": {
         "superseded_or_overlap_with": "AO_VALENTE_2000"
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99cdc_early_dose_3",
@@ -175,7 +185,8 @@
       "case_share_pct": 4,
       "extra": {
         "superseded_or_overlap_with": "AO_VALENTE_2000"
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ao99cdc_early_dose_4",
@@ -196,7 +207,8 @@
       "case_share_pct": 6,
       "extra": {
         "superseded_or_overlap_with": "AO_VALENTE_2000"
-      }
+      },
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [],

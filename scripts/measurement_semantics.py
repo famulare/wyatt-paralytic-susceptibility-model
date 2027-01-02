@@ -523,11 +523,12 @@ def grid_cells(rows):
                     raise ValueError(f"Invalid grid percentage or row {key}")
                 label = str(height - row)
             else:
-                row = (
-                    int(key.split("_")[-2])
-                    if rule["axis"] == "site_week_cells"
-                    else int(Decimal(str(r["y_value"])))
-                )
+                if present(r.get("grid_row_index")):
+                    row = int(r["grid_row_index"])
+                elif rule["axis"] == "site_week_cells":
+                    row = int(key.split("_")[-2])
+                else:
+                    row = int(Decimal(str(r["y_value"])))
                 category = extra[rule["value"]]
                 value = None
                 if category not in rule["categories"]:

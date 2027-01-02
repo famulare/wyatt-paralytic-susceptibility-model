@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "guerin_2005_france_beh_polio",
   "pdf_sha256": "bddd52ff09fec2b7d72342f76e782cdaccfd28878e8bf32e547b8ea5bbe9051a",
   "pdf_page_count": 8,
@@ -126,7 +126,10 @@
       "age_yr": 27,
       "sex_stratum": "male",
       "vaccine_history": "Very partially vaccinated",
-      "notes": "1995, quadriplegia with respiratory distress. Last indigenous case in 1989."
+      "notes": "1995, quadriplegia with respiratory distress. Last indigenous case in 1989.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 27
     }
   ],
   "human_clinical_rates": [
@@ -145,7 +148,9 @@
       "obs_year_start": 2000,
       "obs_year_end": 2004,
       "notes": "No clinically suspected poliomyelitis notified.",
-      "cases_n": 0
+      "cases_n": 0,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -195,7 +200,9 @@
         "wild_positive": 0
       },
       "n_tested": 45889,
-      "n_positive": 2
+      "n_positive": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "guerin_2005_france_beh_polio_child2002",
@@ -246,7 +253,9 @@
       "obs_year_start": 2000,
       "obs_year_end": 2004,
       "notes": "Paris region, no wild isolates. Approximately 600 environmental isolates submitted for typing.",
-      "n_positive": 5
+      "n_positive": 5,
+      "age_kind": "not_applicable",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "guerin_2005_france_beh_polio_env2000",
@@ -263,7 +272,9 @@
       "obs_year_start": 2000,
       "obs_year_end": 2000,
       "notes": "Sabin-like, Paris region",
-      "n_positive": 1
+      "n_positive": 1,
+      "age_kind": "not_applicable",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "guerin_2005_france_beh_polio_env2001",
@@ -280,7 +291,9 @@
       "obs_year_start": 2001,
       "obs_year_end": 2001,
       "notes": "Sabin-like, Paris region",
-      "n_positive": 1
+      "n_positive": 1,
+      "age_kind": "not_applicable",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "guerin_2005_france_beh_polio_env2003",
@@ -297,7 +310,9 @@
       "obs_year_start": 2003,
       "obs_year_end": 2003,
       "notes": "Sabin-like, Paris region",
-      "n_positive": 1
+      "n_positive": 1,
+      "age_kind": "not_applicable",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "guerin_2005_france_beh_polio_env2004",
@@ -314,7 +329,9 @@
       "obs_year_start": 2004,
       "obs_year_end": 2004,
       "notes": "Sabin-like, Paris region",
-      "n_positive": 1
+      "n_positive": 1,
+      "age_kind": "not_applicable",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "guerin_2005_france_beh_polio_env1996",
@@ -331,7 +348,9 @@
       "obs_year_start": 1996,
       "obs_year_end": 1996,
       "notes": "Wild, close to 3-21267/Morocco 1977",
-      "n_positive": 1
+      "n_positive": 1,
+      "age_kind": "not_applicable",
+      "source_age_unit": "not_applicable"
     }
   ],
   "source_discrepancies": [

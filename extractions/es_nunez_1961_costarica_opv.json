@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_nunez_1961_costarica_opv",
   "pdf_sha256": "4d6982d4975390a85df4478d2ae94fe2bf634bca898d2066570a93a13781af26",
   "pdf_page_count": 11,
@@ -121,7 +121,12 @@
       "locator": "p.119",
       "visual_verified": "TRUE",
       "notes": "San Jose metro unvaccinated rate printed 128/100k",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cr_5960_metro_v",
@@ -148,7 +153,12 @@
       "locator": "pp.110,119,Cuadro 2",
       "visual_verified": "TRUE",
       "notes": "San Jose metro rate printed 14/100k (13/73,134=17.8; likely adjusted denom)",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cr_5960_nonpar",
@@ -175,7 +185,10 @@
       "locator": "p.117,Cuadro 9",
       "visual_verified": "TRUE",
       "notes": "11 vacc + 38 unvacc; isolates: 3 PV1, 3 PV2, 2 PV3, 9 non-polio, 27 neg, 5 pending",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_tot_par",
@@ -203,7 +216,10 @@
       "visual_verified": "TRUE",
       "notes": "45 unvacc + 14 vacc (26 metro, 33 provinces)",
       "case_share_pct": 100,
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_u_1y",
@@ -231,7 +247,12 @@
       "visual_verified": "TRUE",
       "notes": "Unvaccinated confirmed paralytic (total 45; 12/15 typed were PV2)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_u_2y",
@@ -259,7 +280,12 @@
       "visual_verified": "TRUE",
       "notes": "Unvaccinated confirmed paralytic (total 45; 12/15 typed were PV2)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_u_3y",
@@ -287,7 +313,12 @@
       "visual_verified": "TRUE",
       "notes": "Unvaccinated confirmed paralytic (total 45; 12/15 typed were PV2)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_u_4y",
@@ -315,7 +346,12 @@
       "visual_verified": "TRUE",
       "notes": "Unvaccinated confirmed paralytic (total 45; 12/15 typed were PV2)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_u_5_9y",
@@ -343,7 +379,12 @@
       "visual_verified": "TRUE",
       "notes": "Unvaccinated confirmed paralytic (total 45; 12/15 typed were PV2)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_u_gt10",
@@ -371,7 +412,11 @@
       "visual_verified": "TRUE",
       "notes": "Unvaccinated confirmed paralytic (total 45; 12/15 typed were PV2)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_u_lt1",
@@ -399,7 +444,12 @@
       "visual_verified": "TRUE",
       "notes": "Unvaccinated confirmed paralytic (total 45; 12/15 typed were PV2)",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_v_1y",
@@ -427,7 +477,12 @@
       "visual_verified": "TRUE",
       "notes": "17 Mar 1959-17 Apr 1960; 13/14 >=7 wk post-OPV; 1 (Case 286) at 10d",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_v_2y",
@@ -455,7 +510,12 @@
       "visual_verified": "TRUE",
       "notes": "17 Mar 1959-17 Apr 1960; 13/14 >=7 wk post-OPV; 1 (Case 286) at 10d",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_v_3y",
@@ -483,7 +543,12 @@
       "visual_verified": "TRUE",
       "notes": "17 Mar 1959-17 Apr 1960; 13/14 >=7 wk post-OPV; 1 (Case 286) at 10d",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_v_4y",
@@ -511,7 +576,12 @@
       "visual_verified": "TRUE",
       "notes": "17 Mar 1959-17 Apr 1960; 13/14 >=7 wk post-OPV; 1 (Case 286) at 10d",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_v_5_9y",
@@ -539,7 +609,12 @@
       "visual_verified": "TRUE",
       "notes": "17 Mar 1959-17 Apr 1960; 13/14 >=7 wk post-OPV; 1 (Case 286) at 10d",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_v_gt10",
@@ -567,7 +642,11 @@
       "visual_verified": "TRUE",
       "notes": "17 Mar 1959-17 Apr 1960; 13/14 >=7 wk post-OPV; 1 (Case 286) at 10d",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "time_basis": "period"
     },
     {
       "obs_id": "cr_5960_v_lt1",
@@ -595,13 +674,20 @@
       "visual_verified": "TRUE",
       "notes": "17 Mar 1959-17 Apr 1960; 13/14 >=7 wk post-OPV; 1 (Case 286) at 10d",
       "partition_axis": "age_x_dose",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     }
   ],
   "human_serology": [
     {
       "sero_id": "cr_5960_conv_mono_pv1",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV1",
@@ -627,7 +713,9 @@
     },
     {
       "sero_id": "cr_5960_conv_mono_pv2",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV2",
@@ -653,7 +741,9 @@
     },
     {
       "sero_id": "cr_5960_conv_mono_pv3",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV3",
@@ -700,7 +790,8 @@
       "notes": "San Jose monovalent n=447 (152->30 neg)",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "san_jose_subset_cuadro7",
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "cr_5960_conv_sj_pv2",
@@ -725,7 +816,8 @@
       "notes": "San Jose monovalent n=447 (69->42 neg)",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "san_jose_subset_cuadro7",
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "cr_5960_conv_sj_pv3",
@@ -750,11 +842,14 @@
       "notes": "San Jose monovalent n=447 (89->8 neg)",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "san_jose_subset_cuadro7",
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "cr_5960_conv_tn_pv1",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV1",
@@ -780,7 +875,9 @@
     },
     {
       "sero_id": "cr_5960_conv_tn_pv2",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV2",
@@ -806,7 +903,9 @@
     },
     {
       "sero_id": "cr_5960_conv_tn_pv3",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV3",
@@ -832,7 +931,9 @@
     },
     {
       "sero_id": "cr_5960_conv_tri_pv1",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV1",
@@ -858,7 +959,9 @@
     },
     {
       "sero_id": "cr_5960_conv_tri_pv2",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV2",
@@ -884,7 +987,9 @@
     },
     {
       "sero_id": "cr_5960_conv_tri_pv3",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV3",
@@ -982,7 +1087,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.117-119,Cuadro 9-10",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75
     }
   ],
   "animal_and_molecular_phenotypes": [],

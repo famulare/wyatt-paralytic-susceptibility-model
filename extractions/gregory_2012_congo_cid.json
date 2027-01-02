@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "gregory_2012_congo_cid",
   "pdf_sha256": "d00e4c7ef94e24425f635b5712c3eec1eb0dcf8b6245ebf90e3eeaf0a8a3dbcf",
   "pdf_page_count": 8,
@@ -212,7 +212,10 @@
         "computed_cfr_pct": 50.4,
         "computed_rate_per_100k": 47.9
       },
-      "notes": "Canonical total for Pointe-Noire 2010 WPV1/compatible outbreak investigation window (7 Oct-7 Dec 2010)."
+      "notes": "Canonical total for Pointe-Noire 2010 WPV1/compatible outbreak investigation window (7 Oct-7 Dec 2010).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cg_pn_2010_cases_age_lt15",
@@ -245,7 +248,12 @@
         "survived_pct_printed": 61,
         "text_share_pct_rounded": 21
       },
-      "notes": "Canonical age partition stratum (<15 yr) of N=369 cohort."
+      "notes": "Canonical age partition stratum (<15 yr) of N=369 cohort.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cg_pn_2010_cases_age_ge15",
@@ -280,7 +288,11 @@
         "univariate_mortality_ci95_lo": 1.1,
         "univariate_mortality_ci95_hi": 3.0
       },
-      "notes": "Canonical age partition stratum (>=15 yr) of N=369 cohort."
+      "notes": "Canonical age partition stratum (>=15 yr) of N=369 cohort.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cg_pn_2010_fatal_total",
@@ -311,7 +323,10 @@
         "survived_n": 183,
         "computed_pct": 50.41
       },
-      "notes": "Endpoint-specific fatal total for N=369 Pointe-Noire cohort (QC9)."
+      "notes": "Endpoint-specific fatal total for N=369 Pointe-Noire cohort (QC9).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cg_pn_2010_fatal_age_lt15",
@@ -343,7 +358,12 @@
         "exact_cfr_pct": 38.96,
         "or_role": "referent"
       },
-      "notes": "Endpoint-specific CFR among <15 yr cases (30/77, printed 39%)."
+      "notes": "Endpoint-specific CFR among <15 yr cases (30/77, printed 39%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cg_pn_2010_fatal_age_ge15",
@@ -377,7 +397,11 @@
         "univariate_ci95_lo": 1.1,
         "univariate_ci95_hi": 3.0
       },
-      "notes": "Endpoint-specific CFR among >=15 yr cases (156/292, printed 53%; OR 1.8, 95% CI 1.1-3.0 vs <15 yr)."
+      "notes": "Endpoint-specific CFR among >=15 yr cases (156/292, printed 53%; OR 1.8, 95% CI 1.1-3.0 vs <15 yr).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cg_pn_2010_cases_sex_female",
@@ -905,7 +929,9 @@
         "exposed_survived": 16,
         "exposed_survived_pct": 42
       },
-      "notes": "Unexposed counts not explicitly printed in Table 3."
+      "notes": "Unexposed counts not explicitly printed in Table 3.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "gregory_t3_rooms_1_2",
@@ -937,7 +963,9 @@
         "exposed_survived": 17,
         "unexposed_survived": 26
       },
-      "notes": "Printed No. column (49, 43) disagrees by 1 with Died+Survived sums (48, 44); see source_discrepancies. Multivariable aOR 3.9 (1.3-11.4) in n=78 complete cases."
+      "notes": "Printed No. column (49, 43) disagrees by 1 with Died+Survived sums (48, 44); see source_discrepancies. Multivariable aOR 3.9 (1.3-11.4) in n=78 complete cases.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "gregory_t3_home_ownership",
@@ -963,7 +991,9 @@
       "extra": {
         "multivariable_result": "NS"
       },
-      "notes": "Not significant after stepwise multivariable selection."
+      "notes": "Not significant after stepwise multivariable selection.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "gregory_t3_home_material_not_cement",
@@ -989,7 +1019,9 @@
       "extra": {
         "missing_responses_n": 12
       },
-      "notes": "Total 84 responses (12 missing of 96)."
+      "notes": "Total 84 responses (12 missing of 96).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "gregory_t3_usual_covered_well",
@@ -1017,7 +1049,9 @@
         "text_ci95_lo": 0.92,
         "text_ci95_hi": 5.29
       },
-      "notes": "Multi-select water source item; unexposed reference group not separately printed."
+      "notes": "Multi-select water source item; unexposed reference group not separately printed.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "gregory_t3_shortage_covered_well",
@@ -1072,7 +1106,9 @@
           }
         }
       },
-      "notes": "Independent mortality risk factor in multivariable model (aOR 5.1, 95% CI 1.7-15.0)."
+      "notes": "Independent mortality risk factor in multivariable model (aOR 5.1, 95% CI 1.7-15.0).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "gregory_t3_inadequate_water_tx",
@@ -1103,7 +1139,9 @@
         "subgroup_well_users_ci95_lo": 1.37,
         "subgroup_well_users_ci95_hi": 10.45
       },
-      "notes": "Full interviewed sample uOR 1.90 (0.84-4.31); significant among well-water users during shortage (OR 3.78, 95% CI 1.37-10.45)."
+      "notes": "Full interviewed sample uOR 1.90 (0.84-4.31); significant among well-water users during shortage (OR 3.78, 95% CI 1.37-10.45).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "gregory_t3_public_pit_toilet",
@@ -1129,7 +1167,9 @@
       "extra": {
         "multivariable_result": "NS"
       },
-      "notes": "Not significant after stepwise multivariable selection."
+      "notes": "Not significant after stepwise multivariable selection.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "gregory_txt_opv_ge1_dose",
@@ -1160,7 +1200,9 @@
         "ge3_doses_p": 0.47,
         "missing_adults_pct": 56
       },
-      "notes": "Exact denominator with known status not printed; vaccination history missing for 56% of adults."
+      "notes": "Exact denominator with known status not printed; vaccination history missing for 56% of adults.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [],

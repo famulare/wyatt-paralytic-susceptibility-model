@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "nsambu_2013_kinshasa_wpv",
   "pdf_sha256": "2d321afa2cc51347dd6ed0adc3f646f7255b30c7b8b50961c8b0d2e8a80aecc9",
   "pdf_page_count": 9,
@@ -82,7 +82,10 @@
         "committee_rejected": 27,
         "compatible": 16
       },
-      "cases_n": 298
+      "cases_n": 298,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpv",
@@ -97,7 +100,10 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "notes": "December 2010–May 2011",
-      "cases_n": 34
+      "cases_n": 34,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_y2010",
@@ -118,7 +124,10 @@
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
       "partition_axis": "calendar_year",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_y2011",
@@ -139,7 +148,10 @@
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
       "partition_axis": "calendar_year",
-      "cases_n": 33
+      "cases_n": 33,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_compat",
@@ -154,7 +166,10 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "notes": "Committee classification among inadequate specimens.",
-      "cases_n": 16
+      "cases_n": 16,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_residual",
@@ -169,7 +184,10 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "notes": "60–90 day examination among 53 inadequate samples, not confirmed WPV.",
-      "cases_n": 28
+      "cases_n": 28,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_died",
@@ -184,7 +202,10 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "notes": "Among 53 inadequate samples, not confirmed WPV.",
-      "cases_n": 10
+      "cases_n": 10,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpage0",
@@ -207,7 +228,12 @@
       "age_min_yr": 0,
       "age_max_yr": 4,
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvage0",
@@ -230,7 +256,12 @@
       "age_min_yr": 0,
       "age_max_yr": 4,
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpage1",
@@ -253,7 +284,12 @@
       "age_min_yr": 5,
       "age_max_yr": 14,
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvage1",
@@ -276,7 +312,12 @@
       "age_min_yr": 5,
       "age_max_yr": 14,
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpage2",
@@ -298,7 +339,11 @@
       },
       "age_min_yr": 15,
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvage2",
@@ -320,7 +365,11 @@
       },
       "age_min_yr": 15,
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpsex0",
@@ -342,7 +391,10 @@
       },
       "sex_stratum": "female",
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvsex0",
@@ -364,7 +416,10 @@
       },
       "sex_stratum": "female",
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpsex1",
@@ -386,7 +441,10 @@
       },
       "sex_stratum": "male",
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvsex1",
@@ -408,7 +466,10 @@
       },
       "sex_stratum": "male",
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "sex"
+      "partition_axis": "sex",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpdistrict0",
@@ -429,7 +490,10 @@
         "non_wpv_share_pct": 6.4
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvdistrict0",
@@ -450,7 +514,10 @@
         "non_wpv_share_pct": 6.4
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpdistrict1",
@@ -471,7 +538,10 @@
         "non_wpv_share_pct": 5.3
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvdistrict1",
@@ -492,7 +562,10 @@
         "non_wpv_share_pct": 5.3
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpdistrict2",
@@ -513,7 +586,10 @@
         "non_wpv_share_pct": 25.4
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvdistrict2",
@@ -534,7 +610,10 @@
         "non_wpv_share_pct": 25.4
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpdistrict3",
@@ -555,7 +634,10 @@
         "non_wpv_share_pct": 31.1
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvdistrict3",
@@ -576,7 +658,10 @@
         "non_wpv_share_pct": 31.1
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpdistrict4",
@@ -597,7 +682,10 @@
         "non_wpv_share_pct": 28
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvdistrict4",
@@ -618,7 +706,10 @@
         "non_wpv_share_pct": 28
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpdistrict5",
@@ -639,7 +730,10 @@
         "non_wpv_share_pct": 3.8
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvdistrict5",
@@ -660,7 +754,10 @@
         "non_wpv_share_pct": 3.8
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "district"
+      "partition_axis": "district",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpdose_stratum0",
@@ -682,7 +779,10 @@
       },
       "dose_stratum": "unknown",
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvdose_stratum0",
@@ -704,7 +804,10 @@
       },
       "dose_stratum": "unknown",
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpdose_stratum1",
@@ -726,7 +829,10 @@
       },
       "dose_stratum": "<4 doses",
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvdose_stratum1",
@@ -748,7 +854,10 @@
       },
       "dose_stratum": "<4 doses",
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpdose_stratum2",
@@ -770,7 +879,10 @@
       },
       "dose_stratum": "≥4 doses",
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvdose_stratum2",
@@ -792,7 +904,10 @@
       },
       "dose_stratum": "≥4 doses",
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpfever0",
@@ -813,7 +928,10 @@
         "non_wpv_share_pct": 86.3
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "fever"
+      "partition_axis": "fever",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvfever0",
@@ -834,7 +952,10 @@
         "non_wpv_share_pct": 86.3
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "fever"
+      "partition_axis": "fever",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpfever1",
@@ -855,7 +976,10 @@
         "non_wpv_share_pct": 11.4
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "fever"
+      "partition_axis": "fever",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvfever1",
@@ -876,7 +1000,10 @@
         "non_wpv_share_pct": 11.4
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "fever"
+      "partition_axis": "fever",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpfever2",
@@ -897,7 +1024,10 @@
         "non_wpv_share_pct": 2.3
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "fever"
+      "partition_axis": "fever",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvfever2",
@@ -918,7 +1048,10 @@
         "non_wpv_share_pct": 2.3
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "fever"
+      "partition_axis": "fever",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpflaccid0",
@@ -939,7 +1072,10 @@
         "non_wpv_share_pct": 90.9
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "flaccid"
+      "partition_axis": "flaccid",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvflaccid0",
@@ -960,7 +1096,10 @@
         "non_wpv_share_pct": 90.9
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "flaccid"
+      "partition_axis": "flaccid",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpflaccid1",
@@ -981,7 +1120,10 @@
         "non_wpv_share_pct": 6.8
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "flaccid"
+      "partition_axis": "flaccid",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvflaccid1",
@@ -1002,7 +1144,10 @@
         "non_wpv_share_pct": 6.8
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "flaccid"
+      "partition_axis": "flaccid",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpflaccid2",
@@ -1023,7 +1168,10 @@
         "non_wpv_share_pct": 2.3
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "flaccid"
+      "partition_axis": "flaccid",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvflaccid2",
@@ -1044,7 +1192,10 @@
         "non_wpv_share_pct": 2.3
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "flaccid"
+      "partition_axis": "flaccid",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpasymmetric0",
@@ -1065,7 +1216,10 @@
         "non_wpv_share_pct": 30.8
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "asymmetric"
+      "partition_axis": "asymmetric",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvasymmetric0",
@@ -1086,7 +1240,10 @@
         "non_wpv_share_pct": 30.8
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "asymmetric"
+      "partition_axis": "asymmetric",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpasymmetric1",
@@ -1107,7 +1264,10 @@
         "non_wpv_share_pct": 68.1
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "asymmetric"
+      "partition_axis": "asymmetric",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvasymmetric1",
@@ -1128,7 +1288,10 @@
         "non_wpv_share_pct": 68.1
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "asymmetric"
+      "partition_axis": "asymmetric",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afpasymmetric2",
@@ -1149,7 +1312,10 @@
         "non_wpv_share_pct": 1.1
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "asymmetric"
+      "partition_axis": "asymmetric",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvasymmetric2",
@@ -1170,7 +1336,10 @@
         "non_wpv_share_pct": 1.1
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "asymmetric"
+      "partition_axis": "asymmetric",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afplimbs0",
@@ -1191,7 +1360,10 @@
         "non_wpv_share_pct": 17.2
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "limbs"
+      "partition_axis": "limbs",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvlimbs0",
@@ -1212,7 +1384,10 @@
         "non_wpv_share_pct": 17.2
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "limbs"
+      "partition_axis": "limbs",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_afplimbs1",
@@ -1233,7 +1408,10 @@
         "non_wpv_share_pct": 82.8
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_afp",
-      "partition_axis": "limbs"
+      "partition_axis": "limbs",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nsambu_2013_kinshasa_wpv_wpvlimbs1",
@@ -1254,7 +1432,10 @@
         "non_wpv_share_pct": 82.8
       },
       "parent_obs_id": "nsambu_2013_kinshasa_wpv_wpv",
-      "partition_axis": "limbs"
+      "partition_axis": "limbs",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -1272,7 +1453,9 @@
       "value_provenance": "printed_verbatim",
       "notes": "AFP patients classified by laboratory analysis.",
       "n_tested": 298,
-      "n_positive": 34
+      "n_positive": 34,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "source_discrepancies": [

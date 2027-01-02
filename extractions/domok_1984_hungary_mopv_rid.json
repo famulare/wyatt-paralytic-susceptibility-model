@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "domok_1984_hungary_mopv_rid",
   "pdf_sha256": "7988b8dd4a205bcf6723be634e6e5385e5bf947c0de1ccb3fe79597dac4b0706",
   "pdf_page_count": 6,
@@ -109,7 +109,10 @@
         "lt12mo_n": 32,
         "upper_limb_involved_n": 15,
         "share_of_57_pct": 82
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "d84_t1_mopv1_rec",
@@ -138,7 +141,8 @@
         "confirmed_n": 3,
         "printed_per_million": 0.27,
         "coexcretion": "echovirus type 14 (1 case)"
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "d84_t1_mopv2_rec",
@@ -167,7 +171,8 @@
         "confirmed_n": 0,
         "untested_n": 2,
         "printed_per_million": 0.19
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "d84_t1_mopv2_cont",
@@ -196,7 +201,8 @@
         "confirmed_n": 5,
         "printed_per_million": 3.62,
         "denom_definition": "estimated susceptible contacts <38 mo"
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "d84_t1_mopv3_rec",
@@ -225,7 +231,8 @@
         "confirmed_n": 24,
         "untested_n": 3,
         "printed_per_million": 2.49
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "d84_t1_mopv3_cont",
@@ -255,7 +262,8 @@
         "untested_n": 1,
         "printed_per_million": 4.97,
         "denom_definition": "estimated susceptible contacts <38 mo"
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "d84_t1_bopv_topv_rec",
@@ -277,7 +285,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.S415,Table 1",
-      "notes": "Non-canonical: overlaps estivariz_2011 (which expands bOPV to 5 cases and reclassifies tOPV case to contact). Both untested."
+      "notes": "Non-canonical: overlaps estivariz_2011 (which expands bOPV to 5 cases and reclassifies tOPV case to contact). Both untested.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "d84_t2_mopv1_primary",
@@ -302,7 +313,8 @@
       "extra": {
         "printed_per_million": 0.99,
         "est_susceptible_contacts_m": 1.35
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "d84_t2_mopv2_primary",
@@ -327,7 +339,8 @@
       "extra": {
         "printed_per_million": 0.65,
         "est_susceptible_contacts_m": 1.38
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "d84_t2_mopv3_primary",
@@ -352,7 +365,8 @@
       "extra": {
         "printed_per_million": 8.91,
         "est_susceptible_contacts_m": 1.61
-      }
+      },
+      "time_basis": "event"
     },
     {
       "obs_id": "d84_t1_non_temporal_imported",
@@ -372,7 +386,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.S415-S416,Table 1",
-      "notes": "Only adult case in Hungary 1961-1982; confirmed PV1 imported from Middle East."
+      "notes": "Only adult case in Hungary 1961-1982; confirmed PV1 imported from Middle East.",
+      "time_basis": "period"
     },
     {
       "obs_id": "d84_t1_non_temporal_indigenous_pv1",
@@ -393,7 +408,12 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.S415-S416,Table 1",
-      "notes": "4 of these 5 occurred in 1966-67 gypsy cluster (<30% coverage); 1 simultaneously excreted echovirus type 11. Additional 4 indigenous cases excluded by isolation and antibody tests."
+      "notes": "4 of these 5 occurred in 1966-67 gypsy cluster (<30% coverage); 1 simultaneously excreted echovirus type 11. Additional 4 indigenous cases excluded by isolation and antibody tests.",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2.0833333333333335,
+      "time_basis": "period"
     },
     {
       "obs_id": "d84_preopv_1957_peak",
@@ -413,7 +433,10 @@
       "reported_rate_per_100k": 23.8,
       "is_primary_extract": "TRUE",
       "locator": "p.S413,Fig 1",
-      "notes": "Most extensive epidemic in 1954-1959 (1959 epidemic despite IPV was 18.3/100k; 5-yr pre-OPV mean 12/100k). Rate printed in the introduction on p. S413."
+      "notes": "Most extensive epidemic in 1954-1959 (1959 epidemic despite IPV was 18.3/100k; 5-yr pre-OPV mean 12/100k). Rate printed in the introduction on p. S413.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "d84_preopv_1959_ipv",
@@ -435,7 +458,10 @@
       "locator": "p.S413,Fig 1",
       "notes": "By May 1959, 90% of <18 yr had received >=3 doses of IPV. Rate printed in the introduction on p. S413.",
       "obs_year_start": 1959,
-      "obs_year_end": 1959
+      "obs_year_end": 1959,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [
@@ -506,7 +532,11 @@
       "locator": "p.S414",
       "obs_year_start": 1963,
       "obs_year_end": 1963,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d84_pop1963_pv2",
@@ -525,7 +555,11 @@
       "locator": "p.S414",
       "obs_year_start": 1963,
       "obs_year_end": 1963,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d84_pop1963_pv3",
@@ -544,7 +578,11 @@
       "locator": "p.S414",
       "obs_year_start": 1963,
       "obs_year_end": 1963,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d84_pop1972_pv1",
@@ -564,7 +602,11 @@
       "locator": "p.S414",
       "obs_year_start": 1972,
       "obs_year_end": 1972,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d84_pop1972_pv2",
@@ -583,7 +625,11 @@
       "locator": "p.S414",
       "obs_year_start": 1972,
       "obs_year_end": 1972,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d84_pop1972_pv3",
@@ -602,7 +648,11 @@
       "locator": "p.S414",
       "obs_year_start": 1972,
       "obs_year_end": 1972,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d84_pop1982_pv1",
@@ -622,7 +672,11 @@
       "locator": "p.S414",
       "obs_year_start": 1982,
       "obs_year_end": 1982,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d84_pop1982_pv2",
@@ -641,7 +695,11 @@
       "locator": "p.S414",
       "obs_year_start": 1982,
       "obs_year_end": 1982,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d84_pop1982_pv3",
@@ -660,7 +718,11 @@
       "locator": "p.S414",
       "obs_year_start": 1982,
       "obs_year_end": 1982,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "time_basis": "survey"
     }
   ],
   "virological_surveillance_and_shedding": [

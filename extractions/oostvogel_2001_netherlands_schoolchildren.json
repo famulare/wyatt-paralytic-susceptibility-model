@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "oostvogel_2001_netherlands_schoolchildren",
   "pdf_sha256": "0dd8827be60d056c47272fb54536a691a7dacd98ec5259e655d115e121aad756",
   "pdf_page_count": 5,
@@ -133,7 +133,10 @@
       "sampling_design_note": "Sum of school IgM counts: 5+38+5+1+3+4+1 = 57 (matches text p.1452). Marginal total over the 7 atomic school rows.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s1_igm",
@@ -153,7 +156,12 @@
       "sampling_design_note": "Day 5 after index case; participation 97.6%; OPV offered at end of visit. Unique IgM-only split not printed in 1994.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s1_prev_vax",
@@ -172,7 +180,12 @@
       "sampling_design_note": "Exact serum denominator slightly below 150 and unprinted. Inferred prior vaccination definition differs from 1994 triple-positive.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s1_pv1",
@@ -191,7 +204,12 @@
       "sampling_design_note": "Individual serotype NT% not printed in 1994. Unprinted serum denominator <=150.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s1_pv2",
@@ -210,7 +228,12 @@
       "sampling_design_note": "Individual serotype NT% not printed in 1994. Unprinted serum denominator <=150.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s1_pv3",
@@ -229,7 +252,12 @@
       "sampling_design_note": "Individual serotype NT% not printed in 1994. Unprinted serum denominator <=150.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s2_igm",
@@ -249,7 +277,12 @@
       "sampling_design_note": "Day 6 after index case; participation 91.9%. Unique IgM-only split not printed in 1994.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s2_prev_vax",
@@ -268,7 +301,12 @@
       "sampling_design_note": "Exact serum denominator slightly below 157 and unprinted (consistent with ~149-150; 3 of 52 infected lacked serum). Compare Table 2 complete-data subset n=150 (108/150 = 72.0%).",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s2_pv1",
@@ -287,7 +325,12 @@
       "sampling_design_note": "Individual serotype NT% not printed in 1994. Unprinted serum denominator <=157.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s2_pv2",
@@ -306,7 +349,12 @@
       "sampling_design_note": "Individual serotype NT% not printed in 1994. Unprinted serum denominator <=157.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s2_pv3",
@@ -325,7 +373,12 @@
       "sampling_design_note": "Elevated PV3 NT% reflects active outbreak infection at School 2. Unprinted serum denominator <=157.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s3_igm",
@@ -345,7 +398,12 @@
       "sampling_design_note": "Day 12 after index case; participation 65.4%. Unique IgM-only split not printed in 1994.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 17,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s3_prev_vax",
@@ -364,7 +422,12 @@
       "sampling_design_note": "Unprinted serum denominator <=110.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 17,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s3_pv1",
@@ -383,7 +446,12 @@
       "sampling_design_note": "Higher PV1 reflects 1978 WPV1 outbreak and mOPV1 response in this cohort (p.1454). Unprinted serum denominator <=110.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 17,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s3_pv2",
@@ -402,7 +470,12 @@
       "sampling_design_note": "Unprinted serum denominator <=110.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 17,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s3_pv3",
@@ -421,7 +494,12 @@
       "sampling_design_note": "Unprinted serum denominator <=110.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 17,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s4_igm",
@@ -441,7 +519,12 @@
       "sampling_design_note": "Day 19 after index case; participation 83.3%. Note 1994 printed 0/80 recent PV3 for this school.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s4_prev_vax",
@@ -460,7 +543,12 @@
       "sampling_design_note": "100% seropositive for PV1, PV2, and PV3.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s4_pv1",
@@ -478,7 +566,12 @@
       "reported_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s4_pv2",
@@ -496,7 +589,12 @@
       "reported_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s4_pv3",
@@ -514,7 +612,12 @@
       "reported_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s5_igm",
@@ -534,7 +637,12 @@
       "sampling_design_note": "Day 20 after index case; participation 86.3%.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s5_prev_vax",
@@ -553,7 +661,12 @@
       "sampling_design_note": "Unprinted serum denominator <=131.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s5_pv1",
@@ -572,7 +685,12 @@
       "sampling_design_note": "Unprinted serum denominator <=131.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s5_pv2",
@@ -591,7 +709,12 @@
       "sampling_design_note": "Unprinted serum denominator <=131.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s5_pv3",
@@ -610,7 +733,12 @@
       "sampling_design_note": "Unprinted serum denominator <=131.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s6_igm",
@@ -630,7 +758,12 @@
       "sampling_design_note": "Day 21 after index case; participation 80.6%.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s6_prev_vax",
@@ -649,7 +782,12 @@
       "sampling_design_note": "Unprinted serum denominator <=125.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s6_pv1",
@@ -668,7 +806,12 @@
       "sampling_design_note": "Unprinted serum denominator <=125.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s6_pv2",
@@ -687,7 +830,12 @@
       "sampling_design_note": "Unprinted serum denominator <=125.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s6_pv3",
@@ -706,7 +854,12 @@
       "sampling_design_note": "Unprinted serum denominator <=125.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s7_igm",
@@ -726,7 +879,12 @@
       "sampling_design_note": "Day 23 after index case; participation 74.1%.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 17,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s7_prev_vax",
@@ -745,7 +903,12 @@
       "sampling_design_note": "Unprinted serum denominator <=119.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 17,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s7_pv1",
@@ -764,7 +927,12 @@
       "sampling_design_note": "Unprinted serum denominator <=119.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 17,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s7_pv2",
@@ -783,7 +951,12 @@
       "sampling_design_note": "Unprinted serum denominator <=119.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 17,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t1_s7_pv3",
@@ -802,7 +975,12 @@
       "sampling_design_note": "Unprinted serum denominator <=119.",
       "is_primary_extract": "TRUE",
       "locator": "p.1452,Table 1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 17,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t2_s2_vax_igm",
@@ -822,7 +1000,12 @@
       "sampling_design_note": "Complete-data subset of School 2 (150 of 157); 5 of 15 virus-excreting IPV recipients were IgM positive.",
       "is_primary_extract": "TRUE",
       "locator": "p.1453,Table 2",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t2_s2_unvax_igm",
@@ -842,7 +1025,12 @@
       "sampling_design_note": "Complete-data subset of School 2 (150 of 157); 20 of 24 (83.3%) virus-excreting unvaccinated children were IgM positive.",
       "is_primary_extract": "TRUE",
       "locator": "p.1453,Table 2",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t2_s2_vax_recent",
@@ -862,7 +1050,12 @@
       "sampling_design_note": "Primary evidence for IPV infection susceptibility at School 2 (24/108 vs 25/42, P<0.001).",
       "is_primary_extract": "TRUE",
       "locator": "p.1453,Table 2",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t2_s2_unvax_recent",
@@ -882,7 +1075,12 @@
       "sampling_design_note": "Primary evidence for unvaccinated infection rate at School 2 (25/42 vs 24/108, P<0.001).",
       "is_primary_extract": "TRUE",
       "locator": "p.1453,Table 2",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "nl92_o2001_t2_s2_tot_recent",
@@ -902,7 +1100,12 @@
       "sampling_design_note": "Sum of Table 2 IPV yes (24/108) and no (25/42); excludes 7 of 157 children lacking serum/complete data (3 of whom were infected).",
       "is_primary_extract": "TRUE",
       "locator": "p.1453,Table 2",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     }
   ],
   "virological_surveillance_and_shedding": [

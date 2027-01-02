@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "bodian_1954_households",
   "pdf_sha256": "a2571ffbf285a5148716b35e787a92f98ba7f3192b86bb7cdd0f5fdf62ab9f10",
   "pdf_page_count": 16,
@@ -108,7 +108,10 @@
       "denominator_type": "resident_population",
       "is_primary_extract": "TRUE",
       "locator": "p. 84",
-      "notes": "Olmsted County total reported poliomyelitis cases July-November 1952 (includes 161 paralytic and 14 fatal)."
+      "notes": "Olmsted County total reported poliomyelitis cases July-November 1952 (includes 161 paralytic and 14 fatal).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_outbreak_par",
@@ -125,7 +128,10 @@
       "denominator_type": "resident_population",
       "is_primary_extract": "TRUE",
       "locator": "p. 84",
-      "notes": "Olmsted County paralytic cases reported July-November 1952."
+      "notes": "Olmsted County paralytic cases reported July-November 1952.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_outbreak_fatal",
@@ -143,7 +149,10 @@
       "denominator_type": "resident_population",
       "is_primary_extract": "TRUE",
       "locator": "p. 84",
-      "notes": "Olmsted County fatal poliomyelitis infections July-November 1952; numerator is fatal cases only."
+      "notes": "Olmsted County fatal poliomyelitis infections July-November 1952; numerator is fatal cases only.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_p_tot",
@@ -159,7 +168,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Rochester study paralytic index cases (subset of 161 outbreak paralytic cases)."
+      "notes": "Rochester study paralytic index cases (subset of 161 outbreak paralytic cases).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_p_0_4",
@@ -179,7 +191,12 @@
       "case_share_pct": 26.5,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (0-4 yr)."
+      "notes": "Study index cases, Table 1 (0-4 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_p_5_9",
@@ -199,7 +216,12 @@
       "case_share_pct": 17.6,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (5-9 yr)."
+      "notes": "Study index cases, Table 1 (5-9 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_p_10_14",
@@ -219,7 +241,12 @@
       "case_share_pct": 8.8,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (10-14 yr)."
+      "notes": "Study index cases, Table 1 (10-14 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_p_15_19",
@@ -239,7 +266,12 @@
       "case_share_pct": 2.9,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (15-19 yr)."
+      "notes": "Study index cases, Table 1 (15-19 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_p_20_24",
@@ -259,7 +291,12 @@
       "case_share_pct": 2.9,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (20-24 yr)."
+      "notes": "Study index cases, Table 1 (20-24 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_p_25_29",
@@ -279,7 +316,12 @@
       "case_share_pct": 17.6,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (25-29 yr)."
+      "notes": "Study index cases, Table 1 (25-29 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_p_30_34",
@@ -299,7 +341,12 @@
       "case_share_pct": 14.7,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (30-34 yr)."
+      "notes": "Study index cases, Table 1 (30-34 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_p_35plus",
@@ -319,7 +366,11 @@
       "case_share_pct": 8.8,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (35+ yr)."
+      "notes": "Study index cases, Table 1 (35+ yr).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_np_tot",
@@ -335,7 +386,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Rochester study nonparalytic index cases, Table 1."
+      "notes": "Rochester study nonparalytic index cases, Table 1.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_np_0_4",
@@ -355,7 +409,12 @@
       "case_share_pct": 21.1,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (0-4 yr)."
+      "notes": "Study index cases, Table 1 (0-4 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_np_5_9",
@@ -375,7 +434,12 @@
       "case_share_pct": 31.6,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (5-9 yr)."
+      "notes": "Study index cases, Table 1 (5-9 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_np_10_14",
@@ -395,7 +459,12 @@
       "case_share_pct": 15.8,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (10-14 yr)."
+      "notes": "Study index cases, Table 1 (10-14 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_np_15_19",
@@ -415,7 +484,12 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (15-19 yr)."
+      "notes": "Study index cases, Table 1 (15-19 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_np_20_24",
@@ -435,7 +509,12 @@
       "case_share_pct": 10.5,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (20-24 yr)."
+      "notes": "Study index cases, Table 1 (20-24 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_np_25_29",
@@ -455,7 +534,12 @@
       "case_share_pct": 10.5,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (25-29 yr)."
+      "notes": "Study index cases, Table 1 (25-29 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_np_30_34",
@@ -475,7 +559,12 @@
       "case_share_pct": 5.3,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (30-34 yr)."
+      "notes": "Study index cases, Table 1 (30-34 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_idx_np_35plus",
@@ -495,7 +584,11 @@
       "case_share_pct": 5.3,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (35+ yr)."
+      "notes": "Study index cases, Table 1 (35+ yr).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_p_tot",
@@ -511,7 +604,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Baltimore study paralytic index cases, Table 1."
+      "notes": "Baltimore study paralytic index cases, Table 1.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_p_0_4",
@@ -531,7 +627,12 @@
       "case_share_pct": 46.2,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (0-4 yr)."
+      "notes": "Study index cases, Table 1 (0-4 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_p_5_9",
@@ -551,7 +652,12 @@
       "case_share_pct": 38.5,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (5-9 yr)."
+      "notes": "Study index cases, Table 1 (5-9 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_p_10_14",
@@ -571,7 +677,12 @@
       "case_share_pct": 7.7,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (10-14 yr)."
+      "notes": "Study index cases, Table 1 (10-14 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_p_15_19",
@@ -591,7 +702,12 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (15-19 yr)."
+      "notes": "Study index cases, Table 1 (15-19 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_p_20_24",
@@ -611,7 +727,12 @@
       "case_share_pct": 7.7,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (20-24 yr)."
+      "notes": "Study index cases, Table 1 (20-24 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_p_25_29",
@@ -631,7 +752,12 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (25-29 yr)."
+      "notes": "Study index cases, Table 1 (25-29 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_p_30_34",
@@ -651,7 +777,12 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (30-34 yr)."
+      "notes": "Study index cases, Table 1 (30-34 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_p_35plus",
@@ -671,7 +802,11 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (35+ yr)."
+      "notes": "Study index cases, Table 1 (35+ yr).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_np_tot",
@@ -687,7 +822,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Baltimore study nonparalytic index cases, Table 1."
+      "notes": "Baltimore study nonparalytic index cases, Table 1.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_np_0_4",
@@ -707,7 +845,12 @@
       "case_share_pct": 16.7,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (0-4 yr)."
+      "notes": "Study index cases, Table 1 (0-4 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_np_5_9",
@@ -727,7 +870,12 @@
       "case_share_pct": 66.7,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (5-9 yr)."
+      "notes": "Study index cases, Table 1 (5-9 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_np_10_14",
@@ -747,7 +895,12 @@
       "case_share_pct": 16.7,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (10-14 yr)."
+      "notes": "Study index cases, Table 1 (10-14 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_np_15_19",
@@ -767,7 +920,12 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (15-19 yr)."
+      "notes": "Study index cases, Table 1 (15-19 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_np_20_24",
@@ -787,7 +945,12 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (20-24 yr)."
+      "notes": "Study index cases, Table 1 (20-24 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_np_25_29",
@@ -807,7 +970,12 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (25-29 yr)."
+      "notes": "Study index cases, Table 1 (25-29 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_np_30_34",
@@ -827,7 +995,12 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (30-34 yr)."
+      "notes": "Study index cases, Table 1 (30-34 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_balt_idx_np_35plus",
@@ -847,7 +1020,11 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Study index cases, Table 1 (35+ yr)."
+      "notes": "Study index cases, Table 1 (35+ yr).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "bod54_roch_ct_par_tot",
@@ -947,7 +1124,12 @@
       "reported_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Secondary nonparalytic cases among Rochester child household contacts (0/98)."
+      "notes": "Secondary nonparalytic cases among Rochester child household contacts (0/98).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_roch_ct_np_0_4",
@@ -967,7 +1149,12 @@
       "denominator_type": "household_contacts_exposed",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Child household contacts (0-4 yr); denominator derived from Table 1 column sums."
+      "notes": "Child household contacts (0-4 yr); denominator derived from Table 1 column sums.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_roch_ct_np_5_9",
@@ -987,7 +1174,12 @@
       "denominator_type": "household_contacts_exposed",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Child household contacts (5-9 yr); denominator derived from Table 1 column sums."
+      "notes": "Child household contacts (5-9 yr); denominator derived from Table 1 column sums.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_roch_ct_np_10_14",
@@ -1007,7 +1199,12 @@
       "denominator_type": "household_contacts_exposed",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Child household contacts (10-14 yr); denominator derived from Table 1 column sums."
+      "notes": "Child household contacts (10-14 yr); denominator derived from Table 1 column sums.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_roch_ct_minor_tot",
@@ -1027,7 +1224,12 @@
       "reported_pct": 54.1,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Minor febrile illness without signs of nonparalytic polio among Rochester child contacts (only studied in Olmsted County; includes non-polio febrile illness)."
+      "notes": "Minor febrile illness without signs of nonparalytic polio among Rochester child contacts (only studied in Olmsted County; includes non-polio febrile illness).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_roch_ct_minor_0_4",
@@ -1047,7 +1249,12 @@
       "denominator_type": "household_contacts_exposed",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Child household contacts (0-4 yr); denominator derived from Table 1 column sums."
+      "notes": "Child household contacts (0-4 yr); denominator derived from Table 1 column sums.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_roch_ct_minor_5_9",
@@ -1067,7 +1274,12 @@
       "denominator_type": "household_contacts_exposed",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Child household contacts (5-9 yr); denominator derived from Table 1 column sums."
+      "notes": "Child household contacts (5-9 yr); denominator derived from Table 1 column sums.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_roch_ct_minor_10_14",
@@ -1087,7 +1299,12 @@
       "denominator_type": "household_contacts_exposed",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Child household contacts (10-14 yr); denominator derived from Table 1 column sums."
+      "notes": "Child household contacts (10-14 yr); denominator derived from Table 1 column sums.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_balt_ct_par_tot",
@@ -1187,7 +1404,12 @@
       "reported_pct": 2.9,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Secondary nonparalytic cases among Baltimore child household contacts (1/34)."
+      "notes": "Secondary nonparalytic cases among Baltimore child household contacts (1/34).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_balt_ct_np_0_4",
@@ -1207,7 +1429,12 @@
       "denominator_type": "household_contacts_exposed",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Child household contacts (0-4 yr); denominator derived from Table 1 column sums."
+      "notes": "Child household contacts (0-4 yr); denominator derived from Table 1 column sums.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_balt_ct_np_5_9",
@@ -1227,7 +1454,12 @@
       "denominator_type": "household_contacts_exposed",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Child household contacts (5-9 yr); denominator derived from Table 1 column sums."
+      "notes": "Child household contacts (5-9 yr); denominator derived from Table 1 column sums.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "bod54_balt_ct_np_10_14",
@@ -1247,7 +1479,12 @@
       "denominator_type": "household_contacts_exposed",
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 88",
-      "notes": "Child household contacts (10-14 yr); denominator derived from Table 1 column sums."
+      "notes": "Child household contacts (10-14 yr); denominator derived from Table 1 column sums.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     }
   ],
   "human_serology": [
@@ -1459,7 +1696,12 @@
       "sampling_design_note": "Table 2 minimal 1-month conversion rate among child household contacts of index cases (paired sera ~1 mo apart).",
       "is_primary_extract": "TRUE",
       "locator": "Table 2, p. 89",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "bod54_balt_t2_pv2_imm",
@@ -1522,7 +1764,12 @@
       "sampling_design_note": "Table 2 minimal 1-month conversion rate among child household contacts of index cases (paired sera ~1 mo apart).",
       "is_primary_extract": "TRUE",
       "locator": "Table 2, p. 89",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "bod54_balt_t2_pv3_imm",
@@ -1648,7 +1895,12 @@
       "sampling_design_note": "Table 2 minimal 1-month conversion rate among child household contacts of index cases (paired sera ~1 mo apart).",
       "is_primary_extract": "TRUE",
       "locator": "Table 2, p. 89",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "bod54_roch_t2_pv2_imm",
@@ -1711,7 +1963,12 @@
       "sampling_design_note": "Table 2 minimal 1-month conversion rate among child household contacts of index cases (paired sera ~1 mo apart).",
       "is_primary_extract": "TRUE",
       "locator": "Table 2, p. 89",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "bod54_roch_t2_pv3_imm",
@@ -2596,7 +2853,10 @@
         "titer_d1_T1_T2_T3": "0/0/0",
         "titer_d14_T1_T2_T3": "1000/0/0",
         "titer_d28_31_T1_T2_T3": "3000/0/0"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "bod54_t6_ss",
@@ -2615,7 +2875,10 @@
         "day_of_virus_isolation_from_serum": 1,
         "titer_d1_T1_T2_T3": "0/0/0",
         "titer_d28_31_T1_T2_T3": "1000/0/0"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6
     },
     {
       "case_id": "bod54_t6_lk",
@@ -2635,7 +2898,10 @@
         "titer_d1_T1_T2_T3": "0/0/0",
         "titer_d28_31_T1_T2_T3": "300/100/0",
         "note": "Heterologous PV2 rise to 1:100"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "case_id": "bod54_t6_jmcl",
@@ -2655,7 +2921,10 @@
         "titer_d1_T1_T2_T3": "0/0/0",
         "titer_d28_31_T1_T2_T3": "1000/32/0",
         "note": "Heterologous PV2 rise to 1:32"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "bod54_t6_pc",
@@ -2674,7 +2943,10 @@
         "day_of_virus_isolation_from_serum": 1,
         "titer_d1_T1_T2_T3": "0/0/0",
         "titer_d28_31_T1_T2_T3": "500/0/0"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6
     },
     {
       "case_id": "bod54_t6_ha",
@@ -2692,7 +2964,10 @@
         "symptoms": "Paralysis, onset 3 days after initial bleeding",
         "titer_d1_T1_T2_T3": "300/0/0",
         "titer_d28_31_T1_T2_T3": "500/0/0"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 9
     },
     {
       "case_id": "bod54_t6_mh",
@@ -2710,7 +2985,10 @@
         "symptoms": "Paralysis, onset 1 day after initial bleeding",
         "titer_d1_T1_T2_T3": "32/0/0",
         "titer_d28_31_T1_T2_T3": "50/0/0"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 9
     }
   ],
   "source_discrepancies": [

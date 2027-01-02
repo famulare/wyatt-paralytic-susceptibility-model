@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "diedrich_2007_kiggs_serosurvey",
   "pdf_sha256": "57083e1a340f5cf0b7dea7b50a5d86b4c41ae204c7287f5cb90d1604b43f62e9",
   "pdf_page_count": 4,
@@ -86,7 +86,10 @@
       "extra": {
         "migration_background": "all"
       },
-      "notes": "Overall KiGGS seroprevalence across all age groups (n=2046); finer age x migration strata sum to 2032 (14 missing migration status)."
+      "notes": "Overall KiGGS seroprevalence across all age groups (n=2046); finer age x migration strata sum to 2032 (14 missing migration status).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_all_pv2",
@@ -112,7 +115,10 @@
       "extra": {
         "migration_background": "all"
       },
-      "notes": "Overall KiGGS seroprevalence across all age groups (n=2046); finer age x migration strata sum to 2032 (14 missing migration status)."
+      "notes": "Overall KiGGS seroprevalence across all age groups (n=2046); finer age x migration strata sum to 2032 (14 missing migration status).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_all_pv3",
@@ -138,7 +144,10 @@
       "extra": {
         "migration_background": "all"
       },
-      "notes": "Overall KiGGS seroprevalence across all age groups (n=2046); finer age x migration strata sum to 2032 (14 missing migration status)."
+      "notes": "Overall KiGGS seroprevalence across all age groups (n=2046); finer age x migration strata sum to 2032 (14 missing migration status).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_all_triple_pos",
@@ -164,7 +173,10 @@
       "extra": {
         "migration_background": "all"
       },
-      "notes": "Overall KiGGS triple-positive (PV1+2+3) prevalence (n=2046); finer age x migration strata sum to 2032 (14 missing migration status)."
+      "notes": "Overall KiGGS triple-positive (PV1+2+3) prevalence (n=2046); finer age x migration strata sum to 2032 (14 missing migration status).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_all_triple_neg",
@@ -190,7 +202,10 @@
       "extra": {
         "migration_background": "all"
       },
-      "notes": "Unstratified primary row with no finer siblings: 26/2046 = 1.27% (printed 1.3%)."
+      "notes": "Unstratified primary row with no finer siblings: 26/2046 = 1.27% (printed 1.3%).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_0_2_pv1",
@@ -219,7 +234,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 92.6-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 92.6-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_0_2_pv2",
@@ -248,7 +268,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 88.2-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 88.2-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_0_2_pv3",
@@ -277,7 +302,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 92.6-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 92.6-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_0_2_triple_pos",
@@ -306,7 +336,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 88.2-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 88.2-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_3_6_pv1",
@@ -335,7 +370,12 @@
         "ci95_hi_pct": 99.9,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 92.6-99.9% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 92.6-99.9% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_3_6_pv2",
@@ -364,7 +404,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 94.0-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 94.0-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_3_6_pv3",
@@ -393,7 +438,12 @@
         "ci95_hi_pct": 99.4,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 91.3-99.4% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 91.3-99.4% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_3_6_triple_pos",
@@ -422,7 +472,12 @@
         "ci95_hi_pct": 98.2,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 88.7-98.2% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 88.7-98.2% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_7_10_pv1",
@@ -451,7 +506,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 94.4-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 94.4-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_7_10_pv2",
@@ -480,7 +540,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 99.1-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 99.1-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_7_10_pv3",
@@ -509,7 +574,12 @@
         "ci95_hi_pct": 98.5,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 82.7-98.5% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 82.7-98.5% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_7_10_triple_pos",
@@ -538,7 +608,12 @@
         "ci95_hi_pct": 97.2,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 80.1-97.2% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 80.1-97.2% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_11_13_pv1",
@@ -567,7 +642,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 93.8-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 93.8-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_11_13_pv2",
@@ -596,7 +676,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 90.1-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 90.1-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_11_13_pv3",
@@ -625,7 +710,12 @@
         "ci95_hi_pct": 93.9,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 72.8-93.9% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 72.8-93.9% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_11_13_triple_pos",
@@ -654,7 +744,12 @@
         "ci95_hi_pct": 90.7,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 67.7-90.7% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 67.7-90.7% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_14_17_pv1",
@@ -683,7 +778,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 94.8-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 94.8-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 14,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_14_17_pv2",
@@ -712,7 +812,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 99.2-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 99.2-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 14,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_14_17_pv3",
@@ -741,7 +846,12 @@
         "ci95_hi_pct": 98.6,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 84.1-98.6% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 84.1-98.6% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 14,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_14_17_triple_pos",
@@ -770,7 +880,12 @@
         "ci95_hi_pct": 97.5,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 81.8-97.5% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 81.8-97.5% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 14,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_sum_pv1",
@@ -799,7 +914,10 @@
         "ci95_hi_pct": 99.2,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 95.6-99.2% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 95.6-99.2% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_sum_pv2",
@@ -828,7 +946,10 @@
         "ci95_hi_pct": 99.4,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 96.0-99.4% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 96.0-99.4% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_sum_pv3",
@@ -857,7 +978,10 @@
         "ci95_hi_pct": 95.2,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 89.1-95.2% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 89.1-95.2% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_mig_sum_triple_pos",
@@ -886,7 +1010,10 @@
         "ci95_hi_pct": 93.3,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 86.5-93.3% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 86.5-93.3% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_0_2_pv1",
@@ -915,7 +1042,12 @@
         "ci95_hi_pct": 99.5,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 96.2-99.5% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 96.2-99.5% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_0_2_pv2",
@@ -944,7 +1076,12 @@
         "ci95_hi_pct": 98.4,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 94.2-98.4% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 94.2-98.4% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_0_2_pv3",
@@ -973,7 +1110,12 @@
         "ci95_hi_pct": 96.9,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 91.9-96.9% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 91.9-96.9% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_0_2_triple_pos",
@@ -1002,7 +1144,12 @@
         "ci95_hi_pct": 95.7,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 90.0-95.7% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 90.0-95.7% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_3_6_pv1",
@@ -1031,7 +1178,12 @@
         "ci95_hi_pct": 98.1,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 95.3-98.1% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 95.3-98.1% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_3_6_pv2",
@@ -1060,7 +1212,12 @@
         "ci95_hi_pct": 98.5,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 95.9-98.5% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 95.9-98.5% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_3_6_pv3",
@@ -1089,7 +1246,12 @@
         "ci95_hi_pct": 97.1,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 93.7-97.1% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 93.7-97.1% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_3_6_triple_pos",
@@ -1118,7 +1280,12 @@
         "ci95_hi_pct": 95.3,
         "likely_vaccine_era": "IPV_post_1998"
       },
-      "notes": "95% CI 91.2-95.3% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 91.2-95.3% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_7_10_pv1",
@@ -1147,7 +1314,12 @@
         "ci95_hi_pct": 98.8,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 94.5-98.8% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 94.5-98.8% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_7_10_pv2",
@@ -1176,7 +1348,12 @@
         "ci95_hi_pct": 99.8,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 96.5-99.8% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 96.5-99.8% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_7_10_pv3",
@@ -1205,7 +1382,12 @@
         "ci95_hi_pct": 92.3,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 84.6-92.3% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 84.6-92.3% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_7_10_triple_pos",
@@ -1234,7 +1416,12 @@
         "ci95_hi_pct": 90.4,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 82.1-90.4% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 82.1-90.4% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_11_13_pv1",
@@ -1263,7 +1450,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 97.9-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 97.9-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_11_13_pv2",
@@ -1292,7 +1484,12 @@
         "ci95_hi_pct": 100.0,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 98.7-100.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 98.7-100.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_11_13_pv3",
@@ -1321,7 +1518,12 @@
         "ci95_hi_pct": 97.8,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 92.2-97.8% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 92.2-97.8% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_11_13_triple_pos",
@@ -1350,7 +1552,12 @@
         "ci95_hi_pct": 97.1,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 91.1-97.1% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 91.1-97.1% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 14,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_14_17_pv1",
@@ -1379,7 +1586,12 @@
         "ci95_hi_pct": 99.4,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 95.8-99.4% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 95.8-99.4% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 14,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_14_17_pv2",
@@ -1408,7 +1620,12 @@
         "ci95_hi_pct": 99.4,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 95.8-99.4% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 95.8-99.4% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 14,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_14_17_pv3",
@@ -1437,7 +1654,12 @@
         "ci95_hi_pct": 96.9,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 91.4-96.9% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 91.4-96.9% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 14,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_14_17_triple_pos",
@@ -1466,7 +1688,12 @@
         "ci95_hi_pct": 95.2,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 88.9-95.2% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 88.9-95.2% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 14,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_sum_pv1",
@@ -1495,7 +1722,10 @@
         "ci95_hi_pct": 98.2,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 96.6-98.2% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 96.6-98.2% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_sum_pv2",
@@ -1524,7 +1754,10 @@
         "ci95_hi_pct": 98.3,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 96.8-98.3% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 96.8-98.3% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_sum_pv3",
@@ -1553,7 +1786,10 @@
         "ci95_hi_pct": 95.0,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 92.7-95.0% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 92.7-95.0% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "de_d07_nomig_sum_triple_pos",
@@ -1582,7 +1818,10 @@
         "ci95_hi_pct": 93.3,
         "likely_vaccine_era": "OPV_pre_1998"
       },
-      "notes": "95% CI 90.7-93.3% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 90.7-93.3% (printed verbatim; integer count n_event not printed).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     }
   ],
   "virological_surveillance_and_shedding": [],

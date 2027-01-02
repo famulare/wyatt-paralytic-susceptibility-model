@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_RISI_1984",
   "pdf_sha256": "cb5aac5f30be43242a27fdaa7a1f431fa8061c16a9c53915d1f8559d6342ec4b",
   "pdf_page_count": 5,
@@ -226,7 +226,8 @@
       "locator": "Abstract p.S400, Results p.S401 (PDF pp.2-3)",
       "notes": "Printed annual average over 1975-1980 (annualized rate 2.1 per 100,000 person-years; population unprinted). Geographically nests Sao Paulo city/metro.",
       "obs_year_start": 1975,
-      "obs_year_end": 1980
+      "obs_year_end": 1980,
+      "time_basis": "person_time"
     },
     {
       "obs_id": "risi84_br_1975_1980_0_4y_share",
@@ -282,7 +283,10 @@
       "locator": "Abstract p.S400, Results p.S401 (PDF pp.2-3)",
       "notes": "National confirmed cases in 1981 (post-1980 NVDs). Population denominator not printed.",
       "obs_year_start": 1981,
-      "obs_year_end": 1981
+      "obs_year_end": 1981,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "risi84_br_1982_provisional",
@@ -440,7 +444,9 @@
       "locator": "p.S400 (PDF p.2)",
       "notes": "Secondary summary from Ref.1 (no counts printed).",
       "obs_year_start": 1975,
-      "obs_year_end": 1980
+      "obs_year_end": 1980,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "risi84_opv_1981_1982_3plus",
@@ -465,7 +471,9 @@
       "locator": "p.S402 (PDF p.4)",
       "notes": "Text states children receiving >=3 OPV doses account for 'as many as 20%' of cases due to high population coverage (no counts printed).",
       "obs_year_start": 1981,
-      "obs_year_end": 1982
+      "obs_year_end": 1982,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [],

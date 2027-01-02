@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "khetsuriani_2017_ukraine_cvdpv1",
   "pdf_sha256": "3a6cc97f95fe2dcb2fc04a9376943acdbcee3e0088e03e83693eeb34a296fab8",
   "pdf_page_count": 8,
@@ -234,7 +234,10 @@
       "locator": "p.4774,Table 3",
       "notes": "Table 3 confirmed polio cases in 2015: 3 (cVDPV1-2, VAPP-1)",
       "obs_year_start": 2015,
-      "obs_year_end": 2015
+      "obs_year_end": 2015,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ua_2015_cvdpv1",
@@ -263,7 +266,8 @@
       "locator": "pp.4770,4774,Table 3",
       "notes": "Two unrelated unvaccinated children in different districts of Zakarpattya province; onset Jun 30 and Jul 7, 2015",
       "obs_year_start": 2015,
-      "obs_year_end": 2015
+      "obs_year_end": 2015,
+      "time_basis": "year"
     },
     {
       "obs_id": "ua_2015_vapp",
@@ -292,7 +296,8 @@
       "locator": "p.4774,Table 3",
       "notes": "Listed in Table 3 only as VAPP-1 in 2015; no clinical or age detail in text",
       "obs_year_start": 2015,
-      "obs_year_end": 2015
+      "obs_year_end": 2015,
+      "time_basis": "year"
     },
     {
       "obs_id": "ua_2015_afp_all",
@@ -326,7 +331,8 @@
       },
       "notes": "Table 3 reported AFP cases in 2015 (incl. 3 confirmed polio); NPAFP rate 2.67/100k <15y printed separately (population denom not printed)",
       "obs_year_start": 2015,
-      "obs_year_end": 2015
+      "obs_year_end": 2015,
+      "time_basis": "year"
     }
   ],
   "human_serology": [],
@@ -405,7 +411,10 @@
         "onset_date": "2015-06-30",
         "province": "Zakarpattya"
       },
-      "notes": "Unrelated to case 2; different districts of Zakarpattya"
+      "notes": "Unrelated to case 2; different districts of Zakarpattya",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     },
     {
       "case_id": "ua_cvdpv1_case_10m",
@@ -430,7 +439,10 @@
         "onset_date": "2015-07-07",
         "province": "Zakarpattya"
       },
-      "notes": "Unrelated to case 1; different districts of Zakarpattya"
+      "notes": "Unrelated to case 1; different districts of Zakarpattya",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.83
     }
   ],
   "animal_and_molecular_phenotypes": [

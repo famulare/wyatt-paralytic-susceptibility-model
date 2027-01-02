@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "sutter_1991_oman_lancet",
   "pdf_sha256": "14706e0239855f4f9251b9320cc2f0366fd75ee81d2aeb8ac9897833fae6b6b0",
   "pdf_page_count": 6,
@@ -123,7 +123,10 @@
         "cases_ge1_opv_pct": 87,
         "cases_ge3_opv_pct": 50
       },
-      "notes": "Canonical national outbreak total for Oman 1988-1989 WPV1 outbreak. Regional 9-23 mo breakdown is stored separately as non-canonical nested subwindow rows below."
+      "notes": "Canonical national outbreak total for Oman 1988-1989 WPV1 outbreak. Regional 9-23 mo breakdown is stored separately as non-canonical nested subwindow rows below.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om91_t4_9_23m_41",
@@ -145,7 +148,12 @@
       "reported_rate_per_100k": 57.0,
       "is_primary_extract": "TRUE",
       "locator": "p.718,Table IV",
-      "notes": "Subset of 118 all-ages cases (excludes probable cases without 60 d deficit). Printed overall 9-23 mo rate = 57/100,000 (computed 41/71,999 = 56.95/100,000)."
+      "notes": "Subset of 118 all-ages cases (excludes probable cases without 60 d deficit). Printed overall 9-23 mo rate = 57/100,000 (computed 41/71,999 = 56.95/100,000).",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om91_t4_capital",
@@ -174,7 +182,12 @@
         "est_infections_300_1": 300,
         "est_fully_vax_infected_100_1": -3858,
         "est_fully_vax_infected_300_1": -3658
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om91_t4_batinah",
@@ -203,7 +216,12 @@
         "est_infections_300_1": 7800,
         "est_fully_vax_infected_100_1": -333,
         "est_fully_vax_infected_300_1": 4867
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om91_t4_dahirah",
@@ -232,7 +250,12 @@
         "est_infections_300_1": 600,
         "est_fully_vax_infected_100_1": -1053,
         "est_fully_vax_infected_300_1": -653
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om91_t4_interior",
@@ -261,7 +284,12 @@
         "est_infections_300_1": 300,
         "est_fully_vax_infected_100_1": -905,
         "est_fully_vax_infected_300_1": -705
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om91_t4_eastern",
@@ -290,7 +318,12 @@
         "est_infections_300_1": 2400,
         "est_fully_vax_infected_100_1": -683,
         "est_fully_vax_infected_300_1": 917
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om91_t4_dhofar",
@@ -320,7 +353,12 @@
         "est_fully_vax_infected_100_1_printed": -532,
         "est_fully_vax_infected_100_1_computed": -531,
         "est_fully_vax_infected_300_1": 69
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om91_t4_musandam",
@@ -349,7 +387,12 @@
         "est_infections_300_1": 0,
         "est_fully_vax_infected_100_1": -111,
         "est_fully_vax_infected_300_1": -111
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om91_cc_enrolled_70",
@@ -376,7 +419,12 @@
         "residual_deficit_60d_n": 50,
         "deaths_n": 4
       },
-      "notes": "Nested case-control subset (70 of 86 reported 5-24 mo cases). Shared cohort with sutter_1992_oman_dtp_provocation."
+      "notes": "Nested case-control subset (70 of 86 reported 5-24 mo cases). Shared cohort with sutter_1992_oman_dtp_provocation.",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.4166666666666667,
+      "age_upper_exclusive_yr": 2.0833333333333335,
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [
@@ -513,7 +561,11 @@
           10,
           14
         ]
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1.5833333333333333
     },
     {
       "sero_id": "om91_pv1_ctrl_rustaq2",
@@ -558,7 +610,11 @@
           4,
           8
         ]
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1.5833333333333333
     },
     {
       "sero_id": "om91_pv1_ctrl_khasab1",
@@ -603,7 +659,11 @@
           6,
           14
         ]
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1.5833333333333333
     },
     {
       "sero_id": "om91_pv1_ctrl_khasab2",
@@ -670,7 +730,11 @@
           1,
           4
         ]
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1.5833333333333333
     },
     {
       "sero_id": "om91_pv1_ctrl_early_gmt",
@@ -690,7 +754,12 @@
       "sampling_design_note": "Printed p.718 text: early vs late controls GMT 617 vs 243 (Wilcoxon p=0.002).",
       "is_primary_extract": "TRUE",
       "locator": "p.718",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1.5833333333333333,
+      "time_basis": "survey"
     },
     {
       "sero_id": "om91_pv1_ctrl_late_gmt",
@@ -797,7 +866,11 @@
           29
         ]
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1.5833333333333333
     },
     {
       "sero_id": "om91_t3_pv3_rustaq2",
@@ -826,7 +899,11 @@
           25
         ]
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1.5833333333333333
     },
     {
       "sero_id": "om91_t3_pv3_khasab1",
@@ -855,7 +932,11 @@
           104
         ]
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1.5833333333333333
     },
     {
       "sero_id": "om91_t3_pv3_khasab2",
@@ -884,7 +965,11 @@
           194
         ]
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1.5833333333333333
     }
   ],
   "virological_surveillance_and_shedding": [

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "luo_2013_xinjiang_nejm",
   "pdf_sha256": "9d6c5310183124537536063ccb6c233f73e3ddfab35a699c8ea251811f729390",
   "pdf_page_count": 10,
@@ -106,7 +106,10 @@
       "notes": "Table 1 total; cumulative outbreak incidence per 100,000 southern Xinjiang population (exact population count not printed). Table 1 Total row rate uses whole Xinjiang (~21.8M), not southern Xinjiang (~9.7M).",
       "extra": {
         "rate_denominator_scope": "whole_xinjiang_province_erratum_~21.8M"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_wpv_age_lt1yr",
@@ -127,7 +130,12 @@
       "case_share_pct": 28.6,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (<1 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (<1 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_wpv_age_1_4yr",
@@ -148,7 +156,12 @@
       "case_share_pct": 19.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (1-4 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (1-4 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_wpv_age_5_14yr",
@@ -169,7 +182,12 @@
       "case_share_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (5-14 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (5-14 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_wpv_age_15_39yr",
@@ -190,7 +208,12 @@
       "case_share_pct": 47.6,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (15-39 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (15-39 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_wpv_age_ge40yr",
@@ -211,7 +234,11 @@
       "case_share_pct": 4.8,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (>=40 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (>=40 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_wpv_sex_male",
@@ -231,7 +258,9 @@
       "case_share_pct": 66.7,
       "is_primary_extract": "FALSE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 sex stratum (male); alternate non-canonical partition of total 21."
+      "notes": "Table 1 sex stratum (male); alternate non-canonical partition of total 21.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "luo13_t1_wpv_sex_female",
@@ -251,7 +280,9 @@
       "case_share_pct": 33.3,
       "is_primary_extract": "FALSE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 sex stratum (female); alternate non-canonical partition of total 21."
+      "notes": "Table 1 sex stratum (female); alternate non-canonical partition of total 21.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "luo13_t1_wpv_pref_hotan",
@@ -347,7 +378,10 @@
       "notes": "Table 1 total; cumulative outbreak incidence per 100,000 southern Xinjiang population (exact population count not printed). Table 1 Total row rate uses whole Xinjiang (~21.8M), not southern Xinjiang (~9.7M).",
       "extra": {
         "rate_denominator_scope": "whole_xinjiang_province_erratum_~21.8M"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_cc_age_lt1yr",
@@ -368,7 +402,12 @@
       "case_share_pct": 8.7,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (<1 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (<1 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_cc_age_1_4yr",
@@ -389,7 +428,12 @@
       "case_share_pct": 17.4,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (1-4 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (1-4 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_cc_age_5_14yr",
@@ -410,7 +454,12 @@
       "case_share_pct": 4.3,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (5-14 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (5-14 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_cc_age_15_39yr",
@@ -431,7 +480,12 @@
       "case_share_pct": 60.9,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (15-39 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (15-39 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_cc_age_ge40yr",
@@ -452,7 +506,11 @@
       "case_share_pct": 8.7,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (>=40 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (>=40 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_cc_sex_male",
@@ -472,7 +530,9 @@
       "case_share_pct": 87.0,
       "is_primary_extract": "FALSE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 sex stratum (male); alternate non-canonical partition of total 23."
+      "notes": "Table 1 sex stratum (male); alternate non-canonical partition of total 23.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "luo13_t1_cc_sex_female",
@@ -492,7 +552,9 @@
       "case_share_pct": 13.0,
       "is_primary_extract": "FALSE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 sex stratum (female); alternate non-canonical partition of total 23."
+      "notes": "Table 1 sex stratum (female); alternate non-canonical partition of total 23.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "luo13_t1_cc_pref_hotan",
@@ -642,7 +704,10 @@
         },
         "adult_share_ge15_pct": 61.4,
         "rate_denominator_scope": "whole_xinjiang_province_erratum_~21.8M"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "luo13_t1_tot_age_lt1yr",
@@ -663,7 +728,11 @@
       "case_share_pct": 18.2,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (<1 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (<1 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1
     },
     {
       "obs_id": "luo13_t1_tot_age_1_4yr",
@@ -747,7 +816,10 @@
       "case_share_pct": 6.8,
       "is_primary_extract": "TRUE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 age stratum (>=40 yr); southern Xinjiang population denominator not printed."
+      "notes": "Table 1 age stratum (>=40 yr); southern Xinjiang population denominator not printed.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 40
     },
     {
       "obs_id": "luo13_t1_tot_sex_male",
@@ -767,7 +839,9 @@
       "case_share_pct": 77.3,
       "is_primary_extract": "FALSE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 sex stratum (male); alternate non-canonical partition of total 44."
+      "notes": "Table 1 sex stratum (male); alternate non-canonical partition of total 44.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "luo13_t1_tot_sex_female",
@@ -787,7 +861,9 @@
       "case_share_pct": 22.7,
       "is_primary_extract": "FALSE",
       "locator": "Table 1, p. 1987",
-      "notes": "Table 1 sex stratum (female); alternate non-canonical partition of total 44."
+      "notes": "Table 1 sex stratum (female); alternate non-canonical partition of total 44.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "luo13_t1_tot_pref_hotan",
@@ -879,7 +955,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p. 1986",
-      "notes": "Total AFP cases identified since Jan 2010 (121 routine + 289 retrospective search; retrospective search added 15 compatible and 9 lab-confirmed cases included in outbreak total)."
+      "notes": "Total AFP cases identified since Jan 2010 (121 routine + 289 retrospective search; retrospective search added 15 compatible and 9 lab-confirmed cases included in outbreak total).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "luo13_afp_search_child",
@@ -897,7 +976,12 @@
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 29.8,
       "is_primary_extract": "TRUE",
-      "locator": "p. 1986"
+      "locator": "p. 1986",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "luo13_afp_search_adult",
@@ -915,7 +999,11 @@
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 70.2,
       "is_primary_extract": "TRUE",
-      "locator": "p. 1986"
+      "locator": "p. 1986",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "period"
     }
   ],
   "human_serology": [
@@ -1221,7 +1309,10 @@
         "hospitalized_date": "2011-07-05",
         "lab_confirmed_date": "2011-08-25",
         "travel_history": "None outside Xinjiang"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.33
     }
   ],
   "animal_and_molecular_phenotypes": [

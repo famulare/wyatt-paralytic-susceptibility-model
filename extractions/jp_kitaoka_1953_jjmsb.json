@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jp_kitaoka_1953_jjmsb",
   "pdf_sha256": "640893c10ed4eb2afd1ae03b63612fc0c23bfc2a07eb0042f1a4d0295abd0006",
   "pdf_page_count": 11,
@@ -296,7 +296,10 @@
         "iron_lung_note": "First polio case in Japan treated in iron lung (provided by Dr. Manitoff)",
         "specimen": "autopsy spinal cord"
       },
-      "notes": "Date conflict between text (onset Sept 12, died Sept 18, 1950) and Fig. 2 (Feb 19, 1950); logged in source_discrepancies."
+      "notes": "Date conflict between text (onset Sept 12, died Sept 18, 1950) and Fig. 2 (Feb 19, 1950); logged in source_discrepancies.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17
     },
     {
       "case_id": "jp_kit53_case_takatsuki",
@@ -315,7 +318,10 @@
         "specimen": "stool",
         "classification_confidence": "presumed"
       },
-      "notes": "Isolation year not explicitly printed; prior to Feb 1953."
+      "notes": "Isolation year not explicitly printed; prior to Feb 1953.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "jp_kit53_case_b34_contact",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_pelon_1967_honduras",
   "pdf_sha256": "db5b32c8b0e5cf38d784e752cee7bc930d2c598f91ab72b047d73515a7c4554f",
   "pdf_page_count": 5,
@@ -43,7 +43,10 @@
         "under_four_case_share": ">90%",
         "sporadic": "June and July"
       },
-      "locator": "p. 31"
+      "locator": "p. 31",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "pelon65_c2",
@@ -59,7 +62,11 @@
       "row_granularity": "marginal_total",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
-      "locator": "p. 31"
+      "locator": "p. 31",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "pelon65_c3",
@@ -76,7 +83,8 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "notes": "Acute cases sampled",
-      "locator": "p. 32 Table 1"
+      "locator": "p. 32 Table 1",
+      "time_basis": "epidemic"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -176,7 +184,8 @@
         "also_types_2_and_3": 2,
         "questionable_pairs": 5
       },
-      "locator": "p. 32 Table 1"
+      "locator": "p. 32 Table 1",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pelon65_s2",
@@ -219,7 +228,10 @@
         "exclusive_pct": "46,3,dash,9,29,dash,11",
         "provenance": "Type-specific inclusive counts summed, percentages printed."
       },
-      "locator": "pp. 32–33 Table 2"
+      "locator": "pp. 32–33 Table 2",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown",
+      "time_basis": "epidemic"
     },
     {
       "sero_id": "pelon65_s4",
@@ -242,7 +254,9 @@
         "exclusive_pct": "46,3,dash,9,29,dash,11",
         "provenance": "Type-specific inclusive counts summed, percentages printed."
       },
-      "locator": "pp. 32–33 Table 2"
+      "locator": "pp. 32–33 Table 2",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "sero_id": "pelon65_s5",
@@ -265,7 +279,9 @@
         "exclusive_pct": "46,3,dash,9,29,dash,11",
         "provenance": "Type-specific inclusive counts summed, percentages printed."
       },
-      "locator": "pp. 32–33 Table 2"
+      "locator": "pp. 32–33 Table 2",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "sero_id": "pelon65_s6",
@@ -288,7 +304,9 @@
         "exclusive_pct": "46,3,dash,9,29,dash,11",
         "provenance": "Type-specific inclusive counts summed, percentages printed."
       },
-      "locator": "pp. 32–33 Table 2"
+      "locator": "pp. 32–33 Table 2",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "sero_id": "pelon65_s7",
@@ -311,7 +329,10 @@
         "exclusive_pct": "46,3,dash,9,29,dash,11",
         "provenance": "Type-specific inclusive counts summed, percentages printed."
       },
-      "locator": "pp. 32–33 Table 2"
+      "locator": "pp. 32–33 Table 2",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown",
+      "time_basis": "epidemic"
     },
     {
       "sero_id": "pelon65_s8",
@@ -329,7 +350,10 @@
       "value_provenance": "printed_verbatim",
       "assay_method": "WI-38 metabolic inhibition neutralization",
       "cutoff_titer": "At least fourfold rise",
-      "locator": "p. 33 Table 3"
+      "locator": "p. 33 Table 3",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pelon65_s9",
@@ -347,7 +371,10 @@
       "value_provenance": "printed_verbatim",
       "assay_method": "WI-38 metabolic inhibition neutralization",
       "cutoff_titer": "At least fourfold rise",
-      "locator": "p. 33 Table 3"
+      "locator": "p. 33 Table 3",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pelon65_s10",
@@ -365,7 +392,10 @@
       "value_provenance": "printed_verbatim",
       "assay_method": "WI-38 metabolic inhibition neutralization",
       "cutoff_titer": "At least fourfold rise",
-      "locator": "p. 33 Table 3"
+      "locator": "p. 33 Table 3",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "pelon65_s11",
@@ -383,7 +413,10 @@
       "value_provenance": "printed_verbatim",
       "assay_method": "WI-38 metabolic inhibition neutralization",
       "cutoff_titer": "At least fourfold rise",
-      "locator": "p. 33 Table 3"
+      "locator": "p. 33 Table 3",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown",
+      "time_basis": "follow_up"
     }
   ]
 }

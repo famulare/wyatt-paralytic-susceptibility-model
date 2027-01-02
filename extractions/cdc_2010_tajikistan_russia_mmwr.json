@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cdc_2010_tajikistan_russia_mmwr",
   "pdf_sha256": "f7f152576f73d5e9c8b9bdfb81a2a88fe7c67176080f3b44e9d67354677a11a4",
   "pdf_page_count": 40,
@@ -1016,7 +1016,12 @@
         "computed_share_pct": 19.7,
         "fig1_vector_sum_n": 179
       },
-      "notes": "Unique early <1 yr count printed in p.1 text (non-canonical vs regional partition in khetsuriani_2013). Fig.1 white bar series sums to 179 (logged in source_discrepancies)."
+      "notes": "Unique early <1 yr count printed in p.1 text (non-canonical vs regional partition in khetsuriani_2013). Fig.1 white bar series sums to 179 (logged in source_discrepancies).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_mmwr2010_age_1_4",
@@ -1047,7 +1052,12 @@
         "computed_share_pct": 45.4,
         "fig1_vector_sum_n": 119
       },
-      "notes": "Unique early 1-4 yr count printed in p.1 text (non-canonical vs regional partition in khetsuriani_2013). Fig.1 light-blue bar series sums to 119 (logged in source_discrepancies)."
+      "notes": "Unique early 1-4 yr count printed in p.1 text (non-canonical vs regional partition in khetsuriani_2013). Fig.1 light-blue bar series sums to 119 (logged in source_discrepancies).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_mmwr2010_age_5_14",
@@ -1079,7 +1089,12 @@
         "fig1_vector_sum_n": 107,
         "companion_khetsuriani_2013_n": 106
       },
-      "notes": "Matches Fig.1 medium-blue bar sum exactly (107). Khetsuriani 2013 later printed 106 for 5-14 yr."
+      "notes": "Matches Fig.1 medium-blue bar sum exactly (107). Khetsuriani 2013 later printed 106 for 5-14 yr.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_mmwr2010_age_ge15",
@@ -1111,7 +1126,11 @@
         "fig1_vector_sum_n": 53,
         "companion_khetsuriani_2013_n": 53
       },
-      "notes": "Matches both Fig.1 dark-blue bar sum (53) and Khetsuriani 2013 (53)."
+      "notes": "Matches both Fig.1 dark-blue bar sum (53) and Khetsuriani 2013 (53).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_mmwr2010_postwk20_ge5",
@@ -1150,7 +1169,11 @@
           "wk26": 1
         }
       },
-      "notes": "Text states 78% of cases after week 20 were aged >=5 yr; exact Fig.1 vector bar count is 18/23 = 78.3%."
+      "notes": "Text states 78% of cases after week 20 were aged >=5 yr; exact Fig.1 vector bar count is 18/23 = 78.3%.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "tj_mmwr2010_fatal_total",
@@ -1180,7 +1203,10 @@
       "extra": {
         "computed_cfr_pct": 5.68
       },
-      "notes": "Unique fatal CFR total (non-canonical per QC11)."
+      "notes": "Unique fatal CFR total (non-canonical per QC11).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_mmwr2010_fatal_lt5",
@@ -1211,7 +1237,12 @@
         "computed_cfr_pct": 5.03,
         "denom_derivation": "90 (<1 yr) + 208 (1-4 yr)"
       },
-      "notes": "Fatal count printed verbatim; denominator 298 is sum of printed <1 and 1-4 yr cases (non-canonical per QC11)."
+      "notes": "Fatal count printed verbatim; denominator 298 is sum of printed <1 and 1-4 yr cases (non-canonical per QC11).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_mmwr2010_fatal_5_14",
@@ -1241,7 +1272,12 @@
       "extra": {
         "computed_cfr_pct": 7.48
       },
-      "notes": "Fatal count printed verbatim (non-canonical per QC11)."
+      "notes": "Fatal count printed verbatim (non-canonical per QC11).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_mmwr2010_fatal_ge15",
@@ -1271,7 +1307,11 @@
       "extra": {
         "computed_cfr_pct": 5.66
       },
-      "notes": "Fatal count printed verbatim (non-canonical per QC11)."
+      "notes": "Fatal count printed verbatim (non-canonical per QC11).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ru_mmwr2010_total",
@@ -1305,7 +1345,10 @@
         "opv3_2009_pct": 98,
         "surrogate_opv3_2009_pct": 89
       },
-      "notes": "Secondary European Region spread; 9 of 18 total non-Tajikistan European Region cases (Russia + Turkmenistan + Kazakhstan) were aged <5 yr."
+      "notes": "Secondary European Region spread; 9 of 18 total non-Tajikistan European Region cases (Russia + Turkmenistan + Kazakhstan) were aged <5 yr.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tm_mmwr2010_total",
@@ -1339,7 +1382,10 @@
         "opv3_2009_pct": 97,
         "surrogate_opv3_2009_pct": 100
       },
-      "notes": "Secondary European Region spread from Tajikistan."
+      "notes": "Secondary European Region spread from Tajikistan.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "kz_mmwr2010_total",
@@ -1490,7 +1536,10 @@
       },
       "notes": "Two WPV1 importations from India into Nepal in 2010.",
       "obs_year_start": 2010,
-      "obs_year_end": 2010
+      "obs_year_end": 2010,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [],

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cn_sichuan_zhou_2020",
   "pdf_sha256": "ed23cf6b8041b3d4d61326223ae8d5b27f129eea1e8d7423af41808a1cb89a9f",
   "pdf_page_count": 4,
@@ -332,7 +332,10 @@
         "serial_stools": "2019-05-07(table)/05-17(text): PV2(28nt); 05-18: PV2(28nt); 06-17: NPEV; 06-22: Neg; 06-30: NPEV; 07-07: NPEV"
       },
       "notes": "Corresponds to CHN23016 in Zhao 2021.",
-      "person_cluster_id": "cn_sc2019_CHN23016"
+      "person_cluster_id": "cn_sc2019_CHN23016",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     },
     {
       "case_id": "cn_z20_contact_1",
@@ -352,7 +355,11 @@
       },
       "notes": "Corresponds to CHN23018 in Zhao 2021.",
       "person_cluster_id": "cn_sc2019_CHN23018",
-      "family_or_pair_id": "pair_CHN23018_CHN23019"
+      "family_or_pair_id": "pair_CHN23018_CHN23019",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5
     },
     {
       "case_id": "cn_z20_contact_2",
@@ -372,7 +379,11 @@
       },
       "notes": "Corresponds to CHN23019 in Zhao 2021.",
       "person_cluster_id": "cn_sc2019_CHN23019",
-      "family_or_pair_id": "pair_CHN23018_CHN23019"
+      "family_or_pair_id": "pair_CHN23018_CHN23019",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5
     },
     {
       "case_id": "cn_z20_healthy_child",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "special_advisory_committee_1964_jama",
   "pdf_sha256": "7670d86ce014433cd2cd860fe0b9a0c9c7e5b6fd413ba925c9c580c1a18a85c1",
   "pdf_page_count": 3,
@@ -101,7 +101,9 @@
         "printed_per_million": 0.16,
         "point_binomial_vs_t2_p": 0.0021,
         "cluster_n_calif": 5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "sac64_compat_s2_all",
@@ -126,7 +128,9 @@
       "notes": "Committee prints 0.02/M doses distributed.",
       "extra": {
         "printed_per_million": 0.02
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "sac64_compat_s3_all",
@@ -153,7 +157,9 @@
         "printed_per_million": 0.4,
         "point_binomial_vs_t2_p": 5e-09,
         "cluster_nebraska": 8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "sac64_compat_topv_all",

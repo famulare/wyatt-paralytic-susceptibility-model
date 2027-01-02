@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "joce_1992_uk_1985_91_bmj",
   "pdf_sha256": "f1b00d4f0622d7d08131ae24d0174c7494b8e07a6f1aa347fd6f145958afefb4",
   "pdf_page_count": 4,
@@ -147,7 +147,9 @@
       "is_primary_extract": "FALSE",
       "locator": "p.1",
       "extra": {},
-      "notes": "Secondary citation of Begg et al. 1987 (Ref 2): 70 total cases, 29 VAPP"
+      "notes": "Secondary citation of Begg et al. 1987 (Ref 2): 70 total cases, 29 VAPP",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "gb_1970_84_vapp_ref2",
@@ -175,7 +177,9 @@
       "is_primary_extract": "FALSE",
       "locator": "p.1",
       "extra": {},
-      "notes": "Secondary citation of Begg et al. 1987 (Ref 2); 29 of 70 cases were vaccine associated"
+      "notes": "Secondary citation of Begg et al. 1987 (Ref 2); 29 of 70 cases were vaccine associated",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "gb_85_91_total_21",
@@ -203,7 +207,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2,Table I",
       "extra": {},
-      "notes": "Total confirmed paralytic cases 1985-91; 3 fatal (2 PID recipients, 1 source unknown 41 yr man)"
+      "notes": "Total confirmed paralytic cases 1985-91; 3 fatal (2 PID recipients, 1 source unknown 41 yr man)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "gb_85_91_vapp_recipient_9",
@@ -233,7 +240,12 @@
       "extra": {
         "printed_rate_per_million": 0.49
       },
-      "notes": "9 recipient VAPP cases in 18.4M doses (0.49 per million); 8 infants + 14 yr boy after dose 5; 2 fatal PID (SCID, hypogammaglobulinaemia)"
+      "notes": "9 recipient VAPP cases in 18.4M doses (0.49 per million); 8 infants + 14 yr boy after dose 5; 2 fatal PID (SCID, hypogammaglobulinaemia)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "event"
     },
     {
       "obs_id": "gb_85_91_vapp_contact_4",
@@ -263,7 +275,8 @@
       "extra": {
         "printed_rate_per_million": 0.98
       },
-      "notes": "All 4 contacts unimmunized previously healthy household contacts of infants after 1st dose (onset 25-52 d); assuming 1 contact per 1st dose (4.1M)"
+      "notes": "All 4 contacts unimmunized previously healthy household contacts of infants after 1st dose (onset 25-52 d); assuming 1 contact per 1st dose (4.1M)",
+      "time_basis": "event"
     },
     {
       "obs_id": "gb_85_91_imported_5",
@@ -293,7 +306,8 @@
       "extra": {
         "origins": "Pakistan (2), Bangladesh (2), Morocco (1)"
       },
-      "notes": "4 unimmunized (3 children 6 mo-3 yr; 62 yr man from Morocco with WPV1); 1 two-yr girl with 4 prior OPV doses (last 5 mo earlier) with WPV1"
+      "notes": "4 unimmunized (3 children 6 mo-3 yr; 62 yr man from Morocco with WPV1); 1 two-yr girl with 4 prior OPV doses (last 5 mo earlier) with WPV1",
+      "time_basis": "period"
     },
     {
       "obs_id": "gb_85_91_unknown_3",
@@ -321,7 +335,12 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.1-2,Table I",
       "extra": {},
-      "notes": "62 yr F (PV2 Ab 512, CSF 16); 30 yr M (PV2 Ab 128); 41 yr M fatal within 24 h (CSF 450x10^3 lymph/l, necropsy anterior horn destruction)"
+      "notes": "62 yr F (PV2 Ab 512, CSF 16); 30 yr M (PV2 Ab 128); 41 yr M fatal within 24 h (CSF 450x10^3 lymph/l, necropsy anterior horn destruction)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 63,
+      "time_basis": "period"
     },
     {
       "obs_id": "gb_85_91_rec_dose1",
@@ -351,7 +370,12 @@
       "extra": {
         "printed_rate_per_million": 1.46
       },
-      "notes": "Includes 1 fatal 3 mo hypogammaglobulinaemia girl (onset 15 d post dose 1)"
+      "notes": "Includes 1 fatal 3 mo hypogammaglobulinaemia girl (onset 15 d post dose 1)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "event"
     },
     {
       "obs_id": "gb_85_91_rec_dose2",
@@ -381,7 +405,12 @@
       "extra": {
         "printed_rate_per_million": 0.49
       },
-      "notes": "Includes 1 fatal 7 mo SCID boy (onset 11 d post dose 2)"
+      "notes": "Includes 1 fatal 7 mo SCID boy (onset 11 d post dose 2)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "event"
     },
     {
       "obs_id": "gb_85_91_rec_dose3",
@@ -409,7 +438,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2,Table II",
       "extra": {},
-      "notes": "Zero risk printed in abstract"
+      "notes": "Zero risk printed in abstract",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "event"
     },
     {
       "obs_id": "gb_85_91_rec_dose4",
@@ -437,7 +471,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.2,Table II",
       "extra": {},
-      "notes": "Zero risk printed in abstract"
+      "notes": "Zero risk printed in abstract",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "event"
     },
     {
       "obs_id": "gb_85_91_rec_dose5",
@@ -467,7 +506,12 @@
       "extra": {
         "printed_rate_per_million": 0.33
       },
-      "notes": "14 yr boy, footdrop 22 d post 5th dose, negative stool/serology (included clinically; residual weakness at 4 mo)"
+      "notes": "14 yr boy, footdrop 22 d post 5th dose, negative stool/serology (included clinically; residual weakness at 4 mo)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "event"
     },
     {
       "obs_id": "gb_85_91_rec_s2",
@@ -495,7 +539,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table III",
       "extra": {},
-      "notes": "Cases 2, 5, 6 (vaccine-like PV2)"
+      "notes": "Cases 2, 5, 6 (vaccine-like PV2)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "period"
     },
     {
       "obs_id": "gb_85_91_rec_s3",
@@ -523,7 +572,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table III",
       "extra": {},
-      "notes": "Cases 1, 8, 9 (vaccine-like PV3)"
+      "notes": "Cases 1, 8, 9 (vaccine-like PV3)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "period"
     },
     {
       "obs_id": "gb_85_91_rec_s23_mixed",
@@ -551,7 +605,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table III",
       "extra": {},
-      "notes": "Case 7 (both vaccine-like PV2 and PV3 isolated; paired sera showed >=4-fold rise to PV3)"
+      "notes": "Case 7 (both vaccine-like PV2 and PV3 isolated; paired sera showed >=4-fold rise to PV3)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "period"
     },
     {
       "obs_id": "gb_85_91_rec_no_isolate",
@@ -579,7 +638,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table III",
       "extra": {},
-      "notes": "Cases 3 and 4 (no PV isolated)"
+      "notes": "Cases 3 and 4 (no PV isolated)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "period"
     },
     {
       "obs_id": "gb_85_91_con_s2",
@@ -607,7 +671,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table III",
       "extra": {},
-      "notes": "Case 13 (vaccine-like PV2)"
+      "notes": "Case 13 (vaccine-like PV2)",
+      "time_basis": "period"
     },
     {
       "obs_id": "gb_85_91_con_s3",
@@ -635,7 +700,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table III",
       "extra": {},
-      "notes": "Cases 10 and 12 (vaccine-like PV3)"
+      "notes": "Cases 10 and 12 (vaccine-like PV3)",
+      "time_basis": "period"
     },
     {
       "obs_id": "gb_85_91_con_no_isolate",
@@ -663,7 +729,8 @@
       "is_primary_extract": "TRUE",
       "locator": "p.3,Table III",
       "extra": {},
-      "notes": "Case 11 (no isolate; PV2 paired sera 2396 to 15793)"
+      "notes": "Case 11 (no isolate; PV2 paired sera 2396 to 15793)",
+      "time_basis": "period"
     }
   ],
   "human_serology": [

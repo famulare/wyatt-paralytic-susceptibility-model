@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "debre_1964_saintbrieuc_who",
   "pdf_sha256": "21b54f1b9931f02403bde450d93635bc89a2b090e82737096d0a7ba2ec23bbb3",
   "pdf_page_count": 12,
@@ -68,7 +68,12 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
-      "deaths_n": 3
+      "deaths_n": 3,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_age0",
@@ -86,7 +91,11 @@
       "age_min_yr": 0,
       "age_max_yr": 0,
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_age1",
@@ -104,7 +113,11 @@
       "age_min_yr": 1,
       "age_max_yr": 4,
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_age2",
@@ -122,7 +135,11 @@
       "age_min_yr": 5,
       "age_max_yr": 9,
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_age3",
@@ -140,7 +157,11 @@
       "age_min_yr": 10,
       "age_max_yr": 14,
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_par",
@@ -157,7 +178,9 @@
       "denominator_type": "case_only_no_denom",
       "deaths_n": 3,
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "clinical_form"
+      "partition_axis": "clinical_form",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_men",
@@ -173,7 +196,9 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "clinical_form"
+      "partition_axis": "clinical_form",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_accepted",
@@ -190,7 +215,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "16 paralytic plus 8 virologically confirmed meningeal",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "diagnostic_certainty"
+      "partition_axis": "diagnostic_certainty",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_canton",
@@ -208,7 +236,10 @@
       "reported_rate_per_100k": 50,
       "notes": "Canton only. Population approximately 40000.",
       "parent_obs_id": "debre_1964_saintbrieuc_who_accepted",
-      "partition_axis": "location"
+      "partition_axis": "location",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_place0",
@@ -225,7 +256,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "St Brieuc. Printed numeric map label on Fig. 1.",
       "parent_obs_id": "debre_1964_saintbrieuc_who_accepted",
-      "partition_axis": "locality"
+      "partition_axis": "locality",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_place1",
@@ -242,7 +276,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "Pont du Gouët. Printed numeric map label on Fig. 1.",
       "parent_obs_id": "debre_1964_saintbrieuc_who_accepted",
-      "partition_axis": "locality"
+      "partition_axis": "locality",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_place2",
@@ -259,7 +296,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "Langueux. Printed numeric map label on Fig. 1.",
       "parent_obs_id": "debre_1964_saintbrieuc_who_accepted",
-      "partition_axis": "locality"
+      "partition_axis": "locality",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_place3",
@@ -276,7 +316,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "Ploufragan. Printed numeric map label on Fig. 1.",
       "parent_obs_id": "debre_1964_saintbrieuc_who_accepted",
-      "partition_axis": "locality"
+      "partition_axis": "locality",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_place4",
@@ -293,7 +336,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "Quintin. Printed numeric map label on Fig. 1.",
       "parent_obs_id": "debre_1964_saintbrieuc_who_accepted",
-      "partition_axis": "locality"
+      "partition_axis": "locality",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_place5",
@@ -310,7 +356,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "Lanfains. Printed numeric map label on Fig. 1.",
       "parent_obs_id": "debre_1964_saintbrieuc_who_accepted",
-      "partition_axis": "locality"
+      "partition_axis": "locality",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_place6",
@@ -327,7 +376,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "St Gouéno. Printed numeric map label on Fig. 1.",
       "parent_obs_id": "debre_1964_saintbrieuc_who_accepted",
-      "partition_axis": "locality"
+      "partition_axis": "locality",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_May",
@@ -344,7 +396,9 @@
       "denominator_type": "case_only_no_denom",
       "notes": "May",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "month"
+      "partition_axis": "month",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_June",
@@ -361,7 +415,9 @@
       "denominator_type": "case_only_no_denom",
       "notes": "June",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "month"
+      "partition_axis": "month",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_July",
@@ -378,7 +434,9 @@
       "denominator_type": "case_only_no_denom",
       "notes": "July",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "month"
+      "partition_axis": "month",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_dose0",
@@ -395,7 +453,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "none",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_dose1",
@@ -412,7 +473,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "IPV 4 injections",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_dose2",
@@ -429,7 +493,10 @@
       "denominator_type": "case_only_no_denom",
       "dose_stratum": "OPV <10 days including two with first IPV",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase0",
@@ -446,7 +513,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "8–26 May",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "campaign_period"
+      "partition_axis": "campaign_period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase0d0",
@@ -464,7 +534,10 @@
       "dose_stratum": "none",
       "notes": "8–26 May",
       "parent_obs_id": "debre_1964_saintbrieuc_who_phase0",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase0d1",
@@ -482,7 +555,10 @@
       "dose_stratum": "IPV 4 injections",
       "notes": "8–26 May",
       "parent_obs_id": "debre_1964_saintbrieuc_who_phase0",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase1",
@@ -499,7 +575,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "27 May–7 June",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "campaign_period"
+      "partition_axis": "campaign_period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase1d0",
@@ -517,7 +596,10 @@
       "dose_stratum": "none",
       "notes": "27 May–7 June",
       "parent_obs_id": "debre_1964_saintbrieuc_who_phase1",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase1d1",
@@ -535,7 +617,10 @@
       "dose_stratum": "IPV 4 injections",
       "notes": "27 May–7 June",
       "parent_obs_id": "debre_1964_saintbrieuc_who_phase1",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase1d2",
@@ -553,7 +638,10 @@
       "dose_stratum": "recent OPV",
       "notes": "27 May–7 June",
       "parent_obs_id": "debre_1964_saintbrieuc_who_phase1",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase2",
@@ -570,7 +658,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "8–22 June",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "campaign_period"
+      "partition_axis": "campaign_period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase2d0",
@@ -588,7 +679,10 @@
       "dose_stratum": "none",
       "notes": "8–22 June",
       "parent_obs_id": "debre_1964_saintbrieuc_who_phase2",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase2d1",
@@ -606,7 +700,10 @@
       "dose_stratum": "IPV 4 injections",
       "notes": "8–22 June",
       "parent_obs_id": "debre_1964_saintbrieuc_who_phase2",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase2d2",
@@ -624,7 +721,10 @@
       "dose_stratum": "recent OPV",
       "notes": "8–22 June",
       "parent_obs_id": "debre_1964_saintbrieuc_who_phase2",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase3",
@@ -641,7 +741,10 @@
       "denominator_type": "case_only_no_denom",
       "notes": "23 June onward",
       "parent_obs_id": "debre_1964_saintbrieuc_who_all",
-      "partition_axis": "campaign_period"
+      "partition_axis": "campaign_period",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_phase3d0",
@@ -659,7 +762,10 @@
       "dose_stratum": "none",
       "notes": "23 June onward",
       "parent_obs_id": "debre_1964_saintbrieuc_who_phase3",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_ipvmen",
@@ -676,7 +782,9 @@
       "denominator_type": "case_only_no_denom",
       "notes": "Includes one mild right leg paresis",
       "parent_obs_id": "debre_1964_saintbrieuc_who_dose1",
-      "partition_axis": "clinical_form"
+      "partition_axis": "clinical_form",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_opvpar",
@@ -692,7 +800,9 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "parent_obs_id": "debre_1964_saintbrieuc_who_dose2",
-      "partition_axis": "clinical_form"
+      "partition_axis": "clinical_form",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_opvmen",
@@ -708,7 +818,9 @@
       "value_provenance": "printed_verbatim",
       "denominator_type": "case_only_no_denom",
       "parent_obs_id": "debre_1964_saintbrieuc_who_dose2",
-      "partition_axis": "clinical_form"
+      "partition_axis": "clinical_form",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_day3",
@@ -727,7 +839,9 @@
         "days_after_opv": 3
       },
       "parent_obs_id": "debre_1964_saintbrieuc_who_dose2",
-      "partition_axis": "onset_interval_days"
+      "partition_axis": "onset_interval_days",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_day5",
@@ -746,7 +860,9 @@
         "days_after_opv": 5
       },
       "parent_obs_id": "debre_1964_saintbrieuc_who_dose2",
-      "partition_axis": "onset_interval_days"
+      "partition_axis": "onset_interval_days",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_day8",
@@ -765,7 +881,9 @@
         "days_after_opv": 8
       },
       "parent_obs_id": "debre_1964_saintbrieuc_who_dose2",
-      "partition_axis": "onset_interval_days"
+      "partition_axis": "onset_interval_days",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_day9",
@@ -784,7 +902,9 @@
         "days_after_opv": 9
       },
       "parent_obs_id": "debre_1964_saintbrieuc_who_dose2",
-      "partition_axis": "onset_interval_days"
+      "partition_axis": "onset_interval_days",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_hist",
@@ -798,7 +918,9 @@
       "row_granularity": "marginal_total",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_hist1958",
@@ -832,7 +954,9 @@
         ]
       },
       "parent_obs_id": "debre_1964_saintbrieuc_who_hist",
-      "partition_axis": "calendar_year"
+      "partition_axis": "calendar_year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_hist1959",
@@ -866,7 +990,9 @@
         ]
       },
       "parent_obs_id": "debre_1964_saintbrieuc_who_hist",
-      "partition_axis": "calendar_year"
+      "partition_axis": "calendar_year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_hist1960",
@@ -900,7 +1026,9 @@
         ]
       },
       "parent_obs_id": "debre_1964_saintbrieuc_who_hist",
-      "partition_axis": "calendar_year"
+      "partition_axis": "calendar_year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_hist1961",
@@ -934,7 +1062,9 @@
         ]
       },
       "parent_obs_id": "debre_1964_saintbrieuc_who_hist",
-      "partition_axis": "calendar_year"
+      "partition_axis": "calendar_year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "debre_1964_saintbrieuc_who_hist1962",
@@ -968,7 +1098,9 @@
         ]
       },
       "parent_obs_id": "debre_1964_saintbrieuc_who_hist",
-      "partition_axis": "calendar_year"
+      "partition_axis": "calendar_year",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -1019,7 +1151,9 @@
       "metric_type": "carriage_prevalence",
       "timing_relative_to_outbreak": "pre_campaign",
       "value_provenance": "printed_verbatim",
-      "sampling_design_note": "19 May contact survey: family and neighbours of first two cases"
+      "sampling_design_note": "19 May contact survey: family and neighbours of first two cases",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "viro_id": "debre_1964_saintbrieuc_who_pont",
@@ -1036,7 +1170,9 @@
       "metric_type": "carriage_prevalence",
       "timing_relative_to_outbreak": "pre_campaign",
       "value_provenance": "printed_verbatim",
-      "sampling_design_note": "19 May contact survey: siblings at Pont du Gouet"
+      "sampling_design_note": "19 May contact survey: siblings at Pont du Gouet",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "viro_id": "debre_1964_saintbrieuc_who_index",
@@ -1052,7 +1188,9 @@
       "specimen_type": "stool_isolation",
       "metric_type": "positive_case_isolates",
       "timing_relative_to_outbreak": "pre_campaign",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "debre_1964_saintbrieuc_who_school",
@@ -1119,7 +1257,9 @@
       "specimen_type": "stool_isolation",
       "metric_type": "positive_case_isolates",
       "timing_relative_to_outbreak": "acute",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "debre_1964_saintbrieuc_who_opv6",
@@ -1135,7 +1275,9 @@
       "specimen_type": "stool_isolation",
       "metric_type": "positive_case_isolates",
       "timing_relative_to_outbreak": "acute",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_cofactors_and_ve": [
@@ -1153,7 +1295,9 @@
       "serotype_stratum": "PV1",
       "value_provenance": "printed_verbatim",
       "n_exposed_or_controls": 19,
-      "n_unexposed_or_controls": 14
+      "n_unexposed_or_controls": 14,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "debre_1964_saintbrieuc_who_mixed",
@@ -1167,7 +1311,9 @@
       "clinical_endpoint": "combined_clinical",
       "contrast_design": "case_only_split",
       "serotype_stratum": "PV1",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "vaccine_formulations": [

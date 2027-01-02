@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "Domok_1962_HU_enterovirus_BMJ",
   "pdf_sha256": "d7f9342ced16f5ad9179c64a3b04d9d2bf5019ea48ec53816389e18635ad41e2",
   "pdf_page_count": 4,
@@ -141,7 +141,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3)",
       "notes": "6-8 mo after vaccination; 201 received mOPV series and 36 received 2x tOPV in Gyor-Sopron.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_aug60_all_pv2",
@@ -160,7 +163,10 @@
       "reported_pct": 96.6,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_aug60_all_pv3",
@@ -179,7 +185,10 @@
       "reported_pct": 94.4,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_aug60_mopv_pv1",
@@ -198,7 +207,10 @@
       "reported_pct": 95.5,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_aug60_mopv_pv2",
@@ -217,7 +229,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3)",
       "notes": "Exact PV2 denominator for mOPV subgroup not separately printed (overall PV2 N=236; tOPV subset ~36).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_aug60_mopv_pv3",
@@ -236,7 +251,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3)",
       "notes": "Exact PV3 denominator for mOPV subgroup not separately printed (overall PV3 N=234; tOPV subset ~36).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_aug60_topv_pv1",
@@ -255,7 +273,10 @@
       "reported_pct": 89.0,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_aug60_topv_pv2",
@@ -274,7 +295,10 @@
       "reported_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_aug60_topv_pv3",
@@ -293,7 +317,10 @@
       "reported_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig2_pv1_0_1y_neg",
@@ -313,7 +340,12 @@
       "reported_pct": 22.0,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3),Fig.2",
-      "notes": "Printed in text p.745 (22%); matches white <4 bar segment in Fig. 2."
+      "notes": "Printed in text p.745 (22%); matches white <4 bar segment in Fig. 2.",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.9166666666666666,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig2_pv1_2y_neg",
@@ -333,7 +365,12 @@
       "reported_pct": 1.6,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3),Fig.2",
-      "notes": "Visual read of <4 segment; text p.745 gives range 1.6-5.5% for older groups (2-4 yr)."
+      "notes": "Visual read of <4 segment; text p.745 gives range 1.6-5.5% for older groups (2-4 yr).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig2_pv1_3y_neg",
@@ -353,7 +390,12 @@
       "reported_pct": 2.3,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3),Fig.2",
-      "notes": "Visual read of <4 segment; consistent with text range 1.6-5.5%."
+      "notes": "Visual read of <4 segment; consistent with text range 1.6-5.5%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig2_pv1_4y_neg",
@@ -373,7 +415,12 @@
       "reported_pct": 3.9,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3),Fig.2",
-      "notes": "Visual read of <4 segment; consistent with text range 1.6-5.5%. Refined in M6c from pre-v2.4 eyeball (5.5%) to pixel-calibrated overlay value (3.9%)."
+      "notes": "Visual read of <4 segment; consistent with text range 1.6-5.5%. Refined in M6c from pre-v2.4 eyeball (5.5%) to pixel-calibrated overlay value (3.9%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig3_pv2_0_1y_neg",
@@ -393,7 +440,12 @@
       "reported_pct": 8.2,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3),Fig.3",
-      "notes": "Refined in M6c from pre-v2.4 eyeball (11.0%) to pixel-calibrated overlay value (8.2%)."
+      "notes": "Refined in M6c from pre-v2.4 eyeball (11.0%) to pixel-calibrated overlay value (8.2%).",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.9166666666666666,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig3_pv2_2y_neg",
@@ -412,7 +464,12 @@
       "n_tested": 61,
       "reported_pct": 3.0,
       "is_primary_extract": "TRUE",
-      "locator": "p.745 (PDF p.3),Fig.3"
+      "locator": "p.745 (PDF p.3),Fig.3",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig3_pv2_3y_neg",
@@ -431,7 +488,12 @@
       "n_tested": 87,
       "reported_pct": 2.0,
       "is_primary_extract": "TRUE",
-      "locator": "p.745 (PDF p.3),Fig.3"
+      "locator": "p.745 (PDF p.3),Fig.3",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig3_pv2_4y_neg",
@@ -450,7 +512,12 @@
       "n_tested": 51,
       "reported_pct": 0.0,
       "is_primary_extract": "TRUE",
-      "locator": "p.745 (PDF p.3),Fig.3"
+      "locator": "p.745 (PDF p.3),Fig.3",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig4_pv3_0_1y_neg",
@@ -470,7 +537,12 @@
       "reported_pct": 8.2,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3),Fig.4",
-      "notes": "Refined in M6c from pre-v2.4 eyeball (16.0%) to pixel-calibrated overlay value (8.2%)."
+      "notes": "Refined in M6c from pre-v2.4 eyeball (16.0%) to pixel-calibrated overlay value (8.2%).",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.9166666666666666,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig4_pv3_2y_neg",
@@ -489,7 +561,12 @@
       "n_tested": 62,
       "reported_pct": 6.0,
       "is_primary_extract": "TRUE",
-      "locator": "p.745 (PDF p.3),Fig.4"
+      "locator": "p.745 (PDF p.3),Fig.4",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig4_pv3_3y_neg",
@@ -509,7 +586,12 @@
       "reported_pct": 2.8,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3),Fig.4",
-      "notes": "Refined in M6c from pre-v2.4 eyeball (4.0%) to pixel-calibrated overlay value (2.8%)."
+      "notes": "Refined in M6c from pre-v2.4 eyeball (4.0%) to pixel-calibrated overlay value (2.8%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "d62_fig4_pv3_4y_neg",
@@ -529,7 +611,12 @@
       "reported_pct": 5.5,
       "is_primary_extract": "TRUE",
       "locator": "p.745 (PDF p.3),Fig.4",
-      "notes": "Refined in M6c from pre-v2.4 eyeball (0.0%) to pixel-calibrated overlay value (5.5%)."
+      "notes": "Refined in M6c from pre-v2.4 eyeball (0.0%) to pixel-calibrated overlay value (5.5%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     }
   ],
   "virological_surveillance_and_shedding": [

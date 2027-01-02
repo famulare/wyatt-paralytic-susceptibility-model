@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "barr_1959_minnesota_cox_jama",
   "pdf_sha256": "41d554ff973f6adb4e142578cee2f531b664f958fabbe95e86a9618edde4fc9e",
   "pdf_page_count": 13,
@@ -187,7 +187,12 @@
       "reported_pct": 75.8,
       "is_primary_extract": "TRUE",
       "locator": "p.897,Table 4",
-      "notes": "All symptoms combined (URI 45, GI 50, fever alone 2, other 3: 1 dizziness, 1 headache, 1 neck soreness). Non-significant vs placebo."
+      "notes": "All symptoms combined (URI 45, GI 50, fever alone 2, other 3: 1 dizziness, 1 headache, 1 neck soreness). Non-significant vs placebo.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "period"
     },
     {
       "obs_id": "mn1958_minor_child_plc",
@@ -210,7 +215,12 @@
       "reported_pct": 68.0,
       "is_primary_extract": "TRUE",
       "locator": "p.897,Table 4",
-      "notes": "All symptoms combined (URI 39, GI 37, fever alone 8, other 1 red blotches). Background community URI/diarrhea wave."
+      "notes": "All symptoms combined (URI 39, GI 37, fever alone 8, other 1 red blotches). Background community URI/diarrhea wave.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "period"
     },
     {
       "obs_id": "mn1958_minor_adult_vir",
@@ -232,7 +242,8 @@
       "reported_pct": 82.3,
       "is_primary_extract": "TRUE",
       "locator": "p.897,Table 4",
-      "notes": "All symptoms combined (URI 33, GI 87, fever alone 1, other 0). Non-significant vs placebo."
+      "notes": "All symptoms combined (URI 33, GI 87, fever alone 1, other 0). Non-significant vs placebo.",
+      "time_basis": "period"
     },
     {
       "obs_id": "mn1958_minor_adult_plc",
@@ -254,7 +265,8 @@
       "reported_pct": 78.2,
       "is_primary_extract": "TRUE",
       "locator": "p.897,Table 4",
-      "notes": "All symptoms combined (URI 38, GI 69, fever alone 1, other 3: 2 headache, 1 headache/dizziness/questionable stiff neck within 24h resolving overnight)."
+      "notes": "All symptoms combined (URI 38, GI 69, fever alone 1, other 3: 2 headache, 1 headache/dizziness/questionable stiff neck within 24h resolving overnight).",
+      "time_basis": "period"
     }
   ],
   "human_serology": [
@@ -406,7 +418,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.904",
       "notes": "Only % printed verbatim; 140 3-dose Salk children matches Table 1.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "mn1958_salk3_neg_ch_pv2",
@@ -427,7 +444,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p.904",
       "notes": "Only % printed verbatim.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "mn1958_salk3_neg_ch_pv3",
@@ -448,11 +470,18 @@
       "is_primary_extract": "TRUE",
       "locator": "p.904",
       "notes": "Only % printed verbatim.",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "mn1958_conv_ch_pv1_gross",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV1",
       "metric_type": "seroconversion_rate",
@@ -475,7 +504,9 @@
     },
     {
       "sero_id": "mn1958_conv_ch_pv1_16x",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV1",
       "metric_type": "sixteenfold_rise_rate",
@@ -498,7 +529,9 @@
     },
     {
       "sero_id": "mn1958_conv_ch_pv2_gross",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV2",
       "metric_type": "seroconversion_rate",
@@ -521,7 +554,9 @@
     },
     {
       "sero_id": "mn1958_conv_ch_pv2_16x",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV2",
       "metric_type": "sixteenfold_rise_rate",
@@ -544,7 +579,9 @@
     },
     {
       "sero_id": "mn1958_conv_ch_pv3_gross",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV3",
       "metric_type": "seroconversion_rate",
@@ -567,7 +604,9 @@
     },
     {
       "sero_id": "mn1958_conv_ch_pv3_16x",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV3",
       "metric_type": "sixteenfold_rise_rate",
@@ -590,7 +629,9 @@
     },
     {
       "sero_id": "mn1958_conv_ad_pv1_gross",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV1",
       "metric_type": "seroconversion_rate",
@@ -612,7 +653,9 @@
     },
     {
       "sero_id": "mn1958_conv_ad_pv1_16x",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV1",
       "metric_type": "sixteenfold_rise_rate",
@@ -634,7 +677,9 @@
     },
     {
       "sero_id": "mn1958_conv_ad_pv2_gross",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV2",
       "metric_type": "seroconversion_rate",
@@ -656,7 +701,9 @@
     },
     {
       "sero_id": "mn1958_conv_ad_pv2_16x",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV2",
       "metric_type": "sixteenfold_rise_rate",
@@ -678,7 +725,9 @@
     },
     {
       "sero_id": "mn1958_conv_ad_pv3_gross",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV3",
       "metric_type": "seroconversion_rate",
@@ -700,7 +749,9 @@
     },
     {
       "sero_id": "mn1958_conv_ad_pv3_16x",
-      "extra": {"reported_pct_provenance": "printed_verbatim"},
+      "extra": {
+        "reported_pct_provenance": "printed_verbatim"
+      },
       "setting_id": "us_mn_univ_village_1958_cox",
       "serotype_tested": "PV3",
       "metric_type": "sixteenfold_rise_rate",

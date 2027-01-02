@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_LUCHS_2010",
   "pdf_sha256": "09cb958227f0aba417e4e56042ab26d3c4a450083bfb793de1005cded3517dfe",
   "pdf_page_count": 3,
@@ -67,7 +67,12 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005); 0-5 yr = 34.5% of sample.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "notes": "Exact 125/142 = 88.03%."
+      "notes": "Exact 125/142 = 88.03%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv1_6_15",
@@ -89,7 +94,12 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005); 6-15 yr = 24.1% of sample.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "notes": "Exact 93/99 = 93.94%."
+      "notes": "Exact 93/99 = 93.94%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv1_gt15",
@@ -111,7 +121,11 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005); >15 yr = 41.4% of sample.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "notes": "Exact 144/170 = 84.71%."
+      "notes": "Exact 144/170 = 84.71%.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv1_total",
@@ -138,7 +152,10 @@
         "ci95_hi_pct": 91.0,
         "ci_method": "mid-p"
       },
-      "notes": "Exact 362/411 = 88.08%."
+      "notes": "Exact 362/411 = 88.08%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv2_0_5",
@@ -160,7 +177,12 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005).",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "notes": "Exact 124/142 = 87.32%."
+      "notes": "Exact 124/142 = 87.32%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv2_6_15",
@@ -182,7 +204,12 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005).",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "notes": "Exact 90/99 = 90.91%."
+      "notes": "Exact 90/99 = 90.91%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv2_gt15",
@@ -204,7 +231,11 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005).",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "notes": "Exact 151/170 = 88.82%."
+      "notes": "Exact 151/170 = 88.82%.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv2_total",
@@ -231,7 +262,10 @@
         "ci95_hi_pct": 91.7,
         "ci_method": "mid-p"
       },
-      "notes": "Exact 365/411 = 88.81%."
+      "notes": "Exact 365/411 = 88.81%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv3_0_5",
@@ -256,7 +290,12 @@
       "extra": {
         "table_footnote_p": "<0.05"
       },
-      "notes": "Exact 101/142 = 71.13%."
+      "notes": "Exact 101/142 = 71.13%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv3_6_15",
@@ -281,7 +320,12 @@
       "extra": {
         "table_footnote_p": "<0.05"
       },
-      "notes": "Exact 64/99 = 64.65%."
+      "notes": "Exact 64/99 = 64.65%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv3_gt15",
@@ -306,7 +350,11 @@
       "extra": {
         "table_footnote_p": "<0.05"
       },
-      "notes": "Exact 88/170 = 51.76%."
+      "notes": "Exact 88/170 = 51.76%.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_pv3_total",
@@ -334,7 +382,10 @@
         "ci_method": "mid-p",
         "table_footnote_p": "<0.05"
       },
-      "notes": "Exact 253/411 = 61.56%."
+      "notes": "Exact 253/411 = 61.56%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_triple_pos_0_5",
@@ -359,7 +410,12 @@
       "extra": {
         "table_footnote_p": "<0.05"
       },
-      "notes": "Exact 96/142 = 67.61%."
+      "notes": "Exact 96/142 = 67.61%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_triple_pos_6_15",
@@ -384,7 +440,12 @@
       "extra": {
         "table_footnote_p": "<0.05"
       },
-      "notes": "Exact 63/99 = 63.64%."
+      "notes": "Exact 63/99 = 63.64%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_triple_pos_gt15",
@@ -409,7 +470,11 @@
       "extra": {
         "table_footnote_p": "<0.05"
       },
-      "notes": "Exact 78/170 = 45.88%."
+      "notes": "Exact 78/170 = 45.88%.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_triple_pos_total",
@@ -437,7 +502,10 @@
         "ci_method": "mid-p",
         "table_footnote_p": "<0.05"
       },
-      "notes": "Exact 237/411 = 57.66%."
+      "notes": "Exact 237/411 = 57.66%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_triple_neg_0_5",
@@ -459,7 +527,12 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005). Table 1 row Absence.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "notes": "Exact 9/142 = 6.34%."
+      "notes": "Exact 9/142 = 6.34%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_triple_neg_6_15",
@@ -481,7 +554,12 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005). Table 1 row Absence.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "notes": "Exact 5/99 = 5.05%."
+      "notes": "Exact 5/99 = 5.05%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_triple_neg_gt15",
@@ -503,7 +581,11 @@
       "sampling_design_note": "Opportunistic sera from patients with suspected enterovirus infections (1999-2005). Table 1 row Absence.",
       "is_primary_extract": "TRUE",
       "locator": "p.626,Table 1 (PDF p.2)",
-      "notes": "Exact 6/170 = 3.53%."
+      "notes": "Exact 6/170 = 3.53%.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "time_basis": "period"
     },
     {
       "sero_id": "br_l10_triple_neg_total",
@@ -530,7 +612,10 @@
         "ci95_hi_pct": 7.3,
         "ci_method": "mid-p"
       },
-      "notes": "Exact 20/411 = 4.87%."
+      "notes": "Exact 20/411 = 4.87%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "virological_surveillance_and_shedding": [],

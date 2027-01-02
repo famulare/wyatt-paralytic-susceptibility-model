@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "plotkin_1960_leopoldville_chat_part2",
   "pdf_sha256": "74eb1a51a8184c1ab8c15fb613327b13826a36354454d4ca42221d2ba88a867a",
   "pdf_page_count": 20,
@@ -100,7 +100,12 @@
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
       "case_share_pct": 58,
       "partition_axis": "age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "leo_p2_age_2y",
@@ -129,7 +134,12 @@
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
       "case_share_pct": 15,
       "partition_axis": "age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "leo_p2_age_3y",
@@ -158,7 +168,12 @@
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
       "case_share_pct": 1,
       "partition_axis": "age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "leo_p2_age_4y",
@@ -216,7 +231,11 @@
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
       "case_share_pct": 1,
       "partition_axis": "age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "leo_p2_age_lt1",
@@ -245,7 +264,12 @@
       "notes": "1y vs est 12,800 PV1-susceptibles = 445/100k",
       "case_share_pct": 25,
       "partition_axis": "age",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "leo_p2_bulbar",
@@ -301,7 +325,12 @@
       "notes": "167 known-age + 3 unknown = 170 total; 1y=82, 2y=17, 3y=5, 4y=1, >5y=8",
       "case_share_pct": 32,
       "partition_axis": "historical_1956_1958_comparator",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "leo_p2_hv_men",
@@ -383,7 +412,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug 1958-Apr 1959",
       "case_share_pct": 99,
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "leo_p2_spinal",
@@ -438,7 +472,10 @@
       "visual_verified": "TRUE",
       "notes": "Aug 1958-Apr 1959; 21 PV1, 2 PV2, 1 PV3, 7 untyped PV, 2 Coxsackie, 5 neg of 38 stools",
       "case_share_pct": 100,
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "leo_p2_vacc_10",
@@ -465,7 +502,11 @@
       "locator": "pp.216,222-223,Tables 1,13,14",
       "visual_verified": "TRUE",
       "notes": "Superseded by Part 3 21-mo cumulative 39; 6 PV1 wild-like, 4 NT",
-      "is_canonical_partition": "FALSE"
+      "is_canonical_partition": "FALSE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5
     }
   ],
   "human_serology": [
@@ -491,7 +532,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv1_2y",
@@ -515,7 +561,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv1_3y",
@@ -539,7 +590,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv1_4y",
@@ -563,7 +619,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv1_6_11m",
@@ -587,7 +648,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv2_1y",
@@ -611,7 +677,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv2_2y",
@@ -635,7 +706,12 @@
       "visual_verified": "TRUE",
       "notes": "Printed 31% (exact 55/172=32.0%)",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv2_3y",
@@ -659,7 +735,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv2_4y",
@@ -683,7 +764,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv2_6_11m",
@@ -707,7 +793,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv3_1y",
@@ -731,7 +822,12 @@
       "visual_verified": "TRUE",
       "notes": "Table 4 PV3 Total prints 402 vs row sum 422",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv3_2y",
@@ -755,7 +851,12 @@
       "visual_verified": "TRUE",
       "notes": "Table 4 PV3 Total prints 402 vs row sum 422",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv3_3y",
@@ -779,7 +880,12 @@
       "visual_verified": "TRUE",
       "notes": "Table 4 PV3 Total prints 402 vs row sum 422",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv3_4y",
@@ -803,7 +909,12 @@
       "visual_verified": "TRUE",
       "notes": "Table 4 PV3 Total prints 402 vs row sum 422",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_pv3_6_11m",
@@ -827,7 +938,12 @@
       "visual_verified": "TRUE",
       "notes": "Table 4 PV3 Total prints 402 vs row sum 422",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_tn_1y",
@@ -851,7 +967,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_tn_2y",
@@ -875,7 +996,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_tn_3y",
@@ -899,7 +1025,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_tn_4y",
@@ -923,7 +1054,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t4_tn_6_11m",
@@ -947,7 +1083,12 @@
       "visual_verified": "TRUE",
       "notes": "Aug-Nov 1958 excl Nouvelle Cite",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "leo_p2_t5_u_pv1",
@@ -972,7 +1113,8 @@
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
       "subcohort_label": "unvaccinated_controls_3mo_rebleed",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "nested_subcohort"
+      "row_granularity": "nested_subcohort",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "leo_p2_t5_u_pv2",
@@ -997,7 +1139,8 @@
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
       "subcohort_label": "unvaccinated_controls_3mo_rebleed",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "nested_subcohort"
+      "row_granularity": "nested_subcohort",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "leo_p2_t5_u_pv3",
@@ -1022,7 +1165,8 @@
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
       "subcohort_label": "unvaccinated_controls_3mo_rebleed",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "nested_subcohort"
+      "row_granularity": "nested_subcohort",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "leo_p2_t5_v_pv1",
@@ -1047,7 +1191,8 @@
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
       "subcohort_label": "chat_vaccinated_3mo_rebleed",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "nested_subcohort"
+      "row_granularity": "nested_subcohort",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "leo_p2_t5_v_pv2",
@@ -1072,7 +1217,8 @@
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
       "subcohort_label": "chat_vaccinated_3mo_rebleed",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "nested_subcohort"
+      "row_granularity": "nested_subcohort",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "leo_p2_t5_v_pv3",
@@ -1097,7 +1243,8 @@
       "notes": "Only % printed; Part 3 quotes unvacc PV1 as 37%",
       "subcohort_label": "chat_vaccinated_3mo_rebleed",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "nested_subcohort"
+      "row_granularity": "nested_subcohort",
+      "time_basis": "follow_up"
     }
   ],
   "virological_surveillance_and_shedding": [],
@@ -1179,7 +1326,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.223,Table 14",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     },
     {
       "case_id": "leo_case_81",
@@ -1200,7 +1350,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.223,227,Tables 14,18",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.25
     },
     {
       "case_id": "leo_case_93",
@@ -1221,7 +1374,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.223,227,Tables 14,18",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1
     }
   ],
   "animal_and_molecular_phenotypes": [],

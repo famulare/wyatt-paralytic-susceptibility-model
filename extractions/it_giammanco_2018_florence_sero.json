@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "it_giammanco_2018_florence_sero",
   "pdf_sha256": "78cc58d99d4966b5a736b515129b66bf9bf37214de27659e75f651f2789ec586",
   "pdf_page_count": 7,
@@ -99,7 +99,12 @@
       "reported_pct": 44.4,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=4 uniquely back-calculated from 44.4% of n=9 (4/9=44.44%)."
+      "notes": "n_event=4 uniquely back-calculated from 44.4% of n=9 (4/9=44.44%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv1_1_4",
@@ -120,7 +125,12 @@
       "reported_pct": 85.7,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=18 uniquely back-calculated from 85.7% of n=21."
+      "notes": "n_event=18 uniquely back-calculated from 85.7% of n=21.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv1_5_7",
@@ -141,7 +151,12 @@
       "reported_pct": 58.8,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=10 uniquely back-calculated from 58.8% of n=17."
+      "notes": "n_event=10 uniquely back-calculated from 58.8% of n=17.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv1_8_10",
@@ -162,7 +177,12 @@
       "reported_pct": 80.0,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=16 exact (80% of 20)."
+      "notes": "n_event=16 exact (80% of 20).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv1_11_14",
@@ -183,7 +203,12 @@
       "reported_pct": 82.6,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=19 uniquely back-calculated from 82.6% of n=23."
+      "notes": "n_event=19 uniquely back-calculated from 82.6% of n=23.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv1_0_14",
@@ -204,7 +229,12 @@
       "reported_pct": 74.4,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "Subtotal sum of <1 to 11-14 rows (4+18+10+16+19=67/90=74.44%)."
+      "notes": "Subtotal sum of <1 to 11-14 rows (4+18+10+16+19=67/90=74.44%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv1_15_43",
@@ -225,7 +255,12 @@
       "reported_pct": 78.8,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=78 uniquely back-calculated from 78.8% of n=99."
+      "notes": "n_event=78 uniquely back-calculated from 78.8% of n=99.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 44,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv1_44_65",
@@ -246,7 +281,12 @@
       "reported_pct": 80.3,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=57 uniquely back-calculated from 80.3% of n=71."
+      "notes": "n_event=57 uniquely back-calculated from 80.3% of n=71.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 44,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv1_gt65",
@@ -267,7 +307,11 @@
       "reported_pct": 66.2,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=45 uniquely back-calculated from 66.2% of n=68."
+      "notes": "n_event=45 uniquely back-calculated from 66.2% of n=68.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv1_all",
@@ -288,7 +332,10 @@
       "reported_pct": 75.3,
       "is_primary_extract": "TRUE",
       "locator": "p.2248 Abstract, p.2249 Results (PDF pp.2-3)",
-      "notes": "247/328 = 75.30%; exact match to sum of 8 atomic rows."
+      "notes": "247/328 = 75.30%; exact match to sum of 8 atomic rows.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv2_lt1",
@@ -309,7 +356,12 @@
       "reported_pct": 22.2,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=2 uniquely back-calculated from 22.2% of n=9."
+      "notes": "n_event=2 uniquely back-calculated from 22.2% of n=9.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv2_1_4",
@@ -330,7 +382,12 @@
       "reported_pct": 90.5,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=19 uniquely back-calculated from 90.5% of n=21."
+      "notes": "n_event=19 uniquely back-calculated from 90.5% of n=21.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv2_5_7",
@@ -351,7 +408,12 @@
       "reported_pct": 52.9,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=9 uniquely back-calculated from 52.9% of n=17."
+      "notes": "n_event=9 uniquely back-calculated from 52.9% of n=17.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv2_8_10",
@@ -372,7 +434,12 @@
       "reported_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=20 exact (100% of 20)."
+      "notes": "n_event=20 exact (100% of 20).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv2_11_14",
@@ -393,7 +460,12 @@
       "reported_pct": 78.3,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=18 uniquely back-calculated from 78.3% of n=23."
+      "notes": "n_event=18 uniquely back-calculated from 78.3% of n=23.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv2_0_14",
@@ -414,7 +486,12 @@
       "reported_pct": 75.6,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "Subtotal sum of <1 to 11-14 rows (2+19+9+20+18=68/90=75.56%)."
+      "notes": "Subtotal sum of <1 to 11-14 rows (2+19+9+20+18=68/90=75.56%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv2_15_43",
@@ -435,7 +512,12 @@
       "reported_pct": 63.6,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=63 uniquely back-calculated from 63.6% of n=99."
+      "notes": "n_event=63 uniquely back-calculated from 63.6% of n=99.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 44,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv2_44_65",
@@ -456,7 +538,12 @@
       "reported_pct": 76.1,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=54 uniquely back-calculated from 76.1% of n=71."
+      "notes": "n_event=54 uniquely back-calculated from 76.1% of n=71.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 44,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv2_gt65",
@@ -477,7 +564,11 @@
       "reported_pct": 61.8,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=42 uniquely back-calculated from 61.8% of n=68."
+      "notes": "n_event=42 uniquely back-calculated from 61.8% of n=68.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv2_all",
@@ -498,7 +589,10 @@
       "reported_pct": 69.2,
       "is_primary_extract": "TRUE",
       "locator": "p.2248 Abstract, p.2249 Results (PDF pp.2-3)",
-      "notes": "227/328 = 69.21%; exact match to sum of 8 atomic rows."
+      "notes": "227/328 = 69.21%; exact match to sum of 8 atomic rows.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv3_lt1",
@@ -519,7 +613,12 @@
       "reported_pct": 22.2,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=2 uniquely back-calculated from 22.2% of n=9."
+      "notes": "n_event=2 uniquely back-calculated from 22.2% of n=9.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv3_1_4",
@@ -540,7 +639,12 @@
       "reported_pct": 76.2,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=16 uniquely back-calculated from 76.2% of n=21."
+      "notes": "n_event=16 uniquely back-calculated from 76.2% of n=21.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv3_5_7",
@@ -561,7 +665,12 @@
       "reported_pct": 52.9,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=9 uniquely back-calculated from 52.9% of n=17."
+      "notes": "n_event=9 uniquely back-calculated from 52.9% of n=17.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv3_8_10",
@@ -582,7 +691,12 @@
       "reported_pct": 75.0,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=15 exact (75% of 20)."
+      "notes": "n_event=15 exact (75% of 20).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv3_11_14",
@@ -603,7 +717,12 @@
       "reported_pct": 39.1,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=9 uniquely back-calculated from 39.1% of n=23."
+      "notes": "n_event=9 uniquely back-calculated from 39.1% of n=23.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv3_0_14",
@@ -624,7 +743,12 @@
       "reported_pct": 56.7,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "Subtotal sum of <1 to 11-14 rows (2+16+9+15+9=51/90=56.67%)."
+      "notes": "Subtotal sum of <1 to 11-14 rows (2+16+9+15+9=51/90=56.67%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv3_15_43",
@@ -645,7 +769,12 @@
       "reported_pct": 38.4,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=38 uniquely back-calculated from 38.4% of n=99."
+      "notes": "n_event=38 uniquely back-calculated from 38.4% of n=99.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 44,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv3_44_65",
@@ -666,7 +795,12 @@
       "reported_pct": 45.1,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=32 uniquely back-calculated from 45.1% of n=71."
+      "notes": "n_event=32 uniquely back-calculated from 45.1% of n=71.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 44,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv3_gt65",
@@ -687,7 +821,11 @@
       "reported_pct": 44.1,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=30 uniquely back-calculated from 44.1% of n=68."
+      "notes": "n_event=30 uniquely back-calculated from 44.1% of n=68.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_pv3_all",
@@ -708,7 +846,10 @@
       "reported_pct": 46.0,
       "is_primary_extract": "TRUE",
       "locator": "p.2248 Abstract, p.2249 Results (PDF pp.2-3)",
-      "notes": "151/328 = 46.04%; exact match to sum of 8 atomic rows."
+      "notes": "151/328 = 46.04%; exact match to sum of 8 atomic rows.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tp_lt1",
@@ -728,7 +869,12 @@
       "reported_pct": 22.2,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=2 uniquely back-calculated from 22.2% of n=9."
+      "notes": "n_event=2 uniquely back-calculated from 22.2% of n=9.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tp_1_4",
@@ -748,7 +894,12 @@
       "reported_pct": 76.2,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=16 uniquely back-calculated from 76.2% of n=21."
+      "notes": "n_event=16 uniquely back-calculated from 76.2% of n=21.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tp_5_7",
@@ -768,7 +919,12 @@
       "reported_pct": 52.9,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=9 uniquely back-calculated from 52.9% of n=17."
+      "notes": "n_event=9 uniquely back-calculated from 52.9% of n=17.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tp_8_10",
@@ -788,7 +944,12 @@
       "reported_pct": 60.0,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=12 exact (60% of 20)."
+      "notes": "n_event=12 exact (60% of 20).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tp_11_14",
@@ -809,7 +970,12 @@
       "reported_pct": 34.8,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=8 uniquely back-calculated from 34.8% of n=23."
+      "notes": "n_event=8 uniquely back-calculated from 34.8% of n=23.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tp_0_14",
@@ -830,7 +996,12 @@
       "reported_pct": 52.2,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "Table 1 prints 52.2% (47/90 = 52.22%), conflicting with text p.2249 printing 37.5%."
+      "notes": "Table 1 prints 52.2% (47/90 = 52.22%), conflicting with text p.2249 printing 37.5%.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tp_15_43",
@@ -850,7 +1021,12 @@
       "reported_pct": 30.3,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=30 uniquely back-calculated from 30.3% of n=99."
+      "notes": "n_event=30 uniquely back-calculated from 30.3% of n=99.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 44,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tp_44_65",
@@ -870,7 +1046,12 @@
       "reported_pct": 33.8,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=24 uniquely back-calculated from 33.8% of n=71."
+      "notes": "n_event=24 uniquely back-calculated from 33.8% of n=71.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 44,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tp_gt65",
@@ -890,7 +1071,11 @@
       "reported_pct": 23.5,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=16 uniquely back-calculated from 23.5% of n=68."
+      "notes": "n_event=16 uniquely back-calculated from 23.5% of n=68.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tn_lt1",
@@ -910,7 +1095,12 @@
       "reported_pct": 55.6,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=5 uniquely back-calculated from 55.6% of n=9."
+      "notes": "n_event=5 uniquely back-calculated from 55.6% of n=9.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tn_1_4",
@@ -930,7 +1120,12 @@
       "reported_pct": 9.5,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=2 uniquely back-calculated from 9.5% of n=21."
+      "notes": "n_event=2 uniquely back-calculated from 9.5% of n=21.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tn_5_7",
@@ -950,7 +1145,12 @@
       "reported_pct": 41.2,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=7 uniquely back-calculated from 41.2% of n=17."
+      "notes": "n_event=7 uniquely back-calculated from 41.2% of n=17.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tn_8_10",
@@ -970,7 +1170,12 @@
       "reported_pct": 0.0,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=0 exact (0% of 20)."
+      "notes": "n_event=0 exact (0% of 20).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tn_11_14",
@@ -990,7 +1195,12 @@
       "reported_pct": 13.0,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=3 uniquely back-calculated from 13% of n=23."
+      "notes": "n_event=3 uniquely back-calculated from 13% of n=23.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tn_0_14",
@@ -1011,7 +1221,12 @@
       "reported_pct": 18.9,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "Subtotal sum of <1 to 11-14 rows (5+2+7+0+3=17/90=18.89%)."
+      "notes": "Subtotal sum of <1 to 11-14 rows (5+2+7+0+3=17/90=18.89%).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tn_15_43",
@@ -1031,7 +1246,12 @@
       "reported_pct": 14.1,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=14 uniquely back-calculated from 14.1% of n=99."
+      "notes": "n_event=14 uniquely back-calculated from 14.1% of n=99.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 44,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tn_44_65",
@@ -1051,7 +1271,12 @@
       "reported_pct": 8.5,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=6 uniquely back-calculated from 8.5% of n=71."
+      "notes": "n_event=6 uniquely back-calculated from 8.5% of n=71.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 44,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_tn_gt65",
@@ -1071,7 +1296,11 @@
       "reported_pct": 14.7,
       "is_primary_extract": "TRUE",
       "locator": "p.2250 Table 1 (PDF p.4)",
-      "notes": "n_event=10 uniquely back-calculated from 14.7% of n=68."
+      "notes": "n_event=10 uniquely back-calculated from 14.7% of n=68.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv1_lt1",
@@ -1094,7 +1323,12 @@
         "n_screened_stratum": 9
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv1_1_4",
@@ -1117,7 +1351,12 @@
         "n_screened_stratum": 21
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv1_5_7",
@@ -1140,7 +1379,12 @@
         "n_screened_stratum": 17
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv1_8_10",
@@ -1163,7 +1407,12 @@
         "n_screened_stratum": 20
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv1_11_14",
@@ -1186,7 +1435,12 @@
         "n_screened_stratum": 23
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv1_0_14",
@@ -1209,7 +1463,12 @@
       "extra": {
         "n_screened_stratum": 90
       },
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv1_15_43",
@@ -1232,7 +1491,12 @@
         "n_screened_stratum": 99
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 44,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv1_44_65",
@@ -1255,7 +1519,12 @@
         "n_screened_stratum": 71
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 44,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv1_gt65",
@@ -1278,7 +1547,11 @@
         "n_screened_stratum": 68
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv2_lt1",
@@ -1301,7 +1574,12 @@
         "n_screened_stratum": 9
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv2_1_4",
@@ -1324,7 +1602,12 @@
         "n_screened_stratum": 21
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv2_5_7",
@@ -1347,7 +1630,12 @@
         "n_screened_stratum": 17
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv2_8_10",
@@ -1370,7 +1658,12 @@
         "n_screened_stratum": 20
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv2_11_14",
@@ -1393,7 +1686,12 @@
         "n_screened_stratum": 23
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv2_0_14",
@@ -1416,7 +1714,12 @@
       "extra": {
         "n_screened_stratum": 90
       },
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv2_15_43",
@@ -1439,7 +1742,12 @@
         "n_screened_stratum": 99
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 44,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv2_44_65",
@@ -1462,7 +1770,12 @@
         "n_screened_stratum": 71
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 44,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv2_gt65",
@@ -1485,7 +1798,11 @@
         "n_screened_stratum": 68
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv3_lt1",
@@ -1508,7 +1825,12 @@
         "n_screened_stratum": 9
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv3_1_4",
@@ -1531,7 +1853,12 @@
         "n_screened_stratum": 21
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv3_5_7",
@@ -1554,7 +1881,12 @@
         "n_screened_stratum": 17
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv3_8_10",
@@ -1577,7 +1909,12 @@
         "n_screened_stratum": 20
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 8,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv3_11_14",
@@ -1600,7 +1937,12 @@
         "n_screened_stratum": 23
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv3_0_14",
@@ -1623,7 +1965,12 @@
       "extra": {
         "n_screened_stratum": 90
       },
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv3_15_43",
@@ -1646,7 +1993,12 @@
         "n_screened_stratum": 99
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 44,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv3_44_65",
@@ -1669,7 +2021,12 @@
         "n_screened_stratum": 71
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 44,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "it_gia18_gmt_pv3_gt65",
@@ -1692,7 +2049,11 @@
         "n_screened_stratum": 68
       },
       "subcohort_label": "protective >=1:8 subset",
-      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption)."
+      "notes": "GMT conditioned on >=1:8 seropositive subset (Table 1 caption).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 66,
+      "time_basis": "survey"
     }
   ],
   "virological_surveillance_and_shedding": [],

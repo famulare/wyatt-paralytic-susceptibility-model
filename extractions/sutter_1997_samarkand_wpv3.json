@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "sutter_1997_samarkand_wpv3",
   "pdf_sha256": "c30fd4d6c35f09999e626be8c9273ae57110e61d1ccfe76d74b7fb41946a9088",
   "pdf_page_count": 5,
@@ -118,7 +118,10 @@
         "not_or_inadeq_vacc_pct": 67.6,
         "computed_rate_per_100k": 3.08
       },
-      "notes": "Crude attack rate printed as 3.2/100,000 (74/2,400,000 = 3.08/100,000; see source_discrepancies)."
+      "notes": "Crude attack rate printed as 3.2/100,000 (74/2,400,000 = 3.08/100,000; see source_discrepancies).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "uz_sam_p1_mar_sep_1993",
@@ -154,7 +157,10 @@
       },
       "notes": "Canonical Table 1 outbreak-period partition (pre-resumption).",
       "obs_year_start": 1993,
-      "obs_year_end": 1993
+      "obs_year_end": 1993,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "uz_sam_p2_oct_dec_1993",
@@ -190,7 +196,10 @@
       },
       "notes": "Canonical Table 1 outbreak-period partition (transition).",
       "obs_year_start": 1993,
-      "obs_year_end": 1993
+      "obs_year_end": 1993,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "uz_sam_p3_jan_apr_1994",
@@ -229,7 +238,10 @@
       },
       "notes": "Canonical Table 1 outbreak-period partition (post-resumption shift to older/vaccinated children).",
       "obs_year_start": 1994,
-      "obs_year_end": 1994
+      "obs_year_end": 1994,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "uz_sam_m1993_03",
@@ -708,7 +720,11 @@
       "is_primary_extract": "FALSE",
       "locator": "p.S83,Fig.2",
       "extra": {},
-      "notes": "Printed text states no cases reported among infants <3 mo."
+      "notes": "Printed text states no cases reported among infants <3 mo.",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 0.25
     },
     {
       "obs_id": "uz_sam_age_9_11mo_rate",
@@ -937,7 +953,9 @@
         "combined_pct": 67.6,
         "adequately_vaccinated_implied_n": 24
       },
-      "notes": "Case-only split (QC2); population denominators by dose not printed."
+      "notes": "Case-only split (QC2); population denominators by dose not printed.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "uz_sam_opv_inadeq_cases",
@@ -961,7 +979,9 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.S82-S84,Table 1",
       "extra": {},
-      "notes": "Case-only split (QC2); inadequate defined as <3 doses OPV."
+      "notes": "Case-only split (QC2); inadequate defined as <3 doses OPV.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [],

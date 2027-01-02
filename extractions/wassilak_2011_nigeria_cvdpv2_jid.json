@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "wassilak_2011_nigeria_cvdpv2_jid",
   "pdf_sha256": "c606a54b27493dc43909eb54ed1aa4b65737352a6495cb494f9ecf5d32929280",
   "pdf_page_count": 12,
@@ -129,7 +129,10 @@
         "opv_ge3_pct": 43,
         "opv_missing_pct": 3
       },
-      "notes": "Total northern Nigeria cVDPV2 cases (excludes 8 WPV+cVDPV2 coinfections counted under WPV)."
+      "notes": "Total northern Nigeria cVDPV2 cases (excludes 8 WPV+cVDPV2 coinfections counted under WPV).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_cvdpv2_2005",
@@ -152,7 +155,10 @@
       "locator": "pp.4,6,Table 1",
       "notes": "First cVDPV2 outbreak case, Bauchi state NE zone, July 2005.",
       "obs_year_start": 2005,
-      "obs_year_end": 2005
+      "obs_year_end": 2005,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_cvdpv2_2006",
@@ -175,7 +181,10 @@
       "locator": "pp.4,6,Table 1",
       "notes": "All 21 cases occurred after March 2006.",
       "obs_year_start": 2006,
-      "obs_year_end": 2006
+      "obs_year_end": 2006,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_cvdpv2_2007",
@@ -197,7 +206,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.4,6,Table 1",
       "obs_year_start": 2007,
-      "obs_year_end": 2007
+      "obs_year_end": 2007,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_cvdpv2_2008",
@@ -219,7 +231,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.4,6,Table 1",
       "obs_year_start": 2008,
-      "obs_year_end": 2008
+      "obs_year_end": 2008,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_cvdpv2_2009",
@@ -242,7 +257,10 @@
       "locator": "pp.4-6,Table 1",
       "notes": "Peak year; 71/154 (46 pct) combined cVDPV2+pre-VDPV2 cases born in 2007 cohort.",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_cvdpv2_2010h1",
@@ -263,7 +281,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.4,6,Table 1",
-      "notes": "Jan to Jun 2010 (note Table 1 footnote d typographical conflict saying 31 July 2010)."
+      "notes": "Jan to Jun 2010 (note Table 1 footnote d typographical conflict saying 31 July 2010).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_prevdpv2_total",
@@ -297,7 +318,10 @@
         "opv_missing_pct": 4,
         "ancestral_to_cvdpv2_n": 16
       },
-      "notes": "Mapped to closest enum aVDPV2; actually pre-VDPV2 (0.5 to 1.0 pct VP1 divergent recombinants). Excludes 2 WPV+pre-VDPV2 coinfections and 6 excluded nonrecombinants."
+      "notes": "Mapped to closest enum aVDPV2; actually pre-VDPV2 (0.5 to 1.0 pct VP1 divergent recombinants). Excludes 2 WPV+pre-VDPV2 coinfections and 6 excluded nonrecombinants.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_prevdpv2_2005",
@@ -318,7 +342,10 @@
       "locator": "p.6,Table 1",
       "notes": "pre-VDPV2 count in 2005.",
       "obs_year_start": 2005,
-      "obs_year_end": 2005
+      "obs_year_end": 2005,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_prevdpv2_2006",
@@ -339,7 +366,10 @@
       "locator": "pp.4,6,Table 1",
       "notes": "pre-VDPV2 count in 2006.",
       "obs_year_start": 2006,
-      "obs_year_end": 2006
+      "obs_year_end": 2006,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_prevdpv2_2007",
@@ -360,7 +390,10 @@
       "locator": "pp.4,6,Table 1",
       "notes": "pre-VDPV2 count in 2007.",
       "obs_year_start": 2007,
-      "obs_year_end": 2007
+      "obs_year_end": 2007,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_prevdpv2_2008",
@@ -381,7 +414,10 @@
       "locator": "p.6,Table 1",
       "notes": "pre-VDPV2 count in 2008.",
       "obs_year_start": 2008,
-      "obs_year_end": 2008
+      "obs_year_end": 2008,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_prevdpv2_2009",
@@ -402,7 +438,10 @@
       "locator": "pp.4,6,Table 1",
       "notes": "pre-VDPV2 count in 2009.",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_prevdpv2_2010h1",
@@ -421,7 +460,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
-      "notes": "pre-VDPV2 count Jan to Jun 2010."
+      "notes": "pre-VDPV2 count Jan to Jun 2010.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_wpv_total",
@@ -454,7 +496,10 @@
         "opv_ge3_pct": 28,
         "opv_missing_pct": 3
       },
-      "notes": "98 pct of 3390 national WPV cases Jul 2005 to Jun 2010."
+      "notes": "98 pct of 3390 national WPV cases Jul 2005 to Jun 2010.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_wpv_2005",
@@ -474,7 +519,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
       "obs_year_start": 2005,
-      "obs_year_end": 2005
+      "obs_year_end": 2005,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_wpv_2006",
@@ -494,7 +542,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
       "obs_year_start": 2006,
-      "obs_year_end": 2006
+      "obs_year_end": 2006,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_wpv_2007",
@@ -514,7 +565,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
       "obs_year_start": 2007,
-      "obs_year_end": 2007
+      "obs_year_end": 2007,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_wpv_2008",
@@ -534,7 +588,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
       "obs_year_start": 2008,
-      "obs_year_end": 2008
+      "obs_year_end": 2008,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_wpv_2009",
@@ -554,7 +611,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_wpv_2010h1",
@@ -572,7 +632,10 @@
       "cases_n": 5,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
-      "locator": "p.6,Table 1"
+      "locator": "p.6,Table 1",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_npafp_total",
@@ -604,7 +667,10 @@
         "opv_ge3_pct": 64,
         "opv_missing_pct": 3
       },
-      "notes": "Nonpolio AFP comparator series in northern Nigeria."
+      "notes": "Nonpolio AFP comparator series in northern Nigeria.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_npafp_2005",
@@ -624,7 +690,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
       "obs_year_start": 2005,
-      "obs_year_end": 2005
+      "obs_year_end": 2005,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_npafp_2006",
@@ -644,7 +713,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
       "obs_year_start": 2006,
-      "obs_year_end": 2006
+      "obs_year_end": 2006,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_npafp_2007",
@@ -664,7 +736,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
       "obs_year_start": 2007,
-      "obs_year_end": 2007
+      "obs_year_end": 2007,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_npafp_2008",
@@ -684,7 +759,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
       "obs_year_start": 2008,
-      "obs_year_end": 2008
+      "obs_year_end": 2008,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_npafp_2009",
@@ -704,7 +782,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p.6,Table 1",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "ws_npafp_2010h1",
@@ -722,7 +803,10 @@
       "cases_n": 1683,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
-      "locator": "p.6,Table 1"
+      "locator": "p.6,Table 1",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_cvdpv2_reg_nw",
@@ -746,7 +830,10 @@
         "zone_pop_2006": 35786944,
         "pre_vdpv2_n": 17,
         "wpv_mixed_n": 7
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_cvdpv2_reg_nc",
@@ -770,7 +857,10 @@
         "zone_pop_2006": 20266257,
         "pre_vdpv2_n": 1,
         "wpv_mixed_n": 0
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_cvdpv2_reg_ne",
@@ -794,7 +884,10 @@
         "zone_pop_2006": 18971965,
         "pre_vdpv2_n": 3,
         "wpv_mixed_n": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_inc_north_comb",
@@ -819,7 +912,10 @@
       "extra": {
         "census_2006_static_pop": 75025166,
         "outbreak_window_yr": 5.0
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "person_time"
     },
     {
       "obs_id": "ws_inc_zamfara_comb",
@@ -839,7 +935,10 @@
       "reported_rate_per_100k": 0.23,
       "is_primary_extract": "TRUE",
       "locator": "p.5",
-      "notes": "Highest state-level annualized incidence of cVDPV2+pre-VDPV2: Zamfara 0.23 per 100,000 persons/yr (n=39)."
+      "notes": "Highest state-level annualized incidence of cVDPV2+pre-VDPV2: Zamfara 0.23 per 100,000 persons/yr (n=39).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "person_time"
     },
     {
       "obs_id": "ws_inc_kano_comb",
@@ -859,7 +958,10 @@
       "reported_rate_per_100k": 0.19,
       "is_primary_extract": "TRUE",
       "locator": "pp.4-5",
-      "notes": "Kano State annualized incidence of cVDPV2+pre-VDPV2: 0.19 per 100,000 persons/yr (n=95; 36 pct of 266 NW cases; 23/37 = 62 pct in 2006)."
+      "notes": "Kano State annualized incidence of cVDPV2+pre-VDPV2: 0.19 per 100,000 persons/yr (n=95; 36 pct of 266 NW cases; 23/37 = 62 pct in 2006).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "person_time"
     },
     {
       "obs_id": "ws_wpv_reg_nw",
@@ -879,7 +981,10 @@
       "case_share_pct": 76.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.4,6,Table 1",
-      "notes": "Text p.4 prints 74 pct of 3390 national WPV cases; Table 1 prints 76 pct of 3312 northern WPV cases."
+      "notes": "Text p.4 prints 74 pct of 3390 national WPV cases; Table 1 prints 76 pct of 3312 northern WPV cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_wpv_reg_nc",
@@ -898,7 +1003,10 @@
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 6.0,
       "is_primary_extract": "TRUE",
-      "locator": "pp.4,6,Table 1"
+      "locator": "pp.4,6,Table 1",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ws_wpv_reg_ne",
@@ -917,7 +1025,10 @@
       "denominator_type": "case_only_no_denom",
       "case_share_pct": 18.0,
       "is_primary_extract": "TRUE",
-      "locator": "pp.4,6,Table 1"
+      "locator": "pp.4,6,Table 1",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_serology": [],

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cn_vapp_pid_xiao_2022",
   "pdf_sha256": "666b47ddcf0609ae6872aa9e4e75a4d7bbbb1fb2920e7fad49e5703cc60faaef",
   "pdf_page_count": 7,
@@ -93,7 +93,9 @@
       "value_provenance": "printed_verbatim",
       "cases_n": 1,
       "deaths_n": "NA",
-      "extra": {"follow_up_deaths_all_causes": 1},
+      "extra": {
+        "follow_up_deaths_all_causes": 1
+      },
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
@@ -190,7 +192,10 @@
       "pid_or_cofactor": "SCID (low T and B cells by flow cytometry); persistent diarrhea, pneumonia, CMV infection",
       "is_primary_extract": "TRUE",
       "locator": "pp.5-6 (Sec. 3.1-3.2)",
-      "notes": "Exact cause of death not specified; no classic asymmetric AFP diagnosis reported."
+      "notes": "Exact cause of death not specified; no classic asymmetric AFP diagnosis reported.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.67
     }
   ],
   "animal_and_molecular_phenotypes": [

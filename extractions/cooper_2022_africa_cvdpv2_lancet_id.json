@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cooper_2022_africa_cvdpv2_lancet_id",
   "pdf_sha256": "cc5a017ca5d56d36d6ebe59539e9b586b57fcb711f0758c5f278a806de8d7d08",
   "pdf_page_count": 11,
@@ -339,7 +339,10 @@
       },
       "notes": "No bar plotted at Jan-Jun 2016 slot (0 cases)",
       "obs_year_start": 2016,
-      "obs_year_end": 2016
+      "obs_year_end": 2016,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "cooper22_cvdpv2_2016_h2",
@@ -373,7 +376,10 @@
       },
       "notes": "Bucket 1 exact vector bar height (0.821 / 0.819536 = 1.002); cross-checks p.7 text noting 1 affected province in Jul-Dec 2016",
       "obs_year_start": 2016,
-      "obs_year_end": 2016
+      "obs_year_end": 2016,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "cooper22_cvdpv2_2017_h1",

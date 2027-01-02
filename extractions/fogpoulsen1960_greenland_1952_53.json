@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "fogpoulsen1960_greenland_1952_53",
   "pdf_sha256": "43cf3fe8bcdc6c5b14ac06f67a9f830b943532965530a4878111daae106d1e43",
   "pdf_page_count": 10,
@@ -42,7 +42,10 @@
       "row_granularity": "marginal_total",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c2",
@@ -67,7 +70,10 @@
         "first_case": "1952-11-15",
         "weeks": 5
       },
-      "locator": "p. 112 district overview"
+      "locator": "p. 112 district overview",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c3",
@@ -90,7 +96,10 @@
         "first_case": "1952-12-08",
         "weeks": 6
       },
-      "locator": "p. 112 district overview"
+      "locator": "p. 112 district overview",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c4",
@@ -115,7 +124,10 @@
         "first_case": "1953-01-22",
         "weeks": 19
       },
-      "locator": "p. 112 district overview"
+      "locator": "p. 112 district overview",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c5",
@@ -140,7 +152,10 @@
         "first_case": "1953-02-14",
         "weeks": 4
       },
-      "locator": "p. 112 district overview"
+      "locator": "p. 112 district overview",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c6",
@@ -165,7 +180,10 @@
         "first_case": "1953-05-14",
         "weeks": 12
       },
-      "locator": "p. 112 district overview"
+      "locator": "p. 112 district overview",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c7",
@@ -190,7 +208,10 @@
         "first_case": "1953-07-13",
         "weeks": 1
       },
-      "locator": "p. 112 district overview"
+      "locator": "p. 112 district overview",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c8",
@@ -215,7 +236,10 @@
         "first_case": "1953-07-14",
         "weeks": 3
       },
-      "locator": "p. 112 district overview"
+      "locator": "p. 112 district overview",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c9",
@@ -240,7 +264,10 @@
         "first_case": "1953-09-12",
         "weeks": 5
       },
-      "locator": "p. 112 district overview"
+      "locator": "p. 112 district overview",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c10",
@@ -265,7 +292,10 @@
         "first_case": "1953-09-25",
         "weeks": 7
       },
-      "locator": "p. 112 district overview"
+      "locator": "p. 112 district overview",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c11",
@@ -290,7 +320,10 @@
         "first_case": "1953-10-02",
         "weeks": 1
       },
-      "locator": "p. 112 district overview"
+      "locator": "p. 112 district overview",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c12",
@@ -342,7 +375,12 @@
       "extra": {
         "district": "Godthåb"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c14",
@@ -368,7 +406,12 @@
       "extra": {
         "district": "Godthåb"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c15",
@@ -394,7 +437,12 @@
       "extra": {
         "district": "Godthåb"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c16",
@@ -420,7 +468,11 @@
       "extra": {
         "district": "Godthåb"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c17",
@@ -446,7 +498,11 @@
       "extra": {
         "district": "Godthåb"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c18",
@@ -470,7 +526,10 @@
       "extra": {
         "district": "Godthåb"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c19",
@@ -494,7 +553,10 @@
       "extra": {
         "district": "Godthåb"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c20",
@@ -566,7 +628,12 @@
       "extra": {
         "district": "Sukkertoppen"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c23",
@@ -590,7 +657,12 @@
       "extra": {
         "district": "Sukkertoppen"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c24",
@@ -614,7 +686,11 @@
       "extra": {
         "district": "Sukkertoppen"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c25",
@@ -638,7 +714,11 @@
       "extra": {
         "district": "Sukkertoppen"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c26",
@@ -660,7 +740,10 @@
       "extra": {
         "district": "Sukkertoppen"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c27",
@@ -682,7 +765,10 @@
       "extra": {
         "district": "Sukkertoppen"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c28",
@@ -708,7 +794,12 @@
       "extra": {
         "district": "Umanak"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c29",
@@ -760,7 +851,12 @@
       "extra": {
         "district": "Umanak"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c31",
@@ -786,7 +882,12 @@
       "extra": {
         "district": "Umanak"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c32",
@@ -812,7 +913,11 @@
       "extra": {
         "district": "Umanak"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c33",
@@ -838,7 +943,11 @@
       "extra": {
         "district": "Umanak"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c34",
@@ -862,7 +971,10 @@
       "extra": {
         "district": "Umanak"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c35",
@@ -886,7 +998,10 @@
       "extra": {
         "district": "Umanak"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c36",
@@ -964,7 +1079,12 @@
       "extra": {
         "district": "Holsteinsborg"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c39",
@@ -1016,7 +1136,11 @@
       "extra": {
         "district": "Holsteinsborg"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c41",
@@ -1042,7 +1166,10 @@
       "extra": {
         "district": "Holsteinsborg"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "obs_id": "foggl52_c42",
@@ -1066,7 +1193,10 @@
       "extra": {
         "district": "Holsteinsborg"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c43",
@@ -1090,7 +1220,9 @@
       "extra": {
         "district": "Holsteinsborg"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "foggl52_c44",
@@ -1116,7 +1248,12 @@
       "extra": {
         "district": "Egedesminde"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c45",
@@ -1142,7 +1279,12 @@
       "extra": {
         "district": "Egedesminde"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c46",
@@ -1168,7 +1310,12 @@
       "extra": {
         "district": "Egedesminde"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c47",
@@ -1194,7 +1341,12 @@
       "extra": {
         "district": "Egedesminde"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c48",
@@ -1220,7 +1372,11 @@
       "extra": {
         "district": "Egedesminde"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c49",
@@ -1246,7 +1402,11 @@
       "extra": {
         "district": "Egedesminde"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c50",
@@ -1270,7 +1430,10 @@
       "extra": {
         "district": "Egedesminde"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c51",
@@ -1294,7 +1457,10 @@
       "extra": {
         "district": "Egedesminde"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c52",
@@ -1320,7 +1486,12 @@
       "extra": {
         "district": "Nanortalik"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c53",
@@ -1372,7 +1543,12 @@
       "extra": {
         "district": "Nanortalik"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c55",
@@ -1398,7 +1574,12 @@
       "extra": {
         "district": "Nanortalik"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c56",
@@ -1424,7 +1605,10 @@
       "extra": {
         "district": "Nanortalik"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "obs_id": "foggl52_c57",
@@ -1450,7 +1634,10 @@
       "extra": {
         "district": "Nanortalik"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "obs_id": "foggl52_c58",
@@ -1474,7 +1661,10 @@
       "extra": {
         "district": "Nanortalik"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c59",
@@ -1498,7 +1688,10 @@
       "extra": {
         "district": "Nanortalik"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c60",
@@ -1524,7 +1717,12 @@
       "extra": {
         "district": "Julianehaab"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c61",
@@ -1576,7 +1774,12 @@
       "extra": {
         "district": "Julianehaab"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c63",
@@ -1602,7 +1805,12 @@
       "extra": {
         "district": "Julianehaab"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c64",
@@ -1628,7 +1836,11 @@
       "extra": {
         "district": "Julianehaab"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c65",
@@ -1654,7 +1866,11 @@
       "extra": {
         "district": "Julianehaab"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c66",
@@ -1678,7 +1894,10 @@
       "extra": {
         "district": "Julianehaab"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c67",
@@ -1702,7 +1921,10 @@
       "extra": {
         "district": "Julianehaab"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c68",
@@ -1723,7 +1945,10 @@
       "extra": {
         "district": "Godhavn, Jakobshavn and Qutdligssat"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c69",
@@ -1749,7 +1974,12 @@
       "extra": {
         "district": "Godhavn, Jakobshavn and Qutdligssat"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c70",
@@ -1801,7 +2031,12 @@
       "extra": {
         "district": "Godhavn, Jakobshavn and Qutdligssat"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c72",
@@ -1827,7 +2062,12 @@
       "extra": {
         "district": "Godhavn, Jakobshavn and Qutdligssat"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c73",
@@ -1853,7 +2093,11 @@
       "extra": {
         "district": "Godhavn, Jakobshavn and Qutdligssat"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c74",
@@ -1879,7 +2123,11 @@
       "extra": {
         "district": "Godhavn, Jakobshavn and Qutdligssat"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c75",
@@ -1903,7 +2151,10 @@
       "extra": {
         "district": "Godhavn, Jakobshavn and Qutdligssat"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c76",
@@ -1927,7 +2178,10 @@
       "extra": {
         "district": "Godhavn, Jakobshavn and Qutdligssat"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c77",
@@ -1951,7 +2205,12 @@
       "extra": {
         "district": "All districts"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c78",
@@ -1975,7 +2234,12 @@
       "extra": {
         "district": "All districts"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c79",
@@ -1999,7 +2263,12 @@
       "extra": {
         "district": "All districts"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c80",
@@ -2023,7 +2292,12 @@
       "extra": {
         "district": "All districts"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c81",
@@ -2047,7 +2321,11 @@
       "extra": {
         "district": "All districts"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c82",
@@ -2071,7 +2349,11 @@
       "extra": {
         "district": "All districts"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c83",
@@ -2093,7 +2375,10 @@
       "extra": {
         "district": "All districts"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c84",
@@ -2115,7 +2400,10 @@
       "extra": {
         "district": "All districts"
       },
-      "locator": "p. 112 age and sex table"
+      "locator": "p. 112 age and sex table",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c85",
@@ -2138,7 +2426,10 @@
         "description": "Arbitrary aparalytic notifications, two with CSF pleocytosis",
         "superseded_or_overlap_with": "bredmose2010_greenland_1952_53"
       },
-      "locator": "p. 106"
+      "locator": "p. 106",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c86",
@@ -2161,7 +2452,10 @@
         "description": "4 town, 3 hinterland, 1 arrival from Sukkertoppen. Three initial admissions. Respiratory death.",
         "superseded_or_overlap_with": "bredmose2010_greenland_1952_53"
       },
-      "locator": "p. 106"
+      "locator": "p. 106",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c87",
@@ -2181,7 +2475,10 @@
         "area": "Sukkertoppen",
         "description": "Two town, rest outlying including both deaths on day one"
       },
-      "locator": "p. 106"
+      "locator": "p. 106",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c88",
@@ -2205,7 +2502,8 @@
         "area": "Holsteinsborg",
         "description": "Residents of a fourth settlement reported five probable aparalytic cases among children aged 3–12"
       },
-      "locator": "p. 107"
+      "locator": "p. 107",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "foggl52_c89",
@@ -2227,7 +2525,9 @@
         "area": "Umanak town",
         "description": "Under three weeks, five paralytic, three boys with leg paralysis on Jan 22"
       },
-      "locator": "p. 108"
+      "locator": "p. 108",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "foggl52_c90",
@@ -2249,7 +2549,9 @@
         "area": "Umanak town",
         "description": "Early town subset"
       },
-      "locator": "p. 108"
+      "locator": "p. 108",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "foggl52_c91",
@@ -2271,7 +2573,9 @@
         "area": "Egedesminde hospital",
         "description": "Week one admissions, four early pharyngeal or respiratory deaths. Peak week 7, 14 of 17 settlements affected."
       },
-      "locator": "p. 108"
+      "locator": "p. 108",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "foggl52_c92",
@@ -2293,7 +2597,10 @@
         "area": "Egedesminde outpost",
         "description": "Four days of admissions"
       },
-      "locator": "p. 108"
+      "locator": "p. 108",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "foggl52_c93",
@@ -2315,7 +2622,10 @@
         "area": "Egedesminde outpost",
         "description": "Paralytic subset"
       },
-      "locator": "p. 108"
+      "locator": "p. 108",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "foggl52_c94",
@@ -2337,7 +2647,10 @@
         "area": "Qutdligssat",
         "description": "One week, four severely paralysed"
       },
-      "locator": "p. 109"
+      "locator": "p. 109",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     },
     {
       "obs_id": "foggl52_c95",
@@ -2359,7 +2672,10 @@
         "area": "Nanortalik",
         "description": "Additional cases after first fatal case, three herpes observations in district"
       },
-      "locator": "p. 110"
+      "locator": "p. 110",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "week"
     }
   ],
   "case_line_lists": [
@@ -2376,7 +2692,10 @@
       "extra": {
         "year": 1953
       },
-      "locator": "p. 107"
+      "locator": "p. 107",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "case_id": "foggl52_l2",
@@ -2391,7 +2710,10 @@
       "extra": {
         "year": 1953
       },
-      "locator": "p. 107"
+      "locator": "p. 107",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6
     },
     {
       "case_id": "foggl52_l3",
@@ -2406,7 +2728,10 @@
       "extra": {
         "year": 1953
       },
-      "locator": "p. 109"
+      "locator": "p. 109",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 16
     },
     {
       "case_id": "foggl52_l4",
@@ -2421,7 +2746,10 @@
       "extra": {
         "year": 1953
       },
-      "locator": "p. 110"
+      "locator": "p. 110",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10
     },
     {
       "case_id": "foggl52_l5",
@@ -2436,7 +2764,10 @@
       "extra": {
         "year": 1953
       },
-      "locator": "p. 110"
+      "locator": "p. 110",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10
     }
   ],
   "source_discrepancies": [

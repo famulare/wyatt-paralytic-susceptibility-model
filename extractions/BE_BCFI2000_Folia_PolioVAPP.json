@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BE_BCFI2000_Folia_PolioVAPP",
   "pdf_sha256": "f7f81e58469b8e5adaa2d3556f40ad1e3ad0399fd3f678e874ce5932ff73c424",
   "pdf_page_count": 2,
@@ -53,7 +53,9 @@
       "value_provenance": "author_estimated",
       "denominator_value": 2500000,
       "dose_stratum": "all",
-      "notes": "Estimated VAPP risk per administered dose. First doses included in all doses."
+      "notes": "Estimated VAPP risk per administered dose. First doses included in all doses.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "obs_id": "bcfi00_be_obs2",
@@ -70,7 +72,9 @@
       "value_provenance": "author_estimated",
       "denominator_value": 750000,
       "dose_stratum": "first",
-      "notes": "Estimated VAPP risk per administered dose. First doses included in all doses."
+      "notes": "Estimated VAPP risk per administered dose. First doses included in all doses.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ]
 }

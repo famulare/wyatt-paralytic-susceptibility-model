@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_KIFFER_2002",
   "pdf_sha256": "61a928d2892a2c87ab9ad8ab97ef25359452afd1b7adeb2d7cb4b4407629eb34",
   "pdf_page_count": 12,
@@ -251,7 +251,10 @@
         "implied_n_event": 984,
         "enrolled_n": 1059
       },
-      "notes": "Weighted sum of Table 1a strata gives 984/1,040 = 94.62%."
+      "notes": "Weighted sum of Table 1a strata gives 984/1,040 = 94.62%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_k02_pv1_age_lt18",
@@ -647,7 +650,10 @@
         "implied_n_event": 1026,
         "enrolled_n": 1059
       },
-      "notes": "Weighted sum of Table 2a strata gives 1,026/1,039 = 98.75% (rounds to 98.8%)."
+      "notes": "Weighted sum of Table 2a strata gives 1,026/1,039 = 98.75% (rounds to 98.8%).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_k02_pv2_age_lt18",
@@ -705,7 +711,10 @@
         "ci95_hi_pct": 99.1,
         "implied_n_event": 683
       },
-      "notes": "Table prints proportion p=0.981 without integer numerator."
+      "notes": "Table prints proportion p=0.981 without integer numerator.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 18
     },
     {
       "sero_id": "br_k02_pv2_sex_male",
@@ -932,7 +941,8 @@
       "sampling_design_note": "Text p.239 notes 100% immune among children up to 6 yr old (n=88); nested within <18 yr stratum.",
       "is_primary_extract": "TRUE",
       "locator": "p.239 (PDF p.8)",
-      "notes": "Nested subcohort inside age <18 yr."
+      "notes": "Nested subcohort inside age <18 yr.",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_k02_pv3_total",
@@ -958,7 +968,10 @@
         "implied_n_event": 954,
         "enrolled_n": 1059
       },
-      "notes": "Weighted sum of Table 3a strata gives 954/1,038 = 91.91%."
+      "notes": "Weighted sum of Table 3a strata gives 954/1,038 = 91.91%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_k02_pv3_age_lt18",
@@ -1017,7 +1030,10 @@
         "ci95_hi_pct": 93.6,
         "implied_n_event": 636
       },
-      "notes": "Table prints proportion p=0.913 without integer numerator."
+      "notes": "Table prints proportion p=0.913 without integer numerator.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 18
     },
     {
       "sero_id": "br_k02_pv3_sex_male",
@@ -1244,7 +1260,8 @@
       "sampling_design_note": "Text p.239 notes 100% immune among children up to 6 yr old (n=87); nested within <18 yr stratum.",
       "is_primary_extract": "TRUE",
       "locator": "p.239 (PDF p.8)",
-      "notes": "Nested subcohort inside age <18 yr."
+      "notes": "Nested subcohort inside age <18 yr.",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_k02_triple_neg",
@@ -1266,7 +1283,10 @@
       "sampling_design_note": "Discussion p.239 states only 2 of 1,037 individuals (0.2%) had no antibody response against any of the three polio types.",
       "is_primary_extract": "TRUE",
       "locator": "p.239 (PDF p.8)",
-      "notes": "Atomic stratum because no finer siblings exist for triple_negative. Exact 2/1,037 = 0.193%."
+      "notes": "Atomic stratum because no finer siblings exist for triple_negative. Exact 2/1,037 = 0.193%.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     }
   ],
   "virological_surveillance_and_shedding": [],

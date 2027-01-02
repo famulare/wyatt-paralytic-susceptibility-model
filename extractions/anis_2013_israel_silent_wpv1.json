@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "anis_2013_israel_silent_wpv1",
   "pdf_sha256": "84e2fdf1daa7ffcd875045a0ca5ff3640371c823770a96f8bd373589e9b08a4b",
   "pdf_page_count": 5,
@@ -136,7 +136,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp. 2-3 (Enhanced surveillance of AFP)",
-      "notes": "All 45 actively detected AFP cases tested negative for WPV1; includes 17 cases aged <15 y (3 hot cases lacking complete IPV)."
+      "notes": "All 45 actively detected AFP cases tested negative for WPV1; includes 17 cases aged <15 y (3 hot cases lacking complete IPV).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "anis_2013_obs_afp_u15_2013",
@@ -156,7 +159,12 @@
       "reported_rate_per_100k": 1.15,
       "is_primary_extract": "TRUE",
       "locator": "pp. 2-3 (Enhanced surveillance of AFP)",
-      "notes": "Estimated annualized AFP incidence 1.15 per 100,000 population <15 y (non-polio AFP; all tested WPV1-negative). Three of these 17 were hot cases lacking complete routine IPV. Non-canonical per QC11 (non-polio AFP unaffected_control)."
+      "notes": "Estimated annualized AFP incidence 1.15 per 100,000 population <15 y (non-polio AFP; all tested WPV1-negative). Three of these 17 were hot cases lacking complete routine IPV. Non-canonical per QC11 (non-polio AFP unaffected_control).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "anis_2013_obs_aseptic_meningitis_2013",
@@ -171,7 +179,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p. 3 (Start of aseptic meningitis surveillance)",
-      "notes": "National aseptic meningitis surveillance initiated June 2013; zero positive for poliovirus, 65 (42 pct) positive for non-polio enteroviruses. Non-canonical (non-polio syndrome surveillance without population denominator)."
+      "notes": "National aseptic meningitis surveillance initiated June 2013; zero positive for poliovirus, 65 (42 pct) positive for non-polio enteroviruses. Non-canonical (non-polio syndrome surveillance without population denominator).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "anis_2013_obs_bg_1950_peak",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "assaad_1976_who_enquiry_5yr",
   "pdf_sha256": "058d04f8ebcdf3b224ff0ed0918e195fb6a4ee48dd733b9d3682041c87e7b5b8",
   "pdf_page_count": 13,
@@ -67,7 +67,10 @@
       "denominator_type": "case_only_no_denom",
       "value_provenance": "printed_verbatim",
       "is_canonical_partition": "FALSE",
-      "row_granularity": "marginal_total"
+      "row_granularity": "marginal_total",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
@@ -89,7 +92,10 @@
         "population": 171700000
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_all",
-      "partition_axis": "campaign_strategy"
+      "partition_axis": "campaign_strategy",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortage0",
@@ -108,7 +114,12 @@
       "row_granularity": "atomic_stratum",
       "notes": "short",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortage1",
@@ -127,7 +138,12 @@
       "row_granularity": "atomic_stratum",
       "notes": "short",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortage2",
@@ -146,7 +162,12 @@
       "row_granularity": "atomic_stratum",
       "notes": "short",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortage3",
@@ -165,7 +186,12 @@
       "row_granularity": "atomic_stratum",
       "notes": "short",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortage4",
@@ -184,7 +210,12 @@
       "row_granularity": "atomic_stratum",
       "notes": "short",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortage5",
@@ -203,7 +234,11 @@
       "row_granularity": "atomic_stratum",
       "notes": "short",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortr",
@@ -249,7 +284,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortc",
@@ -295,7 +333,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortp",
@@ -337,7 +378,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortn",
@@ -383,7 +427,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
@@ -405,7 +452,10 @@
         "population": 287000000
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_all",
-      "partition_axis": "campaign_strategy"
+      "partition_axis": "campaign_strategy",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearage0",
@@ -424,7 +474,12 @@
       "row_granularity": "atomic_stratum",
       "notes": "year",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearage1",
@@ -443,7 +498,12 @@
       "row_granularity": "atomic_stratum",
       "notes": "year",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearage2",
@@ -462,7 +522,12 @@
       "row_granularity": "atomic_stratum",
       "notes": "year",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearage3",
@@ -481,7 +546,12 @@
       "row_granularity": "atomic_stratum",
       "notes": "year",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearage4",
@@ -500,7 +570,12 @@
       "row_granularity": "atomic_stratum",
       "notes": "year",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearage5",
@@ -519,7 +594,11 @@
       "row_granularity": "atomic_stratum",
       "notes": "year",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearage6",
@@ -538,7 +617,10 @@
       "row_granularity": "atomic_stratum",
       "notes": "year",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearr",
@@ -580,7 +662,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearc",
@@ -626,7 +711,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearn",
@@ -672,7 +760,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortcp",
@@ -694,7 +785,10 @@
         "strategy": "short"
       },
       "vapp_exposure_class": "community_or_unknown",
-      "notes": "Contact and possible contact"
+      "notes": "Contact and possible contact",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortdose1",
@@ -718,7 +812,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortr",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortdose2",
@@ -742,7 +839,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortr",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortdose3",
@@ -766,7 +866,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortr",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
@@ -788,7 +891,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4age0",
@@ -810,7 +916,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4age1",
@@ -832,7 +943,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4age2",
@@ -854,7 +970,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4age3",
@@ -876,7 +997,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4age4",
@@ -898,7 +1024,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4age5",
@@ -920,7 +1051,11 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4cp",
@@ -944,7 +1079,10 @@
         "reported_rate_per_million": 0.52
       },
       "vapp_exposure_class": "community_or_unknown",
-      "notes": "Contact and possible contact"
+      "notes": "Contact and possible contact",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4r",
@@ -970,7 +1108,10 @@
         "reported_rate_per_million": 0.39
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ra0",
@@ -994,7 +1135,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ra1",
@@ -1018,7 +1164,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ra2",
@@ -1042,7 +1193,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ra3",
@@ -1066,7 +1222,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ra4",
@@ -1090,7 +1251,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ra5",
@@ -1114,7 +1280,11 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4n",
@@ -1140,7 +1310,10 @@
         "reported_rate_per_million": 0.096
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4na0",
@@ -1164,7 +1337,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4na1",
@@ -1188,7 +1366,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4na2",
@@ -1212,7 +1395,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4na3",
@@ -1236,7 +1424,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4na4",
@@ -1260,7 +1453,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4na5",
@@ -1284,7 +1482,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4c",
@@ -1308,7 +1510,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ca0",
@@ -1332,7 +1537,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ca1",
@@ -1356,7 +1566,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ca2",
@@ -1380,7 +1595,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ca3",
@@ -1404,7 +1624,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ca4",
@@ -1428,7 +1653,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4ca5",
@@ -1452,7 +1682,11 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4p",
@@ -1476,7 +1710,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4pa0",
@@ -1500,7 +1737,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4pa1",
@@ -1524,7 +1766,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4pa2",
@@ -1548,7 +1795,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4pa3",
@@ -1572,7 +1824,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4pa4",
@@ -1596,7 +1853,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4pa5",
@@ -1620,7 +1882,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c4p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
@@ -1642,7 +1908,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5age0",
@@ -1664,7 +1933,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5age1",
@@ -1686,7 +1960,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5age2",
@@ -1708,7 +1987,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5age3",
@@ -1730,7 +2014,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5age4",
@@ -1752,7 +2041,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5age5",
@@ -1774,7 +2068,11 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5cp",
@@ -1798,7 +2096,10 @@
         "reported_rate_per_million": 0.209
       },
       "vapp_exposure_class": "community_or_unknown",
-      "notes": "Contact and possible contact"
+      "notes": "Contact and possible contact",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5r",
@@ -1824,7 +2125,10 @@
         "reported_rate_per_million": 0.314
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ra0",
@@ -1848,7 +2152,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ra1",
@@ -1872,7 +2181,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ra2",
@@ -1896,7 +2210,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ra3",
@@ -1920,7 +2239,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ra4",
@@ -1944,7 +2268,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ra5",
@@ -1968,7 +2297,11 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5n",
@@ -1994,7 +2327,10 @@
         "reported_rate_per_million": 0.028
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5na0",
@@ -2018,7 +2354,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5na1",
@@ -2042,7 +2383,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5na2",
@@ -2066,7 +2412,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5na3",
@@ -2090,7 +2441,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5na4",
@@ -2114,7 +2470,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5na5",
@@ -2138,7 +2499,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5c",
@@ -2162,7 +2527,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ca0",
@@ -2186,7 +2554,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ca1",
@@ -2210,7 +2583,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ca2",
@@ -2234,7 +2612,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ca3",
@@ -2258,7 +2641,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ca4",
@@ -2282,7 +2670,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5ca5",
@@ -2306,7 +2699,11 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5p",
@@ -2330,7 +2727,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5pa0",
@@ -2354,7 +2754,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5pa1",
@@ -2378,7 +2783,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5pa2",
@@ -2402,7 +2812,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5pa3",
@@ -2426,7 +2841,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5pa4",
@@ -2450,7 +2870,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5pa5",
@@ -2474,7 +2899,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c5p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
@@ -2496,7 +2925,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7age0",
@@ -2518,7 +2950,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7age1",
@@ -2540,7 +2977,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7age2",
@@ -2562,7 +3004,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7age3",
@@ -2584,7 +3031,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7age4",
@@ -2606,7 +3058,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7age5",
@@ -2628,7 +3085,11 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7cp",
@@ -2652,7 +3113,10 @@
         "reported_rate_per_million": 8.046
       },
       "vapp_exposure_class": "community_or_unknown",
-      "notes": "Contact and possible contact"
+      "notes": "Contact and possible contact",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7r",
@@ -2678,7 +3142,10 @@
         "reported_rate_per_million": 1.379
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ra0",
@@ -2702,7 +3169,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ra1",
@@ -2726,7 +3198,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ra2",
@@ -2750,7 +3227,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ra3",
@@ -2774,7 +3256,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ra4",
@@ -2798,7 +3285,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ra5",
@@ -2822,7 +3314,11 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7n",
@@ -2848,7 +3344,10 @@
         "reported_rate_per_million": 1.606
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7na0",
@@ -2872,7 +3371,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7na1",
@@ -2896,7 +3400,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7na2",
@@ -2920,7 +3429,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7na3",
@@ -2944,7 +3458,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7na4",
@@ -2968,7 +3487,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7na5",
@@ -2992,7 +3516,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7c",
@@ -3016,7 +3544,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ca0",
@@ -3040,7 +3571,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ca1",
@@ -3064,7 +3600,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ca2",
@@ -3088,7 +3629,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ca3",
@@ -3112,7 +3658,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ca4",
@@ -3136,7 +3687,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7ca5",
@@ -3160,7 +3716,11 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7p",
@@ -3184,7 +3744,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7pa0",
@@ -3208,7 +3771,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7pa1",
@@ -3232,7 +3800,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7pa2",
@@ -3256,7 +3829,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7pa3",
@@ -3280,7 +3858,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7pa4",
@@ -3304,7 +3887,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7pa5",
@@ -3328,7 +3916,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c7p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
@@ -3350,7 +3942,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_short",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8age0",
@@ -3372,7 +3967,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8age1",
@@ -3394,7 +3994,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8age2",
@@ -3416,7 +4021,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8age3",
@@ -3438,7 +4048,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8age4",
@@ -3460,7 +4075,12 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8age5",
@@ -3482,7 +4102,11 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8cp",
@@ -3506,7 +4130,10 @@
         "reported_rate_per_million": 3.305
       },
       "vapp_exposure_class": "community_or_unknown",
-      "notes": "Contact and possible contact"
+      "notes": "Contact and possible contact",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8r",
@@ -3532,7 +4159,10 @@
         "reported_rate_per_million": 2.288
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ra0",
@@ -3556,7 +4186,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ra1",
@@ -3580,7 +4215,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ra2",
@@ -3604,7 +4244,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ra3",
@@ -3628,7 +4273,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ra4",
@@ -3652,7 +4302,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ra5",
@@ -3676,7 +4331,11 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8n",
@@ -3702,7 +4361,10 @@
         "reported_rate_per_million": 0.381
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8na0",
@@ -3726,7 +4388,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8na1",
@@ -3750,7 +4417,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8na2",
@@ -3774,7 +4446,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8na3",
@@ -3798,7 +4475,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8na4",
@@ -3822,7 +4504,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8na5",
@@ -3846,7 +4533,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8c",
@@ -3870,7 +4561,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ca0",
@@ -3894,7 +4588,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ca1",
@@ -3918,7 +4617,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ca2",
@@ -3942,7 +4646,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ca3",
@@ -3966,7 +4675,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ca4",
@@ -3990,7 +4704,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8ca5",
@@ -4014,7 +4733,11 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8p",
@@ -4038,7 +4761,10 @@
         "strategy": "short"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8pa0",
@@ -4062,7 +4788,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8pa1",
@@ -4086,7 +4817,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8pa2",
@@ -4110,7 +4846,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8pa3",
@@ -4134,7 +4875,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8pa4",
@@ -4158,7 +4904,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8pa5",
@@ -4182,7 +4933,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Possible contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c8p",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3",
@@ -4204,7 +4959,10 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3age0",
@@ -4226,7 +4984,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3age1",
@@ -4248,7 +5011,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3age2",
@@ -4270,7 +5038,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3age3",
@@ -4292,7 +5065,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3age4",
@@ -4314,7 +5092,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3age5",
@@ -4336,7 +5119,11 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3r",
@@ -4362,7 +5149,10 @@
         "reported_rate_per_million": 0.208
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ra0",
@@ -4386,7 +5176,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ra1",
@@ -4410,7 +5205,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ra2",
@@ -4434,7 +5234,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ra3",
@@ -4458,7 +5263,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ra4",
@@ -4482,7 +5292,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ra5",
@@ -4506,7 +5321,11 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3n",
@@ -4532,7 +5351,10 @@
         "reported_rate_per_million": 0.265
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3na0",
@@ -4556,7 +5378,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3na1",
@@ -4580,7 +5407,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3na2",
@@ -4604,7 +5436,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3na3",
@@ -4628,7 +5465,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3na4",
@@ -4652,7 +5494,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3na5",
@@ -4676,7 +5523,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3c",
@@ -4702,7 +5553,10 @@
         "reported_rate_per_million": 0.521
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ca0",
@@ -4726,7 +5580,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ca1",
@@ -4750,7 +5609,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ca2",
@@ -4774,7 +5638,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ca3",
@@ -4798,7 +5667,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ca4",
@@ -4822,7 +5696,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3ca5",
@@ -4846,7 +5725,11 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c3c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9",
@@ -4868,7 +5751,10 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9age0",
@@ -4890,7 +5776,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9age1",
@@ -4912,7 +5803,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9age2",
@@ -4934,7 +5830,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9age3",
@@ -4956,7 +5857,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9age4",
@@ -4978,7 +5884,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9age5",
@@ -5000,7 +5911,11 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9r",
@@ -5026,7 +5941,10 @@
         "reported_rate_per_million": 0
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ra0",
@@ -5050,7 +5968,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ra1",
@@ -5074,7 +5997,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ra2",
@@ -5098,7 +6026,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ra3",
@@ -5122,7 +6055,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ra4",
@@ -5146,7 +6084,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ra5",
@@ -5170,7 +6113,11 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9n",
@@ -5196,7 +6143,10 @@
         "reported_rate_per_million": 0.962
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9na0",
@@ -5220,7 +6170,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9na1",
@@ -5244,7 +6199,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9na2",
@@ -5268,7 +6228,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9na3",
@@ -5292,7 +6257,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9na4",
@@ -5316,7 +6286,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9na5",
@@ -5340,7 +6315,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9c",
@@ -5366,7 +6345,10 @@
         "reported_rate_per_million": 0.526
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ca0",
@@ -5390,7 +6372,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ca1",
@@ -5414,7 +6401,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ca2",
@@ -5438,7 +6430,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ca3",
@@ -5462,7 +6459,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ca4",
@@ -5486,7 +6488,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9ca5",
@@ -5510,7 +6517,11 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c9c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
@@ -5532,7 +6543,10 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10age0",
@@ -5554,7 +6568,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10age1",
@@ -5576,7 +6595,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10age2",
@@ -5598,7 +6622,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10age3",
@@ -5620,7 +6649,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10age4",
@@ -5642,7 +6676,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10age5",
@@ -5664,7 +6703,11 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10age6",
@@ -5686,7 +6729,10 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10r",
@@ -5712,7 +6758,10 @@
         "reported_rate_per_million": 0.087
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ra0",
@@ -5736,7 +6785,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ra1",
@@ -5760,7 +6814,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ra2",
@@ -5784,7 +6843,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ra3",
@@ -5808,7 +6872,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ra4",
@@ -5832,7 +6901,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ra5",
@@ -5856,7 +6930,11 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10n",
@@ -5882,7 +6960,10 @@
         "reported_rate_per_million": 0.309
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10na0",
@@ -5906,7 +6987,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10na1",
@@ -5930,7 +7016,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10na2",
@@ -5954,7 +7045,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10na3",
@@ -5978,7 +7074,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10na4",
@@ -6002,7 +7103,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10na5",
@@ -6026,7 +7132,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10c",
@@ -6052,7 +7162,10 @@
         "reported_rate_per_million": 0.135
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ca0",
@@ -6076,7 +7189,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ca1",
@@ -6100,7 +7218,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ca2",
@@ -6124,7 +7247,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ca3",
@@ -6148,7 +7276,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ca4",
@@ -6172,7 +7305,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ca5",
@@ -6196,7 +7334,11 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10ca6",
@@ -6220,7 +7362,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c10c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11",
@@ -6242,7 +7387,10 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_year",
-      "partition_axis": "country"
+      "partition_axis": "country",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11age0",
@@ -6264,7 +7412,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11age1",
@@ -6286,7 +7439,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11age2",
@@ -6308,7 +7466,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11age3",
@@ -6330,7 +7493,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11age4",
@@ -6352,7 +7520,12 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11age5",
@@ -6374,7 +7547,11 @@
         "strategy": "year"
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11r",
@@ -6400,7 +7577,10 @@
         "reported_rate_per_million": 0
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ra0",
@@ -6424,7 +7604,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ra1",
@@ -6448,7 +7633,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ra2",
@@ -6472,7 +7662,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ra3",
@@ -6496,7 +7691,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ra4",
@@ -6520,7 +7720,12 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ra5",
@@ -6544,7 +7749,11 @@
       "vapp_exposure_class": "recipient",
       "notes": "Recipient",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11r",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11n",
@@ -6570,7 +7779,10 @@
         "reported_rate_per_million": 0.311
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11na0",
@@ -6594,7 +7806,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11na1",
@@ -6618,7 +7835,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11na2",
@@ -6642,7 +7864,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11na3",
@@ -6666,7 +7893,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11na4",
@@ -6690,7 +7922,12 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11na5",
@@ -6714,7 +7951,11 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "No known contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11n",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11c",
@@ -6740,7 +7981,10 @@
         "reported_rate_per_million": 0.645
       },
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11",
-      "partition_axis": "vapp_exposure_class"
+      "partition_axis": "vapp_exposure_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ca0",
@@ -6764,7 +8008,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ca1",
@@ -6788,7 +8037,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ca2",
@@ -6812,7 +8066,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ca3",
@@ -6836,7 +8095,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ca4",
@@ -6860,7 +8124,12 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11ca5",
@@ -6884,7 +8153,11 @@
       "vapp_exposure_class": "contact",
       "notes": "Contact",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_c11c",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_sixr",
@@ -6915,7 +8188,10 @@
         "denominator": "Distributed doses except administered in country 3"
       },
       "vapp_exposure_class": "recipient",
-      "notes": "Recipient"
+      "notes": "Recipient",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_sixcp",
@@ -6946,7 +8222,10 @@
         "denominator": "Distributed doses except administered in country 3"
       },
       "vapp_exposure_class": "community_or_unknown",
-      "notes": "Contact and possible contact"
+      "notes": "Contact and possible contact",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_birth4",
@@ -6975,7 +8254,11 @@
         "risk_per_million_doses": 1.226,
         "vaccine_restriction": "MOPV3"
       },
-      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator."
+      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_birth5",
@@ -7004,7 +8287,11 @@
         "risk_per_million_doses": 0.314,
         "vaccine_restriction": "NA"
       },
-      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator."
+      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_birth7",
@@ -7033,7 +8320,11 @@
         "risk_per_million_doses": 2.931,
         "vaccine_restriction": "MOPV3"
       },
-      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator."
+      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_birth8",
@@ -7062,7 +8353,11 @@
         "risk_per_million_doses": 2.667,
         "vaccine_restriction": "TOPV"
       },
-      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator."
+      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_birth3",
@@ -7091,7 +8386,11 @@
         "risk_per_million_doses": 0.208,
         "vaccine_restriction": "NA"
       },
-      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator."
+      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_birth10",
@@ -7120,7 +8419,11 @@
         "risk_per_million_doses": 0.087,
         "vaccine_restriction": "NA"
       },
-      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator."
+      "notes": "1970–73 birth cohorts. Cases printed, denominator estimated from acceptance. Dose rate uses separate vaccine denominator.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortrlab0",
@@ -7140,7 +8443,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Short campaign, Recipient. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortr",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortrlab1",
@@ -7160,7 +8466,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Short campaign, Recipient. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortr",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortrlab2",
@@ -7180,7 +8489,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Short campaign, Recipient. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortr",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortrlab3",
@@ -7200,7 +8512,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Short campaign, Recipient. 10 multitype with isolation, 2 antibody alone",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortr",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortrlab4",
@@ -7220,7 +8535,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Short campaign, Recipient. Clinical only",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortr",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortclab0",
@@ -7240,7 +8558,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Short campaign, Contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortc",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortclab1",
@@ -7260,7 +8581,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Short campaign, Contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortc",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortclab2",
@@ -7280,7 +8604,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Short campaign, Contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortc",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortclab3",
@@ -7300,7 +8627,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Short campaign, Contact. 3 multitype with isolation",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortc",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortclab4",
@@ -7320,7 +8650,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Short campaign, Contact. Clinical only",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortc",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortplab0",
@@ -7340,7 +8673,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Short campaign, Possible contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortp",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortplab1",
@@ -7360,7 +8696,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Short campaign, Possible contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortp",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortplab2",
@@ -7380,7 +8719,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Short campaign, Possible contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortp",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortplab3",
@@ -7400,7 +8742,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Short campaign, Possible contact. 5 multitype with isolation and antibody, 1 antibody alone",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortp",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortplab4",
@@ -7420,7 +8765,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Short campaign, Possible contact. Clinical only",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortp",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnlab0",
@@ -7440,7 +8788,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Short campaign, No known contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortn",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnlab1",
@@ -7460,7 +8811,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Short campaign, No known contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortn",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnlab2",
@@ -7480,7 +8834,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Short campaign, No known contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortn",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnlab3",
@@ -7500,7 +8857,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Short campaign, No known contact. 4 multitype with isolation and antibody, 1 antibody alone",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortn",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnlab4",
@@ -7520,7 +8880,10 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Short campaign, No known contact. Clinical only",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_shortn",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearrlab0",
@@ -7540,7 +8903,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Year-round, Recipient. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearr",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearrlab1",
@@ -7560,7 +8926,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Year-round, Recipient. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearr",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearrlab2",
@@ -7580,7 +8949,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Year-round, Recipient. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearr",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearrlab3",
@@ -7600,7 +8972,10 @@
       "vapp_exposure_class": "recipient",
       "notes": "Year-round, Recipient. 6 multitype isolations",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearr",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearrlab4",
@@ -7620,7 +8995,9 @@
       "vapp_exposure_class": "recipient",
       "notes": "Year-round, Recipient. Clinical only",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearr",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearclab0",
@@ -7640,7 +9017,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Year-round, Contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearc",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearclab1",
@@ -7660,7 +9040,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Year-round, Contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearc",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearclab2",
@@ -7680,7 +9063,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Year-round, Contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearc",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearclab3",
@@ -7700,7 +9086,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Year-round, Contact. 3 multitype with isolation and antibody, 1 antibody alone",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearc",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearclab4",
@@ -7720,7 +9109,10 @@
       "vapp_exposure_class": "contact",
       "notes": "Year-round, Contact. Clinical only",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearc",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnlab0",
@@ -7740,7 +9132,9 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Year-round, No known contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearn",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnlab1",
@@ -7760,7 +9154,9 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Year-round, No known contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearn",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnlab2",
@@ -7780,7 +9176,9 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Year-round, No known contact. Single type by isolation and/or antibody",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearn",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnlab3",
@@ -7800,7 +9198,9 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Year-round, No known contact. 4 multitype by virology and/or serology",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearn",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnlab4",
@@ -7820,7 +9220,9 @@
       "vapp_exposure_class": "community_or_unknown",
       "notes": "Year-round, No known contact. Clinical only",
       "parent_obs_id": "assaad_1976_who_enquiry_5yr_enquiry_yearn",
-      "partition_axis": "laboratory_evidence"
+      "partition_axis": "laboratory_evidence",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "source_discrepancies": [
@@ -7900,7 +9302,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Recipient, single type, isolation alone."
+      "notes": "Short campaign, Recipient, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortralone2",
@@ -7916,7 +9320,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Recipient, single type, isolation alone."
+      "notes": "Short campaign, Recipient, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortrwith0",
@@ -7932,7 +9338,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Recipient, single type, isolation with matching antibody response."
+      "notes": "Short campaign, Recipient, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortrwith1",
@@ -7948,7 +9356,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Recipient, single type, isolation with matching antibody response."
+      "notes": "Short campaign, Recipient, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortrwith2",
@@ -7964,7 +9374,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Recipient, single type, isolation with matching antibody response."
+      "notes": "Short campaign, Recipient, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortcalone1",
@@ -7980,7 +9392,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Contact, single type, isolation alone."
+      "notes": "Short campaign, Contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortcalone2",
@@ -7996,7 +9410,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Contact, single type, isolation alone."
+      "notes": "Short campaign, Contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortcwith0",
@@ -8012,7 +9428,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Contact, single type, isolation with matching antibody response."
+      "notes": "Short campaign, Contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortcwith1",
@@ -8028,7 +9446,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Contact, single type, isolation with matching antibody response."
+      "notes": "Short campaign, Contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortcwith2",
@@ -8044,7 +9464,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Contact, single type, isolation with matching antibody response."
+      "notes": "Short campaign, Contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortpalone1",
@@ -8060,7 +9482,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Possible contact, single type, isolation alone."
+      "notes": "Short campaign, Possible contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortpalone2",
@@ -8076,7 +9500,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Possible contact, single type, isolation alone."
+      "notes": "Short campaign, Possible contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortpwith0",
@@ -8092,7 +9518,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Possible contact, single type, isolation with matching antibody response."
+      "notes": "Short campaign, Possible contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortpwith1",
@@ -8108,7 +9536,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Possible contact, single type, isolation with matching antibody response."
+      "notes": "Short campaign, Possible contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortpwith2",
@@ -8124,7 +9554,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, Possible contact, single type, isolation with matching antibody response."
+      "notes": "Short campaign, Possible contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnalone0",
@@ -8140,7 +9572,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, No known contact, single type, isolation alone."
+      "notes": "Short campaign, No known contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnalone1",
@@ -8156,7 +9590,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, No known contact, single type, isolation alone."
+      "notes": "Short campaign, No known contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnalone2",
@@ -8172,7 +9608,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, No known contact, single type, isolation alone."
+      "notes": "Short campaign, No known contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnwith0",
@@ -8188,7 +9626,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, No known contact, single type, isolation with matching antibody response."
+      "notes": "Short campaign, No known contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnwith1",
@@ -8204,7 +9644,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, No known contact, single type, isolation with matching antibody response."
+      "notes": "Short campaign, No known contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_shortnwith2",
@@ -8220,7 +9662,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Short campaign, No known contact, single type, isolation with matching antibody response."
+      "notes": "Short campaign, No known contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearralone0",
@@ -8236,7 +9680,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, Recipient, single type, isolation alone."
+      "notes": "Year-round, Recipient, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearralone1",
@@ -8252,7 +9698,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, Recipient, single type, isolation alone."
+      "notes": "Year-round, Recipient, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearralone2",
@@ -8268,7 +9716,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, Recipient, single type, isolation alone."
+      "notes": "Year-round, Recipient, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearcalone0",
@@ -8284,7 +9734,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, Contact, single type, isolation alone."
+      "notes": "Year-round, Contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearcalone1",
@@ -8300,7 +9752,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, Contact, single type, isolation alone."
+      "notes": "Year-round, Contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearcalone2",
@@ -8316,7 +9770,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, Contact, single type, isolation alone."
+      "notes": "Year-round, Contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearcwith1",
@@ -8332,7 +9788,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, Contact, single type, isolation with matching antibody response."
+      "notes": "Year-round, Contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearcwith2",
@@ -8348,7 +9806,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, Contact, single type, isolation with matching antibody response."
+      "notes": "Year-round, Contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnalone0",
@@ -8364,7 +9824,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, No known contact, single type, isolation alone."
+      "notes": "Year-round, No known contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnalone1",
@@ -8380,7 +9842,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, No known contact, single type, isolation alone."
+      "notes": "Year-round, No known contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnalone2",
@@ -8396,7 +9860,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, No known contact, single type, isolation alone."
+      "notes": "Year-round, No known contact, single type, isolation alone.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnwith0",
@@ -8412,7 +9878,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, No known contact, single type, isolation with matching antibody response."
+      "notes": "Year-round, No known contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnwith1",
@@ -8428,7 +9896,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, No known contact, single type, isolation with matching antibody response."
+      "notes": "Year-round, No known contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "assaad_1976_who_enquiry_5yr_enquiry_yearnwith2",
@@ -8444,7 +9914,9 @@
       "specimen_type": "stool_or_throat_clinical",
       "timing_relative_to_outbreak": "acute",
       "sampling_design_note": "Clinical illness investigation. Specimen site and collection day unspecified. No tested denominator.",
-      "notes": "Year-round, No known contact, single type, isolation with matching antibody response."
+      "notes": "Year-round, No known contact, single type, isolation with matching antibody response.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_cofactors_and_ve": [
@@ -8468,7 +9940,9 @@
         }
       },
       "value_provenance": "printed_verbatim",
-      "notes": "Selected categories only. Full printed split in extra."
+      "notes": "Selected categories only. Full printed split in extra.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "assaad_1976_who_enquiry_5yr_enquiry_yearr",
@@ -8490,7 +9964,9 @@
         }
       },
       "value_provenance": "printed_verbatim",
-      "notes": "Selected categories only. Full printed split in extra."
+      "notes": "Selected categories only. Full printed split in extra.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "assaad_1976_who_enquiry_5yr_enquiry_yearc",
@@ -8512,7 +9988,9 @@
         }
       },
       "value_provenance": "printed_verbatim",
-      "notes": "Selected categories only. Full printed split in extra."
+      "notes": "Selected categories only. Full printed split in extra.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "assaad_1976_who_enquiry_5yr_enquiry_yearn",
@@ -8535,7 +10013,9 @@
         }
       },
       "value_provenance": "printed_verbatim",
-      "notes": "Selected categories only. Full printed split in extra."
+      "notes": "Selected categories only. Full printed split in extra.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "assaad_1976_who_enquiry_5yr_enquiry_shortc",
@@ -8557,7 +10037,9 @@
         }
       },
       "value_provenance": "printed_verbatim",
-      "notes": "Selected categories only. Full printed split in extra."
+      "notes": "Selected categories only. Full printed split in extra.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "assaad_1976_who_enquiry_5yr_enquiry_shortp",
@@ -8579,7 +10061,9 @@
         }
       },
       "value_provenance": "printed_verbatim",
-      "notes": "Selected categories only. Full printed split in extra."
+      "notes": "Selected categories only. Full printed split in extra.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "assaad_1976_who_enquiry_5yr_enquiry_shortn",
@@ -8601,7 +10085,9 @@
         }
       },
       "value_provenance": "printed_verbatim",
-      "notes": "Selected categories only. Full printed split in extra."
+      "notes": "Selected categories only. Full printed split in extra.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "animal_and_molecular_phenotypes": [

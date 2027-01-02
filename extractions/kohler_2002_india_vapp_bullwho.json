@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "kohler_2002_india_vapp_bullwho",
   "pdf_sha256": "9a45af1580f9114302a2145cfee164abff443c3014de30faf7e4e8cc9c0536f3",
   "pdf_page_count": 7,
@@ -2241,7 +2241,10 @@
         "two_stools_pct": 90.7,
         "adequate_pair_14d": 6739,
         "adequate_pct": 70.4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_residual",
@@ -2259,7 +2262,10 @@
       "locator": "p. 212",
       "case_share_pct": 43.1,
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_afp",
-      "partition_axis": "follow_up"
+      "partition_axis": "follow_up",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_wild",
@@ -2276,7 +2282,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 212",
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_residual",
-      "partition_axis": "wild_isolate"
+      "partition_axis": "wild_isolate",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_candidate",
@@ -2297,7 +2306,10 @@
         "excluded_unknown_doses": 3
       },
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_residual",
-      "partition_axis": "vaccine_isolate"
+      "partition_axis": "vaccine_isolate",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_all",
@@ -2336,7 +2348,9 @@
         "median_age_years": 2,
         "median_doses": 4
       },
-      "denominator_value": 733400000
+      "denominator_value": 733400000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_all_under5",
@@ -2355,7 +2369,12 @@
       "age_min_yr": 0,
       "age_max_yr": 4,
       "case_share_pct": 87.3,
-      "notes": "all VAPP"
+      "notes": "all VAPP",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_recipient",
@@ -2396,7 +2415,9 @@
       },
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_all",
       "partition_axis": "vapp_exposure_class",
-      "denominator_value": 733400000
+      "denominator_value": 733400000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_recipient_under5",
@@ -2415,7 +2436,12 @@
       "age_min_yr": 0,
       "age_max_yr": 4,
       "case_share_pct": 93.3,
-      "notes": "recipient VAPP"
+      "notes": "recipient VAPP",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_nonrecipient",
@@ -2453,7 +2479,10 @@
         "dose_count_known": 113
       },
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_all",
-      "partition_axis": "exposure_x_dose"
+      "partition_axis": "exposure_x_dose",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_nonrecipient_under5",
@@ -2472,7 +2501,12 @@
       "age_min_yr": 0,
       "age_max_yr": 4,
       "case_share_pct": 84.3,
-      "notes": "nonrecipient VAPP"
+      "notes": "nonrecipient VAPP",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_first",
@@ -2499,7 +2533,9 @@
       },
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_all",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 25000000
+      "denominator_value": 25000000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_subsequent",
@@ -2526,7 +2562,9 @@
       },
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_all",
       "partition_axis": "exposure_x_dose",
-      "denominator_value": 708400000
+      "denominator_value": 708400000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_dose_1",
@@ -2545,7 +2583,10 @@
       "dose_stratum": "1",
       "case_share_pct": 15,
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_recipient",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_dose_2",
@@ -2564,7 +2605,10 @@
       "dose_stratum": "2",
       "case_share_pct": 6.7,
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_recipient",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_dose_3",
@@ -2583,7 +2627,10 @@
       "dose_stratum": "3",
       "case_share_pct": 25,
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_recipient",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_dose_4_plus",
@@ -2602,7 +2649,10 @@
       "dose_stratum": "4_plus",
       "case_share_pct": 53.3,
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_recipient",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "kohler_2002_india_vapp_bullwho_known",
@@ -2625,7 +2675,10 @@
       "notes": "181 minus 21 unclear histories.",
       "parent_obs_id": "kohler_2002_india_vapp_bullwho_all",
       "partition_axis": "history",
-      "denominator_value": 733400000
+      "denominator_value": 733400000,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -2642,7 +2695,9 @@
       "n_positive": 271,
       "is_primary_extract": "TRUE",
       "locator": "p. 212",
-      "sampling_design_note": "Vaccine-related isolates after wild exclusion, before OPV history exclusions"
+      "sampling_design_note": "Vaccine-related isolates after wild exclusion, before OPV history exclusions",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_wild",
@@ -2657,7 +2712,9 @@
       "n_positive": 952,
       "is_primary_extract": "TRUE",
       "locator": "p. 212",
-      "sampling_design_note": "Wild isolate in at least one stool, excluded from VAPP"
+      "sampling_design_note": "Wild isolate in at least one stool, excluded from VAPP",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_all_any_PV",
@@ -2676,7 +2733,9 @@
       "extra": {
         "case_group_n": 181,
         "classification": "Any vaccine isolate"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_all_PV1",
@@ -2697,7 +2756,9 @@
         "classification": "Single type"
       },
       "reported_pct": 32.6,
-      "n_tested": 181
+      "n_tested": 181,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_all_PV2",
@@ -2718,7 +2779,9 @@
         "classification": "Single type"
       },
       "reported_pct": 21.5,
-      "n_tested": 181
+      "n_tested": 181,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_all_PV3",
@@ -2739,7 +2802,9 @@
         "classification": "Single type"
       },
       "reported_pct": 33.1,
-      "n_tested": 181
+      "n_tested": 181,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_all_mixed_PV",
@@ -2764,7 +2829,9 @@
         "pv123": 2
       },
       "reported_pct": 12.7,
-      "n_tested": 181
+      "n_tested": 181,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_recipient_any_PV",
@@ -2783,7 +2850,9 @@
       "extra": {
         "case_group_n": 60,
         "classification": "Any vaccine isolate"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_recipient_PV1",
@@ -2804,7 +2873,9 @@
         "classification": "Single type"
       },
       "reported_pct": 31.7,
-      "n_tested": 60
+      "n_tested": 60,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_recipient_PV2",
@@ -2825,7 +2896,9 @@
         "classification": "Single type"
       },
       "reported_pct": 15.0,
-      "n_tested": 60
+      "n_tested": 60,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_recipient_PV3",
@@ -2846,7 +2919,9 @@
         "classification": "Single type"
       },
       "reported_pct": 41.7,
-      "n_tested": 60
+      "n_tested": 60,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_recipient_mixed_PV",
@@ -2871,7 +2946,9 @@
         "pv123": 0
       },
       "reported_pct": 11.7,
-      "n_tested": 60
+      "n_tested": 60,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_nonrecipient_any_PV",
@@ -2890,7 +2967,9 @@
       "extra": {
         "case_group_n": 121,
         "classification": "Any vaccine isolate"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_nonrecipient_PV1",
@@ -2911,7 +2990,9 @@
         "classification": "Single type"
       },
       "reported_pct": 33.1,
-      "n_tested": 121
+      "n_tested": 121,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_nonrecipient_PV2",
@@ -2932,7 +3013,9 @@
         "classification": "Single type"
       },
       "reported_pct": 24.8,
-      "n_tested": 121
+      "n_tested": 121,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_nonrecipient_PV3",
@@ -2953,7 +3036,9 @@
         "classification": "Single type"
       },
       "reported_pct": 28.9,
-      "n_tested": 121
+      "n_tested": 121,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "kohler_2002_india_vapp_bullwho_v_nonrecipient_mixed_PV",
@@ -2978,7 +3063,9 @@
         "pv123": 2
       },
       "reported_pct": 13.2,
-      "n_tested": 121
+      "n_tested": 121,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_cofactors_and_ve": [
@@ -2994,7 +3081,9 @@
       "contrast_design": "case_only_split",
       "cases_exposed": 9,
       "cases_unexposed": 51,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "kohler_2002_india_vapp_bullwho_cof_class",
@@ -3015,7 +3104,9 @@
         "p_asymmetric": 0.83,
         "p_fever": 0.84,
         "p_under_five": 0.14
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [

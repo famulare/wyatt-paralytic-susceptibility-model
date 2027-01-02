@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "roure_1991_france_beh_surv",
   "pdf_sha256": "8c11c9b0c79c8e63ab39684e614da893a055353044e73f65a36625d1f25373f7",
   "pdf_page_count": 3,
@@ -119,7 +119,10 @@
           "roure_1989_france_beh",
           "celers_1986_france_beh"
         ]
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "setting_id": "roure_1991_france_beh_surv_s1",
@@ -144,7 +147,9 @@
           "celers_1986_france_beh"
         ]
       },
-      "dose_stratum": "never vaccinated"
+      "dose_stratum": "never vaccinated",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "roure_1991_france_beh_surv_s1",
@@ -169,7 +174,9 @@
           "celers_1986_france_beh"
         ]
       },
-      "dose_stratum": "partly vaccinated"
+      "dose_stratum": "partly vaccinated",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "roure_1991_france_beh_surv_s1",
@@ -194,7 +201,11 @@
           "celers_1986_france_beh"
         ]
       },
-      "case_share_pct": 65
+      "case_share_pct": 65,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5
     },
     {
       "setting_id": "roure_1991_france_beh_surv_s1",
@@ -220,7 +231,10 @@
         ],
         "rate_per_million_opv_distributed": 0.3
       },
-      "vapp_exposure_class": "community_or_unknown"
+      "vapp_exposure_class": "community_or_unknown",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "setting_id": "roure_1991_france_beh_surv_s1",
@@ -246,7 +260,9 @@
           "roure_1989_france_beh",
           "celers_1986_france_beh"
         ]
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "roure_1991_france_beh_surv_s1",
@@ -268,7 +284,9 @@
       "partition_axis": "NA",
       "extra": {
         "parent_obs_id_ref": "roure_1991_france_beh_surv_obs1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "roure_1991_france_beh_surv_s1",
@@ -290,7 +308,9 @@
       "partition_axis": "NA",
       "extra": {
         "parent_obs_id_ref": "roure_1991_france_beh_surv_obs1"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "case_line_lists": [
@@ -309,7 +329,10 @@
       "is_primary_extract": "TRUE",
       "extra": {
         "year": 1989
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.58333
     },
     {
       "case_id": "roure_1991_france_beh_surv_c2",
@@ -326,7 +349,10 @@
       "is_primary_extract": "TRUE",
       "extra": {
         "year": 1989
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 52
     }
   ],
   "virological_surveillance_and_shedding": [

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "NL_ConynVanSpaendonck1993_IB_1992_93",
   "pdf_sha256": "2a43dd3ec3527d24fe972af6c1a9f52918161f076e78b4a6ef7038d154578a43",
   "pdf_page_count": 36,
@@ -460,7 +460,10 @@
       },
       "deaths_n": 2,
       "dose_stratum": "Reported unvaccinated for PV3",
-      "notes": "Early cutoff. Later Lancet reconstruction includes three more cases."
+      "notes": "Early cutoff. Later Lancet reconstruction includes three more cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_clinical_only",
@@ -481,7 +484,10 @@
       "extra": {
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "clinical_only"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_igm_only",
@@ -502,7 +508,10 @@
       "extra": {
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "igm_only"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_culture",
@@ -523,7 +532,10 @@
       "extra": {
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "culture"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age0_male",
@@ -546,7 +558,12 @@
         "stratum": "age0_male"
       },
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age0_female",
@@ -569,7 +586,12 @@
         "stratum": "age0_female"
       },
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age0_all",
@@ -592,7 +614,12 @@
         "stratum": "age0_all"
       },
       "age_min_yr": 0,
-      "age_max_yr": 1
+      "age_max_yr": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age1_male",
@@ -615,7 +642,12 @@
         "stratum": "age1_male"
       },
       "age_min_yr": 1,
-      "age_max_yr": 4
+      "age_max_yr": 4,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age1_female",
@@ -638,7 +670,12 @@
         "stratum": "age1_female"
       },
       "age_min_yr": 1,
-      "age_max_yr": 4
+      "age_max_yr": 4,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age1_all",
@@ -661,7 +698,12 @@
         "stratum": "age1_all"
       },
       "age_min_yr": 1,
-      "age_max_yr": 4
+      "age_max_yr": 4,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age2_male",
@@ -684,7 +726,12 @@
         "stratum": "age2_male"
       },
       "age_min_yr": 5,
-      "age_max_yr": 9
+      "age_max_yr": 9,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age2_female",
@@ -707,7 +754,12 @@
         "stratum": "age2_female"
       },
       "age_min_yr": 5,
-      "age_max_yr": 9
+      "age_max_yr": 9,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age2_all",
@@ -730,7 +782,12 @@
         "stratum": "age2_all"
       },
       "age_min_yr": 5,
-      "age_max_yr": 9
+      "age_max_yr": 9,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age3_male",
@@ -753,7 +810,12 @@
         "stratum": "age3_male"
       },
       "age_min_yr": 10,
-      "age_max_yr": 14
+      "age_max_yr": 14,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age3_female",
@@ -776,7 +838,12 @@
         "stratum": "age3_female"
       },
       "age_min_yr": 10,
-      "age_max_yr": 14
+      "age_max_yr": 14,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age3_all",
@@ -799,7 +866,12 @@
         "stratum": "age3_all"
       },
       "age_min_yr": 10,
-      "age_max_yr": 14
+      "age_max_yr": 14,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age4_male",
@@ -822,7 +894,12 @@
         "stratum": "age4_male"
       },
       "age_min_yr": 15,
-      "age_max_yr": 19
+      "age_max_yr": 19,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age4_female",
@@ -845,7 +922,12 @@
         "stratum": "age4_female"
       },
       "age_min_yr": 15,
-      "age_max_yr": 19
+      "age_max_yr": 19,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age4_all",
@@ -868,7 +950,12 @@
         "stratum": "age4_all"
       },
       "age_min_yr": 15,
-      "age_max_yr": 19
+      "age_max_yr": 19,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age5_male",
@@ -891,7 +978,12 @@
         "stratum": "age5_male"
       },
       "age_min_yr": 20,
-      "age_max_yr": 24
+      "age_max_yr": 24,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age5_female",
@@ -914,7 +1006,12 @@
         "stratum": "age5_female"
       },
       "age_min_yr": 20,
-      "age_max_yr": 24
+      "age_max_yr": 24,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age5_all",
@@ -937,7 +1034,12 @@
         "stratum": "age5_all"
       },
       "age_min_yr": 20,
-      "age_max_yr": 24
+      "age_max_yr": 24,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age6_male",
@@ -960,7 +1062,12 @@
         "stratum": "age6_male"
       },
       "age_min_yr": 25,
-      "age_max_yr": 29
+      "age_max_yr": 29,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age6_female",
@@ -983,7 +1090,12 @@
         "stratum": "age6_female"
       },
       "age_min_yr": 25,
-      "age_max_yr": 29
+      "age_max_yr": 29,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age6_all",
@@ -1006,7 +1118,12 @@
         "stratum": "age6_all"
       },
       "age_min_yr": 25,
-      "age_max_yr": 29
+      "age_max_yr": 29,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age7_male",
@@ -1029,7 +1146,12 @@
         "stratum": "age7_male"
       },
       "age_min_yr": 30,
-      "age_max_yr": 34
+      "age_max_yr": 34,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age7_female",
@@ -1052,7 +1174,12 @@
         "stratum": "age7_female"
       },
       "age_min_yr": 30,
-      "age_max_yr": 34
+      "age_max_yr": 34,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age7_all",
@@ -1075,7 +1202,12 @@
         "stratum": "age7_all"
       },
       "age_min_yr": 30,
-      "age_max_yr": 34
+      "age_max_yr": 34,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age8_male",
@@ -1098,7 +1230,12 @@
         "stratum": "age8_male"
       },
       "age_min_yr": 35,
-      "age_max_yr": 39
+      "age_max_yr": 39,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age8_female",
@@ -1121,7 +1258,12 @@
         "stratum": "age8_female"
       },
       "age_min_yr": 35,
-      "age_max_yr": 39
+      "age_max_yr": 39,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age8_all",
@@ -1144,7 +1286,12 @@
         "stratum": "age8_all"
       },
       "age_min_yr": 35,
-      "age_max_yr": 39
+      "age_max_yr": 39,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age9_male",
@@ -1167,7 +1314,11 @@
         "stratum": "age9_male"
       },
       "age_min_yr": 40,
-      "age_max_yr": 61
+      "age_max_yr": 61,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_age9_female",
@@ -1213,7 +1364,11 @@
         "stratum": "age9_all"
       },
       "age_min_yr": 40,
-      "age_max_yr": 61
+      "age_max_yr": 61,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_male",
@@ -1234,7 +1389,10 @@
       "extra": {
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "male"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_female",
@@ -1255,7 +1413,10 @@
       "extra": {
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "female"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_paralysis",
@@ -1277,7 +1438,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "paralysis"
       },
-      "notes": "Exclusive printed category: paralysis"
+      "notes": "Exclusive printed category: paralysis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_ventilated",
@@ -1299,7 +1463,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "ventilated"
       },
-      "notes": "Exclusive printed category: ventilated"
+      "notes": "Exclusive printed category: ventilated",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_bulbar",
@@ -1321,7 +1488,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "bulbar"
       },
-      "notes": "Exclusive printed category: bulbar"
+      "notes": "Exclusive printed category: bulbar",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_meningitis",
@@ -1343,7 +1513,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "meningitis"
       },
-      "notes": "Exclusive printed category: meningitis"
+      "notes": "Exclusive printed category: meningitis",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_flevoland",
@@ -1365,7 +1538,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "flevoland"
       },
-      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications."
+      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_overijssel",
@@ -1387,7 +1563,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "overijssel"
       },
-      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications."
+      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_gelderland",
@@ -1409,7 +1588,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "gelderland"
       },
-      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications."
+      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_utrecht",
@@ -1431,7 +1613,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "utrecht"
       },
-      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications."
+      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_zuid_holland",
@@ -1453,7 +1638,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "zuid_holland"
       },
-      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications."
+      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_noord_brabant",
@@ -1475,7 +1663,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "noord_brabant"
       },
-      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications."
+      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_zeeland",
@@ -1497,7 +1688,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "zeeland"
       },
-      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications."
+      "notes": "Printed map label. Province inferred from marker position. Only canonical partition of early notifications.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "ib93_opheusden",
@@ -1521,7 +1715,10 @@
       },
       "obs_year_start": 1992,
       "obs_year_end": 1992,
-      "notes": "Opheusden, second half November. Within early series."
+      "notes": "Opheusden, second half November. Within early series.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ib93_veenendaal",
@@ -1543,7 +1740,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "veenendaal"
       },
-      "notes": "Veenendaal during environmental sampling. Overlaps province counts."
+      "notes": "Veenendaal during environmental sampling. Overlaps province counts.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ib93_dodewaard",
@@ -1565,7 +1765,10 @@
         "superseded_or_overlap_with": "oostvogel_1994_netherlands_lancet",
         "stratum": "dodewaard"
       },
-      "notes": "Dodewaard during environmental sampling. Overlaps province counts."
+      "notes": "Dodewaard during environmental sampling. Overlaps province counts.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ib93_ghi_25_28",
@@ -1589,7 +1792,9 @@
       },
       "obs_year_start": 1993,
       "obs_year_end": 1993,
-      "notes": "GHI acute anterior poliomyelitis notifications, 25_28. Dashes read as zero. Cumulative column may differ from epidemic curve. Type unspecified."
+      "notes": "GHI acute anterior poliomyelitis notifications, 25_28. Dashes read as zero. Cumulative column may differ from epidemic curve. Type unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ib93_ghi_29_32",
@@ -1613,7 +1818,9 @@
       },
       "obs_year_start": 1993,
       "obs_year_end": 1993,
-      "notes": "GHI acute anterior poliomyelitis notifications, 29_32. Dashes read as zero. Cumulative column may differ from epidemic curve. Type unspecified."
+      "notes": "GHI acute anterior poliomyelitis notifications, 29_32. Dashes read as zero. Cumulative column may differ from epidemic curve. Type unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ib93_ghi_33_36",
@@ -1637,7 +1844,9 @@
       },
       "obs_year_start": 1993,
       "obs_year_end": 1993,
-      "notes": "GHI acute anterior poliomyelitis notifications, 33_36. Dashes read as zero. Cumulative column may differ from epidemic curve. Type unspecified."
+      "notes": "GHI acute anterior poliomyelitis notifications, 33_36. Dashes read as zero. Cumulative column may differ from epidemic curve. Type unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ib93_ghi_cumulative_36",
@@ -1661,7 +1870,10 @@
       },
       "obs_year_start": 1993,
       "obs_year_end": 1993,
-      "notes": "GHI acute anterior poliomyelitis notifications, cumulative_36. Dashes read as zero. Cumulative column may differ from epidemic curve. Type unspecified."
+      "notes": "GHI acute anterior poliomyelitis notifications, cumulative_36. Dashes read as zero. Cumulative column may differ from epidemic curve. Type unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_serology": [
@@ -1679,7 +1891,9 @@
       "locator": "p.200 T1",
       "n_event": 5,
       "assay_method": "PV3 IgM",
-      "sampling_design_note": "Diagnostic classification, not overall positivity."
+      "sampling_design_note": "Diagnostic classification, not overall positivity.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "sero_id": "ib93_index_patient",
@@ -1715,7 +1929,9 @@
       "assay_method": "PV3 IgM",
       "sampling_design_note": "Individual diagnosis",
       "obs_year_start": 1992,
-      "obs_year_end": 1992
+      "obs_year_end": 1992,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "sero_id": "ib93_prior_pv1",
@@ -4585,7 +4801,10 @@
       "age_yr": 14,
       "vaccine_history": "One monovalent OPV1 dose at 2 months in 1978",
       "notes": "Bilateral leg paralysis reported 17 September 1992. Serum and CSF PV3 IgM positive by 20 September.",
-      "person_cluster_id": "nl_1992_streefkerk_index_14m"
+      "person_cluster_id": "nl_1992_streefkerk_index_14m",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 14
     },
     {
       "case_id": "ib93_old40",
@@ -4596,7 +4815,10 @@
       "clinical_endpoint": "combined_clinical",
       "is_primary_extract": "TRUE",
       "locator": "p.200 T2 footnote",
-      "age_yr": 40
+      "age_yr": 40,
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 40
     },
     {
       "case_id": "ib93_old56",
@@ -4607,7 +4829,10 @@
       "clinical_endpoint": "combined_clinical",
       "is_primary_extract": "TRUE",
       "locator": "p.200 T2 footnote",
-      "age_yr": 56
+      "age_yr": 56,
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 56
     },
     {
       "case_id": "ib93_old61",
@@ -4620,7 +4845,10 @@
       "locator": "pp.200,202",
       "age_yr": 61,
       "notes": "Sole exception to religious refusal group, already hospitalized for unrelated reasons. Source of infection unresolved.",
-      "person_cluster_id": "nl_1992_fatal_nonobjector_61m"
+      "person_cluster_id": "nl_1992_fatal_nonobjector_61m",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 61
     },
     {
       "case_id": "ib93_second",
@@ -4632,7 +4860,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p.224",
       "notes": "Reported one week after index, PV3 IgM positive within 24 hours.",
-      "person_cluster_id": "nl_1992_second_case_23yr"
+      "person_cluster_id": "nl_1992_second_case_23yr",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [

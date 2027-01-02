@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jorba_2016_mmwr_ukraine_cvdpv1",
   "pdf_sha256": "ceae23cf22942a1978bd7e36f93d677c9ae76c8752bf4c677879d73e4e69c3a2",
   "pdf_page_count": 7,
@@ -380,7 +380,10 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table (j.pp.764-765)",
-      "notes": "Global cVDPV AFP cases Jan 2015-May 2016: 23 cVDPV1 (66%) + 12 cVDPV2 (34%). Non-canonical global surveillance aggregation."
+      "notes": "Global cVDPV AFP cases Jan 2015-May 2016: 23 cVDPV1 (66%) + 12 cVDPV2 (34%). Non-canonical global surveillance aggregation.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "j16_cvdpv_guinea",
@@ -409,7 +412,11 @@
         "est_duration": "2.7 yrs",
         "last_date": "2015-12-26"
       },
-      "notes": "Guinea 2014-15 outbreak (first case onset Aug 2014); 7 cases in 2015."
+      "notes": "Guinea 2014-15 outbreak (first case onset Aug 2014); 7 cases in 2015.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15
     },
     {
       "obs_id": "j16_cvdpv_laos",
@@ -438,7 +445,9 @@
         "est_duration": "3.5 yrs",
         "last_date": "2016-01-11"
       },
-      "notes": "Laos: 8 cVDPV1 in 2015 + 3 in 2016 across 3 adjacent provinces."
+      "notes": "Laos: 8 cVDPV1 in 2015 + 3 in 2016 across 3 adjacent provinces.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "j16_cvdpv_madagascar",
@@ -465,7 +474,9 @@
         "est_duration": "3 yrs",
         "last_date": "2015-09-02"
       },
-      "notes": "Madagascar: 10 AFP cases and 11 community-surveillance contact isolates in 2015."
+      "notes": "Madagascar: 10 AFP cases and 11 community-surveillance contact isolates in 2015.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "j16_cvdpv_burma",
@@ -492,7 +503,9 @@
         "est_duration": "1.5 yrs",
         "last_date": "2015-10-05"
       },
-      "notes": "Burma (Myanmar), Rakhine province; Apr and Oct 2015."
+      "notes": "Burma (Myanmar), Rakhine province; Apr and Oct 2015.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "j16_cvdpv_nigeria_2014_15",
@@ -519,7 +532,9 @@
         "est_duration": "~1 yr",
         "last_date": "2015-05-28"
       },
-      "notes": "Nigeria 2014-15 outbreak lineage (1 AFP + 1 Kaduna sewage isolate)."
+      "notes": "Nigeria 2014-15 outbreak lineage (1 AFP + 1 Kaduna sewage isolate).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "j16_cvdpv_pakistan",
@@ -546,7 +561,10 @@
         "est_duration": "~2 yrs",
         "last_date": "2015-03-28"
       },
-      "notes": "Pakistan: 2 AFP cases (FATA and KP, onset Feb 2015, 0.7% VP1) + 15 environmental samples (14 Sindh, 1 Baluchistan)."
+      "notes": "Pakistan: 2 AFP cases (FATA and KP, onset Feb 2015, 0.7% VP1) + 15 environmental samples (14 Sindh, 1 Baluchistan).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "j16_cvdpv_ukraine_overlap",
@@ -594,7 +612,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table (j.pp.765-766)",
-      "notes": "Sum of Table AFP iVDPV cases: Algeria 1, China 2, Egypt 1, Nigeria 1, India 2, Iran 1, Iraq 2, Turkey 1 (all PV2). Excludes 11 non-AFP PID persons (incl. 2 PV3 and UK chronic >29 yr)."
+      "notes": "Sum of Table AFP iVDPV cases: Algeria 1, China 2, Egypt 1, Nigeria 1, India 2, Iran 1, Iraq 2, Turkey 1 (all PV2). Excludes 11 non-AFP PID persons (incl. 2 PV3 and UK chronic >29 yr).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "j16_avdpv_afp_total",
@@ -613,7 +634,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table (j.pp.765-766)",
-      "notes": "Sum of Table AFP aVDPV cases: Algeria 1 (PV3), Chad 1 (PV2), DRC 4 (PV2), Ethiopia 1 (PV2), India 1 (PV2), Iraq 1 (PV2), Madagascar 1 (PV1), Nigeria 2016 1 (PV2), Pakistan 2 (PV2), South Sudan 1 (PV2), Syria 1 (PV2)."
+      "notes": "Sum of Table AFP aVDPV cases: Algeria 1 (PV3), Chad 1 (PV2), DRC 4 (PV2), Ethiopia 1 (PV2), India 1 (PV2), Iraq 1 (PV2), Madagascar 1 (PV1), Nigeria 2016 1 (PV2), Pakistan 2 (PV2), South Sudan 1 (PV2), Syria 1 (PV2).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "j16_cvdpv_2006_2016_cum",
@@ -736,7 +760,10 @@
       "pid_or_cofactor": "PID",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table (j.pp.765-766)",
-      "notes": "Paralysis onset Dec 2015 (Table last date Dec 9, 2015)."
+      "notes": "Paralysis onset Dec 2015 (Table last date Dec 9, 2015).",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.92
     },
     {
       "case_id": "j16_ivdpv_iran_2015_afp",
@@ -753,7 +780,10 @@
       "pid_or_cofactor": "SCID",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table (j.pp.765-766)",
-      "notes": "AFP Sep 2015; last positive sample Feb 2016 (Table Feb 7, 2016)."
+      "notes": "AFP Sep 2015; last positive sample Feb 2016 (Table Feb 7, 2016).",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5
     },
     {
       "case_id": "j16_ivdpv_iraq_2015_afp",
@@ -770,7 +800,10 @@
       "pid_or_cofactor": "PID",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table (j.pp.765-766)",
-      "notes": "Detected Jul 2015 (Table Jul 23, 2015); subsequently died."
+      "notes": "Detected Jul 2015 (Table Jul 23, 2015); subsequently died.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.67
     },
     {
       "case_id": "j16_ivdpv_oman_2015",
@@ -787,7 +820,10 @@
       "pid_or_cofactor": "MHC class II deficiency",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table (j.pp.765-766)",
-      "notes": "Last date Nov 30, 2015."
+      "notes": "Last date Nov 30, 2015.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75
     },
     {
       "case_id": "j16_ivdpv_wbg_2015",
@@ -804,7 +840,10 @@
       "pid_or_cofactor": "SCID",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-4,Table (j.pp.765-766)",
-      "notes": "Detected Oct 2015; last date May 3, 2016."
+      "notes": "Detected Oct 2015; last date May 3, 2016.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.42
     }
   ],
   "animal_and_molecular_phenotypes": [

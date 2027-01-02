@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fail-closed validator for a single per-paper extraction JSON and optional
-local transcript cache (Polio Phenotype Atlas v2.5).
+local transcript cache (Polio Phenotype Atlas v3.0).
 
 Reuses validation primitives from scripts/build_atlas.py so subagent pre-checks
 match the full compiler identically without rebuilding CSVs or SQLite.
@@ -256,6 +256,8 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool, re
                 oys, oye = ba.parse_float(r.get("obs_year_start", "NA")), ba.parse_float(r.get("obs_year_end", "NA"))
                 if oys is not None and oye is not None and oys > oye:
                     errors.append(f"{ctx}: obs_year_start ({int(oys)}) > obs_year_end ({int(oye)})")
+            if tname in ba.AGE_SUPPORT_TABLES:
+                ba.validate_age_support(errors, ctx, r)
             if tname == "human_clinical_rates":
                 if r["parent_obs_id"] != "NA" and r["partition_axis"] == "NA":
                     errors.append(f"{ctx}.partition_axis: required (not 'NA') when parent_obs_id is set ({r['parent_obs_id']!r})")
@@ -310,6 +312,18 @@ def check_one(json_path: str, pdf_path: str | None, require_transcript: bool, re
                 if nl is not None and nt is not None and nl > nt:
                     errors.append(f"{ctx}: n_lesions ({nl}) > n_tested ({nt})")
             elif tname == "digitized_figure_points":
+                ba.validate_heatmap_row(errors, ctx, r)
+                linked = r.get("linked_obs_id", "NA")
+                if linked != "NA":
+                    target = rows_by_pk["human_clinical_rates"].get(linked)
+                    if target is None:
+                        errors.append(f"{ctx}.linked_obs_id: {linked!r} not found in this file's human_clinical_rates")
+                    else:
+                        for sc in ("setting_id", "evidence_unit_id"):
+                            if target[sc] != r[sc]:
+                                errors.append(
+                                    f"{ctx}.linked_obs_id: target {linked!r} {sc}={target[sc]!r} != {r[sc]!r}"
+                                )
                 yv = ba.parse_float(r["y_value"])
                 yl = ba.parse_float(r["y_lower"])
                 yu = ba.parse_float(r["y_upper"])

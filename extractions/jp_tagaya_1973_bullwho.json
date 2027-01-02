@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jp_tagaya_1973_bullwho",
   "pdf_sha256": "b1d05dc3db614cf0824e2b1df4d4796907d065e233f95e538c16b718779baa38",
   "pdf_page_count": 8,
@@ -1588,7 +1588,10 @@
       "row_granularity": "marginal_total",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
-      "notes": "A"
+      "notes": "A",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_2",
@@ -1605,7 +1608,10 @@
       "value_provenance": "printed_verbatim",
       "dose_stratum": "within 30 days of OPV",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_1",
-      "partition_axis": "vaccination_timing"
+      "partition_axis": "vaccination_timing",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_3",
@@ -1622,7 +1628,10 @@
       "value_provenance": "printed_verbatim",
       "dose_stratum": "more than 30 days after OPV",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_1",
-      "partition_axis": "vaccination_timing"
+      "partition_axis": "vaccination_timing",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_4",
@@ -1639,7 +1648,10 @@
       "value_provenance": "printed_verbatim",
       "dose_stratum": "unvaccinated",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_1",
-      "partition_axis": "vaccination_timing"
+      "partition_axis": "vaccination_timing",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_5",
@@ -1654,7 +1666,10 @@
       "row_granularity": "marginal_total",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
-      "notes": "Other CNS"
+      "notes": "Other CNS",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_6",
@@ -1669,7 +1684,10 @@
       "row_granularity": "marginal_total",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
-      "notes": "Minor"
+      "notes": "Minor",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_7",
@@ -1686,7 +1704,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV1",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_1",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_8",
@@ -1703,7 +1724,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV1",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_5",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_9",
@@ -1720,7 +1744,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV1",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_6",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_10",
@@ -1737,7 +1764,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV2",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_1",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_11",
@@ -1754,7 +1784,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV2",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_5",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_12",
@@ -1771,7 +1804,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV2",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_6",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_13",
@@ -1788,7 +1824,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV3",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_1",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_14",
@@ -1805,7 +1844,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV3",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_5",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_15",
@@ -1822,7 +1864,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV3",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_6",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_16",
@@ -1839,7 +1884,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV2+PV3",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_1",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_17",
@@ -1856,7 +1904,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV2+PV3",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_5",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "jp_tagaya_1973_bullwho_obs_18",
@@ -1873,7 +1924,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "PV2+PV3",
       "parent_obs_id": "jp_tagaya_1973_bullwho_obs_6",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "animal_and_molecular_phenotypes": [
@@ -2143,7 +2197,10 @@
       "isolated_serotype": "PV1",
       "vaccine_history": "yes,4m",
       "marker_or_seq_summary": "Nonvaccine-like by both tests",
-      "notes": "meningitis specimen July 1965. B denotes atypical paralysis. Interval to collection."
+      "notes": "meningitis specimen July 1965. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_3",
@@ -2158,7 +2215,10 @@
       "isolated_serotype": "PV1",
       "vaccine_history": "yes,55d",
       "marker_or_seq_summary": "Nonvaccine-like by both tests",
-      "notes": "fever specimen July 1965. B denotes atypical paralysis. Interval to collection."
+      "notes": "fever specimen July 1965. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_4",
@@ -2173,7 +2233,10 @@
       "isolated_serotype": "PV1",
       "vaccine_history": "unknown",
       "marker_or_seq_summary": "Nonvaccine-like by both tests",
-      "notes": "fever specimen Sept 1967. B denotes atypical paralysis. Interval to collection."
+      "notes": "fever specimen Sept 1967. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_5",
@@ -2188,7 +2251,10 @@
       "isolated_serotype": "PV1",
       "vaccine_history": "unknown",
       "marker_or_seq_summary": "Nonvaccine-like by both tests",
-      "notes": "fever specimen Sept 1967. B denotes atypical paralysis. Interval to collection."
+      "notes": "fever specimen Sept 1967. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_6",
@@ -2203,7 +2269,10 @@
       "isolated_serotype": "PV1",
       "vaccine_history": "yes,>1.5y",
       "marker_or_seq_summary": "Nonvaccine-like by both tests",
-      "notes": "paralysis_B specimen Oct 1967. B denotes atypical paralysis. Interval to collection."
+      "notes": "paralysis_B specimen Oct 1967. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_7",
@@ -2219,7 +2288,10 @@
       "vaccine_history": "no",
       "marker_or_seq_summary": "Nonvaccine-like by both tests",
       "notes": "paralysis_A specimen March 1968. B denotes atypical paralysis. Interval to collection.",
-      "person_cluster_id": "jp_sapporo_1968_pv1_unvacc"
+      "person_cluster_id": "jp_sapporo_1968_pv1_unvacc",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_8",
@@ -2234,7 +2306,10 @@
       "isolated_serotype": "PV3",
       "vaccine_history": "yes,3d",
       "marker_or_seq_summary": "Nonvaccine-like by both tests",
-      "notes": "paralysis_B specimen May 1962. B denotes atypical paralysis. Interval to collection."
+      "notes": "paralysis_B specimen May 1962. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_9",
@@ -2249,7 +2324,10 @@
       "isolated_serotype": "PV3",
       "vaccine_history": "yes,6m",
       "marker_or_seq_summary": "Nonvaccine-like by both tests",
-      "notes": "myalgia_epidemica specimen Feb 1963. B denotes atypical paralysis. Interval to collection."
+      "notes": "myalgia_epidemica specimen Feb 1963. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_10",
@@ -2264,7 +2342,10 @@
       "isolated_serotype": "PV2",
       "vaccine_history": "yes,>1y",
       "marker_or_seq_summary": "Nonvaccine-like by one test",
-      "notes": "healthy specimen June 1965. B denotes atypical paralysis. Interval to collection."
+      "notes": "healthy specimen June 1965. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_11",
@@ -2279,7 +2360,10 @@
       "isolated_serotype": "PV2",
       "vaccine_history": "no",
       "marker_or_seq_summary": "Nonvaccine-like by one test",
-      "notes": "healthy specimen Sept 1965. B denotes atypical paralysis. Interval to collection."
+      "notes": "healthy specimen Sept 1965. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 44
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_12",
@@ -2294,7 +2378,10 @@
       "isolated_serotype": "PV2",
       "vaccine_history": "no",
       "marker_or_seq_summary": "Nonvaccine-like by one test",
-      "notes": "healthy specimen Sept 1965. B denotes atypical paralysis. Interval to collection."
+      "notes": "healthy specimen Sept 1965. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_13",
@@ -2309,7 +2396,10 @@
       "isolated_serotype": "PV2",
       "vaccine_history": "no",
       "marker_or_seq_summary": "Nonvaccine-like by one test",
-      "notes": "healthy specimen Sept 1965. B denotes atypical paralysis. Interval to collection."
+      "notes": "healthy specimen Sept 1965. B denotes atypical paralysis. Interval to collection.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     },
     {
       "case_id": "jp_tagaya_1973_bullwho_case_14",
@@ -2323,7 +2413,10 @@
       "clinical_endpoint": "paralytic_all",
       "isolated_serotype": "PV2",
       "vaccine_history": "no",
-      "notes": "July 1964. Test assignments conflict in prose."
+      "notes": "July 1964. Test assignments conflict in prose.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.5
     }
   ]
 }

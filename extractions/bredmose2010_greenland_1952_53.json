@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "bredmose2010_greenland_1952_53",
   "pdf_sha256": "ea24e822b9df99249fa605f7bbfa600160dd55c39a649fc5580cf6006c4b4cf6",
   "pdf_page_count": 163,
@@ -48,7 +48,9 @@
         "admitted": 1,
         "locality": "Kangek"
       },
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "brgl52_c2",
@@ -86,7 +88,9 @@
       "extra": {
         "description": "Two possible mild cases, neither admitted"
       },
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "brgl52_c4",
@@ -106,7 +110,9 @@
         "locality": "Egedesminde",
         "description": "Reported without paralysis. Meningitis not specified."
       },
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_cofactors_and_ve": [],
@@ -154,7 +160,10 @@
       "residual_outcome": "One leg paralyzed, taken to hospital. Admission not stated.",
       "locator": "pp. 137-138",
       "is_primary_extract": "TRUE",
-      "age_yr": 3
+      "age_yr": 3,
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "brgl52_k5",
@@ -166,7 +175,10 @@
       "residual_outcome": "Dec 6 arm weakness, then other arm and respiratory failure. Tracheotomy and assisted breathing for about six weeks. Died Jan 20.",
       "locator": "pp. 138-139, 143, 145-146",
       "is_primary_extract": "TRUE",
-      "age_yr": 12
+      "age_yr": 12,
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 12
     },
     {
       "case_id": "brgl52_k6",

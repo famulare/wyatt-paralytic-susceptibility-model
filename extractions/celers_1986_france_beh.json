@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "celers_1986_france_beh",
   "pdf_sha256": "e890df563d3ec943030fd0bc45872deaa403dc460509fff8795bba4c5663a413",
   "pdf_page_count": 4,
@@ -53,7 +53,10 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "period": "1983–85"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "celers_1986_france_beh_obs2",
@@ -150,7 +153,9 @@
       "parent_obs_id": "celers_1986_france_beh_obs2",
       "partition_axis": "dose_stratum",
       "obs_year_start": 1983,
-      "obs_year_end": 1983
+      "obs_year_end": 1983,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "celers_1986_france_beh_obs7",
@@ -170,7 +175,9 @@
       "parent_obs_id": "celers_1986_france_beh_obs2",
       "partition_axis": "dose_stratum",
       "obs_year_start": 1983,
-      "obs_year_end": 1983
+      "obs_year_end": 1983,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "celers_1986_france_beh_obs8",
@@ -307,7 +314,9 @@
       "parent_obs_id": "celers_1986_france_beh_obs8",
       "partition_axis": "dose_stratum",
       "obs_year_start": 1984,
-      "obs_year_end": 1984
+      "obs_year_end": 1984,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "celers_1986_france_beh_obs15",
@@ -326,7 +335,9 @@
       "parent_obs_id": "celers_1986_france_beh_obs8",
       "partition_axis": "dose_stratum",
       "obs_year_start": 1984,
-      "obs_year_end": 1984
+      "obs_year_end": 1984,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "celers_1986_france_beh_obs16",
@@ -364,7 +375,12 @@
       "parent_obs_id": "celers_1986_france_beh_obs16",
       "partition_axis": "age",
       "obs_year_start": 1985,
-      "obs_year_end": 1985
+      "obs_year_end": 1985,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 54,
+      "age_upper_exclusive_yr": 55,
+      "time_basis": "year"
     },
     {
       "obs_id": "celers_1986_france_beh_obs18",
@@ -383,7 +399,9 @@
       "parent_obs_id": "celers_1986_france_beh_obs16",
       "partition_axis": "dose_stratum",
       "obs_year_start": 1985,
-      "obs_year_end": 1985
+      "obs_year_end": 1985,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "celers_1986_france_beh_obs19",
@@ -448,7 +466,9 @@
       "value_provenance": "printed_verbatim",
       "dose_stratum": "unvaccinated or incomplete",
       "parent_obs_id": "celers_1986_france_beh_obs1",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "celers_1986_france_beh_obs23",
@@ -465,7 +485,9 @@
       "value_provenance": "printed_verbatim",
       "dose_stratum": "IPV",
       "parent_obs_id": "celers_1986_france_beh_obs1",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "celers_1986_france_beh_obs24",
@@ -482,7 +504,9 @@
       "value_provenance": "printed_verbatim",
       "dose_stratum": "oral vaccine accident",
       "parent_obs_id": "celers_1986_france_beh_obs1",
-      "partition_axis": "dose_stratum"
+      "partition_axis": "dose_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "celers_1986_france_beh_obs25",
@@ -499,7 +523,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "metropolitan",
       "parent_obs_id": "celers_1986_france_beh_obs1",
-      "partition_axis": "acquisition"
+      "partition_axis": "acquisition",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "celers_1986_france_beh_obs26",
@@ -516,7 +543,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "metropolitan",
       "parent_obs_id": "celers_1986_france_beh_obs25",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "celers_1986_france_beh_obs27",
@@ -533,7 +563,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "metropolitan",
       "parent_obs_id": "celers_1986_france_beh_obs25",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "celers_1986_france_beh_obs28",
@@ -550,7 +583,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "metropolitan",
       "parent_obs_id": "celers_1986_france_beh_obs25",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "celers_1986_france_beh_obs29",
@@ -567,7 +603,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "Africa",
       "parent_obs_id": "celers_1986_france_beh_obs1",
-      "partition_axis": "acquisition"
+      "partition_axis": "acquisition",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "celers_1986_france_beh_obs30",
@@ -584,7 +623,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "Africa",
       "parent_obs_id": "celers_1986_france_beh_obs29",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "celers_1986_france_beh_obs31",
@@ -601,7 +643,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "Africa",
       "parent_obs_id": "celers_1986_france_beh_obs29",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "celers_1986_france_beh_obs32",
@@ -618,7 +663,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "Local, isolation",
       "obs_year_start": 1983,
-      "obs_year_end": 1983
+      "obs_year_end": 1983,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "celers_1986_france_beh_obs33",
@@ -635,7 +683,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "Local, isolation",
       "obs_year_start": 1985,
-      "obs_year_end": 1985
+      "obs_year_end": 1985,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "celers_1986_france_beh_obs34",
@@ -652,7 +703,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "Local, serology",
       "obs_year_start": 1983,
-      "obs_year_end": 1983
+      "obs_year_end": 1983,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "celers_1986_france_beh_obs35",
@@ -669,7 +723,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "Local, serology",
       "obs_year_start": 1984,
-      "obs_year_end": 1984
+      "obs_year_end": 1984,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "celers_1986_france_beh_obs36",
@@ -686,7 +743,10 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "notes": "Local, serology",
       "obs_year_start": 1984,
-      "obs_year_end": 1984
+      "obs_year_end": 1984,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "celers_1986_france_beh_obs37",
@@ -703,7 +763,10 @@
       "value_provenance": "printed_verbatim",
       "notes": "Local, serology",
       "obs_year_start": 1983,
-      "obs_year_end": 1983
+      "obs_year_end": 1983,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "celers_1986_france_beh_obs38",
@@ -723,7 +786,10 @@
         "superseded_or_overlap_with": "roure_1989_france_beh"
       },
       "obs_year_start": 1980,
-      "obs_year_end": 1980
+      "obs_year_end": 1980,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "celers_1986_france_beh_obs39",
@@ -743,7 +809,10 @@
         "superseded_or_overlap_with": "roure_1989_france_beh"
       },
       "obs_year_start": 1981,
-      "obs_year_end": 1981
+      "obs_year_end": 1981,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "celers_1986_france_beh_obs40",
@@ -763,7 +832,10 @@
         "superseded_or_overlap_with": "roure_1989_france_beh"
       },
       "obs_year_start": 1982,
-      "obs_year_end": 1982
+      "obs_year_end": 1982,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     }
   ],
   "source_discrepancies": [

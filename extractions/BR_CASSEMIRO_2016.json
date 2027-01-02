@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_CASSEMIRO_2016",
   "pdf_sha256": "5d90565859264d4572a58ffe2f7cab1f3d47ae86344b8f24cac5e323fbd5e9de",
   "pdf_page_count": 6,
@@ -145,7 +145,10 @@
         "sample_days_post_onset": 4,
         "genbank_accession": "KU763188"
       },
-      "notes": "No OPV vaccination date, dose count, immunodeficient status, or 60-day follow-up printed."
+      "notes": "No OPV vaccination date, dose count, immunodeficient status, or 60-day follow-up printed.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.67
     }
   ],
   "animal_and_molecular_phenotypes": [

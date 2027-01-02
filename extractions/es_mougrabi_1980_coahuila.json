@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_mougrabi_1980_coahuila",
   "pdf_sha256": "7211534ce2a1283862c9118fcec36abed101ab050cf86abf651bf4f6f76c25db",
   "pdf_page_count": 6,
@@ -115,7 +115,10 @@
         "before": 9,
         "after": 1
       },
-      "cases_n": 95
+      "cases_n": 95,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -130,7 +133,12 @@
       "denominator_type": "case_only_no_denom",
       "row_granularity": "nested_subwindow",
       "notes": "May–July. First 30 only.",
-      "cases_n": 30
+      "cases_n": 30,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -150,7 +158,8 @@
       "notes": "First printed 1 interpreted as under one using text and row order.",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age_x_sex",
-      "cases_n": 10
+      "cases_n": 10,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -170,7 +179,8 @@
       "notes": "First printed 1 interpreted as under one using text and row order.",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age_x_sex",
-      "cases_n": 2
+      "cases_n": 2,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -191,7 +201,8 @@
       "case_share_pct": 40,
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age",
-      "cases_n": 12
+      "cases_n": 12,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -211,7 +222,8 @@
       "notes": "Age in completed years.",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age_x_sex",
-      "cases_n": 4
+      "cases_n": 4,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -231,7 +243,8 @@
       "notes": "Age in completed years.",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age_x_sex",
-      "cases_n": 6
+      "cases_n": 6,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -252,7 +265,8 @@
       "case_share_pct": 33,
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age",
-      "cases_n": 10
+      "cases_n": 10,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -272,7 +286,12 @@
       "notes": "Age in completed years.",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age_x_sex",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -292,7 +311,12 @@
       "notes": "Age in completed years.",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age_x_sex",
-      "cases_n": 4
+      "cases_n": 4,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -313,7 +337,12 @@
       "case_share_pct": 17,
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age",
-      "cases_n": 5
+      "cases_n": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -353,7 +382,12 @@
       "notes": "Age in completed years.",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age_x_sex",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -374,7 +408,12 @@
       "case_share_pct": 3.3,
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -394,7 +433,12 @@
       "notes": "Age in completed years.",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age_x_sex",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -435,7 +479,12 @@
       "case_share_pct": 3.3,
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -475,7 +524,12 @@
       "notes": "Age in completed years.",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age_x_sex",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -496,7 +550,12 @@
       "case_share_pct": 3.3,
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "age",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -513,7 +572,10 @@
       "sex_stratum": "male",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "sex",
-      "cases_n": 16
+      "cases_n": 16,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -530,7 +592,10 @@
       "sex_stratum": "female",
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "sex",
-      "cases_n": 14
+      "cases_n": 14,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -550,7 +615,10 @@
       },
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "municipality",
-      "cases_n": 11
+      "cases_n": 11,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -570,7 +638,10 @@
       },
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "municipality",
-      "cases_n": 5
+      "cases_n": 5,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -590,7 +661,10 @@
       },
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "municipality",
-      "cases_n": 1
+      "cases_n": 1,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -610,7 +684,10 @@
       },
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "municipality",
-      "cases_n": 6
+      "cases_n": 6,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -630,7 +707,10 @@
       },
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "municipality",
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -650,7 +730,10 @@
       },
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "municipality",
-      "cases_n": 2
+      "cases_n": 2,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -670,7 +753,10 @@
       },
       "parent_obs_id": "es_mougrabi_1980_coahuila_field",
       "partition_axis": "municipality",
-      "cases_n": 3
+      "cases_n": 3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_national",
@@ -861,7 +947,9 @@
         "all_cases": 30,
         "unknown": 6
       },
-      "notes": "Overlapping dose groups. Six unknown histories are not unvaccinated controls."
+      "notes": "Overlapping dose groups. Six unknown histories are not unvaccinated controls.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -880,7 +968,9 @@
         "all_cases": 30,
         "unknown": 6
       },
-      "notes": "Overlapping dose groups. Six unknown histories are not unvaccinated controls."
+      "notes": "Overlapping dose groups. Six unknown histories are not unvaccinated controls.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "setting_id": "es_mougrabi_1980_coahuila_main",
@@ -899,7 +989,9 @@
         "all_cases": 30,
         "unknown": 6
       },
-      "notes": "Overlapping dose groups. Six unknown histories are not unvaccinated controls."
+      "notes": "Overlapping dose groups. Six unknown histories are not unvaccinated controls.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "vaccine_formulations": [

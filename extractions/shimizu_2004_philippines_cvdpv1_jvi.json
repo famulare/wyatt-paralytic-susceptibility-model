@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "shimizu_2004_philippines_cvdpv1_jvi",
   "pdf_sha256": "0c0e6d9c53a55a1a60dcc7631538c778943d8b6cb9014ba6306598f01448da3f",
   "pdf_page_count": 11,
@@ -254,7 +254,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1",
-      "notes": "Contact Luzon-01-2c dose history unavailable"
+      "notes": "Contact Luzon-01-2c dose history unavailable",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -277,7 +279,10 @@
         "province": "Misamis Oriental (Mindanao)",
         "onset_date": "2001-03-15",
         "sampling_date": "2001-03-28"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8
     },
     {
       "case_id": "ph_case_luzon_01_1",
@@ -299,7 +304,10 @@
         "onset_date": "2001-07-21",
         "sampling_date": "2001-07-28",
         "source_label": "AFP; aseptic meningitis"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     },
     {
       "case_id": "ph_case_luzon_01_2",
@@ -321,7 +329,10 @@
         "onset_date": "2001-07-26",
         "sampling_date": "2001-08-05"
       },
-      "family_or_pair_id": "cavite_case_contact_pair"
+      "family_or_pair_id": "cavite_case_contact_pair",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.17
     },
     {
       "case_id": "ph_case_luzon_01_2c",
@@ -342,7 +353,10 @@
         "province": "Cavite (Luzon)",
         "sampling_date": "2001-09-23",
         "source_label": "Healthy contact of Luzon-01-2"
-      }
+      },
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3
     }
   ],
   "animal_and_molecular_phenotypes": [

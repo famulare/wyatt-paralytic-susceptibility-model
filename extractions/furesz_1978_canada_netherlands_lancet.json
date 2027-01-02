@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "furesz_1978_canada_netherlands_lancet",
   "pdf_sha256": "056709f20c1f4885541363a27d27a90a514aec40ef55b0de65e7141419d5b81e",
   "pdf_page_count": 1,
@@ -208,7 +208,10 @@
       "vaccine_history": "unvaccinated",
       "isolated_serotype": "PV1",
       "is_primary_extract": "TRUE",
-      "locator": "p.1248 (PDF p.1),Table"
+      "locator": "p.1248 (PDF p.1),Table",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 25
     },
     {
       "case_id": "ca78f_case_02_on14",
@@ -222,7 +225,10 @@
       "vaccine_history": "unvaccinated",
       "isolated_serotype": "PV1",
       "is_primary_extract": "TRUE",
-      "locator": "p.1248 (PDF p.1),Table"
+      "locator": "p.1248 (PDF p.1),Table",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 14
     },
     {
       "case_id": "ca78f_case_03_on23",
@@ -237,7 +243,10 @@
       "isolated_serotype": "PV1",
       "pid_or_cofactor": "Coxsackie A9 co-isolated",
       "is_primary_extract": "TRUE",
-      "locator": "p.1248 (PDF p.1),col.1,Table"
+      "locator": "p.1248 (PDF p.1),col.1,Table",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 23
     },
     {
       "case_id": "ca78f_case_04_on22",
@@ -252,7 +261,10 @@
       "isolated_serotype": "PV1",
       "is_primary_extract": "TRUE",
       "locator": "p.1248 (PDF p.1),col.1,Table",
-      "notes": "Stiff neck and weakness in both legs; classified non-paralytic by authors."
+      "notes": "Stiff neck and weakness in both legs; classified non-paralytic by authors.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 22
     },
     {
       "case_id": "ca78f_case_05_on15",
@@ -267,7 +279,10 @@
       "pid_or_cofactor": "Coxsackie A9 co-isolated (throat and rectal swab)",
       "is_primary_extract": "TRUE",
       "locator": "p.1248 (PDF p.1),col.1,Table",
-      "notes": "Socialized with Ontario family A; severe leg paralysis."
+      "notes": "Socialized with Ontario family A; severe leg paralysis.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "case_id": "ca78f_case_06_ab8",
@@ -282,7 +297,10 @@
       "isolated_serotype": "PV1",
       "is_primary_extract": "TRUE",
       "locator": "p.1248 (PDF p.1),col.1,Table",
-      "notes": "Onset 20 July 1978; right shoulder and arm paralysis."
+      "notes": "Onset 20 July 1978; right shoulder and arm paralysis.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8
     },
     {
       "case_id": "ca78f_case_ab14_cousin",
@@ -297,7 +315,10 @@
       "isolated_serotype": "PV1",
       "residual_outcome": "resolved",
       "is_primary_extract": "TRUE",
-      "locator": "p.1248 (PDF p.1),col.1"
+      "locator": "p.1248 (PDF p.1),col.1",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 14
     },
     {
       "case_id": "ca78f_case_07_bc26",
@@ -311,7 +332,10 @@
       "isolated_serotype": "PV1",
       "is_primary_extract": "TRUE",
       "locator": "p.1248 (PDF p.1),col.1,Table",
-      "notes": "Contact ~3 wk earlier with unimmunized healthy Dutch visitor (Virus 8)."
+      "notes": "Contact ~3 wk earlier with unimmunized healthy Dutch visitor (Virus 8).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 26
     },
     {
       "case_id": "ca78f_case_08_bc17_visitor",
@@ -325,7 +349,10 @@
       "isolated_serotype": "PV1",
       "is_primary_extract": "FALSE",
       "locator": "p.1248 (PDF p.1),col.1,Table",
-      "notes": "Healthy Dutch visitor to BC in July/August 1978."
+      "notes": "Healthy Dutch visitor to BC in July/August 1978.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17
     }
   ],
   "animal_and_molecular_phenotypes": [

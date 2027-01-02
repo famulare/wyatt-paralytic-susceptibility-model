@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_SCHATZMAYR_1969",
   "pdf_sha256": "b35f74b5ef5631b14694d615790136c7d69446b8d7343e9cc280415ea8cf80aa",
   "pdf_page_count": 6,
@@ -178,7 +178,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.318,Tabela 1 (PDF p.2)",
-      "notes": "Marginal total over atomic age strata br_s69_t1_tneg_lt1y, 1_2y, gt2y."
+      "notes": "Marginal total over atomic age strata br_s69_t1_tneg_lt1y, 1_2y, gt2y.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_s69_t1_tneg_lt1y",
@@ -270,7 +273,10 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.318,Tabela 1 (PDF p.2)",
-      "notes": "Marginal total over atomic age strata br_s69_t1_tpos_lt1y, 1_2y, gt2y."
+      "notes": "Marginal total over atomic age strata br_s69_t1_tpos_lt1y, 1_2y, gt2y.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "br_s69_t1_tpos_lt1y",
@@ -520,7 +526,8 @@
         "printed_nonconverter_pct": 17.3,
         "dose_count": 3
       },
-      "notes": "Primary 3-dose PV1 seroconversion for br_rio_1968_1969_opv_trial."
+      "notes": "Primary 3-dose PV1 seroconversion for br_rio_1968_1969_opv_trial.",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "br_s69_t2_conv3d_pv2",
@@ -549,7 +556,8 @@
         "printed_nonconverter_pct": 1.5,
         "dose_count": 3
       },
-      "notes": "Primary 3-dose PV2 seroconversion for br_rio_1968_1969_opv_trial; see disc_br_s69_t2_pv2_3d_total_9_vs_1."
+      "notes": "Primary 3-dose PV2 seroconversion for br_rio_1968_1969_opv_trial; see disc_br_s69_t2_pv2_3d_total_9_vs_1.",
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "br_s69_t2_conv3d_pv3",
@@ -577,7 +585,8 @@
         "printed_nonconverter_pct": 24.6,
         "dose_count": 3
       },
-      "notes": "Primary 3-dose PV3 seroconversion for br_rio_1968_1969_opv_trial; see disc_br_s69_pv3_3d_conv_pct_trunc."
+      "notes": "Primary 3-dose PV3 seroconversion for br_rio_1968_1969_opv_trial; see disc_br_s69_pv3_3d_conv_pct_trunc.",
+      "time_basis": "follow_up"
     }
   ],
   "virological_surveillance_and_shedding": [],

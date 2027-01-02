@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "yakovenko_2014_tajikistan_eurosurveill",
   "pdf_sha256": "942af5a0c4a7d4e4d2d8733eda8b1f3f6378d81eda3802e0bc928a20bb91f3df",
   "pdf_page_count": 13,
@@ -112,7 +112,10 @@
         "specimens_unavailable": 69,
         "inadequate": 2,
         "age_1_to_5_share_pct": 43.8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "yak14_tj_confirmed",
@@ -130,7 +133,10 @@
       "deaths_n": 29,
       "extra": {
         "superseded_or_overlap_with": "cdc_2010_tajikistan_russia_mmwr and khetsuriani_2013_tajikistan_serosurvey"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "yak14_tj_compatible",
@@ -145,7 +151,10 @@
       "row_granularity": "marginal_total",
       "denominator_type": "case_only_no_denom",
       "value_provenance": "printed_verbatim",
-      "notes": "47 of 71 with missing or inadequate specimens. Two or more discarded fatal cases considered potentially compatible by authors."
+      "notes": "47 of 71 with missing or inadequate specimens. Two or more discarded fatal cases considered potentially compatible by authors.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "yak14_tj_fatal",
@@ -163,7 +172,10 @@
       "denominator_value": 463,
       "extra": {
         "superseded_or_overlap_with": "cdc_2010_tajikistan_russia_mmwr and khetsuriani_2013_tajikistan_serosurvey"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "yak14_rus_polio",
@@ -182,7 +194,8 @@
         "superseded_or_overlap_with": "cdc_2010_tajikistan_russia_mmwr",
         "travel_or_contact": 7,
         "russian_citizens": 15
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "yak14_rus_dagestan",
@@ -199,7 +212,10 @@
       "value_provenance": "printed_verbatim",
       "parent_obs_id": "yak14_rus_polio",
       "partition_axis": "district",
-      "notes": "Dagestan 15 July–22 November, adults aged 19, 27 and 32. Partial decomposition."
+      "notes": "Dagestan 15 July–22 November, adults aged 19, 27 and 32. Partial decomposition.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "yak14_rus_chechnya",
@@ -216,7 +232,10 @@
       "value_provenance": "printed_verbatim",
       "parent_obs_id": "yak14_rus_polio",
       "partition_axis": "district",
-      "notes": "Chechnya 4 August–6 October. Partial decomposition."
+      "notes": "Chechnya 4 August–6 October. Partial decomposition.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "yak14_rus_chelyabinsk",
@@ -233,7 +252,10 @@
       "value_provenance": "printed_verbatim",
       "parent_obs_id": "yak14_rus_polio",
       "partition_axis": "district",
-      "notes": "Chelyabinsk 10 May and 2 June. Partial decomposition."
+      "notes": "Chelyabinsk 10 May and 2 June. Partial decomposition.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "yak14_rus_remaining_regions",
@@ -250,7 +272,10 @@
       "value_provenance": "arithmetic_sum_of_printed",
       "parent_obs_id": "yak14_rus_polio",
       "partition_axis": "district",
-      "notes": "Other Russian cases outside the three enumerated regional counts. 19 minus 7 minus 4 minus 2. No location imputed."
+      "notes": "Other Russian cases outside the three enumerated regional counts. 19 minus 7 minus 4 minus 2. No location imputed.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "yak14_tkm_polio",
@@ -267,7 +292,8 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "superseded_or_overlap_with": "cdc_2010_tajikistan_russia_mmwr"
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "yak14_kaz_polio",
@@ -284,7 +310,12 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "superseded_or_overlap_with": "cdc_2010_tajikistan_russia_mmwr"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 8,
+      "time_basis": "epidemic"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -457,7 +488,10 @@
       "row_granularity": "nested_subcohort",
       "subcohort_label": "afp_patients",
       "value_provenance": "printed_verbatim",
-      "notes": "Antibodies to types 2 and 3 undetected."
+      "notes": "Antibodies to types 2 and 3 undetected.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "survey"
     },
     {
       "sero_id": "yak14_tj_young_gap",
@@ -476,7 +510,8 @@
       "row_granularity": "nested_subcohort",
       "subcohort_label": "afp_2007_2009",
       "value_provenance": "printed_verbatim",
-      "notes": "Antibodies to types 2 and 3 undetected."
+      "notes": "Antibodies to types 2 and 3 undetected.",
+      "time_basis": "survey"
     },
     {
       "sero_id": "yak14_tj_high",

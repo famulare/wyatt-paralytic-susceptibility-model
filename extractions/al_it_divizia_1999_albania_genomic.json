@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "al_it_divizia_1999_albania_genomic",
   "pdf_sha256": "59007e9610559d85f5a9f7af8f924fae9a8e605a46c281d233e9d55b3628a680",
   "pdf_page_count": 7,
@@ -229,7 +229,10 @@
         "district_pair": "Durres or Berat",
         "note_on_mapping": "Text describes 22-yr MOPV case first and 17-yr TOPV case second without explicitly pairing isolate IDs AFP6 and AFP8."
       },
-      "notes": "Unique clinical-virological pair detail; mapping between first/second patient text and AFP6/AFP8 IDs is inferred rather than explicitly stated."
+      "notes": "Unique clinical-virological pair detail; mapping between first/second patient text and AFP6/AFP8 IDs is inferred rather than explicitly stated.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 22
     },
     {
       "case_id": "al96d_ll_afp8",
@@ -251,7 +254,10 @@
         "district_pair": "Durres or Berat",
         "note_on_mapping": "Text describes 22-yr MOPV case first and 17-yr TOPV case second without explicitly pairing isolate IDs AFP6 and AFP8."
       },
-      "notes": "Unique clinical-virological pair detail; mapping between first/second patient text and AFP6/AFP8 IDs is inferred rather than explicitly stated."
+      "notes": "Unique clinical-virological pair detail; mapping between first/second patient text and AFP6/AFP8 IDs is inferred rather than explicitly stated.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17
     }
   ],
   "animal_and_molecular_phenotypes": [

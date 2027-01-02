@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "khetsuriani_2013_tajikistan_serosurvey",
   "pdf_sha256": "dd05c7f6c59076addfe150570bd8437174d1298ccaa6689fc7776849832245f0",
   "pdf_page_count": 6,
@@ -219,7 +219,10 @@
         "last_case_onset": "2010-07-04",
         "origin": "Indian origin WPV1"
       },
-      "notes": "Total laboratory-confirmed WPV1 outbreak cases in Tajikistan, 2010; sum of 6 regions in Fig.1 (67+173+178+42+1+0 = 461). Total printed in the abstract."
+      "notes": "Total laboratory-confirmed WPV1 outbreak cases in Tajikistan, 2010; sum of 6 regions in Fig.1 (67+173+178+42+1+0 = 461). Total printed in the abstract.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_2010_wpv1_reg_dushanbe",
@@ -249,7 +252,10 @@
       "extra": {
         "region": "Dushanbe"
       },
-      "notes": "Fig.1 region total for Dushanbe (note Sogd and GBAO excluded from Fig.1 bars because n<=1). Count printed in the Fig. 1 region label."
+      "notes": "Fig.1 region total for Dushanbe (note Sogd and GBAO excluded from Fig.1 bars because n<=1). Count printed in the Fig. 1 region label.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_2010_wpv1_reg_rrs",
@@ -279,7 +285,10 @@
       "extra": {
         "region": "RRS"
       },
-      "notes": "Fig.1 region total for RRS (note Sogd and GBAO excluded from Fig.1 bars because n<=1). Count printed in the Fig. 1 region label."
+      "notes": "Fig.1 region total for RRS (note Sogd and GBAO excluded from Fig.1 bars because n<=1). Count printed in the Fig. 1 region label.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_2010_wpv1_reg_kurgan_tube",
@@ -309,7 +318,10 @@
       "extra": {
         "region": "Kurgan-Tube"
       },
-      "notes": "Fig.1 region total for Kurgan-Tube (note Sogd and GBAO excluded from Fig.1 bars because n<=1). Count printed in the Fig. 1 region label."
+      "notes": "Fig.1 region total for Kurgan-Tube (note Sogd and GBAO excluded from Fig.1 bars because n<=1). Count printed in the Fig. 1 region label.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_2010_wpv1_reg_kulyab",
@@ -339,7 +351,10 @@
       "extra": {
         "region": "Kulyab"
       },
-      "notes": "Fig.1 region total for Kulyab (note Sogd and GBAO excluded from Fig.1 bars because n<=1). Count printed in the Fig. 1 region label."
+      "notes": "Fig.1 region total for Kulyab (note Sogd and GBAO excluded from Fig.1 bars because n<=1). Count printed in the Fig. 1 region label.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_2010_wpv1_reg_sogd",
@@ -369,7 +384,10 @@
       "extra": {
         "region": "Sogd"
       },
-      "notes": "Fig.1 region total for Sogd (note Sogd and GBAO excluded from Fig.1 bars because n<=1). Count printed in the Fig. 1 footnote."
+      "notes": "Fig.1 region total for Sogd (note Sogd and GBAO excluded from Fig.1 bars because n<=1). Count printed in the Fig. 1 footnote.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "tj_2010_wpv1_reg_gbao",
@@ -760,7 +778,12 @@
         "chi_square_p_across_age": "<0.01"
       },
       "notes": "Primary age-stratified partition (weighted % printed in reported_pct)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "survey"
     },
     {
       "sero_id": "tj_2010_pv1_age_20_24",
@@ -790,7 +813,12 @@
         "chi_square_p_across_age": "<0.01"
       },
       "notes": "Primary age-stratified partition (weighted % printed in reported_pct)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "survey"
     },
     {
       "sero_id": "tj_2010_pv1_reg_dushanbe",
@@ -1125,7 +1153,12 @@
         "chi_square_p_across_age": "<0.001"
       },
       "notes": "Primary age-stratified partition (weighted % printed in reported_pct)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "survey"
     },
     {
       "sero_id": "tj_2010_pv2_age_20_24",
@@ -1155,7 +1188,12 @@
         "chi_square_p_across_age": "<0.001"
       },
       "notes": "Primary age-stratified partition (weighted % printed in reported_pct)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "survey"
     },
     {
       "sero_id": "tj_2010_pv2_reg_dushanbe",
@@ -1490,7 +1528,12 @@
         "chi_square_p_across_age": "<0.01"
       },
       "notes": "Primary age-stratified partition (weighted % printed in reported_pct)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "survey"
     },
     {
       "sero_id": "tj_2010_pv3_age_20_24",
@@ -1520,7 +1563,12 @@
         "chi_square_p_across_age": "<0.01"
       },
       "notes": "Primary age-stratified partition (weighted % printed in reported_pct)",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "survey"
     },
     {
       "sero_id": "tj_2010_pv3_reg_dushanbe",

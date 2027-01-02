@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "slater_1990_israel_1988_lancet",
   "pdf_sha256": "b22769c16a5c0237ba6533d8cddf27218ece92b805ebe66d7c5febbdc677353c",
   "pdf_page_count": 4,
@@ -174,7 +174,10 @@
         "rate_per_million_table_i": 65.6,
         "rate_per_million_table_iii": 66.4
       },
-      "notes": "Table III prints 66.4 per million (6.64/100k); Table I prints 65.6 per million (6.56/100k), logged in source_discrepancies"
+      "notes": "Table III prints 66.4 per million (6.64/100k); Table I prints 65.6 per million (6.56/100k), logged in source_discrepancies",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "slater90_hadera_1988_0_4",
@@ -324,7 +327,10 @@
       "extra": {
         "rate_per_million": 37.6
       },
-      "notes": "Table III prints 37.6 per million"
+      "notes": "Table III prints 37.6 per million",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 35
     },
     {
       "obs_id": "slater90_hadera_1988_jews",
@@ -488,7 +494,10 @@
       },
       "notes": "Includes 12 Hadera cases (already under il_hadera_1988_wpv1); Table I prints 3.6/million vs Table III 3.7/million",
       "obs_year_start": 1988,
-      "obs_year_end": 1988
+      "obs_year_end": 1988,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "slater90_il_1988_0_4",
@@ -648,7 +657,10 @@
       },
       "notes": "National 1988 row includes Hadera cases; kept non-canonical to avoid overlap with Hadera",
       "obs_year_start": 1988,
-      "obs_year_end": 1988
+      "obs_year_end": 1988,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 35
     },
     {
       "obs_id": "slater90_il_1978_87_total",
@@ -1154,7 +1166,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_sc6_pv2",
@@ -1180,7 +1197,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_sc6_pv3",
@@ -1206,7 +1228,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_sc12_pv1",
@@ -1232,7 +1259,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 12,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_sc12_pv2",
@@ -1258,7 +1290,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 12,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_sc12_pv3",
@@ -1284,7 +1321,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 12,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_sc12_seroconv_pv1",
@@ -1310,7 +1352,12 @@
       "extra": {},
       "notes": "Table V anamnestic/seroconversion check",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 12,
+      "age_upper_exclusive_yr": 13,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "slater90_t5_sc17_pv1",
@@ -1336,7 +1383,12 @@
       "extra": {},
       "notes": "Lowest pre-outbreak PV1 seropositivity in Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_sc17_pv2",
@@ -1362,7 +1414,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_sc17_pv3",
@@ -1388,7 +1445,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_sc17_seroconv_pv1",
@@ -1414,7 +1476,12 @@
       "extra": {},
       "notes": "Table V anamnestic/seroconversion check",
       "obs_year_start": 1980,
-      "obs_year_end": 1987
+      "obs_year_end": 1987,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "slater90_t5_mil_pv1",
@@ -1440,7 +1507,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1980
+      "obs_year_end": 1980,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 22,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_mil_pv2",
@@ -1466,7 +1538,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1980
+      "obs_year_end": 1980,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 22,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_mil_pv3",
@@ -1492,7 +1569,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1980,
-      "obs_year_end": 1980
+      "obs_year_end": 1980,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 22,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_hosp_pv1",
@@ -1518,7 +1600,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1978,
-      "obs_year_end": 1981
+      "obs_year_end": 1981,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 58,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_hosp_pv2",
@@ -1544,7 +1631,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1978,
-      "obs_year_end": 1981
+      "obs_year_end": 1981,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 58,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_hosp_pv3",
@@ -1570,7 +1662,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1978,
-      "obs_year_end": 1981
+      "obs_year_end": 1981,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 58,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_hosp_seroconv_pv1",
@@ -1596,7 +1693,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1978,
-      "obs_year_end": 1981
+      "obs_year_end": 1981,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 17,
+      "age_upper_exclusive_yr": 58,
+      "time_basis": "follow_up"
     },
     {
       "sero_id": "slater90_t5_med_pv1",
@@ -1622,7 +1724,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1981,
-      "obs_year_end": 1988
+      "obs_year_end": 1988,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 23,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_med_pv2",
@@ -1648,7 +1755,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1981,
-      "obs_year_end": 1988
+      "obs_year_end": 1988,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 23,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_med_pv3",
@@ -1674,7 +1786,12 @@
       "extra": {},
       "notes": "Table V",
       "obs_year_start": 1981,
-      "obs_year_end": 1988
+      "obs_year_end": 1988,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 23,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t5_gen_pv1",
@@ -1700,7 +1817,12 @@
       "extra": {},
       "notes": "Table V footnote dagger: collected before outbreak",
       "obs_year_start": 1988,
-      "obs_year_end": 1988
+      "obs_year_end": 1988,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "age_upper_exclusive_yr": 71,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t6_0_6_epi_pos",
@@ -1730,7 +1852,12 @@
         "pct_16_1024": 47.9,
         "pct_ge4096": 47.8
       },
-      "notes": "Table VI: 100% seropositive (0% <4) against epidemic strain, GMT 459"
+      "notes": "Table VI: 100% seropositive (0% <4) against epidemic strain, GMT 459",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 7,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t6_0_6_sab1_pos",
@@ -1820,7 +1947,12 @@
         "pct_16_1024": 50.9,
         "pct_ge4096": 14.5
       },
-      "notes": "Table VI: 16.4% <4 (83.6% >=4), GMT 36 (lowest among all cohorts/strains)"
+      "notes": "Table VI: 16.4% <4 (83.6% >=4), GMT 36 (lowest among all cohorts/strains)",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 7,
+      "age_upper_exclusive_yr": 29,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t6_7_28_sab1_pos",
@@ -1910,7 +2042,11 @@
         "pct_16_1024": 78.8,
         "pct_ge4096": 5.8
       },
-      "notes": "Table VI: 100% >=4, GMT 37"
+      "notes": "Table VI: 100% >=4, GMT 37",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 29,
+      "time_basis": "survey"
     },
     {
       "sero_id": "slater90_t6_29p_sab1_pos",
@@ -2371,7 +2507,10 @@
         "subdistrict": "Hadera",
         "signs": "Meningitis, paraparesis"
       },
-      "notes": "First stool collected 18 d post onset"
+      "notes": "First stool collected 18 d post onset",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "case_id": "slater90_case_02",
@@ -2398,7 +2537,10 @@
         "signs": "Paraplegia",
         "serology": "+ve"
       },
-      "notes": "Table II"
+      "notes": "Table II",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75
     },
     {
       "case_id": "slater90_case_03",
@@ -2425,7 +2567,10 @@
         "signs": "Quadriplegia",
         "serology": "+ve"
       },
-      "notes": "Table II (Or Akiva index notification pair with Case 5)"
+      "notes": "Table II (Or Akiva index notification pair with Case 5)",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 26
     },
     {
       "case_id": "slater90_case_04",
@@ -2451,7 +2596,10 @@
         "subdistrict": "Hadera",
         "signs": "Paralysis 1 leg"
       },
-      "notes": "First stool collected 33 d post onset"
+      "notes": "First stool collected 33 d post onset",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 24
     },
     {
       "case_id": "slater90_case_05",
@@ -2478,7 +2626,10 @@
         "signs": "Quadriplegia",
         "serology": "+ve"
       },
-      "notes": "Table II"
+      "notes": "Table II",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.17
     },
     {
       "case_id": "slater90_case_06",
@@ -2505,7 +2656,10 @@
         "signs": "Paralysis 1 leg",
         "serology": "+ve"
       },
-      "notes": "Table II"
+      "notes": "Table II",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 23
     },
     {
       "case_id": "slater90_case_07",
@@ -2532,7 +2686,10 @@
         "signs": "Quadriplegia (died)",
         "serology": "+ve"
       },
-      "notes": "Only fatality in the 1988 outbreak"
+      "notes": "Only fatality in the 1988 outbreak",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 26
     },
     {
       "case_id": "slater90_case_08",
@@ -2560,7 +2717,10 @@
         "serology": "+ve",
         "csf_isolated": true
       },
-      "notes": "Type 1 wild poliovirus also isolated from CSF"
+      "notes": "Type 1 wild poliovirus also isolated from CSF",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 11
     },
     {
       "case_id": "slater90_case_09",
@@ -2587,7 +2747,10 @@
         "signs": "Paraparesis",
         "serology": "+ve"
       },
-      "notes": "Table II"
+      "notes": "Table II",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.75
     },
     {
       "case_id": "slater90_case_10",
@@ -2614,7 +2777,10 @@
         "signs": "Quadriplegia",
         "serology": "+ve"
       },
-      "notes": "Table II"
+      "notes": "Table II",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 18
     },
     {
       "case_id": "slater90_case_11",
@@ -2641,7 +2807,10 @@
         "signs": "Paraparesis",
         "serology": "HC (>=256)"
       },
-      "notes": "Only outbreak case vaccinated with monovalent OPV rather than trivalent OPV"
+      "notes": "Only outbreak case vaccinated with monovalent OPV rather than trivalent OPV",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 27
     },
     {
       "case_id": "slater90_case_12",
@@ -2668,7 +2837,10 @@
         "signs": "Quadriparesis",
         "serology": "HC (>=256)"
       },
-      "notes": "First stool collected 19 d post onset"
+      "notes": "First stool collected 19 d post onset",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 50
     },
     {
       "case_id": "slater90_case_13",
@@ -2695,7 +2867,10 @@
         "signs": "Paralysis 1 arm, bulbar palsy",
         "serology": "+ve"
       },
-      "notes": "Cases 13-15 received campaign OPV 8, 11, and 12 d before onset respectively"
+      "notes": "Cases 13-15 received campaign OPV 8, 11, and 12 d before onset respectively",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 12
     },
     {
       "case_id": "slater90_case_14",
@@ -2722,7 +2897,10 @@
         "signs": "Weakness, left leg",
         "serology": "HC (>=256)"
       },
-      "notes": "Only outbreak case previously vaccinated with eIPV(3)"
+      "notes": "Only outbreak case previously vaccinated with eIPV(3)",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "slater90_case_15",
@@ -2749,7 +2927,10 @@
         "signs": "Paraparesis",
         "serology": "+ve"
       },
-      "notes": "Final outbreak case (3 d after Hadera campaign ended)"
+      "notes": "Final outbreak case (3 d after Hadera campaign ended)",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 35
     }
   ],
   "animal_and_molecular_phenotypes": [],

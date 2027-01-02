@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "langmuir_1956_us_surveillance_1955",
   "pdf_sha256": "b048e8f513150a705eb265eb98d8b6762feddfa69b0912ed05958cff2b3f3fa1",
   "pdf_page_count": 12,
@@ -154,7 +154,10 @@
       "extra": {
         "median_rate_1951_1955_per_100k": 23
       },
-      "notes": "NOVS provisional national rate; lowest since 1947. 1951-55 median rate: 23 per 100,000."
+      "notes": "NOVS provisional national rate; lowest since 1947. 1951-55 median rate: 23 per 100,000.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t1_reg_ne",
@@ -173,7 +176,10 @@
       "extra": {
         "median_rate_1951_1955_per_100k": 17
       },
-      "notes": "Sub-national region."
+      "notes": "Sub-national region.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t1_reg_nc",
@@ -192,7 +198,10 @@
       "extra": {
         "median_rate_1951_1955_per_100k": 27
       },
-      "notes": "Sub-national region."
+      "notes": "Sub-national region.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t1_reg_nw",
@@ -211,7 +220,10 @@
       "extra": {
         "median_rate_1951_1955_per_100k": 24
       },
-      "notes": "Sub-national region."
+      "notes": "Sub-national region.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t1_reg_se",
@@ -230,7 +242,10 @@
       "extra": {
         "median_rate_1951_1955_per_100k": 18
       },
-      "notes": "Sub-national region."
+      "notes": "Sub-national region.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t1_reg_sc",
@@ -249,7 +264,10 @@
       "extra": {
         "median_rate_1951_1955_per_100k": 27
       },
-      "notes": "Sub-national region."
+      "notes": "Sub-national region.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t1_reg_sw",
@@ -268,7 +286,10 @@
       "extra": {
         "median_rate_1951_1955_per_100k": 36
       },
-      "notes": "Sub-national region."
+      "notes": "Sub-national region.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t2_us_par_tot",
@@ -283,7 +304,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.5 (j.p.385), Table 2",
-      "notes": "48 states + DC provisional paralytic total; excludes 2,714 unspecified (Pennsylvania and Utah reported all unspecified)."
+      "notes": "48 states + DC provisional paralytic total; excludes 2,714 unspecified (Pennsylvania and Utah reported all unspecified).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t2_us_np_tot",
@@ -298,7 +322,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.5 (j.p.385), Table 2",
-      "notes": "48 states + DC provisional nonparalytic total; note Iowa reported 526 nonparalytic vs 44 paralytic (probable Coxsackie meningitis mix)."
+      "notes": "48 states + DC provisional nonparalytic total; note Iowa reported 526 nonparalytic vs 44 paralytic (probable Coxsackie meningitis mix).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t2_us_unspec_tot",
@@ -313,7 +340,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.5 (j.p.385), Table 2 footnote 2",
-      "notes": "15,400 - 6,768 - 5,918 = 2,714 exact match to footnote 2."
+      "notes": "15,400 - 6,768 - 5,918 = 2,714 exact match to footnote 2.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t2_ter_ak_par",
@@ -332,7 +362,10 @@
         "nonparalytic": 2,
         "total_including_unspecified": 12
       },
-      "notes": "Territory excluded from 48-state+DC total (15,400)."
+      "notes": "Territory excluded from 48-state+DC total (15,400).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t2_ter_hi_par",
@@ -351,7 +384,10 @@
         "nonparalytic": 17,
         "total_including_unspecified": 68
       },
-      "notes": "Territory excluded from 48-state+DC total (15,400)."
+      "notes": "Territory excluded from 48-state+DC total (15,400).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t2_ter_pr_par",
@@ -370,7 +406,10 @@
         "nonparalytic": 6,
         "total_including_unspecified": 51
       },
-      "notes": "Territory excluded from 48-state+DC total (15,400)."
+      "notes": "Territory excluded from 48-state+DC total (15,400).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "us56_t6_par_all",
@@ -392,7 +431,10 @@
         "jul_nov_cases": 3826,
         "jul_nov_pct_vac": 16.3
       },
-      "notes": "Preliminary 45-jurisdiction PSU age study; excludes 1,107 cases (10 pct) with missing paralytic status, vaccine history, onset month, or age."
+      "notes": "Preliminary 45-jurisdiction PSU age study; excludes 1,107 cases (10 pct) with missing paralytic status, vaccine history, onset month, or age.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_par_0_4",
@@ -419,7 +461,12 @@
         "jul_nov_cases": 1417,
         "jul_nov_pct_vac": 16.0
       },
-      "notes": "case_share_pct 39 printed in Table 3 (computed 39.1 pct)."
+      "notes": "case_share_pct 39 printed in Table 3 (computed 39.1 pct).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_par_5_9",
@@ -446,7 +493,12 @@
         "jul_nov_cases": 604,
         "jul_nov_pct_vac": 33.6
       },
-      "notes": "case_share_pct 16 printed in Table 3 (computed 16.0 pct)."
+      "notes": "case_share_pct 16 printed in Table 3 (computed 16.0 pct).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_par_10_14",
@@ -473,7 +525,12 @@
         "jul_nov_cases": 431,
         "jul_nov_pct_vac": 26.9
       },
-      "notes": "case_share_pct 11 printed in Table 3 (computed 11.2 pct)."
+      "notes": "case_share_pct 11 printed in Table 3 (computed 11.2 pct).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_par_15_19",
@@ -499,7 +556,12 @@
         "jul_nov_cases": 300,
         "jul_nov_pct_vac": 10.0
       },
-      "notes": "Combined with 20+ (1,427) equals Table 3 15+ share 34 pct (33.7 pct)."
+      "notes": "Combined with 20+ (1,427) equals Table 3 15+ share 34 pct (33.7 pct).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_par_20p",
@@ -524,7 +586,11 @@
         "jul_nov_cases": 1074,
         "jul_nov_pct_vac": 4.3
       },
-      "notes": "Combined with 15-19 (391) equals Table 3 15+ share 34 pct (33.7 pct)."
+      "notes": "Combined with 15-19 (391) equals Table 3 15+ share 34 pct (33.7 pct).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_par_0_19",
@@ -550,7 +616,12 @@
         "jul_nov_pct_vac": 20.9
       },
       "notes": "Subtotal 2111+861+603+391=3966.",
-      "partition_axis": "age_0_19"
+      "partition_axis": "age_0_19",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_np_all",
@@ -572,7 +643,10 @@
         "jul_nov_cases": 3994,
         "jul_nov_pct_vac": 33.7
       },
-      "notes": "Preliminary 45-jurisdiction PSU age study; Table 6 paralytic (5,393) + nonparalytic (4,893) = 10,286."
+      "notes": "Preliminary 45-jurisdiction PSU age study; Table 6 paralytic (5,393) + nonparalytic (4,893) = 10,286.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_np_0_4",
@@ -599,7 +673,12 @@
         "jul_nov_cases": 792,
         "jul_nov_pct_vac": 35.5
       },
-      "notes": "case_share_pct 20 printed in Table 3 (computed 19.8 pct)."
+      "notes": "case_share_pct 20 printed in Table 3 (computed 19.8 pct).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_np_5_9",
@@ -626,7 +705,12 @@
         "jul_nov_cases": 1063,
         "jul_nov_pct_vac": 58.7
       },
-      "notes": "case_share_pct 27 printed in Table 3 (computed 26.8 pct)."
+      "notes": "case_share_pct 27 printed in Table 3 (computed 26.8 pct).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_np_10_14",
@@ -653,7 +737,12 @@
         "jul_nov_cases": 658,
         "jul_nov_pct_vac": 42.4
       },
-      "notes": "case_share_pct 16 printed in Table 3 (computed 16.3 pct)."
+      "notes": "case_share_pct 16 printed in Table 3 (computed 16.3 pct).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_np_15_19",
@@ -679,7 +768,12 @@
         "jul_nov_cases": 411,
         "jul_nov_pct_vac": 15.8
       },
-      "notes": "Combined with 20+ (1,322) equals Table 3 15+ share 37 pct (37.1 pct)."
+      "notes": "Combined with 20+ (1,322) equals Table 3 15+ share 37 pct (37.1 pct).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_np_20p",
@@ -704,7 +798,11 @@
         "jul_nov_cases": 1070,
         "jul_nov_pct_vac": 9.1
       },
-      "notes": "Combined with 15-19 (495) equals Table 3 15+ share 37 pct (37.1 pct)."
+      "notes": "Combined with 15-19 (495) equals Table 3 15+ share 37 pct (37.1 pct).",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_t6_np_0_19",
@@ -730,7 +828,12 @@
         "jul_nov_pct_vac": 42.7
       },
       "notes": "Subtotal 970+1309+797+495=3571.",
-      "partition_axis": "age_0_19"
+      "partition_axis": "age_0_19",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_safety_u30d_all",
@@ -746,7 +849,10 @@
       "denominator_type": "other",
       "is_primary_extract": "TRUE",
       "locator": "p.2 (j.p.382)",
-      "notes": "Poliomyelitis cases within 30d of IPV (>70M inoculations given in 1956); excludes >300 Chicago cases."
+      "notes": "Poliomyelitis cases within 30d of IPV (>70M inoculations given in 1956); excludes >300 Chicago cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "us56_safety_u30d_par",
@@ -772,7 +878,10 @@
         "opposite_limb_only": 6,
         "both_limbs": 4
       },
-      "notes": "No Cutter-like clustering; excess 15 correlated limb cases implies <1 per million inoculations if causal."
+      "notes": "No Cutter-like clustering; excess 15 correlated limb cases implies <1 per million inoculations if causal.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "us56_3dose_reg_total",
@@ -800,7 +909,10 @@
         "lab_pending": 4,
         "confirmed_fatal_retained": 1
       },
-      "notes": "Registry established Sept 1956 with stricter criteria than routine reporting; 3 deaths reported (1 unvaccinated on recheck, 1 ADEM on pathology, 1 5-yr boy compatible autopsy w/o brain/cord)."
+      "notes": "Registry established Sept 1956 with stricter criteria than routine reporting; 3 deaths reported (1 unvaccinated on recheck, 1 ADEM on pathology, 1 5-yr boy compatible autopsy w/o brain/cord).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "us56_chicago_total",
@@ -823,7 +935,10 @@
         "pct_nonwhite_1952": 14,
         "doses_mass_campaign_m": ">1.5"
       },
-      "notes": "Lower bound >1,100 cases; predominantly PV1; ~30 per 100,000. Sub-national city outbreak."
+      "notes": "Lower bound >1,100 cases; predominantly PV1; ~30 per 100,000. Sub-national city outbreak.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -1030,7 +1145,9 @@
       },
       "notes": "Overall total across 45 reporting jurisdictions.",
       "n_exposed_or_controls": 2352,
-      "n_unexposed_or_controls": 7934
+      "n_unexposed_or_controls": 7934,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "us56_nfip_fig6_0d",
@@ -1045,7 +1162,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.8 (j.p.388), Fig. 6; p.7 (j.p.387) text",
-      "notes": "NFIP study of 3,198 hospitalized acute polio patients across 408 hospitals in 48 states; dose-specific n not printed."
+      "notes": "NFIP study of 3,198 hospitalized acute polio patients across 408 hospitals in 48 states; dose-specific n not printed.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "us56_nfip_fig6_1d",
@@ -1060,7 +1179,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.8 (j.p.388), Fig. 6",
-      "notes": "Printed verbatim on bar; dose-specific n not printed (total n=3,198)."
+      "notes": "Printed verbatim on bar; dose-specific n not printed (total n=3,198).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "us56_nfip_fig6_2d",
@@ -1075,7 +1196,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.8 (j.p.388), Fig. 6",
-      "notes": "Printed verbatim on bar; dose-specific n not printed (total n=3,198)."
+      "notes": "Printed verbatim on bar; dose-specific n not printed (total n=3,198).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "us56_nfip_fig6_3dp",
@@ -1090,7 +1213,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.8 (j.p.388), Fig. 6; p.7 (j.p.387) text",
-      "notes": "Printed verbatim on bar; dose-specific n not printed (total n=3,198)."
+      "notes": "Printed verbatim on bar; dose-specific n not printed (total n=3,198).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "us56_t7_ca",
@@ -1193,7 +1318,9 @@
         "total_vac_cases_analyzed_approx": 400,
         "within_30d_approx": 300
       },
-      "notes": "No provoking effect observed during mass epidemic IPV campaign (>1.5M doses in <2 mo)."
+      "notes": "No provoking effect observed during mass epidemic IPV campaign (>1.5M doses in <2 mo).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [

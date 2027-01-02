@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "lepine_1955_who_prophylaxie",
   "pdf_sha256": "b1c9ed73c625f6ae5b6c646bb56541bad00c1c50afa3011bbb9c66128c261de4",
   "pdf_page_count": 26,
@@ -177,7 +177,9 @@
       "clinical_endpoint": "fatal",
       "serotype_stratum": "all_PV_untyped",
       "is_canonical_partition": "FALSE",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "lepine_1955_who_prophylaxie_s2",
@@ -192,7 +194,9 @@
       "clinical_endpoint": "paralytic_all",
       "serotype_stratum": "all_PV_untyped",
       "is_canonical_partition": "FALSE",
-      "denominator_type": "case_only_no_denom"
+      "denominator_type": "case_only_no_denom",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "lepine_1955_who_prophylaxie_s3",
@@ -208,7 +212,9 @@
       "serotype_stratum": "all_PV_untyped",
       "is_canonical_partition": "FALSE",
       "denominator_type": "resident_population",
-      "reported_rate_per_100k": 3.3
+      "reported_rate_per_100k": 3.3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "lepine_1955_who_prophylaxie_s3",
@@ -224,7 +230,9 @@
       "serotype_stratum": "PV1",
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
-      "case_share_pct": 78
+      "case_share_pct": 78,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "lepine_1955_who_prophylaxie_s3",
@@ -240,7 +248,9 @@
       "serotype_stratum": "PV2",
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
-      "case_share_pct": 6
+      "case_share_pct": 6,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "setting_id": "lepine_1955_who_prophylaxie_s3",
@@ -256,7 +266,9 @@
       "serotype_stratum": "PV3",
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
-      "case_share_pct": 16
+      "case_share_pct": 16,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ]
 }

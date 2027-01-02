@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "BR_SILVA_2025",
   "pdf_sha256": "da7a80c0ba9efaea21da4f6b68cbe034d190d45a217d62ea4ae5a70679ab6278",
   "pdf_page_count": 8,
@@ -116,7 +116,8 @@
       "denominator_value": 50599540,
       "reported_rate_per_100k": 0.004,
       "vapp_exposure_class": "recipient",
-      "notes": "Aggregate preserved for denominator. Both cases represented below."
+      "notes": "Aggregate preserved for denominator. Both cases represented below.",
+      "time_basis": "period"
     },
     {
       "obs_id": "sil25_br_y2022",
@@ -178,7 +179,10 @@
       "pid_or_cofactor": "Malnutrition Z -2",
       "onset_interval_days": "3",
       "residual_outcome": "Motor deficit at 60 days",
-      "notes": "August, Pará. Fever and weak hypotonic right leg. Stool day 24 positive."
+      "notes": "August, Pará. Fever and weak hypotonic right leg. Stool day 24 positive.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 3.4167
     },
     {
       "case_id": "sil25_br_boy2",
@@ -196,7 +200,10 @@
       "pid_or_cofactor": "X-linked agammaglobulinemia",
       "onset_interval_days": "13",
       "residual_outcome": "Motor deficit at 60 days",
-      "notes": "January, São Paulo. Weak hypotonic legs and left arm day 15. CSF day 4 positive, both stools negative through day 12."
+      "notes": "January, São Paulo. Weak hypotonic legs and left arm day 15. CSF day 4 positive, both stools negative through day 12.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 1.3333
     },
     {
       "case_id": "sil25_br_excluded",
@@ -209,7 +216,10 @@
       "clinical_endpoint": "afp_declared_all_causes",
       "isolated_serotype": "Sabin3",
       "vaccine_history": "No OPV in child or contacts",
-      "notes": "Stool positive. Possible environmental exposure near open sewage. Separate from the two vaccine recipients."
+      "notes": "Stool positive. Possible environmental exposure near open sewage. Separate from the two vaccine recipients.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2.25
     }
   ],
   "virological_surveillance_and_shedding": [
@@ -301,7 +311,9 @@
       "cases_unexposed": 1,
       "obs_year_start": 2022,
       "obs_year_end": 2023,
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sil25_br_ipv_doses",
@@ -317,7 +329,9 @@
       "cases_unexposed": 1,
       "obs_year_start": 2022,
       "obs_year_end": 2023,
-      "value_provenance": "arithmetic_sum_of_printed"
+      "value_provenance": "arithmetic_sum_of_printed",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [

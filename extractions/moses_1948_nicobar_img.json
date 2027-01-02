@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "moses_1948_nicobar_img",
   "pdf_sha256": "a68b02afe9d3d3b8ca073b0e1a137ebc2f195c48156853bc6be4f0ec5d49ef6f",
   "pdf_page_count": 9,
@@ -154,7 +154,10 @@
       "locator": "p. 357",
       "deaths_n": 221,
       "denominator_value": 8722,
-      "cases_n": 976
+      "cases_n": 976,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_admitted",
@@ -169,7 +172,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 358 Table VI",
       "deaths_n": 118,
-      "cases_n": 873
+      "cases_n": 873,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_outside",
@@ -185,7 +191,10 @@
       "locator": "p. 357",
       "notes": "Village deaths outside hospital, included among paralytic outcomes in text.",
       "deaths_n": 103,
-      "cases_n": 103
+      "cases_n": 103,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_paralytic",
@@ -201,7 +210,10 @@
       "locator": "p. 357",
       "notes": "566 admitted plus 103 village deaths. Nonfatal nonadmissions incompletely ascertained.",
       "deaths_n": 221,
-      "cases_n": 669
+      "cases_n": 669,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_family",
@@ -217,7 +229,10 @@
       "locator": "p. 358",
       "notes": "One joint family within four days. Dates unspecified within epidemic.",
       "denominator_value": 97,
-      "cases_n": 25
+      "cases_n": 25,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npmale0",
@@ -240,7 +255,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 12,
       "age_min_yr": 0,
-      "age_max_yr": 2
+      "age_max_yr": 2,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npmale1",
@@ -261,7 +281,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 29,
       "age_min_yr": 3,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npmale2",
@@ -282,7 +307,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 47,
       "age_min_yr": 6,
-      "age_max_yr": 10
+      "age_max_yr": 10,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npmale3",
@@ -303,7 +333,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 30,
       "age_min_yr": 11,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npmale4",
@@ -324,7 +359,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 21,
       "age_min_yr": 16,
-      "age_max_yr": 20
+      "age_max_yr": 20,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npmale5",
@@ -345,7 +385,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 9,
       "age_min_yr": 21,
-      "age_max_yr": 25
+      "age_max_yr": 25,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 26,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npmale6",
@@ -366,7 +411,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 7,
       "age_min_yr": 26,
-      "age_max_yr": 30
+      "age_max_yr": 30,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 26,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npmale7",
@@ -387,7 +437,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 3,
       "age_min_yr": 31,
-      "age_max_yr": 35
+      "age_max_yr": 35,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "age_upper_exclusive_yr": 36,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npmale8",
@@ -408,7 +463,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 3,
       "age_min_yr": 36,
-      "age_max_yr": 40
+      "age_max_yr": 40,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 36,
+      "age_upper_exclusive_yr": 41,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npmale9",
@@ -426,7 +486,10 @@
       "notes": "Hospital nonparalytic, meningitis unspecified",
       "extra": {},
       "denominator_value": 4374,
-      "cases_n": 161
+      "cases_n": 161,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npfemale0",
@@ -449,7 +512,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 14,
       "age_min_yr": 0,
-      "age_max_yr": 2
+      "age_max_yr": 2,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npfemale1",
@@ -470,7 +538,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 20,
       "age_min_yr": 3,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npfemale2",
@@ -491,7 +564,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 30,
       "age_min_yr": 6,
-      "age_max_yr": 10
+      "age_max_yr": 10,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npfemale3",
@@ -512,7 +590,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 25,
       "age_min_yr": 11,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npfemale4",
@@ -533,7 +616,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 21,
       "age_min_yr": 16,
-      "age_max_yr": 20
+      "age_max_yr": 20,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npfemale5",
@@ -554,7 +642,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 9,
       "age_min_yr": 21,
-      "age_max_yr": 25
+      "age_max_yr": 25,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 26,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npfemale6",
@@ -575,7 +668,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 23,
       "age_min_yr": 26,
-      "age_max_yr": 30
+      "age_max_yr": 30,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 26,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npfemale7",
@@ -596,7 +694,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 2,
       "age_min_yr": 31,
-      "age_max_yr": 35
+      "age_max_yr": 35,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "age_upper_exclusive_yr": 36,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npfemale8",
@@ -617,7 +720,12 @@
       "partition_axis": "age_x_sex",
       "cases_n": 2,
       "age_min_yr": 36,
-      "age_max_yr": 40
+      "age_max_yr": 40,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 36,
+      "age_upper_exclusive_yr": 41,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npfemale9",
@@ -635,7 +743,10 @@
       "notes": "Hospital nonparalytic, meningitis unspecified",
       "extra": {},
       "denominator_value": 4348,
-      "cases_n": 146
+      "cases_n": 146,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npall0",
@@ -658,7 +769,12 @@
       "partition_axis": "age",
       "cases_n": 26,
       "age_min_yr": 0,
-      "age_max_yr": 2
+      "age_max_yr": 2,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npall1",
@@ -679,7 +795,12 @@
       "partition_axis": "age",
       "cases_n": 49,
       "age_min_yr": 3,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npall2",
@@ -700,7 +821,12 @@
       "partition_axis": "age",
       "cases_n": 77,
       "age_min_yr": 6,
-      "age_max_yr": 10
+      "age_max_yr": 10,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npall3",
@@ -721,7 +847,12 @@
       "partition_axis": "age",
       "cases_n": 55,
       "age_min_yr": 11,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npall4",
@@ -742,7 +873,12 @@
       "partition_axis": "age",
       "cases_n": 42,
       "age_min_yr": 16,
-      "age_max_yr": 20
+      "age_max_yr": 20,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npall5",
@@ -763,7 +899,12 @@
       "partition_axis": "age",
       "cases_n": 18,
       "age_min_yr": 21,
-      "age_max_yr": 25
+      "age_max_yr": 25,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 26,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npall6",
@@ -784,7 +925,12 @@
       "partition_axis": "age",
       "cases_n": 30,
       "age_min_yr": 26,
-      "age_max_yr": 30
+      "age_max_yr": 30,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 26,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npall7",
@@ -805,7 +951,12 @@
       "partition_axis": "age",
       "cases_n": 5,
       "age_min_yr": 31,
-      "age_max_yr": 35
+      "age_max_yr": 35,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "age_upper_exclusive_yr": 36,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npall8",
@@ -826,7 +977,12 @@
       "partition_axis": "age",
       "cases_n": 5,
       "age_min_yr": 36,
-      "age_max_yr": 40
+      "age_max_yr": 40,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 36,
+      "age_upper_exclusive_yr": 41,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_npall9",
@@ -844,7 +1000,10 @@
       "notes": "Hospital nonparalytic, meningitis unspecified",
       "extra": {},
       "denominator_value": 8722,
-      "cases_n": 307
+      "cases_n": 307,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale0",
@@ -868,7 +1027,12 @@
       "deaths_n": 3,
       "cases_n": 15,
       "age_min_yr": 0,
-      "age_max_yr": 2
+      "age_max_yr": 2,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale1",
@@ -892,7 +1056,12 @@
       "deaths_n": 8,
       "cases_n": 54,
       "age_min_yr": 3,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale2",
@@ -916,7 +1085,12 @@
       "deaths_n": 15,
       "cases_n": 74,
       "age_min_yr": 6,
-      "age_max_yr": 10
+      "age_max_yr": 10,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale3",
@@ -940,7 +1114,12 @@
       "deaths_n": 11,
       "cases_n": 54,
       "age_min_yr": 11,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale4",
@@ -964,7 +1143,12 @@
       "deaths_n": 14,
       "cases_n": 46,
       "age_min_yr": 16,
-      "age_max_yr": 20
+      "age_max_yr": 20,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale5",
@@ -988,7 +1172,12 @@
       "deaths_n": 16,
       "cases_n": 63,
       "age_min_yr": 21,
-      "age_max_yr": 25
+      "age_max_yr": 25,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 26,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale6",
@@ -1012,7 +1201,12 @@
       "deaths_n": 4,
       "cases_n": 18,
       "age_min_yr": 26,
-      "age_max_yr": 30
+      "age_max_yr": 30,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 26,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale7",
@@ -1036,7 +1230,12 @@
       "deaths_n": 0,
       "cases_n": 7,
       "age_min_yr": 31,
-      "age_max_yr": 35
+      "age_max_yr": 35,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "age_upper_exclusive_yr": 36,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale8",
@@ -1060,7 +1259,12 @@
       "deaths_n": 1,
       "cases_n": 1,
       "age_min_yr": 36,
-      "age_max_yr": 40
+      "age_max_yr": 40,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 36,
+      "age_upper_exclusive_yr": 41,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale9",
@@ -1084,7 +1288,12 @@
       "deaths_n": 0,
       "cases_n": 1,
       "age_min_yr": 41,
-      "age_max_yr": 45
+      "age_max_yr": 45,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 41,
+      "age_upper_exclusive_yr": 46,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pmale10",
@@ -1105,7 +1314,10 @@
       },
       "deaths_n": 72,
       "denominator_value": 4374,
-      "cases_n": 333
+      "cases_n": 333,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale0",
@@ -1129,7 +1341,12 @@
       "deaths_n": 2,
       "cases_n": 11,
       "age_min_yr": 0,
-      "age_max_yr": 2
+      "age_max_yr": 2,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale1",
@@ -1153,7 +1370,12 @@
       "deaths_n": 4,
       "cases_n": 28,
       "age_min_yr": 3,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale2",
@@ -1177,7 +1399,12 @@
       "deaths_n": 7,
       "cases_n": 50,
       "age_min_yr": 6,
-      "age_max_yr": 10
+      "age_max_yr": 10,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale3",
@@ -1201,7 +1428,12 @@
       "deaths_n": 4,
       "cases_n": 42,
       "age_min_yr": 11,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale4",
@@ -1225,7 +1457,12 @@
       "deaths_n": 14,
       "cases_n": 50,
       "age_min_yr": 16,
-      "age_max_yr": 20
+      "age_max_yr": 20,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale5",
@@ -1249,7 +1486,12 @@
       "deaths_n": 11,
       "cases_n": 38,
       "age_min_yr": 21,
-      "age_max_yr": 25
+      "age_max_yr": 25,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 26,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale6",
@@ -1273,7 +1515,12 @@
       "deaths_n": 4,
       "cases_n": 14,
       "age_min_yr": 26,
-      "age_max_yr": 30
+      "age_max_yr": 30,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 26,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale7",
@@ -1297,7 +1544,12 @@
       "deaths_n": 0,
       "cases_n": 0,
       "age_min_yr": 31,
-      "age_max_yr": 35
+      "age_max_yr": 35,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "age_upper_exclusive_yr": 36,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale8",
@@ -1321,7 +1573,12 @@
       "deaths_n": 0,
       "cases_n": 0,
       "age_min_yr": 36,
-      "age_max_yr": 40
+      "age_max_yr": 40,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 36,
+      "age_upper_exclusive_yr": 41,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale9",
@@ -1345,7 +1602,12 @@
       "deaths_n": 0,
       "cases_n": 0,
       "age_min_yr": 41,
-      "age_max_yr": 45
+      "age_max_yr": 45,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 41,
+      "age_upper_exclusive_yr": 46,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pfemale10",
@@ -1366,7 +1628,10 @@
       },
       "deaths_n": 46,
       "denominator_value": 4348,
-      "cases_n": 233
+      "cases_n": 233,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall0",
@@ -1390,7 +1655,12 @@
       "deaths_n": 5,
       "cases_n": 26,
       "age_min_yr": 0,
-      "age_max_yr": 2
+      "age_max_yr": 2,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall1",
@@ -1414,7 +1684,12 @@
       "deaths_n": 12,
       "cases_n": 82,
       "age_min_yr": 3,
-      "age_max_yr": 5
+      "age_max_yr": 5,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall2",
@@ -1438,7 +1713,12 @@
       "deaths_n": 22,
       "cases_n": 124,
       "age_min_yr": 6,
-      "age_max_yr": 10
+      "age_max_yr": 10,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall3",
@@ -1462,7 +1742,12 @@
       "deaths_n": 15,
       "cases_n": 96,
       "age_min_yr": 11,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall4",
@@ -1486,7 +1771,12 @@
       "deaths_n": 28,
       "cases_n": 96,
       "age_min_yr": 16,
-      "age_max_yr": 20
+      "age_max_yr": 20,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall5",
@@ -1510,7 +1800,12 @@
       "deaths_n": 27,
       "cases_n": 101,
       "age_min_yr": 21,
-      "age_max_yr": 25
+      "age_max_yr": 25,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 26,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall6",
@@ -1534,7 +1829,12 @@
       "deaths_n": 8,
       "cases_n": 32,
       "age_min_yr": 26,
-      "age_max_yr": 30
+      "age_max_yr": 30,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 26,
+      "age_upper_exclusive_yr": 31,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall7",
@@ -1558,7 +1858,12 @@
       "deaths_n": 0,
       "cases_n": 7,
       "age_min_yr": 31,
-      "age_max_yr": 35
+      "age_max_yr": 35,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 31,
+      "age_upper_exclusive_yr": 36,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall8",
@@ -1582,7 +1887,12 @@
       "deaths_n": 1,
       "cases_n": 1,
       "age_min_yr": 36,
-      "age_max_yr": 40
+      "age_max_yr": 40,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 36,
+      "age_upper_exclusive_yr": 41,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall9",
@@ -1606,7 +1916,12 @@
       "deaths_n": 0,
       "cases_n": 1,
       "age_min_yr": 41,
-      "age_max_yr": 45
+      "age_max_yr": 45,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 41,
+      "age_upper_exclusive_yr": 46,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_pall10",
@@ -1627,7 +1942,10 @@
       },
       "deaths_n": 118,
       "denominator_value": 8722,
-      "cases_n": 566
+      "cases_n": 566,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_muspar",
@@ -1657,7 +1975,10 @@
       "obs_year_end": 1947,
       "deaths_n": 18,
       "denominator_value": 1068,
-      "cases_n": 73
+      "cases_n": 73,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_musnonpar",
@@ -1684,7 +2005,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 1068,
-      "cases_n": 26
+      "cases_n": 26,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_musadmissions",
@@ -1710,7 +2034,10 @@
       "obs_year_end": 1947,
       "deaths_n": 18,
       "denominator_value": 1068,
-      "cases_n": 99
+      "cases_n": 99,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kinmaipar",
@@ -1740,7 +2067,10 @@
       "obs_year_end": 1947,
       "deaths_n": 6,
       "denominator_value": 416,
-      "cases_n": 32
+      "cases_n": 32,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kinmainonpar",
@@ -1767,7 +2097,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 416,
-      "cases_n": 43
+      "cases_n": 43,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kinmaiadmissions",
@@ -1793,7 +2126,10 @@
       "obs_year_end": 1947,
       "deaths_n": 6,
       "denominator_value": 416,
-      "cases_n": 75
+      "cases_n": 75,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_lapattipar",
@@ -1823,7 +2159,10 @@
       "obs_year_end": 1947,
       "deaths_n": 11,
       "denominator_value": 1291,
-      "cases_n": 58
+      "cases_n": 58,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_lapattinonpar",
@@ -1850,7 +2189,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 1291,
-      "cases_n": 37
+      "cases_n": 37,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_lapattiadmissions",
@@ -1876,7 +2218,10 @@
       "obs_year_end": 1947,
       "deaths_n": 11,
       "denominator_value": 1291,
-      "cases_n": 95
+      "cases_n": 95,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_tapoiminpar",
@@ -1906,7 +2251,10 @@
       "obs_year_end": 1947,
       "deaths_n": 3,
       "denominator_value": 323,
-      "cases_n": 20
+      "cases_n": 20,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_tapoiminnonpar",
@@ -1933,7 +2281,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 323,
-      "cases_n": 19
+      "cases_n": 19,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_tapoiminadmissions",
@@ -1959,7 +2310,10 @@
       "obs_year_end": 1947,
       "deaths_n": 3,
       "denominator_value": 323,
-      "cases_n": 39
+      "cases_n": 39,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_chukchuciapar",
@@ -1989,7 +2343,10 @@
       "obs_year_end": 1947,
       "deaths_n": 4,
       "denominator_value": 618,
-      "cases_n": 19
+      "cases_n": 19,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_chukchucianonpar",
@@ -2016,7 +2373,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 618,
-      "cases_n": 13
+      "cases_n": 13,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_chukchuciaadmissions",
@@ -2042,7 +2402,10 @@
       "obs_year_end": 1947,
       "deaths_n": 4,
       "denominator_value": 618,
-      "cases_n": 32
+      "cases_n": 32,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kanvakapar",
@@ -2072,7 +2435,10 @@
       "obs_year_end": 1947,
       "deaths_n": 8,
       "denominator_value": 447,
-      "cases_n": 28
+      "cases_n": 28,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kanvakanonpar",
@@ -2099,7 +2465,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 447,
-      "cases_n": 24
+      "cases_n": 24,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kanvakaadmissions",
@@ -2125,7 +2494,10 @@
       "obs_year_end": 1947,
       "deaths_n": 8,
       "denominator_value": 447,
-      "cases_n": 52
+      "cases_n": 52,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_tamalupar",
@@ -2155,7 +2527,10 @@
       "obs_year_end": 1947,
       "deaths_n": 5,
       "denominator_value": 695,
-      "cases_n": 16
+      "cases_n": 16,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_tamalunonpar",
@@ -2182,7 +2557,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 695,
-      "cases_n": 14
+      "cases_n": 14,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_tamaluadmissions",
@@ -2208,7 +2586,10 @@
       "obs_year_end": 1947,
       "deaths_n": 5,
       "denominator_value": 695,
-      "cases_n": 30
+      "cases_n": 30,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_percapar",
@@ -2238,7 +2619,10 @@
       "obs_year_end": 1947,
       "deaths_n": 7,
       "denominator_value": 725,
-      "cases_n": 35
+      "cases_n": 35,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_percanonpar",
@@ -2265,7 +2649,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 725,
-      "cases_n": 7
+      "cases_n": 7,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_percaadmissions",
@@ -2291,7 +2678,10 @@
       "obs_year_end": 1947,
       "deaths_n": 7,
       "denominator_value": 725,
-      "cases_n": 42
+      "cases_n": 42,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_malaccapar",
@@ -2321,7 +2711,10 @@
       "obs_year_end": 1947,
       "deaths_n": 8,
       "denominator_value": 693,
-      "cases_n": 49
+      "cases_n": 49,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_malaccanonpar",
@@ -2348,7 +2741,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 693,
-      "cases_n": 3
+      "cases_n": 3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_malaccaadmissions",
@@ -2374,7 +2770,10 @@
       "obs_year_end": 1947,
       "deaths_n": 8,
       "denominator_value": 693,
-      "cases_n": 52
+      "cases_n": 52,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kakanapar",
@@ -2404,7 +2803,10 @@
       "obs_year_end": 1947,
       "deaths_n": 17,
       "denominator_value": 436,
-      "cases_n": 69
+      "cases_n": 69,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kakananonpar",
@@ -2431,7 +2833,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 436,
-      "cases_n": 12
+      "cases_n": 12,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kakanaadmissions",
@@ -2457,7 +2862,10 @@
       "obs_year_end": 1947,
       "deaths_n": 17,
       "denominator_value": 436,
-      "cases_n": 81
+      "cases_n": 81,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kemiospar",
@@ -2487,7 +2895,10 @@
       "obs_year_end": 1947,
       "deaths_n": 4,
       "denominator_value": 472,
-      "cases_n": 41
+      "cases_n": 41,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kemiosnonpar",
@@ -2514,7 +2925,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 472,
-      "cases_n": 25
+      "cases_n": 25,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_kemiosadmissions",
@@ -2540,7 +2954,10 @@
       "obs_year_end": 1947,
       "deaths_n": 4,
       "denominator_value": 472,
-      "cases_n": 66
+      "cases_n": 66,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_arongpar",
@@ -2570,7 +2987,10 @@
       "obs_year_end": 1947,
       "deaths_n": 13,
       "denominator_value": 535,
-      "cases_n": 50
+      "cases_n": 50,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_arongnonpar",
@@ -2597,7 +3017,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 535,
-      "cases_n": 29
+      "cases_n": 29,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_arongadmissions",
@@ -2623,7 +3046,10 @@
       "obs_year_end": 1947,
       "deaths_n": 13,
       "denominator_value": 535,
-      "cases_n": 79
+      "cases_n": 79,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_savipar",
@@ -2653,7 +3079,10 @@
       "obs_year_end": 1947,
       "deaths_n": 10,
       "denominator_value": 797,
-      "cases_n": 62
+      "cases_n": 62,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_savinonpar",
@@ -2680,7 +3109,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 797,
-      "cases_n": 27
+      "cases_n": 27,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_saviadmissions",
@@ -2706,7 +3138,10 @@
       "obs_year_end": 1947,
       "deaths_n": 10,
       "denominator_value": 797,
-      "cases_n": 89
+      "cases_n": 89,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_tituppar",
@@ -2736,7 +3171,10 @@
       "obs_year_end": 1947,
       "deaths_n": 4,
       "denominator_value": 206,
-      "cases_n": 14
+      "cases_n": 14,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_titupnonpar",
@@ -2763,7 +3201,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "denominator_value": 206,
-      "cases_n": 28
+      "cases_n": 28,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_car_titupadmissions",
@@ -2789,7 +3230,10 @@
       "obs_year_end": 1947,
       "deaths_n": 4,
       "denominator_value": 206,
-      "cases_n": 42
+      "cases_n": 42,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_group_all",
@@ -2808,7 +3252,10 @@
       },
       "deaths_n": 29,
       "denominator_value": 1200,
-      "cases_n": 123
+      "cases_n": 123,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_group_p",
@@ -2824,7 +3271,10 @@
       "locator": "p. 360",
       "deaths_n": 29,
       "denominator_value": 1200,
-      "cases_n": 98
+      "cases_n": 98,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_group_local",
@@ -2842,7 +3292,10 @@
       "obs_year_start": 1947,
       "obs_year_end": 1947,
       "deaths_n": 0,
-      "cases_n": 4
+      "cases_n": 4,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_chaura_p",
@@ -2861,7 +3314,10 @@
       "obs_year_end": 1947,
       "deaths_n": 30,
       "denominator_value": 1200,
-      "cases_n": 45
+      "cases_n": 45,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "moses_1948_nicobar_img_comparison_none",
@@ -2915,7 +3371,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 357",
       "age_yr": 22,
-      "sex_stratum": "female"
+      "sex_stratum": "female",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 22
     },
     {
       "case_id": "moses_1948_nicobar_img_group_visitor",
@@ -2927,7 +3386,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 359",
       "age_yr": 8,
-      "sex_stratum": "male"
+      "sex_stratum": "male",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8
     },
     {
       "case_id": "moses_1948_nicobar_img_group_visitor_contact",
@@ -2939,7 +3401,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 359",
       "age_yr": 20,
-      "sex_stratum": "female"
+      "sex_stratum": "female",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 20
     },
     {
       "case_id": "moses_1948_nicobar_img_group_child",
@@ -2950,7 +3415,10 @@
       "notes": "Both lower limbs paralysed.",
       "is_primary_extract": "TRUE",
       "locator": "p. 359",
-      "age_yr": 4
+      "age_yr": 4,
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     }
   ]
 }

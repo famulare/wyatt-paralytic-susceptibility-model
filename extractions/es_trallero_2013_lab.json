@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_trallero_2013_lab",
   "pdf_sha256": "faa095525e0a0286c0e41640ec21e718cab13e9511d8a05ee0b6b92ec8e3833e",
   "pdf_page_count": 9,
@@ -179,7 +179,12 @@
       "locator": "p.476,Fig 4",
       "visual_verified": "TRUE",
       "notes": "All-cause declared AFP sum 2006-2012 (total 1998-2012 = 570; 0 WPV); summed annual labels printed in Fig. 4.",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     },
     {
       "obs_id": "es_afp_98_05",
@@ -206,7 +211,12 @@
       "locator": "p.476,Fig 4",
       "visual_verified": "TRUE",
       "notes": "All-cause declared AFP sum 1998-2005 (NOT confirmed polio; 0 WPV); summed annual labels printed in Fig. 4.",
-      "is_canonical_partition": "TRUE"
+      "is_canonical_partition": "TRUE",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "period"
     }
   ],
   "human_serology": [],
@@ -334,7 +344,9 @@
       "notes": "16 PV2 (2005) + 3 PV2 (2006) isolates; <99% VP1; 2 Sabin-1 non-structural recomb sites; 216d contact in Ref 17 Avellon 2008",
       "contrast_design": "case_only_split",
       "obs_year_start": 2005,
-      "obs_year_end": 2005
+      "obs_year_end": 2005,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cdsc1985_finland_bmj",
   "pdf_sha256": "1d33ada67eda8d40b6357b99b777cd405e1d6364ed9a85f34f9115aa1d119645",
   "pdf_page_count": 2,
@@ -105,7 +105,9 @@
           "kinnunen1986_finland_1984_cases",
           "kinnunen_1986_finland_pv3"
         ]
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -130,7 +132,10 @@
           "kinnunen_1986_finland_pv3"
         ]
       },
-      "person_cluster_id": "fi84_hovi_pt3"
+      "person_cluster_id": "fi84_hovi_pt3",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 6
     },
     {
       "case_id": "cdsc85_fi_case2",
@@ -153,7 +158,10 @@
           "kinnunen_1986_finland_pv3"
         ]
       },
-      "person_cluster_id": "fi84_hovi_pt7"
+      "person_cluster_id": "fi84_hovi_pt7",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 31
     },
     {
       "case_id": "cdsc85_fi_case3",
@@ -176,7 +184,10 @@
           "kinnunen_1986_finland_pv3"
         ]
       },
-      "person_cluster_id": "fi84_hovi_pt9"
+      "person_cluster_id": "fi84_hovi_pt9",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 33
     },
     {
       "case_id": "cdsc85_fi_case4",
@@ -199,7 +210,10 @@
           "kinnunen_1986_finland_pv3"
         ]
       },
-      "person_cluster_id": "fi84_hovi_pt4"
+      "person_cluster_id": "fi84_hovi_pt4",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17
     },
     {
       "case_id": "cdsc85_fi_case5",
@@ -222,7 +236,10 @@
           "kinnunen_1986_finland_pv3"
         ]
       },
-      "person_cluster_id": "fi84_hovi_pt6"
+      "person_cluster_id": "fi84_hovi_pt6",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 12
     },
     {
       "case_id": "cdsc85_fi_case6",
@@ -245,7 +262,10 @@
           "kinnunen_1986_finland_pv3"
         ]
       },
-      "person_cluster_id": "fi84_hovi_pt5"
+      "person_cluster_id": "fi84_hovi_pt5",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     }
   ],
   "virological_surveillance_and_shedding": [

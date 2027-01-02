@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jp_higashigawa_2010_jic",
   "pdf_sha256": "1c0db42018fd12abf6f5a081bb43aba836695b8497ffe086b88476853ec8148e",
   "pdf_page_count": 4,
@@ -327,7 +327,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.356-358,Table 1",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.58
     },
     {
       "case_id": "jp_sapporo_2007_ref12",
@@ -348,7 +351,10 @@
       "is_primary_extract": "FALSE",
       "locator": "p.358,Table 1 fn a",
       "visual_verified": "TRUE",
-      "notes": "NA"
+      "notes": "NA",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5
     }
   ],
   "animal_and_molecular_phenotypes": [],

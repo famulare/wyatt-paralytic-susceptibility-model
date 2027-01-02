@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "it_kindberg_2009_cd155_vapp_wpv",
   "pdf_sha256": "877bacf0256ce43053cb6a40f5e54a1ff762f5484f4b7526d353fc596f4e3604",
   "pdf_page_count": 4,
@@ -76,7 +76,9 @@
       "case_share_pct": 100,
       "is_primary_extract": "TRUE",
       "locator": "pp.934-935,Table II",
-      "notes": "2/15 (13.3%) heterozygous Ala67Thr (G/A), 0 A/A homozygous."
+      "notes": "2/15 (13.3%) heterozygous Ala67Thr (G/A), 0 A/A homozygous.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "it_kb09_vapp",
@@ -128,7 +130,11 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.934-935,Table II",
-      "notes": "Six survivors acquired wild-type paralytic polio before the mass vaccination campaigns of the 1960s. No follow-up interval is specified."
+      "notes": "Six survivors acquired wild-type paralytic polio before the mass vaccination campaigns of the 1960s. No follow-up interval is specified.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 59,
+      "age_upper_exclusive_yr": 96
     }
   ],
   "human_serology": [],
@@ -163,7 +169,9 @@
         "p_pearson_twosided": 0.55,
         "homozygotes_aa": 0
       },
-      "notes": "Primary study comparison. Recomputed OR=1.667 (95% CI 0.302-9.192) matches printed verbatim; two-sided Pearson chi-square P=0.55."
+      "notes": "Primary study comparison. Recomputed OR=1.667 (95% CI 0.302-9.192) matches printed verbatim; two-sided Pearson chi-square P=0.55.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "it_kb09_cd155_wpv_vs_it_ctrl",
@@ -220,7 +228,9 @@
         "het_patient": "3V",
         "homozygotes_aa": 0
       },
-      "notes": "Subgroup of it_kb09_cd155_total_vs_it_ctrl. Only heterozygote is patient 3V (1st dose, female, born 1990); immunodeficient patient 9V (agammaglobulinemia) is G/G wild-type."
+      "notes": "Subgroup of it_kb09_cd155_total_vs_it_ctrl. Only heterozygote is patient 3V (1st dose, female, born 1990); immunodeficient patient 9V (agammaglobulinemia) is G/G wild-type.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "it_kb09_cd155_total_vs_pooled_ctrl",
@@ -258,7 +268,9 @@
           "ALS_saunderson_2004": "13/110 (11.8%, MAF 0.059)"
         }
       },
-      "notes": "Pooled across 900 historical European controls (71+280+56+493=900; 6+19+4+37=66). Recomputed OR=1.944 (95% CI 0.430-8.797) matches printed verbatim; P=0.38. Table II also reprints PMA 6/30 and ALS 13/110 from Saunderson et al. (2004) for context."
+      "notes": "Pooled across 900 historical European controls (71+280+56+493=900; 6+19+4+37=66). Recomputed OR=1.944 (95% CI 0.430-8.797) matches printed verbatim; P=0.38. Table II also reprints PMA 6/30 and ALS 13/110 from Saunderson et al. (2004) for context.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -390,7 +402,10 @@
       "pid_or_cofactor": "Agammaglobulinemia (tentative autosomal recessive; ITA00-014, NOT XLA)",
       "is_primary_extract": "TRUE",
       "locator": "p.934,Table I",
-      "notes": "CONFIRMED match to it_buttinelli_2003_ivapp_sabin2 (ITA00-014): female, born 1998, 3rd dose OPV, agammaglobulinemia, explicitly cites Buttinelli et al. 2003 on p.934 and p.936. Wild-type G/G at CD155 Ala67Thr."
+      "notes": "CONFIRMED match to it_buttinelli_2003_ivapp_sabin2 (ITA00-014): female, born 1998, 3rd dose OPV, agammaglobulinemia, explicitly cites Buttinelli et al. 2003 on p.934 and p.936. Wild-type G/G at CD155 Ala67Thr.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.67
     }
   ],
   "animal_and_molecular_phenotypes": [],

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "bottiger1979_sweden_wpv2_who",
   "pdf_sha256": "be5caae97c3aefc5c06644504ba783b36d016186cf84f6a301c2a98d20a29ed8",
   "pdf_page_count": 5,
@@ -68,7 +68,10 @@
       "isolated_serotype": "PV2",
       "clinical_endpoint": "paralytic_all",
       "vaccine_history": "Unvaccinated",
-      "notes": "Paralysis 28 January, isolation confirmed 9 February."
+      "notes": "Paralysis 28 January, isolation confirmed 9 February.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     }
   ],
   "animal_and_molecular_phenotypes": [
@@ -244,7 +247,9 @@
           "≥15"
         ]
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "bottiger1979_sweden_wpv2_who_viro_id2",
@@ -263,7 +268,9 @@
       "extra": {
         "contact_group": "II"
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "bottiger1979_sweden_wpv2_who_viro_id3",
@@ -369,7 +376,9 @@
       "extra": {
         "contact_group": "III"
       },
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "bottiger1979_sweden_wpv2_who_viro_id9",

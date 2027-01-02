@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "sutter_1992_oman_dtp_provocation",
   "pdf_sha256": "7d30d58d771921ef67bcbdabe4cbfb1972bc7a7f9578ba1a0c8e6f69b31d1580",
   "pdf_page_count": 7,
@@ -93,7 +93,12 @@
       "case_share_pct": 78.0,
       "is_primary_extract": "TRUE",
       "locator": "p.445",
-      "notes": "Printed as seventy-eight percent of cases occurred in children <2 years old (87 cases/100,000 population)."
+      "notes": "Printed as seventy-eight percent of cases occurred in children <2 years old (87 cases/100,000 population).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om92_fig1_0_2m",
@@ -118,7 +123,12 @@
         "bar_top_y": 903,
         "x_axis_y": 1022
       },
-      "notes": "No table equivalent; pixel-calibrated from Fig. 1 (12 y-axis ticks 0-220 by 20). Non-canonical because nested rate-only series complementing om91_all_118."
+      "notes": "No table equivalent; pixel-calibrated from Fig. 1 (12 y-axis ticks 0-220 by 20). Non-canonical because nested rate-only series complementing om91_all_118.",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 0.25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om92_fig1_3_5m",
@@ -142,7 +152,12 @@
         "pixel_calibration_px_per_unit": 4.127,
         "bar_top_y": 547,
         "x_axis_y": 1022
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.25,
+      "age_upper_exclusive_yr": 0.5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om92_fig1_6_8m",
@@ -166,7 +181,12 @@
         "pixel_calibration_px_per_unit": 4.127,
         "bar_top_y": 194,
         "x_axis_y": 1022
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5,
+      "age_upper_exclusive_yr": 0.75,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om92_fig1_9_11m",
@@ -190,7 +210,12 @@
         "pixel_calibration_px_per_unit": 4.127,
         "bar_top_y": 575,
         "x_axis_y": 1022
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.75,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om92_fig1_12_17m",
@@ -214,7 +239,12 @@
         "pixel_calibration_px_per_unit": 4.127,
         "bar_top_y": 699,
         "x_axis_y": 1022
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 1.5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om92_fig1_18_23m",
@@ -238,7 +268,12 @@
         "pixel_calibration_px_per_unit": 4.127,
         "bar_top_y": 864,
         "x_axis_y": 1022
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 1.5,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om92_fig1_24_35m",
@@ -262,7 +297,12 @@
         "pixel_calibration_px_per_unit": 4.127,
         "bar_top_y": 943,
         "x_axis_y": 1022
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om92_fig1_36_47m",
@@ -286,7 +326,12 @@
         "pixel_calibration_px_per_unit": 4.127,
         "bar_top_y": 956,
         "x_axis_y": 1022
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "om92_fig1_48_59m",
@@ -310,7 +355,12 @@
         "pixel_calibration_px_per_unit": 4.127,
         "bar_top_y": 998,
         "x_axis_y": 1022
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 4,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [],

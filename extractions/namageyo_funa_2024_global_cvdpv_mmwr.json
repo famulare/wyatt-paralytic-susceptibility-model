@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "namageyo_funa_2024_global_cvdpv_mmwr",
   "pdf_sha256": "9a22d4462a7042ad4f1a1580034477b21e2ed8d4c620214fd4396936adc27c77",
   "pdf_page_count": 8,
@@ -634,7 +634,9 @@
       "denominator_type": "case_only_no_denom",
       "notes": "2022 comparison.",
       "obs_year_start": 2022,
-      "obs_year_end": 2022
+      "obs_year_end": 2022,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nf24_c2",
@@ -650,7 +652,9 @@
       "is_canonical_partition": "FALSE",
       "denominator_type": "case_only_no_denom",
       "obs_year_start": 2023,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nf24_c3",
@@ -668,7 +672,9 @@
       "obs_year_start": 2023,
       "obs_year_end": 2024,
       "parent_obs_id": "nf24_c2",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nf24_c4",
@@ -686,7 +692,9 @@
       "obs_year_start": 2023,
       "obs_year_end": 2024,
       "parent_obs_id": "nf24_c2",
-      "partition_axis": "serotype"
+      "partition_axis": "serotype",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nf24_c5",
@@ -706,7 +714,10 @@
       "extra": {
         "drc_cases": 70,
         "outbreaks": 29
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c6",
@@ -728,7 +739,10 @@
         "vp1_divergence": "15–27",
         "confirmation": "Sep 12, 2022",
         "latest": "Apr 27, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c7",
@@ -747,7 +761,9 @@
       "parent_obs_id": "nf24_c6",
       "partition_axis": "calendar_year",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nf24_c8",
@@ -766,7 +782,9 @@
       "parent_obs_id": "nf24_c6",
       "partition_axis": "calendar_year",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "nf24_c9",
@@ -788,7 +806,10 @@
         "vp1_divergence": "8–25",
         "confirmation": "Apr 10, 2023",
         "latest": "Jun 12, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c10",
@@ -812,7 +833,10 @@
         "latest": "Apr 7, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c11",
@@ -834,7 +858,10 @@
         "vp1_divergence": "24–37",
         "confirmation": "Sep 5, 2022",
         "latest": "Mar 20, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c12",
@@ -858,7 +885,10 @@
         "latest": "Nov 19, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c13",
@@ -882,7 +912,10 @@
         "latest": "Oct 27, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c14",
@@ -906,7 +939,10 @@
         "latest": "Sep 5, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c15",
@@ -930,7 +966,10 @@
         "latest": "Aug 4, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c16",
@@ -954,7 +993,10 @@
         "latest": "Jun 23, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c17",
@@ -978,7 +1020,10 @@
         "latest": "Apr 28, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c18",
@@ -1002,7 +1047,10 @@
         "latest": "Sep 16, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c19",
@@ -1026,7 +1074,10 @@
         "latest": "Jun 20, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c20",
@@ -1048,7 +1099,10 @@
         "vp1_divergence": "47–54",
         "confirmation": "Jul 25, 2022",
         "latest": "May 17, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c21",
@@ -1072,7 +1126,10 @@
         "latest": "Mar 5, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c22",
@@ -1096,7 +1153,10 @@
         "latest": "Dec 8, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c23",
@@ -1118,7 +1178,10 @@
         "vp1_divergence": "34–49",
         "confirmation": "Jul 11, 2022",
         "latest": "Feb 27, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c24",
@@ -1140,7 +1203,10 @@
         "vp1_divergence": "18–24",
         "confirmation": "Jan 29, 2024",
         "latest": "Jul 7, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c25",
@@ -1164,7 +1230,10 @@
         "latest": "May 11, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c26",
@@ -1188,7 +1257,10 @@
         "latest": "Mar 30, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c27",
@@ -1212,7 +1284,10 @@
         "latest": "Jan 24, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c28",
@@ -1234,7 +1309,10 @@
         "vp1_divergence": "37–54",
         "confirmation": "Jun 27, 2022",
         "latest": "May 18, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c29",
@@ -1258,7 +1336,10 @@
         "latest": "Jul 25, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c30",
@@ -1282,7 +1363,10 @@
         "latest": "Jan 24, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c31",
@@ -1306,7 +1390,10 @@
         "latest": "Dec 12, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c32",
@@ -1330,7 +1417,10 @@
         "latest": "Jun 15, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c33",
@@ -1354,7 +1444,10 @@
         "latest": "May 15, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c34",
@@ -1378,7 +1471,10 @@
         "latest": "Sep 28, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c35",
@@ -1402,7 +1498,10 @@
         "latest": "Jun 13, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c36",
@@ -1426,7 +1525,10 @@
         "latest": "Oct 7, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c37",
@@ -1450,7 +1552,10 @@
         "latest": "Sep 9, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c38",
@@ -1474,7 +1579,10 @@
         "latest": "Apr 26, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c39",
@@ -1498,7 +1606,10 @@
         "latest": "Mar 9, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c40",
@@ -1520,7 +1631,10 @@
         "vp1_divergence": "31–54",
         "confirmation": "Jan 31, 2022",
         "latest": "Jun 29, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c41",
@@ -1544,7 +1658,10 @@
         "latest": "Jul 26, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c42",
@@ -1566,7 +1683,10 @@
         "vp1_divergence": "24–61",
         "confirmation": "Mar 7, 2022",
         "latest": "Apr 23, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c43",
@@ -1590,7 +1710,10 @@
         "latest": "Dec 5, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c44",
@@ -1614,7 +1737,10 @@
         "latest": "Mar 26, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c45",
@@ -1636,7 +1762,10 @@
         "vp1_divergence": "9–22",
         "confirmation": "May 20, 2024",
         "latest": "Jun 13, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c46",
@@ -1660,7 +1789,10 @@
         "latest": "May 19, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c47",
@@ -1684,7 +1816,10 @@
         "latest": "Feb 15, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c48",
@@ -1706,7 +1841,10 @@
         "vp1_divergence": "40–51",
         "confirmation": "Dec 13, 2021",
         "latest": "Jun 12, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c49",
@@ -1728,7 +1866,10 @@
         "vp1_divergence": "65–80",
         "confirmation": "Apr 16, 2018",
         "latest": "Jun 12, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c50",
@@ -1750,7 +1891,10 @@
         "vp1_divergence": "42–53",
         "confirmation": "Feb 26, 2024",
         "latest": "Jun 19, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c51",
@@ -1774,7 +1918,10 @@
         "latest": "Jan 2, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c52",
@@ -1796,7 +1943,10 @@
         "vp1_divergence": "37–48",
         "confirmation": "Feb 6, 2023",
         "latest": "Jan 2, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c53",
@@ -1820,7 +1970,10 @@
         "latest": "Dec 13, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c54",
@@ -1842,7 +1995,10 @@
         "vp1_divergence": "35–66",
         "confirmation": "Nov 1, 2021",
         "latest": "Jun 17, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c55",
@@ -1864,7 +2020,10 @@
         "vp1_divergence": "35–58",
         "confirmation": "Sep 18, 2020",
         "latest": "Jun 26, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c56",
@@ -1886,7 +2045,10 @@
         "vp1_divergence": "12–22",
         "confirmation": "Jan 15, 2024",
         "latest": "Jun 10, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c57",
@@ -1910,7 +2072,10 @@
         "latest": "Dec 7, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c58",
@@ -1934,7 +2099,10 @@
         "latest": "Apr 11, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c59",
@@ -1956,7 +2124,10 @@
         "vp1_divergence": "42–61",
         "confirmation": "Jan 29, 2024",
         "latest": "May 2, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c60",
@@ -1980,7 +2151,10 @@
         "latest": "May 28, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c61",
@@ -2004,7 +2178,10 @@
         "latest": "Jun 25, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c62",
@@ -2026,7 +2203,10 @@
         "vp1_divergence": "13–16",
         "confirmation": "Mar 25, 2024",
         "latest": "Jun 28, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c63",
@@ -2048,7 +2228,10 @@
         "vp1_divergence": "12–18",
         "confirmation": "Jan 1, 2024",
         "latest": "Feb 23, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c64",
@@ -2072,7 +2255,10 @@
         "latest": "May 7, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c65",
@@ -2096,7 +2282,10 @@
         "latest": "Nov 20, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c66",
@@ -2120,7 +2309,10 @@
         "latest": "Jun 6, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c67",
@@ -2144,7 +2336,10 @@
         "latest": "Jun 25, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c68",
@@ -2166,7 +2361,10 @@
         "vp1_divergence": "8–17",
         "confirmation": "Oct 23, 2023",
         "latest": "May 28, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c69",
@@ -2190,7 +2388,10 @@
         "latest": "Jan 31, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c70",
@@ -2214,7 +2415,10 @@
         "latest": "Dec 30, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c71",
@@ -2238,7 +2442,10 @@
         "latest": "Jun 23, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c72",
@@ -2260,7 +2467,10 @@
         "vp1_divergence": "63–77",
         "confirmation": "Feb 12, 2018",
         "latest": "Jun 5, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c73",
@@ -2282,7 +2492,10 @@
         "vp1_divergence": "16–23",
         "confirmation": "Mar 4, 2024",
         "latest": "May 14, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c74",
@@ -2306,7 +2519,10 @@
         "latest": "Jan 24, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c75",
@@ -2328,7 +2544,10 @@
         "vp1_divergence": "6–11",
         "confirmation": "Jan 22, 2024",
         "latest": "Jan 11, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c76",
@@ -2350,7 +2569,10 @@
         "vp1_divergence": "20–45",
         "confirmation": "Nov 22, 2021",
         "latest": "May 19, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c77",
@@ -2372,7 +2594,10 @@
         "vp1_divergence": "7–19",
         "confirmation": "Mar 11, 2024",
         "latest": "May 13, 2024"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c78",
@@ -2396,7 +2621,10 @@
         "latest": "Feb 13, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c79",
@@ -2420,7 +2648,10 @@
         "latest": "Jun 15, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c80",
@@ -2444,7 +2675,10 @@
         "latest": "Jun 27, 2024"
       },
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "nf24_c81",
@@ -2468,7 +2702,10 @@
         "latest": "Dec 7, 2023"
       },
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "source_discrepancies": [
@@ -2507,7 +2744,9 @@
         "confirmation": "Sep 12, 2022",
         "latest": "Apr 27, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v2",
@@ -2530,7 +2769,9 @@
         "confirmation": "Sep 12, 2022",
         "latest": "Apr 27, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v3",
@@ -2553,7 +2794,9 @@
         "confirmation": "Apr 10, 2023",
         "latest": "Jun 12, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v4",
@@ -2576,7 +2819,9 @@
         "confirmation": "Apr 10, 2023",
         "latest": "Jun 12, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v5",
@@ -2601,7 +2846,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v6",
@@ -2626,7 +2873,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v7",
@@ -2649,7 +2898,9 @@
         "confirmation": "Sep 5, 2022",
         "latest": "Mar 20, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v8",
@@ -2672,7 +2923,9 @@
         "confirmation": "Sep 5, 2022",
         "latest": "Mar 20, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v9",
@@ -2697,7 +2950,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v10",
@@ -2722,7 +2977,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v11",
@@ -2747,7 +3004,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v12",
@@ -2772,7 +3031,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v13",
@@ -2797,7 +3058,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v14",
@@ -2822,7 +3085,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v15",
@@ -2847,7 +3112,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v16",
@@ -2872,7 +3139,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v17",
@@ -2897,7 +3166,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v18",
@@ -2922,7 +3193,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v19",
@@ -2947,7 +3220,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v20",
@@ -2972,7 +3247,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v21",
@@ -2997,7 +3274,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v22",
@@ -3022,7 +3301,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v23",
@@ -3047,7 +3328,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v24",
@@ -3072,7 +3355,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v25",
@@ -3095,7 +3380,9 @@
         "confirmation": "Jul 25, 2022",
         "latest": "May 17, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v26",
@@ -3118,7 +3405,9 @@
         "confirmation": "Jul 25, 2022",
         "latest": "May 17, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v27",
@@ -3143,7 +3432,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v28",
@@ -3168,7 +3459,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v29",
@@ -3193,7 +3486,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v30",
@@ -3218,7 +3513,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v31",
@@ -3241,7 +3538,9 @@
         "confirmation": "Jul 11, 2022",
         "latest": "Feb 27, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v32",
@@ -3264,7 +3563,9 @@
         "confirmation": "Jul 11, 2022",
         "latest": "Feb 27, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v33",
@@ -3287,7 +3588,9 @@
         "confirmation": "Jan 29, 2024",
         "latest": "Jul 7, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v34",
@@ -3310,7 +3613,9 @@
         "confirmation": "Jan 29, 2024",
         "latest": "Jul 7, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v35",
@@ -3335,7 +3640,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v36",
@@ -3360,7 +3667,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v37",
@@ -3385,7 +3694,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v38",
@@ -3410,7 +3721,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v39",
@@ -3435,7 +3748,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v40",
@@ -3460,7 +3775,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v41",
@@ -3483,7 +3800,9 @@
         "confirmation": "Jun 27, 2022",
         "latest": "May 18, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v42",
@@ -3506,7 +3825,9 @@
         "confirmation": "Jun 27, 2022",
         "latest": "May 18, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v43",
@@ -3531,7 +3852,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v44",
@@ -3556,7 +3879,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v45",
@@ -3581,7 +3906,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v46",
@@ -3606,7 +3933,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v47",
@@ -3631,7 +3960,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v48",
@@ -3656,7 +3987,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v49",
@@ -3681,7 +4014,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v50",
@@ -3706,7 +4041,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v51",
@@ -3731,7 +4068,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v52",
@@ -3756,7 +4095,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v53",
@@ -3781,7 +4122,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v54",
@@ -3806,7 +4149,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v55",
@@ -3831,7 +4176,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v56",
@@ -3856,7 +4203,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v57",
@@ -3881,7 +4230,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v58",
@@ -3906,7 +4257,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v59",
@@ -3931,7 +4284,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v60",
@@ -3956,7 +4311,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v61",
@@ -3981,7 +4338,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v62",
@@ -4006,7 +4365,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v63",
@@ -4031,7 +4392,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v64",
@@ -4056,7 +4419,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v65",
@@ -4079,7 +4444,9 @@
         "confirmation": "Jan 31, 2022",
         "latest": "Jun 29, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v66",
@@ -4102,7 +4469,9 @@
         "confirmation": "Jan 31, 2022",
         "latest": "Jun 29, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v67",
@@ -4127,7 +4496,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v68",
@@ -4152,7 +4523,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v69",
@@ -4175,7 +4548,9 @@
         "confirmation": "Mar 7, 2022",
         "latest": "Apr 23, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v70",
@@ -4198,7 +4573,9 @@
         "confirmation": "Mar 7, 2022",
         "latest": "Apr 23, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v71",
@@ -4223,7 +4600,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v72",
@@ -4248,7 +4627,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v73",
@@ -4273,7 +4654,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v74",
@@ -4298,7 +4681,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v75",
@@ -4321,7 +4706,9 @@
         "confirmation": "May 20, 2024",
         "latest": "Jun 13, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v76",
@@ -4344,7 +4731,9 @@
         "confirmation": "May 20, 2024",
         "latest": "Jun 13, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v77",
@@ -4369,7 +4758,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v78",
@@ -4394,7 +4785,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v79",
@@ -4419,7 +4812,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v80",
@@ -4444,7 +4839,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v81",
@@ -4467,7 +4864,9 @@
         "confirmation": "Dec 13, 2021",
         "latest": "Jun 12, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v82",
@@ -4490,7 +4889,9 @@
         "confirmation": "Dec 13, 2021",
         "latest": "Jun 12, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v83",
@@ -4513,7 +4914,9 @@
         "confirmation": "Apr 16, 2018",
         "latest": "Jun 12, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v84",
@@ -4536,7 +4939,9 @@
         "confirmation": "Apr 16, 2018",
         "latest": "Jun 12, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v85",
@@ -4559,7 +4964,9 @@
         "confirmation": "Feb 26, 2024",
         "latest": "Jun 19, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v86",
@@ -4582,7 +4989,9 @@
         "confirmation": "Feb 26, 2024",
         "latest": "Jun 19, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v87",
@@ -4607,7 +5016,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v88",
@@ -4632,7 +5043,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v89",
@@ -4655,7 +5068,9 @@
         "confirmation": "Feb 6, 2023",
         "latest": "Jan 2, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v90",
@@ -4678,7 +5093,9 @@
         "confirmation": "Feb 6, 2023",
         "latest": "Jan 2, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v91",
@@ -4703,7 +5120,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v92",
@@ -4728,7 +5147,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v93",
@@ -4751,7 +5172,9 @@
         "confirmation": "Nov 1, 2021",
         "latest": "Jun 17, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v94",
@@ -4774,7 +5197,9 @@
         "confirmation": "Nov 1, 2021",
         "latest": "Jun 17, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v95",
@@ -4797,7 +5222,9 @@
         "confirmation": "Sep 18, 2020",
         "latest": "Jun 26, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v96",
@@ -4820,7 +5247,9 @@
         "confirmation": "Sep 18, 2020",
         "latest": "Jun 26, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v97",
@@ -4843,7 +5272,9 @@
         "confirmation": "Jan 15, 2024",
         "latest": "Jun 10, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v98",
@@ -4866,7 +5297,9 @@
         "confirmation": "Jan 15, 2024",
         "latest": "Jun 10, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v99",
@@ -4891,7 +5324,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v100",
@@ -4916,7 +5351,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v101",
@@ -4941,7 +5378,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v102",
@@ -4966,7 +5405,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v103",
@@ -4989,7 +5430,9 @@
         "confirmation": "Jan 29, 2024",
         "latest": "May 2, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v104",
@@ -5012,7 +5455,9 @@
         "confirmation": "Jan 29, 2024",
         "latest": "May 2, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v105",
@@ -5037,7 +5482,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v106",
@@ -5062,7 +5509,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v107",
@@ -5087,7 +5536,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v108",
@@ -5112,7 +5563,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v109",
@@ -5135,7 +5588,9 @@
         "confirmation": "Mar 25, 2024",
         "latest": "Jun 28, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v110",
@@ -5158,7 +5613,9 @@
         "confirmation": "Mar 25, 2024",
         "latest": "Jun 28, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v111",
@@ -5181,7 +5638,9 @@
         "confirmation": "Jan 1, 2024",
         "latest": "Feb 23, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v112",
@@ -5204,7 +5663,9 @@
         "confirmation": "Jan 1, 2024",
         "latest": "Feb 23, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v113",
@@ -5229,7 +5690,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v114",
@@ -5254,7 +5717,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v115",
@@ -5279,7 +5744,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v116",
@@ -5304,7 +5771,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v117",
@@ -5329,7 +5798,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v118",
@@ -5354,7 +5825,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v119",
@@ -5379,7 +5852,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v120",
@@ -5404,7 +5879,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v121",
@@ -5427,7 +5904,9 @@
         "confirmation": "Oct 23, 2023",
         "latest": "May 28, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v122",
@@ -5450,7 +5929,9 @@
         "confirmation": "Oct 23, 2023",
         "latest": "May 28, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v123",
@@ -5475,7 +5956,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v124",
@@ -5500,7 +5983,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v125",
@@ -5525,7 +6010,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v126",
@@ -5550,7 +6037,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v127",
@@ -5575,7 +6064,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v128",
@@ -5600,7 +6091,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v129",
@@ -5623,7 +6116,9 @@
         "confirmation": "Feb 12, 2018",
         "latest": "Jun 5, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v130",
@@ -5646,7 +6141,9 @@
         "confirmation": "Feb 12, 2018",
         "latest": "Jun 5, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v131",
@@ -5669,7 +6166,9 @@
         "confirmation": "Mar 4, 2024",
         "latest": "May 14, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v132",
@@ -5692,7 +6191,9 @@
         "confirmation": "Mar 4, 2024",
         "latest": "May 14, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v133",
@@ -5717,7 +6218,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v134",
@@ -5742,7 +6245,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v135",
@@ -5765,7 +6270,9 @@
         "confirmation": "Jan 22, 2024",
         "latest": "Jan 11, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v136",
@@ -5788,7 +6295,9 @@
         "confirmation": "Jan 22, 2024",
         "latest": "Jan 11, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v137",
@@ -5811,7 +6320,9 @@
         "confirmation": "Nov 22, 2021",
         "latest": "May 19, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v138",
@@ -5834,7 +6345,9 @@
         "confirmation": "Nov 22, 2021",
         "latest": "May 19, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v139",
@@ -5857,7 +6370,9 @@
         "confirmation": "Mar 11, 2024",
         "latest": "May 13, 2024"
       },
-      "sampling_design_note": "Non-AFP human detections in contacts or healthy children."
+      "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v140",
@@ -5880,7 +6395,9 @@
         "confirmation": "Mar 11, 2024",
         "latest": "May 13, 2024"
       },
-      "sampling_design_note": "Positive sewage samples."
+      "sampling_design_note": "Positive sewage samples.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v141",
@@ -5905,7 +6422,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v142",
@@ -5930,7 +6449,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v143",
@@ -5955,7 +6476,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v144",
@@ -5980,7 +6503,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v145",
@@ -6005,7 +6530,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v146",
@@ -6030,7 +6557,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2024,
-      "obs_year_end": 2024
+      "obs_year_end": 2024,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v147",
@@ -6055,7 +6584,9 @@
       },
       "sampling_design_note": "Non-AFP human detections in contacts or healthy children.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "nf24_v148",
@@ -6080,7 +6611,9 @@
       },
       "sampling_design_note": "Positive sewage samples.",
       "obs_year_start": 2023,
-      "obs_year_end": 2023
+      "obs_year_end": 2023,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jensen1935_denmark_1934",
   "pdf_sha256": "a4e23eee53cba269e139ed4c049a7d273834be404e50db03d54e6644272138e4",
   "pdf_page_count": 20,
@@ -271,7 +271,10 @@
       "locator": "p. 1012",
       "reported_rate_per_100k": 126,
       "denominator_value": 3600000,
-      "cases_n": 4525
+      "cases_n": 4525,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_national_p",
@@ -287,7 +290,10 @@
       "locator": "p. 1012",
       "notes": "Approximately 650.",
       "denominator_value": 3600000,
-      "cases_n": 650
+      "cases_n": 650,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_detail",
@@ -305,7 +311,10 @@
         "paralysis_per_1000": 150,
         "deaths_per_1000": 19
       },
-      "cases_n": 3938
+      "cases_n": 3938,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_adult",
@@ -321,7 +330,10 @@
       "locator": "p. 1012",
       "case_share_pct": 33.2,
       "age_min_yr": 15,
-      "notes": "Text boundary differs from Figure 6."
+      "notes": "Text boundary differs from Figure 6.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_young",
@@ -336,7 +348,12 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1013 Fig. 6",
       "case_share_pct": 66.8,
-      "age_max_yr": 15
+      "age_max_yr": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "year"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_older",
@@ -351,7 +368,11 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1013 Fig. 6",
       "case_share_pct": 33.2,
-      "age_min_yr": 16
+      "age_min_yr": 16,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16,
+      "time_basis": "year"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_older_p",
@@ -366,7 +387,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1012",
       "case_share_pct": 31,
-      "notes": "Lower bound, not less than 31 percent."
+      "notes": "Lower bound, not less than 31 percent.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_male",
@@ -384,7 +408,10 @@
       "sex_stratum": "male",
       "extra": {
         "paralytic_share_of_series_pct": 8.5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_female",
@@ -402,7 +429,10 @@
       "sex_stratum": "female",
       "extra": {
         "paralytic_share_of_series_pct": 6.3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_period0",
@@ -417,7 +447,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1010",
       "notes": "June",
-      "cases_n": 14
+      "cases_n": 14,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_period1",
@@ -432,7 +464,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1010",
       "notes": "July",
-      "cases_n": 44
+      "cases_n": 44,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_period2",
@@ -447,7 +481,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1010",
       "notes": "August week 1",
-      "cases_n": 40
+      "cases_n": 40,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_period3",
@@ -462,7 +498,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1010",
       "notes": "August week 2",
-      "cases_n": 93
+      "cases_n": 93,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_period4",
@@ -477,7 +515,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1010",
       "notes": "August week 3",
-      "cases_n": 195
+      "cases_n": 195,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_period5",
@@ -492,7 +532,9 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1010",
       "notes": "Mid September peak week, approximate",
-      "cases_n": 650
+      "cases_n": 650,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_county",
@@ -511,7 +553,10 @@
         "rate_per_1000": 13
       },
       "denominator_value": 56225,
-      "cases_n": 732
+      "cases_n": 732,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_town",
@@ -530,7 +575,10 @@
         "rate_per_1000": 7
       },
       "denominator_value": 13596,
-      "cases_n": 96
+      "cases_n": 96,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_households",
@@ -545,7 +593,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1014",
       "notes": "398 multi-case households.",
-      "cases_n": 945
+      "cases_n": 945,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_staff",
@@ -560,7 +611,10 @@
       "is_primary_extract": "TRUE",
       "locator": "p. 1014",
       "notes": "Hospital and nursing personnel.",
-      "cases_n": 23
+      "cases_n": 23,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_csf",
@@ -588,7 +642,10 @@
         ]
       },
       "deaths_n": 36,
-      "cases_n": 375
+      "cases_n": 375,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_csf0",
@@ -619,7 +676,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_csf",
       "partition_axis": "csf_count",
       "deaths_n": 1,
-      "cases_n": 66
+      "cases_n": 66,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_csf1",
@@ -650,7 +710,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_csf",
       "partition_axis": "csf_count",
       "deaths_n": 20,
-      "cases_n": 221
+      "cases_n": 221,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_csf2",
@@ -681,7 +744,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_csf",
       "partition_axis": "csf_count",
       "deaths_n": 7,
-      "cases_n": 47
+      "cases_n": 47,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_csf3",
@@ -712,7 +778,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_csf",
       "partition_axis": "csf_count",
       "deaths_n": 8,
-      "cases_n": 41
+      "cases_n": 41,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_admission",
@@ -726,7 +795,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p. 1018 Table V",
-      "cases_n": 3627
+      "cases_n": 3627,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_admit0",
@@ -746,7 +818,10 @@
       },
       "parent_obs_id": "jensen1935_denmark_1934_main_admission",
       "partition_axis": "admission_delay",
-      "cases_n": 1126
+      "cases_n": 1126,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_admit1",
@@ -766,7 +841,10 @@
       },
       "parent_obs_id": "jensen1935_denmark_1934_main_admission",
       "partition_axis": "admission_delay",
-      "cases_n": 964
+      "cases_n": 964,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_admit2",
@@ -786,7 +864,10 @@
       },
       "parent_obs_id": "jensen1935_denmark_1934_main_admission",
       "partition_axis": "admission_delay",
-      "cases_n": 729
+      "cases_n": 729,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_admit3",
@@ -806,7 +887,10 @@
       },
       "parent_obs_id": "jensen1935_denmark_1934_main_admission",
       "partition_axis": "admission_delay",
-      "cases_n": 341
+      "cases_n": 341,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_admit4",
@@ -826,7 +910,10 @@
       },
       "parent_obs_id": "jensen1935_denmark_1934_main_admission",
       "partition_axis": "admission_delay",
-      "cases_n": 152
+      "cases_n": 152,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_admit5",
@@ -846,7 +933,10 @@
       },
       "parent_obs_id": "jensen1935_denmark_1934_main_admission",
       "partition_axis": "admission_delay",
-      "cases_n": 99
+      "cases_n": 99,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_admit6",
@@ -866,7 +956,10 @@
       },
       "parent_obs_id": "jensen1935_denmark_1934_main_admission",
       "partition_axis": "admission_delay",
-      "cases_n": 63
+      "cases_n": 63,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_admit7",
@@ -886,7 +979,10 @@
       },
       "parent_obs_id": "jensen1935_denmark_1934_main_admission",
       "partition_axis": "admission_delay",
-      "cases_n": 153
+      "cases_n": 153,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_abo",
@@ -909,7 +1005,9 @@
         ]
       },
       "notes": "Polio blood group sample.",
-      "cases_n": 1118
+      "cases_n": 1118,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_reference",
@@ -932,7 +1030,9 @@
         ]
       },
       "notes": "Normal population reference, sampling year unspecified.",
-      "cases_n": 19417
+      "cases_n": 19417,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_donor_paralytic",
@@ -958,7 +1058,12 @@
       },
       "cases_n": 116,
       "age_min_yr": 13,
-      "age_max_yr": 44
+      "age_max_yr": 44,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_donor_nonparalytic",
@@ -984,7 +1089,12 @@
       },
       "cases_n": 1009,
       "age_min_yr": 13,
-      "age_max_yr": 44
+      "age_max_yr": 44,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_donor_abortive",
@@ -1010,7 +1120,12 @@
       },
       "cases_n": 51,
       "age_min_yr": 13,
-      "age_max_yr": 44
+      "age_max_yr": 44,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 13,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy0",
@@ -1031,7 +1146,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_therapy10",
       "partition_axis": "treatment_delay",
       "denominator_value": 802,
-      "cases_n": 33
+      "cases_n": 33,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy1",
@@ -1052,7 +1170,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_therapy10",
       "partition_axis": "treatment_delay",
       "denominator_value": 913,
-      "cases_n": 50
+      "cases_n": 50,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy2",
@@ -1073,7 +1194,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_therapy10",
       "partition_axis": "treatment_delay",
       "denominator_value": 652,
-      "cases_n": 44
+      "cases_n": 44,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy3",
@@ -1094,7 +1218,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_therapy10",
       "partition_axis": "treatment_delay",
       "denominator_value": 283,
-      "cases_n": 48
+      "cases_n": 48,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy4",
@@ -1115,7 +1242,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_therapy10",
       "partition_axis": "treatment_delay",
       "denominator_value": 125,
-      "cases_n": 15
+      "cases_n": 15,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy5",
@@ -1136,7 +1266,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_therapy10",
       "partition_axis": "treatment_delay",
       "denominator_value": 78,
-      "cases_n": 11
+      "cases_n": 11,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy6",
@@ -1157,7 +1290,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_therapy10",
       "partition_axis": "treatment_delay",
       "denominator_value": 50,
-      "cases_n": 9
+      "cases_n": 9,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy7",
@@ -1178,7 +1314,10 @@
       "parent_obs_id": "jensen1935_denmark_1934_main_therapy10",
       "partition_axis": "treatment_delay",
       "denominator_value": 89,
-      "cases_n": 27
+      "cases_n": 27,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy8",
@@ -1197,7 +1336,10 @@
         "serum_treatment_day": "within two"
       },
       "denominator_value": 2367,
-      "cases_n": 127
+      "cases_n": 127,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy9",
@@ -1216,7 +1358,10 @@
         "serum_treatment_day": "three or later"
       },
       "denominator_value": 625,
-      "cases_n": 110
+      "cases_n": 110,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_therapy10",
@@ -1235,7 +1380,10 @@
         "serum_treatment_day": "all"
       },
       "denominator_value": 2992,
-      "cases_n": 237
+      "cases_n": 237,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_treated",
@@ -1262,7 +1410,10 @@
           6.8
         ]
       },
-      "cases_n": 237
+      "cases_n": 237,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_main_untreated",
@@ -1289,7 +1440,10 @@
           3.9
         ]
       },
-      "cases_n": 251
+      "cases_n": 251,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jensen1935_denmark_1934_history_age1911",
@@ -1305,7 +1459,10 @@
       "locator": "p. 1012",
       "obs_year_start": 1911,
       "obs_year_end": 1914,
-      "case_share_pct": 10
+      "case_share_pct": 10,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16
     },
     {
       "obs_id": "jensen1935_denmark_1934_history_age1919",
@@ -1321,7 +1478,10 @@
       "locator": "p. 1012",
       "obs_year_start": 1919,
       "obs_year_end": 1919,
-      "case_share_pct": 11.6
+      "case_share_pct": 11.6,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16
     },
     {
       "obs_id": "jensen1935_denmark_1934_history_age1923",
@@ -1337,7 +1497,10 @@
       "locator": "p. 1012",
       "obs_year_start": 1923,
       "obs_year_end": 1925,
-      "case_share_pct": 14.5
+      "case_share_pct": 14.5,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16
     },
     {
       "obs_id": "jensen1935_denmark_1934_history_age1928",
@@ -1353,7 +1516,10 @@
       "locator": "p. 1012",
       "obs_year_start": 1928,
       "obs_year_end": 1930,
-      "case_share_pct": 24.9
+      "case_share_pct": 24.9,
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16
     }
   ],
   "case_line_lists": [
@@ -1368,7 +1534,10 @@
       "locator": "p. 1013",
       "age_yr": 60,
       "sex_stratum": "male",
-      "residual_outcome": "died"
+      "residual_outcome": "died",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 60
     },
     {
       "case_id": "jensen1935_denmark_1934_main_youngest",
@@ -1379,7 +1548,10 @@
       "notes": "Youngest case, paralysis status unspecified.",
       "is_primary_extract": "TRUE",
       "locator": "p. 1013",
-      "age_yr": 0.25
+      "age_yr": 0.25,
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.25
     }
   ],
   "human_cofactors_and_ve": [
@@ -1398,7 +1570,9 @@
       "is_primary_extract": "TRUE",
       "value_provenance": "printed_verbatim",
       "locator": "p. 1025 Table VIII",
-      "notes": "Observational timing comparison, no randomized treatment."
+      "notes": "Observational timing comparison, no randomized treatment.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [

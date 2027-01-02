@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "pietsch_1974_victoria_hla",
   "pdf_sha256": "1c52490041b276fe848706883e1e4158cbe58646f0f63b710e3dd9bf202c18f0",
   "pdf_page_count": 6,
@@ -91,7 +91,9 @@
       "case_share_pct": 100,
       "is_primary_extract": "TRUE",
       "locator": "p.51",
-      "notes": "111 unrelated paralytic polio survivors (11/111 had tissue culture virus isolation). Local pre-Salk epidemic paralytic CFR <5% (p.54, J. Forbes personal communication)."
+      "notes": "111 unrelated paralytic polio survivors (11/111 had tissue culture virus isolation). Local pre-Salk epidemic paralytic CFR <5% (p.54, J. Forbes personal communication).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "au_vic74_sex_female",
@@ -117,7 +119,9 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.51",
-      "notes": "69 females of 111 unrelated paralytic polio clinic survivors."
+      "notes": "69 females of 111 unrelated paralytic polio clinic survivors.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "au_vic74_sex_male",
@@ -143,7 +147,9 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.51",
-      "notes": "42 males of 111 unrelated paralytic polio clinic survivors."
+      "notes": "42 males of 111 unrelated paralytic polio clinic survivors.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "au_vic74_age_0_4",
@@ -169,7 +175,11 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.51",
-      "notes": "Printed: Fifty-four patients had been under the age of five."
+      "notes": "Printed: Fifty-four patients had been under the age of five.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5
     },
     {
       "obs_id": "au_vic74_age_5_15",
@@ -195,7 +205,11 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.51",
-      "notes": "Arithmetic remainder: 111 - 54 - 38 = 19 patients aged 5 through 15 at onset (cutoff ambiguity: over 15 may mean >=15 or >=16)."
+      "notes": "Arithmetic remainder: 111 - 54 - 38 = 19 patients aged 5 through 15 at onset (cutoff ambiguity: over 15 may mean >=15 or >=16).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 16
     },
     {
       "obs_id": "au_vic74_age_gt15",
@@ -221,7 +235,10 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.51",
-      "notes": "Printed: 38 had been young adults, i.e. over the age of 15 at the onset of the disease."
+      "notes": "Printed: 38 had been young adults, i.e. over the age of 15 at the onset of the disease.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 16
     }
   ],
   "human_serology": [],
@@ -246,7 +263,9 @@
       "locator": "pp.51-52",
       "notes": "Printed p.51: only 11 patients in whom the poliomyelitis virus had been isolated in tissue culture; serotypes not specified.",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_cofactors_and_ve": [
@@ -282,7 +301,9 @@
         "p_corr_22": "<.02",
         "raw_counts_printed": false
       },
-      "notes": "Raw integer counts not printed in Table 2; percentages rounded to nearest integer. Corrected for 22 comparisons."
+      "notes": "Raw integer counts not printed in Table 2; percentages rounded to nearest integer. Corrected for 22 comparisons.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "au_vic74_hla_a9",
@@ -316,7 +337,9 @@
         "p_corr_22": "n.s.",
         "raw_counts_printed": false
       },
-      "notes": "Decreased frequency; not significant after correction for 22 comparisons."
+      "notes": "Decreased frequency; not significant after correction for 22 comparisons.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "au_vic74_hla_a7",
@@ -350,7 +373,9 @@
         "p_corr_22": "<.002",
         "raw_counts_printed": false
       },
-      "notes": "Strongest printed association; raw integer counts not printed in Table 2. Corrected for 22 comparisons."
+      "notes": "Strongest printed association; raw integer counts not printed in Table 2. Corrected for 22 comparisons.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "au_vic74_hla_w14",
@@ -384,7 +409,9 @@
         "p_corr_22": "n.s.",
         "raw_counts_printed": false
       },
-      "notes": "Decreased frequency; not significant after correction for 22 comparisons."
+      "notes": "Decreased frequency; not significant after correction for 22 comparisons.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "au_vic74_hla_w15",
@@ -418,7 +445,9 @@
         "p_corr_22": "n.s.",
         "raw_counts_printed": false
       },
-      "notes": "Decreased frequency; not significant after correction for 22 comparisons."
+      "notes": "Decreased frequency; not significant after correction for 22 comparisons.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "au_vic74_hla_w18",
@@ -452,7 +481,9 @@
         "p_corr_22": "n.s.",
         "raw_counts_printed": false
       },
-      "notes": "Increased frequency uncorrected; not significant after correction for 22 comparisons. Authors note W18 also linked to higher measles Ab titers in MS (Jersild et al. 1973)."
+      "notes": "Increased frequency uncorrected; not significant after correction for 22 comparisons. Authors note W18 also linked to higher measles Ab titers in MS (Jersild et al. 1973).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "au_vic74_hla_a3_plus_a7",
@@ -484,7 +515,9 @@
         "p_uncorr": "<0.01",
         "family_studies_done": false
       },
-      "notes": "Exact counts printed in text: 20/111 vs 15/195 (Chi2=7.45 uncorrected Pearson, P<0.01). Control denominator is 195 subset, not 395. Family studies not performed so cannot distinguish cis haplotype HL-A3,7 from trans co-occurrence."
+      "notes": "Exact counts printed in text: 20/111 vs 15/195 (Chi2=7.45 uncorrected Pearson, P<0.01). Control denominator is 195 subset, not 395. Family studies not performed so cannot distinguish cis haplotype HL-A3,7 from trans co-occurrence.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "au_vic74_hla_a2_sex_skew",
@@ -516,7 +549,9 @@
         "p_uncorr": "<0.001",
         "raw_counts_printed": false
       },
-      "notes": "Raw counts not printed (30/42=71.4% and 26/69=37.7% reproduce exact uncorrected chi2=11.89). Authors label this observation of doubtful significance."
+      "notes": "Raw counts not printed (30/42=71.4% and 26/69=37.7% reproduce exact uncorrected chi2=11.89). Authors label this observation of doubtful significance.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [],

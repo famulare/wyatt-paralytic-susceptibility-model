@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cn_cvdpv2_zhao_2021",
   "pdf_sha256": "5626a61f70fec5b16d4dcfd8de9751329fb475928376842ccadf15d41bebf8d0",
   "pdf_page_count": 8,
@@ -102,7 +102,12 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,Table 1",
-      "notes": "Single AFP laboratory-confirmed polio case (CHN23016) in Leibo County, Sichuan; paralysis onset 25 Apr 2019."
+      "notes": "Single AFP laboratory-confirmed polio case (CHN23016) in Leibo County, Sichuan; paralysis onset 25 Apr 2019.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [],
@@ -209,7 +214,10 @@
         "source": "AFP",
         "outbreak_cluster_id": "xj_sc_2018_2019_cvdpv2"
       },
-      "notes": "Only AFP case reported in the 2018-2019 outbreak."
+      "notes": "Only AFP case reported in the 2018-2019 outbreak.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "cn_z21_CHN23018",
@@ -236,7 +244,10 @@
         "source": "Contacts of AFP",
         "outbreak_cluster_id": "xj_sc_2018_2019_cvdpv2"
       },
-      "notes": "Close contact of AFP case."
+      "notes": "Close contact of AFP case.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 5
     },
     {
       "case_id": "cn_z21_CHN23019",
@@ -263,7 +274,10 @@
         "source": "Contacts of case CHN23018",
         "outbreak_cluster_id": "xj_sc_2018_2019_cvdpv2"
       },
-      "notes": "Highest VP1 divergence (3.7%) in outbreak; Table 1 prints duplicated '12 June 12, 2019' for onset date despite Non-AFP status."
+      "notes": "Highest VP1 divergence (3.7%) in outbreak; Table 1 prints duplicated '12 June 12, 2019' for onset date despite Non-AFP status.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     },
     {
       "case_id": "cn_z21_CHN23029H",
@@ -290,7 +304,10 @@
         "source": "Healthy children",
         "outbreak_cluster_id": "xj_sc_2018_2019_cvdpv2"
       },
-      "notes": "Healthy child born post-switch (received 3 bOPV, no type 2 OPV)."
+      "notes": "Healthy child born post-switch (received 3 bOPV, no type 2 OPV).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     }
   ],
   "animal_and_molecular_phenotypes": [

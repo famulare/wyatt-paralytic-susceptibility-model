@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "CV_WHO_2000",
   "pdf_sha256": "f71f9c91c7b4f9d7a1cda31e917860b60d4d9d43faf64bf93f9774bddc4fbfa2",
   "pdf_page_count": 1,
@@ -42,7 +42,10 @@
       "deaths_n": 7,
       "extra": {
         "cfr_pct": 21
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "CV_WHO_2000_age0",
@@ -66,7 +69,12 @@
       "deaths_n": 0,
       "extra": {
         "cfr_pct": "NA"
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "CV_WHO_2000_age1",
@@ -90,7 +98,12 @@
       "deaths_n": 3,
       "extra": {
         "cfr_pct": 20
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "CV_WHO_2000_age2",
@@ -114,7 +127,11 @@
       "deaths_n": 4,
       "extra": {
         "cfr_pct": 57
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "CV_WHO_2000_island0",
@@ -134,7 +151,10 @@
       "partition_axis": "island",
       "extra": {
         "island": "Santiago"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "CV_WHO_2000_island1",
@@ -154,7 +174,10 @@
       "partition_axis": "island",
       "extra": {
         "island": "Maio"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "CV_WHO_2000_island2",
@@ -174,7 +197,10 @@
       "partition_axis": "island",
       "extra": {
         "island": "Sal"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "CV_WHO_2000_island3",
@@ -194,7 +220,10 @@
       "partition_axis": "island",
       "extra": {
         "island": "São Vicente"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "CV_WHO_2000_wpv1",
@@ -212,7 +241,10 @@
       "denominator_type": "case_only_no_denom",
       "parent_obs_id": "CV_WHO_2000_all",
       "partition_axis": "laboratory_confirmation",
-      "notes": "Preliminary identification among 33 reports. Number tested and specimen type unspecified."
+      "notes": "Preliminary identification among 33 reports. Number tested and specimen type unspecified.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "CV_WHO_2000_known",
@@ -230,7 +262,10 @@
       "denominator_type": "case_only_no_denom",
       "parent_obs_id": "CV_WHO_2000_all",
       "partition_axis": "history_available",
-      "notes": "Known immunization history"
+      "notes": "Known immunization history",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "CV_WHO_2000_full",
@@ -249,7 +284,10 @@
       "parent_obs_id": "CV_WHO_2000_known",
       "partition_axis": "dose_stratum",
       "dose_stratum": "Fully immunized",
-      "case_share_pct": 25
+      "case_share_pct": 25,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "case_line_lists": [
@@ -267,7 +305,10 @@
       "extra": {
         "onset": "2000-08-16"
       },
-      "person_cluster_id": "cv_praia_2000_index_2yo"
+      "person_cluster_id": "cv_praia_2000_index_2yo",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 2
     }
   ],
   "source_discrepancies": [

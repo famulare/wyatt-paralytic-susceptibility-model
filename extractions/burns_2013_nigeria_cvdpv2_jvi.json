@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "burns_2013_nigeria_cvdpv2_jvi",
   "pdf_sha256": "e0562cfe893d15465a3c38d8f31e7422c9897f759768eb86c914f6c6c0bc4228",
   "pdf_page_count": 17,
@@ -158,7 +158,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.2,4-5,9,Table 1",
-      "notes": "Total reported VDPV2 isolates 2005-2011 (July 2005-Dec 2011); 402 AFP patients plus 1 healthy contact; incl 11 WPV1/WPV3 coinfections and 2 southern isolates; excl 6 Niger and 1 Chad exports; overlaps wassilak_2011"
+      "notes": "Total reported VDPV2 isolates 2005-2011 (July 2005-Dec 2011); 402 AFP patients plus 1 healthy contact; incl 11 WPV1/WPV3 coinfections and 2 southern isolates; excl 6 Niger and 1 Chad exports; overlaps wassilak_2011",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_2005_2011_est_infections",
@@ -178,7 +180,9 @@
       "extra": {
         "assumed_wpv2_case_to_infection_ratio": "1:1800 (Ref 45, Nathanson and Kew 2010)"
       },
-      "notes": "Authors estimate ~700,000 cVDPV2 infections since 2005 assuming WPV2 paralytic case-to-infection ratio ~1:1,800 (403 x 1,800 = 725,400)"
+      "notes": "Authors estimate ~700,000 cVDPV2 infections since 2005 assuming WPV2 paralytic case-to-infection ratio ~1:1,800 (403 x 1,800 = 725,400)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_north_total",
@@ -196,7 +200,10 @@
       "case_share_pct": 99.5,
       "is_primary_extract": "TRUE",
       "locator": "p.4,Fig 1",
-      "notes": "Northern Nigerian states (text says 15 northern states; Fig 1 legend lists 16 northern state abbreviations); printed share 99.5% (401/403)"
+      "notes": "Northern Nigerian states (text says 15 northern states; Fig 1 legend lists 16 northern state abbreviations); printed share 99.5% (401/403)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ng_cvdpv2_south_total",
@@ -214,7 +221,10 @@
       "case_share_pct": 0.5,
       "is_primary_extract": "TRUE",
       "locator": "pp.4-5,Fig 1",
-      "notes": "Southern states: Anambra (ANS07-01, 2007-3) and Lagos (LAS05-01, 2005-2); independent emergences with no known secondary spread; excluded from Wassilak 2011 outbreak counts. Counts printed in the Results text."
+      "notes": "Southern states: Anambra (ANS07-01, 2007-3) and Lagos (LAS05-01, 2005-2); independent emergences with no known secondary spread; excluded from Wassilak 2011 outbreak counts. Counts printed in the Results text.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ng_cvdpv2_yr_2005",
@@ -236,7 +246,9 @@
       },
       "notes": "Annual VDPV2 case count by onset year (2005); overlaps wassilak_2011",
       "obs_year_start": 2005,
-      "obs_year_end": 2005
+      "obs_year_end": 2005,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_yr_2006",
@@ -258,7 +270,9 @@
       },
       "notes": "Annual VDPV2 case count by onset year (2006); overlaps wassilak_2011",
       "obs_year_start": 2006,
-      "obs_year_end": 2006
+      "obs_year_end": 2006,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_yr_2007",
@@ -280,7 +294,9 @@
       },
       "notes": "Annual VDPV2 case count by onset year (2007); overlaps wassilak_2011",
       "obs_year_start": 2007,
-      "obs_year_end": 2007
+      "obs_year_end": 2007,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_yr_2008",
@@ -302,7 +318,9 @@
       },
       "notes": "Annual VDPV2 case count by onset year (2008); overlaps wassilak_2011",
       "obs_year_start": 2008,
-      "obs_year_end": 2008
+      "obs_year_end": 2008,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_yr_2009",
@@ -324,7 +342,9 @@
       },
       "notes": "Annual VDPV2 case count by onset year (2009); peak year before May/Aug 2009 tOPV SIAs; overlaps wassilak_2011",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_yr_2010",
@@ -346,7 +366,9 @@
       },
       "notes": "Annual VDPV2 case count by onset year (2010); held FALSE pending merge review with sibling outbreak papers",
       "obs_year_start": 2010,
-      "obs_year_end": 2010
+      "obs_year_end": 2010,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_yr_2011",
@@ -368,7 +390,9 @@
       },
       "notes": "Annual VDPV2 case count by onset year (2011); held FALSE pending merge review with sibling outbreak papers",
       "obs_year_start": 2011,
-      "obs_year_end": 2011
+      "obs_year_end": 2011,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_coinf_wpv",
@@ -385,7 +409,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.5",
-      "notes": "VDPV2 patients coinfected with WPV1 or WPV3; previously excluded in Wassilak 2011"
+      "notes": "VDPV2 patients coinfected with WPV1 or WPV3; previously excluded in Wassilak 2011",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_no_wpv_coinf",
@@ -402,7 +428,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.5",
-      "notes": "Derived 403 - 11; includes 1 healthy contact of AFP patient and 2 southern VDPV2 cases"
+      "notes": "Derived 403 - 11; includes 1 healthy contact of AFP patient and 2 southern VDPV2 cases",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_lineage_groups_subtotal",
@@ -419,7 +447,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.5,9,Table 1",
       "notes": "Subtotal for 7 established cVDPV2 lineage groups (2004-1, 2005-5, 2005-6, 2005-8, 2005-10, 2007-4, 2007-5)",
-      "partition_axis": "emergence_class"
+      "partition_axis": "emergence_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ng_cvdpv2_singletons_subtotal",
@@ -436,7 +467,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.5,9,Table 1",
       "notes": "Subtotal for 16 single-isolate independent VDPV2 emergences",
-      "partition_axis": "emergence_class"
+      "partition_axis": "emergence_class",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "ng_cvdpv2_em_2004_1",
@@ -467,7 +501,9 @@
         "vp1_nt_subs_earliest": 10,
         "p1_nt_subs_earliest": 21
       },
-      "notes": "Table 1 lineage group 2004-1 (Bauchi)"
+      "notes": "Table 1 lineage group 2004-1 (Bauchi)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_1",
@@ -496,7 +532,9 @@
         "vp1_nt_subs_earliest": 7,
         "p1_nt_subs_earliest": 19
       },
-      "notes": "Table 1 single-isolate emergence 2005-1 (Sokoto); point estimate duration in brackets"
+      "notes": "Table 1 single-isolate emergence 2005-1 (Sokoto); point estimate duration in brackets",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_2",
@@ -525,7 +563,9 @@
         "vp1_nt_subs_earliest": 6,
         "p1_nt_subs_earliest": 12
       },
-      "notes": "Table 1 single-isolate emergence 2005-2 (Lagos, southern state)"
+      "notes": "Table 1 single-isolate emergence 2005-2 (Lagos, southern state)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_3",
@@ -554,7 +594,9 @@
         "vp1_nt_subs_earliest": 7,
         "p1_nt_subs_earliest": 16
       },
-      "notes": "Table 1 single-isolate emergence 2005-3 (Kaduna)"
+      "notes": "Table 1 single-isolate emergence 2005-3 (Kaduna)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_4",
@@ -583,7 +625,9 @@
         "vp1_nt_subs_earliest": 8,
         "p1_nt_subs_earliest": 16
       },
-      "notes": "Table 1 single-isolate emergence 2005-4 (Kebbi)"
+      "notes": "Table 1 single-isolate emergence 2005-4 (Kebbi)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_5",
@@ -614,7 +658,9 @@
         "vp1_nt_subs_earliest": 15,
         "p1_nt_subs_earliest": 28
       },
-      "notes": "Table 1 lineage group 2005-5 (Jigawa)"
+      "notes": "Table 1 lineage group 2005-5 (Jigawa)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_6",
@@ -645,7 +691,9 @@
         "vp1_nt_subs_earliest": 9,
         "p1_nt_subs_earliest": 19
       },
-      "notes": "Table 1 lineage group 2005-6 (Borno); Table 4 prints initiating dose 10 Sep 05 (21 Apr 05-08 Feb 06)"
+      "notes": "Table 1 lineage group 2005-6 (Borno); Table 4 prints initiating dose 10 Sep 05 (21 Apr 05-08 Feb 06)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_7",
@@ -674,7 +722,9 @@
         "vp1_nt_subs_earliest": 9,
         "p1_nt_subs_earliest": 18
       },
-      "notes": "Table 1 single-isolate emergence 2005-7 (Borno)"
+      "notes": "Table 1 single-isolate emergence 2005-7 (Borno)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_8",
@@ -705,7 +755,9 @@
         "vp1_nt_subs_earliest": 6,
         "p1_nt_subs_earliest": 16
       },
-      "notes": "Major cVDPV2 lineage group 2005-8 (Jigawa index); circulated >6 years (361/403 isolates in 2005-2011)"
+      "notes": "Major cVDPV2 lineage group 2005-8 (Jigawa index); circulated >6 years (361/403 isolates in 2005-2011)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_9",
@@ -734,7 +786,9 @@
         "vp1_nt_subs_earliest": 9,
         "p1_nt_subs_earliest": 18
       },
-      "notes": "Table 1 single-isolate emergence 2005-9 (Jigawa)"
+      "notes": "Table 1 single-isolate emergence 2005-9 (Jigawa)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_10",
@@ -765,7 +819,9 @@
         "vp1_nt_subs_earliest": 13,
         "p1_nt_subs_earliest": 27
       },
-      "notes": "Table 1 lineage group 2005-10 (Sokoto)"
+      "notes": "Table 1 lineage group 2005-10 (Sokoto)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2005_11",
@@ -794,7 +850,9 @@
         "vp1_nt_subs_earliest": 11,
         "p1_nt_subs_earliest": 25
       },
-      "notes": "Table 1 single-isolate emergence 2005-11 (Bauchi)"
+      "notes": "Table 1 single-isolate emergence 2005-11 (Bauchi)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2006_1",
@@ -823,7 +881,9 @@
         "vp1_nt_subs_earliest": 6,
         "p1_nt_subs_earliest": 7
       },
-      "notes": "Table 1 single-isolate emergence 2006-1 (Borno)"
+      "notes": "Table 1 single-isolate emergence 2006-1 (Borno)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2006_2",
@@ -852,7 +912,9 @@
         "vp1_nt_subs_earliest": 20,
         "p1_nt_subs_earliest": 50
       },
-      "notes": "Table 1 single-isolate emergence 2006-2 (Sokoto)"
+      "notes": "Table 1 single-isolate emergence 2006-2 (Sokoto)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2007_1",
@@ -881,7 +943,9 @@
         "vp1_nt_subs_earliest": 9,
         "p1_nt_subs_earliest": 13
       },
-      "notes": "Table 1 single-isolate emergence 2007-1 (Niger state)"
+      "notes": "Table 1 single-isolate emergence 2007-1 (Niger state)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2007_2",
@@ -910,7 +974,9 @@
         "vp1_nt_subs_earliest": 10,
         "p1_nt_subs_earliest": 40
       },
-      "notes": "Table 1 single-isolate emergence 2007-2 (Bauchi)"
+      "notes": "Table 1 single-isolate emergence 2007-2 (Bauchi)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2007_3",
@@ -939,7 +1005,9 @@
         "vp1_nt_subs_earliest": 6,
         "p1_nt_subs_earliest": 8
       },
-      "notes": "Table 1 single-isolate emergence 2007-3 (Anambra, southern state)"
+      "notes": "Table 1 single-isolate emergence 2007-3 (Anambra, southern state)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2007_4",
@@ -970,7 +1038,9 @@
         "vp1_nt_subs_earliest": 12,
         "p1_nt_subs_earliest": 30
       },
-      "notes": "Table 1 lineage group 2007-4 (Kebbi)"
+      "notes": "Table 1 lineage group 2007-4 (Kebbi)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2007_5",
@@ -1001,7 +1071,9 @@
         "vp1_nt_subs_earliest": 17,
         "p1_nt_subs_earliest": 44
       },
-      "notes": "Table 1 lineage group 2007-5 (Borno)"
+      "notes": "Table 1 lineage group 2007-5 (Borno)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2007_6",
@@ -1030,7 +1102,9 @@
         "vp1_nt_subs_earliest": 16,
         "p1_nt_subs_earliest": 37
       },
-      "notes": "Table 1 single-isolate emergence 2007-6 (Katsina)"
+      "notes": "Table 1 single-isolate emergence 2007-6 (Katsina)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2008_1",
@@ -1059,7 +1133,9 @@
         "vp1_nt_subs_earliest": 6,
         "p1_nt_subs_earliest": 15
       },
-      "notes": "Table 1 single-isolate emergence 2008-1 (Kaduna)"
+      "notes": "Table 1 single-isolate emergence 2008-1 (Kaduna)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2010_1",
@@ -1088,7 +1164,9 @@
         "vp1_nt_subs_earliest": 6,
         "p1_nt_subs_earliest": 13
       },
-      "notes": "Table 1 single-isolate emergence 2010-1 (Kebbi)"
+      "notes": "Table 1 single-isolate emergence 2010-1 (Kebbi)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_em_2010_2",
@@ -1117,7 +1195,9 @@
         "vp1_nt_subs_earliest": 11,
         "p1_nt_subs_earliest": 18
       },
-      "notes": "Table 1 single-isolate emergence 2010-2 (Niger state)"
+      "notes": "Table 1 single-isolate emergence 2010-2 (Niger state)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2008_total",
@@ -1139,7 +1219,9 @@
       },
       "notes": "Secondary background WPV1+WPV3 case count in Nigeria, 2008",
       "obs_year_start": 2008,
-      "obs_year_end": 2008
+      "obs_year_end": 2008,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2008_pv1",
@@ -1161,7 +1243,9 @@
       },
       "notes": "Secondary background WPV1 case count in Nigeria, 2008",
       "obs_year_start": 2008,
-      "obs_year_end": 2008
+      "obs_year_end": 2008,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2008_pv3",
@@ -1183,7 +1267,9 @@
       },
       "notes": "Secondary background WPV3 case count in Nigeria, 2008",
       "obs_year_start": 2008,
-      "obs_year_end": 2008
+      "obs_year_end": 2008,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2009_total",
@@ -1205,7 +1291,9 @@
       },
       "notes": "Secondary background WPV1+WPV3 case count in Nigeria, 2009",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2009_pv1",
@@ -1227,7 +1315,9 @@
       },
       "notes": "Secondary background WPV1 case count in Nigeria, 2009",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2009_pv3",
@@ -1249,7 +1339,9 @@
       },
       "notes": "Secondary background WPV3 case count in Nigeria, 2009",
       "obs_year_start": 2009,
-      "obs_year_end": 2009
+      "obs_year_end": 2009,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2010_total",
@@ -1271,7 +1363,9 @@
       },
       "notes": "Secondary background WPV1+WPV3 case count in Nigeria, 2010",
       "obs_year_start": 2010,
-      "obs_year_end": 2010
+      "obs_year_end": 2010,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2010_pv1",
@@ -1293,7 +1387,9 @@
       },
       "notes": "Secondary background WPV1 case count in Nigeria, 2010",
       "obs_year_start": 2010,
-      "obs_year_end": 2010
+      "obs_year_end": 2010,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2010_pv3",
@@ -1315,7 +1411,9 @@
       },
       "notes": "Secondary background WPV3 case count in Nigeria, 2010",
       "obs_year_start": 2010,
-      "obs_year_end": 2010
+      "obs_year_end": 2010,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2011_total",
@@ -1337,7 +1435,9 @@
       },
       "notes": "Secondary background WPV1+WPV3 case count in Nigeria, 2011",
       "obs_year_start": 2011,
-      "obs_year_end": 2011
+      "obs_year_end": 2011,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2011_pv1",
@@ -1359,7 +1459,9 @@
       },
       "notes": "Secondary background WPV1 case count in Nigeria, 2011",
       "obs_year_start": 2011,
-      "obs_year_end": 2011
+      "obs_year_end": 2011,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_wpv_2011_pv3",
@@ -1381,7 +1483,9 @@
       },
       "notes": "Secondary background WPV3 case count in Nigeria, 2011",
       "obs_year_start": 2011,
-      "obs_year_end": 2011
+      "obs_year_end": 2011,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_2012_total",
@@ -1397,7 +1501,9 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.9,Table 1 footnote e",
-      "notes": "Sum of 8 northern lineage 2005-8 cases plus 1 new emergence in southern state of Edo (data as of 31 Dec 2012)"
+      "notes": "Sum of 8 northern lineage 2005-8 cases plus 1 new emergence in southern state of Edo (data as of 31 Dec 2012)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_2012_kano",
@@ -1418,7 +1524,9 @@
         "state": "Kano",
         "lineage_group": "2005-8"
       },
-      "notes": "2012 cVDPV2 cases in Kano state (lineage 2005-8)"
+      "notes": "2012 cVDPV2 cases in Kano state (lineage 2005-8)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_2012_sokoto",
@@ -1439,7 +1547,9 @@
         "state": "Sokoto",
         "lineage_group": "2005-8"
       },
-      "notes": "2012 cVDPV2 cases in Sokoto state (lineage 2005-8)"
+      "notes": "2012 cVDPV2 cases in Sokoto state (lineage 2005-8)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_2012_kebbi",
@@ -1460,7 +1570,9 @@
         "state": "Kebbi",
         "lineage_group": "2005-8"
       },
-      "notes": "2012 cVDPV2 cases in Kebbi state (lineage 2005-8)"
+      "notes": "2012 cVDPV2 cases in Kebbi state (lineage 2005-8)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "ng_cvdpv2_2012_edo",
@@ -1482,7 +1594,9 @@
         "onset_date": "22 May 2012",
         "vp1_nt_subs": 6
       },
-      "notes": "New VDPV2 emergence in southern state of Edo (onset 22 May 2012; 6 nt VP1 subs)"
+      "notes": "New VDPV2 emergence in southern state of Edo (onset 22 May 2012; 6 nt VP1 subs)",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_serology": [],
@@ -1501,7 +1615,9 @@
       "locator": "p.4",
       "notes": "Total PV2s isolated from individual AFP patients in Nigeria, 2005-2011; all related to Sabin 2",
       "value_provenance": "printed_verbatim",
-      "row_granularity": "atomic_stratum"
+      "row_granularity": "atomic_stratum",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "ng_viro_pv2_vp1_seq_total",
@@ -1518,7 +1634,9 @@
       "locator": "p.4,Fig 2",
       "notes": "695/1,201 Sabin 2-related PV2 AFP isolates sequenced in VP1 (612 north + 83 south). Counts printed in the Results text.",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "ng_viro_pv2_vp1_seq_north",
@@ -1534,7 +1652,9 @@
       "locator": "p.4,Fig 2A",
       "notes": "VP1-sequenced Sabin 2-related PV2 AFP isolates from northern states (2005-2011). Counts printed in the Results text.",
       "row_granularity": "nested_subcohort",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "ng_viro_pv2_vp1_seq_south",
@@ -1550,7 +1670,9 @@
       "locator": "p.4,Fig 2B",
       "notes": "VP1-sequenced Sabin 2-related PV2 AFP isolates from southern states (2005-2011). Counts printed in the Results text.",
       "row_granularity": "nested_subcohort",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "ng_viro_cvdpv2_north_vs_seq",
@@ -1567,7 +1689,9 @@
       "locator": "p.4,Fig 2A",
       "notes": "401 VDPV2 isolates (>=6 nt VP1 subs) among 612 VP1-sequenced northern PV2 AFP isolates (text notes 1 healthy contact in 403 total). Counts printed in the Results text.",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "ng_viro_cvdpv2_south_vs_seq",
@@ -1584,7 +1708,9 @@
       "locator": "p.4,Fig 2B",
       "notes": "2 VDPV2 isolates (6 nt VP1 subs each) among 83 VP1-sequenced southern PV2 AFP isolates. Counts printed in the Results text.",
       "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "viro_id": "ng_viro_cvdpv2_total_vs_seq",
@@ -1601,7 +1727,9 @@
       "locator": "pp.4-5,Fig 2",
       "notes": "403 VDPV2 isolates (402 AFP plus 1 healthy contact) among 695 VP1-sequenced PV2 AFP isolates. Counts printed in the Results text.",
       "row_granularity": "marginal_total",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_cofactors_and_ve": [],

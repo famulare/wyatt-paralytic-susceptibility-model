@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "adamson_1949_chesterfield_cmaj",
   "pdf_sha256": "0d29c1803fa53072100e96de9a862edd70318a29b946c5cb4271ee5f57caa711",
   "pdf_page_count": 10,
@@ -150,7 +150,8 @@
         "district": "e1"
       },
       "notes": "Deaths separate. Combined population sums district figures, E.1 approximate.",
-      "denominator_value": 500
+      "denominator_value": 500,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e1_fatal",
@@ -171,7 +172,8 @@
         "district": "e1"
       },
       "notes": "Deaths separate. Combined population sums district figures, E.1 approximate.",
-      "denominator_value": 500
+      "denominator_value": 500,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3",
@@ -194,7 +196,8 @@
       "notes": "Deaths separate. Combined population sums district figures, E.1 approximate.",
       "denominator_value": 275,
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3_fatal",
@@ -217,7 +220,8 @@
       "notes": "Deaths separate. Combined population sums district figures, E.1 approximate.",
       "denominator_value": 275,
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_both",
@@ -281,7 +285,8 @@
       },
       "denominator_value": 20,
       "obs_year_start": 1948,
-      "obs_year_end": 1948
+      "obs_year_end": 1948,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_nunelladeath",
@@ -301,7 +306,8 @@
       },
       "denominator_value": 20,
       "obs_year_start": 1948,
-      "obs_year_end": 1948
+      "obs_year_end": 1948,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_eskimo_point",
@@ -320,7 +326,8 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "obs_year_start": 1948,
-      "obs_year_end": 1948
+      "obs_year_end": 1948,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_padlei",
@@ -338,7 +345,8 @@
       "extra": {
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
-      "denominator_value": 50
+      "denominator_value": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_padleideath",
@@ -356,7 +364,8 @@
       "extra": {
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
-      "denominator_value": 50
+      "denominator_value": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_kazan",
@@ -376,7 +385,8 @@
       },
       "denominator_value": 48,
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_kazandeath",
@@ -396,7 +406,8 @@
       },
       "denominator_value": 48,
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_missionary",
@@ -413,7 +424,8 @@
       "value_provenance": "printed_verbatim",
       "notes": "Excluded from district figures.",
       "obs_year_start": 1948,
-      "obs_year_end": 1948
+      "obs_year_end": 1948,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all",
@@ -430,7 +442,8 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "superseded_or_overlap_with": "peart_1949_chesterfield"
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_known",
@@ -447,7 +460,10 @@
       "value_provenance": "printed_verbatim",
       "extra": {
         "superseded_or_overlap_with": "peart_1949_chesterfield"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male",
@@ -462,7 +478,10 @@
       "row_granularity": "marginal_total",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
-      "sex_stratum": "male"
+      "sex_stratum": "male",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male0",
@@ -484,7 +503,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male1",
@@ -506,7 +530,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male2",
@@ -528,7 +557,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male3",
@@ -550,7 +584,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male4",
@@ -572,7 +611,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male5",
@@ -594,7 +638,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male6",
@@ -616,7 +665,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male7",
@@ -638,7 +692,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male8",
@@ -660,7 +719,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male9",
@@ -682,7 +746,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male10",
@@ -704,7 +773,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 50,
+      "age_upper_exclusive_yr": 55,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male11",
@@ -726,7 +800,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 55,
+      "age_upper_exclusive_yr": 60,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_male12",
@@ -748,7 +827,11 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 60,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female",
@@ -763,7 +846,10 @@
       "row_granularity": "marginal_total",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
-      "sex_stratum": "female"
+      "sex_stratum": "female",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female0",
@@ -785,7 +871,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female1",
@@ -807,7 +898,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female2",
@@ -829,7 +925,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female3",
@@ -851,7 +952,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female4",
@@ -873,7 +979,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female5",
@@ -895,7 +1006,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female6",
@@ -917,7 +1033,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female7",
@@ -939,7 +1060,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female8",
@@ -961,7 +1087,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female9",
@@ -983,7 +1114,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female10",
@@ -1005,7 +1141,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 50,
+      "age_upper_exclusive_yr": 55,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female11",
@@ -1027,7 +1168,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 55,
+      "age_upper_exclusive_yr": 60,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_female12",
@@ -1049,7 +1195,11 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age_x_sex"
+      "partition_axis": "age_x_sex",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 60,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all0",
@@ -1071,7 +1221,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all1",
@@ -1093,7 +1248,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all2",
@@ -1115,7 +1275,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all3",
@@ -1137,7 +1302,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all4",
@@ -1159,7 +1329,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all5",
@@ -1181,7 +1356,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all6",
@@ -1203,7 +1383,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all7",
@@ -1225,7 +1410,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all8",
@@ -1247,7 +1437,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all9",
@@ -1269,7 +1464,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all10",
@@ -1291,7 +1491,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 50,
+      "age_upper_exclusive_yr": 55,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all11",
@@ -1313,7 +1518,12 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 55,
+      "age_upper_exclusive_yr": 60,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_all12",
@@ -1335,7 +1545,11 @@
         "superseded_or_overlap_with": "peart_1949_chesterfield"
       },
       "parent_obs_id": "adam49_known",
-      "partition_axis": "age"
+      "partition_axis": "age",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 60,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age0",
@@ -1359,7 +1573,12 @@
       "denominator_value": 53,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age1",
@@ -1383,7 +1602,12 @@
       "denominator_value": 56,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age2",
@@ -1407,7 +1631,12 @@
       "denominator_value": 33,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age3",
@@ -1431,7 +1660,12 @@
       "denominator_value": 26,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age4",
@@ -1455,7 +1689,12 @@
       "denominator_value": 18,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age5",
@@ -1479,7 +1718,12 @@
       "denominator_value": 12,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age6",
@@ -1503,7 +1747,12 @@
       "denominator_value": 24,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age7",
@@ -1527,7 +1776,12 @@
       "denominator_value": 9,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age8",
@@ -1551,7 +1805,12 @@
       "denominator_value": 10,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age9",
@@ -1575,7 +1834,12 @@
       "denominator_value": 9,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age10",
@@ -1599,7 +1863,12 @@
       "denominator_value": 4,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 50,
+      "age_upper_exclusive_yr": 55,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age11",
@@ -1623,7 +1892,12 @@
       "denominator_value": 8,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 55,
+      "age_upper_exclusive_yr": 60,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_e3age12",
@@ -1647,7 +1921,11 @@
       "denominator_value": 13,
       "obs_year_start": 1949,
       "obs_year_end": 1949,
-      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II."
+      "notes": "Includes diagnosed survivors without residual paralysis, as in Peart Table II.",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 60,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_under3",
@@ -1662,7 +1940,12 @@
       "row_granularity": "marginal_total",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
-      "age_max_yr": 3
+      "age_max_yr": 3,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_children",
@@ -1680,7 +1963,8 @@
       "notes": "White residents, adult minor complaints uncertain",
       "denominator_value": 6,
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_adults",
@@ -1698,7 +1982,8 @@
       "notes": "White residents, adult minor complaints uncertain",
       "denominator_value": 19,
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_children_par",
@@ -1716,7 +2001,8 @@
       "notes": "White residents, adult minor complaints uncertain",
       "denominator_value": 6,
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_hospital",
@@ -1734,7 +2020,8 @@
       "notes": "Hospital inpatients",
       "denominator_value": 25,
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_hospital_par",
@@ -1752,7 +2039,8 @@
       "notes": "Hospital inpatients",
       "denominator_value": 25,
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_hospital_fatal",
@@ -1770,7 +2058,8 @@
       "notes": "Hospital inpatients",
       "denominator_value": 25,
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "adam49_day1combined_clinical",
@@ -1791,7 +2080,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day2combined_clinical",
@@ -1812,7 +2102,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day3combined_clinical",
@@ -1833,7 +2124,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day4combined_clinical",
@@ -1854,7 +2146,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day5combined_clinical",
@@ -1875,7 +2168,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day6combined_clinical",
@@ -1896,7 +2190,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day7combined_clinical",
@@ -1917,7 +2212,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day7fatal",
@@ -1938,7 +2234,8 @@
         "date_role": "death"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day8combined_clinical",
@@ -1959,7 +2256,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day8fatal",
@@ -1980,7 +2278,8 @@
         "date_role": "death"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day9combined_clinical",
@@ -2001,7 +2300,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day9fatal",
@@ -2022,7 +2322,8 @@
         "date_role": "death"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day10combined_clinical",
@@ -2043,7 +2344,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day10fatal",
@@ -2064,7 +2366,8 @@
         "date_role": "death"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day11combined_clinical",
@@ -2085,7 +2388,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day11fatal",
@@ -2106,7 +2410,8 @@
         "date_role": "death"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day12combined_clinical",
@@ -2127,7 +2432,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day12fatal",
@@ -2148,7 +2454,8 @@
         "date_role": "death"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day13combined_clinical",
@@ -2169,7 +2476,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day14combined_clinical",
@@ -2190,7 +2498,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day14fatal",
@@ -2211,7 +2520,8 @@
         "date_role": "death"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day15combined_clinical",
@@ -2232,7 +2542,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day16combined_clinical",
@@ -2253,7 +2564,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day17combined_clinical",
@@ -2274,7 +2586,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day17fatal",
@@ -2295,7 +2608,8 @@
         "date_role": "death"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day21combined_clinical",
@@ -2316,7 +2630,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_day22combined_clinical",
@@ -2337,7 +2652,8 @@
         "date_role": "approximate onset"
       },
       "obs_year_start": 1949,
-      "obs_year_end": 1949
+      "obs_year_end": 1949,
+      "time_basis": "day"
     },
     {
       "obs_id": "adam49_symptoms",
@@ -2377,7 +2693,8 @@
       "sex_stratum": "unknown",
       "extra": {
         "superseded_or_overlap_with": "peart_1949_chesterfield"
-      }
+      },
+      "time_basis": "epidemic"
     }
   ],
   "case_line_lists": [
@@ -2392,7 +2709,10 @@
       "clinical_endpoint": "fatal",
       "age_yr": 10,
       "notes": "Feb 22",
-      "person_cluster_id": "ca_chesterfield_1949_akearok"
+      "person_cluster_id": "ca_chesterfield_1949_akearok",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10
     },
     {
       "case_id": "adam49_kau",
@@ -2406,7 +2726,10 @@
       "age_yr": 11,
       "notes": "Feb 23",
       "person_cluster_id": "ca_chesterfield_1949_kau",
-      "family_or_pair_id": "chesterfield_pair_kau_igviksak"
+      "family_or_pair_id": "chesterfield_pair_kau_igviksak",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 11
     },
     {
       "case_id": "adam49_igyiksak",
@@ -2420,7 +2743,10 @@
       "age_yr": 14,
       "notes": "Feb 27",
       "person_cluster_id": "ca_chesterfield_1949_igviksak",
-      "family_or_pair_id": "chesterfield_pair_kau_igviksak"
+      "family_or_pair_id": "chesterfield_pair_kau_igviksak",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 14
     },
     {
       "case_id": "adam49_kappi",
@@ -2434,7 +2760,10 @@
       "age_yr": 33,
       "notes": "Mar 2",
       "person_cluster_id": "ca_chesterfield_1949_kappi",
-      "family_or_pair_id": "chesterfield_pair_kappi_akralayuk"
+      "family_or_pair_id": "chesterfield_pair_kappi_akralayuk",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 33
     },
     {
       "case_id": "adam49_akralayuk",
@@ -2448,7 +2777,10 @@
       "age_yr": 26,
       "notes": "Paralysis after return",
       "person_cluster_id": "ca_chesterfield_1949_akralayuk",
-      "family_or_pair_id": "chesterfield_pair_kappi_akralayuk"
+      "family_or_pair_id": "chesterfield_pair_kappi_akralayuk",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 26
     },
     {
       "case_id": "adam49_autopsy1",
@@ -2460,7 +2792,10 @@
       "sex_stratum": "male",
       "clinical_endpoint": "fatal",
       "age_yr": 60,
-      "notes": "Mar 3, ascending paralysis"
+      "notes": "Mar 3, ascending paralysis",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 60
     },
     {
       "case_id": "adam49_autopsy2",
@@ -2472,7 +2807,10 @@
       "sex_stratum": "male",
       "clinical_endpoint": "fatal",
       "age_yr": 17,
-      "notes": "Feb 25, frozen tissue"
+      "notes": "Feb 25, frozen tissue",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17
     },
     {
       "case_id": "adam49_pregnant",
@@ -2484,7 +2822,10 @@
       "sex_stratum": "female",
       "clinical_endpoint": "paralytic_all",
       "age_yr": 31,
-      "notes": "Slight paralysis, day 5 CSF 254 cells"
+      "notes": "Slight paralysis, day 5 CSF 254 cells",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 31
     },
     {
       "case_id": "adam49_boy",
@@ -2496,7 +2837,10 @@
       "sex_stratum": "male",
       "clinical_endpoint": "paralytic_all",
       "age_yr": 15,
-      "notes": "Widespread paralysis, day 10 CSF 10 cells"
+      "notes": "Widespread paralysis, day 10 CSF 10 cells",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 15
     },
     {
       "case_id": "adam49_csf1",
@@ -2515,7 +2859,9 @@
           "70-79": "0/120"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf2",
@@ -2535,7 +2881,9 @@
           "80-89": "5/60"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf3",
@@ -2554,7 +2902,9 @@
           "70-79": "2/110"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf4",
@@ -2573,7 +2923,9 @@
           "40-49": "0/50"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf5",
@@ -2592,7 +2944,9 @@
           "30-39": "0/55"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf6",
@@ -2611,7 +2965,9 @@
           "40-49": "2/55"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf7",
@@ -2631,7 +2987,9 @@
           "70-79": "4/50"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf8",
@@ -2650,7 +3008,9 @@
           "40-49": "1/50"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf9",
@@ -2669,7 +3029,9 @@
           "40-49": "2/40"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf10",
@@ -2688,7 +3050,9 @@
           "40-49": "3/50"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf11",
@@ -2708,7 +3072,9 @@
           "80-89": "0/55"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "case_id": "adam49_csf12",
@@ -2726,7 +3092,9 @@
           "30-39": "2/55"
         }
       },
-      "notes": "Table VI numbering only. Possible overlap with narrative patients."
+      "notes": "Table VI numbering only. Possible overlap with narrative patients.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "animal_and_molecular_phenotypes": [

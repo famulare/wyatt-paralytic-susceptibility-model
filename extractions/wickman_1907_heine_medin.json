@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "wickman_1907_heine_medin",
   "pdf_sha256": "8375111c12e5a8e745969d24b152c48b506f17c5af402869727bdfae0115fa5e",
   "pdf_page_count": 325,
@@ -648,7 +648,10 @@
       "cases_n": 1031,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 15, 156, 287, 292"
+      "locator": "PDF 15, 156, 287, 292",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "wick07_urban",
@@ -666,7 +669,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 287, 290",
       "parent_obs_id": "wick07_series",
-      "notes": "urban"
+      "notes": "urban",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "wick07_rural",
@@ -684,7 +690,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 287, 290",
       "parent_obs_id": "wick07_series",
-      "notes": "rural"
+      "notes": "rural",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "wick07_y1906",
@@ -702,7 +711,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 285",
       "obs_year_start": 1906,
-      "obs_year_end": 1906
+      "obs_year_end": 1906,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_sm",
@@ -718,7 +730,10 @@
       "cases_n": 50,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 285–286"
+      "locator": "PDF 285–286",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_sm0",
@@ -737,7 +752,12 @@
       "locator": "PDF 286",
       "age_min_yr": 0,
       "age_max_yr": 5,
-      "parent_obs_id": "wick07_sm"
+      "parent_obs_id": "wick07_sm",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_sm1",
@@ -756,7 +776,12 @@
       "locator": "PDF 286",
       "age_min_yr": 6,
       "age_max_yr": 10,
-      "parent_obs_id": "wick07_sm"
+      "parent_obs_id": "wick07_sm",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 11,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_sm2",
@@ -775,7 +800,12 @@
       "locator": "PDF 286",
       "age_min_yr": 11,
       "age_max_yr": 15,
-      "parent_obs_id": "wick07_sm"
+      "parent_obs_id": "wick07_sm",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 11,
+      "age_upper_exclusive_yr": 16,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_smp",
@@ -792,7 +822,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "PDF 147, 285–286",
-      "parent_obs_id": "wick07_sm"
+      "parent_obs_id": "wick07_sm",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_sma",
@@ -810,7 +843,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 147, 285–286",
       "parent_obs_id": "wick07_sm",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_smdeaths",
@@ -829,7 +865,10 @@
       "locator": "PDF 285",
       "deaths_n": 5,
       "denominator_value": 22,
-      "notes": "Within first four days among paralytic patients."
+      "notes": "Within first four days among paralytic patients.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_all",
@@ -845,7 +884,10 @@
       "cases_n": 1025,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 287, 311"
+      "locator": "PDF 287, 311",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_m01",
@@ -865,7 +907,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-01"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m02",
@@ -885,7 +930,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-02"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m03",
@@ -905,7 +953,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-03"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m04",
@@ -925,7 +976,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-04"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m05",
@@ -945,7 +999,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-05"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m06",
@@ -965,7 +1022,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-06"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m07",
@@ -985,7 +1045,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-07"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m08",
@@ -1005,7 +1068,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-08"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m09",
@@ -1025,7 +1091,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-09"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m10",
@@ -1045,7 +1114,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-10"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m11",
@@ -1065,7 +1137,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-11"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_m12",
@@ -1085,7 +1160,10 @@
       "parent_obs_id": "wick07_all",
       "extra": {
         "month": "1905-12"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "month"
     },
     {
       "obs_id": "wick07_par",
@@ -1103,7 +1181,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 311, 313",
       "parent_obs_id": "wick07_all",
-      "deaths_n": 145
+      "deaths_n": 145,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab",
@@ -1121,7 +1202,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 311, 313",
       "parent_obs_id": "wick07_all",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_trp",
@@ -1137,7 +1221,10 @@
       "cases_n": 26,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 132, 146"
+      "locator": "PDF 132, 146",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_tra",
@@ -1155,7 +1242,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 132, 146",
       "case_share_pct": "NA",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_atp",
@@ -1171,7 +1261,10 @@
       "cases_n": 20,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 147"
+      "locator": "PDF 147",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_ata",
@@ -1189,7 +1282,10 @@
       "is_primary_extract": "TRUE",
       "locator": "PDF 147",
       "case_share_pct": 35,
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_trall",
@@ -1205,7 +1301,10 @@
       "cases_n": 49,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
-      "locator": "PDF 132"
+      "locator": "PDF 132",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_trrate",
@@ -1224,7 +1323,10 @@
       "locator": "PDF 132, 297",
       "denominator_value": 500,
       "reported_pct": 10,
-      "notes": "Approximate population and morbidity. Count printed exactly on PDF 132."
+      "notes": "Approximate population and morbidity. Count printed exactly on PDF 132.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_trfatal",
@@ -1243,7 +1345,10 @@
       "locator": "PDF 312",
       "deaths_n": 11,
       "denominator_value": 26,
-      "reported_pct": 42.3
+      "reported_pct": 42.3,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_atfatal",
@@ -1262,7 +1367,10 @@
       "locator": "PDF 312",
       "deaths_n": 4,
       "denominator_value": 41,
-      "notes": "Åtvidaberg mit Umgegend, under 10 percent of paralytic cases."
+      "notes": "Åtvidaberg mit Umgegend, under 10 percent of paralytic cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "wick07_allfatal",
@@ -1281,7 +1389,9 @@
       "locator": "PDF 311–312",
       "deaths_n": 159,
       "denominator_value": 1025,
-      "notes": "All reported deaths"
+      "notes": "All reported deaths",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "wick07_late",
@@ -1300,7 +1410,9 @@
       "locator": "PDF 311–312",
       "deaths_n": 14,
       "denominator_value": 1025,
-      "notes": "After day 15"
+      "notes": "After day 15",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "wick07_early",
@@ -1320,7 +1432,9 @@
       "deaths_n": 145,
       "denominator_value": 1025,
       "reported_pct": 12.2,
-      "notes": "Through day 15 among all clinical cases"
+      "notes": "Through day 15 among all clinical cases",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "wick07_pcfr",
@@ -1340,7 +1454,9 @@
       "deaths_n": 145,
       "denominator_value": 868,
       "reported_pct": 16.7,
-      "notes": "Through day 15 among paralytic cases"
+      "notes": "Through day 15 among paralytic cases",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "wick07_par0",
@@ -1360,7 +1476,12 @@
       "age_min_yr": 0,
       "age_max_yr": 2,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 17
+      "deaths_n": 17,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab0",
@@ -1380,7 +1501,12 @@
       "age_min_yr": 0,
       "age_max_yr": 2,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr0",
@@ -1402,7 +1528,12 @@
       "deaths_n": 17,
       "denominator_value": 169,
       "reported_pct": 10,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par1",
@@ -1422,7 +1553,12 @@
       "age_min_yr": 3,
       "age_max_yr": 5,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 21
+      "deaths_n": 21,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab1",
@@ -1442,7 +1578,12 @@
       "age_min_yr": 3,
       "age_max_yr": 5,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr1",
@@ -1464,7 +1605,12 @@
       "deaths_n": 21,
       "denominator_value": 181,
       "reported_pct": 11.6,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 6,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par2",
@@ -1484,7 +1630,12 @@
       "age_min_yr": 6,
       "age_max_yr": 8,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 23
+      "deaths_n": 23,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab2",
@@ -1504,7 +1655,12 @@
       "age_min_yr": 6,
       "age_max_yr": 8,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr2",
@@ -1526,7 +1682,12 @@
       "deaths_n": 23,
       "denominator_value": 154,
       "reported_pct": 14.9,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 6,
+      "age_upper_exclusive_yr": 9,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par3",
@@ -1546,7 +1707,12 @@
       "age_min_yr": 9,
       "age_max_yr": 11,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 10
+      "deaths_n": 10,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 9,
+      "age_upper_exclusive_yr": 12,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab3",
@@ -1566,7 +1732,12 @@
       "age_min_yr": 9,
       "age_max_yr": 11,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 9,
+      "age_upper_exclusive_yr": 12,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr3",
@@ -1588,7 +1759,12 @@
       "deaths_n": 10,
       "denominator_value": 88,
       "reported_pct": 11.4,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 9,
+      "age_upper_exclusive_yr": 12,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par4",
@@ -1608,7 +1784,12 @@
       "age_min_yr": 12,
       "age_max_yr": 14,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 22
+      "deaths_n": 22,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 12,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab4",
@@ -1628,7 +1809,12 @@
       "age_min_yr": 12,
       "age_max_yr": 14,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 12,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr4",
@@ -1650,7 +1836,12 @@
       "deaths_n": 22,
       "denominator_value": 77,
       "reported_pct": 28.6,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 12,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par5",
@@ -1670,7 +1861,12 @@
       "age_min_yr": 15,
       "age_max_yr": 17,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 14
+      "deaths_n": 14,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab5",
@@ -1690,7 +1886,12 @@
       "age_min_yr": 15,
       "age_max_yr": 17,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr5",
@@ -1712,7 +1913,12 @@
       "deaths_n": 14,
       "denominator_value": 59,
       "reported_pct": 23.7,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 18,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par6",
@@ -1732,7 +1938,12 @@
       "age_min_yr": 18,
       "age_max_yr": 20,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 15
+      "deaths_n": 15,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 18,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab6",
@@ -1752,7 +1963,12 @@
       "age_min_yr": 18,
       "age_max_yr": 20,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 18,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr6",
@@ -1774,7 +1990,12 @@
       "deaths_n": 15,
       "denominator_value": 53,
       "reported_pct": 28.3,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 18,
+      "age_upper_exclusive_yr": 21,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par7",
@@ -1794,7 +2015,12 @@
       "age_min_yr": 21,
       "age_max_yr": 23,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 8
+      "deaths_n": 8,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 24,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab7",
@@ -1814,7 +2040,12 @@
       "age_min_yr": 21,
       "age_max_yr": 23,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 24,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr7",
@@ -1836,7 +2067,12 @@
       "deaths_n": 8,
       "denominator_value": 24,
       "reported_pct": 33.3,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 21,
+      "age_upper_exclusive_yr": 24,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par8",
@@ -1856,7 +2092,12 @@
       "age_min_yr": 24,
       "age_max_yr": 26,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 3
+      "deaths_n": 3,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 24,
+      "age_upper_exclusive_yr": 27,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab8",
@@ -1876,7 +2117,12 @@
       "age_min_yr": 24,
       "age_max_yr": 26,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 24,
+      "age_upper_exclusive_yr": 27,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr8",
@@ -1898,7 +2144,12 @@
       "deaths_n": 3,
       "denominator_value": 14,
       "reported_pct": 21.4,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 24,
+      "age_upper_exclusive_yr": 27,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par9",
@@ -1918,7 +2169,12 @@
       "age_min_yr": 27,
       "age_max_yr": 29,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 3
+      "deaths_n": 3,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 27,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab9",
@@ -1938,7 +2194,12 @@
       "age_min_yr": 27,
       "age_max_yr": 29,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 27,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr9",
@@ -1960,7 +2221,12 @@
       "deaths_n": 3,
       "denominator_value": 11,
       "reported_pct": 27.3,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 27,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par10",
@@ -1980,7 +2246,12 @@
       "age_min_yr": 30,
       "age_max_yr": 32,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 4
+      "deaths_n": 4,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 33,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab10",
@@ -2000,7 +2271,12 @@
       "age_min_yr": 30,
       "age_max_yr": 32,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 33,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_cfr10",
@@ -2022,7 +2298,12 @@
       "deaths_n": 4,
       "denominator_value": 12,
       "reported_pct": 33.3,
-      "notes": "Deaths through day 15 among paralytic cases."
+      "notes": "Deaths through day 15 among paralytic cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 33,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_par11",
@@ -2042,7 +2323,12 @@
       "age_min_yr": 33,
       "age_max_yr": 35,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 0
+      "deaths_n": 0,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 33,
+      "age_upper_exclusive_yr": 36,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab11",
@@ -2062,7 +2348,12 @@
       "age_min_yr": 33,
       "age_max_yr": 35,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 33,
+      "age_upper_exclusive_yr": 36,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_par12",
@@ -2082,7 +2373,12 @@
       "age_min_yr": 36,
       "age_max_yr": 38,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 1
+      "deaths_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 36,
+      "age_upper_exclusive_yr": 39,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab12",
@@ -2102,7 +2398,12 @@
       "age_min_yr": 36,
       "age_max_yr": 38,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 36,
+      "age_upper_exclusive_yr": 39,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_par13",
@@ -2122,7 +2423,12 @@
       "age_min_yr": 39,
       "age_max_yr": 41,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 2
+      "deaths_n": 2,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 39,
+      "age_upper_exclusive_yr": 42,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab13",
@@ -2142,7 +2448,12 @@
       "age_min_yr": 39,
       "age_max_yr": 41,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 39,
+      "age_upper_exclusive_yr": 42,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_par14",
@@ -2162,7 +2473,12 @@
       "age_min_yr": 42,
       "age_max_yr": 44,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 0
+      "deaths_n": 0,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 42,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab14",
@@ -2182,7 +2498,12 @@
       "age_min_yr": 42,
       "age_max_yr": 44,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 42,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_par15",
@@ -2202,7 +2523,12 @@
       "age_min_yr": 45,
       "age_max_yr": 47,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 0
+      "deaths_n": 0,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 48,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab15",
@@ -2222,7 +2548,12 @@
       "age_min_yr": 45,
       "age_max_yr": 47,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "age_upper_exclusive_yr": 48,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_par16",
@@ -2242,7 +2573,12 @@
       "age_min_yr": 48,
       "age_max_yr": 50,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 1
+      "deaths_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 48,
+      "age_upper_exclusive_yr": 51,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab16",
@@ -2262,7 +2598,12 @@
       "age_min_yr": 48,
       "age_max_yr": 50,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 48,
+      "age_upper_exclusive_yr": 51,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_par17",
@@ -2282,7 +2623,12 @@
       "age_min_yr": 51,
       "age_max_yr": 53,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 0
+      "deaths_n": 0,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 51,
+      "age_upper_exclusive_yr": 54,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab17",
@@ -2302,7 +2648,12 @@
       "age_min_yr": 51,
       "age_max_yr": 53,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 51,
+      "age_upper_exclusive_yr": 54,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_par18",
@@ -2322,7 +2673,12 @@
       "age_min_yr": 54,
       "age_max_yr": 56,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 1
+      "deaths_n": 1,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 54,
+      "age_upper_exclusive_yr": 57,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab18",
@@ -2342,7 +2698,12 @@
       "age_min_yr": 54,
       "age_max_yr": 56,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 54,
+      "age_upper_exclusive_yr": 57,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_par19",
@@ -2362,7 +2723,12 @@
       "age_min_yr": 65,
       "age_max_yr": 65,
       "parent_obs_id": "wick07_par",
-      "deaths_n": 0
+      "deaths_n": 0,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 65,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_ab19",
@@ -2382,7 +2748,12 @@
       "age_min_yr": 65,
       "age_max_yr": 65,
       "parent_obs_id": "wick07_ab",
-      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required)."
+      "notes": "Wickman Abortive Faelle (nonparalytic clinical polio across systemic, meningitic, painful, and GI forms; meningitis/LP not required).",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 65,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "year"
     },
     {
       "obs_id": "wick07_older",
@@ -2404,7 +2775,12 @@
       "deaths_n": 5,
       "denominator_value": 26,
       "reported_pct": 19.2,
-      "notes": "Counts summed across last nine rows, rate printed for brace. Last listed age 65."
+      "notes": "Counts summed across last nine rows, rate printed for brace. Last listed age 65.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 33,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_young",
@@ -2426,7 +2802,12 @@
       "deaths_n": 71,
       "denominator_value": 592,
       "reported_pct": 12.2,
-      "notes": "Through day 15 among paralytic cases. Author describes average mortality."
+      "notes": "Through day 15 among paralytic cases. Author describes average mortality.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 12,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_mid",
@@ -2448,7 +2829,12 @@
       "deaths_n": 69,
       "denominator_value": 250,
       "reported_pct": 27.9,
-      "notes": "Through day 15 among paralytic cases. Author describes average mortality."
+      "notes": "Through day 15 among paralytic cases. Author describes average mortality.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 12,
+      "age_upper_exclusive_yr": 33,
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_timed",
@@ -2470,7 +2856,10 @@
         "deaths_with_timing": 157,
         "after_day_15": 14,
         "day_4_share_pct": 25.2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day1",
@@ -2491,7 +2880,10 @@
       "deaths_n": 1,
       "extra": {
         "illness_day": 1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day2",
@@ -2512,7 +2904,10 @@
       "deaths_n": 6,
       "extra": {
         "illness_day": 2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day3",
@@ -2533,7 +2928,10 @@
       "deaths_n": 22,
       "extra": {
         "illness_day": 3
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day4",
@@ -2554,7 +2952,10 @@
       "deaths_n": 36,
       "extra": {
         "illness_day": 4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day5",
@@ -2575,7 +2976,10 @@
       "deaths_n": 25,
       "extra": {
         "illness_day": 5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day6",
@@ -2596,7 +3000,10 @@
       "deaths_n": 15,
       "extra": {
         "illness_day": 6
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day7",
@@ -2617,7 +3024,10 @@
       "deaths_n": 16,
       "extra": {
         "illness_day": 7
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day8",
@@ -2638,7 +3048,10 @@
       "deaths_n": 3,
       "extra": {
         "illness_day": 8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day9",
@@ -2659,7 +3072,10 @@
       "deaths_n": 5,
       "extra": {
         "illness_day": 9
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day10",
@@ -2680,7 +3096,10 @@
       "deaths_n": 7,
       "extra": {
         "illness_day": 10
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day11",
@@ -2701,7 +3120,10 @@
       "deaths_n": 2,
       "extra": {
         "illness_day": 11
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day12",
@@ -2722,7 +3144,10 @@
       "deaths_n": 1,
       "extra": {
         "illness_day": 12
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day13",
@@ -2743,7 +3168,10 @@
       "deaths_n": 2,
       "extra": {
         "illness_day": 13
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day14",
@@ -2764,7 +3192,10 @@
       "deaths_n": 1,
       "extra": {
         "illness_day": 14
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     },
     {
       "obs_id": "wick07_day15",
@@ -2785,7 +3216,10 @@
       "deaths_n": 1,
       "extra": {
         "illness_day": 15
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "follow_up"
     }
   ],
   "digitized_figure_points": [

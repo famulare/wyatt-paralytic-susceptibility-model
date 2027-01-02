@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "banda_2014_namibia_jid",
   "pdf_sha256": "375e8b5d9b5e3cc6362a11f2ed65a38d3ff73d503f18d6068e00ce18a175312d",
   "pdf_page_count": 8,
@@ -122,7 +122,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p.3,Fig. 1 (j.pp.S355-S356)",
-      "notes": "Sum of printed counts: 19 WPV1 confirmed + 26 polio-compatible + 277 discarded (non-polio AFP) = 322."
+      "notes": "Sum of printed counts: 19 WPV1 confirmed + 26 polio-compatible + 277 discarded (non-polio AFP) = 322.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "year"
     },
     {
       "obs_id": "na06_wpv1_confirmed",
@@ -143,7 +146,12 @@
       "denominator_type": "resident_population",
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3,Fig. 2 (j.pp.S353,S355-S356)",
-      "notes": "19 lab-confirmed WPV1 (onset 6 May-26 Jun 2006); 17/19 male (89.5%), 2 female; 0 aged <14 yr; 17 (90%) aged 15-29 yr. Abstract prints '97% aged 15-45 yr' (see source_discrepancies). The Results text on p. S355 prints 19 cases."
+      "notes": "19 lab-confirmed WPV1 (onset 6 May-26 Jun 2006); 17/19 male (89.5%), 2 female; 0 aged <14 yr; 17 (90%) aged 15-29 yr. Abstract prints '97% aged 15-45 yr' (see source_discrepancies). The Results text on p. S355 prints 19 cases.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 14,
+      "age_upper_exclusive_yr": 60,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_polio_compatible",
@@ -162,7 +170,10 @@
       "denominator_type": "resident_population",
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3,Fig. 2 (j.pp.S353,S355-S356)",
-      "notes": "Last compatible onset 13 Sep 2006; 2 compatible cases preceded first lab-confirmed case (Ohangwena, Omusati); 3 occurred after last lab-confirmed case. The Results text on p. S355 prints 26 cases."
+      "notes": "Last compatible onset 13 Sep 2006; 2 compatible cases preceded first lab-confirmed case (Ohangwena, Omusati); 3 occurred after last lab-confirmed case. The Results text on p. S355 prints 26 cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_afp_discarded",
@@ -181,7 +192,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.3,7 (j.pp.S355,S359)",
-      "notes": "Non-polio-associated AFP discarded cases; outbreak NPAFP rate printed as 42.7/100,000 persons (p.S359)."
+      "notes": "Non-polio-associated AFP discarded cases; outbreak NPAFP rate printed as 42.7/100,000 persons (p.S359).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_wpv1_region_khomas",
@@ -202,7 +216,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.3-5,Fig. 2-3 (j.pp.S355-S357)",
-      "notes": "14/19 = 73.7% (abstract prints 71%, Results prints 77%; flagged in source_discrepancies). Matches 14 NAM-KHO-WHK-06-* isolates in Fig. 3. The Results text on p. S355 prints 14 of 19 cases in Katutura."
+      "notes": "14/19 = 73.7% (abstract prints 71%, Results prints 77%; flagged in source_discrepancies). Matches 14 NAM-KHO-WHK-06-* isolates in Fig. 3. The Results text on p. S355 prints 14 of 19 cases in Katutura.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_wpv1_region_oshana",
@@ -221,7 +236,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.4-6,Fig. 2-3 (j.pp.S356-S358)",
-      "notes": "2 WPV1 (Oshakati: NAM-OHN-OSH-06-102, -137)."
+      "notes": "2 WPV1 (Oshakati: NAM-OHN-OSH-06-102, -137).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_wpv1_region_ohangwena",
@@ -240,7 +256,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.4-6,Fig. 2-3 (j.pp.S356-S358)",
-      "notes": "1 WPV1 (Engela: NAM-OHA-ENG-06-054)."
+      "notes": "1 WPV1 (Engela: NAM-OHA-ENG-06-054).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_wpv1_region_omusati",
@@ -259,7 +276,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.4-6,Fig. 2-3 (j.pp.S356-S358)",
-      "notes": "1 WPV1 (Okahao: NAM-OMU-OKA-06-059)."
+      "notes": "1 WPV1 (Okahao: NAM-OMU-OKA-06-059).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_wpv1_region_hardap",
@@ -278,7 +296,8 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.2,4-5,Fig. 2-3 (j.pp.S354,S356-S357)",
-      "notes": "1 WPV1 (index 39-yr-old male farmer: NAM-HAR-ARA-06-015)."
+      "notes": "1 WPV1 (index 39-yr-old male farmer: NAM-HAR-ARA-06-015).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_wpv1_age_15_29",
@@ -300,7 +319,12 @@
       "case_share_pct": 90.0,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.S355)",
-      "notes": "17 of 19 confirmed WPV1 cases (89.5%, printed 90%) were aged 15-29 yr; none <14 yr."
+      "notes": "17 of 19 confirmed WPV1 cases (89.5%, printed 90%) were aged 15-29 yr; none <14 yr.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_wpv1_male_17",
@@ -322,7 +346,8 @@
       "case_share_pct": 89.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3 (j.pp.S353,S355)",
-      "notes": "Results states only 2 of 19 confirmed cases were female (17 male = 89.5%; Abstract prints 89% male)."
+      "notes": "Results states only 2 of 19 confirmed cases were female (17 male = 89.5%; Abstract prints 89% male).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_cfr_confirmed_plus_compat",
@@ -343,7 +368,10 @@
       "reported_pct": 24.0,
       "is_primary_extract": "TRUE",
       "locator": "pp.1,3 (j.pp.S353,S355)",
-      "notes": "11 deaths among 19 confirmed + 26 compatible = 45 cases (24.4%, printed 24%); 6/11 from respiratory complications."
+      "notes": "11 deaths among 19 confirmed + 26 compatible = 45 cases (24.4%, printed 24%); 6/11 from respiratory complications.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "na06_npafp_outbreak_rate",
@@ -385,7 +413,8 @@
       "case_share_pct": 10.5,
       "is_primary_extract": "TRUE",
       "locator": "p.3 (j.p.S355)",
-      "notes": "Results states only 2 of 19 confirmed cases were female (2/19 = 10.5%)."
+      "notes": "Results states only 2 of 19 confirmed cases were female (2/19 = 10.5%).",
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [],
@@ -410,7 +439,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 12/12 vs non-polio AFP controls 72/111; OR printed as infinity (95% CI 1.2-infinity), P=.01."
+      "notes": "Cases 12/12 vs non-polio AFP controls 72/111; OR printed as infinity (95% CI 1.2-infinity), P=.01.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "na06_cc_angolan_contact",
@@ -431,7 +462,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 6/10 vs controls 20/108; P=.003."
+      "notes": "Cases 6/10 vs controls 20/108; P=.003.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "na06_cc_urban_residence",
@@ -452,7 +485,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 8/10 vs controls 37/87; P=.02."
+      "notes": "Cases 8/10 vs controls 37/87; P=.02.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "na06_cc_shebeens",
@@ -473,7 +508,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 11/12 vs controls 41/106; P=.0005. Informal alcohol-serving venues (overcrowded/unhygienic)."
+      "notes": "Cases 11/12 vs controls 41/106; P=.0005. Informal alcohol-serving venues (overcrowded/unhygienic).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "na06_cc_im_injection",
@@ -494,7 +531,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 2/9 vs controls 10/115; P=.18."
+      "notes": "Cases 2/9 vs controls 10/115; P=.18.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "na06_cc_bush_toilet",
@@ -515,7 +554,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 7/13 vs controls 64/121; paper prints P=.38 (flagged in source_discrepancies)."
+      "notes": "Cases 7/13 vs controls 64/121; paper prints P=.38 (flagged in source_discrepancies).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "na06_cc_piped_water",
@@ -536,7 +577,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 10/14 vs controls 86/127; P=.80."
+      "notes": "Cases 10/14 vs controls 86/127; P=.80.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "na06_cc_hh_size_le5",
@@ -557,7 +600,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 9/15 vs controls 46/122; P=.10."
+      "notes": "Cases 9/15 vs controls 46/122; P=.10.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "na06_cc_no_children_hh",
@@ -578,7 +623,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 7/15 vs controls 44/123; P=.41."
+      "notes": "Cases 7/15 vs controls 44/123; P=.41.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "na06_cc_hh_visitors",
@@ -599,7 +646,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 5/12 vs controls 28/120; P=.16."
+      "notes": "Cases 5/12 vs controls 28/120; P=.16.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "na06_cc_sick_contact",
@@ -620,7 +669,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.5,Table 1 (j.p.S357)",
-      "notes": "Cases 2/8 vs controls 14/114; P=.30. Printed upper CI 113.0 is a digit-duplication typo (see na14_disc_table1_sick_contact_ci)."
+      "notes": "Cases 2/8 vs controls 14/114; P=.30. Printed upper CI 113.0 is a digit-duplication typo (see na14_disc_table1_sick_contact_ci).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -638,7 +689,10 @@
       "is_primary_extract": "TRUE",
       "locator": "pp.2,5,Fig. 3 (j.pp.S354,S357)",
       "notes": "First lab-confirmed WPV1 case; farmer from Aranos district (Hardap); onset 6 May 2006; died ~1 mo later of respiratory failure.",
-      "person_cluster_id": "na_2006_hardap_index_39m"
+      "person_cluster_id": "na_2006_hardap_index_39m",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 39
     }
   ],
   "animal_and_molecular_phenotypes": [],

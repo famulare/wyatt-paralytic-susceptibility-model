@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "vonmagnus1984_denmark_ipv_opv",
   "pdf_sha256": "42443e0e2331e150e31f12f0957dd08850b1b1bebb7acf5aee832635e13647e2",
   "pdf_page_count": 4,
@@ -191,7 +191,9 @@
       },
       "notes": "Cumulative across two epidemics 1952-1953; 3100/4.5M = 68.9 per 100k rounded to 70 in source",
       "obs_year_start": 1952,
-      "obs_year_end": 1953
+      "obs_year_end": 1953,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "dk_1961_pv1_outbreak",
@@ -221,7 +223,10 @@
       "extra": {},
       "notes": "Many patients (mostly mild) had received 3-4 properly spaced IPV injections; attributed to low early batch potency and intradermal technique. The text and Fig. 1 label both give 141 paralytic cases.",
       "obs_year_start": 1961,
-      "obs_year_end": 1961
+      "obs_year_end": 1961,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "dk_1963_mopv1_campaign",
@@ -251,7 +256,11 @@
       "extra": {},
       "notes": "2.7 million <40 yr vaccinated within a fortnight without any adverse reactions (prior IPV population)",
       "obs_year_start": 1963,
-      "obs_year_end": 1963
+      "obs_year_end": 1963,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 40
     },
     {
       "obs_id": "dk_1966_mopv3_campaign_5",
@@ -285,7 +294,8 @@
       },
       "notes": "Five paralytic cases in close relation to 1966 mOPV3 campaign (ages 6-40 yr; derived 0.185 per 100k); 3 additional doubtful cases compensated by government",
       "obs_year_start": 1966,
-      "obs_year_end": 1966
+      "obs_year_end": 1966,
+      "time_basis": "event"
     },
     {
       "obs_id": "dk_1966_mopv3_doubtful_3",
@@ -315,7 +325,11 @@
       "extra": {},
       "notes": "Three additional cases classified as paralytic polio with diagnosis described as extremely doubtful; all received government compensation",
       "obs_year_start": 1966,
-      "obs_year_end": 1966
+      "obs_year_end": 1966,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 40
     },
     {
       "obs_id": "dk_1966_topv_campaign",
@@ -345,7 +359,11 @@
       "extra": {},
       "notes": "tOPV offered 5 wk after mOPV3 to same age groups; 2.7M vaccinated with no adverse reactions",
       "obs_year_start": 1966,
-      "obs_year_end": 1966
+      "obs_year_end": 1966,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 40
     },
     {
       "obs_id": "dk_1968_83_routine_indigenous",
@@ -378,7 +396,9 @@
       },
       "notes": "Over 15 yr (1968-1983) in pop of 5M: 2 indigenous cases (1 yr girl after 1 IPV; child mild case after 3 IPV, no OPV) + 1 imported case; 0 VAPP reported under routine IPV+OPV",
       "obs_year_start": 1968,
-      "obs_year_end": 1983
+      "obs_year_end": 1983,
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     }
   ],
   "human_serology": [
@@ -466,7 +486,8 @@
       "notes": "Ref titers for 10 IU/ml: 70 (PV1), 150 (PV2), 100 (PV3); exact age-point curves in Figs 2-6 without printed data tables",
       "obs_year_start": 1973,
       "obs_year_end": 1979,
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "time_basis": "survey"
     }
   ],
   "virological_surveillance_and_shedding": [],

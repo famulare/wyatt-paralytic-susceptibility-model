@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "cn_guangxi_yan_2010",
   "pdf_sha256": "9913355e89318a97f069b6e118cff34675baffb1aae58a84fc2455701a002538",
   "pdf_page_count": 8,
@@ -149,7 +149,8 @@
       "extra": {
         "author_expected_cases_note": "~1 expected if PAR ~1/200 infections in nonimmune children"
       },
-      "notes": "Discussion p.6 gives n~250 children aged 5-10 yr as the key risk group (<30% OPV coverage). Hongwei-06 age is 10.9 yr (text calls him 10-year-old boy)."
+      "notes": "Discussion p.6 gives n~250 children aged 5-10 yr as the key risk group (<30% OPV coverage). Hongwei-06 age is 10.9 yr (text calls him 10-year-old boy).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "cn_gx_2006_active_search_afp",
@@ -394,7 +395,10 @@
         "vp1_pct_diff": 1.4,
         "outbreak_cluster_id": "hongwei_2006"
       },
-      "notes": "Index and sole AFP case; sensory functions remained intact."
+      "notes": "Index and sole AFP case; sensory functions remained intact.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10.9
     },
     {
       "case_id": "cn_gx_hongwei_06_c1",
@@ -422,7 +426,10 @@
         "vp1_pct_diff": 2.0,
         "outbreak_cluster_id": "hongwei_2006"
       },
-      "notes": "Healthy contact in Hongwei."
+      "notes": "Healthy contact in Hongwei.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 13
     },
     {
       "case_id": "cn_gx_yongping_06_c1",
@@ -450,7 +457,10 @@
         "vp1_pct_diff": 1.7,
         "outbreak_cluster_id": "hongwei_2006"
       },
-      "notes": "Healthy contact in neighboring Yongping village (Duan County)."
+      "notes": "Healthy contact in neighboring Yongping village (Duan County).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7.5
     },
     {
       "case_id": "cn_gx_hongwei_06_c2",
@@ -478,7 +488,10 @@
         "vp1_pct_diff": 1.7,
         "outbreak_cluster_id": "hongwei_2006"
       },
-      "notes": "Healthy contact in Hongwei."
+      "notes": "Healthy contact in Hongwei.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 7.5
     },
     {
       "case_id": "cn_gx_hongwei_06_c3",
@@ -507,7 +520,10 @@
         "phylo_branch": "Branch 1",
         "outbreak_cluster_id": "hongwei_2006"
       },
-      "notes": "Healthy close contact (Table 1 footnote g); grouped in Branch 1 in Fig. 3."
+      "notes": "Healthy close contact (Table 1 footnote g); grouped in Branch 1 in Fig. 3.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 8.8
     },
     {
       "case_id": "cn_gx_hongwei_06_c4",
@@ -535,7 +551,10 @@
         "vp1_pct_diff": 1.7,
         "outbreak_cluster_id": "hongwei_2006"
       },
-      "notes": "Healthy contact in Hongwei."
+      "notes": "Healthy contact in Hongwei.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 12
     },
     {
       "case_id": "cn_gx_hongwei_06_c5",
@@ -564,7 +583,10 @@
         "phylo_branch": "Branch 1",
         "outbreak_cluster_id": "hongwei_2006"
       },
-      "notes": "Healthy close contact (Table 1 footnote g); grouped in Branch 1 in Fig. 3."
+      "notes": "Healthy close contact (Table 1 footnote g); grouped in Branch 1 in Fig. 3.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 4
     }
   ],
   "animal_and_molecular_phenotypes": [

@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "strebel_1992_us_vapp_cid",
   "pdf_sha256": "fddb58f286d1533f72f79ded1af3bac3aa3d86b16451d54b2cc18838b3ea9c9e",
   "pdf_page_count": 13,
@@ -139,7 +139,10 @@
       "case_share_pct": 100.0,
       "is_primary_extract": "TRUE",
       "locator": "p.571,Table 1",
-      "notes": "Average 8.6 confirmed cases/yr: 80 VAPP (93%), 1 sporadic indeterminate, 5 imported (3 wild, 2 indeterminate)."
+      "notes": "Average 8.6 confirmed cases/yr: 80 VAPP (93%), 1 sporadic indeterminate, 5 imported (3 wild, 2 indeterminate).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "st92_t1_spor_recip",
@@ -168,7 +171,9 @@
         "printed_ratio_1_per_m_doses": 6.8,
         "age_lt1_n": 28,
         "male_pct": 67
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "st92_t1_spor_contact_hh",
@@ -191,7 +196,10 @@
       "case_share_pct": 22.1,
       "is_primary_extract": "TRUE",
       "locator": "p.571,Table 1",
-      "notes": "15 parents (11 fathers, 4 mothers), 2 siblings, 2 unrelated. Combined sporadic contacts (32): 5/32 (16%) <1 yr, 22/32 (69%) >=20 yr, 63% male, median onset 31 d (range 5-68 d)."
+      "notes": "15 parents (11 fathers, 4 mothers), 2 siblings, 2 unrelated. Combined sporadic contacts (32): 5/32 (16%) <1 yr, 22/32 (69%) >=20 yr, 63% male, median onset 31 d (range 5-68 d).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "st92_t1_spor_contact_nonhh",
@@ -214,7 +222,10 @@
       "case_share_pct": 15.1,
       "is_primary_extract": "TRUE",
       "locator": "p.571,Table 1",
-      "notes": "9 relatives (4 uncles, 2 aunts, 2 cousins, 1 grandfather) and 4 playmates."
+      "notes": "9 relatives (4 uncles, 2 aunts, 2 cousins, 1 grandfather) and 4 playmates.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "st92_t1_spor_comm",
@@ -241,7 +252,9 @@
       "notes": "Vaccine-related poliovirus isolated without known OPV exposure. Table 5 ratio 1:50.9M doses (exact 50.875M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 50.9
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "st92_t1_spor_indet",
@@ -264,7 +277,12 @@
       "case_share_pct": 1.2,
       "is_primary_extract": "TRUE",
       "locator": "pp.571-572,Table 1",
-      "notes": "No virus isolated, no OPV history; serologic findings suggested PV2 (probably vaccine-associated)."
+      "notes": "No virus isolated, no OPV history; serologic findings suggested PV2 (probably vaccine-associated).",
+      "age_kind": "interval",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.9166666666666666,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "period"
     },
     {
       "obs_id": "st92_t1_pid_recip",
@@ -287,7 +305,10 @@
       "case_share_pct": 10.5,
       "is_primary_extract": "TRUE",
       "locator": "p.571,Table 1",
-      "notes": "3 after dose 1, 2 each after doses 2, 3, 4; all hypo- or agammaglobulinemia diagnosed post-OPV."
+      "notes": "3 after dose 1, 2 each after doses 2, 3, 4; all hypo- or agammaglobulinemia diagnosed post-OPV.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "st92_t1_pid_contact_hh",
@@ -310,7 +331,10 @@
       "case_share_pct": 2.3,
       "is_primary_extract": "TRUE",
       "locator": "p.571,Table 1",
-      "notes": "Part of 14 immunologically abnormal VAPP cases (age 2 mo-64 yr, median 22 mo; 57% male)."
+      "notes": "Part of 14 immunologically abnormal VAPP cases (age 2 mo-64 yr, median 22 mo; 57% male).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "st92_t1_pid_contact_nonhh",
@@ -333,7 +357,10 @@
       "case_share_pct": 2.3,
       "is_primary_extract": "TRUE",
       "locator": "p.571,Table 1",
-      "notes": "Part of 14 immunologically abnormal VAPP cases."
+      "notes": "Part of 14 immunologically abnormal VAPP cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "st92_t1_pid_comm",
@@ -356,7 +383,10 @@
       "case_share_pct": 1.2,
       "is_primary_extract": "TRUE",
       "locator": "p.571,Table 1",
-      "notes": "No recent OPV exposure (37-yr-old woman with panhypogammaglobulinemia, unknown vax history)."
+      "notes": "No recent OPV exposure (37-yr-old woman with panhypogammaglobulinemia, unknown vax history).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "st92_t1_imp_wild",
@@ -378,7 +408,10 @@
       "case_share_pct": 3.5,
       "is_primary_extract": "TRUE",
       "locator": "pp.571-572,574,Table 1",
-      "notes": "PV3 from Mexico; PV1 from southern Asia and Haiti. Last imported case in 1986; 0 secondary cases."
+      "notes": "PV3 from Mexico; PV1 from southern Asia and Haiti. Last imported case in 1986; 0 secondary cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "st92_t1_imp_indet",
@@ -400,7 +433,10 @@
       "case_share_pct": 2.3,
       "is_primary_extract": "TRUE",
       "locator": "pp.571-572,574,Table 1",
-      "notes": "1 PV1 isolate not sent to CDC for characterization; 1 without stool isolation."
+      "notes": "1 PV1 isolate not sent to CDC for characterization; 1 without stool isolation.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     },
     {
       "obs_id": "st92_t5_total_all",
@@ -426,7 +462,10 @@
       "notes": "Printed 1:2.5M doses (exact 203.5/80 = 2.54M). 60-d outcomes: 2 (3%) died, 34 (43%) severe, 32 (40%) significant, 9 (11%) minor, 3 (4%) unknown.",
       "extra": {
         "printed_ratio_1_per_m_doses": 2.5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_spor_all",
@@ -451,7 +490,10 @@
       "notes": "Printed 1:3.1M doses (exact 3.08M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 3.1
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_contact_all",
@@ -476,7 +518,10 @@
       "notes": "Printed 1:6.4M doses (exact 6.36M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 6.4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_pid_all",
@@ -501,7 +546,10 @@
       "notes": "Printed 1:14.5M doses (exact 14.54M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 14.5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_recip_d1",
@@ -526,7 +574,10 @@
       "notes": "Printed 1:1.4M first doses (exact 1.43M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 1.4
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_recip_dsub",
@@ -551,7 +602,10 @@
       "notes": "Printed 1:41.5M subsequent doses (exact 41.55M); includes 1 unknown dose assigned to subsequent.",
       "extra": {
         "printed_ratio_1_per_m_doses": 41.5
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_contact_d1",
@@ -576,7 +630,10 @@
       "notes": "Printed 1:1.9M first doses (exact 1.865M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 1.9
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_contact_dsub",
@@ -601,7 +658,10 @@
       "notes": "Printed 1:13.8M subsequent doses (exact 13.85M); includes 4 unknown doses assigned to subsequent.",
       "extra": {
         "printed_ratio_1_per_m_doses": 13.8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_pid_d1",
@@ -626,7 +686,10 @@
       "notes": "Printed 1:6.2M first doses (exact 6.22M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 6.2
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_pid_dsub",
@@ -651,7 +714,10 @@
       "notes": "Printed 1:20.8M subsequent doses (exact 20.78M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 20.8
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_total_d1",
@@ -676,7 +742,10 @@
       "notes": "Printed 1:0.7M first doses (exact 0.717M).",
       "extra": {
         "printed_ratio_1_per_m_doses": 0.7
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t5_total_dsub",
@@ -701,7 +770,10 @@
       "notes": "Printed 1:6.9M subsequent doses (exact 6.925M). Excludes 4 sporadic community-acquired cases (52+24=76).",
       "extra": {
         "printed_ratio_1_per_m_doses": 6.9
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "event"
     },
     {
       "obs_id": "st92_t6_pid_lt1",
@@ -728,7 +800,12 @@
       "extra": {
         "printed_per_10m_per_yr": 16216,
         "rate_ratio_vs_infant_recip": 2142
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "person_time"
     },
     {
       "obs_id": "st92_t6_infant_recip",
@@ -755,7 +832,12 @@
       "extra": {
         "printed_per_10m_per_yr": 7.57,
         "rate_ratio_vs_infant_recip": 1.0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "person_time"
     },
     {
       "obs_id": "st92_t6_hh_contacts",
@@ -781,7 +863,8 @@
       "extra": {
         "printed_per_10m_per_yr": 0.45,
         "rate_ratio_vs_infant_recip": 0.06
-      }
+      },
+      "time_basis": "person_time"
     },
     {
       "obs_id": "st92_t6_all_other",
@@ -807,7 +890,8 @@
       "extra": {
         "printed_per_10m_per_yr": 0.14,
         "rate_ratio_vs_infant_recip": 0.02
-      }
+      },
+      "time_basis": "person_time"
     },
     {
       "obs_id": "st92_t6_total",
@@ -832,7 +916,10 @@
       "notes": "Printed 8.0/yr avg, 236.2M pop (1984), 0.34 per 10M/yr.",
       "extra": {
         "printed_per_10m_per_yr": 0.34
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "person_time"
     },
     {
       "obs_id": "st92_trend_1961_64_total",
@@ -1141,7 +1228,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.574-575,Table 5",
-      "notes": "Table 5 RR = 29.0 (1:1.4M vs 1:41.5M). 1 unknown-dose recipient assigned to subsequent."
+      "notes": "Table 5 RR = 29.0 (1:1.4M vs 1:41.5M). 1 unknown-dose recipient assigned to subsequent.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "st92_dose_contact_rr",
@@ -1160,7 +1249,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.575,Table 5",
-      "notes": "Table 5 RR = 7.4 (1:1.9M vs 1:13.8M). 4 unknown-dose contacts assigned to subsequent."
+      "notes": "Table 5 RR = 7.4 (1:1.9M vs 1:13.8M). 4 unknown-dose contacts assigned to subsequent.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "st92_dose_pid_rr",
@@ -1179,7 +1270,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p.575,Table 5",
-      "notes": "Table 5 RR = 3.4 (1:6.2M vs 1:20.8M)."
+      "notes": "Table 5 RR = 3.4 (1:6.2M vs 1:20.8M).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "st92_dose_total_rr",
@@ -1198,7 +1291,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.573-575,Tables 3,5",
-      "notes": "Table 5 RR = 9.7 (1:0.7M vs 1:6.9M). Table 3 dose breakdown across all 80 VAPP: d1=52 (65%), d2=9 (11%), d3=6 (8%), d4=2 (3%), unk=11 (14%)."
+      "notes": "Table 5 RR = 9.7 (1:0.7M vs 1:6.9M). Table 3 dose breakdown across all 80 VAPP: d1=52 (65%), d2=9 (11%), d3=6 (8%), d4=2 (3%), unk=11 (14%).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "st92_pid_pop_rate_ratio",
@@ -1234,7 +1329,9 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "pp.571,573,Table 2",
-      "notes": "None had >=3 tOPV doses. Table 2 contacts: none 18, IPV <=2: 2, IPV >=3 pre-1968: 3, OPV 1: 3, OPV 2: 2, >=3 pre-1968 IPV + <=2 OPV: 2, unknown: 2."
+      "notes": "None had >=3 tOPV doses. Table 2 contacts: none 18, IPV <=2: 2, IPV >=3 pre-1968: 3, OPV 1: 3, OPV 2: 2, >=3 pre-1968 IPV + <=2 OPV: 2, unknown: 2.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -1251,7 +1348,10 @@
       "isolated_serotype": "none isolated (serology suggested PV2)",
       "is_primary_extract": "TRUE",
       "locator": "p.572",
-      "notes": "Probably vaccine-associated because indigenous wild PV2 last reported 1970."
+      "notes": "Probably vaccine-associated because indigenous wild PV2 last reported 1970.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.92
     },
     {
       "case_id": "st92_case_pid_17yr_agamma",
@@ -1267,7 +1367,10 @@
       "is_primary_extract": "FALSE",
       "locator": "p.571",
       "notes": "One of 5 PID patients not among the 9 unexposed-diagnosed infant/child recipients. Same 1981 Missouri patient as nkowane_1987_us_vapp_jama:nk87_case_mo_1981_pid (prior doses transposed: 3 OPV+4 IPV in Nkowane vs 4 OPV+3 IPV in Strebel).",
-      "person_cluster_id": "us_vapp_1981_mo_17yr_agamma"
+      "person_cluster_id": "us_vapp_1981_mo_17yr_agamma",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 17
     },
     {
       "case_id": "st92_case_pid_5mo_steroid",
@@ -1282,7 +1385,10 @@
       "pid_or_cofactor": "0.25 mg betamethasone for 3 mo",
       "is_primary_extract": "TRUE",
       "locator": "p.572",
-      "notes": "Iatrogenic immunosuppression VAPP case."
+      "notes": "Iatrogenic immunosuppression VAPP case.",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.42
     },
     {
       "case_id": "st92_case_pid_64yr_steroid",
@@ -1297,7 +1403,10 @@
       "pid_or_cofactor": "prednisone and methotrexate for progressive polyarthritis",
       "is_primary_extract": "TRUE",
       "locator": "p.572",
-      "notes": "Iatrogenic immunosuppression VAPP case."
+      "notes": "Iatrogenic immunosuppression VAPP case.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 64
     },
     {
       "case_id": "st92_case_pid_37yr_panhypo",
@@ -1312,7 +1421,10 @@
       "pid_or_cofactor": "panhypogammaglobulinemia",
       "is_primary_extract": "TRUE",
       "locator": "p.572",
-      "notes": "Community-acquired immunologically abnormal case."
+      "notes": "Community-acquired immunologically abnormal case.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 37
     },
     {
       "case_id": "st92_case_pid_33yr_hypogamma",
@@ -1333,7 +1445,10 @@
       "pid_or_cofactor": "hypogammaglobulinemia",
       "is_primary_extract": "TRUE",
       "locator": "p.5 (j.p.571 col 2)",
-      "notes": "Added during Wave 1 Carbon QC (W1QC-V1 S2)."
+      "notes": "Added during Wave 1 Carbon QC (W1QC-V1 S2).",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 33
     }
   ],
   "animal_and_molecular_phenotypes": [],

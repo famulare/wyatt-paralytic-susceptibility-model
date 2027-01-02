@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_martinez_navarro_2013_prevac",
   "pdf_sha256": "dade2f3507edabf63cd0a8716119ab1017af8baa693fb19a5de393c9a88ee32c",
   "pdf_page_count": 13,
@@ -87,7 +87,9 @@
       "extra": {
         "superseded_or_overlap_with": "es_perez_gallardo_1965_campaign",
         "scope": "National rates contextual to campaign. Mortality includes late effects."
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "mn_c002",
@@ -107,7 +109,9 @@
       "extra": {
         "superseded_or_overlap_with": "es_perez_gallardo_1965_campaign",
         "scope": "National rates contextual to campaign. Mortality includes late effects."
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "mn_c003",
@@ -127,7 +131,9 @@
       "extra": {
         "superseded_or_overlap_with": "es_perez_gallardo_1965_campaign",
         "scope": "National rates contextual to campaign. Mortality includes late effects."
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "mn_c004",
@@ -147,7 +153,9 @@
       "extra": {
         "superseded_or_overlap_with": "es_perez_gallardo_1965_campaign",
         "scope": "National rates contextual to campaign. Mortality includes late effects."
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable"
     },
     {
       "obs_id": "mn_c005",
@@ -166,7 +174,10 @@
       "cases_n": 30,
       "extra": {
         "area": "Mallorca"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c006",
@@ -185,7 +196,10 @@
       "cases_n": 76,
       "extra": {
         "area": "Mallorca"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c007",
@@ -204,7 +218,10 @@
       "cases_n": 315,
       "extra": {
         "area": "Madrid"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c008",
@@ -223,7 +240,10 @@
       "cases_n": 122,
       "extra": {
         "area": "Cantabria"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c009",
@@ -242,7 +262,10 @@
       "cases_n": 48,
       "extra": {
         "area": "Cantabria"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c010",
@@ -261,7 +284,10 @@
       "cases_n": 91,
       "extra": {
         "area": "Cantabria"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c011",
@@ -280,7 +306,10 @@
       "cases_n": 157,
       "extra": {
         "area": "Barcelona"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c012",
@@ -300,7 +329,12 @@
       "extra": {
         "area": "Madrid",
         "column_year": 1929
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c013",
@@ -320,7 +354,12 @@
       "extra": {
         "area": "Madrid",
         "column_year": 1929
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c014",
@@ -341,7 +380,8 @@
         "area": "Madrid",
         "column_year": 1929
       },
-      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows."
+      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c015",
@@ -361,7 +401,8 @@
       "extra": {
         "area": "Madrid",
         "column_year": 1929
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c016",
@@ -381,7 +422,12 @@
       "extra": {
         "area": "Mallorca",
         "column_year": 1934
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c017",
@@ -401,7 +447,12 @@
       "extra": {
         "area": "Mallorca",
         "column_year": 1934
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c018",
@@ -421,7 +472,12 @@
       "extra": {
         "area": "Mallorca",
         "column_year": 1934
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c019",
@@ -441,7 +497,12 @@
       "extra": {
         "area": "Mallorca",
         "column_year": 1934
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c020",
@@ -462,7 +523,8 @@
         "area": "Mallorca",
         "column_year": 1934
       },
-      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows."
+      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c021",
@@ -482,7 +544,8 @@
       "extra": {
         "area": "Mallorca",
         "column_year": 1934
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c022",
@@ -502,7 +565,12 @@
       "extra": {
         "area": "Cantabria",
         "column_year": 1930
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c023",
@@ -522,7 +590,12 @@
       "extra": {
         "area": "Cantabria",
         "column_year": 1930
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c024",
@@ -542,7 +615,12 @@
       "extra": {
         "area": "Cantabria",
         "column_year": 1930
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c025",
@@ -562,7 +640,12 @@
       "extra": {
         "area": "Cantabria",
         "column_year": 1930
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c026",
@@ -583,7 +666,8 @@
         "area": "Cantabria",
         "column_year": 1930
       },
-      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows."
+      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c027",
@@ -603,7 +687,8 @@
       "extra": {
         "area": "Cantabria",
         "column_year": 1930
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c028",
@@ -623,7 +708,12 @@
       "extra": {
         "area": "Cantabria",
         "column_year": 1952
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c029",
@@ -643,7 +733,12 @@
       "extra": {
         "area": "Cantabria",
         "column_year": 1952
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c030",
@@ -663,7 +758,12 @@
       "extra": {
         "area": "Cantabria",
         "column_year": 1952
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c031",
@@ -683,7 +783,12 @@
       "extra": {
         "area": "Cantabria",
         "column_year": 1952
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 3,
+      "age_upper_exclusive_yr": 4,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c032",
@@ -704,7 +809,8 @@
         "area": "Cantabria",
         "column_year": 1952
       },
-      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows."
+      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c033",
@@ -724,7 +830,8 @@
       "extra": {
         "area": "Cantabria",
         "column_year": 1952
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c034",
@@ -745,7 +852,12 @@
         "area": "Andalucía",
         "column_year": 1952
       },
-      "notes": "Andalucía printed cell spans first three bands. No separate count printed for 3 to 4."
+      "notes": "Andalucía printed cell spans first three bands. No separate count printed for 3 to 4.",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c035",
@@ -766,7 +878,8 @@
         "area": "Andalucía",
         "column_year": 1952
       },
-      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows."
+      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c036",
@@ -786,7 +899,8 @@
       "extra": {
         "area": "Andalucía",
         "column_year": 1952
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c037",
@@ -806,7 +920,12 @@
       "extra": {
         "area": "España",
         "column_year": 1952
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c038",
@@ -826,7 +945,12 @@
       "extra": {
         "area": "España",
         "column_year": 1952
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 2,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c039",
@@ -846,7 +970,12 @@
       "extra": {
         "area": "España",
         "column_year": 1952
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 2,
+      "age_upper_exclusive_yr": 3,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c040",
@@ -867,7 +996,8 @@
         "area": "España",
         "column_year": 1952
       },
-      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows."
+      "notes": "Printed inequality conflicts with subtotal pattern. Do not add to age rows.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c041",
@@ -887,7 +1017,8 @@
       "extra": {
         "area": "España",
         "column_year": 1952
-      }
+      },
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c042",
@@ -906,7 +1037,10 @@
       "cases_n": 187,
       "extra": {
         "area": "Madrid"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c043",
@@ -925,7 +1059,10 @@
       "cases_n": 21,
       "extra": {
         "area": "Tetuán"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c044",
@@ -944,7 +1081,10 @@
       "cases_n": 5,
       "extra": {
         "area": "Canillas"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c045",
@@ -963,7 +1103,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Daganzo"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c046",
@@ -982,7 +1125,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Meco"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c047",
@@ -1001,7 +1147,10 @@
       "cases_n": 4,
       "extra": {
         "area": "Alcalá de Henares"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c048",
@@ -1020,7 +1169,10 @@
       "cases_n": 2,
       "extra": {
         "area": "Pueblo Nuevo"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c049",
@@ -1039,7 +1191,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Vicálvaro"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c050",
@@ -1058,7 +1213,10 @@
       "cases_n": 4,
       "extra": {
         "area": "Puente Vallecas"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c051",
@@ -1077,7 +1235,10 @@
       "cases_n": 13,
       "extra": {
         "area": "Carabanchel"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c052",
@@ -1096,7 +1257,10 @@
       "cases_n": 2,
       "extra": {
         "area": "Villaverde"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c053",
@@ -1115,7 +1279,10 @@
       "cases_n": 2,
       "extra": {
         "area": "Cuatro Vientos"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c054",
@@ -1134,7 +1301,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Leganés"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c055",
@@ -1153,7 +1323,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Valdemoro"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "mn_c056",
@@ -1172,7 +1345,10 @@
       "cases_n": 1,
       "extra": {
         "area": "Morata de Tajuña"
-      }
+      },
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "source_discrepancies": [

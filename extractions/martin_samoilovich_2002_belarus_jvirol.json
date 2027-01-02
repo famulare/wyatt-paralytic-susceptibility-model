@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "martin_samoilovich_2002_belarus_jvirol",
   "pdf_sha256": "40a44bf1e2c375fa93eec1d3a78ea676164a31b35d620198cff3ebd6605b0d18",
   "pdf_page_count": 8,
@@ -139,7 +139,12 @@
       },
       "notes": "Sum of bins >=1:8: 75+53+17=145/154 (94.2%). GMT is log2 reciprocal dilution (4.17 +/- 0.13 SE; 2^4.17 = 18.0).",
       "obs_year_start": 1999,
-      "obs_year_end": 1999
+      "obs_year_end": 1999,
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 66,
+      "time_basis": "survey"
     },
     {
       "sero_id": "by_1999_pop154_31043_ge8",
@@ -342,7 +347,10 @@
       "pid_or_cofactor": "immunocompetent (normal IgG 7.8, IgA 0.58, IgM 1.9 g/L on 2000-02-15); prior bronchitis and tracheobronchitis",
       "is_primary_extract": "TRUE",
       "locator": "pp.2-3,5",
-      "notes": "Postnatal asphyxia at birth; hospitalized Mar-Apr 1999 (bronchitis) and May 4-17, 1999 (tracheobronchitis)."
+      "notes": "Postnatal asphyxia at birth; hospitalized Mar-Apr 1999 (bronchitis) and May 4-17, 1999 (tracheobronchitis).",
+      "age_kind": "exact_age",
+      "source_age_unit": "months",
+      "age_lower_yr": 0.5
     }
   ],
   "animal_and_molecular_phenotypes": [

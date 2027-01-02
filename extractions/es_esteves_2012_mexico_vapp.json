@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "es_esteves_2012_mexico_vapp",
   "pdf_sha256": "d49b779e35e913eac7e83f442a7f0430d3f28dbc1e4dd31c5c3e71c7430b5e8e",
   "pdf_page_count": 5,
@@ -124,7 +124,8 @@
       "partition_axis": "calendar_year",
       "obs_year_start": 2004,
       "obs_year_end": 2004,
-      "cases_n": 1
+      "cases_n": 1,
+      "time_basis": "day"
     },
     {
       "setting_id": "es_esteves_2012_mexico_vapp_main",
@@ -145,7 +146,8 @@
       "partition_axis": "calendar_year",
       "obs_year_start": 2006,
       "obs_year_end": 2006,
-      "cases_n": 1
+      "cases_n": 1,
+      "time_basis": "day"
     }
   ],
   "case_line_lists": [

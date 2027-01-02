@@ -164,8 +164,42 @@
     "row_case_line_lists": {
       "additionalProperties": false,
       "properties": {
+        "age_kind": {
+          "enum": [
+            "interval",
+            "open_upper",
+            "single_age",
+            "exact_age",
+            "total",
+            "unknown",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
         "age_label_raw": {
           "type": "string"
+        },
+        "age_lower_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "age_upper_exclusive_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
         },
         "age_yr": {
           "anyOf": [
@@ -257,6 +291,15 @@
           ],
           "type": "string"
         },
+        "source_age_unit": {
+          "enum": [
+            "years",
+            "months",
+            "unknown",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
         "vaccine_history": {
           "type": "string"
         },
@@ -291,6 +334,103 @@
     },
     "row_digitized_figure_points": {
       "additionalProperties": false,
+      "allOf": [
+        {
+          "else": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "grid_row_index"
+                  ]
+                },
+                {
+                  "required": [
+                    "grid_col_index"
+                  ]
+                },
+                {
+                  "required": [
+                    "grid_row_label"
+                  ]
+                },
+                {
+                  "required": [
+                    "grid_col_label"
+                  ]
+                },
+                {
+                  "required": [
+                    "grid_cell_category"
+                  ]
+                }
+              ]
+            },
+            "required": [
+              "y_value"
+            ]
+          },
+          "if": {
+            "properties": {
+              "representation_type": {
+                "const": "heatmap_cell"
+              }
+            },
+            "required": [
+              "representation_type"
+            ]
+          },
+          "then": {
+            "oneOf": [
+              {
+                "not": {
+                  "anyOf": [
+                    {
+                      "required": [
+                        "y_value"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "y_lower"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "y_upper"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "linked_obs_id"
+                      ]
+                    }
+                  ]
+                },
+                "required": [
+                  "grid_cell_category"
+                ]
+              },
+              {
+                "not": {
+                  "required": [
+                    "grid_cell_category"
+                  ]
+                },
+                "required": [
+                  "y_value"
+                ]
+              }
+            ],
+            "required": [
+              "grid_row_index",
+              "grid_col_index",
+              "grid_row_label",
+              "grid_col_label"
+            ]
+          }
+        }
+      ],
       "properties": {
         "calibration_method": {
           "enum": [
@@ -325,11 +465,31 @@
         "figure_id": {
           "type": "string"
         },
+        "grid_cell_category": {
+          "type": "string"
+        },
+        "grid_col_index": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "grid_col_label": {
+          "type": "string"
+        },
+        "grid_row_index": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "grid_row_label": {
+          "type": "string"
+        },
         "is_primary_extract": {
           "enum": [
             "TRUE",
             "FALSE"
           ],
+          "type": "string"
+        },
+        "linked_obs_id": {
           "type": "string"
         },
         "locator": {
@@ -511,7 +671,14 @@
           ]
         },
         "y_value": {
-          "type": "number"
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
         },
         "y_variable": {
           "type": "string"
@@ -529,7 +696,6 @@
         "x_label_raw",
         "y_variable",
         "y_scale",
-        "y_value",
         "y_unit",
         "calibration_method",
         "overlay_verified",
@@ -571,8 +737,31 @@
         }
       ],
       "properties": {
+        "age_kind": {
+          "enum": [
+            "interval",
+            "open_upper",
+            "single_age",
+            "exact_age",
+            "total",
+            "unknown",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
         "age_label_raw": {
           "type": "string"
+        },
+        "age_lower_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
         },
         "age_max_yr": {
           "anyOf": [
@@ -586,6 +775,17 @@
           ]
         },
         "age_min_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "age_upper_exclusive_yr": {
           "anyOf": [
             {
               "minimum": 0,
@@ -824,6 +1024,32 @@
           ],
           "type": "string"
         },
+        "source_age_unit": {
+          "enum": [
+            "years",
+            "months",
+            "unknown",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
+        "time_basis": {
+          "enum": [
+            "year",
+            "period",
+            "survey",
+            "epidemic",
+            "month",
+            "week",
+            "day",
+            "follow_up",
+            "annual_average",
+            "event",
+            "person_time",
+            "unknown"
+          ],
+          "type": "string"
+        },
         "value_provenance": {
           "enum": [
             "printed_verbatim",
@@ -870,6 +1096,29 @@
     "row_human_cofactors_and_ve": {
       "additionalProperties": false,
       "properties": {
+        "age_kind": {
+          "enum": [
+            "interval",
+            "open_upper",
+            "single_age",
+            "exact_age",
+            "total",
+            "unknown",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
+        "age_lower_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
         "age_max_yr": {
           "anyOf": [
             {
@@ -882,6 +1131,17 @@
           ]
         },
         "age_min_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "age_upper_exclusive_yr": {
           "anyOf": [
             {
               "minimum": 0,
@@ -1118,7 +1378,33 @@
         "setting_id": {
           "type": "string"
         },
+        "source_age_unit": {
+          "enum": [
+            "years",
+            "months",
+            "unknown",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
         "stratum_label": {
+          "type": "string"
+        },
+        "time_basis": {
+          "enum": [
+            "year",
+            "period",
+            "survey",
+            "epidemic",
+            "month",
+            "week",
+            "day",
+            "follow_up",
+            "annual_average",
+            "event",
+            "person_time",
+            "unknown"
+          ],
           "type": "string"
         },
         "value_provenance": {
@@ -1181,8 +1467,31 @@
         }
       ],
       "properties": {
+        "age_kind": {
+          "enum": [
+            "interval",
+            "open_upper",
+            "single_age",
+            "exact_age",
+            "total",
+            "unknown",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
         "age_label_raw": {
           "type": "string"
+        },
+        "age_lower_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
         },
         "age_max_yr": {
           "anyOf": [
@@ -1196,6 +1505,17 @@
           ]
         },
         "age_min_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "age_upper_exclusive_yr": {
           "anyOf": [
             {
               "minimum": 0,
@@ -1347,7 +1667,33 @@
         "setting_id": {
           "type": "string"
         },
+        "source_age_unit": {
+          "enum": [
+            "years",
+            "months",
+            "unknown",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
         "subcohort_label": {
+          "type": "string"
+        },
+        "time_basis": {
+          "enum": [
+            "year",
+            "period",
+            "survey",
+            "epidemic",
+            "month",
+            "week",
+            "day",
+            "follow_up",
+            "annual_average",
+            "event",
+            "person_time",
+            "unknown"
+          ],
           "type": "string"
         },
         "timing_relative_to_outbreak": {
@@ -1724,8 +2070,31 @@
     "row_virological_surveillance_and_shedding": {
       "additionalProperties": false,
       "properties": {
+        "age_kind": {
+          "enum": [
+            "interval",
+            "open_upper",
+            "single_age",
+            "exact_age",
+            "total",
+            "unknown",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
         "age_label_raw": {
           "type": "string"
+        },
+        "age_lower_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
         },
         "age_max_yr": {
           "anyOf": [
@@ -1739,6 +2108,17 @@
           ]
         },
         "age_min_yr": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "const": "NA"
+            }
+          ]
+        },
+        "age_upper_exclusive_yr": {
           "anyOf": [
             {
               "minimum": 0,
@@ -1864,6 +2244,15 @@
             }
           ]
         },
+        "source_age_unit": {
+          "enum": [
+            "years",
+            "months",
+            "unknown",
+            "not_applicable"
+          ],
+          "type": "string"
+        },
         "specimen_type": {
           "enum": [
             "serum_neutralization",
@@ -1912,6 +2301,23 @@
             "any_PV",
             "all_enterovirus",
             "non_polio_ev"
+          ],
+          "type": "string"
+        },
+        "time_basis": {
+          "enum": [
+            "year",
+            "period",
+            "survey",
+            "epidemic",
+            "month",
+            "week",
+            "day",
+            "follow_up",
+            "annual_average",
+            "event",
+            "person_time",
+            "unknown"
           ],
           "type": "string"
         },
@@ -2019,7 +2425,7 @@
       "type": "string"
     },
     "schema_version": {
-      "const": "2.5"
+      "const": "3.0"
     },
     "secondary_evidence_units": {
       "items": {
@@ -2099,6 +2505,6 @@
     "verification_method",
     "study_settings"
   ],
-  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v2.5)",
+  "title": "Polio Phenotype Atlas Per-Paper Extraction Record (v3.0)",
   "type": "object"
 }

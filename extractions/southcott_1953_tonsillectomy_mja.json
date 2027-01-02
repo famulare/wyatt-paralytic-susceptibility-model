@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "southcott_1953_tonsillectomy_mja",
   "pdf_sha256": "ef3404df88972ec0f53a187918eabe78b70f91e20ac3c808d0a156dbde41d887",
   "pdf_page_count": 18,
@@ -135,7 +135,10 @@
       "is_primary_extract": "TRUE",
       "locator": "Table XV(b), p. 286",
       "deaths_n": 20,
-      "notes": "Total statewide paralytic cases 1947-1948 (48 rural, 55 urban); 20 fatal (CFR 19.4%)."
+      "notes": "Total statewide paralytic cases 1947-1948 (48 rural, 55 urban); 20 fatal (CFR 19.4%).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_tot",
@@ -154,7 +157,10 @@
       "parent_obs_id": "sc53_par_all_tot",
       "deaths_n": 16,
       "case_share_pct": 39.0,
-      "notes": "All bulbar/bulbospinal cases 1947-1948 (19 rural, 21 urban); 16 fatal (CFR 40.0%, 80% of all deaths)."
+      "notes": "All bulbar/bulbospinal cases 1947-1948 (19 rural, 21 urban); 16 fatal (CFR 40.0%, 80% of all deaths).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_tot",
@@ -173,7 +179,10 @@
       "parent_obs_id": "sc53_par_all_tot",
       "deaths_n": 4,
       "case_share_pct": 61.0,
-      "notes": "Non-bulbar paralytic cases (chiefly spinal, possibly encephalitic without bulbar signs); 4 fatal (CFR 6.4%, exact 6.35%)."
+      "notes": "Non-bulbar paralytic cases (chiefly spinal, possibly encephalitic without bulbar signs); 4 fatal (CFR 6.4%, exact 6.35%).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_rur_par",
@@ -191,7 +200,10 @@
       "locator": "Table XV(a), p. 286",
       "parent_obs_id": "sc53_par_all_tot",
       "deaths_n": 8,
-      "notes": "Table XV(a) rural stratum; non-fatal=40, fatal=8."
+      "notes": "Table XV(a) rural stratum; non-fatal=40, fatal=8.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_rur_bul",
@@ -209,7 +221,10 @@
       "locator": "Table XV(a), p. 286",
       "parent_obs_id": "sc53_par_all_tot",
       "deaths_n": 6,
-      "notes": "Table XV(a) rural stratum; non-fatal=13, fatal=6."
+      "notes": "Table XV(a) rural stratum; non-fatal=13, fatal=6.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_rur_nb",
@@ -227,7 +242,10 @@
       "locator": "Table XV(a), p. 286",
       "parent_obs_id": "sc53_par_all_tot",
       "deaths_n": 2,
-      "notes": "Table XV(a) rural stratum; non-fatal=27, fatal=2."
+      "notes": "Table XV(a) rural stratum; non-fatal=27, fatal=2.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_urb_par",
@@ -245,7 +263,10 @@
       "locator": "Table XV(a), p. 286",
       "parent_obs_id": "sc53_par_all_tot",
       "deaths_n": 12,
-      "notes": "Table XV(a) urban stratum; non-fatal=43, fatal=12."
+      "notes": "Table XV(a) urban stratum; non-fatal=43, fatal=12.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_urb_bul",
@@ -263,7 +284,10 @@
       "locator": "Table XV(a), p. 286",
       "parent_obs_id": "sc53_par_all_tot",
       "deaths_n": 10,
-      "notes": "Table XV(a) urban stratum; non-fatal=11, fatal=10."
+      "notes": "Table XV(a) urban stratum; non-fatal=11, fatal=10.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_urb_nb",
@@ -281,7 +305,10 @@
       "locator": "Table XV(a), p. 286",
       "parent_obs_id": "sc53_par_all_tot",
       "deaths_n": 2,
-      "notes": "Table XV(a) urban stratum; non-fatal=32, fatal=2."
+      "notes": "Table XV(a) urban stratum; non-fatal=32, fatal=2.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_fatal_all",
@@ -299,7 +326,10 @@
       "locator": "Table XV(b), p. 286",
       "parent_obs_id": "sc53_par_all_tot",
       "deaths_n": 20,
-      "notes": "Fatal paralytic cases (16 bulbar, 4 non-bulbar; 8 rural, 12 urban)."
+      "notes": "Fatal paralytic cases (16 bulbar, 4 non-bulbar; 8 rural, 12 urban).",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_fatal_bul",
@@ -318,7 +348,10 @@
       "parent_obs_id": "sc53_bul_tot",
       "deaths_n": 16,
       "case_share_pct": 80.0,
-      "notes": "Fatal bulbar cases (6 rural, 10 urban); 40% CFR within 40 bulbar cases."
+      "notes": "Fatal bulbar cases (6 rural, 10 urban); 40% CFR within 40 bulbar cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_fatal_nb",
@@ -337,7 +370,10 @@
       "parent_obs_id": "sc53_nb_tot",
       "deaths_n": 4,
       "case_share_pct": 20.0,
-      "notes": "Fatal non-bulbar paralytic cases (2 rural, 2 urban); 6.4% CFR within 63 cases."
+      "notes": "Fatal non-bulbar paralytic cases (2 rural, 2 urban); 6.4% CFR within 63 cases.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_np_tot",
@@ -353,7 +389,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "Table XXV, p. 289",
-      "notes": "Non-paralytic cases from earlier 1949 survey (30 rural, 30 urban); not re-investigated in 1952."
+      "notes": "Non-paralytic cases from earlier 1949 survey (30 rural, 30 urban); not re-investigated in 1952.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_age_0_4",
@@ -376,7 +415,12 @@
       "extra": {
         "rural_n": 0,
         "urban_n": 0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_age_0_4",
@@ -399,7 +443,12 @@
       "extra": {
         "rural_n": 1,
         "urban_n": 10
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_age_5_9",
@@ -422,7 +471,12 @@
       "extra": {
         "rural_n": 4,
         "urban_n": 10
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_age_5_9",
@@ -445,7 +499,12 @@
       "extra": {
         "rural_n": 6,
         "urban_n": 6
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_age_10_14",
@@ -468,7 +527,12 @@
       "extra": {
         "rural_n": 10,
         "urban_n": 4
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_age_10_14",
@@ -491,7 +555,12 @@
       "extra": {
         "rural_n": 3,
         "urban_n": 4
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 15,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_age_15_19",
@@ -514,7 +583,12 @@
       "extra": {
         "rural_n": 1,
         "urban_n": 4
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_age_15_19",
@@ -537,7 +611,12 @@
       "extra": {
         "rural_n": 7,
         "urban_n": 3
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 15,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_age_20_24",
@@ -560,7 +639,12 @@
       "extra": {
         "rural_n": 2,
         "urban_n": 0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_age_20_24",
@@ -583,7 +667,12 @@
       "extra": {
         "rural_n": 4,
         "urban_n": 4
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 25,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_age_25_29",
@@ -606,7 +695,12 @@
       "extra": {
         "rural_n": 1,
         "urban_n": 1
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_age_25_29",
@@ -629,7 +723,12 @@
       "extra": {
         "rural_n": 3,
         "urban_n": 2
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 25,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_age_30_34",
@@ -652,7 +751,12 @@
       "extra": {
         "rural_n": 0,
         "urban_n": 1
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_age_30_34",
@@ -675,7 +779,12 @@
       "extra": {
         "rural_n": 2,
         "urban_n": 4
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 35,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_age_35_39",
@@ -698,7 +807,12 @@
       "extra": {
         "rural_n": 1,
         "urban_n": 0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_age_35_39",
@@ -721,7 +835,12 @@
       "extra": {
         "rural_n": 1,
         "urban_n": 0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 35,
+      "age_upper_exclusive_yr": 40,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_age_40_44",
@@ -744,7 +863,12 @@
       "extra": {
         "rural_n": 0,
         "urban_n": 0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_age_40_44",
@@ -767,7 +891,12 @@
       "extra": {
         "rural_n": 1,
         "urban_n": 0
-      }
+      },
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 40,
+      "age_upper_exclusive_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_bul_age_45p",
@@ -789,7 +918,11 @@
       "extra": {
         "rural_n": 0,
         "urban_n": 1
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_nb_age_45p",
@@ -811,7 +944,11 @@
       "extra": {
         "rural_n": 1,
         "urban_n": 1
-      }
+      },
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 45,
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "sc53_4950_bul_tot",
@@ -827,7 +964,10 @@
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "p. 297",
-      "notes": "1949-1950 South Australia bulbar cases (Northfield Wards, Royal Adelaide Hospital); 19 questionnaire replies."
+      "notes": "1949-1950 South Australia bulbar cases (Northfield Wards, Royal Adelaide Hospital); 19 questionnaire replies.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "period"
     }
   ],
   "human_cofactors_and_ve": [
@@ -858,7 +998,9 @@
         "survey_1947_48_nt": 34,
         "survey_1952_t": 12,
         "survey_1952_nt": 10
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_par_sch_vs_ctrl_t14",
@@ -882,7 +1024,9 @@
         "case_pct_tonsillectomized": 71.4,
         "control_pct_tonsillectomized": 27.1,
         "p_value": "<0.001"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_par_sch_vs_nonsch_t11",
@@ -915,7 +1059,9 @@
         "urban_nsch_t": 9,
         "urban_nsch_nt": 20,
         "urban_nsch_unk": 1
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_bul_vs_nb_all_t17",
@@ -952,7 +1098,9 @@
         "nonbulbar_pct_t": 34.4,
         "worst_case_chi2_c": 23.8,
         "p_value": "<0.001"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_bul_vs_nb_sch_t20",
@@ -982,7 +1130,9 @@
         "urban_bul_nt": 1,
         "urban_nb_t": 3,
         "urban_nb_nt": 7
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_bul_sch_vs_ctrl_t21",
@@ -1005,7 +1155,9 @@
       "extra": {
         "bulbar_pct_t": 96.4,
         "control_pct_t": 27.1
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_nb_sch_vs_ctrl_t22",
@@ -1029,7 +1181,9 @@
         "nonbulbar_pct_t": 38.1,
         "control_pct_t": 27.1,
         "p_value": "NS"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_bul_vs_nb_nonsch_t23",
@@ -1055,7 +1209,9 @@
         "rural_bul_nt": 1,
         "urban_bul_t": 4,
         "urban_bul_nt": 2
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_bul_agestd_t24",
@@ -1077,7 +1233,9 @@
         "expected_pct_t": 34.92,
         "observed_pct_t": 89.74,
         "p_value": "<0.001"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_nb_agestd_t24",
@@ -1099,7 +1257,9 @@
         "expected_pct_t": 31.35,
         "observed_pct_t": 34.43,
         "p_value": "NS"
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_nonpar_t25",
@@ -1126,7 +1286,9 @@
         "urban_unk": 14,
         "chi2_vs_30pct": 0.429,
         "chi2_vs_25pct": 1.613
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_bul_interval_t39",
@@ -1187,7 +1349,9 @@
           "15-20yr": 0,
           "20p_yr": 2
         }
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c_dur_age_12_20_t42",
@@ -1413,7 +1577,9 @@
       "notes": "Annual crude tonsillectomy prevalence among SA scholars examined in 1940 (grades I, IV, VII and upper grades).",
       "extra": {
         "total_n": 15627
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1941",
@@ -1433,7 +1599,9 @@
       "notes": "Annual crude tonsillectomy prevalence among SA scholars examined in 1941 (grades I, IV, VII and upper grades).",
       "extra": {
         "total_n": 14738
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1942",
@@ -1453,7 +1621,9 @@
       "notes": "Annual crude tonsillectomy prevalence among SA scholars examined in 1942 (grades I, IV, VII and upper grades).",
       "extra": {
         "total_n": 15915
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1943",
@@ -1473,7 +1643,9 @@
       "notes": "Annual crude tonsillectomy prevalence among SA scholars examined in 1943 (grades I, IV, VII and upper grades).",
       "extra": {
         "total_n": 14888
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1944",
@@ -1493,7 +1665,9 @@
       "notes": "Annual crude tonsillectomy prevalence among SA scholars examined in 1944 (grades I, IV, VII and upper grades).",
       "extra": {
         "total_n": 12647
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1945",
@@ -1513,7 +1687,9 @@
       "notes": "Annual crude tonsillectomy prevalence among SA scholars examined in 1945 (grades I, IV, VII and upper grades).",
       "extra": {
         "total_n": 10905
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1946",
@@ -1533,7 +1709,9 @@
       "notes": "Annual crude tonsillectomy prevalence among SA scholars examined in 1946 (grades I, IV, VII and upper grades).",
       "extra": {
         "total_n": 14284
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1947",
@@ -1555,7 +1733,9 @@
         "total_n": 24627
       },
       "obs_year_start": 1947,
-      "obs_year_end": 1947
+      "obs_year_end": 1947,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1948",
@@ -1577,7 +1757,9 @@
         "total_n": 21236
       },
       "obs_year_start": 1948,
-      "obs_year_end": 1948
+      "obs_year_end": 1948,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1949",
@@ -1597,7 +1779,9 @@
       "notes": "Annual crude tonsillectomy prevalence among SA scholars examined in 1949 (grades I, IV, VII and upper grades).",
       "extra": {
         "total_n": 18888
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1950",
@@ -1617,7 +1801,9 @@
       "notes": "Annual crude tonsillectomy prevalence among SA scholars examined in 1950 (grades I, IV, VII and upper grades).",
       "extra": {
         "total_n": 22077
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t3_1951",
@@ -1637,7 +1823,9 @@
       "notes": "Annual crude tonsillectomy prevalence among SA scholars examined in 1951 (grades I, IV, VII and upper grades).",
       "extra": {
         "total_n": 27080
-      }
+      },
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t4_1947_urb",
@@ -1659,7 +1847,9 @@
         "total_n": 13497
       },
       "obs_year_start": 1947,
-      "obs_year_end": 1947
+      "obs_year_end": 1947,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t4_1947_rur",
@@ -1681,7 +1871,9 @@
         "total_n": 11130
       },
       "obs_year_start": 1947,
-      "obs_year_end": 1947
+      "obs_year_end": 1947,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t5_1948_urb",
@@ -1703,7 +1895,9 @@
         "total_n": 13187
       },
       "obs_year_start": 1948,
-      "obs_year_end": 1948
+      "obs_year_end": 1948,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_ctrl_t5_1948_rur",
@@ -1725,7 +1919,9 @@
         "total_n": 8049
       },
       "obs_year_start": 1948,
-      "obs_year_end": 1948
+      "obs_year_end": 1948,
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     },
     {
       "exp_id": "sc53_c52_rur_a5",
@@ -2933,7 +3129,9 @@
       "cases_unexposed": 5,
       "reported_effect_measure": "pct_tonsillectomized",
       "reported_effect_value": 74.0,
-      "notes": "Exact 14/19 = 73.7%, printed 74%. Only 1 recent tonsillectomy (11 days prior to symptom onset)."
+      "notes": "Exact 14/19 = 73.7%, printed 74%. Only 1 recent tonsillectomy (11 days prior to symptom onset).",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "case_line_lists": [
@@ -2949,7 +3147,10 @@
       "pid_or_cofactor": "tonsillectomy 15 days before earliest prodromal date",
       "is_primary_extract": "TRUE",
       "locator": "p. 282, Table XXXIX p. 293",
-      "notes": "Rural/country town; sole case in the 1947-48 series with tonsillectomy within 6 weeks (or 1 month) prior to onset."
+      "notes": "Rural/country town; sole case in the 1947-48 series with tonsillectomy within 6 weeks (or 1 month) prior to onset.",
+      "age_kind": "exact_age",
+      "source_age_unit": "years",
+      "age_lower_yr": 10
     },
     {
       "case_id": "sc53_case_1949_recent_11d",
@@ -2962,7 +3163,9 @@
       "pid_or_cofactor": "tonsillectomy 11 days before symptom onset",
       "is_primary_extract": "TRUE",
       "locator": "p. 297",
-      "notes": "Sole recent tonsillectomy among 14 tonsillectomized respondents in the 1949-1950 South Australia bulbar series."
+      "notes": "Sole recent tonsillectomy among 14 tonsillectomized respondents in the 1949-1950 South Australia bulbar series.",
+      "age_kind": "unknown",
+      "source_age_unit": "unknown"
     }
   ],
   "source_discrepancies": [

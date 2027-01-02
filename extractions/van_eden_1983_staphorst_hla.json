@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "van_eden_1983_staphorst_hla",
   "pdf_sha256": "c8631bf286bb5d2de3585428da696c8a58e328ac69242b6fded290199291c069",
   "pdf_page_count": 5,
@@ -91,7 +91,8 @@
       "case_share_pct": 100,
       "is_primary_extract": "TRUE",
       "locator": "p.422",
-      "notes": "28 paralytic + 11 meningitis = 39 neurologic cases across 28 unvaccinated affected families; 5 deaths (CFR 12.8% of 39 neurologic cases, or 17.9% if all 5 deaths were paralytic)."
+      "notes": "28 paralytic + 11 meningitis = 39 neurologic cases across 28 unvaccinated affected families; 5 deaths (CFR 12.8% of 39 neurologic cases, or 17.9% if all 5 deaths were paralytic).",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl_staph71_paralytic",
@@ -117,7 +118,8 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.422",
-      "notes": "28 paralytic cases among the 39 neurologic cases in 28 unvaccinated families."
+      "notes": "28 paralytic cases among the 39 neurologic cases in 28 unvaccinated families.",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "nl_staph71_meningitis",
@@ -143,7 +145,8 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.422",
-      "notes": "11 nonparalytic meningitis cases among the 39 neurologic cases in 28 unvaccinated families."
+      "notes": "11 nonparalytic meningitis cases among the 39 neurologic cases in 28 unvaccinated families.",
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [],

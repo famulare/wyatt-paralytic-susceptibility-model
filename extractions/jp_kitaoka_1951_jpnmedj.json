@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.5",
+  "schema_version": "3.0",
   "source_id": "jp_kitaoka_1951_jpnmedj",
   "pdf_sha256": "6d188bf9547b1e2fae7ba549af9c01f5d82ac490436fc8a49d438fb5a9a92916",
   "pdf_page_count": 7,
@@ -195,7 +195,10 @@
         "computed_rate_per_100k": 11.464,
         "epidemic_year": 1949
       },
-      "notes": "Reported paralytic poliomyelitis cases in 1949 Hokkaido epidemic (one of the largest in Japan to that date); printed rate 11.4 per 100,000 is truncated from 11.464."
+      "notes": "Reported paralytic poliomyelitis cases in 1949 Hokkaido epidemic (one of the largest in Japan to that date); printed rate 11.4 per 100,000 is truncated from 11.464.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     },
     {
       "obs_id": "jp_kitaoka_1951_aomori_1949_par",
@@ -220,7 +223,10 @@
         "computed_rate_per_100k": 15.431,
         "epidemic_year": 1949
       },
-      "notes": "Reported paralytic poliomyelitis cases in 1949 Aomori epidemic; printed rate 15.4 per 100,000."
+      "notes": "Reported paralytic poliomyelitis cases in 1949 Aomori epidemic; printed rate 15.4 per 100,000.",
+      "age_kind": "total",
+      "source_age_unit": "not_applicable",
+      "time_basis": "epidemic"
     }
   ],
   "human_serology": [
@@ -252,7 +258,12 @@
         "pos_plus_equiv_pct": 72.7
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_hokkaido_pv2_pos_10_19",
@@ -282,7 +293,12 @@
         "pos_plus_equiv_pct": 66.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_hokkaido_pv2_pos_20_29",
@@ -312,7 +328,12 @@
         "pos_plus_equiv_pct": 51.6
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_hokkaido_pv2_pos_30_49",
@@ -342,7 +363,12 @@
         "pos_plus_equiv_pct": 41.7
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_hokkaido_pv2_pos_50plus",
@@ -372,7 +398,11 @@
         "pos_plus_equiv_pct": 87.5
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 50,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_aomori_pv2_pos_0",
@@ -402,7 +432,12 @@
         "pos_plus_equiv_pct": 50.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_aomori_pv2_pos_1_4",
@@ -432,7 +467,12 @@
         "pos_plus_equiv_pct": 56.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_aomori_pv2_pos_5_9",
@@ -462,7 +502,12 @@
         "pos_plus_equiv_pct": 41.9
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_aomori_pv2_pos_10_19",
@@ -492,7 +537,12 @@
         "pos_plus_equiv_pct": 48.3
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_aomori_pv2_pos_20_29",
@@ -522,7 +572,12 @@
         "pos_plus_equiv_pct": 100.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_aomori_pv2_pos_30_49",
@@ -552,7 +607,12 @@
         "pos_plus_equiv_pct": 100.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_aomori_pv2_pos_50plus",
@@ -582,7 +642,11 @@
         "pos_plus_equiv_pct": 100.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 50,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_tokyo_pv2_pos_0",
@@ -612,7 +676,12 @@
         "pos_plus_equiv_pct": 20.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_tokyo_pv2_pos_1_4",
@@ -643,7 +712,12 @@
         "pct_error_flag": true
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0). Printed 17% conflicts with exact 4/34 = 11.8% (see source_discrepancies).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_tokyo_pv2_pos_5_9",
@@ -673,7 +747,12 @@
         "pos_plus_equiv_pct": 64.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_tokyo_pv2_pos_10_19",
@@ -703,7 +782,12 @@
         "pos_plus_equiv_pct": 72.7
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_tokyo_pv2_pos_20_29",
@@ -733,7 +817,12 @@
         "pos_plus_equiv_pct": 100.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_tokyo_pv2_pos_30_49",
@@ -764,7 +853,12 @@
         "pct_error_flag": true
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0). Printed 93% conflicts with exact 15/17 = 88.2% (see source_discrepancies).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_tokyo_pv2_pos_50plus",
@@ -794,7 +888,11 @@
         "pos_plus_equiv_pct": 100.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 50,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_okayama_pv2_pos_0",
@@ -824,7 +922,12 @@
         "pos_plus_equiv_pct": 0.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_okayama_pv2_pos_1_4",
@@ -854,7 +957,12 @@
         "pos_plus_equiv_pct": 48.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_okayama_pv2_pos_5_9",
@@ -884,7 +992,12 @@
         "pos_plus_equiv_pct": 68.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_okayama_pv2_pos_10_19",
@@ -914,7 +1027,12 @@
         "pos_plus_equiv_pct": 72.4
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_okayama_pv2_pos_20_29",
@@ -944,7 +1062,12 @@
         "pos_plus_equiv_pct": 87.5
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_okayama_pv2_pos_30_49",
@@ -975,7 +1098,12 @@
         "pct_error_flag": true
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0). Printed 42% conflicts with exact 14/17 = 82.4% (see source_discrepancies).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_okayama_pv2_pos_50plus",
@@ -1005,7 +1133,11 @@
         "pos_plus_equiv_pct": 89.5
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 50,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_kumamoto_pv2_pos_0",
@@ -1035,7 +1167,12 @@
         "pos_plus_equiv_pct": 25.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 0,
+      "age_upper_exclusive_yr": 1,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_kumamoto_pv2_pos_1_4",
@@ -1065,7 +1202,12 @@
         "pos_plus_equiv_pct": 43.3
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 1,
+      "age_upper_exclusive_yr": 5,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_kumamoto_pv2_pos_5_9",
@@ -1095,7 +1237,12 @@
         "pos_plus_equiv_pct": 68.2
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 5,
+      "age_upper_exclusive_yr": 10,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_kumamoto_pv2_pos_10_19",
@@ -1125,7 +1272,12 @@
         "pos_plus_equiv_pct": 87.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 10,
+      "age_upper_exclusive_yr": 20,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_kumamoto_pv2_pos_20_29",
@@ -1155,7 +1307,12 @@
         "pos_plus_equiv_pct": 100.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 20,
+      "age_upper_exclusive_yr": 30,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_kumamoto_pv2_pos_30_49",
@@ -1185,7 +1342,12 @@
         "pos_plus_equiv_pct": 100.0
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "interval",
+      "source_age_unit": "years",
+      "age_lower_yr": 30,
+      "age_upper_exclusive_yr": 50,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_kumamoto_pv2_pos_50plus",
@@ -1215,7 +1377,11 @@
         "pos_plus_equiv_pct": 85.7
       },
       "notes": "Table 1 PV2 (Lansing) mouse neutralization positive rate (NI >= 2.0).",
-      "value_provenance": "printed_verbatim"
+      "value_provenance": "printed_verbatim",
+      "age_kind": "open_upper",
+      "source_age_unit": "years",
+      "age_lower_yr": 50,
+      "time_basis": "survey"
     },
     {
       "sero_id": "jp_kit51_hokkaido_pv2_pos_total",
