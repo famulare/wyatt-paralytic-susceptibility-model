@@ -1,5 +1,6 @@
 """Attach reviewed comparisons to complete study series without changing any observations."""
 
+import csv
 import hashlib
 import json
 import math
@@ -11,11 +12,27 @@ from clouds import signature
 HERE = Path(__file__).parent
 REGISTER = HERE / "comparison-series.jsonl"
 PAGES = HERE / "comparison-pages.json"
+
+
 # Only equivalent source units are allowed. The browser never rescales values.
+def population_rate_units():
+    with (HERE.parent / "schema/unit_normalization.csv").open() as stream:
+        return {
+            row["raw_unit"]
+            for row in csv.DictReader(stream)
+            if row["axis"] == "y"
+            and row["dimension"] == "incidence_rate"
+            and row["canonical_unit"] == "cases_per_100k"
+            and row["denominator_basis"] == "population_100k"
+            and float(row["scale_factor"]) == 1
+        }
+
+
 UNITS = {
     "count": {"cases", "count", "deaths", "people", "persons"},
-    "rate": {"per_100000", "cases_per_100k", "cases_per_100000"},
+    "rate": population_rate_units(),
     "percent": {"percent"},
+    "monthly_mean": {"cases", "mean_monthly_cases"},
     "titer": {"reciprocal_titer"},
 }
 
@@ -32,6 +49,27 @@ def review_signature(p, rows, measures, spec):
 
 
 def axis_positions(axis, coords, p, panel):
+    if axis == "window":
+        window = p.get("windows")
+        if not window or window["unit"] not in {
+            "date",
+            "reporting_week",
+            "month_third",
+        }:
+            raise ValueError("Unsupported display window")
+        if window["unit"] == "month_third" and any(
+            b - a != 1 for a, b in window["spans"]
+        ):
+            raise ValueError("Expected one third of a month per observation")
+        if (
+            window.get("incomplete")
+            or coords
+            or len(window["spans"]) != len(p["points"])
+            or any(window[k] != panel[k] for k in ("aggregation", "reference"))
+            or window["unit"] != panel["window_unit"]
+        ):
+            raise ValueError("Incompatible time windows")
+        return
     if axis == "age":
         if not p.get("ends") or coords:
             raise ValueError("Expected existing age intervals")
@@ -61,7 +99,16 @@ def compile_comparisons(data, charts, blocks, fields, values):
     pages = config["pages"]
     if {"incidence", "antibodies"}.intersection(pages):
         raise ValueError("Reserved comparison name")
-    owner = {}
+    owner = {k: p["extends"] for k, p in panels.items() if "extends" in p}
+    legacy = {
+        p["cloud"]["panel"] for plots in charts.values() for p in plots if "cloud" in p
+    }
+    if not owner.keys() <= legacy or any(
+        v != ("incidence" if k in ("clinical", "paralytic") else "antibodies")
+        or panels[k]["unit"] != ("rate" if v == "incidence" else "percent")
+        for k, v in owner.items()
+    ):
+        raise ValueError("Invalid comparison extension")
     for name, page in pages.items():
         for _, ids in page["sections"]:
             for axis in ids:
@@ -70,9 +117,28 @@ def compile_comparisons(data, charts, blocks, fields, values):
                 owner[axis] = name
     if owner.keys() != panels.keys():
         raise ValueError("Unlisted comparison panel")
+    for key, panel in panels.items():
+        if "labels" in panel:
+            names = panel["labels"]
+            ticks = panel.get("short", names)
+            if (
+                not names
+                or len(set(names)) != len(names)
+                or len(ticks) != len(names)
+                or len(set(ticks)) != len(ticks)
+            ):
+                raise ValueError(f"Ambiguous category labels for {key}")
+        if panel.get("extends") and panel["x"] != "age":
+            raise ValueError(f"Wrong extension axis for {key}")
     index = {p["id"]: (k, p) for k, plots in charts.items() for p in plots}
     members = defaultdict(set)
     labels = set()
+    for ident, (k, p) in index.items():
+        cloud = p.get("cloud")
+        if cloud and cloud["panel"] in owner:
+            axis = cloud["panel"]
+            members[axis].add((k, p["source"], cloud["cohort"]))
+            labels.add((axis, cloud["label"]))
     for line in REGISTER.read_text().splitlines():
         spec = json.loads(line)
         ident = spec["id"]
@@ -110,6 +176,18 @@ def compile_comparisons(data, charts, blocks, fields, values):
                 or (unit == "titer" and y == 0)
             ):
                 raise ValueError(f"Check {unit} for {ident}")
+        if panel.get("aggregation") == "annual_average" and x == "period":
+            if len(measures) != len(rows) or any(
+                m["time_basis"] != "annual_average"
+                or m["quantity"] != panel["quantity"]
+                or (r["obs_year_start"], r["obs_year_end"])
+                != tuple(map(int, pos.split("-")))
+                or r["obs_year_start"] >= r["obs_year_end"]
+                for r, m, pos in zip(rows, measures, coords, strict=True)
+            ):
+                raise ValueError(
+                    f"Annual mean or reporting window mismatch for {ident}"
+                )
         if review_signature(p, rows, measures, spec) != spec["check"]:
             raise ValueError(f"Review changed source or points for {ident}")
         cohort = (k, p["source"], spec["cohort"])

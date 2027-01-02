@@ -9,6 +9,8 @@ from pathlib import Path
 
 from reviewed import draw_reviewed
 from clouds import compile_clouds
+from figure_ages import compile_figure_ages
+from time_windows import compile_windows
 from comparisons import compile_comparisons
 
 FIG = "digitized_figure_points"
@@ -838,6 +840,8 @@ def compile_graphics(db, data, blocks, fields):
         assert expected == actual
     label_categories(charts)
     compile_clouds(charts, blocks, fields, values)
+    compile_figure_ages(charts, blocks, fields)
+    compile_windows(charts)
     compile_comparisons(data, charts, blocks, fields, values)
     for k, plots in charts.items():
         study = data["studies"][k]

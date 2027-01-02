@@ -144,7 +144,9 @@ class Prototype(unittest.TestCase):
                 cohorts.add(key)
                 if "page" in group:
                     panel = self.data["comparisons"]["panels"][group["panel"]]
-                    if panel["x"] == "age":
+                    if panel["x"] == "window":
+                        self.assertEqual(len(p["points"]), len(p["windows"]["spans"]))
+                    elif panel["x"] == "age":
                         self.assertEqual(len(p["points"]), len(p["ends"]))
                     elif panel["x"] != "strip":
                         self.assertEqual(len(p["points"]), len(group["positions"]))
@@ -154,6 +156,21 @@ class Prototype(unittest.TestCase):
                 self.assertEqual(len(p["points"]), len(p["ends"]))
         self.assertEqual(counts, {"reported_pct": 234, "reported_rate_per_100k": 79})
         self.assertEqual(points, {"reported_pct": 1166, "reported_rate_per_100k": 819})
+
+    def test_restored_series(self):
+        from comparisons import population_rate_units
+        rates = population_rate_units()
+        self.assertTrue({"per 100,000", "per_100000_population", "cases per 100000 population"} <= rates)
+        self.assertFalse({"cases_per_million", "per_10000"} & rates)
+        plots = [p for study in self.data["studies"].values() for p in study.get("plots", [])]
+        annual = [p for p in plots if p.get("cloud", {}).get("panel") == "period_count_clinical_average"]
+        self.assertEqual((len(annual), len({p["source"] for p in annual})), (87, 3))
+        self.assertEqual(sum("starts" in p for p in plots), 106)
+        self.assertEqual(sum("windows" in p for p in plots), 173)
+        for p in plots:
+            if p["source"] == "jp_iasr_2016_2023_polio" and "starts" in p:
+                year = int(p["cloud"]["cohort"][2:])
+                self.assertTrue(p["cloud"]["panel"].startswith("pos4-" if year <= 2014 else "pos8-"))
 
     def test_comparison_inventory(self):
         with (Path(__file__).resolve().parents[1] / "inventory/comparison-review.csv").open() as f:

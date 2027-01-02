@@ -219,7 +219,7 @@ class Semantics(unittest.TestCase):
 
     def test_support_register(self):
         reviews = ms.support_reviews(self.tables)
-        self.assertEqual(len({k[:2] for k in reviews}), 14410)
+        self.assertEqual(len({k[:2] for k in reviews}), 14661)
         for (table, key, axis, field), op in reviews.items():
             if op == "hold":
                 continue
@@ -243,6 +243,26 @@ class Semantics(unittest.TestCase):
                 if "size" in op:
                     status = op["size"] if op["size"] in ("unknown", "not_reported") else "recorded"
                     self.assertEqual(value["denominator_status"], status, key)
+
+    def test_count_periods_are_field_specific(self):
+        for key in ("cockburn_drozdov_1970_bullwho_obs1", "pg_es_mean0", "holst52_no_hist_1904_05"):
+            self.assertEqual(self.cell(key, "cases_n")["time_basis"], "annual_average")
+        self.assertEqual(self.cell("holst52_no_hist_1904_05", "deaths_n")["time_basis"], "annual_average")
+        # A cumulative numerator and an annualized rate share this observation.
+        for key in ("cn_wang_1997_nat_1995_afp_all", "st92_t6_total"):
+            self.assertEqual(self.cell(key, "cases_n")["time_basis"], "period")
+            self.assertEqual(self.cell(key, "reported_rate_per_100k")["time_basis"], "person_time")
+        # A secondary row outside primary review does not inherit the rate's period.
+        self.assertEqual(self.cell("nm79_t1_cas_european_1947_53", "cases_n")["time_basis"], "unknown")
+
+    def test_population_rate_unit_aliases(self):
+        with (ms.SCHEMA / "unit_normalization.csv").open(encoding="utf8", newline="") as f:
+            units = {r["raw_unit"] for r in csv.DictReader(f)
+                     if r["axis"] == "y" and r["dimension"] == "incidence_rate"
+                     and r["canonical_unit"] == "cases_per_100k" and r["scale_factor"] == "1"
+                     and r["denominator_basis"] == "population_100k"}
+        self.assertTrue({"per 100,000", "per_100000_population", "cases per 100000 population"} <= units)
+        self.assertTrue(units.isdisjoint({"per_10000", "cases_per_million", "notifications per 100000 OPV doses"}))
 
     def test_source_exceptions(self):
         age = self.db.execute(

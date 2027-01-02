@@ -2,13 +2,21 @@
 
 [Status by source](support-status.csv) · [Open questions](support-exceptions.csv) · [Decision register](../schema/support_reviews.jsonl) · [Graphical coverage](graphical-coverage.md)
 
-## Scope
+## Follow-up on count periods
+
+The comparison review added 272 primary records to the period review, including 21 already reviewed for another attribute. The register now covers 14,661 distinct records, with 14,501 reviewed for time. The original batch IDs still identify each source. The seven follow-up groups are named `count-1` through `count-7`.
+
+The compiler previously copied a person-years denominator onto the time basis of every count in the row. Checking the source transcripts and extraction notes yielded 226 annual averages and 56 period totals. Cockburn and Drozdov Tables 1 and 3–6 contribute 206 annual averages, including 20 flagged as incomplete. Holst Table 1 contributes ten case averages and ten death averages. Spain's three annual case averages were already marked in group 1743. The review leaves the original period boundaries and coverage flags intact.
+
+Five secondary counts outside primary review now have unknown time basis. The rebuild changed only the time basis of these 287 fields across 86,993 measurements. No values were recomputed.
+
+## Original scope
 
 At `5d596a4`, the explorer assigned 6,587 primary clinical or serology records to age support and 7,823 to base, time or unit. This fixed cohort of 14,410 records spans 275 sources. We examined all three questions within each record where needed. The age, time and denominator queues overlap. Records already plotted, linked figure copies, secondary extractions and records assigned to other queues were outside this pass.
 
 Astra medium reviewed 52 batches in independent sessions with local transcripts, extraction notes and original papers. Opus reviewed the compiler design and safeguards. The 4,589 initial groups were split further by applicable fields and exceptions. This is an agent-assisted metadata review with targeted page checks. A page reference identifies the evidence used by a reviewer, with no guarantee of independent verification of every cell.
 
-## Results
+## Original results
 
 Of the 14,410 records, 11,466 have no open question in this pass and 2,944 have at least one. A documented omission counts as a settled question. It provides no numeric sample size.
 
@@ -35,4 +43,4 @@ The two primary queues fell from 14,410 to 2,154 records. Of the 12,256 that mov
 
 Each JSON line identifies one source, table, axis, exact row keys and applicable fields. Group numbers refer to the original review packets and may repeat after splitting. The label locates the source category or table family. Use the row keys to recover exact locators. Held entries preserve uncertainty. The compiler validates a fingerprint of the full canonical CSV rows and applies decisions only to unresolved attributes. Recheck the evidence before changing a decision or recomputing the fingerprint with `measurement_semantics.fingerprint`.
 
-After rebuilding and checking the atlas, run `uv run scripts/test_measurement_semantics.py`, `uv run scripts/support_status.py`, `uv run explorer/build.py` and `uv run explorer/test_explorer.py`. The two CSV inventories describe this fixed review cohort. The graphical inventory describes the current build.
+After rebuilding and checking the atlas, run `uv run scripts/test_measurement_semantics.py`, `uv run scripts/support_status.py`, `uv run explorer/build.py` and `uv run explorer/test_explorer.py`. The two CSV inventories describe all rows in the decision register, including follow-ups. The graphical inventory describes the current build.

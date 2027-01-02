@@ -335,7 +335,11 @@ def measurement(table, row, field, rule, totals, name):
         )
     if table == CLIN:
         kind = row["clinical_endpoint"] + ":" + field
-        if row["denominator_type"] == "person_years":
+        # Cases and deaths can be period totals or annual means alongside
+        # the same rate. Only the rate and its base inherit person-time.
+        if row["denominator_type"] == "person_years" and field in (
+            "reported_rate_per_100k", "denominator_value",
+        ):
             time = "person_time"
     if field in ("n_event", "n_positive", "n_tested"):
         kind = row["metric_type"] + ":" + field

@@ -6,6 +6,12 @@ This additive SQLite layer compiles the existing v2.5 records. It leaves all pap
 
 The [support register](../schema/support_reviews.jsonl) adds source-reviewed age bands, observation periods, denominator metadata and GMT scales. See [scope, examples and open questions](../inventory/support-pass.md). A period or denominator can differ between fields on the same row. The original dates and numeric values remain unchanged.
 
+## Counts and reporting periods
+
+For a clinical row with a person-years denominator, the rate and its denominator inherit `person_time`. Each count requires its own interpretation. For example, `st92_t6_total` reports 80 cases during the study period alongside an annualized rate. Holst Table 1 reports annual mean counts across several years. The support register assigns `period` and `annual_average` respectively. Missing period evidence leaves the count's time basis unknown. Check the original coverage flags separately, even for a published average.
+
+For figure axes, [unit mappings](../schema/unit_normalization.csv) preserve the distinction between equivalent spellings and different scales. A population rate in `per 100,000` and one in `per_100000_population` share a canonical unit and scale factor of one. Per-dose rates have a different denominator. The raw axis units remain available.
+
 ## Age intervals
 
 **Every resolved interval uses [A, B) in years.** A is included and B is excluded. The interval belongs to the specific observation and population, never to a paper or label in isolation.

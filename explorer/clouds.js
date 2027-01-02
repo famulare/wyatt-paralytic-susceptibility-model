@@ -104,8 +104,11 @@ function comparisonIndex() {
 function comparisonGroups() {
   const groups = [
     ["Incidence and cases by age", ["incidence", "outbreak-age", "case-age", "case-share", "individual"]],
-    ["Reports over time", ["annual", "notifications", "periods", "season"]],
-    ["Case characteristics and outcomes", ["profiles", "types", "history", "deaths-age", "deaths-year"]],
+    ["Reports over time", ["annual", "notifications", "periods", "season", "intervals"]],
+    [
+      "Case characteristics and outcomes",
+      ["profiles", "types", "history", "exposure", "deaths-age", "deaths-year"],
+    ],
     ["Antibodies", ["antibodies", "survey-age", "survey-types", "titer-age"]],
   ];
   return groups
@@ -164,7 +167,7 @@ function cloudPage(name) {
         .map(
           (id) => `<article data-axis="${id}">
       <h3>${panelName(id)}</h3><small>${cloudCounts(rows.filter((r) => r.p.cloud.panel === id))}</small>
-      <div class="axisUnit"></div><svg role="img" aria-label="${section}, ${panelName(id)} · ${horizontalNames[extraPanels[id]?.x || "age"]}"></svg>
+      <div class="axisUnit"></div><svg role="img" aria-label="${section}, ${panelName(id)} · ${esc(extraPanels[id]?.axisLabel ?? horizontalNames[extraPanels[id]?.x || "age"])}"></svg>
       ${studyLegend(rows, id)}</article>`,
         )
         .join("")}</div></section>`,
@@ -253,23 +256,29 @@ function mountCloud(name, id, index) {
     const prevName = !def || def.x === "age" ? "age" : "observation";
     const position = p.cloud.positions?.[m.i];
     const pointLabel =
-      def?.x === "form" && age && position !== age
-        ? position + " (" + age + ")"
-        : def?.x === "month"
-          ? new Date(2000, Number(position) - 1).toLocaleString("en", { month: "long" })
-          : def?.x === "week"
-            ? "Week " + position
-            : def?.x === "type"
-              ? "Type " + position
-              : def?.x === "dose"
-                ? "Doses · " + position
-                : (position ?? (age || p.points[m.i][1]));
+      p.starts && p.x.endsWith("(months)")
+        ? age + " mo"
+        : def?.x === "window"
+          ? windowLabel(p.windows, m.i)
+          : def?.x === "form" && age && position !== age
+            ? position + " (" + age + ")"
+            : def?.x === "month"
+              ? new Date(2000, Number(position) - 1).toLocaleString("en", { month: "long" })
+              : def?.x === "week"
+                ? "Week " + position
+                : def?.x === "type"
+                  ? "Type " + position
+                  : def?.x === "dose"
+                    ? "Doses · " + position
+                    : (position ?? (age || p.points[m.i][1]));
     const value =
       def?.x === "strip"
         ? "Individual age"
         : y +
           (def
-            ? { count: "", percent: "%", rate: " per 100,000", titer: "" }[def.unit]
+            ? { monthly_mean: " mean cases", count: "", percent: "%", rate: " per 100,000", titer: "" }[
+                def.unit
+              ]
             : rate
               ? " per 100,000"
               : "%");

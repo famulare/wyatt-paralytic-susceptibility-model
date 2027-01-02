@@ -258,6 +258,12 @@
           [
             "month_share_paralytic_month"
           ]
+        ],
+        [
+          "Monthly averages across years",
+          [
+            "month_mean_count_clinical_multiyear"
+          ]
         ]
       ]
     },
@@ -330,8 +336,8 @@
         "prior"
       ],
       "intro": "How were reported cases distributed across dose groups?",
-      "key": "Open groups such as 3+ keep a separate position from exact doses. A question mark means unknown.",
-      "note": "These are case distributions. The number of people receiving each dose is outside these panels.",
+      "key": "Overlapping dose groups retain separate labels. ? means unknown. Blank means no entry. Later¹ combines all doses after the first.",
+      "note": "Counts and percentages describe cases. For contacts, the linked dose was given to another person. Niger reports percentages among known histories. The Chinese groups include unknown and blank entries.",
       "sections": [
         [
           "Cases · reported periods",
@@ -345,6 +351,30 @@
           [
             "dose_share_vapp_period"
           ]
+        ],
+        [
+          "Oral vaccine history · outbreaks",
+          [
+            "history_count_confirmed_epidemic"
+          ]
+        ],
+        [
+          "Dose linked to the case",
+          [
+            "linked_count_vapp_period"
+          ]
+        ],
+        [
+          "AFP cases · oral vaccine history",
+          [
+            "opv_dose_count_afp_period"
+          ]
+        ],
+        [
+          "Share of AFP cases (%) · oral vaccine history",
+          [
+            "opv_dose_share_afp_period"
+          ]
         ]
       ]
     },
@@ -355,14 +385,38 @@
         "distribution"
       ],
       "intro": "Reported case counts by virus type.",
-      "key": "Only reported types are plotted.",
-      "note": "Reports can overlap. Counts depend on population size, duration and reporting coverage. Use the study figure to check the population and case definition.",
+      "key": "2+3 means both types were reported together. Select a dot to see the study group.",
+      "note": "Mix covers multiple types reported together without the exact combination. None means no virus isolated. Reports may overlap. The Japanese reports cover overlapping years and may include the same patients. Confirmed¹ includes cases without a specified type. In the DR Congo comparison only confirmed cVDPV cases are shown alongside compatible cases.",
       "sections": [
         [
           "Cases · reported periods",
           [
             "type_count_paralytic_period",
             "type_count_confirmed_period"
+          ]
+        ],
+        [
+          "Types isolated in vaccine-associated cases",
+          [
+            "isolate_count_vapp_period"
+          ]
+        ],
+        [
+          "Types isolated in paralytic cases",
+          [
+            "isolate_count_typical_paralytic_period"
+          ]
+        ],
+        [
+          "Outbreak case classification",
+          [
+            "classification_count_polio_epidemic"
+          ]
+        ],
+        [
+          "AFP surveillance",
+          [
+            "classification_count_afp_period"
           ]
         ]
       ]
@@ -375,7 +429,7 @@
       ],
       "intro": "Survey results for each virus type in a reported sample.",
       "key": "The panel headings identify the positivity threshold.",
-      "note": "Titer summaries cover the positive samples. Positivity thresholds can differ for these summaries and are shown in the selected series.",
+      "note": "Titer summaries cover the positive samples. Positivity thresholds can differ for these summaries and are shown in the selected series. Some surveys report only the groups positive for none or all three types.",
       "sections": [
         [
           "Testing positive by type",
@@ -395,6 +449,13 @@
           "Geometric mean titer by type",
           [
             "type_gmt_pv_survey"
+          ]
+        ],
+        [
+          "How many types tested positive?",
+          [
+            "profile_share_pv_4_survey",
+            "profile_share_pv_8_survey"
           ]
         ]
       ]
@@ -434,7 +495,8 @@
           "Testing positive by age",
           [
             "age_positive_pv1_10_survey",
-            "age_positive_pv2_2_survey"
+            "age_positive_pv2_2_survey",
+            "age_positive_pv3_10_survey"
           ]
         ],
         [
@@ -468,7 +530,8 @@
             "strip_count_minor_illness_individual",
             "strip_count_residual_individual",
             "strip_count_spinal_individual",
-            "strip_count_unaffected_control_individual"
+            "strip_count_unaffected_control_individual",
+            "strip_count_nonafp_pv_positive_individual"
           ]
         ]
       ]
@@ -494,6 +557,80 @@
           "Cases per 100,000 · annual averages",
           [
             "period_rate_clinical_year"
+          ]
+        ],
+        [
+          "Cases · annual averages",
+          [
+            "period_count_clinical_average"
+          ]
+        ]
+      ]
+    },
+    "intervals": {
+      "title": "Cases by reporting interval",
+      "topic": "time",
+      "intro": "Published case counts over months, shorter reporting blocks and half-years.",
+      "key": "Lines span the reported intervals. Tap a dot for dates.",
+      "note": "Four-week blocks use the source reporting year. Early, middle and late month are shown as three slots per month. Gaps carry no value.",
+      "related": [
+        "clinical",
+        "distribution"
+      ],
+      "sections": [
+        [
+          "Monthly counts",
+          [
+            "window_count_paralytic_monthly",
+            "window_count_clinical_monthly",
+            "window_count_confirmed_monthly"
+          ]
+        ],
+        [
+          "Half-year counts",
+          [
+            "window_count_confirmed_halfyear"
+          ]
+        ],
+        [
+          "Four-week counts",
+          [
+            "window_count_clinical_fourweek"
+          ]
+        ],
+        [
+          "Three reports per month",
+          [
+            "window_count_clinical_third"
+          ]
+        ]
+      ]
+    },
+    "exposure": {
+      "title": "Cases by vaccine exposure",
+      "topic": "history",
+      "intro": "Who was classified as a vaccine recipient or a contact?",
+      "key": "Counts and shares describe the reported cases.",
+      "note": "Exposure definitions vary. A case without a dose in a specified window need not be a contact. Groups within a study can overlap.",
+      "related": [
+        "clinical",
+        "recipients"
+      ],
+      "sections": [
+        [
+          "Vaccine-associated paralysis",
+          [
+            "opv_exposure_count_vapp_period",
+            "opv_exposure_share_vapp_period",
+            "opv_formulation_count_vapp_period",
+            "opv_receipt_count_vapp_period"
+          ]
+        ],
+        [
+          "Paralytic polio",
+          [
+            "opv_status_count_paralytic_period",
+            "family_count_paralytic_period"
           ]
         ]
       ]
@@ -634,7 +771,8 @@
       "unit": "count",
       "labels": [
         "Female",
-        "Male"
+        "Male",
+        "Unspecified"
       ]
     },
     "sex_count_clinical_year": {
@@ -714,7 +852,8 @@
       "unit": "count",
       "labels": [
         "Female",
-        "Male"
+        "Male",
+        "Unrecorded"
       ]
     },
     "strip_count_confirmed_individual": {
@@ -729,7 +868,8 @@
       "labels": [
         "1",
         "2",
-        "3"
+        "3",
+        "2+3"
       ]
     },
     "week_count_confirmed_week": {
@@ -1114,6 +1254,416 @@
         "2",
         "3"
       ]
+    },
+    "period_count_clinical_average": {
+      "title": "Clinical polio",
+      "x": "period",
+      "unit": "count",
+      "quantity": "combined_clinical:cases_n",
+      "aggregation": "annual_average"
+    },
+    "age_positive_pv3_10_survey": {
+      "title": "Type 3 · 1:10",
+      "x": "age",
+      "unit": "percent"
+    },
+    "pos8-1": {
+      "title": "Type 1",
+      "x": "age",
+      "unit": "percent",
+      "extends": "antibodies"
+    },
+    "pos8-2": {
+      "title": "Type 2",
+      "x": "age",
+      "unit": "percent",
+      "extends": "antibodies"
+    },
+    "pos8-3": {
+      "title": "Type 3",
+      "x": "age",
+      "unit": "percent",
+      "extends": "antibodies"
+    },
+    "paralytic": {
+      "title": "Paralytic cases",
+      "x": "age",
+      "unit": "rate",
+      "extends": "incidence"
+    },
+    "pos4-1": {
+      "title": "Type 1",
+      "x": "age",
+      "unit": "percent",
+      "extends": "antibodies"
+    },
+    "pos4-2": {
+      "title": "Type 2",
+      "x": "age",
+      "unit": "percent",
+      "extends": "antibodies"
+    },
+    "pos4-3": {
+      "title": "Type 3",
+      "x": "age",
+      "unit": "percent",
+      "extends": "antibodies"
+    },
+    "all8": {
+      "title": "At 1:8",
+      "x": "age",
+      "unit": "percent",
+      "extends": "antibodies"
+    },
+    "window_count_paralytic_monthly": {
+      "title": "Paralytic polio",
+      "x": "window",
+      "unit": "count",
+      "window_unit": "date",
+      "reference": "calendar",
+      "aggregation": "count",
+      "axisLabel": "Calendar year"
+    },
+    "window_count_clinical_monthly": {
+      "title": "Clinical polio",
+      "x": "window",
+      "unit": "count",
+      "window_unit": "date",
+      "reference": "calendar",
+      "aggregation": "count",
+      "axisLabel": "Calendar year"
+    },
+    "window_count_confirmed_monthly": {
+      "title": "Confirmed polio",
+      "x": "window",
+      "unit": "count",
+      "window_unit": "date",
+      "reference": "calendar",
+      "aggregation": "count",
+      "axisLabel": "Calendar year"
+    },
+    "window_count_confirmed_halfyear": {
+      "title": "Confirmed polio",
+      "x": "window",
+      "unit": "count",
+      "window_unit": "date",
+      "reference": "calendar",
+      "aggregation": "count",
+      "axisLabel": "Calendar year"
+    },
+    "window_count_clinical_fourweek": {
+      "title": "Clinical polio",
+      "x": "window",
+      "unit": "count",
+      "window_unit": "reporting_week",
+      "reference": "reporting_year",
+      "aggregation": "count",
+      "axisLabel": "Reporting year"
+    },
+    "window_count_clinical_third": {
+      "title": "Clinical polio",
+      "x": "window",
+      "unit": "count",
+      "window_unit": "month_third",
+      "reference": "calendar_year",
+      "aggregation": "count",
+      "axisLabel": "Calendar month"
+    },
+    "history_count_confirmed_epidemic": {
+      "title": "Confirmed polio",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Previous doses",
+      "labels": [
+        "0",
+        "1–2",
+        "3+",
+        "Unknown"
+      ]
+    },
+    "linked_count_vapp_period": {
+      "title": "Vaccine-associated paralysis",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Implicated oral vaccine dose",
+      "labels": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth (booster)",
+        "Fifth (booster)",
+        "Subsequent"
+      ],
+      "short": [
+        "1st",
+        "2nd",
+        "3rd",
+        "4th",
+        "5th",
+        "Later¹"
+      ]
+    },
+    "opv_dose_count_afp_period": {
+      "title": "Acute flaccid paralysis",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Reported doses",
+      "labels": [
+        "0",
+        "1",
+        "1–2",
+        "2",
+        "3+",
+        "3–10",
+        ">10",
+        "Unknown",
+        "Blank"
+      ],
+      "short": [
+        "0",
+        "1",
+        "1–2",
+        "2",
+        "3+",
+        "3–10",
+        ">10",
+        "?",
+        "Blank"
+      ]
+    },
+    "opv_dose_share_afp_period": {
+      "title": "Acute flaccid paralysis",
+      "x": "category",
+      "unit": "percent",
+      "axisLabel": "Reported doses",
+      "labels": [
+        "0",
+        "1",
+        "1–2",
+        "2",
+        "3+",
+        "3–10",
+        ">10",
+        "Unknown",
+        "Blank"
+      ],
+      "short": [
+        "0",
+        "1",
+        "1–2",
+        "2",
+        "3+",
+        "3–10",
+        ">10",
+        "?",
+        "Blank"
+      ]
+    },
+    "isolate_count_vapp_period": {
+      "title": "Vaccine-associated paralysis",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Poliovirus isolated",
+      "labels": [
+        "Type 1",
+        "Type 2",
+        "Type 3",
+        "1+2",
+        "1+3",
+        "2+3",
+        "1+2+3",
+        "Mixed types",
+        "None isolated"
+      ],
+      "short": [
+        "1",
+        "2",
+        "3",
+        "1+2",
+        "1+3",
+        "2+3",
+        "1+2+3",
+        "Mix",
+        "None"
+      ]
+    },
+    "opv_exposure_count_vapp_period": {
+      "title": "Cases",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Reported exposure",
+      "labels": [
+        "Recipient",
+        "Contact",
+        "Other (no recent exposure)"
+      ],
+      "short": [
+        "Recipient",
+        "Contact",
+        "Other"
+      ]
+    },
+    "opv_exposure_share_vapp_period": {
+      "title": "Share of cases",
+      "x": "category",
+      "unit": "percent",
+      "axisLabel": "Reported exposure",
+      "labels": [
+        "Recipient",
+        "Contact"
+      ]
+    },
+    "opv_formulation_count_vapp_period": {
+      "title": "Cases by oral vaccine formulation",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Formulation",
+      "labels": [
+        "Monovalent 1",
+        "Monovalent 2",
+        "Monovalent 3",
+        "Trivalent"
+      ],
+      "short": [
+        "Mono 1",
+        "Mono 2",
+        "Mono 3",
+        "Trivalent"
+      ]
+    },
+    "opv_receipt_count_vapp_period": {
+      "title": "Recent vaccination",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Oral vaccine before onset",
+      "labels": [
+        "OPV 4–40 days before onset",
+        "No OPV in window",
+        "Reported nonrecipient"
+      ],
+      "short": [
+        "4–40 days",
+        "Outside window",
+        "Nonrecipient"
+      ]
+    },
+    "opv_status_count_paralytic_period": {
+      "title": "Campaign reports",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Oral vaccine history",
+      "labels": [
+        "Unvaccinated",
+        "Vaccinated"
+      ]
+    },
+    "isolate_count_typical_paralytic_period": {
+      "title": "Typical paralysis · Japan",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Poliovirus isolated",
+      "labels": [
+        "Type 1",
+        "Type 2",
+        "Type 3",
+        "1+3",
+        "2+3",
+        "1+2+3"
+      ],
+      "short": [
+        "1",
+        "2",
+        "3",
+        "1+3",
+        "2+3",
+        "1+2+3"
+      ]
+    },
+    "profile_share_pv_4_survey": {
+      "title": "At 1:4",
+      "x": "category",
+      "unit": "percent",
+      "axisLabel": "Number of positive types",
+      "labels": [
+        "0 positive",
+        "3 positive"
+      ],
+      "short": [
+        "0",
+        "3"
+      ]
+    },
+    "profile_share_pv_8_survey": {
+      "title": "At 1:8",
+      "x": "category",
+      "unit": "percent",
+      "axisLabel": "Number of positive types",
+      "labels": [
+        "0 positive",
+        "1 positive",
+        "2 positive",
+        "3 positive"
+      ],
+      "short": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "strip_count_nonafp_pv_positive_individual": {
+      "title": "Poliovirus detected without AFP",
+      "x": "strip",
+      "unit": "count"
+    },
+    "classification_count_polio_epidemic": {
+      "title": "Confirmed and compatible cases",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Case classification",
+      "labels": [
+        "Confirmed WPV1",
+        "Confirmed cVDPV1",
+        "Polio-compatible"
+      ],
+      "short": [
+        "WPV1",
+        "cVDPV1",
+        "Compatible"
+      ]
+    },
+    "classification_count_afp_period": {
+      "title": "Selected case classifications",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Case classification",
+      "labels": [
+        "Compatible",
+        "Confirmed",
+        "Confirmed cVDPV"
+      ],
+      "short": [
+        "Compatible",
+        "Confirmed¹",
+        "cVDPV"
+      ]
+    },
+    "family_count_paralytic_period": {
+      "title": "Recipients and family contacts",
+      "x": "category",
+      "unit": "count",
+      "axisLabel": "Reported exposure",
+      "labels": [
+        "Vaccinated",
+        "Family contacts",
+        "Noncontacts"
+      ]
+    },
+    "month_mean_count_clinical_multiyear": {
+      "title": "Clinical polio",
+      "x": "month",
+      "unit": "monthly_mean",
+      "aggregation": "monthly_mean"
     }
   },
   "studies": {
@@ -1371,7 +1921,7 @@
     ],
     "br_national_1975_1989_wpv": [
       "Biellik · 1992",
-      "#387b78"
+      "#ba560f"
     ],
     "global_who_cvdpv_surveillance_2015_2024": [
       "Bigouette · 2023",
@@ -1479,7 +2029,7 @@
     ],
     "sy_deirezzor_2017_2018_cvdpv2": [
       "Mbaeyi · 2018",
-      "#344fc3"
+      "#9e4c8c"
     ],
     "sy_iq_2013_2015_wpv1": [
       "Mbaeyi · 2017",
@@ -1572,6 +2122,42 @@
     "winston": [
       "Melnick · 1953",
       "#00a0b9"
+    ],
+    "sn_kolda_1986_1987_wpv1": [
+      "Robertson · 1988",
+      "#344fc3"
+    ],
+    "cn_guangxi_2006_cvdpv1": [
+      "Yan · 2010",
+      "#00a0b9"
+    ],
+    "cn_sichuan_2019_cvdpv2": [
+      "Zhao · 2021",
+      "#233b4f"
+    ],
+    "gb_national_1965_1991_vapp": [
+      "Joce · 1992",
+      "#5296db"
+    ],
+    "jp_urban_1954_1956_wpv_kono": [
+      "Kono · 1957",
+      "#d65712"
+    ],
+    "uz_samarkand_1993_1994_wpv3": [
+      "Sutter · 1997",
+      "#233b4f"
+    ],
+    "ne_national_1998_2021_wpv_cvdpv": [
+      "Goni dit Alassan · 2024",
+      "#bc2a5f"
+    ],
+    "cd_kinshasa_2010_2011_wpv1": [
+      "Nsambu · 2013",
+      "#5296db"
+    ],
+    "in_national_1999_2002_vapp": [
+      "Kohler · 2002",
+      "#d65712"
     ]
   }
 }

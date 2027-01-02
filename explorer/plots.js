@@ -28,6 +28,7 @@ function panelView(series, plots, point) {
   const peers = series.breakdown.peers.map((id) => plots.find((p) => p.id === id));
   return {
     ...series,
+    starts: undefined, ends: undefined, xscale: "categorical_ordered",
     context: coordinate(series, point),
     x: series.breakdown.panel,
     points: peers.map((p) => [p.points[point][0], null, p.points[point][2], p.context]),
@@ -87,7 +88,7 @@ function mountPlots(k, t, s) {
     box.innerHTML = `${switcher}<h3>${esc(caption)}</h3><p>${place && place !== studies[k].info[0] && !p.sub.startsWith(place + " · ") ? esc(place) + " · " : ""}${esc(p.note || pretty(p.sub))}</p>
  <div class="plotUnit">${p.note ? esc(p.sub) + " · " : ""}${p.marks === "forest" ? "Published contrasts" : unit(p.y, p.yscale)}</div>
  <svg tabindex="0" role="slider" aria-label="${esc(caption)}" aria-valuemin="1" aria-valuemax="${p.points.length}"></svg>
- <div class="plotX">${p.marks === "forest" ? "Ratio · log₂" : unit(axis, p.xscale)}</div>
+ <div class="plotX">${p.marks === "forest" ? "Ratio · log₂" : p.starts ? "Age (years)" : unit(axis, p.xscale)}</div>
  <div class="readout"><button aria-label="Previous observation">−</button><output></output><button aria-label="Next observation">+</button></div>
  <div class="links"><button id="pointRecord">View record</button><a class="seriesLink" href="#study/${enc(k)}/${p.id}">Series link</a>
  ${p.cloud || pivot ? '<a class="toCloud">Compare across studies →</a>' : ""}
@@ -143,7 +144,7 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     cat = p.xscale === "categorical_ordered",
     strip = p.marks === "strip",
     forest = p.marks === "forest",
-    bar = p.marks === "bars";
+    bar = p.marks === "bars" && !p.starts;
   // Never abbreviate different groups into identical ticks. The numbered
   // list and point readout retain each complete source label.
   const numbered = cat && p.field && new Set(rows.map((r) => r[3].slice(0, 12))).size < rows.length;
@@ -152,7 +153,7 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     repeat && !p.repeatedDay && x != null ? label + " (" + x + ")" : label;
   const transform = (s) => (s === "log2" ? Math.log2 : s === "log10" ? Math.log10 : (v) => v);
   const inverse = (s) => (s === "log2" ? (v) => 2 ** v : s === "log10" ? (v) => 10 ** v : (v) => v);
-  const xs = rows.map((r, i) => (cat ? i : transform(p.xscale)(r[1]))),
+  const xs = p.starts ?? rows.map((r, i) => (cat ? i : transform(p.xscale)(r[1]))),
     ys = rows.map((r) => transform(p.yscale)(r[2]));
   const tail = p.ends?.at(-1) === null;
   const xmin = p.ends ? 0 : Math.min(...xs),
@@ -186,7 +187,7 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     onSelect?.(i);
     const [, x, y, label] = rows[i];
     let summary =
-      (cat ? category(rows[i]) : label || x) + " · " + y + (p.y === "percent" ? "%" : " " + pretty(p.y));
+      (cat ? category(rows[i]) : label || x) + (p.starts && p.x.endsWith("(months)") ? " mo" : "") + " · " + y + (p.y === "percent" ? "%" : " " + pretty(p.y));
     if (numbered) summary = i + 1 + ". " + summary;
     if (p.zones) summary = p.zones[i] + " · " + x + "% · " + y + " per 100,000";
     if (p.repeatedDay) summary = "Day " + label + ", reading " + ((i % 2) + 1) + " · " + y + " °F";
@@ -236,7 +237,7 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     }
     if (strip) html += `<path d="M${left},200H${right}" stroke="var(--axis)"/>`;
     if (p.ends) {
-      const step = xmax <= 6 ? 1 : xmax <= 35 ? 10 : xmax <= 60 ? 15 : 20;
+      const step = xmax <= 1 ? 0.25 : xmax <= 6 ? 1 : xmax <= 35 ? 10 : xmax <= 60 ? 15 : 20;
       for (let v = 0; v <= xmax; v += step) html += txt(x(v), 222, v);
       if (tail)
         html += `<path d="M${right + 13},12V200" stroke="var(--axis)"/>` + txt(w - 20, 222, xs.at(-1) + "+");
@@ -296,7 +297,7 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
     }
     coords = rows.map((r, i) => {
       if (p.bounds && !forest) {
-        const a = x(xs[i]),
+        const a = p.ends?.[i] === null ? w - 20 : p.starts ? x((xs[i] + p.ends[i]) / 2) : x(xs[i]),
           c = y(ys[i]);
         for (const bound of p.bounds[i]) {
           if (bound == null) continue;

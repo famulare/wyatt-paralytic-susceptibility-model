@@ -100,8 +100,9 @@ def check(page):
     # Full clouds stay in place during selection. Exact study point round trips.
     page.goto(URL + "#home")
     page.locator('a[href="#compare/antibodies"]').first.tap()
-    expect(page.locator(".cloudGrid circle")).to_have_count(1166)
+    expect(page.locator(".cloudGrid circle")).to_have_count(1373)
     check_colors()
+    page.locator(".longLegend summary").first.tap()
     page.locator('[data-study="portugal"]').first.tap()
     expect(page.locator(".emphasis")).to_have_count(50)
     expect(page.locator(".cloudRead")).to_contain_text("Portugal")
@@ -125,12 +126,12 @@ def check(page):
     expect(page.locator(".cloudGrid .target")).to_have_count(1)
     page.locator(".cloudRead [data-clear]").tap()
     expect(page.locator(".selected")).to_have_count(0)
-    expect(page.locator(".cloudGrid circle")).to_have_count(1166)
+    expect(page.locator(".cloudGrid circle")).to_have_count(1373)
     page.locator(".cloudGrid circle").first.tap(force=True)
     expect(page.locator(".cloudRead")).to_be_visible()
     page.goto(URL + "#topic/residents")
     page.locator('a[href="#compare/incidence"]').tap()
-    expect(page.locator(".cloudGrid circle")).to_have_count(819)
+    expect(page.locator(".cloudGrid circle")).to_have_count(857)
     check_colors()
     assert page.evaluate("""() => Array.from(document.querySelectorAll('.cloudGrid circle')).every(
         c=>+c.getAttribute('cy')>=0 && +c.getAttribute('cy')<=234 &&
@@ -164,6 +165,17 @@ def check(page):
     page.locator(".toCloud").tap()
     expect(page).to_have_url(url)
     expect(page.locator(".cloudGrid .target")).to_have_count(1)
+
+    for name, axis, term in [
+        ("intervals", "window_count_clinical_fourweek", "weeks"),
+        ("intervals", "window_count_clinical_third", "Clinical polio"),
+        ("periods", "period_count_clinical_average", "annual"),
+    ]:
+        page.goto(URL + "#compare/" + name)
+        option = page.evaluate("axis => figureRows().find(r=>r.p.cloud?.panel===axis).p.id", axis)
+        page.locator(".clouds select").select_option(option)
+        expect(page.locator(".cloudRead")).to_contain_text(term)
+        expect(page.locator(".cloudGrid .target")).to_have_count(1)
 
     # Render every gallery page and assert that each chart occurs once.
     result = page.evaluate("""()=>{
