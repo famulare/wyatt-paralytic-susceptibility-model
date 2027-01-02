@@ -550,7 +550,7 @@ def surveillance_views(db, append, states):
         states.update(dict.fromkeys(keys, ("Charted", "surveillance by year")))
 
 
-def compile_graphics(db, data, blocks, fields):
+def compile_graphics(db, data, blocks, fields, *, audit=None):
     # Every point index refers to the same immutable per-study card array.
     positions = {}
     for k, block in blocks.items():
@@ -819,6 +819,8 @@ def compile_graphics(db, data, blocks, fields):
             )
         counts[table, data["studies"][k]["eu"], s, *states[key]] += 1
     assert states.keys() == positions.keys()
+    if audit is not None:
+        audit.update(states)
     for table in fields:
         if not fields[table]:
             for eu, s, n in db.execute(
@@ -884,7 +886,7 @@ def write_inventory(counts, data, folder):
         f"The original gallery contains {len(plots):,} series from {len(charted)} studies. The counts below describe that gallery.",
         "",
         f"Separate [source views](../explorer/README.md#source-figures-and-case-records) cover {len(views)} studies. "
-        f"They include {len(figures)} figures with {marks:,} digitized records, "
+        f"They include {len(figures)} figures with {marks:,} source records, "
         f"{len(strips)} displays of clinical labels across {individuals} individual records "
         f"and {len(cases)-len(strips)} within-study contrasts. "
         "Rows shown there retain their gallery classifications below. The clinical supplement also has a separate inventory.",

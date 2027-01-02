@@ -88,7 +88,7 @@ function cloudLink(p, i) {
   return "#compare/" + cloudFor(p) + "/" + p.id + "/" + (i + 1);
 }
 // Mirror each reviewed report without changing the order of its source points.
-const reportRows = data.reports.filter(r => r.cloud).map(r => ({
+const reportRows = data.reports.concat(data.originalPlans, data.sourceComparisons).filter(r => r.cloud).map(r => ({
   k: r.study,
   p: {
     ...r, report: true,
@@ -318,7 +318,9 @@ function mountCloud(name, id, index) {
                   : def?.x === "dose"
                     ? "Doses · " + position
                     : (position ?? (age || p.points[m.i][1]));
-    const value = p.report
+    const value = p.view && p.unit === "percent" && p.cloud.origin === "calculated"
+      ? Number(p.values[m.i][1]).toLocaleString("en", { maximumFractionDigits: 2 }) + "%"
+      : p.report
       ? p.values[m.i][1] + (p.unit === "percent" ? "%" : p.unit === "count" ? "" : " " + p.unit)
       : def?.x === "strip"
         ? "Individual age"
@@ -331,12 +333,15 @@ function mountCloud(name, id, index) {
               ? " per 100,000"
               : "%");
     const detail = rate ? panelName(axis) : section + " · " + panelName(axis);
+    const destination = p.view
+      ? `#study/${enc(k)}/clinical/${p.view}/${p.columns[m.i] + 1}/${p.layer}`
+      : (p.report ? reportLink(p) : "#study/" + enc(k) + "/" + p.id) + "/" + (m.i + 1);
     read.innerHTML = `<div><i class="readSwatch" style="--study:${ink(k)}"></i><strong>${esc(p.cloud.label)}</strong> · ${esc(source)} ${pub.year}</div>
       <div>${esc(detail)} · ${esc(pointLabel)} · <b>${esc(value)}</b>${origin ? " · " + origin : ""}</div>
       <div class="links"><button data-step="-1" aria-label="Previous ${prevName}" ${m.i ? "" : "disabled"}>−</button>
       <button data-step="1" aria-label="Next ${prevName}" ${m.i + 1 === p.points.length ? "disabled" : ""}>+</button>
       ${nearby.length > 1 && m === pinned ? `<button data-next>Nearby ${nearby.indexOf(m) + 1}/${nearby.length}</button>` : ""}
-      <a href="${p.report ? reportLink(p) : "#study/" + enc(k) + "/" + p.id}/${m.i + 1}">Study figure →</a><button data-clear>Clear</button></div>`;
+      <a href="${destination}">Study figure →</a><button data-clear>Clear</button></div>`;
   }
   function pin(m, neighbors = []) {
     if (highlightedStudy) focusStudy(null);

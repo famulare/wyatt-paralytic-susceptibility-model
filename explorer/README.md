@@ -1,5 +1,7 @@
 # Polio evidence explorer
 
+[Completion tracker](../inventory/completion/STATUS.md) · [Scope and review process](../inventory/completion/README.md)
+
 [Design](../evidence-explorer-design.md) · [Inventory](../inventory/README.md) · [Series tracker](../inventory/series-pass.md)
 
 Open `build/explorer.html` in a browser. This self-contained file works offline. Only the optional links to extraction records need a connection. The generated file lives in the ignored build directory.
@@ -31,11 +33,15 @@ Try searching for **Bodian household**, opening the publication, and following t
 - Clinical record displays count primary entries by their coded clinical label. The same patient can appear in more than one record. The display omits identifying details. Single-label groups and source–study pairs already represented by age strips are excluded.
 - [Clinical contrasts](case-contrasts.json) specify the original fields and rows for each display. The viewer preserves the printed basis and presents counts and reported percentages separately. The ten displays use 58 rows. No effect size is estimated.
 
-The source views are separate from both the conventional gallery and cross-study comparisons. Build checks verify the reviewed digitized series and contrast memberships. Run `uv run explorer/test_clinical_figures.py` and `uv run explorer/test_case_views.py` to check their rendering inputs.
+The [source comparison register](source-comparisons.jsonl) links selected source layers and columns to shared panels. Marks retain their original position. A stack boundary is not a segment count. Additional table figures carry [individual decisions](../inventory/completion/original-comparison.csv). Build checks verify the reviewed digitized series and contrast memberships. Run `uv run explorer/test_clinical_figures.py` and `uv run explorer/test_case_views.py` to check their rendering inputs.
 
 ## Across studies
 
-[Reported observations](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#reports) adds 3,807 within-study figures and 9,968 readouts or notes from the [clinical supplement](../data/CLINICAL_ADDITIONS.md). The 13,775 entries span 327 sources and 224 evidence units. There are 17,963 numeric values new to the structured extraction and 11,627 promoted from auxiliary material, plus 3,243 context entries. The original series gallery and reported observations remain separate inventories. Both feed the comparison pages. Open a report in its study to see the source, navigate related observations and return to the study figure. A dot marks an individual reported value within its own group. Labels retain source categories. Only reviewed placements link back to a shared axis.
+[Reported observations](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#reports) adds 5,962 within-study figures and 7,813 readouts or notes from the [clinical supplement](../data/CLINICAL_ADDITIONS.md). The 13,775 entries span 327 sources and 224 evidence units. There are 17,963 numeric values new to the structured extraction and 11,627 promoted from auxiliary material, plus 3,243 context entries. The original series gallery and reported observations remain separate inventories. Both feed the comparison pages. Open a report in its study to see the source, navigate related observations and return to the study figure. A dot marks an individual reported value within its own group. Labels retain source categories. Only reviewed placements link back to a shared axis.
+
+The same browser includes 252 [original table figures](../inventory/completion/original-plans.jsonl) covering 1,222 clinical and serology records. Each figure uses the source labels as categories. This preserves birth cohorts, overlapping age thresholds and reported periods without inferring age boundaries or converting counts to rates. The [register reader](original_plans.py) checks the selected rows, order, labels and captions against a digest before rendering.
+
+[Study display rules](readout_coverage.py) apply after comparison review. Reciprocal antibody titers use log2, with printed zeros retained off scale. A signed difference stored as a magnitude uses its explicit direction label for positioning. All-zero counts stay visible. Among multi-value reports, 45 ambiguous period subtotals, two aggregate/subset pairs, eight series of zero titers and three sets of significance tests remain as readouts.
 
 [Compare studies](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#compare) covers 30 pages and 244 panels with 23,885 observations from 167 studies in 235 publications. The overlays use 2,740 of the 4,700 original gallery series and 768 of the 10,532 numeric series in the clinical supplement. Of these 768, 362 have one observation. National reports and compilations may cover the same events. These are descriptive overlays. Each dot retains the value and point index of its study figure.
 

@@ -30,11 +30,13 @@ def reported_observations(db, studies):
     with (HERE.parent / "schema/clinical_additions.jsonl").open() as f:
         for entry in map(json.loads, f):
             sid = entry["series_id"]
-            if sid in additions and entry["points"]:
+            if (sid in additions or sid.startswith("page_")) and entry["points"]:
                 report = series[sid]
                 if entry["points"] != report["values"] or entry["title"] != report["title"]:
                     raise ValueError(f"Rebuild the atlas before displaying {sid}")
                 report["reading"] = entry["verification"]
+                if sid.startswith("page_") and entry["display"] == "list":
+                    report["readoutReason"] = entry["comparison"]
     return sorted(series.values(), key=lambda r: (not r["plot"], r["source"], r["title"]))
 
 
@@ -68,16 +70,24 @@ def validate(report, panel, positions):
 
 
 def attach_reports(reports, panels, owners, members):
-    reports = {r["id"]: r for r in reports if r["values"]}
+    numeric = [r for r in reports if r["values"]]
+    reports = {r["id"]: r for r in numeric}
+    if len(reports) != len(numeric):
+        raise ValueError("Duplicate numeric report IDs")
     labels = {}
     with REGISTER.open() as f:
         for row in csv.DictReader(f):
-            r = reports.pop(row["series_id"])
+            sid = row["series_id"]
+            if sid not in reports:
+                raise ValueError(f"Unknown or duplicate comparison review for {sid}")
+            r = reports.pop(sid)
             key = row["panel"]
-            if r["source"] != row["source_id"] or not row["rationale"].strip():
+            reason = row["rationale"].strip()
+            if (r["source"] != row["source_id"] or not reason
+                    or re.search(r"\b(?:unreviewed|not (?:been )?reviewed|awaiting review|TBD|TODO)\b", reason, re.I)):
                 raise ValueError(f"Invalid comparison review for {r['id']}")
             if not key:
-                if row["positions"] or row["check"]:
+                if row["positions"] or row["check"] or row["cohort"]:
                     raise ValueError(f"Unexpected placement for {r['id']}")
                 continue
             panel = panels[key]
@@ -99,4 +109,4 @@ def attach_reports(reports, panels, owners, members):
             for r in rows:
                 r["cloud"]["label"] = title + " · " + ", ".join(label for label, _ in r["values"])
     if reports:
-        raise ValueError("Missing comparison review")
+        raise ValueError(f"Missing comparison review for {len(reports)} reports including {next(iter(reports))}")

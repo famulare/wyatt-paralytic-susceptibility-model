@@ -8,6 +8,10 @@ from pathlib import Path
 
 import case_views
 import clinical_figures
+import source_comparisons
+import contrast_reports
+from readout_coverage import classify
+from original_plans import compile_plans
 from catalog import compile_catalog
 from graphics import write_inventory
 
@@ -423,7 +427,7 @@ def ratios(db):
                 yield point
 
 
-def extract(db, inventory=False):
+def extract(db, inventory=False, *, audit=None):
     db.row_factory = sqlite3.Row
     points = []
     for table, key in [("human_clinical_rates", "obs_id"), ("human_serology", "sero_id")]:
@@ -491,9 +495,14 @@ def extract(db, inventory=False):
         assert {p["source"] for p in rows} <= {p["source_id"] for p in pubs}
         studies[slug] = {"info": info, "pubs": pubs}
     data = {"studies": studies, "points": points}
-    counts = compile_catalog(db, data)
+    counts = compile_catalog(db, data, audit=audit)
+    for report in data["reports"]:
+        report["plot"] = classify(report)[0]
     clinical_figures.compile_views(db, data)
     case_views.compile_views(db, data)
+    compile_plans(db, data)
+    source_comparisons.compile_views(data)
+    contrast_reports.compile_views(db, data)
     if inventory:
         write_inventory(counts, data, ROOT / "inventory")
     return data

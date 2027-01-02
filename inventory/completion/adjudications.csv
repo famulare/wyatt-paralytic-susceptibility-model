@@ -1,0 +1,165 @@
+batch,row,decision,reason
+b000_129,34,corrected,brgl52_k4 now describes transport to hospital. The letter does not establish admission.
+b000_129,37,present,The five-day town count is already recorded. The district statement is explicitly tentative.
+b000_129,46,outside,Abdominal emergency unrelated to the polio cohort.
+b000_129,47,outside,Abdominal surgery unrelated to the polio cohort.
+b000_129,-1,context,Admission in the letter concerns the already identified brgl52_k2 case. No new count.
+b000_129,-2,context,Subjective relief without a quantitative measure.
+b000_129,-3,corrected,brgl52_k6 now lists three weeks of weakness and the associated symptoms without imposing an order.
+b002,18,secondary,The earlier quoted report says just under ten days. Reject the first translation of five days.
+b002,21,present,Both dates preserved in district and narrative records. No preferred date selected.
+b002,63,present,Same discrepancy as row 21 preserved at both source locators.
+b002,-1,secondary,Retrospective recollection without additional quantified outcomes.
+b002,-2,secondary,Qualitative comparison citing another district without a number.
+b002,-3,context,No quantitative clustering measure reported.
+b002,-4,context,Qualitative severity description only.
+b002,-5,context,No additional case count in the description of linkage.
+b004,8,outside,2007 survey p. 2 Table 1 concerns sample coverage by migration status. No clinical cases are reported there.
+b004,27,outside,1986 survey p. 4 regional results and p. 5 Table 2c differ on the Münster age band for a nonclinical measure.
+b004,29,outside,1986 survey p. 4 trainee paragraph and p. 6 Table 4 concern a nonclinical comparison. The table reference does not affect clinical observations.
+b004,32,outside,1986 survey p. 5 discussion and Table 2c concern Hamburg survey groups without clinical outcomes.
+b004,39,outside,1986 survey p. 7 Figure 1 shows nonclinical bars requiring digitization for heights. The separate p. 6 Table 3 values are printed.
+b004,49,outside,Marburg part 1 p. 2 Results describes analysis groups. The size discrepancy does not concern the symptomatic series.
+b004,51,outside,Marburg part 1 p. 2 group 1 paragraph reports no clinical endpoint for the disputed percentage.
+b004,52,outside,Marburg part 1 p. 2 group 2 baseline paragraph and p. 5 Table 2 differ on nonclinical classifications.
+b004,53,outside,Marburg part 1 p. 3 group 2 continuation gives no clinical outcome for the disputed percentages.
+b004,54,outside,Marburg part 1 p. 3 Figure 2 caption and p. 5 Table 2 give different age limits without identifying a symptomatic cohort.
+b004,57,outside,Marburg part 1 p. 3 group 3 paragraph reports nonclinical percentages only.
+b004,60,outside,Marburg part 1 p. 3 lower right and p. 4 Table 1 row 11 concern baseline status. Neither establishes symptomatic polio for the disputed entries.
+b004,71,accept,Marburg part 1 p. 6 upper right gives ages 1–38 years for 15 symptomatic recipients and 2–59 for seven contacts. Preserve the recipient range separately from Table 4 row 2 (1¼ years).
+b004,73,correction,Marburg part 1 p. 6 Table 4 row 13 reports meningismus at 13½ years on day 10. The meningitis code overstates the finding. Onset days agree and the supplement covers fever in rows 1–2.
+b004,74,correction,"Marburg part 1 p. 7 Table 5 row 2 reports pregnancy and paralysis of both legs, row 4 left arm and leg pareses without a 60-day assessment, and row 5 meningismus alone. Keep ages 33, 6 and 4½ in rows 1, 4 and 5 alongside Hamburg’s 32, 7 and 4."
+b004,78,open,"Marburg part 1 p. 8 Table 8 lists clinical descriptions by city and month for Marburg, Berlin and Passau. No matching multi-city setting or literal patient counts are supplied."
+b004,127,correction,"Hamburg p. 5 Table 13 row 3 gives residual left leg paresis without a 60-day interval. Rows 4, 5 and 10 are healthy despite illness codes. Row 8 says meningismus. Retain ages 32 and 7 alongside Marburg’s 33 and 6."
+b004,128,correction,"Hamburg p. 5 Table 14 row 2 gives meningismus at age 4, distinct from meningitis in rows 8–9. Retain Marburg’s 4½ separately. Row 6 confirms paraparesis during pregnancy."
+b004,139,conflict_recorded,"Historical review p. 2 right column gives 139 vaccinated and 12 unvaccinated. Hamburg pp. 1–2, opening cohort description and Table 3, give 139 total, 127 vaccinated and 12 unvaccinated. Both readings appear in disc_wb60_m_elis_139_vs_127."
+b004,-1,correction,Marburg part 1 p. 6 Table 4 gives no recipient death count or survival assessment. Both the full series and early subset have unsupported zeros for deaths.
+b004,-2,context,Marburg part 1 p. 6 Table 4 row 7 confirms left arm and leg pareses on day 35. The additional diagnosis is attributed to a separate report unavailable here.
+b004,-3,correction,Marburg part 1 p. 7 Table 5 row 3 gives neck stiffness and pareses about 49 days after the campaign. Only Hamburg p. 5 Table 14 row 1 describes transient paresis.
+b004,-4,correction,Marburg part 1 p. 7 Table 5 row 7 prints approximately four months after the campaign. Retain months and remove the unsupported day conversion.
+b004,-5,open,Hamburg p. 5 Table 13 rows 7 and 9 report peroneal palsy and right leg paresis. Both are marked unvaccinated. Contact exposure remains unverified for each.
+b004,-6,correction,Historical review p. 2 right column reports no observed vaccine poliomyelitis in the trial. It gives neither a paralytic subtype nor a separate outcome for the 139 described as vaccinated.
+b005,1,context,"1962 report p. 142, opening paragraph. The 54% for young children and 62.9% for schoolchildren describe vaccination uptake, already listed in the 1961 supplement at p. 1085."
+b005,9,conflict_recorded,"1962 report p. 144, opening age paragraph, prints 4.75 years before the campaign. Page 147 prints 4.7 years. Both readings are in source_discrepancies."
+b005,10,correction,"1962 report p. 144, before Table 1, gives no West Berlin polio notifications through week 13 of 1961. Shorten the January–April claim in ascertainment_note. Page 150, summary 1, follows mild paralysis among vaccinees to mid-April."
+b005,12,open,"1962 report p. 144, last line, gives five Hamburg cases reported through week 24 of 1960. No Hamburg setting exists."
+b005,22,conflict_recorded,"1962 report p. 147, mean age paragraph, gives 4.7 years before vaccination versus 4.75 on p. 144. Both are logged. The means of 11.3 years and 12.6 days are in wb60_r_wk21_24_vac_d4_23.extra."
+b005,29,outside,"1962 report p. 149, paragraph preceding the mumps example. Days 5 through 20 refer to other infections. This passage supplies no separate polio onset range."
+b005,40,context,"1961 report p. 1084, lower left. The 1959 Berlin three-dose uptake concerns the 1941, 1950, 1952 and 1957 birth cohorts. It is vaccination history, distinct from the earlier two-dose comparison."
+b005,61,open,"1961 report p. 1087, below Fig. 2. By mid-November 1960 there were 3594 illnesses, including 2749 with paralysis and 217 deaths. No setting covers the broader reporting area shown in Fig. 2."
+b005,62,accept,"1961 report p. 1087, unnumbered table below Fig. 2. Accept the printed Berlin January–October counts. The Federal Republic row remains open for lack of a matching setting."
+b005,71,outside,"1998 bulletin p. 1, opening Storkow paragraph. The hospitalizations belong to a gastrointestinal outbreak unrelated to polio."
+b005,72,outside,"1998 bulletin p. 1, Storkow absenteeism revision. Both estimates and the investigated group concern the gastrointestinal outbreak."
+b005,73,outside,"1998 bulletin p. 1, Storkow case and lunch paragraphs. The illness and exposure counts concern salmonellosis."
+b005,75,outside,"1998 bulletin p. 2, Christmas household account, opening paragraph. The household illnesses concern botulism."
+b005,76,outside,"1998 bulletin p. 2, Christmas household account, respiratory course. The paralysis is described in the botulism report."
+b005,77,outside,"1998 bulletin p. 2, household follow-up and discharge paragraph. Both descriptions concern the botulism episode."
+b005,162,correction,"1958 report PDF p. 4, age paragraph. Correct prior_immunity_context to predominantly under 4 years among unvaccinated contacts and 5 or older among vaccinated contacts. Table I groups ages 0–4 and supplies no separate under-4 count."
+b005,-1,correction,"1962 report p. 142, opening paragraph. Code the 54 West Berlin notifications in 1960 as clinically confirmed poliomyelitis. The annual tally does not specify paralysis for all cases."
+b005,-2,correction,"1961 report p. 1087, lower left, post-campaign paragraph. The 55 West Berlin illnesses through early November have unspecified paralysis status. Remove the all-paralytic classification."
+b005,-3,correction,"1961 report p. 1087, lower left continuing at upper right. Eleven vaccinated children had no neurological or muscular deficits at early September review. Four is only a derived upper bound. Neither residual paralysis in four children nor a fixed 60-day assessment is reported."
+b005,-4,context,"1962 report p. 143, below Fig. 2. The authors describe the 1956–59 West Berlin mean of 0.61 per 10000 as roughly triple the 1960 rate of 0.22 per 10000. Both rates are recorded."
+b001_1,5,outside,"p. 5, introduction. The 1924–33 mortality figures combine acute infections including pneumonia, with no polio breakdown."
+b001_1,44,outside,"p. 12, final paragraph. The 213 residents form the Holsteinsborg respiratory catarrh series."
+b001_1,46,conflict_recorded,"pp. 13–14, Fig. 1 narrative and house 1. Catarrh prose gives 15 hours. The table prints 18 September at 14:00 and 19 September at 06:00, with no elapsed value."
+b001_1,48,outside,"p. 13, below Fig. 1. Throat symptoms and watery nasal discharge describe respiratory catarrh."
+b001_1,49,conflict_recorded,"p. 14, first symptoms table, house 1. Catarrh entries give 18 September at 14:00 and 19 September at 06:00. Page 13 says 15 hours. Both readings stand."
+b001_1,50,outside,"p. 15, opening lines. Hoarseness and cough continue the Holsteinsborg catarrh history."
+b001_1,51,outside,"p. 15, northward journey paragraph. Cough and early catarrhal sore throat belong to the respiratory account."
+b001_1,52,outside,"p. 15, paragraph on 195 remaining residents. The September counts track respiratory catarrh."
+b001_1,54,outside,"p. 15, note 1. The 1862 Sukkertoppen deaths accompany a respiratory outbreak."
+b001_1,62,outside,"p. 17, Umanak 1913 quotation. The duration and pneumonia deaths concern respiratory catarrh."
+b001_1,66,outside,"p. 18, February 1934 quotation. The Jakobshavn winter outbreak is classified as respiratory catarrh."
+b001_1,67,outside,Unrelated illness in the bound volume. "p. 18, recurrence paragraph. Two or three respiratory epidemics affected the same area from spring to autumn. Individual attacks were not counted. About six weeks was a quoted estimate."
+b001_1,68,outside,"p. 18, Julianehaab 1886 quotation. Mortality and chest complications concern respiratory catarrh."
+b001_1,72,outside,"p. 19, settlement table continuing p. 18. Residents and deaths refer to the 1886 respiratory epidemic."
+b001_1,73,outside,"p. 19, morbidity paragraph below table. Nearly universal illness refers to local respiratory catarrh outbreaks."
+b001_1,77,outside,"pp. 19–20, 1876 quotation. Fever, side pain and breathlessness describe the pulmonary illness."
+b001_1,79,outside,"p. 20, Umanak 1919 calendar-year paragraph and monthly row. Deaths cover all causes."
+b001_1,80,outside,"p. 20, final paragraph. The 54 deaths from August onward concern respiratory illness."
+b001_1,83,outside,"p. 21, above municipal table. The rate describes acute respiratory mortality in 1919."
+b001_1,84,outside,"p. 21, municipal table. The January populations accompany acute respiratory deaths in 1919."
+b001_1,85,outside,"p. 21, Ikerasak paragraph below table. Ages and dates concern deaths from acute respiratory infection."
+b001_1,89,outside,"p. 22, upper table. Monthly mortality excludes epidemic deaths other than respiratory catarrh."
+b001_1,90,outside,"pp. 22–23, text spanning lower table. The 213 deaths are from all causes in Umanak residents over five."
+b001_1,91,outside,"p. 22, lower table. The columns describe all deaths and deaths among pulmonary tuberculosis patients."
+b001_1,93,outside,"p. 23, opening paragraph. The 78 deaths occurred among patients with known pulmonary tuberculosis."
+b001_1,95,outside,"p. 23, Holsteinsborg paragraph. The European residents had respiratory catarrh in September 1902."
+b001_1,96,outside,"p. 23, East Greenland reports. Annual colds and recurrent respiratory outbreaks are distinct from the 1925 Angmagssalik illness."
+b001_1,100,outside,"pp. 23–24, Scoresbysund quotation. The two to three days describe mild colds."
+b001_1,111,outside,"p. 26, historical discussion. The summer 1889 case fatality estimate concerns suspected influenza."
+b001_1,112,outside,"p. 26, opening of Julianehaab 1916 quotation. Annual district mortality and illness coverage accompany influenza."
+b001_1,113,outside,"p. 26, Nanortalik paragraph. Illness in the two travellers belongs to the influenza account."
+b001_1,114,outside,"p. 26, age and prognosis paragraph. Survival and time in bed describe 1916 influenza."
+b001_1,115,outside,"pp. 26–27, Julianehaab quotation across page break. The 23 settlement deaths include influenza patients from elsewhere."
+b001_1,117,outside,"p. 27, opening lines. Settlement and district deaths are reported for influenza."
+b001_1,118,outside,"p. 27, fever and bronchial symptoms paragraph. These complications occurred during Julianehaab influenza."
+b001_1,119,outside,"p. 27, duration paragraph. Fatal courses and prolonged illness refer to the 1916 influenza outbreak."
+b001_1,120,outside,"p. 27, final Julianehaab paragraph. Death dates and unaffected June arrivals concern influenza."
+b001_1,121,outside,"p. 27, opening of Egedesminde report. The June 1919 illness is explicitly influenza."
+b001_1,122,outside,"pp. 27–28, Tunungassoq passage. The settlement chronology concerns 1919 influenza."
+b001_1,124,outside,"p. 28, colony morbidity paragraph. The two women were spared during Egedesminde influenza."
+b001_1,125,conflict_recorded,"p. 28, Egedesminde influenza mortality paragraph and note 1. The text estimates about 2% (about 40 of 2000). The note reports 31 deaths. No reconciliation is given."
+b001_1,126,outside,"p. 28, temperature and acute illness paragraph. The estimated six to eight days concern influenza."
+b001_1,127,outside,"p. 28, pneumonia paragraph. The three pseudolobar cases were influenza complications."
+b001_1,129,outside,"p. 28, last body paragraph. The two renal illnesses appear in the Egedesminde influenza report."
+b001_1,130,conflict_recorded,"p. 28, note 1. The influenza report places 16 of 31 deaths among older people. The body estimates about 40 deaths among 2000. The totals remain separate."
+b001_1,131,outside,"p. 29, opening lines continuing p. 28. Both renal cases are timed relative to influenza."
+b001_1,134,outside,"p. 29, 1934 West Greenland paragraph. The complication figures and Narssalik pneumonia deaths concern influenza."
+b001_1,135,outside,"p. 29, winter and early summer 1935 paragraphs. Pneumonia deaths and empyema cases concern influenza."
+b001_1,136,outside,"pp. 29–30, sentence across page break. About half of the 1935 influenza patients had ear symptoms."
+b001_1,139,outside,"p. 30, opening paragraph. Ear symptoms and estimated West Greenland deaths concern 1935 influenza."
+b001_1,140,outside,"p. 30, July paragraph. Godthaab, Ikamiut and Narssaq figures illustrate the 1935 influenza wave."
+b001_1,143,outside,"p. 30, pneumonia paragraph after July 1936 recurrence. The clinical course concerns influenza complications."
+b001_1,145,outside,"p. 31, opening paragraph. The text explicitly places headache and meningitis in the 1936 influenza epidemic."
+b001_1,147,outside,"p. 31, 1936 mortality paragraph. Deaths and Jakobshavn illness coverage concern influenza and its complications."
+b001_1,148,outside,"pp. 31–32, three-year summary. The annual mortality rate is for influenza."
+b001_1,149,outside,"p. 31, reported deaths table. The heading specifies West Greenland influenza in 1934–36."
+b001_1,150,outside,"p. 32, age table introduction. The 545 deaths with age information come from the preceding influenza series."
+b001_1,151,outside,"p. 32, age table. The observed deaths column explicitly identifies influenza."
+b001_1,152,outside,"p. 32, paragraph below age table. The adult sex breakdown and age comparisons concern influenza deaths."
+b001_1,153,outside,"p. 32, note 1. The 1881 deaths are attributed to “Sting” with influenza queried. No polio attribution is given."
+b001_1,-1,outside,"p. 9, annual reports before the 1879 quotation. The mild outbreaks were seasonal colds."
+b001_1,-2,outside,"p. 11, quotation on newcomers. Illness and complications refer to epidemic respiratory catarrh."
+b001_1,-3,outside,"p. 23, sentence after European resident counts. Later illnesses occurred during similar catarrhal epidemics."
+b001_1,-4,outside,"pp. 27–28, Tunungassoq continuation. The returning residents developed illness in the 1919 influenza outbreak."
+b001_1,-5,outside,"p. 32, opening paragraph. Upernavik appeared largely spared from influenza or possibly only from certain complications."
+b001_33,8,outside,"p. 34, Influenza résumé. The general 1–5% mortality range does not describe the 1925 Angmagssalik polio outbreak."
+b001_33,11,conflict_recorded,"p. 35, note 2. Godthaab pertussis arrival is dated October 1849, while the author infers autumn 1848 deaths from a May 1849 account."
+b001_33,13,conflict_recorded,"p. 36, pertussis chronology, 1924–26 row. Population 12850 differs from 12851 in the p. 43 register. Both print 256 deaths."
+b001_33,22,outside,Unrelated illness in the bound volume. "p. 38, Egedesminde and note 2. “Kun enkelte” means only a few survived. The 43 live births in 1912 and 37 infant deaths through early February 1913 cover different groups."
+b001_33,24,outside,Unrelated illness in the bound volume. "p. 39, upper pertussis table. Holsteinsborg January–February 1913 and Egedesminde October 1912 contain dots. No literal zeros are printed there."
+b001_33,25,outside,"p. 39, paragraph between tables. The sex distribution and first-year share describe registered pertussis deaths."
+b001_33,26,outside,"p. 39, lower table. The five annual age bands cover Holsteinsborg and Egedesminde pertussis deaths."
+b001_33,27,outside,"p. 39, below age table. The author attributes at least 55 of 60 reported deaths to pertussis."
+b001_33,30,conflict_recorded,"p. 40, Sukkertoppen pertussis report gives 26 deaths. The p. 43 register gives 24, including 2 in November. October 1 concerns new cases."
+b001_33,31,conflict_recorded,"p. 40, Godthaab pertussis report gives 18 child deaths. The p. 43 Godthaab register row gives 21."
+b001_33,32,outside,Unrelated illness in the bound volume. "p. 40, Frederikshaab pertussis report. The printed line reads “over 5 Aar” (over 5 years). The report gives 11 deaths and the p. 43 register gives 13."
+b001_33,44,conflict_recorded,"p. 43, pertussis register total population 12851 differs from p. 36 chronology 12850. The Jakobshavn and Christianshaab row prints 0 for May 1925."
+b001_33,45,outside,"p. 44, opening paragraph. The counts of boys and girls refer to the 1924–26 pertussis deaths."
+b001_33,46,outside,Unrelated illness in the bound volume. "p. 44, pertussis age table. Frederikshaab ages 3–5, Godthaab 3–4, Sukkertoppen 2–5, Egedesminde 4–5 and Jakobshavn 3–4 show dots, not printed zeros."
+b001_33,47,outside,"p. 44, paragraph below age table. The half-year breakdown covers pertussis deaths with age in months known."
+b001_33,48,outside,"p. 44, birth estimate paragraph. The author estimates infant pertussis mortality from annual births and expected deaths."
+b001_33,49,outside,"p. 44, final paragraph. The epidemic and annual mortality rates concern pertussis."
+b001_33,50,outside,"p. 45, opening continuation. The 1926 Greenland rate and Danish annual rates concern pertussis."
+b001_33,56,outside,"p. 46, district duration paragraph. The usual peak within 2 to 3 months concerns pertussis."
+b001_33,59,outside,"p. 47, Fig. 2 caption. The infant had bronchopneumonia and died the following day. The caption gives no polio diagnosis."
+b001_33,62,conflict_recorded,"p. 48, Angmagssalik 1914–15. The lay account calls the illness pertussis. The register attributes the 25 adult deaths to pneumonia during a cold epidemic."
+b001_33,63,outside,"p. 48, pertussis résumé. The approximate epidemic frequency, mortality and infant share concern whooping cough."
+b001_33,68,outside,Unrelated illness in the bound volume. "p. 50, Godthaab 1902. “I Barselseng” places pneumonia onset in the puerperium. Bilateral disease is unspecified. The woman with empyema recovered."
+b001_33,70,outside,"p. 50, Umanak 1905. Collapse and death on illness day 5–6 describe isolated pneumonia."
+b001_33,76,outside,"p. 51, Umanak paragraph beginning in 1917. The author recalls three or four occurrences of lobar pneumonia with typhoid."
+b001_33,78,outside,"p. 52, West Greenland 1924–33 mortality paragraph. The reported deaths and adjusted rates concern pneumonia."
+b001_33,101,outside,"p. 58, 1942 assessment. The two probable epidemics concern diphtheria."
+b001_33,102,outside,"p. 58, final case narrative. The shipboard illness is discussed as diphtheria."
+b001_33,103,outside,"p. 59, opening continuation. The throat findings and clinical course belong to the shipboard diphtheria account."
+b001_33,110,outside,Unrelated illness in the bound volume. "p. 60, closing résumé. Sporadic diphtheria was unknown in Greenland. Only a couple of presumed epidemics were recognized."
+b001_33,114,outside,Unrelated illness in the bound volume. "p. 61, Julianehaab 1927. Throat inflammation was most severe in one Danish patient. The report gives no Danish majority."
+b001_33,123,outside,Unrelated illness in the bound volume. "p. 63, North Greenland 1866. The July–September account describes widespread, harmless throat inflammation with few seeking care. It specifies neither fever nor persistence."
+b001_33,-1,outside,"p. 37, Julianehaab 1898. Incomplete attacks and apparent pauses in breathing occur in the pertussis account."
+b001_33,-2,outside,"p. 37, Holsteinsborg report. Frequent nosebleeds and less prominent vomiting describe pertussis."
+b001_33,-3,outside,"p. 39, final Sukkertoppen paragraph. Whooping, nosebleeds and tongue ulcers describe pertussis."
+b001_33,-4,context,"p. 38, Egedesminde pertussis narrative gives early March and note 2 gives early February 1913 for the epidemic end. Whether the endpoints coincide is unclear."
+b001_33,-5,outside,"p. 59, below table. Prior absence of diphtheria at Kap Farvel was assumed. No observed zero is supplied."
+b001_33,-6,outside,"p. 62, eastern Greenland account. Frequent throat inflammation among Europeans around annual ship visits was reported secondhand."
+b001_33,-7,outside,"p. 64, middle-ear inflammation paragraph. Recovery and occasional residual hearing impairment concern otitis media."

@@ -2,12 +2,19 @@
 // original cumulative readings. No layer count is reconstructed from them.
 function clinicalFigures(k, view) {
   const help = {
+    points: "Select a group to see its readings.",
+    week: "Each dot represents one case.",
+    byType: "Each dot shows one type at the same age.",
+    fractions: "Select a group for the original counts.",
+    paired: "Circle area shows the tally at each pair of titers. Both axes use log₂ spacing.",
+    strip: "One dot per patient in each column. Horizontal spread separates overlapping readings.",
+    thresholds: "Each dot shows a cumulative percentage.",
     stack: "Tops include lower layers. Select a bar to see its boundaries.",
     curve: "Select a point for the digitized value.",
-    tally: "Each square represents one case.",
+    tally: view.unit === "Children" ? "Each square represents one child." : "Each square represents one case.",
     symbols: "Each dot represents one case.",
   };
-  const provenance = view.approximate ? "Approximate heights" : "Digitized counts";
+  const provenance = view.mode === "fractions" ? "Calculated percentages" : view.approximate ? "Approximate heights" : "Source values";
   const pub = papers[view.source], name = pub.authors_year;
   const citation = name.length > 48 && name.includes(",")
     ? name.split(",")[0] + " et al. (" + pub.year + ")" : name;
@@ -22,8 +29,12 @@ customElements.define("clinical-marks", class extends HTMLElement {
     const view = data.clinicalFigures[this.dataset.study].find(v => v.id === this.dataset.view);
     const {columns, series, mode} = view;
     const isCurve = mode === "curve", isStack = mode === "stack", symbols = mode === "symbols";
+    const points = ["points","byType","week"].includes(mode);
+    const fractions = mode === "fractions";
+    const paired = mode === "paired", strip = mode === "strip", thresholds = mode === "thresholds";
+    const titer = x => x === 2 ? "&lt;4" : x === 8192 ? "≥8192" : x;
     const parts = isStack && columns.some(([, , marks]) => marks.some(m => m[2] != null));
-    const color = j => `var(--series-${j + 1})`;
+    const color = j => `var(--series-${j + 1}, #545454)`;
     const legend = series.map((label, i) =>
       `<button type="button" data-layer="${i}" style="--study:${color(i)}" aria-pressed="false">${esc(label)}</button>`
     ).join("");
@@ -31,37 +42,60 @@ customElements.define("clinical-marks", class extends HTMLElement {
       <svg style="display:block;width:100%;height:230px;cursor:crosshair;font-size:12px" role="slider" aria-label="${esc(view.x)}"
         tabindex="0" aria-valuemin="1" aria-valuemax="${columns.length}"></svg>
       <div class="plotX">${esc(view.x)}</div>
-      ${series.length > 1 ? `<div class="studyKey">${legend}</div>` : ""}
+      ${series.length > 1 && !strip ? `<div class="studyKey">${legend}</div>` : ""}
       <div class="readout" style="margin:8px 0;font-size:14px">
         <button type="button" aria-label="Previous reading" data-step="-1">−</button>
-        <div aria-live="polite"></div>
+        <div aria-live="polite" style="max-height:11em;overflow:auto;${strip ? "flex:1" : ""}"></div>
         <button type="button" aria-label="Next reading" data-step="1">+</button>
       </div>`;
     const svg = this.querySelector("svg"), text = this.querySelector("[aria-live]");
     const layers = this.querySelectorAll("[data-layer]"), steps = this.querySelectorAll("[data-step]");
     // Keep true horizontal distances for time series (including missing dates).
-    const xs = columns.map(([x]) => x);
+    const xs = columns.map(([x]) => paired ? Math.log2(x) : x);
     const max = Math.max(...columns.map(([, , marks]) =>
       symbols ? marks.length : Math.max(...marks.map(m => m[1]))
     ));
     const rough = Math.max(max / 4, 1), power = 10 ** Math.floor(Math.log10(rough));
-    const step = [1, 2, 2.5, 5, 10].find(n => n * power >= rough && (isCurve || Number.isInteger(n * power))) * power;
-    const ceiling = Math.ceil(max / step) * step;
-    const y = v => 200 - 187 * v / ceiling;
+    const step = fractions ? 25 : [1, 2, 2.5, 5, 10].find(n => n * power >= rough && (isCurve || Number.isInteger(n * power))) * power;
+    const ceiling = fractions ? 100 : Math.max(1, Math.ceil(max / step)) * step;
+    const y = v => 200 - 187 * (paired ? (Math.log2(v)-1)/12 : v / ceiling);
+    const matches = data.sourceComparisons.filter(p => p.study === this.dataset.study && p.view === view.id);
+    const suffix = location.hash.split("/");
     let active = 0, highlight = -1, centers;
+    if (suffix[3] === view.id && Number.isInteger(+suffix[4])) {
+      active = Math.max(0, Math.min(columns.length - 1, Number(suffix[4]) - 1));
+      if (matches.some(p => p.layer === Number(suffix[5]))) highlight = Number(suffix[5]);
+      for (const b of layers) b.setAttribute("aria-pressed", Number(b.dataset.layer) === highlight);
+    }
+    const links = document.createElement("div");
+    if (matches.length) {
+      links.className = "links";
+      this.append(links);
+    }
     function read(i) {
       active = Math.min(columns.length - 1, Math.max(0, i));
+      if (matches.length) links.innerHTML = matches.filter(p => p.columns.includes(active)).map(p =>
+        `<a href="${cloudLink(p, p.columns.indexOf(active))}">Compare ${esc(series[p.layer])} →</a>`
+      ).join("");
       const [, label, marks] = columns[active];
       const rows = symbols
         ? [...new Set(marks.map(m => m[0]))].map(j => [j, marks.filter(m => m[0] === j).length])
-        : marks;
+        : marks.slice();
+      if (thresholds || points) rows.sort((a,b) => a[0]-b[0]);
+      if (paired || strip) rows.sort((a,b) => a[1] - b[1]);
       const values = rows.map(([j, value, part]) => {
+        if (paired) return `<span>${titer(value)}</span><span>${part}</span>`;
+        if (strip) return `<span>${value}</span>`;
         const swatch = `<i class="readSwatch" style="--study:${color(j)}"></i>`;
-        const name = series.length === 1 ? "" : esc(series[j]);
+        const name = series.length === 1 && !fractions ? "" : esc(series[j]);
+        if (fractions) return `<span>${swatch}${name}</span><span>${part.join("/")}</span>`;
         return `<span>${swatch}${name}</span>${parts ? `<span>${part ?? "—"}</span>` : ""}<span>${value}</span>`;
       });
-      const heads = `<b>${esc(label)}</b>${parts ? "<b>Layer</b>" : ""}<b>${isStack ? "Top" : esc(view.unit)}</b>`;
-      text.innerHTML = `<div style="display:grid;grid-template-columns:1fr ${parts ? "auto " : ""}auto;gap:2px 12px;text-align:left;padding:6px 0">${heads}${values.join("")}</div>`;
+      const heads = paired
+        ? `<b>Before ${esc(label)} · After</b><b>Tally</b>`
+        : strip ? `<b style="grid-column:1/-1">${esc(label)} · ${marks.length} readings</b>` : `<b>${esc(label)}</b>${parts ? "<b>Layer</b>" : ""}<b>${fractions ? "n/N" : isStack ? "Top" : thresholds ? "Percent" : view.unit.length > 20 ? "Value" : esc(view.unit)}</b>`;
+      text.innerHTML = `<div style="display:grid;grid-template-columns:${strip ? "repeat(auto-fit,minmax(55px,1fr))" : parts ? "1fr auto auto" : "1fr auto"};gap:2px 12px;text-align:left;padding:6px 0">${heads}${values.join("")}</div>`;
+      text.scrollTop = 0;
       svg.setAttribute("aria-valuenow", active + 1);
       svg.setAttribute("aria-valuetext", text.innerText);
       svg.querySelector(".guide").setAttribute("transform", `translate(${centers[active]},0)`);
@@ -72,18 +106,28 @@ customElements.define("clinical-marks", class extends HTMLElement {
     const draw = () => {
       const w = svg.clientWidth;
       if (!w) return;
-      const left = 40, right = w - 18, span = xs.at(-1) - xs[0];
+      const left = paired ? 50 : 40, right = w - (paired ? 26 : 18), span = paired ? 12 : xs.at(-1) - xs[0];
       const gap = (right - left) / (span + 1);
       const width = Math.min(gap * .76, 52);
-      centers = xs.map(x => left + gap * (x - xs[0] + .5));
+      centers = xs.map(x => left + gap * (x - (paired ? 1 : xs[0]) + .5));
       let body = "";
-      for (let n = 0; n <= ceiling; n += step) {
+      const ticks = paired ? [2,4,8,16,32,128,512,2048,8192]
+        : Array.from({length: Math.round(ceiling / step) + 1}, (_, i) => i * step);
+      for (const n of ticks) {
+        const label = paired ? titer(n) : n >= 1e6 ? (n/1e6)+"M" : n >= 1e3 ? (n/1e3)+"k" : n;
         body += `<path d="M${left},${y(n)}H${right}" stroke="var(--grid)"/>
-          <text x="${left-6}" y="${y(n)+4}" fill="var(--muted)" text-anchor="end">${n}</text>`;
+          <text x="${left-6}" y="${y(n)+4}" fill="var(--muted)" text-anchor="end">${label}</text>`;
       }
       const tick = (x, label) =>
         `<text x="${x}" y="220" text-anchor="middle" fill="var(--muted)">${esc(label)}</text>`;
-      if (isCurve) {
+      if (paired) {
+        for (const v of w < 520 ? [2,8,32,128,512,2048,8192] : ticks)
+          body += tick(left + gap * (Math.log2(v) - .5), v === 2 ? "<4" : titer(v));
+      } else if (mode === "week") {
+        columns.forEach(([, label], i) => {
+          body += `<text x="${centers[i]}" y="${i%2 ? 228 : 214}" text-anchor="middle" fill="var(--muted)">${esc(label)}</text>`;
+        });
+      } else if (isCurve) {
         for (let year = Math.ceil(xs[0]); year <= xs.at(-1); year += w < 500 ? 2 : 1)
           body += tick(centers[0] + (year - xs[0]) * gap, year);
       } else {
@@ -102,9 +146,18 @@ customElements.define("clinical-marks", class extends HTMLElement {
         // Paint from the highest cumulative top down, keeping the original
         // height of each rectangle even where consecutive boundaries coincide.
         const ordered = isStack ? marks.slice().sort((a,b) => b[1] - a[1]) : marks;
-        ordered.forEach(([j, v], row) => {
+        const rows = new Map();
+        ordered.forEach(([j, v, count], row) => {
           const fill = highlight < 0 || highlight === j ? color(j) : "#dedbd3";
-          if (symbols || isCurve) {
+          if (strip || thresholds || paired || fractions || points) {
+            const band = Math.floor(y(v)/4), n = rows.get(band) || 0;
+            rows.set(band, n + 1);
+            const offset = strip ? (n%2 ? -1 : 1) * Math.min(gap*.4, Math.ceil(n/2)*4)
+              : points ? (row-(ordered.length-1)/2)*Math.min(6,gap/ordered.length)
+              : fractions || thresholds ? (j-(series.length-1)/2)*6 : 0;
+            const radius = paired ? Math.sqrt(count) * 1.1 : strip ? 2 : 3;
+            body += `<circle cx="${x+offset}" cy="${y(v)}" r="${radius}" fill="${strip ? color(0) : fill}" opacity="${strip ? .65 : 1}"/>`;
+          } else if (symbols || isCurve) {
             const radius = symbols ? Math.min(6, gap * .44, 75 / ceiling) : 2;
             body += `<circle cx="${x}" cy="${y(symbols ? row + .5 : v)}" r="${radius}" fill="${fill}"/>`;
           } else if (v === 0) {

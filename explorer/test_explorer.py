@@ -12,6 +12,7 @@ from contextlib import closing
 
 from build import OUT, extract
 from reviewed import REVIEW, coordinates
+from readout_coverage import classify
 from clouds import compatible_cutoff
 
 
@@ -64,6 +65,30 @@ class Prototype(unittest.TestCase):
         self.assertEqual(by_year["hunan93"]["cloud"]["positions"], ["1", "4"])
         self.assertEqual([v[2] for v in by_year["hunan93"]["points"]], [2, 1])
 
+    def test_original_table_reports(self):
+        plans = self.data["originalPlans"]
+        self.assertEqual(len(plans), len({p["id"] for p in plans}))
+        self.assertTrue(all(p["plot"] and len(p["values"]) > 1 for p in plans))
+        for p in plans:
+            self.assertIn(p["source"], self.data["studies"][p["study"]]["links"])
+            self.assertNotIn("NA", [value for _, value in p["values"]])
+        # Printed reciprocal readings, independent of derived response flags.
+        pairs = [p for p in plans if p["source"] == "es_perez_gallardo_1965_campaign"
+                 and p["unit"] == "reciprocal antibody titer"]
+        self.assertEqual(len(pairs), 23)
+        self.assertTrue(all(len(p["values"]) == 6 for p in pairs))
+        patient = next(p for p in pairs if p["locator"] == "p.531 Tabla 3 caso 227")
+        self.assertEqual(patient["values"][2:4], [["PV2 · first serum", "16"],
+                                                 ["PV2 · second serum", "256"]])
+        # Kalwij Table 11 joins 20–29 in 1929, splits it in 1956 and
+        # restricts the two postwar columns to paralytic notifications.
+        ages = {p["locator"]: p for p in plans if p["source"] == "NL_Kalwij1959_UvA_TNO_EpidemNL"}
+        self.assertEqual(ages["PDF 40, Table 11, 1929"]["values"][-2][0], "20-29")
+        last = ages["PDF 40, Table 11, 1956"]
+        self.assertIn("paralytic", last["title"])
+        self.assertEqual([a for a, _ in last["values"]][-3:], ["20-24", "25-29", "30+"])
+        self.assertIn("all notified", ages["PDF 42, Table 13, 1956"]["title"])
+
     def test_clinical_supplement(self):
         reports = self.data["reports"]
         by_id = {r["id"]: r for r in reports}
@@ -71,10 +96,14 @@ class Prototype(unittest.TestCase):
         self.assertTrue(any(r["plot"] for r in reports))
         for r in reports:
             self.assertIn(r["source"], self.data["studies"][r["study"]]["links"])
+            expected, reason = classify(r)
+            self.assertEqual(r["plot"], expected, (r["id"], reason))
             if r["plot"]:
-                self.assertIn(r["unit"], {"count", "percent"})
+                self.assertTrue(r["unit"])
                 self.assertGreater(len(r["values"]), 1)
-                self.assertGreater(max(float(v) for _, v in r["values"]), 0)
+        self.assertTrue(by_id["cr_5e9662cf4507e667_23"]["plot"])  # French departments
+        self.assertTrue(any(r["plot"] and r["unit"] == "count" and
+                            all(float(v) == 0 for _, v in r["values"]) for r in reports))
         with (OUT.parent.parent / "data/clinical_additions.csv").open() as f:
             seen = set()
             for row in csv.DictReader(f):

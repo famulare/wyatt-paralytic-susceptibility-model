@@ -22,6 +22,25 @@ def check(page):
     expect(page.locator(".report").first).to_be_visible()
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
 
+    # Source rates, ambiguous dates, log zeros, signed differences and zero counts.
+    for key, expected in (("cr_5e9662cf4507e667_23", 90), ("cr_02ca8dc86aabf11e_57", 0),
+                          ("cr_6f14838d5cf56cd5_11", 1), ("cr_1ce4be3805adc925_10", 10),
+                          ("cr_1eae6fb583442614_12", 3), ("cr_e4befd11cbe72d23_7", 2)):
+        href, title, n = page.evaluate("""id => {
+            const r = reports.find(r => r.id === id);
+            return [reportLink(r), r.title, r.values.length];
+        }""", key)
+        page.goto(URL + href)
+        expect(page.locator("#reports h3")).to_have_text(title)
+        expect(page.locator("#reports .observations b")).to_have_count(n)
+        expect(page.locator("#reports .rail")).to_have_count(expected)
+        if key in ("cr_6f14838d5cf56cd5_11", "cr_1ce4be3805adc925_10"):
+            expect(page.locator("#reports .plotUnit")).to_contain_text("log2")
+        if key == "cr_1eae6fb583442614_12":
+            x = page.locator("#reports .rail i").evaluate_all("dots => dots.map(d => parseFloat(d.style.left))")
+            assert x[0] > x[1] > x[2]
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
     page.goto(URL + "#source-views")
     expect(page.locator("h1")).to_have_text("Source figures and case records")
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
@@ -183,6 +202,17 @@ def check(page):
             dots.every(c=>+c.getAttribute('cy')>=0 && +c.getAttribute('cy')<=234.001 &&
               +c.getAttribute('cx')>=0 && +c.getAttribute('cx')<=c.ownerSVGElement.clientWidth);
         }""", name), name
+    # A sparse stack layer can skip columns. Follow its original column back.
+    href, layer, column = page.evaluate("""() => {
+      const p = data.sourceComparisons.find(s => s.columns[1] > 1);
+      return [cloudLink(p, 1), p.layer, p.columns[1] + 1];
+    }""")
+    page.goto(URL + href)
+    page.locator(".cloudRead a").tap()
+    expect(page.locator("clinical-marks svg")).to_have_attribute("aria-valuenow", str(column))
+    expect(page.locator(f"clinical-marks [data-layer='{layer}']")).to_have_attribute("aria-pressed", "true")
+    page.locator(f"clinical-marks a[href='{href}']").tap()
+    expect(page).to_have_url(URL + href)
     # A comparison point opens its exact reported row, even in a long study.
     href = page.evaluate("""() => cloudLink(reportRows.find(r => r.p.points.length > 1).p, 1)""")
     page.goto(URL + href)

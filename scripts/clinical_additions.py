@@ -76,18 +76,29 @@ def compile_rows(tables):
             decisions[key] = d
     require(decisions.keys() == inventory.keys(), "ledger coverage")
     added = adjudicated_additions(decisions)
+    completion = INVENTORY.parent / "completion"
+    with (completion / "adjudications.csv").open() as f:
+        accepted = {(r["batch"], int(r["row"])) for r in csv.DictReader(f) if r["decision"] == "accept"}
+    linked = set()
     ids, reviewed, rows = set(), set(), []
     with REGISTER.open() as f:
         for line in f:
             entry = json.loads(line)
             key, sid = entry["lead_id"], entry["series_id"]
-            if sid in added:
+            if sid.startswith("page_"):
+                batch = entry["batch"]
+                require(key == f"{batch}_{entry['items'][0]}" and sid.startswith(f"page_{key}_"), sid)
+                source = entry["source_id"]
+                linked.update((batch, i) for i in entry["items"])
+                require(entry["comparison"].strip(), sid)
+            elif sid in added:
                 require(added.pop(sid) == key, sid)
             else:
                 require(decisions[key]["decision"] in {"accepted", "partial"}
                         and re.fullmatch(f"cr_{key}_[0-9]+", sid), key)
                 reviewed.add(key)
-            source = inventory[key]["source_id"]
+            if not sid.startswith("page_"):
+                source = inventory[key]["source_id"]
             setting = settings[entry["setting_id"]]
             require(source == setting["source_id"] and sid not in ids, sid)
             ids.add(sid)
@@ -114,6 +125,7 @@ def compile_rows(tables):
                 row = (sid, i, key, source, entry["setting_id"], setting["evidence_unit_id"],
                        pdf, entry["locator"], kind, display, entry["title"], unit, label, raw, value)
                 rows.append(dict(zip(FIELDS, row, strict=True)))
+    require(linked == accepted, "page review coverage")
     require(not added, "adjudicated series missing from register")
     require(reviewed == {k for k, d in decisions.items() if d["decision"] in {"accepted", "partial"}},
             "accepted rows")

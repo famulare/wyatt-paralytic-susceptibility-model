@@ -31,7 +31,7 @@ def classify(table, row):
                 break
 
 
-def compile_catalog(db, data):
+def compile_catalog(db, data, *, audit=None):
     studies = data["studies"]
     ids = {p["eu"]: p["study"] for p in data["points"]}
     papers = {
@@ -136,4 +136,4 @@ def compile_catalog(db, data):
         fields=fields,
     )
     data["reports"] = reported_observations(db, studies)
-    return compile_graphics(db, data, blocks, fields)
+    return compile_graphics(db, data, blocks, fields, audit=audit)

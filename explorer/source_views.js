@@ -11,7 +11,7 @@ function sourceViews(k) {
 function studySourceViews(k) {
   const rows = sourceViews(k);
   if (!rows.length) return "";
-  const active = rows.find(r => r.href === location.hash)
+  const active = rows.find(r => r.href === location.hash || location.hash.startsWith(r.href + "/"))
     || rows.find(r => r.kind === location.hash.split("/")[2]) || rows[0];
   const body = active.kind === "cases" ? caseViews(k, active.view) : clinicalFigures(k, active.view);
   return `<section class="section" id="sourceViews"><h2>Source figures and case records</h2>

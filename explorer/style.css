@@ -960,3 +960,5 @@ dd {
 .observations i { position: absolute; top: 50%; transform: translate(-50%, -50%); background: var(--link); border-radius: 50%; width: 9px; height: 9px; }
 .observations .pickedReport { background: var(--paper); box-shadow: inset 3px 0 var(--link); }
 #sourcePicker { width: 100%; max-width: 100%; margin-bottom: .8rem; padding: .5rem; font: inherit; }
+.observations .rail em { position: absolute; top: -5px; height: 11px; border-left: 1px solid var(--muted); }
+.observations > .readoutAxis { position: sticky; bottom: 0; background: white; }

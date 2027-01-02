@@ -35,7 +35,11 @@ The decisions distinguish discrepancies within a paper from errors in transcript
 
 The initial [comparison pass](comparison-review.csv) covered 10,429 numeric series. The first pass screened 57 batches and proposed 3,917 placements. Independent readers checked those in 24 batches grouped by axis and unit. A further 18 batches searched for matches among earlier study-only figures with compatible axes. These were reviews of the structured readings. The separate correction pass used the original papers.
 
-The published comparisons include 768 supplement series with 2,233 observations. Of the original set, 9,661 stay accessible in their studies. A blank panel means no defensible shared placement was identified in this pass. Some series have no counterpart yet. Others rely on local categories, have uncertain timing or lack a common denominator. A new source can change the decision. Positions follow source order and the optional cohort links selections. The [explorer notes](../../explorer/README.md) describe the checks.
+The completion review assessed all 103 follow-up series. Nine joined comparisons. The new Costa Rican and Italian specimen counts also supplied a counterpart for eight earlier series. The serosurvey specimen panel keeps the age bands, survey rounds and type-specific counts separate. Overlapping series describe some of the same samples. The two annual Oceania notifications keep their different population coverage in separate labels.
+
+Opus independently reviewed the 111 changed decisions against structured titles, placements and reasons. It flagged the reversal between the Arctic death counts’ source order and the axis. The [renderer](../../explorer/comparison-axes.js) places each value by its category label, so retaining the source order gives the right locations. This was a placement review without a fresh reading of the original pages.
+
+The comparisons now include 785 supplement series with 2,348 observations. The remaining 9,747 stay accessible in their studies. A blank panel means no defensible shared placement was identified in this pass. Some series have no counterpart yet. Others rely on local categories, have uncertain timing or lack a common denominator. A new source can change the decision. Positions follow source order and the optional cohort links selections. The [explorer notes](../../explorer/README.md) describe the checks.
 
 ## Follow-up adjudication
 
@@ -53,7 +57,7 @@ The published comparisons include 768 supplement series with 2,233 observations.
 | Held | 22 |
 | Duplicate | 5 |
 
-This pass retained 181 entries. There are 367 numeric values across 103 series, of which 41 have new within-study figures. The other 78 entries supply clinical context. The additions remain in study view pending a separate cross-study review. No papers were added.
+This pass retained 181 entries. There are 367 numeric values across 103 series, of which 41 have new within-study figures. The other 78 entries supply clinical context. The [cross-study review](#cross-study-review) now includes these additions. No papers were added.
 
 ## Full screen
 

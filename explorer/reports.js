@@ -1,18 +1,58 @@
 // Original labels and numeric strings remain visible even when axes are shared.
-const reports = data.reports;
+const reports = data.reports.concat(data.originalPlans);
 const reportLink = (r) => "#study/" + enc(r.study) + "/report/" + r.id;
+// Signed differences are stored as magnitudes with an explicit direction label.
+// Only use that convention where the report declares it.
+function reportScale(r) {
+  const signed = r.title.includes("sign in label");
+  const log = r.unit.startsWith("reciprocal ");
+  const values = r.values.map(([label, raw]) =>
+    signed && label.endsWith(" negative") ? -Number(raw) : Number(raw));
+  let low = Math.min(...values), high = Math.max(...values);
+  let note = "";
+  if (log) {
+    low = Math.floor(Math.log2(Math.min(...values.filter(v => v > 0))));
+    high = Math.max(low + 1, Math.ceil(Math.log2(high)));
+    note = " · log2" + (values.includes(0) ? " · printed zeros off scale" : "");
+  } else {
+    // Counts have a meaningful zero. Calendar dates and measured temperatures
+    // use the observed extent to avoid compressing differences into one pixel.
+    const extent = !signed && ["°C", "degrees Celsius", "degrees Fahrenheit",
+      "calendar year", "day of November", "day of December"].includes(r.unit);
+    if (!extent || low === high) {
+      low = Math.min(0, low);
+      high = Math.max(0, high);
+    }
+    if (r.unit === "percent") high = Math.max(100, high);
+    if (low === high) high = low + 1;
+  }
+  const position = v => (v - low) * 100 / (high - low);
+  return {
+    note,
+    labels: log ? [2 ** low, 2 ** high] : [low, high],
+    zero: low < 0 && high > 0 ? position(0) : null,
+    positions: values.map(v => log ? (v ? position(Math.log2(v)) : null) : position(v)),
+  };
+}
+
 function reportFigure(r, selected) {
   if (!r.values.length) return "";
-  const pct = r.unit === "percent", max = pct ? 100 : Math.max(...r.values.map(([, v]) => Number(v)));
-  const plotted = r.plot && max > 0;
+  const pct = r.unit === "percent";
+  const scale = r.plot ? reportScale(r) : null;
   const lines = r.values.map(([label, raw], i) => {
-    const dot = plotted ? `<span class="rail" aria-hidden="true"><i style="left:${(Number(raw) / max) * 100}%"></i></span>` : "";
+    let dot = "";
+    if (scale) {
+      const x = scale.positions[i];
+      const origin = scale.zero === null ? "" : `<em style="left:${scale.zero}%"></em>`;
+      dot = x === null ? "<span></span>" :
+        `<span class="rail" aria-hidden="true">${origin}<i style="left:${x}%"></i></span>`;
+    }
     const name = r.cloud ? `<a href="${cloudLink(r, i)}">${esc(label)}</a>` : esc(label);
     return `<div${i === selected ? ' class="pickedReport"' : ""}><span>${name}</span>${dot}<b>${esc(raw)}${pct ? "%" : ""}</b></div>`;
   }).join("");
-  return `<div class="plotUnit">${esc(pct ? "Percent" : r.unit === "count" ? "Count" : r.unit)}</div>
-    <div class="observations${plotted ? " dotted" : ""}">${lines}
-    ${plotted ? `<div aria-hidden="true"><span></span><small><span>0</span><span>${max}</span></small></div>` : ""}</div>`;
+  return `<div class="plotUnit">${esc(pct ? "Percent" : r.unit === "count" ? "Count" : r.unit)}${scale?.note || ""}</div>
+    <div class="observations${scale ? " dotted" : ""}">${lines}
+    ${scale ? `<div class="readoutAxis" aria-hidden="true"><span></span><small><span>${scale.labels[0]}</span><span>${scale.labels[1]}</span></small></div>` : ""}</div>`;
 }
 function reportBody(r, selected) {
   const pub = papers[r.source], name = pub.authors_year;
@@ -21,7 +61,7 @@ function reportBody(r, selected) {
   return `<h3>${esc(r.title)}</h3>${reportFigure(r, selected)}
     ${r.cloud ? `<div class="links"><a href="${cloudLink(r, selected ?? 0)}">Compare studies · ${esc(panelName(r.cloud.panel))} →</a></div>` : ""}
     ${r.reading ? `<details><summary>Source notes</summary><p>${esc(r.reading)}</p></details>` : ""}
-    <div class="byline"><a href="#paper/${enc(r.source)}">${esc(citation)}</a> · ${esc(r.locator)} · PDF p. ${esc(r.pages)}</div>`;
+    <div class="byline"><a href="#paper/${enc(r.source)}">${esc(citation)}</a> · ${esc(r.locator)}${r.pages ? " · PDF p. " + esc(r.pages) : ""}</div>`;
 }
 function studyReports(k, key, point) {
   const rows = reports.filter(r => r.study === k);

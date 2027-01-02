@@ -645,6 +645,7 @@
           "Age at assessment",
           [
             "age_survey",
+            "age_survey_specimens",
             "age_participants",
             "age_child_entry",
             "age_residents",
@@ -3378,6 +3379,11 @@
       "sourceUnits": [
         "cases per 100,000 population per year"
       ]
+    },
+    "age_survey_specimens": {
+      "title": "Serosurvey specimens by age at collection",
+      "x": "age",
+      "unit": "count"
     }
   },
   "studies": {
