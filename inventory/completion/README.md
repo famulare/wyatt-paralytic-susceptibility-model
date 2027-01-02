@@ -1,5 +1,7 @@
 # Clinical explorer completion
 
+> **Status: PAUSED by author decision (2027-01-01).** The open-ended page-by-page paper audit and closure loop described below are halted and superseded by [`AGENTS.md`](../../AGENTS.md). Do not resume this sweep or use `inventory/` as a build input without explicit author direction.
+
 Baseline 1a3d77c. Stay within the held historical human clinical collection as defined in the [screen](../compendium/README.md). Keep acquisition and experimental work outside this pass.
 
 1. Reconcile held sources to actual files and page ranges by content hash. Batch related papers in groups of two to eight. Inventory tables including notes, figures, maps and quantitative prose against each page, including scans. Link each in-scope item to located observations or an explicit exception. Preserve conflicting literal readings separately from any correction. Track missing pages, unreadable values and unresolved decisions separately. Check previously held and partial findings. A screen alone cannot close a paper.

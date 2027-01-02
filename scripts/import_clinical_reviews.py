@@ -136,9 +136,23 @@ def adjudicate_matches(work, results, accepted):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument("work", type=Path)
-    work = parser.parse_args().work
+    parser.add_argument(
+        "--force-overwrite-adjudications",
+        action="store_true",
+        help="Acknowledge that this retired one-time importer overwrites adjudicated _r and page_* entries.",
+    )
+    args = parser.parse_args()
+    if not args.force_overwrite_adjudications:
+        raise SystemExit(
+            "REFUSED: scripts/import_clinical_reviews.py is a retired one-time importer. "
+            "Running it overwrites inventory/compendium/decisions.csv, "
+            "inventory/compendium/overlap-review.csv, and schema/clinical_additions.jsonl, "
+            "discarding adjudicated _r and page_* entries. "
+            "Pass --force-overwrite-adjudications only if you explicitly intend to wipe them."
+        )
+    work = args.work
     results, accepted = reconcile(collect(work))
     accepted = adjudicate_matches(work, results, accepted)
     with (INVENTORY / "decisions.csv").open("w", newline="") as f:
