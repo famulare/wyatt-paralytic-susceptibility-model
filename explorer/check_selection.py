@@ -151,7 +151,7 @@ def check(page):
     # Full clouds stay in place during selection. Exact study point round trips.
     page.goto(URL + "#home")
     page.locator('a[href="#compare/antibodies"]').first.tap()
-    expect(page.locator(".cloudGrid circle")).to_have_count(1373)
+    expect(page.locator(".cloudGrid circle")).to_have_count(1379)
     check_colors()
     page.locator(".longLegend summary").first.tap()
     page.locator('[data-study="portugal"]').first.tap()
@@ -177,7 +177,7 @@ def check(page):
     expect(page.locator(".cloudGrid .target")).to_have_count(1)
     page.locator(".cloudRead [data-clear]").tap()
     expect(page.locator(".selected")).to_have_count(0)
-    expect(page.locator(".cloudGrid circle")).to_have_count(1373)
+    expect(page.locator(".cloudGrid circle")).to_have_count(1379)
     page.locator(".cloudGrid circle").first.tap(force=True)
     expect(page.locator(".cloudRead")).to_be_visible()
     page.goto(URL + "#topic/residents")
@@ -270,12 +270,12 @@ def check(page):
       }
       return ids.size;
     }""")
-    assert result == 4700
+    assert result == 4698
 
     page.goto(URL + "#coverage")
-    expect(page.locator(".coverage")).to_contain_text("42,050")
+    expect(page.locator(".coverage")).to_contain_text("42,043")
     page.goto(URL + "#figures")
-    expect(page.locator("main")).to_contain_text("4,700 study series")
+    expect(page.locator("main")).to_contain_text("4,698 study series")
     page.locator('a[href*="il_national_2013_2014_silent_wpv1/series-"]').first.tap()
     grid = page.locator("canvas")
     grid.focus()

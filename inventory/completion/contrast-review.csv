@@ -1,14 +1,14 @@
 table,record_id,decision,reason
-case_line_lists,ao99_first_wpv3_luanda,open,No age is recorded for this confirmed polio case.
+case_line_lists,ao99_first_wpv3_luanda,separate,"The Luanda report specifies an onset date for this one index record, without a second case date or exact age in the same line list."
 case_line_lists,br_cass16_ll_45507,separate,Only one all-cause AFP case has a recorded age in this source and setting.
 case_line_lists,br_fr95_ll_2824,separate,The only facial presentation belongs to a separate clinical category.
 case_line_lists,br_fr95_ll_6292,plot,Both cases were reported as acute flaccid paralysis in the same Brazilian series. Their diagnoses differed. Both ages are recorded in years.
 case_line_lists,br_fr95_ll_8366,plot,Both cases were reported as acute flaccid paralysis in the same Brazilian series. Their diagnoses differed. Both ages are recorded in years.
 case_line_lists,br_fr95_ll_8679,separate,Only one control has a recorded age in this setting.
 case_line_lists,CV_WHO_2000_index,separate,Only one all-cause AFP case has a recorded age in this source and setting.
-case_line_lists,pl92_l22,open,No age is recorded for this meningitis case.
-case_line_lists,pl92_l23,open,No age is recorded for this meningitis case.
-case_line_lists,pl92_l24,open,No age is recorded for this meningitis case.
+case_line_lists,pl92_l22,plot,These three ages are printed in years for the meningitis or encephalitis group. The other rows supply only a collective upper age bound.
+case_line_lists,pl92_l23,plot,These three ages are printed in years for the meningitis or encephalitis group. The other rows supply only a collective upper age bound.
+case_line_lists,pl92_l24,plot,These three ages are printed in years for the meningitis or encephalitis group. The other rows supply only a collective upper age bound.
 case_line_lists,pl92_l25,separate,This unaffected control has no recorded age and falls outside the clinical case group.
 case_line_lists,pl92_l26,separate,This unaffected control has no recorded age and falls outside the clinical case group.
 case_line_lists,pl92_l27,separate,This unaffected control has no recorded age and falls outside the clinical case group.
@@ -16,7 +16,7 @@ case_line_lists,pl92_l28,separate,This unaffected control has no recorded age an
 case_line_lists,pl92_l29,separate,This unaffected control has no recorded age and falls outside the clinical case group.
 case_line_lists,pl92_l30,separate,This unaffected control has no recorded age and falls outside the clinical case group.
 case_line_lists,pl92_l31,separate,This unaffected control has no recorded age and falls outside the clinical case group.
-case_line_lists,mw_index_2021_11_19,open,No age is recorded for this confirmed polio case.
+case_line_lists,mw_index_2021_11_19,separate,The report gives a date for one index child and no individual age. There is no second comparable date in this line list.
 case_line_lists,pl_m00_ll_10_715,separate,Only one control has a recorded age in this setting.
 case_line_lists,pl_m00_ll_1_6,separate,The only other recorded age in this setting belongs to a control.
 case_line_lists,pl_m00_ll_5527_67,separate,This unaffected control has no recorded age and falls outside the clinical case group.
@@ -53,8 +53,8 @@ case_line_lists,al96d_ll_afp8,plot,Both Tirana cases share a clinical endpoint a
 case_line_lists,al96_t2_4075alb96,separate,The record gives a follow-up interval for paralysis but no age.
 case_line_lists,al_it_2014_xy_xla,separate,No second age is available from this source and setting.
 case_line_lists,yem22_border,separate,"No age is recorded, and the record supplies no other numeric clinical measure."
-case_line_lists,yem22_index,separate,Only one Yemen age remains after excluding the age with uncertain precision.
-case_line_lists,yem22_second,open,The record does not verify the precision of the fractional age in years.
+case_line_lists,yem22_index,plot,"The report gives both ages directly in months. They describe two individual cases, without an age distribution for the wider outbreak."
+case_line_lists,yem22_second,plot,"The report gives both ages directly in months. They describe two individual cases, without an age distribution for the wider outbreak."
 case_line_lists,cd_2017_case_ankoro_avdpv1,separate,"No age is recorded, and the record supplies no other numeric clinical measure."
 case_line_lists,cd_2017_case_hl_index,separate,"No age is recorded, and the record supplies no other numeric clinical measure."
 case_line_lists,cd_2017_case_kabalo_vdpv2,separate,"No age is recorded, and the record supplies no other numeric clinical measure."
@@ -63,15 +63,15 @@ case_line_lists,cd_2017_case_maniema_1,separate,"No age is recorded, and the rec
 case_line_lists,cd_2017_case_maniema_2,separate,"No age is recorded, and the record supplies no other numeric clinical measure."
 case_line_lists,na06_index_39m_aranos,separate,"Only one case in this source and setting, so ages cannot be compared."
 case_line_lists,bauri_2019_png_cvdpv1_mmwr_index,separate,"Only one case in this source and setting, so ages cannot be compared."
-case_line_lists,bert43_arsuk33,open,Age is missing. The one reported age in this setting belongs to another case.
+case_line_lists,bert43_arsuk33,separate,Barn identifies a child. It does not give a numerical age or an interval. These two accounts have different presentations.
 case_line_lists,bert43_brother,separate,"Only one case in this source and setting, so ages cannot be compared."
 case_line_lists,bert43_eastfirst,separate,"Only one case in this source and setting, so ages cannot be compared."
-case_line_lists,bert43_face,open,Age is missing. The one reported age in this setting belongs to another case.
+case_line_lists,bert43_face,separate,Barn identifies a child. It does not give a numerical age or an interval. These two accounts have different presentations.
 case_line_lists,bert43_return3,separate,"The other two cases in this setting lack ages, leaving only one age for comparison."
 case_line_lists,bottiger1979_sweden_wpv2_who_case_id1,separate,"Only one case in this source and setting, so ages cannot be compared."
 case_line_lists,cdc_2000_cape_verde_mmwr_index,separate,"Only one case in this source and setting, so ages cannot be compared."
 case_line_lists,qh99_index_boy,separate,"Only one case in this source and setting, so ages cannot be compared."
-case_line_lists,cn_chiba_2000_case1,open,Age is missing and there is no second case in this source and setting.
+case_line_lists,cn_chiba_2000_case1,separate,Sixteen months is a reported age. This Xunhua report supplies just one individual in the line list.
 case_line_lists,cn_z21_CHN23016,separate,"Only one case in this source and setting, so ages cannot be compared."
 case_line_lists,cn_gx_hongwei_06,separate,Only one Guangxi case had a reported age and residual paralysis at 60 days.
 case_line_lists,cn_y14_CHN16019c,separate,The Aba series has only one unaffected contact with a reported age.
@@ -110,67 +110,67 @@ case_line_lists,es_ramos_alvarez_1961_mexico_case17,separate,The only Mexico Cit
 case_line_lists,es_ramos_alvarez_1961_mexico_case26,plot,Two Guadalajara cases with tentative mild signs have reported ages in years.
 case_line_lists,es_ramos_alvarez_1961_mexico_case29,plot,Two Guadalajara cases with tentative mild signs have reported ages in years.
 case_line_lists,es_ramos_alvarez_1961_mexico_case34,separate,The only Guadalajara case with cranial or facial signs has no matching case for comparison.
-case_line_lists,esteves_1988_opv_safety_enquiry_fourth,open,The spinal subtotal has neither a numeric count nor a reported age.
-case_line_lists,esteves_1988_opv_safety_enquiry_recent,open,The spinal subtotal has neither a numeric count nor a reported age.
-case_line_lists,esteves_1988_opv_safety_enquiry_wild,open,The spinal subtotal has neither a numeric count nor a reported age.
-case_line_lists,e11_case_1968_84d_contact,open,Age is missing. The 60 days refer to follow-up.
+case_line_lists,esteves_1988_opv_safety_enquiry_fourth,separate,"The fourth-dose descriptions give a single exact interval, an open lower bound over one year and no matching interval. These cannot supply two comparable point values."
+case_line_lists,esteves_1988_opv_safety_enquiry_recent,separate,"The fourth-dose descriptions give a single exact interval, an open lower bound over one year and no matching interval. These cannot supply two comparable point values."
+case_line_lists,esteves_1988_opv_safety_enquiry_wild,separate,"The fourth-dose descriptions give a single exact interval, an open lower bound over one year and no matching interval. These cannot supply two comparable point values."
+case_line_lists,e11_case_1968_84d_contact,separate,The one Hungarian contact record reports 84 days. The year 1968 and 60-day follow-up do not specify an age or second onset interval.
 case_line_lists,e11_case_bopv_possible_7m,separate,Only one case with residual paralysis at 60 days has a reported age.
 case_line_lists,ca78f_case_04_on22,plot,Two Canadian cases with nonparalytic meningitis have reported ages in years.
 case_line_lists,ca78f_case_ab14_cousin,plot,Two Canadian cases with nonparalytic meningitis have reported ages in years.
 case_line_lists,guerin_2005_france_beh_polio_import,separate,Only one paralytic case in the French report has a reported age.
-case_line_lists,hj_f11_sib_b,open,Age is missing and the outcome description gives no numeric measure.
-case_line_lists,hj_f11_sib_c,open,Age is missing and the outcome description gives no numeric measure.
-case_line_lists,hj_f18_sib_b,open,Age is missing and the outcome description gives no numeric measure.
-case_line_lists,hj_f22_sib_b,open,Age is missing and the outcome description gives no numeric measure.
-case_line_lists,hj_f31_sib_b,open,Age is missing and the outcome description gives no numeric measure.
-case_line_lists,hj_f31_sib_c,open,Age is missing and the outcome description gives no numeric measure.
-case_line_lists,hj_f45_sib_c,open,Age is missing and the outcome description gives no numeric measure.
-case_line_lists,hill_1950_inoculation_bmj_case1,open,Neither age nor a numeric outcome is reported.
+case_line_lists,hj_f11_sib_b,plot,These are ages in the family table. The dates of illness differ and the table ages cannot be treated as ages at onset.
+case_line_lists,hj_f11_sib_c,plot,These are ages in the family table. The dates of illness differ and the table ages cannot be treated as ages at onset.
+case_line_lists,hj_f18_sib_b,plot,These are ages in the family table. The dates of illness differ and the table ages cannot be treated as ages at onset.
+case_line_lists,hj_f22_sib_b,plot,These are ages in the family table. The dates of illness differ and the table ages cannot be treated as ages at onset.
+case_line_lists,hj_f31_sib_b,plot,These are ages in the family table. The dates of illness differ and the table ages cannot be treated as ages at onset.
+case_line_lists,hj_f31_sib_c,plot,These are ages in the family table. The dates of illness differ and the table ages cannot be treated as ages at onset.
+case_line_lists,hj_f45_sib_c,plot,These are ages in the family table. The dates of illness differ and the table ages cannot be treated as ages at onset.
+case_line_lists,hill_1950_inoculation_bmj_case1,separate,One case is described as under two years. The ten-day interval is a single observation and does not supply an exact age.
 case_line_lists,fi84_hovi_pt3,separate,Only one case of nonparalytic meningitis in this source and setting has a recorded age.
 case_line_lists,it_ita00_014,separate,Only one case of residual paralysis at 60 days in this source and setting has a recorded age.
-case_line_lists,it_kb09_1v,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,it_kb09_2v,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,it_kb09_3v,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,it_kb09_4v,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,it_kb09_5v,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,it_kb09_6v,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,it_kb09_7v,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,it_kb09_8v,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,it_kb09_9v,separate,Only one of nine paralytic cases in this series has a recorded age.
-case_line_lists,rus18_dose4,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,rus18_orphan0,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,rus18_orphan1,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,rus18_orphan2,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,rus18_rus-03066022002,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,rus18_rus-13053401008,open,Age is missing. No numeric age comparison is possible for this record.
+case_line_lists,it_kb09_1v,plot,Birth year describes this selected group. It does not give the year of illness or the age at paralysis.
+case_line_lists,it_kb09_2v,plot,Birth year describes this selected group. It does not give the year of illness or the age at paralysis.
+case_line_lists,it_kb09_3v,plot,Birth year describes this selected group. It does not give the year of illness or the age at paralysis.
+case_line_lists,it_kb09_4v,plot,Birth year describes this selected group. It does not give the year of illness or the age at paralysis.
+case_line_lists,it_kb09_5v,plot,Birth year describes this selected group. It does not give the year of illness or the age at paralysis.
+case_line_lists,it_kb09_6v,plot,Birth year describes this selected group. It does not give the year of illness or the age at paralysis.
+case_line_lists,it_kb09_7v,plot,Birth year describes this selected group. It does not give the year of illness or the age at paralysis.
+case_line_lists,it_kb09_8v,plot,Birth year describes this selected group. It does not give the year of illness or the age at paralysis.
+case_line_lists,it_kb09_9v,plot,Birth year describes this selected group. It does not give the year of illness or the age at paralysis.
+case_line_lists,rus18_dose4,separate,The Russian reports provide no individual ages or comparable onset intervals. Follow-up specimen dates are distinct from onset intervals.
+case_line_lists,rus18_orphan0,separate,The Russian reports provide no individual ages or comparable onset intervals. Follow-up specimen dates are distinct from onset intervals.
+case_line_lists,rus18_orphan1,separate,The Russian reports provide no individual ages or comparable onset intervals. Follow-up specimen dates are distinct from onset intervals.
+case_line_lists,rus18_orphan2,separate,The Russian reports provide no individual ages or comparable onset intervals. Follow-up specimen dates are distinct from onset intervals.
+case_line_lists,rus18_rus-03066022002,separate,The Russian reports provide no individual ages or comparable onset intervals. Follow-up specimen dates are distinct from onset intervals.
+case_line_lists,rus18_rus-13053401008,separate,The Russian reports provide no individual ages or comparable onset intervals. Follow-up specimen dates are distinct from onset intervals.
 case_line_lists,iv22_case_s_15m,separate,Only one spinal case in this report. The other spinal case comes from a different source and setting.
 case_line_lists,ivanova24_vdpv2_child1,separate,Both unaffected controls were aged three and belong to the same group. There is no age contrast.
 case_line_lists,ivanova24_vdpv2_child2,separate,Both unaffected controls were aged three and belong to the same group. There is no age contrast.
-case_line_lists,gb_joce_case_01,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_02,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_03,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_04,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_05,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_06,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_07,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_08,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_09,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_10,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_11,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_12,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_13,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_14,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_15,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_16,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_17,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_18,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_19,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_20,open,Age is missing. No numeric age comparison is possible for this record.
-case_line_lists,gb_joce_case_21,open,Age is missing. No numeric age comparison is possible for this record.
+case_line_lists,gb_joce_case_01,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_02,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_03,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_04,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_05,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_06,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_07,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_08,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_09,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_10,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_11,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_12,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_13,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_14,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_15,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_16,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_17,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_18,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_19,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_20,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
+case_line_lists,gb_joce_case_21,separate,Table III does not link its numbered cases to the narrative ages. Group ranges and exposure categories cannot be assigned to individuals.
 case_line_lists,jp_abo_1979_kw,separate,Only one spinal case in this report. The other spinal case comes from a different source and setting.
 case_line_lists,jp_mie_2008_boy,separate,Only one spinal case. The follow-up interval is not a second case age.
 case_line_lists,jp_iasr_2001_miyazaki_father,separate,The household report contains only one paralytic case.
-case_line_lists,jp_iasr_2016_2023_polio_case1,open,The national report gives no age for this case.
+case_line_lists,jp_iasr_2016_2023_polio_case1,separate,"One clinical report has an onset year and diagnosis year, without an individual age or second event of the same type."
 case_line_lists,j00f1,separate,Only one fatal case. The other records use different clinical endpoints.
 case_line_lists,j00f2,separate,The sole all-cause acute flaccid paralysis report does not establish a second case of paralytic polio.
 case_line_lists,j00m1,separate,Only one case is classified as paralytic polio. The other two use different endpoints.
@@ -210,12 +210,12 @@ case_line_lists,fi_1960_f1_s4,separate,No age recorded. Sex alone provides no nu
 case_line_lists,fi_1960_f1_s5,separate,No age recorded. Sex alone provides no numeric measure.
 case_line_lists,fi_1960_f2_s1,separate,No age recorded. Sex alone provides no numeric measure.
 case_line_lists,fi_1960_f2_s3,separate,No age recorded. Sex alone provides no numeric measure.
-case_line_lists,wb60_len_t13_423,open,Minor illness conflicts with the description of the person as healthy.
+case_line_lists,wb60_len_t13_423,plot,Table 13 describes these people as healthy despite the minor illness category in the inventory. No age is given for No. 591. These are contact ages only.
 case_line_lists,wb60_len_t13_445,separate,Only one recorded age for this clinical endpoint in this source and setting.
 case_line_lists,wb60_len_t13_470,separate,Only one recorded age for this clinical endpoint in this source and setting.
 case_line_lists,wb60_len_t13_586,separate,Only one recorded age for this clinical endpoint in this source and setting.
-case_line_lists,wb60_len_t13_591,open,Minor illness conflicts with the description of the person as healthy. Age is also missing.
-case_line_lists,wb60_len_t13_714,open,Minor illness conflicts with the description of the person as healthy.
+case_line_lists,wb60_len_t13_591,separate,Table 13 gives keine Angaben for the age of No. 591. The two healthy contacts with ages are displayed separately.
+case_line_lists,wb60_len_t13_714,plot,Table 13 describes these people as healthy despite the minor illness category in the inventory. No age is given for No. 591. These are contact ages only.
 case_line_lists,wb60_len_t14_590,separate,No age recorded. The clinical outcome is categorical.
 case_line_lists,luo13_index_case_hotan,separate,Only one recorded age for this clinical endpoint in this source and setting.
 case_line_lists,mk20_t2_02_egy_2018_cid_s3,separate,No age recorded. The month estimate does not establish age.
@@ -238,33 +238,33 @@ case_line_lists,pl_ll_1_6,separate,The only other case has a broader clinical cl
 case_line_lists,moses_1948_nicobar_img_car_first,separate,Only one fatal case has a recorded age in this setting.
 case_line_lists,nk87_case_1980_34d_recip,plot,Both cases have recorded ages and residual paralysis at 60 days.
 case_line_lists,nk87_case_mo_1981_pid,plot,"The same 60-day endpoint supports comparing individual ages across the two records, without estimating group differences."
-case_line_lists,tj_cvdpv2_case1_index,open,No age is recorded for the index case.
-case_line_lists,tj_cvdpv2_case2_vakhsh,open,No age is recorded for the second confirmed case.
+case_line_lists,tj_cvdpv2_case1_index,plot,Elapsed calendar days from the first reported onset. The two dates do not define a transmission interval.
+case_line_lists,tj_cvdpv2_case2_vakhsh,plot,Elapsed calendar days from the first reported onset. The two dates do not define a transmission interval.
 case_line_lists,nl92_case2_23,plot,Two selected cases share the paralytic endpoint and outbreak.
 case_line_lists,nl92_fatal_61m,plot,Two fatal cases have recorded ages in the same outbreak.
 case_line_lists,nl92_fatal_neonate_10d,plot,The fractional age in years supports an approximate comparison within the fatal cases.
 case_line_lists,nl92_index_14m,plot,The recorded age in years matches the unit and endpoint of the other paralytic case.
 case_line_lists,peart_case_3b_akralayuk,separate,Only one paralytic case in this setting has a recorded age.
-case_line_lists,peart_case_angote,open,No age is recorded for this fatal case.
-case_line_lists,peart_case_arnal_arjuak,open,No age is recorded for this paralytic case.
-case_line_lists,peart_case_chipewyan_girl,open,No age is recorded for this paralytic case.
-case_line_lists,peart_case_ind_home_woman,open,No age is recorded for this fatal case.
-case_line_lists,peart_case_jimmy_gibbons,open,Neither spinal case in this setting has a recorded age.
-case_line_lists,peart_case_kolit,open,Neither spinal case in this setting has a recorded age.
-case_line_lists,peart_case_missionary_ep,open,No age is recorded for this paralytic case.
-case_line_lists,leo_case_201,open,Neither Table 9 case has a recorded age.
-case_line_lists,leo_case_46_59,open,Neither Table 9 case has a recorded age.
+case_line_lists,peart_case_angote,separate,"The Chesterfield narratives give broad age descriptions only. Mixed month, day, travel and death references do not establish a common individual age measure. The separate onset and death figures preserve the series."
+case_line_lists,peart_case_arnal_arjuak,separate,"The Chesterfield narratives give broad age descriptions only. Mixed month, day, travel and death references do not establish a common individual age measure. The separate onset and death figures preserve the series."
+case_line_lists,peart_case_chipewyan_girl,separate,"The Chesterfield narratives give broad age descriptions only. Mixed month, day, travel and death references do not establish a common individual age measure. The separate onset and death figures preserve the series."
+case_line_lists,peart_case_ind_home_woman,separate,"The Chesterfield narratives give broad age descriptions only. Mixed month, day, travel and death references do not establish a common individual age measure. The separate onset and death figures preserve the series."
+case_line_lists,peart_case_jimmy_gibbons,separate,"The Chesterfield narratives give broad age descriptions only. Mixed month, day, travel and death references do not establish a common individual age measure. The separate onset and death figures preserve the series."
+case_line_lists,peart_case_kolit,separate,"The Chesterfield narratives give broad age descriptions only. Mixed month, day, travel and death references do not establish a common individual age measure. The separate onset and death figures preserve the series."
+case_line_lists,peart_case_missionary_ep,separate,"The Chesterfield narratives give broad age descriptions only. Mixed month, day, travel and death references do not establish a common individual age measure. The separate onset and death figures preserve the series."
+case_line_lists,leo_case_201,plot,These two rows report exact intervals in days. The figure covers only these entries in the case inventory and does not summarize the entire table.
+case_line_lists,leo_case_46_59,plot,These two rows report exact intervals in days. The figure covers only these entries in the case inventory and does not summarize the entire table.
 case_line_lists,leo_rural_case_525,separate,Only one rural case has an age. Table 9 covers a different setting.
 case_line_lists,rant89_case_01,separate,Only one meningitis case has a recorded age in this report.
-case_line_lists,roure_1989_france_beh_case1,open,The 1989 report supplies no ages for these cases.
-case_line_lists,roure_1989_france_beh_case2,open,The 1989 report supplies no ages for these cases.
-case_line_lists,roure_1989_france_beh_case3,open,The 1989 report supplies no ages for these cases.
-case_line_lists,roure_1989_france_beh_case4,open,The 1989 report supplies no ages for these cases.
-case_line_lists,roure_1989_france_beh_case5,open,The 1989 report supplies no ages for these cases.
-case_line_lists,roure_1989_france_beh_case6,open,The 1989 report supplies no ages for these cases.
-case_line_lists,roure_1989_france_beh_case7,open,The 1989 report supplies no ages for these cases.
-case_line_lists,roure_1989_france_beh_case8,open,The 1989 report supplies no ages for these cases.
-case_line_lists,roure_1989_france_beh_case9,open,The 1989 report supplies no ages for these cases.
+case_line_lists,roure_1989_france_beh_case1,plot,"Year ages are multiplied by 12 for display. The table lists eight entries, including two imported cases. The original age precision is retained in the labels."
+case_line_lists,roure_1989_france_beh_case2,plot,"Year ages are multiplied by 12 for display. The table lists eight entries, including two imported cases. The original age precision is retained in the labels."
+case_line_lists,roure_1989_france_beh_case3,plot,"Year ages are multiplied by 12 for display. The table lists eight entries, including two imported cases. The original age precision is retained in the labels."
+case_line_lists,roure_1989_france_beh_case4,plot,"Year ages are multiplied by 12 for display. The table lists eight entries, including two imported cases. The original age precision is retained in the labels."
+case_line_lists,roure_1989_france_beh_case5,plot,"Year ages are multiplied by 12 for display. The table lists eight entries, including two imported cases. The original age precision is retained in the labels."
+case_line_lists,roure_1989_france_beh_case6,plot,"Year ages are multiplied by 12 for display. The table lists eight entries, including two imported cases. The original age precision is retained in the labels."
+case_line_lists,roure_1989_france_beh_case7,plot,"Year ages are multiplied by 12 for display. The table lists eight entries, including two imported cases. The original age precision is retained in the labels."
+case_line_lists,roure_1989_france_beh_case8,plot,"Year ages are multiplied by 12 for display. The table lists eight entries, including two imported cases. The original age precision is retained in the labels."
+case_line_lists,roure_1989_france_beh_case9,separate,The 11-year-old in the closing paragraph has a distinct clinical history and is outside the eight-row vaccine-failure table. No second closing-paragraph case is reported.
 case_line_lists,roure_1991_france_beh_surv_c1,plot,Two cases in the same 1991 report and setting share a clinical endpoint and have ages in years.
 case_line_lists,roure_1991_france_beh_surv_c2,plot,Two cases in the same 1991 report and setting share a clinical endpoint and have ages in years.
 case_line_lists,st20_case_spb_boy_3m,separate,Only one spinal case has a recorded age in this report.
@@ -273,53 +273,53 @@ case_line_lists,shishov11_ru_case1,separate,Only one spinal case has a recorded 
 case_line_lists,slater90_case_07,plot,Table II reports age in years for both Hadera cases.
 case_line_lists,slater90_case_13,plot,The same table and setting support an age comparison despite different clinical outcomes.
 case_line_lists,sc53_case_1947_recent_15d,separate,Only one age is available for 1947–48. The later series covers a different setting.
-case_line_lists,sc53_case_1949_recent_11d,open,Age is missing for the 1949–50 case.
+case_line_lists,sc53_case_1949_recent_11d,separate,The single 1949–50 case has an 11-day interval since surgery. The other South Australian case in this file belongs to a different survey period.
 case_line_lists,stiko98_recipient,separate,Only one age is reported. The assessment interval cannot serve as a second age.
 case_line_lists,st92_case_pid_33yr_hypogamma,separate,Only one case in this national series has a reported age.
-case_line_lists,thr57_k1,open,Age is missing. The year of death gives no age.
-case_line_lists,thr57_k2,open,No age is reported. The fatal outcome is categorical.
-case_line_lists,thr57_k3,open,Age is missing and the case is unconfirmed.
+case_line_lists,thr57_k1,separate,The three fatal cases have the same dose history and no person-specific age or onset interval. The reporting year does not establish ages.
+case_line_lists,thr57_k2,separate,The three fatal cases have the same dose history and no person-specific age or onset interval. The reporting year does not establish ages.
+case_line_lists,thr57_k3,separate,The three fatal cases have the same dose history and no person-specific age or onset interval. The reporting year does not establish ages.
 case_line_lists,sun03_ilan_boy,separate,Only one age is available in Ilan. Follow-up days measure elapsed time.
 case_line_lists,tw05_case_cvid_1993,separate,Only one age is available. The other report has a different source and setting.
 case_line_lists,who_1982_enquiry_10yr_case_country2,separate,Only one individual age is available from this enquiry.
-case_line_lists,mt_gozo42_p1_465,open,No age is recorded for comparison.
-case_line_lists,mt_gozo42_p1_467,open,No age is recorded for comparison.
-case_line_lists,mt_gozo42_p2_180,open,No age is recorded for comparison.
-case_line_lists,mt_gozo42_p2_493,open,No age is recorded for comparison.
-case_line_lists,mt_gozo42_p3_158,open,No age is recorded for comparison.
-case_line_lists,mt_gozo42_p3_159,open,No age is recorded for comparison.
-case_line_lists,mt_gozo42_p4_207,open,No age is recorded for comparison.
-case_line_lists,mt_gozo42_p4_564,open,No age is recorded for comparison.
-case_line_lists,mt_gozo42_p5_468,open,No age is recorded for comparison.
-case_line_lists,mt_gozo42_p5_469,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p01_415,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p01_862,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p02_700,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p02_875,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p03_244,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p03_610,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p04_1024,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p04_297,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p05_250,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p05_650,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p06_143,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p06_696,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p07_5,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p07_6,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p08_1100,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p08_1100b,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p09_179,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p09_809,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p10_382,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p10_669,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p11_357,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p11_803,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p12_144,open,No age is recorded for comparison.
+case_line_lists,mt_gozo42_p1_465,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_gozo42_p1_467,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_gozo42_p2_180,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_gozo42_p2_493,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_gozo42_p3_158,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_gozo42_p3_159,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_gozo42_p4_207,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_gozo42_p4_564,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_gozo42_p5_468,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_gozo42_p5_469,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p01_415,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p01_862,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p02_700,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p02_875,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p03_244,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p03_610,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p04_1024,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p04_297,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p05_250,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p05_650,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p06_143,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p06_696,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p07_5,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p07_6,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p08_1100,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p08_1100b,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p09_179,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p09_809,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p10_382,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p10_669,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p11_357,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p11_803,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p12_144,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
 case_line_lists,mt_t1_p12_880,separate,"Only one age is recorded, so there is no second age to compare."
-case_line_lists,mt_t1_p13_346,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p13_683,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p14_699,open,No age is recorded for comparison.
-case_line_lists,mt_t1_p14_745,open,No age is recorded for comparison.
+case_line_lists,mt_t1_p13_346,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p13_683,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p14_699,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
+case_line_lists,mt_t1_p14_745,separate,The Malta sibling account gives case identifiers and relative timing. Only No. 880 has an explicit age at paralysis. Birth order and years relative to a sibling cannot supply ages.
 human_cofactors_and_ve,agha17_comb_vs_ab_pv,separate,Carriage falls outside the clinical case outcomes.
 human_cofactors_and_ve,agha17_mhcii_vs_other_npev,separate,Carriage falls outside the clinical case outcomes.
 human_cofactors_and_ve,agha17_npev_sex,separate,Carriage falls outside the clinical case outcomes.
@@ -431,6 +431,60 @@ human_cofactors_and_ve,saad20_opv,separate,Only one record covers this outbreak 
 human_cofactors_and_ve,yem22_national,separate,Both national counts equal the sums of the regional counts.
 human_cofactors_and_ve,yem22_north,plot,Northern counts match the southern case definition and dose groups. Compare each dose group separately.
 human_cofactors_and_ve,yem22_south,plot,Southern counts match the northern case definition and dose groups. Compare each dose group separately.
+human_cofactors_and_ve,ax04_dose_pid_all_rr,separate,The immunodeficient group pools contacts and recipients. It lacks the role split of the sporadic ratios and overlaps the PID detail.
+human_cofactors_and_ve,ax04_dose_spor_contact_rr,plot,Contacts of recipients — Both sporadic groups report first versus subsequent dose rate ratios for the same 60-day outcome.
+human_cofactors_and_ve,ax04_dose_spor_recip_rr,plot,Vaccine recipients — Both sporadic groups report first versus subsequent dose rate ratios for the same 60-day outcome.
+human_cofactors_and_ve,ax04_dose_total_rr,separate,All VAPP includes the sporadic and immunodeficient cases. A further category would repeat cases.
+human_cofactors_and_ve,ax04_policy_red_pid,plot,People with immunodeficiency — The reported percentage compares annual cases over the same two periods for each group.
+human_cofactors_and_ve,ax04_policy_red_spor_contact,plot,Sporadic cases among contacts — The reported percentage compares annual cases over the same two periods for each group.
+human_cofactors_and_ve,ax04_policy_red_spor_recip,plot,Sporadic cases among recipients — The reported percentage compares annual cases over the same two periods for each group.
+human_cofactors_and_ve,ax04_policy_reduction_total,separate,The overall reduction overlaps the groups and uses a different endpoint code. The text gives 54.3% and Table 4 gives 54%.
+human_cofactors_and_ve,ax04_rr_pid_contact_d1_vs_sub,plot,Contacts of recipients — Both roles have explicit first-dose counts. The ratio direction is ambiguous.
+human_cofactors_and_ve,ax04_rr_pid_recip_d1_vs_sub,plot,Vaccine recipients — Both roles have explicit first-dose counts. The ratio direction is ambiguous.
+human_cofactors_and_ve,andrus_1995_latin_america_bullwho_cof_base,separate,Alternative inclusion rules may count the same recipients more than once.
+human_cofactors_and_ve,andrus_1995_latin_america_bullwho_cof_unknown_sequelae_known_diagnosis,separate,Alternative inclusion rules may count the same recipients more than once.
+human_cofactors_and_ve,andrus_1995_latin_america_bullwho_cof_unknown_sequelae_unknown_diagnosis,separate,Alternative inclusion rules may count the same recipients more than once.
+human_cofactors_and_ve,assaad_1976_who_enquiry_5yr_enquiry_shortc,plot,Contact — The short campaign groups share the printed “none” category.
+human_cofactors_and_ve,assaad_1976_who_enquiry_5yr_enquiry_shortn,plot,No known contact — The short campaign groups share the printed “none” category.
+human_cofactors_and_ve,assaad_1976_who_enquiry_5yr_enquiry_shortp,plot,Possible contact — The short campaign groups share the printed “none” category.
+human_cofactors_and_ve,assaad_1976_who_enquiry_5yr_enquiry_shortr,separate,Recipient dose categories differ across campaign settings and do not match contact categories.
+human_cofactors_and_ve,assaad_1976_who_enquiry_5yr_enquiry_yearc,plot,Contact — Both year-round groups report “none” separately despite different groupings for other doses.
+human_cofactors_and_ve,assaad_1976_who_enquiry_5yr_enquiry_yearn,plot,No known contact — Both year-round groups report “none” separately despite different groupings for other doses.
+human_cofactors_and_ve,assaad_1976_who_enquiry_5yr_enquiry_yearr,separate,Recipient dose categories differ across campaign settings and do not match contact categories.
+human_cofactors_and_ve,na06_cc_im_injection,separate,A single case-control odds ratio has no matching series. The control counts cannot serve as population denominators.
+human_cofactors_and_ve,blake_cg_mopv1_ve_main,separate,Republic of Congo campaign effectiveness is a model estimate without observed clinical counts. The other estimate comes from a different setting.
+human_cofactors_and_ve,blake_tj_mopv1_ve_main,separate,Tajikistan campaign effectiveness is a model estimate without observed clinical counts. The other estimate comes from a different setting.
+human_cofactors_and_ve,bod54_cof_ab_vs_viremia,separate,Nonclinical outcome with an arithmetically combined count. It fails the printed-value requirement.
+human_cofactors_and_ve,bottiger1979_sweden_wpv2_who_exp_id1,separate,The under-seven comparison has a nonclinical endpoint and cannot share a paralytic case axis.
+human_cofactors_and_ve,chin61_dm59_t6_0_4_negro,plot,"0–4 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_0_4_white_lower,plot,"0–4 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_0_4_white_middle,plot,"0–4 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_0_4_white_upper,plot,"0–4 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_15_39_negro,plot,"15–39 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_15_39_white_lower,plot,"15–39 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_15_39_white_middle,plot,"15–39 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_15_39_white_upper,plot,"15–39 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_5_14_negro,plot,"5–14 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_5_14_white_lower,plot,"5–14 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_5_14_white_middle,plot,"5–14 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_5_14_white_upper,plot,"5–14 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_dm59_t6_total_ve,separate,"Des Moines under-40 total repeats the age strata and reports standardized effectiveness, a different measure from case counts."
+human_cofactors_and_ve,chin61_kc59_t7_0_4_negro_lower,plot,"0–4 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_0_4_negro_middle,plot,"0–4 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_0_4_white_lower,plot,"0–4 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_0_4_white_middle,plot,"0–4 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_0_4_white_upper,plot,"0–4 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_15_39_negro_lower,plot,"15–39 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_15_39_negro_middle,plot,"15–39 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_15_39_white_lower,plot,"15–39 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_15_39_white_middle,plot,"15–39 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_15_39_white_upper,plot,"15–39 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_5_14_negro_lower,plot,"5–14 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_5_14_negro_middle,plot,"5–14 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_5_14_white_lower,plot,"5–14 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_5_14_white_middle,plot,"5–14 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_5_14_white_upper,plot,"5–14 years — The stated age band has a printed case count for the same city, historical group and vaccination threshold."
+human_cofactors_and_ve,chin61_kc59_t7_total_ve,separate,"Kansas City under-40 total repeats the age strata and reports standardized effectiveness, a different measure from case counts."
 human_cofactors_and_ve,chumakov_1961_ussr_bullwho_five_ipv,separate,Only one estimated fold reduction in case numbers is available for these regions.
 human_cofactors_and_ve,chumakov_1961_ussr_bullwho_ussr_ab,separate,The estimated carriage duration ratio falls outside the clinical scope.
 human_cofactors_and_ve,cn_gx_2006_cov_1_10y,separate,Only one survey record covers ages 1–10. The age subgroups lack denominators.
@@ -450,3 +504,790 @@ human_cofactors_and_ve,cn_z20_cov_village_3d,plot,The 3-dose group is a distinct
 human_cofactors_and_ve,cn_z20_cov_village_4d,plot,The 4-dose group is a distinct category among the same 88 village children aged 1–5.
 human_cofactors_and_ve,cn_w17_opv_unimmunized_vs_nonpolio,separate,The reported number is a significance test. Some controls lack dose histories and no matching record exists.
 human_cofactors_and_ve,wen14_xj_known,separate,The comparison combines printed counts by arithmetic and has no second primary record.
+human_cofactors_and_ve,cn_zhang_1997_t6_opv_0,plot,Each dose count covers a distinct group among the 59 cases with known histories.
+human_cofactors_and_ve,cn_zhang_1997_t6_opv_1,plot,Each dose count covers a distinct group among the 59 cases with known histories.
+human_cofactors_and_ve,cn_zhang_1997_t6_opv_2,plot,Each dose count covers a distinct group among the 59 cases with known histories.
+human_cofactors_and_ve,cn_zhang_1997_t6_opv_3,plot,Each dose count covers a distinct group among the 59 cases with known histories.
+human_cofactors_and_ve,cn_zhang_1997_t6_opv_4,plot,Each dose count covers a distinct group among the 59 cases with known histories.
+human_cofactors_and_ve,cn_zhang_1997_t6_opv_missing,plot,The 12 cases with unknown histories complete the series and are distinct from zero doses.
+human_cofactors_and_ve,cooper22_t1_diarrhea_aor,separate,Adjusted odds of spread are model estimates without descriptive case counts.
+human_cofactors_and_ve,cooper22_t1_ipv_immunity_aor,separate,Adjusted odds of spread are model estimates without descriptive case counts.
+human_cofactors_and_ve,cooper22_t1_mopv2_rounds_aor,separate,Adjusted odds of spread are model estimates without descriptive case counts.
+human_cofactors_and_ve,cooper22_t1_opv_immunity_aor,separate,Adjusted odds of spread are model estimates without descriptive case counts.
+human_cofactors_and_ve,cooper22_t2_diarrhea_airr,separate,Adjusted incidence rate ratios are model estimates without descriptive case counts.
+human_cofactors_and_ve,cooper22_t2_ipv_immunity_airr,separate,Adjusted incidence rate ratios are model estimates without descriptive case counts.
+human_cofactors_and_ve,cooper22_t2_mopv2_rounds_airr,separate,Adjusted incidence rate ratios are model estimates without descriptive case counts.
+human_cofactors_and_ve,cooper22_t2_opv_immunity_airr,separate,Adjusted incidence rate ratios are model estimates without descriptive case counts.
+human_cofactors_and_ve,il_dav60_t16_1957_2vs0,separate,The two-injection cases recur in both comparisons. Cases and population denominators cover different ages.
+human_cofactors_and_ve,il_dav60_t16_1957_2vs01,separate,The same 11 cases recur and the zero-or-one group includes the zero-dose group.
+human_cofactors_and_ve,il_dav60_t17_1958_all_case_split,separate,The grouped counts are sums. The individual dose counts belong to a single record.
+human_cofactors_and_ve,il_dav60_t18_1958_2vs01_0_4y,plot,The two-injection count covers the same national age range and period as the three-injection count.
+human_cofactors_and_ve,il_dav60_t18_1958_3vs01_0_4y,plot,The three-injection count is distinct and the shared reference group is omitted.
+human_cofactors_and_ve,il_dav60_t19_1958_pv1_vs_other,separate,The grouped counts are sums for a selected subset of the broader case series.
+human_cofactors_and_ve,il_dav60_t21_1957coh_2vs01,separate,"Only one record covers the 1957 birth cohort, which the other local records exclude."
+human_cofactors_and_ve,il_dav60_t22_excl1957_2vs01,plot,The two-injection count shares the local period and birth cohort exclusion with the three-injection count.
+human_cofactors_and_ve,il_dav60_t22_excl1957_3vs01,plot,The three-injection count uses the same local exclusions. Missing population sizes preclude a risk comparison.
+human_cofactors_and_ve,il_dav60_t23_1958_bulbar_by_dose,separate,The grouped counts are derived and nonfatal bulbar cases differ from deaths.
+human_cofactors_and_ve,il_dav60_t23_1958_fatal_by_dose,separate,Death counts combine cells and use a different injection split from the nonfatal cases.
+human_cofactors_and_ve,il_dav60_t24_1959_case_split,separate,The grouped counts are derived and no second record covers 1959.
+human_cofactors_and_ve,davis_1958_exp_1d_vs_0d_10_16,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,davis_1958_exp_1d_vs_0d_5_9,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,davis_1958_exp_1d_vs_0d_all,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,davis_1958_exp_2to3d_vs_0d_0_4,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,davis_1958_exp_2to3d_vs_0d_10_16,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,davis_1958_exp_2to3d_vs_0d_5_9,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,davis_1958_exp_2to3d_vs_0d_all,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,davis_1958_exp_any_ipv_vs_0d_all,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,davis_1958_exp_persist_27_35d,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,davis_1958_exp_throat_children_10fam,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,davlantes23_nopv2_vs_mopv2_emergence,separate,The estimate uses vaccine doses as the denominator and does not measure clinical cases.
+human_cofactors_and_ve,br_crude_fever,plot,Table 2 compares each symptom with its absence. Patients could have both symptoms. Numbers assessed may differ.
+human_cofactors_and_ve,br_crude_gi,plot,Table 2 compares each symptom with its absence. Patients could have both symptoms. Numbers assessed may differ.
+human_cofactors_and_ve,br_crude_opv_4_40d,separate,"The counts cover 3,343 people and the reported risk ratio covers 3,656. The cases can overlap the fever group."
+human_cofactors_and_ve,br_mvr_t4_dose1,separate,The first-dose odds ratio comes from an age-adjusted model.
+human_cofactors_and_ve,br_mvr_t5_dose1,separate,This second model changes the adjustment for the same first-dose comparison.
+human_cofactors_and_ve,debre_1964_saintbrieuc_who_ipv,separate,The contact survey outcome is nonclinical.
+human_cofactors_and_ve,debre_1964_saintbrieuc_who_mixed,separate,Only one record reports the combined clinical outcome. Its two counts occupy different fields.
+human_cofactors_and_ve,d84_cof_lt12mo_vapp_share,separate,One record gives the infant share. The total includes the infants and the subgroups are nested.
+human_cofactors_and_ve,dou14_e1,plot,Table 2 reports 5 confirmed cases in the distinct group with one dose. The shared zero-dose group is omitted.
+human_cofactors_and_ve,dou14_e2,plot,Table 2 reports 2 confirmed cases in the distinct group with two doses. The shared zero-dose group is omitted.
+human_cofactors_and_ve,dou14_e3,plot,Table 2 reports 5 confirmed cases in the distinct group with three or more doses. The shared zero-dose group is omitted.
+human_cofactors_and_ve,dou14_e4,separate,The combined count for two or more doses overlaps both higher dose groups.
+human_cofactors_and_ve,ekl_pv2_cross_protection_ge33,separate,The outcome is subclinical and outside the clinical review.
+human_cofactors_and_ve,ekl_tonsil_bulbar,separate,Only one record splits bulbar cases by surgical history. School prevalence has a different denominator.
+human_cofactors_and_ve,co_andes_order_123,separate,One cohort record gives both zero counts. Neither group has a second comparable record.
+human_cofactors_and_ve,ni_5960_managua_ar,separate,The comparison case count is missing. The onset records describe a different population.
+human_cofactors_and_ve,ni_5960_onset_10_30d,separate,An individual case does not establish a total for the entire onset interval.
+human_cofactors_and_ve,ni_5960_onset_1_9d,separate,"The text states three, Table 6 four. The later anecdote supplies no interval total. Retain conflict pending source reconciliation."
+human_cofactors_and_ve,cs60mx_f1,separate,The record reports a subclinical outcome and supplies no clinical series.
+human_cofactors_and_ve,cs60mx_f2,separate,The record reports a subclinical outcome and supplies no clinical series.
+human_cofactors_and_ve,cs60mx_f3,separate,The record reports a subclinical outcome and supplies no clinical series.
+human_cofactors_and_ve,cs60mx_f4,separate,The record reports a subclinical outcome and supplies no clinical series.
+human_cofactors_and_ve,cs60mx_f5,separate,The record reports a subclinical outcome and supplies no clinical series.
+human_cofactors_and_ve,cs60mx_f6,separate,The record reports a subclinical outcome and supplies no clinical series.
+human_cofactors_and_ve,cs60mx_f7,separate,The record reports a subclinical outcome and supplies no clinical series.
+human_cofactors_and_ve,cs60mx_f8,separate,The record reports a subclinical outcome and supplies no clinical series.
+human_cofactors_and_ve,cs60mx_f9,separate,The record reports a subclinical outcome and supplies no clinical series.
+human_cofactors_and_ve,es_cardenas_ayala_1985_colima_opv,separate,Colima has only one reported case percentage. The complementary category is unreported.
+human_cofactors_and_ve,es_cardenas_ayala_1988_sinaloa_exp1,separate,Table 5 gives one dose comparison. Table 6 repeats it using matched pairs.
+human_cofactors_and_ve,es_cardenas_ayala_1988_sinaloa_exp2,separate,The matched estimate repeats the same dose comparison and supplies no independent case counts.
+human_cofactors_and_ve,es_echezuria_1976_venezuela_exp1,separate,Only one record reports this combined clinical outcome. The two groups have different population denominators.
+human_cofactors_and_ve,cu_dose_order,separate,The two dose counts share one record. The second denominator was derived.
+human_cofactors_and_ve,cu_surge_1992,separate,The 1992 peak is part of the longer period and uses the same comparison group.
+human_cofactors_and_ve,cu_surge_89_92,separate,Table 3 and text differ on the sporadic count (11 versus 10). The single-year comparison nests within 1989–92.
+human_cofactors_and_ve,es_mougrabi_1980_coahuila_dose0,separate,The one-to-three-dose group contains both narrower groups. Six histories are unknown.
+human_cofactors_and_ve,es_mougrabi_1980_coahuila_dose1,separate,The two-to-three-dose group overlaps both other dose groups.
+human_cofactors_and_ve,es_mougrabi_1980_coahuila_dose2,separate,The three-dose cases also appear in both broader groups.
+human_cofactors_and_ve,cr_5960_case286_10d,separate,An individual case cannot form an aggregate clinical series.
+human_cofactors_and_ve,cr_5960_metro_ar,separate,Only one attack rate has a numeric field. The other appears only in notes.
+human_cofactors_and_ve,es_ramos_alvarez_1961_mexico_exp1,separate,Each city has one record. Case ages may extend beyond the denominator age range.
+human_cofactors_and_ve,es_ramos_alvarez_1961_mexico_exp2,separate,Each city has one record. Case ages may extend beyond the denominator age range.
+human_cofactors_and_ve,es_ramos_alvarez_1961_mexico_exp3,separate,Each city has one record. Case ages may extend beyond the denominator age range.
+human_cofactors_and_ve,es_ramos_alvarez_1961_mexico_exp4,separate,Each city has one record. Case ages may extend beyond the denominator age range.
+human_cofactors_and_ve,es_ramos_alvarez_1961_mexico_exp5,separate,The combined counts include the city cases and may cover a wider age range than the denominators.
+human_cofactors_and_ve,esteves_1988_opv_safety_enquiry_adults,separate,Both vaccination categories for adult contacts occur in a single record.
+human_cofactors_and_ve,id_compat_dose_lt3_vs_ge3,separate,Compatible acute flaccid paralysis uses a different case definition.
+human_cofactors_and_ve,id_vdpv_dose_0_vs_ge1,separate,Zero-dose cases are already included in the group with fewer than three doses.
+human_cofactors_and_ve,id_vdpv_dose_lt3_vs_ge3,plot,"Of 41 known histories, 37 meet the same under-three-dose cutoff as the wild poliovirus group."
+human_cofactors_and_ve,id_wpv_dose_lt3_vs_ge3,plot,"Of 7 known histories, 6 meet the same under-three-dose cutoff as the vaccine-derived poliovirus group."
+human_cofactors_and_ve,e11_t3_acute_illness_vapp_vs_nonvapp,separate,The illness count combines groups and the comparison fraction conflicts with the printed percentage.
+human_cofactors_and_ve,e11_t3_dose_order_cont,separate,The main contact count covers zero matching doses. The recipient count covers the first dose.
+human_cofactors_and_ve,e11_t3_dose_order_rec,separate,"The recipient count describes dose order, while the contact count describes prior doses."
+human_cofactors_and_ve,e11_t3_hosp_vapp_vs_nonvapp,separate,The hospital admission count combines groups and uses a different set of available histories.
+human_cofactors_and_ve,e11_t3_im_inj_vapp_vs_nonvapp,separate,The injection count combines groups and depends on which histories were available.
+human_cofactors_and_ve,e11_t3_institutionalized_vapp_vs_nonvapp,separate,The institutional care count combines groups and has its own reporting denominator.
+human_cofactors_and_ve,e11_t3_onset_interval_rec_vs_cont,separate,Both onset medians come from a single record.
+human_cofactors_and_ve,e11_t3_pid_absent,separate,"The finding covers all 46 cases, including both recipients and contacts."
+human_cofactors_and_ve,e11_t3_siblings_lt5_vapp_vs_nonvapp,separate,The sibling count combines groups and is limited to cases with family information.
+human_cofactors_and_ve,g59_cof_ipv2_titer_gt10_vs_lt10_shed,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_ipv2_vs_0_imm,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_ipv2_vs_0_shed_dur,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_ipv2_vs_0_susc,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_ipv3_vs_0_imm,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_ipv3_vs_0_shed_dur,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_ipv3_vs_0_susc,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_natimm_1953_55_all,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_natimm_1956_adult,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_natimm_1956_child,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_natimm_1957_child,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_natimm_vs_susc_shed,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,g59_cof_titer_ge80_vs_le40_rise,separate,The recorded outcome falls outside the clinical case review.
+human_cofactors_and_ve,goni_2024_niger_afp_cvdpv_injection,separate,Single exposure percentage among all acute flaccid paralysis reports. No comparison group or confirmed-polio denominator.
+human_cofactors_and_ve,in_g06_ve_t1_all,plot,Both serotypes have national per-dose efficacy estimates from Model 1 for the same years.
+human_cofactors_and_ve,in_g06_ve_t1_bihar,plot,Bihar — Model 2 reports regional tOPV efficacy percentages for confirmed PV1 polio over the same years.
+human_cofactors_and_ve,in_g06_ve_t1_roi,plot,Rest of India — Model 2 reports regional tOPV efficacy percentages for confirmed PV1 polio over the same years.
+human_cofactors_and_ve,in_g06_ve_t1_up,plot,Uttar Pradesh — Model 2 reports regional tOPV efficacy percentages for confirmed PV1 polio over the same years.
+human_cofactors_and_ve,in_g06_ve_t3_all,plot,Both serotypes have national per-dose efficacy estimates from Model 1 for the same years.
+human_cofactors_and_ve,in_g06_ve_t3_bihar,plot,Bihar — Model 2 reports regional tOPV efficacy percentages for confirmed PV3 polio over the same years.
+human_cofactors_and_ve,in_g06_ve_t3_roi,plot,Rest of India — Model 2 reports regional tOPV efficacy percentages for confirmed PV3 polio over the same years.
+human_cofactors_and_ve,in_g06_ve_t3_up,plot,Uttar Pradesh — Model 2 reports regional tOPV efficacy percentages for confirmed PV3 polio over the same years.
+human_cofactors_and_ve,in_g07_ve_any_opv_up_2006,plot,Both periods report per-dose efficacy for any oral polio vaccine in Uttar Pradesh.
+human_cofactors_and_ve,in_g07_ve_any_opv_up_pre,plot,Both periods report per-dose efficacy for any oral polio vaccine in Uttar Pradesh.
+human_cofactors_and_ve,in_g07_ve_mopv1_nr_bihar,plot,Bihar — Table 2 reports regional mOPV1 efficacy percentages for confirmed PV1 polio with no routine tOPV assumed.
+human_cofactors_and_ve,in_g07_ve_mopv1_nr_roi,plot,Rest of India — Table 2 reports regional mOPV1 efficacy percentages for confirmed PV1 polio with no routine tOPV assumed.
+human_cofactors_and_ve,in_g07_ve_mopv1_nr_up,plot,Uttar Pradesh — Table 2 reports regional mOPV1 efficacy percentages for confirmed PV1 polio with no routine tOPV assumed.
+human_cofactors_and_ve,in_g07_ve_mopv1_r3_bihar,plot,Bihar — Table 2 reports regional mOPV1 efficacy percentages for confirmed PV1 polio with first 3 doses assumed routine tOPV.
+human_cofactors_and_ve,in_g07_ve_mopv1_r3_roi,plot,Rest of India — Table 2 reports regional mOPV1 efficacy percentages for confirmed PV1 polio with first 3 doses assumed routine tOPV.
+human_cofactors_and_ve,in_g07_ve_mopv1_r3_up,plot,Uttar Pradesh — Table 2 reports regional mOPV1 efficacy percentages for confirmed PV1 polio with first 3 doses assumed routine tOPV.
+human_cofactors_and_ve,in_g07_ve_topv_nr_bihar,plot,Bihar — Table 2 reports regional tOPV efficacy percentages for confirmed PV1 polio with no routine tOPV assumed.
+human_cofactors_and_ve,in_g07_ve_topv_nr_roi,plot,Rest of India — Table 2 reports regional tOPV efficacy percentages for confirmed PV1 polio with no routine tOPV assumed.
+human_cofactors_and_ve,in_g07_ve_topv_nr_up,plot,Uttar Pradesh — Table 2 reports regional tOPV efficacy percentages for confirmed PV1 polio with no routine tOPV assumed.
+human_cofactors_and_ve,g09_t2_chall_roi_pv1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_chall_roi_pv3,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_chall_upb_pv1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_chall_upb_pv3,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_mopv1_sabin1_1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_mopv1_sabin1_2_4,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_mopv1_sabin1_5_7,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_mopv1_sabin1_8_11,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_mopv3_sabin3_1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin1_1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin1_2_4,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin1_5_7,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin1_8_11,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin1_ge12,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin2_1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin2_2_4,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin2_5_7,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin2_8_11,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin2_ge12,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin3_1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin3_2_4,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin3_5_7,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin3_8_11,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_roi_topv_sabin3_ge12,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_mopv1_sabin1_1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_mopv1_sabin1_2_4,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_mopv1_sabin1_5_7,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_mopv1_sabin1_8_11,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_mopv1_sabin1_ge12,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_mopv3_sabin3_1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_mopv3_sabin3_2_4,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_mopv3_sabin3_5_7,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin1_1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin1_2_4,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin1_5_7,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin1_8_11,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin1_ge12,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin2_1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin2_2_4,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin2_5_7,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin2_8_11,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin2_ge12,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin3_1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin3_2_4,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin3_5_7,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin3_8_11,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_t2_or_upb_topv_sabin3_ge12,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_txt_mopv1_vs_topv_ge5_upb,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_txt_take_upb_vs_roi_pv1,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_txt_take_upb_vs_roi_pv2,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,g09_txt_take_upb_vs_roi_pv3,separate,The outcome is nonclinical and falls outside the clinical review.
+human_cofactors_and_ve,gregory_t3_iv_im_injection,separate,The injection and water questions define different exposure groups without a shared reference group.
+human_cofactors_and_ve,gregory_t3_usual_covered_well,separate,Multiple water sources could be selected. No matching mortality comparison uses the same reference group.
+human_cofactors_and_ve,gregory_txt_opv_ge1_dose,separate,The numeric effect field is a P value. Vaccination percentages refer only to known histories with unspecified denominators.
+human_cofactors_and_ve,hao_2008_japan_vapp_jjid_exp_id1,separate,First- and second-dose case counts lack dose denominators. The author-estimated risk ratio cannot substitute for printed rates.
+human_cofactors_and_ve,h64_ipv_0_vs_3p,separate,The comparison pools the 3 and 4+ categories and omits other histories from its two count fields. The pooled count also differs across reports.
+human_cofactors_and_ve,h64_onset_ep_lt12_vs_ge12,separate,The epidemic-area split combines multiple intervals in each count. It cannot be aligned with the nonepidemic three-day categories.
+human_cofactors_and_ve,h64_onset_ne_12_15,plot,Verified Figure 5 count in the same nonepidemic series. The nine intervals account for all 57 cases.
+human_cofactors_and_ve,h64_onset_ne_15_18,plot,Verified Figure 5 count in the same nonepidemic series. The nine intervals account for all 57 cases.
+human_cofactors_and_ve,h64_onset_ne_18_21,plot,Verified Figure 5 count in the same nonepidemic series. The nine intervals account for all 57 cases.
+human_cofactors_and_ve,h64_onset_ne_21_24,plot,Verified Figure 5 count in the same nonepidemic series. The nine intervals account for all 57 cases.
+human_cofactors_and_ve,h64_onset_ne_24_27,plot,Verified Figure 5 count in the same nonepidemic series. The nine intervals account for all 57 cases.
+human_cofactors_and_ve,h64_onset_ne_27_30,plot,Verified Figure 5 count in the same nonepidemic series. The nine intervals account for all 57 cases.
+human_cofactors_and_ve,h64_onset_ne_3_6,plot,Verified Figure 5 count in the same nonepidemic series. The nine intervals account for all 57 cases.
+human_cofactors_and_ve,h64_onset_ne_6_9,plot,Verified Figure 5 count in the same nonepidemic series. The nine intervals account for all 57 cases.
+human_cofactors_and_ve,h64_onset_ne_9_12,plot,Verified Figure 5 count in the same nonepidemic series. The nine intervals account for all 57 cases.
+human_cofactors_and_ve,hj_ascertainment_weinberg,separate,Plural births among classified report cards measure completeness of ascertainment. The denominator is neither twin pairs nor relatives examined.
+human_cofactors_and_ve,hj_mz_any_clinical_Pp,separate,The combined illness count is a reconstructed sum and includes a broader outcome than paralysis.
+human_cofactors_and_ve,hj_mz_vs_dz_fam5_single,separate,Recounting the triplet set as one pair creates a derived alternative to the full pair series.
+human_cofactors_and_ve,hj_mz_vs_dz_lt4yr,separate,The under-4 onset group is reconstructed and nested inside the under-8 group.
+human_cofactors_and_ve,hj_mz_vs_dz_lt8yr,separate,The reconstructed under-8 onset group overlaps both the younger subset and full pair series.
+human_cofactors_and_ve,hj_mz_vs_dz_pairwise,separate,"The two twin groups occupy different columns in one record. The single effect value is a P value, and pair denominators differ from individual relatives."
+human_cofactors_and_ve,hj_mz_vs_dz_probandwise,separate,Reconstructed proband counts weight concordant pairs differently from the printed pairwise series.
+human_cofactors_and_ve,hj_mz_vs_dz_residual_or_death,separate,The residual paralysis or death subset was reconstructed from case accounts and overlaps the full series.
+human_cofactors_and_ve,hj_parental_consanguinity,separate,"The zero counts families meeting a parental relatedness criterion among those with known ancestry, a different unit from affected relatives."
+human_cofactors_and_ve,hj_t2_all_sibs,plot,All non-twin siblings — Table 2 counts affected individuals identified by direct examination in distinct relationship groups.
+human_cofactors_and_ve,hj_t2_exposed_sibs,separate,Household-exposed siblings are already included in all non-twin siblings. Plotting both as distinct groups would repeat cases.
+human_cofactors_and_ve,hj_t2_first_cousins,plot,First cousins — Table 2 counts affected individuals identified by parental history in distinct relationship groups.
+human_cofactors_and_ve,hj_t2_half_sibs,separate,Half-sibling ascertainment is unspecified. The printed zero among four cannot be assigned to either examination or history alone.
+human_cofactors_and_ve,hj_t2_nephews_nieces,plot,Nephews and nieces — Table 2 counts affected individuals identified by parental history in distinct relationship groups.
+human_cofactors_and_ve,hj_t2_parents,plot,Parents examined — Table 2 counts affected individuals identified by direct examination in distinct relationship groups.
+human_cofactors_and_ve,hj_t2_uncles_aunts,plot,Uncles and aunts — Table 2 counts affected individuals identified by parental history in distinct relationship groups.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp1,separate,The pooled count repeats all five age bands.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp10,plot,The APT plus pertussis group reports a 30-day count of paralysed injected arms.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp11,plot,The pertussis group reports a 30-day count of paralysed injected legs.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp12,plot,The pertussis group reports a 30-day count of paralysed injected arms.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp13,plot,0–23 months has a separate count of cases ever inoculated in the matched sample.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp14,plot,24–59 months has a separate count of cases ever inoculated in the matched sample.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp15,separate,The pooled count repeats both matched age groups.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp16,plot,Day 1 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp17,plot,Day 7 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp18,plot,Day 8 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp19,plot,Day 9 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp2,plot,0–11 months is a distinct age band with a reported count of cases ever inoculated.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp20,plot,Day 10 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp21,plot,Day 11 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp22,plot,Day 12 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp23,plot,Day 13 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp24,plot,Day 14 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp25,plot,Day 15 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp26,plot,Day 16 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp27,plot,Day 17 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp28,plot,Day 18 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp29,plot,Day 19 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp3,plot,12–23 months is a distinct age band with a reported count of cases ever inoculated.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp30,plot,Day 20 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp31,plot,Day 21 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp32,plot,Day 22 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp33,plot,Day 25 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp34,plot,Day 28 has a reported count of cases with paralysis of the injected limb at ages 0–23 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp35,separate,The total for 0–23 months includes the individual days.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp36,plot,Day 10 has a reported count of cases with paralysis of the injected limb at ages 24–59 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp37,plot,Day 11 has a reported count of cases with paralysis of the injected limb at ages 24–59 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp38,plot,Day 12 has a reported count of cases with paralysis of the injected limb at ages 24–59 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp39,plot,Day 13 has a reported count of cases with paralysis of the injected limb at ages 24–59 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp4,plot,24–35 months is a distinct age band with a reported count of cases ever inoculated.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp40,plot,Day 14 has a reported count of cases with paralysis of the injected limb at ages 24–59 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp41,plot,Day 16 has a reported count of cases with paralysis of the injected limb at ages 24–59 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp42,plot,Day 19 has a reported count of cases with paralysis of the injected limb at ages 24–59 months.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp43,separate,The total for 24–59 months includes the individual days.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp5,plot,36–47 months is a distinct age band with a reported count of cases ever inoculated.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp6,plot,48–59 months is a distinct age band with a reported count of cases ever inoculated.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp7,plot,The APT group reports a 30-day count of paralysed injected legs.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp8,plot,The APT group reports a 30-day count of paralysed injected arms.
+human_cofactors_and_ve,hill_1950_inoculation_bmj_exp9,plot,The APT plus pertussis group reports a 30-day count of paralysed injected legs.
+human_cofactors_and_ve,fi84_hovi_ipv_ve_program,separate,"The authors report efficacy above 95%, with no comparable programme estimate."
+human_cofactors_and_ve,inh_1963_france_1954_61_e1,plot,"1954–1955 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e10,plot,"1954–1955 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e100,separate,The overall pregnancy or recent birth count repeats the count for women aged 15 or older for the same period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e101,separate,The overall pregnancy or recent birth count repeats the count for women aged 15 or older for the same period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e102,separate,The overall pregnancy or recent birth count repeats the count for women aged 15 or older for the same period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e103,separate,The overall pregnancy or recent birth count repeats the count for women aged 15 or older for the same period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e104,separate,The overall pregnancy or recent birth count repeats the count for women aged 15 or older for the same period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e105,separate,The overall pregnancy or recent birth count repeats the count for women aged 15 or older for the same period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e106,separate,The overall pregnancy or recent birth count repeats the count for women aged 15 or older for the same period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e107,separate,The overall pregnancy or recent birth count repeats the count for women aged 15 or older for the same period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e108,separate,The overall pregnancy or recent birth count repeats the count for women aged 15 or older for the same period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e109,plot,Nonparalytic has a printed history count among 190 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e11,plot,"1956 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e110,plot,Limited paresis or paralysis has a printed history count among 1156 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e111,plot,Extensive paralysis has a printed history count among 1835 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e112,plot,Respiratory or bulbar has a printed history count among 462 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e113,plot,Form unknown has a printed history count among 240 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e114,plot,Recovered has a printed history count among 2884 assessed cases. Compare by outcome only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e115,plot,Died has a printed history count among 222 assessed cases. Compare by outcome only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e116,plot,Nonparalytic has a printed history count among 189 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e117,plot,Limited paresis or paralysis has a printed history count among 1154 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e118,plot,Extensive paralysis has a printed history count among 1838 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e119,plot,Respiratory or bulbar has a printed history count among 455 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e12,plot,"1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e120,plot,Form unknown has a printed history count among 157 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e121,plot,Recovered has a printed history count among 2842 assessed cases. Compare by outcome only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e122,plot,Died has a printed history count among 232 assessed cases. Compare by outcome only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e123,plot,Nonparalytic has a printed history count among 189 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e124,plot,Limited paresis or paralysis has a printed history count among 1154 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e125,plot,Extensive paralysis has a printed history count among 1838 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e126,plot,Respiratory or bulbar has a printed history count among 455 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e127,plot,Form unknown has a printed history count among 157 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e128,plot,Recovered has a printed history count among 2842 assessed cases. Compare by outcome only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e129,plot,Died has a printed history count among 232 assessed cases. Compare by outcome only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e13,plot,"1958 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e130,plot,Nonparalytic has a printed history count among 189 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e131,plot,Limited paresis or paralysis has a printed history count among 1154 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e132,plot,Extensive paralysis has a printed history count among 1838 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e133,plot,Respiratory or bulbar has a printed history count among 455 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e134,plot,Form unknown has a printed history count among 157 assessed cases. Compare by clinical form only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e135,plot,Recovered has a printed history count among 2842 assessed cases. Compare by outcome only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e136,plot,Died has a printed history count among 232 assessed cases. Compare by outcome only within this history and period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e137,separate,This overall injection count includes the clinical forms and has no comparable overall record.
+human_cofactors_and_ve,inh_1963_france_1954_61_e138,separate,The vaccination count is an arithmetic sum and has no second comparable primary record.
+human_cofactors_and_ve,inh_1963_france_1954_61_e139,plot,1954–1955 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e14,plot,"1959–1960 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e140,plot,1956 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e141,plot,1957 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e142,plot,1958 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e143,plot,1959–1960 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e144,plot,1961 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e145,plot,1954–1957 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e146,plot,1958–1961 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e147,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e148,plot,1954–1955 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e149,plot,1956 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e15,plot,"1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e150,plot,1957 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e151,plot,1958 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e152,plot,1959–1960 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e153,plot,1961 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e154,plot,1954–1957 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e155,plot,1958–1961 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e156,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e157,plot,1954–1955 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e158,plot,1956 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e159,plot,1957 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e16,plot,"1954–1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e160,plot,1958 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e161,plot,1959–1960 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e162,plot,1961 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e163,plot,1954–1957 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e164,plot,1958–1961 has a printed count for the same group and history over equal spans. No group denominator is given.
+human_cofactors_and_ve,inh_1963_france_1954_61_e165,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e17,plot,"1958–1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e18,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e19,plot,"1954–1955 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e2,plot,"1956 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e20,plot,"1956 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e21,plot,"1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e22,plot,"1958 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e23,plot,"1959–1960 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e24,plot,"1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e25,plot,"1954–1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e26,plot,"1958–1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e27,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e28,plot,"1954–1955 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e29,plot,"1956 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e3,plot,"1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e30,plot,"1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e31,plot,"1958 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e32,plot,"1959–1960 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e33,plot,"1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e34,plot,"1954–1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e35,plot,"1958–1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e36,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e37,plot,"1954–1955 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e38,plot,"1956 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e39,plot,"1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e4,plot,"1958 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e40,plot,"1958 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e41,plot,"1959–1960 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e42,plot,"1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e43,plot,"1954–1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e44,plot,"1958–1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e45,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e46,plot,"1954–1955 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e47,plot,"1956 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e48,plot,"1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e49,plot,"1958 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e5,plot,"1959–1960 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e50,plot,"1959–1960 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e51,plot,"1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e52,plot,"1954–1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e53,plot,"1958–1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e54,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e55,plot,"1954–1955 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e56,plot,"1956 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e57,plot,"1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e58,plot,"1958 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e59,plot,"1959–1960 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e6,plot,"1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e60,plot,"1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e61,plot,"1954–1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e62,plot,"1958–1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e63,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e64,plot,Table XXIII gives five cases across the shorter periods through 1957 but three for 1954–57 combined. Each figure shows the printed counts. The number of histories varies by period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e65,plot,Table XXIII gives five cases across the shorter periods through 1957 but three for 1954–57 combined. Each figure shows the printed counts. The number of histories varies by period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e66,plot,Table XXIII gives five cases across the shorter periods through 1957 but three for 1954–57 combined. Each figure shows the printed counts. The number of histories varies by period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e67,plot,Table XXIII gives five cases across the shorter periods through 1957 but three for 1954–57 combined. Each figure shows the printed counts. The number of histories varies by period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e68,plot,Table XXIII gives five cases across the shorter periods through 1957 but three for 1954–57 combined. Each figure shows the printed counts. The number of histories varies by period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e69,plot,Table XXIII gives five cases across the shorter periods through 1957 but three for 1954–57 combined. Each figure shows the printed counts. The number of histories varies by period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e7,plot,"1954–1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e70,plot,Table XXIII gives five cases across the shorter periods through 1957 but three for 1954–57 combined. Each figure shows the printed counts. The number of histories varies by period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e71,plot,Table XXIII gives five cases across the shorter periods through 1957 but three for 1954–57 combined. Each figure shows the printed counts. The number of histories varies by period.
+human_cofactors_and_ve,inh_1963_france_1954_61_e72,separate,No second eight-year interval exists. The shorter periods disagree with the printed total.
+human_cofactors_and_ve,inh_1963_france_1954_61_e73,plot,"1954–1955 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e74,plot,"1956 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e75,plot,"1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e76,plot,"1958 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e77,plot,"1959–1960 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e78,plot,"1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e79,plot,"1954–1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e8,plot,"1958–1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e80,plot,"1958–1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e81,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e82,plot,"1954–1955 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e83,plot,"1956 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e84,plot,"1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e85,plot,"1958 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e86,plot,"1959–1960 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e87,plot,"1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e88,plot,"1954–1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e89,plot,"1958–1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e9,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e90,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,inh_1963_france_1954_61_e91,plot,"1954–1955 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e92,plot,"1956 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e93,plot,"1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e94,plot,"1958 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e95,plot,"1959–1960 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e96,plot,"1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e97,plot,"1954–1957 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e98,plot,"1958–1961 has a printed count for the same group and history over equal spans. Usable histories vary, so compare counts only."
+human_cofactors_and_ve,inh_1963_france_1954_61_e99,separate,The full 1954–1961 count includes the shorter periods and has no independent eight-year comparison.
+human_cofactors_and_ve,it_ita00_ar_agamma,separate,"Only one case is recorded, with no comparable second group."
+human_cofactors_and_ve,it_kb09_cd155_vapp_vs_it_ctrl,separate,Genotype data fall outside the clinical review. The two case groups also differ in size and age coverage.
+human_cofactors_and_ve,it_kb09_cd155_wpv_vs_it_ctrl,separate,The genotype comparison reuses controls and has no clinical series with comparable ages.
+human_cofactors_and_ve,it_lar22_pv2_ipv_vs_opv_irr,separate,Loss of type 2 antibody protection is a laboratory outcome.
+human_cofactors_and_ve,it_lar22_pv3_ipv_vs_opv_irr,separate,Loss of type 3 antibody protection is a laboratory outcome.
+human_cofactors_and_ve,it_lar22_pv3_ipv_vs_opv_or,separate,Seropositivity is a laboratory outcome measured in adjusted odds.
+human_cofactors_and_ve,ru_06_13_dose_order_rvapp,separate,Only one record describes dose order among recipients. The other shares concern different groups.
+human_cofactors_and_ve,ru_06_13_humoral_pid_share,separate,Only 23 cases had immune assessments. The medical history group has a different denominator.
+human_cofactors_and_ve,ru_06_13_orphanage_cvapp,separate,Residence concerns contacts only. The 15 recipients form a different group of the same size.
+human_cofactors_and_ve,ru_06_13_premorbid_share,separate,Only 21 cases have known medical histories and the diagnoses overlap.
+human_cofactors_and_ve,rus18_contact,separate,The full-period vaccination split among contacts differs from the exposure split by period.
+human_cofactors_and_ve,rus18_period0,plot,The first interval gives separate recipient and contact counts under the same 60-day definition as the second.
+human_cofactors_and_ve,rus18_period1,plot,The second interval covers distinct years with the same case groups. Only period counts are comparable.
+human_cofactors_and_ve,rus18_period2,separate,The combined period repeats both shorter intervals.
+human_cofactors_and_ve,jk_sev_asymmetric,separate,"Missing assessments differ across symptoms, so positive counts cannot compare symptom frequency."
+human_cofactors_and_ve,jk_sev_fever,separate,Fever and rapid progression have equal positive counts but different numbers assessed.
+human_cofactors_and_ve,jk_sev_limbs,separate,Table 1 limb distributions already displayed in cr_671e0f00c3c0b412_10 through _12 and cr_73eba01860e9c9c5_10 through _12.
+human_cofactors_and_ve,jk_sev_prog_3d,separate,The assessed group differs from the fever group and cases can have both features.
+human_cofactors_and_ve,jk_sev_res60,separate,"The 60-day assessment excludes deaths, losses and missing outcomes and has no comparable follow-up row."
+human_cofactors_and_ve,jk_ve_mopv1_wpv1,plot,"Both formulations use the same 1,739 matched type 1 cases and measure effectiveness per dose."
+human_cofactors_and_ve,jk_ve_mopv3_wpv3,plot,Both formulations use the same 812 matched type 3 cases and measure effectiveness per dose.
+human_cofactors_and_ve,jk_ve_topv_cvdpv2,plot,"The study compares trivalent effectiveness per dose across virus types, with 184 matched cases for vaccine-derived type 2."
+human_cofactors_and_ve,jk_ve_topv_wpv1,plot,The type 1 estimate shares cases with the monovalent estimate and the same per-dose measure with other trivalent estimates.
+human_cofactors_and_ve,jk_ve_topv_wpv3,plot,The type 3 estimate shares cases with the monovalent estimate and the same per-dose measure with other trivalent estimates.
+human_cofactors_and_ve,jensen1935_denmark_1934_main_delay,separate,The two timing groups have unequal denominators and occupy a single record.
+human_cofactors_and_ve,gb_dose1_vs_subseq_rec,separate,The combined later doses use calculated sums and lack a separate primary record.
+human_cofactors_and_ve,gb_rec_pid_split,separate,The immune status split occupies one record. The dose comparison uses doses as denominators.
+human_cofactors_and_ve,jp_mie_2008_abscess,separate,This history and the onset record describe the same case.
+human_cofactors_and_ve,jp_mie_2008_onset,separate,Only one case has an onset interval in this setting.
+human_cofactors_and_ve,jp_jlprc6_t4_days_0_4,plot,"Distinct onset intervals count cases in the same vaccinated cohort of 251,300."
+human_cofactors_and_ve,jp_jlprc6_t4_days_10_16,plot,"Distinct onset intervals count cases in the same vaccinated cohort of 251,300."
+human_cofactors_and_ve,jp_jlprc6_t4_days_5_9,plot,"Distinct onset intervals count cases in the same vaccinated cohort of 251,300."
+human_cofactors_and_ve,jp_jlprc6_t4_salk_neg,plot,Table 4 gives counts for the same 16 days. The group sizes by prior vaccination disagree with the pooled totals. Counts alone cannot establish relative risks.
+human_cofactors_and_ve,jp_jlprc6_t4_salk_pos,plot,Table 4 gives counts for the same 16 days. The group sizes by prior vaccination disagree with the pooled totals. Counts alone cannot establish relative risks.
+human_cofactors_and_ve,jp_jlprc6_t4_ve_fukuoka,plot,The study groups differed in size. Counts come from Table 4. Prior Salk vaccination could occur in either group.
+human_cofactors_and_ve,jp_jlprc6_t4_ve_hokkaido,plot,"Tables 4 and 6 disagree about the unvaccinated population (25,774 versus 14,544). Counts come from Table 4. Prior Salk vaccination could occur in either group."
+human_cofactors_and_ve,jp_jlprc6_t4_ve_kumamoto,plot,"Table 4 gives 48,380 unvaccinated children, whereas Tables 5 and 6 give 24,380. Counts come from Table 4. Prior Salk vaccination could occur in either group."
+human_cofactors_and_ve,jp84_cof_onset_interval,separate,The onset split covers all typical paralytic cases and overlaps the narrower type 3 series.
+human_cofactors_and_ve,jp84_cof_pv3_lot301_single,separate,One type 3 subset record covers two unequal periods and overlaps the national series.
+human_cofactors_and_ve,jp_takatsu_1973_bullwho_time,separate,Only one record divides category A cases by vaccination timing.
+human_cofactors_and_ve,kalthan_2021_car_cvdpv2_exp1,separate,Oral vaccine history excludes two cases with unknown status and overlaps the other vaccine classification.
+human_cofactors_and_ve,kalthan_2021_car_cvdpv2_exp2,separate,"Inactivated vaccine history excludes four cases with unknown status, giving a different case denominator."
+human_cofactors_and_ve,kew02_opv_0_OPV,plot,"The vaccination history groups partition the same 21 confirmed cases, including unknown histories."
+human_cofactors_and_ve,kew02_opv_3_OPV,plot,"The vaccination history groups partition the same 21 confirmed cases, including unknown histories."
+human_cofactors_and_ve,kew02_opv_incomplete_OPV,plot,"The vaccination history groups partition the same 21 confirmed cases, including unknown histories."
+human_cofactors_and_ve,kew02_opv_unknown,plot,"The vaccination history groups partition the same 21 confirmed cases, including unknown histories."
+human_cofactors_and_ve,kh03_persist_by_dose_gt1,separate,The outcome is nonclinical and the population is limited to vaccine recipients.
+human_cofactors_and_ve,kh03_persist_mortality_vs_other,separate,Only one record reports mortality before the follow-up cutoff. The groups differ in size.
+human_cofactors_and_ve,tw_kf84_nat_case_0d,plot,Each reported percentage uses the national group with known vaccination history.
+human_cofactors_and_ve,tw_kf84_nat_case_1d,plot,Each reported percentage uses the national group with known vaccination history.
+human_cofactors_and_ve,tw_kf84_nat_case_2d,plot,Each reported percentage uses the national group with known vaccination history.
+human_cofactors_and_ve,tw_kf84_nat_case_3plus,plot,Each reported percentage uses the national group with known vaccination history.
+human_cofactors_and_ve,tw_kf84_ve_1dose,plot,"Clinical effectiveness estimates share the same counties, age range and zero-dose reference."
+human_cofactors_and_ve,tw_kf84_ve_2dose,plot,"Clinical effectiveness estimates share the same counties, age range and zero-dose reference."
+human_cofactors_and_ve,tw_kf84_ve_3plus,plot,"Clinical effectiveness estimates share the same counties, age range and zero-dose reference."
+human_cofactors_and_ve,tw_kf84_yl_cc_opv_lt2_vs_ge2,separate,The single odds ratio has an ambiguous reference group. Case and control percentages are displayed separately in cr_8584f44cc741dfd6_2 and _3.
+human_cofactors_and_ve,tw_kf84_yl_mv_0_vs_3plus,separate,Only one adjusted dose comparison is available. The crude estimate uses different dose groups.
+human_cofactors_and_ve,tw_kf84_yl_mv_nonmuni_water,separate,The water source comparison spans households outside the municipal water subgroup used for toilet sharing.
+human_cofactors_and_ve,tw_kf84_yl_mv_shared_toilet_muni_water,separate,Only the toilet sharing comparison is restricted to municipal water households.
+human_cofactors_and_ve,fi_1960_hap_sharing,separate,Figure 1 gives family observations. The combined count was reconstructed and does not count clinical cases.
+human_cofactors_and_ve,fi_8485_hla_b18,separate,The record describes a genetic marker comparison outside the clinical review.
+human_cofactors_and_ve,fi_8485_hla_bw16,separate,The record describes a genetic marker comparison outside the clinical review.
+human_cofactors_and_ve,fi_8485_hla_cw2,separate,The record describes a genetic marker comparison outside the clinical review.
+human_cofactors_and_ve,fi_8485_hla_dr2,separate,The record describes a genetic marker comparison outside the clinical review.
+human_cofactors_and_ve,kohler_2002_india_vapp_bullwho_cof_class,separate,Recipient status divides the full case series across two fields. The dose split covers recipients alone.
+human_cofactors_and_ve,kohler_2002_india_vapp_bullwho_cof_dose,separate,First and subsequent doses subdivide the recipient count already included in the full series.
+human_cofactors_and_ve,ko03_inj_exact_cond_adj_opv,separate,"The adjusted odds ratio describes the same cases as the other analyses, with total doses held constant."
+human_cofactors_and_ve,ko03_inj_exact_cond_adj_prior_opv,separate,The sensitivity analysis changes which doses enter adjustment and reuses the same cases.
+human_cofactors_and_ve,ko03_inj_exact_cond_unadj,separate,This unadjusted conditional estimate repeats the same contrast under a different model.
+human_cofactors_and_ve,ko03_inj_matched_unadj,separate,The abstract and body disagree on adjustment status. The estimate also repeats the matched contrast.
+human_cofactors_and_ve,ko03_inj_unmatched,separate,Only one record gives injection counts. Other analyses report odds ratios for the same exposure.
+human_cofactors_and_ve,ko03_opv_total_1_2_vs_0,plot,Table 1 prints the 1–2 dose case count separately from controls and the shared zero-dose reference.
+human_cofactors_and_ve,ko03_opv_total_ge3_vs_0,plot,Table 1 prints the ≥3 dose case count for the same known-history cases as the 1–2 dose group.
+human_cofactors_and_ve,pl_p2_chat_28d,plot,Table 7 covers separate campaigns with different numbers vaccinated. The text gives 28 type 3 campaign cases but the daily entries sum to 27. Counts do not establish a cause.
+human_cofactors_and_ve,pl_p2_comm_t1_6wk,plot,Table 9 reports observed community cases over the same six-week interval after the type 1 campaign.
+human_cofactors_and_ve,pl_p2_comm_t3_6wk,plot,Table 9 gives the observed six-week community count after the type 3 campaign separately from estimated excess cases.
+human_cofactors_and_ve,pl_p2_fox_28d,plot,Table 7 covers separate campaigns with different numbers vaccinated. The text gives 28 type 3 campaign cases but the daily entries sum to 27. Counts do not establish a cause.
+human_cofactors_and_ve,pl_p2_ve_par,separate,The combined schedule estimate uses follow-up from seven weeks onward. The single-schedule estimate specifies a calendar period.
+human_cofactors_and_ve,pl_p2_ve_t1only_60,separate,The single-schedule estimate covers the second half of 1960 and shares a comparator with the combined schedule.
+human_cofactors_and_ve,us56_chicago_provoc,separate,The two limb counts occupy separate fields and omit the bilateral category from that pair.
+human_cofactors_and_ve,us56_nfip_fig6_0d,plot,Figure 6 prints the paralytic percentage among hospitalized cases with no IPV doses.
+human_cofactors_and_ve,us56_nfip_fig6_1d,plot,Figure 6 uses the same hospitalized case definition and dates for one IPV dose.
+human_cofactors_and_ve,us56_nfip_fig6_2d,plot,Figure 6 prints the two-dose percentage among hospitalized cases in the same survey.
+human_cofactors_and_ve,us56_nfip_fig6_3dp,plot,Figure 6 reports three or more doses as one category within the hospitalized series.
+human_cofactors_and_ve,us56_t5_0_4,plot,The printed percentage uses all vaccinated polio cases aged 0–4 as its denominator.
+human_cofactors_and_ve,us56_t5_10_14,plot,Table 5 uses vaccinated cases aged 10–14 as the denominator for the paralytic share.
+human_cofactors_and_ve,us56_t5_15_19,plot,Table 5 reports the same paralytic share among vaccinated cases aged 15–19.
+human_cofactors_and_ve,us56_t5_20p,plot,Table 5 retains ages 20 and older as one group of vaccinated cases with a printed paralytic percentage.
+human_cofactors_and_ve,us56_t5_5_9,plot,Table 5 reports the paralytic percentage among vaccinated cases aged 5–9 under the same definition.
+human_cofactors_and_ve,us56_t7_ca,separate,California covers ages 0–14 while both other states include ages 15–19.
+human_cofactors_and_ve,us56_t7_fl,separate,Florida covers ages 0–19 in June–August. California differs in age coverage and Minnesota in calendar months.
+human_cofactors_and_ve,us56_t7_mn,separate,Minnesota covers August–October while the other states cover June–August.
+human_cofactors_and_ve,luo13_opv_child_0d,plot,The zero-dose count is a distinct category among the ten confirmed child cases.
+human_cofactors_and_ve,luo13_opv_child_1_2d,plot,The 1–2 dose count uses the same confirmed cases under age 15 and preserves the printed interval.
+human_cofactors_and_ve,luo13_opv_child_ge3d,plot,The ≥3 dose count completes the printed categories for the same ten children.
+human_cofactors_and_ve,mk17_cvid_chronic,separate,"The endpoint is duration of virus shedding, outside the clinical review."
+human_cofactors_and_ve,mk17_hic_chronic,separate,"The endpoint is duration of virus shedding, outside the clinical review."
+human_cofactors_and_ve,glb_vdpv2_afp_zero_dose_share,separate,Only one dose category has a reported percentage. No second primary record is available.
+human_cofactors_and_ve,mag61_cf_t4_bbs_mm_v2p_vs_nv,plot,Each clinical category reports the same classification percentage among inpatients with at least two IPV doses.
+human_cofactors_and_ve,mag61_cf_t4_bbs_sev_v2p_vs_nv,plot,Each clinical category reports the same classification percentage among inpatients with at least two IPV doses.
+human_cofactors_and_ve,mag61_cf_t4_mild_v2p_vs_nv,plot,Each clinical category reports the same classification percentage among inpatients with at least two IPV doses.
+human_cofactors_and_ve,mag61_cf_t4_min_v2p_vs_nv,plot,Each clinical category reports the same classification percentage among inpatients with at least two IPV doses.
+human_cofactors_and_ve,mag61_cf_t4_mod_v2p_vs_nv,plot,Each clinical category reports the same classification percentage among inpatients with at least two IPV doses.
+human_cofactors_and_ve,mag61_cf_t4_nonpar_v2p_vs_nv,plot,Each clinical category reports the same classification percentage among inpatients with at least two IPV doses.
+human_cofactors_and_ve,mag61_cf_t4_sev_v2p_vs_nv,plot,Each clinical category reports the same classification percentage among inpatients with at least two IPV doses.
+human_cofactors_and_ve,mbaeyi_2018_syria_cvdpv2_mmwr_dose,separate,"Only one record covers the Syrian dose split, with the counts in different fields."
+human_cofactors_and_ve,mp2_cof_heterotypic_ab_hh,separate,The outcome is outside the clinical case series.
+human_cofactors_and_ve,mp2_cof_low_homotypic_ab_boost,separate,The outcome is outside the clinical case series.
+human_cofactors_and_ve,mp2_cof_ses_susceptible_hh,separate,The outcome is outside the clinical case series.
+human_cofactors_and_ve,il_mel62_t6_1961_0_11mo_jews,plot,The 0–1 dose count matches the recorded band for both groups of the same age.
+human_cofactors_and_ve,il_mel62_t6_1961_0_11mo_nonjews,plot,The 0–1 dose count matches the recorded band for both groups of the same age.
+human_cofactors_and_ve,il_mel62_t6_1961_1_3y_jews,plot,The 0–1 dose count matches the recorded band for both groups of the same age.
+human_cofactors_and_ve,il_mel62_t6_1961_1_3y_nonjews,plot,The 0–1 dose count matches the recorded band for both groups of the same age.
+human_cofactors_and_ve,il_mel62_t6_1961_4_8y_jews,plot,The 0–1 dose count matches the recorded band for both groups of the same age.
+human_cofactors_and_ve,il_mel62_t6_1961_4_8y_nonjews,plot,The 0–1 dose count matches the recorded band for both groups of the same age.
+human_cofactors_and_ve,il_mel62_t6_1961_9py_jews,separate,No second group aged 9 years and over is recorded for this comparison.
+human_cofactors_and_ve,mok26_e1,separate,Only one record describes injection history at onset. The dose bands measure a different history.
+human_cofactors_and_ve,mok26_e10,plot,Table 5 reports confirmed case counts for distinct positive dose bands within routine OPV.
+human_cofactors_and_ve,mok26_e11,plot,Table 5 reports confirmed case counts for distinct positive dose bands within IPV.
+human_cofactors_and_ve,mok26_e12,plot,Table 5 reports confirmed case counts for distinct positive dose bands within IPV.
+human_cofactors_and_ve,mok26_e2,plot,Table 5 reports confirmed case counts for distinct positive dose bands within total OPV.
+human_cofactors_and_ve,mok26_e3,plot,Table 5 reports confirmed case counts for distinct positive dose bands within total OPV.
+human_cofactors_and_ve,mok26_e4,plot,Table 5 reports confirmed case counts for distinct positive dose bands within total OPV.
+human_cofactors_and_ve,mok26_e5,plot,Table 5 reports confirmed case counts for distinct positive dose bands within campaign OPV.
+human_cofactors_and_ve,mok26_e6,plot,Table 5 reports confirmed case counts for distinct positive dose bands within campaign OPV.
+human_cofactors_and_ve,mok26_e7,plot,Table 5 reports confirmed case counts for distinct positive dose bands within campaign OPV.
+human_cofactors_and_ve,mok26_e8,plot,Table 5 reports confirmed case counts for distinct positive dose bands within routine OPV.
+human_cofactors_and_ve,mok26_e9,plot,Table 5 reports confirmed case counts for distinct positive dose bands within routine OPV.
+human_cofactors_and_ve,nk87_contact_vax_none_vs_incomplete,separate,One record splits contact vaccination histories across two fields.
+human_cofactors_and_ve,nk87_dose_contact_1_vs_sub,plot,The reported percentage compares later and first doses using the same dose denominators across groups.
+human_cofactors_and_ve,nk87_dose_pid_1_vs_sub,plot,The reported percentage compares later and first doses using the same dose denominators across groups.
+human_cofactors_and_ve,nk87_dose_recip_1_vs_sub,plot,The reported percentage compares later and first doses using the same dose denominators across groups.
+human_cofactors_and_ve,nk87_onset_contact_range,plot,Read from Figure 3. The intervals differ in length and refer to contacts only.
+human_cofactors_and_ve,nk87_onset_recip_4_24_vs_25_34,plot,"Of 35 recipients, 26 had onset in the first interval. The remaining nine form the second interval. The intervals differ in length."
+human_cofactors_and_ve,nl92_case_objector_split,separate,Community and vaccination categories overlap in the same outbreak cases.
+human_cofactors_and_ve,nl92_case_vax_split,plot,All 71 patients were unvaccinated. The record lists the dose categories in reverse order in its description. The labels here follow the explicit case history.
+human_cofactors_and_ve,nl92_o2001_s2_ipv_vs_unvax_infection,separate,The outcome is outside the clinical case series.
+human_cofactors_and_ve,nl92_o2001_s2_ipv_vs_unvax_shedding_all,separate,The outcome is outside the clinical case series.
+human_cofactors_and_ve,nl92_o2001_s2_ipv_vs_unvax_shedding_infected,separate,The outcome is outside the clinical case series.
+human_cofactors_and_ve,pkaf_o12_ve_bopv_wpv1,separate,Fitted per-dose effectiveness falls outside descriptive clinical frequencies.
+human_cofactors_and_ve,pkaf_o12_ve_mopv1_wpv1,separate,Fitted per-dose effectiveness falls outside descriptive clinical frequencies.
+human_cofactors_and_ve,pkaf_o12_ve_topv_wpv1,separate,Fitted per-dose effectiveness falls outside descriptive clinical frequencies.
+human_cofactors_and_ve,paf55_im_antigen_1mo,separate,Only one pre-onset injection percentage among cases.
+human_cofactors_and_ve,paf55_pop_ar_all,separate,The overall attack rate includes bulbar cases.
+human_cofactors_and_ve,paf55_pop_ar_bul,separate,Bulbar cases overlap the overall series and include fatal cases.
+human_cofactors_and_ve,paf55_pop_mort_bul,separate,Population mortality has no second comparable mortality estimate.
+human_cofactors_and_ve,paf55_t2_srv_cler,plot,Observed percentage with prior tonsillectomy within the occupational group of cases.
+human_cofactors_and_ve,paf55_t2_srv_farm,plot,Observed percentage with prior tonsillectomy within the occupational group of cases.
+human_cofactors_and_ve,paf55_t2_srv_prof,plot,Observed percentage with prior tonsillectomy within the occupational group of cases.
+human_cofactors_and_ve,paf55_t2_srv_semi,plot,Observed percentage with prior tonsillectomy within the occupational group of cases.
+human_cofactors_and_ve,paf55_t3_bul_vs_nonbul,separate,The nonbulbar comparison is age-adjusted and the bulbar percentage is crude.
+human_cofactors_and_ve,paf55_t8_vs_mmale_15_24,separate,The pregnancy rate repeats the same age band in the female comparison.
+human_cofactors_and_ve,paf55_t8_vs_mmale_25_34,separate,The pregnancy rate repeats the same age band in the female comparison.
+human_cofactors_and_ve,paf55_t8_vs_mmale_35_44,separate,The pregnancy rate repeats the same age band in the female comparison.
+human_cofactors_and_ve,paf55_t8_vs_mmale_tot,separate,The total overlaps all age bands.
+human_cofactors_and_ve,paf55_t8_vs_npfem_15_24,plot,Age-specific pregnancy attack rate agrees with the case count and estimated population.
+human_cofactors_and_ve,paf55_t8_vs_npfem_25_34,plot,Age-specific pregnancy attack rate agrees with the case count and estimated population.
+human_cofactors_and_ve,paf55_t8_vs_npfem_35_44,plot,Age-specific pregnancy attack rate agrees with the case count and estimated population.
+human_cofactors_and_ve,paf55_t8_vs_npfem_tot,separate,The total overlaps all age bands.
+human_cofactors_and_ve,paf55_t9_preg_paralytic,separate,Only one paralysis percentage among pregnant cases.
+human_cofactors_and_ve,peart_eskimo_vs_white,separate,The settlement comparison occupies one record and overlaps the subgroup splits.
+human_cofactors_and_ve,peart_hospital_vs_community,separate,The summed institutional split reuses the district population.
+human_cofactors_and_ve,peart_infant_nursing_context,separate,The summed age split reuses the district population.
+human_cofactors_and_ve,au_vic74_hla_a2_sex_skew,separate,The within-case sex test gives no descriptive clinical series.
+human_cofactors_and_ve,au_vic74_hla_a3,separate,The reported statistic tests marker association and is outside descriptive clinical scope.
+human_cofactors_and_ve,au_vic74_hla_a3_plus_a7,separate,The reported statistic tests marker association and is outside descriptive clinical scope.
+human_cofactors_and_ve,au_vic74_hla_a7,separate,The reported statistic tests marker association and is outside descriptive clinical scope.
+human_cofactors_and_ve,au_vic74_hla_a9,separate,The reported statistic tests marker association and is outside descriptive clinical scope.
+human_cofactors_and_ve,au_vic74_hla_w14,separate,The reported statistic tests marker association and is outside descriptive clinical scope.
+human_cofactors_and_ve,au_vic74_hla_w15,separate,The reported statistic tests marker association and is outside descriptive clinical scope.
+human_cofactors_and_ve,au_vic74_hla_w18,separate,The reported statistic tests marker association and is outside descriptive clinical scope.
+human_cofactors_and_ve,leo_p2_sib_contact,separate,One sibling-history contrast has unequal case groups.
+human_cofactors_and_ve,leo_p3_onset_lt1m,separate,Only one observed onset count is available alongside an expectation.
+human_cofactors_and_ve,leo_p3_ve_21m,separate,A single person-time effectiveness estimate has no comparable descriptive series.
+human_cofactors_and_ve,al96p_t2_dose_11_14,plot,Reported count among cases with valid histories under the three-dose trivalent criterion.
+human_cofactors_and_ve,al96p_t2_dose_15_18,plot,Reported count among cases with valid histories under the three-dose trivalent criterion.
+human_cofactors_and_ve,al96p_t2_dose_19_25,plot,Reported count among cases with valid histories under the two-dose monovalent criterion.
+human_cofactors_and_ve,al96p_t2_dose_1_4,plot,Reported count among cases with valid histories under the three-dose trivalent criterion.
+human_cofactors_and_ve,al96p_t2_dose_26_36,plot,Reported count among cases with valid histories under the two-dose monovalent criterion.
+human_cofactors_and_ve,al96p_t2_dose_37_51,plot,Reported count among cases with valid histories under the two-dose monovalent criterion.
+human_cofactors_and_ve,al96p_t2_dose_5_10,plot,Reported count among cases with valid histories under the three-dose trivalent criterion.
+human_cofactors_and_ve,al96p_t2_dose_lt1,plot,Reported count among cases with valid histories under the three-dose trivalent criterion.
+human_cofactors_and_ve,wb60_r_rr_wk21_24_vac_vs_noncontact,separate,Noncontacts are a subset of the inclusive comparison for the same weeks.
+human_cofactors_and_ve,wb60_r_rr_wk21_24_vac_vs_unvac,separate,The vaccinated count repeats and the inclusive group contains the noncontacts.
+human_cofactors_and_ve,ra08_cof_humoral_immunodeficiency_screen,separate,Screening results fall outside the clinical case series.
+human_cofactors_and_ve,ra08_cof_im_injections_and_corticoids,separate,Only two cases have detailed histories and there is no comparable second group.
+human_cofactors_and_ve,ra08_cof_opv_under3_vs_3to4_doses,separate,The dose threshold overlaps the zero-dose split and uses summed cells.
+human_cofactors_and_ve,ra08_cof_opv_unvax_vs_any_opv,separate,The zero-dose split reuses cases from the broader dose threshold.
+human_cofactors_and_ve,jo91_case_opv3_split,separate,One record splits known histories across two fields.
+human_cofactors_and_ve,jo91_ve_jv_94,separate,Regional effectiveness is an estimated effect without reported cohort counts.
+human_cofactors_and_ve,jo91_ve_outside_jv_98,separate,Regional effectiveness is an estimated effect without reported cohort counts.
+human_cofactors_and_ve,jo91_ve_overall_96,separate,The national estimate includes both regions and lacks cohort counts.
+human_cofactors_and_ve,rob88_nipv_ve_1dose,plot,Distinct dose histories within the same matched case series.
+human_cofactors_and_ve,rob88_nipv_ve_2dose,plot,Distinct dose histories within the same matched case series.
+human_cofactors_and_ve,s76_cof_cont_adult_vs_child_hh,separate,One record splits household contacts across two age groups with different bases.
+human_cofactors_and_ve,s76_cof_cont_onset_le30_hh_vs_nonhh,separate,The printed 79% of 30 cannot reproduce 24 household cases. Withhold the comparison pending source reconciliation.
+human_cofactors_and_ve,s76_cof_cont_pv3_prior_rec_3types,separate,The history split uses different case bases and has no matching second record.
+human_cofactors_and_ve,s76_cof_cont_t3_interval_21_40,plot,The two later intervals report type 3 counts in the same field.
+human_cofactors_and_ve,s76_cof_cont_t3_interval_41_60,plot,The two later intervals report type 3 counts in the same field.
+human_cofactors_and_ve,s76_cof_cont_t3_interval_4_20,separate,The first count refers to type 2 here and type 3 in the later intervals.
+human_cofactors_and_ve,s76_cof_rec_post64_ipv0,separate,Recipient histories have no second comparable recipient record.
+human_cofactors_and_ve,ph_cvdpv1_dose_lt3_vs_ge3,separate,Both dose categories occupy one record.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id1,plot,Distinct age groups among live vaccine recipients with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id10,plot,Distinct age groups among the internal comparison group given three doses of Salk vaccine with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id11,plot,Distinct age groups among the internal comparison group given three doses of Salk vaccine with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id12,separate,The combined age total includes the separately reported groups.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id13,plot,Distinct age groups among live vaccine recipients with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id14,plot,Distinct age groups among live vaccine recipients with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id15,plot,Distinct age groups among live vaccine recipients with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id16,separate,The combined age total includes the separately reported groups.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id17,plot,Distinct age groups among the external comparison group with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id18,plot,Distinct age groups among the external comparison group with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id19,plot,Distinct age groups among the external comparison group with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id2,plot,Distinct age groups among live vaccine recipients with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id20,separate,The combined age total includes the separately reported groups.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id21,plot,Distinct age groups among the external comparison group given three doses of Salk vaccine with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id22,plot,Distinct age groups among the external comparison group given three doses of Salk vaccine with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id23,separate,The combined age total includes the separately reported groups.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id24,plot,Distinct age groups among live vaccine recipients with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id25,plot,Distinct age groups among live vaccine recipients with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id26,plot,Distinct age groups among live vaccine recipients with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id27,separate,The combined age total includes the separately reported groups.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id28,plot,Distinct age groups among the external comparison group with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id29,plot,Distinct age groups among the external comparison group with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id3,plot,Distinct age groups among live vaccine recipients with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id30,plot,Distinct age groups among the external comparison group with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id31,separate,The combined age total includes the separately reported groups.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id4,separate,The combined age total includes the separately reported groups.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id5,plot,Distinct age groups among the external comparison group with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id6,plot,Distinct age groups among the external comparison group with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id7,plot,Distinct age groups among the external comparison group with cohort sizes shown.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id8,separate,The combined age total includes the separately reported groups.
+human_cofactors_and_ve,smorodintsev_1960_ussr_bullwho_exp_id9,plot,Distinct age groups among the internal comparison group given three doses of Salk vaccine with cohort sizes shown.
+human_cofactors_and_ve,id_cvdpv1_opv_doses_0,separate,The Madura percentage lacks a known-history denominator.
+human_cofactors_and_ve,id_wpv1_opv_doses_0,separate,The national series differs from Madura in geography and case definition.
+human_cofactors_and_ve,sc53_c_4950_bul,separate,Only 19 replies from a later period are available.
+human_cofactors_and_ve,sc53_c_bul_agestd_t24,plot,Distinct paralytic subtypes share the same case population and surgery history measure.
+human_cofactors_and_ve,sc53_c_bul_interval_t39,separate,The interval breakdown occupies one record and repeats the bulbar history count.
+human_cofactors_and_ve,sc53_c_bul_sch_vs_ctrl_t21,plot,Distinct paralytic subtypes share the same case population and surgery history measure.
+human_cofactors_and_ve,sc53_c_dur_age_12_20_t42,plot,Disjoint age groups report counts with prior surgery in the same table.
+human_cofactors_and_ve,sc53_c_dur_age_15_19_t42,separate,This age selection overlaps the chosen age groups.
+human_cofactors_and_ve,sc53_c_dur_age_17p_t42,separate,This age selection overlaps the chosen age groups.
+human_cofactors_and_ve,sc53_c_dur_age_19p_t42,separate,This age selection overlaps the chosen age groups.
+human_cofactors_and_ve,sc53_c_dur_age_21p_t42,plot,Disjoint age groups report counts with prior surgery in the same table.
+human_cofactors_and_ve,sc53_c_dur_int_ge11yr_t43,separate,Nested time thresholds reuse the same cases aged 12–20.
+human_cofactors_and_ve,sc53_c_dur_int_ge4_5yr_t43,separate,Nested time thresholds reuse the same cases aged 12–20.
+human_cofactors_and_ve,sc53_c_dur_int_ge6yr_t43,separate,Nested time thresholds reuse the same cases aged 12–20.
+human_cofactors_and_ve,sc53_c_dur_int_ge7yr_t43,separate,Nested time thresholds reuse the same cases aged 12–20.
+human_cofactors_and_ve,sc53_c_dur_int_ge8yr_t43,separate,Nested time thresholds reuse the same cases aged 12–20.
+human_cofactors_and_ve,sc53_c_dur_int_ge9_10yr_t43,separate,Nested time thresholds reuse the same cases aged 12–20.
+human_cofactors_and_ve,sc53_c_nb_agestd_t24,plot,Distinct paralytic subtypes share the same case population and surgery history measure.
+human_cofactors_and_ve,sc53_c_nb_sch_vs_ctrl_t22,plot,Distinct paralytic subtypes share the same case population and surgery history measure.
+human_cofactors_and_ve,sc53_c_nonpar_t25,separate,The only non-paralytic series has 35 unknown histories.
+human_cofactors_and_ve,sc53_c_par_all_t1c,separate,This total includes both paralytic subtypes.
+human_cofactors_and_ve,sc53_c_par_sch_vs_ctrl_t14,separate,This schoolchild total includes both clinical subtypes.
+human_cofactors_and_ve,sc53_c_par_sch_vs_nonsch_t11,separate,The schoolchild count repeats and the urban comparison counts conflict.
+human_cofactors_and_ve,st92_contact_vax_status,separate,Contact vaccination histories occupy different fields in one row. A single count would omit the other histories and two unknowns.
+human_cofactors_and_ve,st92_dose_contact_rr,separate,Four contacts with unknown dose order were assigned to later doses.
+human_cofactors_and_ve,st92_dose_pid_rr,separate,Only one subgroup remains after excluding assigned dose orders.
+human_cofactors_and_ve,st92_dose_recip_rr,separate,One recipient with unknown dose order was assigned to later doses.
+human_cofactors_and_ve,st92_dose_total_rr,separate,The pooled estimate includes assigned dose orders and overlaps the subgroups.
+human_cofactors_and_ve,st92_pid_pop_rate_ratio,separate,The infant immune-status comparison uses person-years and a different reference group from the dose-order ratios.
+human_cofactors_and_ve,ro_im_all_any_30d,separate,Any injection pools all positive Figure 1 categories and would duplicate cases.
+human_cofactors_and_ve,ro_im_all_dose_0_ref,plot,Matched odds ratios by injection count for recipients and contacts combined.
+human_cofactors_and_ve,ro_im_all_dose_1,plot,Matched odds ratios by injection count for recipients and contacts combined.
+human_cofactors_and_ve,ro_im_all_dose_2_9,plot,Matched odds ratios by injection count for recipients and contacts combined.
+human_cofactors_and_ve,ro_im_all_dose_ge10,plot,Matched odds ratios by injection count for recipients and contacts combined.
+human_cofactors_and_ve,ro_im_antecedent_illness_only,separate,The antecedent-illness restriction changes the matched sample and combines all positive categories.
+human_cofactors_and_ve,ro_im_no_minor_illness_per_inj,separate,The estimate is per additional injection in a restricted group without minor illness. It has no categorical counterpart.
+human_cofactors_and_ve,ro_im_recip_1,plot,Exact matched odds ratios for recipients share a no-injection reference.
+human_cofactors_and_ve,ro_im_recip_2_9,plot,Exact matched odds ratios for recipients share a no-injection reference.
+human_cofactors_and_ve,ro_im_recip_any,separate,Any injection combines the three recipient categories in Table 2.
+human_cofactors_and_ve,ro_im_recip_ge10,plot,Exact matched odds ratios for recipients share a no-injection reference.
+human_cofactors_and_ve,ro_im_subst_dtp_combined,separate,DTP alone defines a different exposure from all IM injections and has only one pooled contrast.
+human_cofactors_and_ve,ro_im_t1_opv_dose_order_recip,separate,Recipient dose order has a first versus later split and no numeric effect estimate. Contact counts use a different split.
+human_cofactors_and_ve,ro_im_t1_opv_doses_contact,separate,Contacts are grouped by zero versus any prior doses. Recipient dose order cannot supply a matching category or denominator.
+human_cofactors_and_ve,ro_im_t2_contact_roma_ethnicity,separate,The contact ethnicity contrast uses exact matched odds and a different matched sample from the recipient estimate.
+human_cofactors_and_ve,ro_im_t2_recip_hosp_30d,separate,Hospitalization is a single binary history item. Other Table 2 rows measure different exposures.
+human_cofactors_and_ve,ro_im_t2_recip_roma_ethnicity,separate,The recipient ethnicity contrast uses a different matched sample and estimator from the contact contrast.
+human_cofactors_and_ve,ro_im_t3_after_opv,separate,Timing relative to OPV defines this single comparison. It overlaps recipient injection-count groups.
+human_cofactors_and_ve,om91_t2_ve_1dose_adj,plot,Adjusted effectiveness compares each dose group with zero doses.
+human_cofactors_and_ve,om91_t2_ve_1dose_unadj,plot,Unadjusted effectiveness compares each dose group with zero doses.
+human_cofactors_and_ve,om91_t2_ve_2dose_adj,plot,Adjusted effectiveness compares each dose group with zero doses.
+human_cofactors_and_ve,om91_t2_ve_2dose_unadj,plot,Unadjusted effectiveness compares each dose group with zero doses.
+human_cofactors_and_ve,om91_t2_ve_3dose_adj,plot,Adjusted effectiveness compares each dose group with zero doses.
+human_cofactors_and_ve,om91_t2_ve_3dose_unadj,plot,Unadjusted effectiveness compares each dose group with zero doses.
+human_cofactors_and_ve,om92_limb_correspondence,separate,Only cases with limb information contribute. The severity and sole-limb categories can overlap and cannot form a partition.
+human_cofactors_and_ve,om92_t2_dtp_12_24m,plot,Age-specific adjusted odds ratios use the same DTP exposure window.
+human_cofactors_and_ve,om92_t2_dtp_5_11m,plot,Age-specific adjusted odds ratios use the same DTP exposure window.
+human_cofactors_and_ve,om92_t2_dtp_5_24m_both,separate,The 5–24 month estimate pools both age strata in Table 2.
+human_cofactors_and_ve,uz_sam_opv_inadeq_cases,plot,Selected dose groups share a denominator of 74 cases.
+human_cofactors_and_ve,uz_sam_opv_unvacc_cases,plot,Selected dose groups share a denominator of 74 cases.
+human_cofactors_and_ve,thr57_ve0,plot,Author estimates compare at least three doses with none by age using estimated populations.
+human_cofactors_and_ve,thr57_ve1,plot,Author estimates compare at least three doses with none by age using estimated populations.
+human_cofactors_and_ve,thr57_ve2,plot,Author estimates compare at least three doses with none by age using estimated populations.
+human_cofactors_and_ve,thr57_ve3,plot,Author estimates compare at least three doses with none by age using estimated populations.
+human_cofactors_and_ve,thr57_ve4,plot,Author estimates compare at least three doses with none by age using estimated populations.
+human_cofactors_and_ve,thr57_ve5,separate,The combined ages repeat all five age groups.
+human_cofactors_and_ve,tw_cdc83_nat_ve0,plot,Author estimates cover the same ages and locations by dose. Reference unspecified.
+human_cofactors_and_ve,tw_cdc83_nat_ve1,plot,Author estimates cover the same ages and locations by dose. Reference unspecified.
+human_cofactors_and_ve,tw_cdc83_nat_ve2,plot,Author estimates cover the same ages and locations by dose. Reference unspecified.
+human_cofactors_and_ve,nl_staph71_b7_fam1_9,separate,Recounted carrier totals are outside the clinical outcome series.
+human_cofactors_and_ve,nl_staph71_hap_a_vs_b,separate,The comparison counts haplotypes rather than clinical cases.
+human_cofactors_and_ve,nl_staph71_hap_a_vs_bc,separate,The comparison counts haplotypes rather than clinical cases.
+human_cofactors_and_ve,nl_staph71_hap_a_vs_c,separate,The comparison counts haplotypes rather than clinical cases.
+human_cofactors_and_ve,nl_staph71_hap_b_vs_c,separate,The comparison counts haplotypes rather than clinical cases.
+human_cofactors_and_ve,ws_clin_features_summary,separate,One record combines several symptoms and diagnostic groups at presentation.
+human_cofactors_and_ve,ws_corr_opv_incidence,separate,State correlations have no comparable clinical count series.
+human_cofactors_and_ve,ws_dose_2005_cvdpv2,plot,Full-year counts match the caregiver reports of zero doses and of three or more doses in the same case group.
+human_cofactors_and_ve,ws_dose_2006_cvdpv2,plot,Full-year counts match the caregiver reports of zero doses and of three or more doses in the same case group.
+human_cofactors_and_ve,ws_dose_2007_cvdpv2,plot,Full-year counts match the caregiver reports of zero doses and of three or more doses in the same case group.
+human_cofactors_and_ve,ws_dose_2008_cvdpv2,plot,Full-year counts match the caregiver reports of zero doses and of three or more doses in the same case group.
+human_cofactors_and_ve,ws_dose_2009_cvdpv2,plot,Full-year counts match the caregiver reports of zero doses and of three or more doses in the same case group.
+human_cofactors_and_ve,ws_dose_2010_cvdpv2,separate,January through June covers only half a year.
+human_cofactors_and_ve,ws_fu60_summary,separate,One record combines several follow-up outcomes and excludes 2010.
+human_cofactors_and_ve,wen_2020_china_8plads_ccdcw_rr,separate,Only one dose comparison is available and the dose denominators are missing.
+human_cofactors_and_ve,who_1982_enquiry_10yr_cof_associated,separate,Recipient and contact counts occupy different fields in a single record.
+human_cofactors_and_ve,mt_consang_gp_pp_vs_cc,plot,Grandparental consanguinity was recorded for 7 of the same 27 affected sibling pairs.
+human_cofactors_and_ve,mt_consang_parents_pp_vs_cc,plot,Parental consanguinity was recorded for 4 of the same 27 affected sibling pairs.
+human_cofactors_and_ve,mt_diff_epidemic_timing,separate,Epidemic timing has a different age range and only one record.
+human_cofactors_and_ve,mt_island_relatedness_split,separate,Island percentages refer to individuals and come from other reports.
+human_cofactors_and_ve,mt_pedigree_links_pp_vs_cc,separate,Links to other people measure a different relationship from consanguinity within a couple.
+human_cofactors_and_ve,yek_co0,plot,"Table XII uses these historical categories. Population sizes differ. The new immigrant counts add to 638, although the table gives a total of 698."
+human_cofactors_and_ve,yek_co1,plot,"Table XII uses these historical categories. Population sizes differ. The new immigrant counts add to 638, although the table gives a total of 698."
+human_cofactors_and_ve,yek_co2,separate,The overall count includes both origin subgroups and cannot be compared with its parts.
+human_cofactors_and_ve,yek_co3,plot,Kibbutzim and camps share a year and case definition. Compare counts only because population sizes differ.
+human_cofactors_and_ve,yek_co4,plot,Camps and kibbutzim share a year and case definition. The common town count is excluded.
+human_cofactors_and_ve,yek_feed,separate,Only one percentage covers infants under one with feeding histories.
+human_cofactors_and_ve,de_munich79_hla_a1,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_a10,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_a11,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_a2,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_a28,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_a29,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_a3,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_a9,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_aw30_31_33,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_aw32,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b12,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b13,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b14,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b15,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b17,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b18,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b27,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b37,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b40,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b5,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b7,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_b8,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_bw16,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_bw21,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_bw22,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_bw35,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_dw1,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_dw11,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_dw2,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_dw3,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_dw4,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_dw5,separate,Laboratory marker frequencies fall outside the clinical review.
+human_cofactors_and_ve,de_munich79_hla_re,separate,Laboratory marker frequencies fall outside the clinical review.
+case_line_lists,wb60_er1_t4_r12,plot,These two rows specify meningitis. Meningismus is shown separately. Reports from different laboratories may cover the same people.
+case_line_lists,wb60_er1_t4_r14,plot,These two rows specify meningitis. Meningismus is shown separately. Reports from different laboratories may cover the same people.
+case_line_lists,wb60_er1_t4_r13,plot,Both rows use Meningismus. The second age is printed as 4½ years here and 4 years in the Hamburg report. The two reports may overlap.
+case_line_lists,wb60_er1_t5_r5,plot,Both rows use Meningismus. The second age is printed as 4½ years here and 4 years in the Hamburg report. The two reports may overlap.
+case_line_lists,wb60_len_t13_471,plot,Both rows use Meningismus. No. 706 is listed as age 4 here and 4½ years in the Marburg report. The two reports may overlap.
+case_line_lists,wb60_len_t14_706,plot,Both rows use Meningismus. No. 706 is listed as age 4 here and 4½ years in the Marburg report. The two reports may overlap.
+case_line_lists,wb60_len_t14_406,separate,"Table 14 records Meningitis at age 14. The only other row with Meningitis, No. 590, has no age. The Meningismus observations cannot supply a second age for this diagnosis."

@@ -423,7 +423,7 @@ class Prototype(unittest.TestCase):
                         )
         coverage = self.data["coverage"]
         self.assertEqual(len(units), coverage["studies"])
-        self.assertEqual(len(series), 4700)
+        self.assertEqual(len(series), 4698)
         self.assertEqual(len(seen), sum(r["Charted"] for r in coverage["summary"].values()))
         self.assertEqual(sum(sum(r.values()) for r in coverage["summary"].values()), 65393)
 

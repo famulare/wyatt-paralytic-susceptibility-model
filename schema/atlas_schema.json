@@ -117,6 +117,24 @@
       "residual_paralysis_60d",
       "unaffected_control"
     ],
+    "case_list_endpoint": [
+      "paralytic_all",
+      "reported_polio_unspecified",
+      "spinal",
+      "bulbar_or_bulbospinal",
+      "cranial_facial",
+      "nonparalytic_meningitis",
+      "tentative_mild_signs",
+      "minor_illness",
+      "combined_clinical",
+      "fatal",
+      "afp_confirmed_polio",
+      "afp_compatible",
+      "afp_declared_all_causes",
+      "residual_paralysis_60d",
+      "unaffected_control",
+      "other_clinical_diagnosis"
+    ],
     "cofactor_outcome_endpoint": [
       "paralytic_all",
       "reported_polio_unspecified",
@@ -688,7 +706,7 @@
         {"name": "age_yr", "type": "num_nonneg", "required": false, "default": "NA"},
         {"name": "age_label_raw", "type": "str", "required": true},
         {"name": "sex_stratum", "type": "enum", "enum": "sex_stratum", "required": false, "default": "unknown"},
-        {"name": "clinical_endpoint", "type": "enum", "enum": "clinical_endpoint", "required": true},
+        {"name": "clinical_endpoint", "type": "enum", "enum": "case_list_endpoint", "required": true},
         {"name": "vapp_exposure_class", "type": "enum", "enum": "vapp_exposure_class", "required": false, "default": "NA"},
         {"name": "vaccine_history", "type": "str", "required": false, "default": "NA"},
         {"name": "onset_interval_days", "type": "str", "required": false, "default": "NA"},

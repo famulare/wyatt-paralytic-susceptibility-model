@@ -429,13 +429,20 @@
       ],
       "intro": "Survey results for each virus type in a reported sample.",
       "key": "The panel headings identify the positivity threshold.",
-      "note": "Titer summaries cover the positive samples. Positivity thresholds can differ for these summaries and are shown in the selected series. Some surveys report only the groups positive for none or all three types.",
+      "note": "Survey populations and titer cutoffs vary. Some titer summaries include only positive samples. Some surveys report only the groups positive for none or all three types.",
       "sections": [
         [
           "Testing positive by type",
           [
             "type_positive_pv_4_survey",
             "type_positive_pv_8_survey"
+          ]
+        ],
+        [
+          "Testing positive by sex",
+          [
+            "sex_positive_pv1_8_survey",
+            "sex_positive_pv3_8_survey"
           ]
         ],
         [
@@ -3384,6 +3391,26 @@
       "title": "Serosurvey specimens by age at collection",
       "x": "age",
       "unit": "count"
+    },
+    "sex_positive_pv1_8_survey": {
+      "title": "Type 1 · 1:8",
+      "x": "sex",
+      "unit": "percent",
+      "labels": [
+        "Female",
+        "Male"
+      ],
+      "tableOnly": true
+    },
+    "sex_positive_pv3_8_survey": {
+      "title": "Type 3 · 1:8",
+      "x": "sex",
+      "unit": "percent",
+      "labels": [
+        "Female",
+        "Male"
+      ],
+      "tableOnly": true
     }
   },
   "studies": {

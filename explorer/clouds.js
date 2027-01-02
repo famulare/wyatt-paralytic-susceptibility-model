@@ -92,7 +92,9 @@ const reportRows = data.reports.concat(data.originalPlans, data.sourceComparison
   k: r.study,
   p: {
     ...r, report: true,
-    points: r.values.map(([label, raw], i) => [i, r.cloud.bands?.[i][0] ?? i, Number(raw), label]),
+    values: r.cloud.values ?? r.values,
+    unit: r.cloud.unit ?? r.unit,
+    points: (r.cloud.values ?? r.values).map(([label, raw], i) => [i, r.cloud.bands?.[i][0] ?? i, Number(raw), label]),
     ends: r.cloud.bands?.map(b => b[1]),
   },
 }));

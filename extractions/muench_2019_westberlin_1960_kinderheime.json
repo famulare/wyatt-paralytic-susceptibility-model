@@ -79,19 +79,24 @@
       "obs_id": "wb60_m_elis_lennartz_vac",
       "setting_id": "de_wb60_muench_archival",
       "serotype_stratum": "mixed_PV",
-      "clinical_endpoint": "paralytic_all",
-      "age_label_raw": "0-15 yr (Elisabethstift vaccinated, cited via Lennartz 1961)",
-      "age_min_yr": 0,
-      "age_max_yr": 15,
+      "clinical_endpoint": "reported_polio_unspecified",
+      "age_label_raw": "Elisabethstift trial (age range given only for vaccinees)",
+      "age_min_yr": "NA",
+      "age_max_yr": "NA",
       "row_granularity": "nested_subwindow",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 0,
-      "denominator_value": 139,
-      "denominator_type": "opv_recipients_vaccinated",
+      "denominator_value": "NA",
+      "denominator_type": "case_only_no_denom",
       "is_primary_extract": "FALSE",
       "locator": "p.2",
-      "notes": "Secondary citation overlapping lennartz_valenciano_1961_west_berlin_dmw; Muench prints 139 vaccinated + 12 unvaccinated whereas Lennartz 1961 specifies 139 total (127 vac + 12 unvac)."
+      "notes": "Secondary citation overlapping lennartz_valenciano_1961_west_berlin_dmw; Muench prints 139 vaccinated + 12 unvaccinated whereas Lennartz 1961 specifies 139 total (127 vac + 12 unvac). No vaccine poliomyelitis was observed in the trial. Neither paralysis status nor a separate outcome among vaccinees is stated.",
+      "extra": {
+        "vaccinated_n_as_reported": 139,
+        "vaccinated_age_years_as_reported": "0–15",
+        "unvaccinated_n_as_reported": 12
+      }
     },
     {
       "obs_id": "wb60_m_elis_eggert_cohort",

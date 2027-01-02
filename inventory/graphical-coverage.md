@@ -1,6 +1,6 @@
 # Graphical coverage
 
-The original gallery contains 4,700 series from 178 studies. The counts below describe that gallery.
+The original gallery contains 4,698 series from 178 studies. The counts below describe that gallery.
 
 Separate [source views](../explorer/README.md#source-figures-and-case-records) cover 53 studies. They include 90 figures with 2,414 source records, 27 displays of clinical labels across 202 individual records and 10 within-study contrasts. Rows shown there retain their gallery classifications below. The clinical supplement also has a separate inventory.
 
@@ -9,14 +9,14 @@ Each record counts once, even when several fields or figures use it. A charted r
 | Table | Charted | Candidate | Annotation | Bespoke | Catalog | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | animal_and_molecular_phenotypes | 0 | 0 | 0 | 0 | 675 | 675 |
-| case_line_lists | 603 | 0 | 0 | 633 | 0 | 1,236 |
+| case_line_lists | 596 | 0 | 0 | 640 | 0 | 1,236 |
 | digitized_figure_points | 23,367 | 1,750 | 2,502 | 2,196 | 0 | 29,815 |
 | human_clinical_rates | 15,281 | 0 | 3,822 | 2,588 | 0 | 21,691 |
 | human_cofactors_and_ve | 72 | 0 | 0 | 1,168 | 0 | 1,240 |
 | human_serology | 2,668 | 0 | 2,424 | 781 | 0 | 5,873 |
 | vaccine_formulations | 0 | 0 | 0 | 0 | 284 | 284 |
 | virological_surveillance_and_shedding | 59 | 0 | 0 | 4,520 | 0 | 4,579 |
-| Total | 42,050 | 1,750 | 8,748 | 11,886 | 959 | 65,393 |
+| Total | 42,043 | 1,750 | 8,748 | 11,893 | 959 | 65,393 |
 
 ## Overlapping annotation checks
 
@@ -24,7 +24,7 @@ These counts cover primary clinical and serology records outside the original cu
 
 - Primary clinical and serology records outside curated comparisons — 23,812
 - Unknown or unresolved age — 2,416
-- At least one outcome with unresolved origin — 1,460
+- At least one outcome with unresolved origin — 1,458
 - At least one outcome with unknown or unresolved denominator — 4,558
 - At least one outcome with unknown time basis — 1,607
 - Awaiting series identification — 0
@@ -39,7 +39,7 @@ These counts cover primary clinical and serology records outside the original cu
 | Charted | additional figure axes | 3,317 |
 | Charted | kalwij_province | 1,134 |
 | Charted | france_notifications | 738 |
-| Charted | individual ages | 603 |
+| Charted | individual ages | 596 |
 | Charted | kalwij_national | 563 |
 | Charted | france_mortality | 425 |
 | Charted | curated comparison | 417 |
@@ -74,7 +74,7 @@ These counts cover primary clinical and serology records outside the original cu
 | Bespoke | reviewed · retained in table | 892 |
 | Bespoke | no selected outcome field | 872 |
 | Bespoke | dot_or_tally_strip | 702 |
-| Bespoke | individual records | 633 |
+| Bespoke | individual records | 640 |
 | Bespoke | interval marks | 69 |
 | Bespoke | linked copy of plotted figure | 40 |
 | Bespoke | single x position | 38 |

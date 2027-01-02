@@ -78,6 +78,11 @@ def files():
         raise ValueError("Stale PDF exceptions")
 
 
+def detail_plans():
+    for name in ("contrast", "case", "surveillance"):
+        yield from map(json.loads, (DEST / f"{name}-plans.jsonl").read_text().splitlines())
+
+
 def original(db, data, states):
     source_keys = set()
     clinical_figures.compile_views(db, data, membership=source_keys)
@@ -92,10 +97,10 @@ def original(db, data, states):
         raise ValueError("Source views refer to unknown records")
     for plan in map(json.loads, (DEST / "original-plans.jsonl").read_text().splitlines()):
         source_keys.update((plan["table"], k) for k in plan["keys"])
-    for plan in map(json.loads, (DEST / "contrast-plans.jsonl").read_text().splitlines()):
+    for plan in detail_plans():
         source_keys.update((plan["table"], k) for k in plan["keys"])
     decisions = {}
-    for name in ("original-review", "mark-review", "contrast-review"):
+    for name in ("original-review", "mark-review", "contrast-review", "surveillance-review"):
         review = DEST / (name + ".csv")
         if review.exists():
             entries = keyed(review, "table", "record_id")
@@ -116,6 +121,8 @@ def original(db, data, states):
                 status, reason = "exception", "secondary extraction"
             elif state == "Catalog" or reason in {"secondary extraction", "printed dash without numeric outcome", "linked copy of plotted figure"}:
                 status = "exception"
+            elif key in decisions and decisions[key]["decision"] == "paper_required" and decisions[key]["reason"].strip():
+                status, reason = "paper hold", decisions[key]["reason"]
             elif key in decisions and decisions[key]["decision"] == "separate" and decisions[key]["reason"].strip():
                 status, reason = "separate", decisions[key]["reason"]
             else:
@@ -147,8 +154,8 @@ def series(data):
         raise ValueError("Orphan comparisons")
     original = DEST / "original-comparison.csv"
     decisions = keyed(original, "id") if original.exists() else {}
-    for p in map(json.loads, (DEST / "contrast-plans.jsonl").read_text().splitlines()):
-        decisions[p["id"],] = {"assessment": p["comparison"]}
+    for p in detail_plans():
+        decisions[p["id"],] = {"assessment": p["comparison"], "panel": p.get("panel", "")}
     for p in data.get("originalPlans", []):
         review = decisions.pop((p["id"],), {})
         yield (p["id"], p["source"], len(p["values"]), "original table", "",
@@ -240,7 +247,8 @@ def main():
     status += [f"| {key} | {n:,} |" for key, n in gaps.items()]
     status += ["", f"Paired inventories cover {paired:,} of {total:,} registered pages.",
                f"[Files reserved for expansion](file-scope.csv) · {sum(x[5]=='expansion' for x in sources)}. Excluded from the 355-source target.", "",
-               "Original record coverage counts each key once across all study views.", "",
+               "Original record coverage counts each key once across all study views.",
+               "Paper holds retain their data cards. Their chart eligibility remains unresolved and blocks full closure.", "",
                "| Original record disposition | Count |", "|---|---:|"]
     status += [f"| {key} | {n:,} |" for key, n in sorted(counts.items())]
     status += ["", "These totals describe the local build. Publication is tracked separately.", ""]
@@ -251,7 +259,7 @@ def main():
     elif report.read_text() != body:
         raise ValueError("Status totals changed")
     print(body)
-    if args.require_closed and any(gaps.values()):
+    if args.require_closed and (any(gaps.values()) or counts["paper hold"]):
         raise SystemExit("Open work remains")
 
 

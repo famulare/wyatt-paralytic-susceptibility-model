@@ -385,7 +385,7 @@
       "age_yr": 7.0,
       "age_label_raw": "7 yr",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "residual_paralysis_60d",
+      "clinical_endpoint": "paralytic_all",
       "vapp_exposure_class": "contact",
       "vaccine_history": "unvaccinated",
       "onset_interval_days": "NA",
@@ -395,7 +395,7 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.1500-1501,Tables 10,13",
-      "notes": "Matches Marburg Tab. 5 Row 4 (6y, ~d28, Gard-homolog)."
+      "notes": "Matches Marburg Tab. 5 Row 4 (6y, ~d28, Gard-homolog). Table 13 gives no interval for residual left leg paresis."
     },
     {
       "case_id": "wb60_len_t13_423",
@@ -406,7 +406,7 @@
       "age_yr": 1.0,
       "age_label_raw": "1 yr",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "vapp_exposure_class": "recipient",
       "vaccine_history": "vaccinated (+)",
       "onset_interval_days": "NA",
@@ -427,7 +427,7 @@
       "age_yr": "NA",
       "age_label_raw": "keine Angaben",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "vapp_exposure_class": "community_or_unknown",
       "vaccine_history": "keine Angaben",
       "onset_interval_days": "NA",
@@ -470,7 +470,7 @@
       "age_label_raw": "9 yr",
       "sex_stratum": "unknown",
       "clinical_endpoint": "spinal",
-      "vapp_exposure_class": "contact",
+      "vapp_exposure_class": "community_or_unknown",
       "vaccine_history": "unvaccinated",
       "onset_interval_days": "NA",
       "isolated_serotype": "III (Hamburg); (I) other lab",
@@ -479,7 +479,7 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.1500-1501,Tables 10,13",
-      "notes": "Mixed III+I isolation across labs."
+      "notes": "Mixed III+I isolation across labs. Table 13 marks the patient unvaccinated and does not establish contact exposure."
     },
     {
       "case_id": "wb60_len_t13_471",
@@ -490,17 +490,17 @@
       "age_yr": 12.0,
       "age_label_raw": "12 yr",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "nonparalytic_meningitis",
+      "clinical_endpoint": "tentative_mild_signs",
       "vapp_exposure_class": "recipient",
       "vaccine_history": "vaccinated (+)",
       "onset_interval_days": "NA",
       "isolated_serotype": "III",
       "marker_or_seq_summary": "T+/-, MS-, Wecker-homolog to Fox; IM 0/2",
-      "residual_outcome": "nonparalytic meningismus",
+      "residual_outcome": "Meningismus",
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.1500-1501,Tables 10,13",
-      "notes": "Nonparalytic vaccinated case."
+      "notes": "Nonparalytic vaccinated case. The table lists meningismus without a diagnosis of meningitis."
     },
     {
       "case_id": "wb60_len_t13_522",
@@ -512,7 +512,7 @@
       "age_label_raw": "29 yr",
       "sex_stratum": "unknown",
       "clinical_endpoint": "spinal",
-      "vapp_exposure_class": "contact",
+      "vapp_exposure_class": "community_or_unknown",
       "vaccine_history": "unvaccinated",
       "onset_interval_days": "NA",
       "isolated_serotype": "III (Hamburg); (I) other lab",
@@ -521,7 +521,7 @@
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.1501,Table 13",
-      "notes": "Mixed III+I isolation across labs."
+      "notes": "Mixed III+I isolation across labs. Table 13 marks the patient unvaccinated and does not establish contact exposure."
     },
     {
       "case_id": "wb60_len_t13_714",
@@ -532,7 +532,7 @@
       "age_yr": 25.0,
       "age_label_raw": "25 yr",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "minor_illness",
+      "clinical_endpoint": "unaffected_control",
       "vapp_exposure_class": "recipient",
       "vaccine_history": "vaccinated (+)",
       "onset_interval_days": "NA",
@@ -574,17 +574,17 @@
       "age_yr": 4.0,
       "age_label_raw": "4 yr",
       "sex_stratum": "unknown",
-      "clinical_endpoint": "nonparalytic_meningitis",
+      "clinical_endpoint": "tentative_mild_signs",
       "vapp_exposure_class": "contact",
       "vaccine_history": "unvaccinated",
       "onset_interval_days": "NA",
       "isolated_serotype": "I",
       "marker_or_seq_summary": "T-, MS-, Wecker-homolog to SM; IM 0/2",
-      "residual_outcome": "nonparalytic meningismus",
+      "residual_outcome": "Meningismus",
       "pid_or_cofactor": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.1500-1501,Tables 11,14",
-      "notes": "Matches Marburg Tab. 5 Row 5 (4.5y)."
+      "notes": "Matches Marburg Tab. 5 Row 5 (4.5y). The table lists meningismus without a diagnosis of meningitis."
     },
     {
       "case_id": "wb60_len_t14_468",

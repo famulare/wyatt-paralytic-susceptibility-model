@@ -1,6 +1,7 @@
 """Reviewed slices of study figures, retaining the original column for navigation."""
 
 import csv
+from decimal import Decimal
 import hashlib
 import json
 from pathlib import Path
@@ -18,6 +19,7 @@ def compile_views(data):
     panels = data["comparisons"]["panels"]
     owner = {p: page for page, config in data["comparisons"]["pages"].items()
              for _, names in config["sections"] for p in names}
+    owner.update({k: p["extends"] for k, p in panels.items() if "extends" in p})
     attach_original(data["originalPlans"], panels, owner)
     figures = {(k, v["id"]): v for k, group in data["clinicalFigures"].items() for v in group}
     data["sourceComparisons"] = result = []
@@ -92,11 +94,21 @@ def attach_original(plans, panels, owner):
             unit = "titer" if p["unit"] == "reciprocal antibody titer" else p["unit"]
             if unit == "cases per 100,000 children under 15 years per year" and key == "year_rate_afp_year":
                 unit = "cases per 100,000 children under 15"
-            validate(dict(p, unit=unit), axis, coords)
+            factor = 1
+            if unit in ("cases per 100,000 recruits", "cases per 100,000 children under seven"):
+                unit = "cases per 100,000 inhabitants"
+            elif unit == "cases per 10,000 residents":
+                factor, unit = 10, "cases per 100,000 inhabitants"
+            elif unit == "reported proportion":
+                factor, unit = 100, "percent"
+            scaled = [[name, format(Decimal(raw) * factor, "f")] for name, raw in p["values"]]
+            validate(dict(p, unit=unit, values=scaled), axis, coords)
             label = p["title"]
-            if p["source"] == "it_volpi_1976_rome_sero" and key == "type_gmt_pv_survey":
-                label += " · titers capped at 256"
+            if review["context"]:
+                label += " · " + review["context"]
             link = dict(page=owner[key], panel=key, label=label, cohort=sid)
+            if factor != 1:
+                link.update(origin="converted", values=scaled, unit=unit)
             if axis["x"] == "age":
                 link["bands"] = coords
             else:
@@ -104,3 +116,7 @@ def attach_original(plans, panels, owner):
             p["cloud"] = link
     if reports:
         raise ValueError("Missing comparison review for original table figures")
+    for key, axis in panels.items():
+        if axis.get("tableOnly") and len({p["study"] for p in plans
+                                         if p.get("cloud", {}).get("panel") == key}) < 2:
+            raise ValueError(f"Only one study in {key}")

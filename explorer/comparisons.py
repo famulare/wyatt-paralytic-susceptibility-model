@@ -231,6 +231,10 @@ def compile_comparisons(data, charts, blocks, fields, values):
             p["cloud"]["positions"] = coords
     attach_reports(data["reports"], panels, owner, members)
     for axis in panels:
+        if panels[axis].get("tableOnly"):
+            if members[axis]:
+                raise ValueError(f"Unexpected gallery series for {axis}")
+            continue  # Checked when the table series are assembled.
         if len({k for k, _, _ in members[axis]}) < 2:
             raise ValueError(f"Only one study in {axis}")
     data["comparisons"] = config

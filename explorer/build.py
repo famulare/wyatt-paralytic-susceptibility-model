@@ -10,6 +10,8 @@ import case_views
 import clinical_figures
 import source_comparisons
 import contrast_reports
+import case_details
+import surveillance_reports
 from readout_coverage import classify
 from original_plans import compile_plans
 from catalog import compile_catalog
@@ -503,6 +505,8 @@ def extract(db, inventory=False, *, audit=None):
     compile_plans(db, data)
     source_comparisons.compile_views(data)
     contrast_reports.compile_views(db, data)
+    case_details.compile_views(db, data)
+    surveillance_reports.compile_views(db, data)
     if inventory:
         write_inventory(counts, data, ROOT / "inventory")
     return data

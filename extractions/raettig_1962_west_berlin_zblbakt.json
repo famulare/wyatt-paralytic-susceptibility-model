@@ -25,7 +25,7 @@
       "endemicity_class": "transitional",
       "population_total": 2279914,
       "case_definition_summary": "Clinically confirmed notified poliomyelitis cases in West Berlin 1960 (54 total; 50 post-campaign in Table 1, 48 indigenous excluding 2 imported)",
-      "ascertainment_note": "Robert Koch-Institut surveillance comparing West Berlin vaccinated vs unvaccinated and 1960 BRD (weeks 1-20, 21-24, 25-52); 0 cases Jan-Apr 1961",
+      "ascertainment_note": "Robert Koch-Institut surveillance comparing West Berlin vaccinated vs unvaccinated and 1960 BRD (weeks 1-20, 21-24, 25-52); no polio notifications through week 13 of 1961 (p. 144). The separate summary on p. 150 concerns mild paralysis among vaccinees from August 1960 to mid-April 1961.",
       "locator": "pp.142-150,Table 1,Abb.1-5",
       "visual_verified": "TRUE",
       "notes": "Canonical West Berlin 1960 aggregate partition. Implied unvaccinated pop ~2,000,000 matches Table 1 annualized rates per 10,000. Author argues homologous provocation hypothesis, later refuted by antigenic typing.",
@@ -470,7 +470,7 @@
       "setting_id": "de_west_berlin_1960_cox_raettig",
       "parent_obs_id": "NA",
       "serotype_stratum": "all_PV_untyped",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "vapp_exposure_class": "NA",
       "age_label_raw": "all ages (1960 total notifications)",
       "age_min_yr": 0,
@@ -489,7 +489,7 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.142,144,Table 1",
-      "notes": "4 pre-campaign + 17 vac wk21-24 + 8 unvac wk21-24 + 1 vac wk25-52 + 24 unvac wk25-52 = 54. Text p.142 subtracts 2 imported cases to quote 48 indigenous post-campaign cases."
+      "notes": "4 pre-campaign + 17 vac wk21-24 + 8 unvac wk21-24 + 1 vac wk25-52 + 24 unvac wk25-52 = 54. Text p.142 subtracts 2 imported cases to quote 48 indigenous post-campaign cases. Page 142 reports clinically confirmed poliomyelitis without a paralysis breakdown for the annual total."
     },
     {
       "obs_id": "wb60_r_brd_wk1_20",

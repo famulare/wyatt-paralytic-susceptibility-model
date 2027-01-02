@@ -904,6 +904,11 @@ def compile_all(spec: dict) -> tuple[dict[str, list[dict[str, str]]], list[str],
                 if not isinstance(item, dict):
                     errors.append(f"{ctx}: row must be an object")
                     continue
+                if tname == "case_line_lists" and item.get("clinical_endpoint") == "other_clinical_diagnosis":
+                    extra = item.get("extra")
+                    diagnosis = extra.get("clinical_diagnosis_raw") if isinstance(extra, dict) else None
+                    if not isinstance(diagnosis, str) or diagnosis.strip() in ("", "NA"):
+                        errors.append(f"{ctx}: other diagnosis needs clinical_diagnosis_raw")
                 unk = set(item.keys()) - allowed_keys
                 if unk:
                     errors.append(f"{ctx}: unknown keys {sorted(unk)}")

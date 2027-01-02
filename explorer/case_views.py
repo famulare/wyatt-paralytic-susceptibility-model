@@ -20,6 +20,7 @@ CLINICAL = {
     "tentative_mild_signs": "Possible mild signs",
     "minor_illness": "Minor illness",
     "fatal": "Fatal",
+    "other_clinical_diagnosis": "Other reported diagnosis",
     "unaffected_control": "Unaffected comparator",
 }
 REGISTER = Path(__file__).with_name("case-contrasts.json")
@@ -45,6 +46,13 @@ def record_views(db, studies, slugs, views):
         rows = [[label, labels[k]] for k, label in CLINICAL.items() if k in labels]
         if len(rows) != len(labels):
             raise ValueError(f"Review new case classifications in {source}")
+        if "other_clinical_diagnosis" in labels:
+            names = [r[0] for r in db.execute("""
+                SELECT DISTINCT json_extract(extra_json, '$.clinical_diagnosis_raw') FROM case_line_lists
+                WHERE source_id=? AND evidence_unit_id=? AND is_primary_extract='TRUE'
+                AND clinical_endpoint='other_clinical_diagnosis' ORDER BY 1""", (source, studies[slug]["eu"]))]
+            rows = [[", ".join(names) if label == CLINICAL["other_clinical_diagnosis"] else label, n]
+                    for label, n in rows]
         views[slug].append(dict(
             id="records-" + source, source=source, kind="records", rows=rows,
             title=f"Clinical labels in {labels.total()} individual records",
