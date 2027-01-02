@@ -1,5 +1,7 @@
 # What can the evidence explorer show?
 
+[Paper completeness pilot](compendium/README.md) · [Source register](compendium-register.csv) · [Findings](compendium-findings.csv)
+
 [Graphical coverage](graphical-coverage.md) · [Interpretation and schema gaps](graphical-notes.md) · [By study and source](graphical-coverage.csv)
 
 [Series pass and remaining work](series-pass.md) · [Compiled measurement layer](../data/MEASUREMENTS.md) · [Migration coverage](measurement-coverage.csv)
