@@ -1,26 +1,28 @@
-// These are separate source readings. Never concatenate their axes across reports.
+// Original labels and numeric strings remain visible even when axes are shared.
 const reports = data.reports;
 const reportLink = (r) => "#study/" + enc(r.study) + "/report/" + r.id;
-function reportFigure(r) {
+function reportFigure(r, selected) {
   if (!r.values.length) return "";
   const pct = r.unit === "percent", max = pct ? 100 : Math.max(...r.values.map(([, v]) => Number(v)));
   const plotted = r.plot && max > 0;
-  const lines = r.values.map(([label, raw]) => {
+  const lines = r.values.map(([label, raw], i) => {
     const dot = plotted ? `<span class="rail" aria-hidden="true"><i style="left:${(Number(raw) / max) * 100}%"></i></span>` : "";
-    return `<div><span>${esc(label)}</span>${dot}<b>${esc(raw)}${pct ? "%" : ""}</b></div>`;
+    const name = r.cloud ? `<a href="${cloudLink(r, i)}">${esc(label)}</a>` : esc(label);
+    return `<div${i === selected ? ' class="pickedReport"' : ""}><span>${name}</span>${dot}<b>${esc(raw)}${pct ? "%" : ""}</b></div>`;
   }).join("");
   return `<div class="plotUnit">${esc(pct ? "Percent" : r.unit === "count" ? "Count" : r.unit)}</div>
     <div class="observations${plotted ? " dotted" : ""}">${lines}
     ${plotted ? `<div aria-hidden="true"><span></span><small><span>0</span><span>${max}</span></small></div>` : ""}</div>`;
 }
-function reportBody(r) {
+function reportBody(r, selected) {
   const pub = papers[r.source], name = pub.authors_year;
   const citation = name.length > 48 && name.includes(",")
     ? name.split(",")[0] + " et al. (" + pub.year + ")" : name;
-  return `<h3>${esc(r.title)}</h3>${reportFigure(r)}
+  return `<h3>${esc(r.title)}</h3>${reportFigure(r, selected)}
+    ${r.cloud ? `<div class="links"><a href="${cloudLink(r, selected ?? 0)}">Compare studies · ${esc(panelName(r.cloud.panel))} →</a></div>` : ""}
     <div class="byline"><a href="#paper/${enc(r.source)}">${esc(citation)}</a> · ${esc(r.locator)} · PDF p. ${esc(r.pages)}</div>`;
 }
-function studyReports(k, key) {
+function studyReports(k, key, point) {
   const rows = reports.filter(r => r.study === k);
   if (!rows.length) return "";
   const active = rows.find(r => r.id === key) || rows[0];
@@ -29,7 +31,7 @@ function studyReports(k, key) {
     ${rows.length > 1 && rows.length <= 40 ? `<select aria-label="Reported observation" id="reportSelect">${rows.map((r,i) =>
       `<option value="${reportLink(r)}" ${r === active ? "selected" : ""}>${i+1}. ${esc(r.title)} · ${esc(papers[r.source].authors_year)}</option>`
     ).join("")}</select>` : ""}
-    ${reportBody(active)}
+    ${reportBody(active, key === active.id && active.values[point - 1] ? point - 1 : undefined)}
     <div class="links"><a href="${reportLink(active)}">Direct link</a>
     ${rows.length > 1 ? `<a href="#reports//1/${enc(k)}">Browse all ${rows.length} in this study →</a>` : ""}
     <a href="#reports">All reported observations</a></div></section>`;

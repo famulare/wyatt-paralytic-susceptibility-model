@@ -6,6 +6,7 @@ from base64 import b64encode
 from collections import defaultdict
 from pathlib import Path
 
+from report_comparisons import reported_observations
 from graphics import compile_graphics
 
 # The first field identifies the record. Empty projections are citation-only.
@@ -134,4 +135,5 @@ def compile_catalog(db, data):
         topics={k: {a: b for a, b in v.items() if a != "match"} for k, v in TOPICS.items()},
         fields=fields,
     )
+    data["reports"] = reported_observations(db, studies)
     return compile_graphics(db, data, blocks, fields)

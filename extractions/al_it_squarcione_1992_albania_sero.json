@@ -5,7 +5,7 @@
   "pdf_page_count": 4,
   "visual_verified": true,
   "verification_method": "Visual inspection of all 4 PDF pages at high resolution (page_image), text-layer check, and full arithmetic cross-check across Tables 1-4 and Figs. 1-2.",
-  "notes": "Pre-1996 Albania susceptibility denominator: 397 recent Albanian emigrants in Apulia refugee camps (Mar-Jul 1991). High PV3 (41.3%) and PV1 (21.5%) seronegativity despite 97.7% diphtheria / 92.7% tetanus seropositivity, attributed to defective cold chain.",
+  "notes": "Pre-1996 Albania susceptibility denominator: 397 recent Albanian emigrants in Apulia refugee camps (Mar-Jul 1991). High PV3 (41.3%) and PV1 (21.5%) seronegativity despite 97.7% diphtheria / 92.7% tetanus seropositivity. The authors proposed cold-chain failure as one possible explanation.",
   "study_settings": [
     {
       "setting_id": "al_apulia_1991_emigrant_sero_survey",
@@ -212,9 +212,10 @@
           ">1:256": 7
         },
         "seronegative_n": 85,
-        "seronegative_pct": 21.4
+        "seronegative_pct": 21.4,
+        "seronegative_pct_printed": 21.5
       },
-      "notes": "NA",
+      "notes": "Table 1 gives 312 positive among 397, leaving 85 seronegative (21.4% calculated). The Discussion on p.855 reports 21.5% seronegative, consistent with the complement of the printed 78.5% positive.",
       "value_provenance": "printed_verbatim"
     },
     {

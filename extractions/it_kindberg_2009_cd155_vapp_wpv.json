@@ -16,9 +16,9 @@
       "year_end": 2008,
       "setting_type": "genetic_case_control",
       "viral_regime": "WPV_and_VAPP",
-      "dominant_serotypes": "all_PV_untyped (9 VAPP before 2002 all-IPV adoption; 6 pre-1960s wild-type survivors)",
+      "dominant_serotypes": "all_PV_untyped (9 VAPP before 2002 all-IPV adoption; 6 wild-type survivors infected before the 1960s mass campaigns)",
       "serotype_typing_method": "PCR-RFLP (CfoI digestion of 465 bp fragment) and pyrosequencing (124 bp fragment) for CD155/PVR Ala67Thr (nt 199 G>A, GCG>ACG, rs1058402)",
-      "prior_immunity_context": "9 VAPP children born 1990-1998 (7 post-dose 1, 1 unknown, 1 post-dose 3 with agammaglobulinemia); 6 elderly wild-type survivors (pre-1960s); 71 healthy Italian controls (mean age 31.6 yr, range 0.4-86 yr; only 13 born before 1964)",
+      "prior_immunity_context": "9 VAPP children born 1990-1998 (7 post-dose 1, 1 unknown, 1 post-dose 3 with agammaglobulinemia); 6 elderly wild-type survivors (infected before the 1960s mass campaigns); 71 healthy Italian controls (mean age 31.6 yr, range 0.4-86 yr; only 13 born before 1964)",
       "maternal_antibody_status": "unknown",
       "breastfeeding_note": "NA",
       "routine_vaccine_era": "opv_to_ipv_transition_2002",
@@ -38,6 +38,7 @@
         "controls_age_range_yr": "0.4-86",
         "controls_born_pre1964": 13,
         "wild_type_ages_printed": [
+          64,
           64,
           64,
           64,
@@ -108,9 +109,9 @@
       "setting_id": "it_cd155_ala67thr_1990_2008",
       "parent_obs_id": "it_kb09_total_paresis",
       "serotype_stratum": "all_PV_untyped",
-      "clinical_endpoint": "residual_paralysis_60d",
+      "clinical_endpoint": "paralytic_all",
       "vapp_exposure_class": "NA",
-      "age_label_raw": "59-95 yr (5 ages printed for 6 patients: 64, 64, 64, 59, 95)",
+      "age_label_raw": "59-95 yr (ages as printed: 64, 64, 64, 64, 59, 95)",
       "age_min_yr": 59,
       "age_max_yr": 95,
       "sex_stratum": "all",
@@ -127,7 +128,7 @@
       "reported_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "pp.934-935,Table II",
-      "notes": "Pre-1960s wild-type paralytic polio survivors; only 5 ages printed for 6 patients."
+      "notes": "Six survivors acquired wild-type paralytic polio before the mass vaccination campaigns of the 1960s. No follow-up interval is specified."
     }
   ],
   "human_serology": [],
@@ -172,7 +173,7 @@
       "stratum_label": "CD155 (PVR) Ala67Thr (G/A) heterozygous: wild-type paralytic polio (1/6 = 16.7%) vs Italian controls (6/71 = 8.5%)",
       "age_min_yr": 59,
       "age_max_yr": 95,
-      "clinical_endpoint": "residual_paralysis_60d",
+      "clinical_endpoint": "paralytic_all",
       "contrast_design": "case_control_counts",
       "cases_exposed": 1,
       "n_exposed_or_controls": 6,
@@ -394,18 +395,6 @@
   ],
   "animal_and_molecular_phenotypes": [],
   "source_discrepancies": [
-    {
-      "disc_id": "disc_it_kb09_5_ages_for_6_wpv",
-      "evidence_unit_id": "it_national_1990_2008_cd155_genetics",
-      "target_table": "human_clinical_rates",
-      "target_row_id": "it_kb09_wpv",
-      "discrepancy_type": "typographical_error",
-      "printed_value": "Six Italian patients (age 64, 64, 64, 59, and 95)",
-      "recomputed_or_alt_value": "Only 5 ages listed for 6 wild-type patients",
-      "resolution_status": "open_check_needed",
-      "locator": "p.934",
-      "notes": "One age omitted from parenthetical list of 6 pre-1960s wild-type survivors."
-    },
     {
       "disc_id": "disc_it_kb09_3v_sex_pronoun",
       "evidence_unit_id": "it_national_1990_2008_cd155_genetics",

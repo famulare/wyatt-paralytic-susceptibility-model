@@ -394,7 +394,7 @@ function studyPage(k, p, t, source, report) {
      : ""
  }
  <section id="studyPlots"></section>
- ${studyReports(k, report)}
+ ${studyReports(k, report, source)}
  ${archive(k, t, source)}
  <section class="section"><h2>Linked publications</h2>
  ${(pubs.length ? pubs : Object.keys(studies[k].links).map((s) => papers[s]))
@@ -574,7 +574,10 @@ function route() {
   if (comparing) mountCloud(id, key, t);
   if (name === "study" && Object.hasOwn(studies, id)) {
     mountPlots(id, t, t ? source : null);
-    if (key === "report") document.querySelector("#reports")?.scrollIntoView();
+    if (key === "report") {
+      const target = document.querySelector("#reports .pickedReport") || document.getElementById("reports");
+      target?.scrollIntoView({ block: "center" });
+    }
     if (t) loadRows(id, t, source, index);
   }
   if (page) {

@@ -69,7 +69,7 @@
     {
       "setting_id": "cn_hunan_lingling_1992_1993_zhang",
       "evidence_unit_id": "cn_national_1989_1995_wpv",
-      "geography": "Lingling Prefecture (Lanshan/Lanxian and Linwu Counties), southern Hunan Province, China",
+      "geography": "Lingling Prefecture (Lanshan and Linwu Counties in Fig. 3), southern Hunan Province, China",
       "country_iso3": "CHN",
       "year_start": 1992,
       "year_end": 1993,
@@ -83,14 +83,16 @@
       "routine_vaccine_era": "opv_routine_plus_sia",
       "endemicity_class": "transitional",
       "case_definition_summary": "Reported clinical polio cases and WPV-isolated AFP case",
-      "ascertainment_note": "Exact integer monthly bar chart in Fig. 3 (12 cases in 1992 + 1 WPV-isolated case in 1993).",
+      "ascertainment_note": "Fig. 3 monthly onset bars sum to 10 cases in 1992 (July through October) and 3 in 1993 (2 in January and 1 in April).",
       "locator": "pp. S126-S127 (PDF pp. 5-6), Fig. 3",
       "visual_verified": "TRUE",
       "extra": {
         "fig3_county_labels": "Lanshan and Linwu Counties (text p. S126 writes 'Lanxian county')",
+        "s126_cases_1993_lingling_and_linwu": 10,
+        "s126_cases_early_1993_before_second_round": 3,
         "sia_months_1993": "February and March 1993"
       },
-      "notes": "Exact monthly epidemic curve from Fig. 3 bar labels; terminal 1993 WPV isolate represents tail of predominantly 1992 outbreak."
+      "notes": "S126 reports 10 cases in Lingling and Linwu in 1993 and 3 early in 1993 before the second round in March. These printed counts are separate from the Fig. 3 onset series and should not be added to it."
     }
   ],
   "human_clinical_rates": [
@@ -2523,11 +2525,11 @@
       "is_primary_extract": "TRUE",
       "locator": "p. S127 (PDF p. 6), Fig. 3 bar chart",
       "extra": {
-        "month": "1992_12"
+        "month": "1993_01"
       },
-      "notes": "Exact integer printed above bar in Fig. 3.",
-      "obs_year_start": 1992,
-      "obs_year_end": 1992
+      "notes": "Fig. 3 places the bar labeled 2 at month 1 after the year boundary. The map identifies both January 1993 onsets in Linwu County. The original obs_id is retained.",
+      "obs_year_start": 1993,
+      "obs_year_end": 1993
     },
     {
       "obs_id": "cn_zhang_1997_hunan_fig3_1993_04",
@@ -3218,11 +3220,11 @@
       "target_table": "human_clinical_rates",
       "target_row_id": "cn_zhang_1997_hunan_fig3_1993_04",
       "discrepancy_type": "text_vs_table_conflict",
-      "printed_value": "p. S126 text: 'April 1993', 'Lanxian county'; Fig. 3 map: 'March 1993, Lanshan County'; Fig. 3 bar sits at tick 4 (Apr)",
-      "recomputed_or_alt_value": "Consistent with April 1993 in Lanshan County",
-      "resolution_status": "documented_source_erratum",
+      "printed_value": "p. S126 text: 'April 1993', 'Lanxian county'; Fig. 3 map: 'March 1993, Lanshan County'; Fig. 3 bar sits at tick 4 (Apr). S126 reports 10 cases in Lingling and Linwu in 1993 and 3 early in 1993 before the second round.",
+      "recomputed_or_alt_value": "Fig. 3 onset bars for Lanshan and Linwu sum to 10 in 1992 and 3 in 1993. Only the 2 January cases precede the March round.",
+      "resolution_status": "open_check_needed",
       "locator": "p. S126 (PDF p. 5) vs p. S127 (PDF p. 6), Fig. 3",
-      "notes": "Minor romanization/month conflict between text and map caption."
+      "notes": "County names and dates differ. The chart shows paralysis onset, while the text and map date isolation. Retain each as printed without assuming the county names are equivalent or reassigning the prose counts."
     },
     {
       "disc_id": "cn_zhang_1997_disc_t9_1994_afp_rate",

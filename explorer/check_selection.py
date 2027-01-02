@@ -164,6 +164,22 @@ def check(page):
             dots.every(c=>+c.getAttribute('cy')>=0 && +c.getAttribute('cy')<=234.001 &&
               +c.getAttribute('cx')>=0 && +c.getAttribute('cx')<=c.ownerSVGElement.clientWidth);
         }""", name), name
+    # A comparison point opens its exact reported row, even in a long study.
+    href = page.evaluate("""() => cloudLink(reportRows.find(r => r.p.points.length > 1).p, 1)""")
+    page.goto(URL + href)
+    expect(page.locator(".cloudGrid .target")).to_have_count(1)
+    page.locator(".cloudRead a").tap()
+    expect(page.locator("#reports .pickedReport")).to_have_count(1)
+    expect(page.locator("#reports .pickedReport a")).to_have_attribute("href", href)
+    page.locator("#reports .pickedReport a").tap()
+    expect(page).to_have_url(URL + href)
+    expect(page.locator(".cloudGrid .target")).to_have_count(1)
+
+    berlin = page.evaluate("""() => cloudLink(reportRows.find(r => r.p.cloud.cohort === 'west-berlin-table-4').p, 0)""")
+    page.goto(URL + berlin)
+    expect(page.locator(".cloudGrid .selected")).to_have_count(14)
+    expect(page.locator(".cloudGrid .target")).to_have_count(1)
+
     page.goto(URL + "#compare/annual")
     legend = page.locator(".longLegend").first
     legend.locator("summary").tap()
@@ -171,7 +187,7 @@ def check(page):
     expect(page.locator(".cloudRead")).to_be_visible()
     page.locator(".cloudRead [data-clear]").tap()
     picker = page.locator(".clouds select")
-    picker.select_option(index=1)
+    picker.select_option(page.evaluate("cloudRows('annual').find(r=>!r.p.report && r.p.points.length>1).p.id"))
     page.locator('.cloudRead [data-step="1"]').tap()
     url = page.url
     page.locator(".cloudRead a").tap()
@@ -205,12 +221,12 @@ def check(page):
       }
       return ids.size;
     }""")
-    assert result == 4699
+    assert result == 4700
 
     page.goto(URL + "#coverage")
-    expect(page.locator(".coverage")).to_contain_text("42,049")
+    expect(page.locator(".coverage")).to_contain_text("42,050")
     page.goto(URL + "#figures")
-    expect(page.locator("main")).to_contain_text("4,699 study series")
+    expect(page.locator("main")).to_contain_text("4,700 study series")
     page.locator('a[href*="il_national_2013_2014_silent_wpv1/series-"]').first.tap()
     grid = page.locator("canvas")
     grid.focus()

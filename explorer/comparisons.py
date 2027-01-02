@@ -8,6 +8,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from clouds import signature
+from report_comparisons import attach_reports
 
 HERE = Path(__file__).parent
 REGISTER = HERE / "comparison-series.jsonl"
@@ -228,6 +229,7 @@ def compile_comparisons(data, charts, blocks, fields, values):
             p["cloud"]["support"] = spec["support"]
         if coords:
             p["cloud"]["positions"] = coords
+    attach_reports(data["reports"], panels, owner, members)
     for axis in panels:
         if len({k for k, _, _ in members[axis]}) < 2:
             raise ValueError(f"Only one study in {axis}")

@@ -23,6 +23,37 @@ class Prototype(unittest.TestCase):
         cls.rows = cls.data["points"]
         cls.index = {(p["panel"], p["key"]): p for p in cls.rows}
 
+    def test_report_comparisons(self):
+        from report_comparisons import validate
+        panels = self.data["comparisons"]["panels"]
+        compared = [r for r in self.data["reports"] if "cloud" in r]
+        self.assertTrue(compared)
+        for r in compared:
+            link = r["cloud"]
+            if "Printed annual total of West Berlin" in r["title"]:
+                self.assertEqual(link["cohort"], "west-berlin-table-4")
+                self.assertIn(r["values"][0][0], link["label"])
+            else:
+                self.assertEqual(link["cohort"], r["id"])
+            self.assertEqual(len(link.get("positions", link.get("bands"))), len(r["values"]))
+            self.assertIn(link["panel"], panels)
+        r = dict(id="test", unit="percent", values=[["0–4", "12"], ["5+", "13"]])
+        panel = dict(x="age", unit="percent")
+        validate(r, panel, [[0, 5], [5, None]])
+        for pos in [[[0, 5]], [[0, 5], [0, 5]], [[0, 0], [5, None]]]:
+            with self.assertRaises(ValueError):
+                validate(r, panel, pos)
+        with self.assertRaises(ValueError):
+            validate(dict(r, unit="count"), panel, [[0, 5], [5, None]])
+
+    def test_hunan_calendar_boundary(self):
+        plots = self.data["studies"]["cn_national_1989_1995_wpv"]["plots"]
+        by_year = {p["cloud"]["cohort"]: p for p in plots
+                   if p.get("cloud", {}).get("cohort") in ("hunan92", "hunan93")}
+        self.assertEqual(by_year["hunan92"]["cloud"]["positions"], ["7", "8", "9", "10"])
+        self.assertEqual(by_year["hunan93"]["cloud"]["positions"], ["1", "4"])
+        self.assertEqual([v[2] for v in by_year["hunan93"]["points"]], [2, 1])
+
     def test_clinical_supplement(self):
         reports = self.data["reports"]
         by_id = {r["id"]: r for r in reports}
@@ -113,9 +144,9 @@ class Prototype(unittest.TestCase):
                         self.assertEqual(pairs[s, t], n)
         self.assertEqual(len(seen), 247)
         self.assertEqual(tags, set(self.data["topics"]))
-        self.assertEqual(sum(counts.values()), 65383)
+        self.assertEqual(sum(counts.values()), 65393)
         self.assertEqual((counts["models"], counts["products"]), (675, 284))
-        self.assertEqual(counts["human_clinical_rates"], 21680)
+        self.assertEqual(counts["human_clinical_rates"], 21691)
 
     def test_panel_axes(self):
         plots = self.data["studies"]["tajik"]["plots"]
@@ -353,9 +384,9 @@ class Prototype(unittest.TestCase):
                         )
         coverage = self.data["coverage"]
         self.assertEqual(len(units), coverage["studies"])
-        self.assertEqual(len(series), 4699)
+        self.assertEqual(len(series), 4700)
         self.assertEqual(len(seen), sum(r["Charted"] for r in coverage["summary"].values()))
-        self.assertEqual(sum(sum(r.values()) for r in coverage["summary"].values()), 65383)
+        self.assertEqual(sum(sum(r.values()) for r in coverage["summary"].values()), 65393)
 
     def test_clinical_bases(self):
         self.assertNotIn(("cfr", "peart_t2_50_54"), self.index)

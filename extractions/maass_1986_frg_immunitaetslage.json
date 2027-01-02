@@ -1873,7 +1873,7 @@
       "value_provenance": "printed_verbatim",
       "n_event": "NA",
       "n_tested": 92,
-      "reported_pct": 99,
+      "reported_pct": 97,
       "gmt": "NA",
       "sampling_design_note": "Residual sera submitted for viral diagnostics (Oct-Dec 1983), selected without regard to referral reason; tested centrally at National Reference Laboratory for Enteroviruses.",
       "is_primary_extract": "TRUE",
@@ -1882,10 +1882,10 @@
         "city": "Heidelberg",
         "institute": "Hygiene-Institut, Universitaet Heidelberg",
         "test_protocol": "extended_18_20h",
-        "ci95_lo_pct": 94,
-        "ci95_hi_pct": 100
+        "ci95_lo_pct": 91,
+        "ci95_hi_pct": 99
       },
-      "notes": "95% CI 94-100% (printed verbatim; integer count n_event not printed)."
+      "notes": "95% CI 91-99% (printed verbatim, integer count n_event not printed)."
     },
     {
       "sero_id": "de_m86_t2a_a_hd_7_14",
@@ -12527,18 +12527,6 @@
       "resolution_status": "documented_source_erratum",
       "locator": "p.1674 Discussion vs p.1672 Results and p.1674 Tab.2c (PDF pp.3,5)",
       "notes": "Authors inverted conventional vs extended neutralization in Discussion sentence about Hamburg PV3."
-    },
-    {
-      "disc_id": "disc_de_m86_tab2a_b_0_6_mean",
-      "evidence_unit_id": "de_frg_1978_1986_serosurvey",
-      "target_table": "human_serology",
-      "target_row_id": "de_m86_t2a_b_mean_0_6",
-      "discrepancy_type": "pct_arithmetic_error",
-      "printed_value": "90.4 +/- 6.7%",
-      "recomputed_or_alt_value": "90.55 +/- 6.88% (sum of 11 city rounded pcts = 996 / 11)",
-      "resolution_status": "documented_source_erratum",
-      "locator": "p.1672,Tab.2a (PDF p.3)",
-      "notes": "All other 39/40 printed x +/- s_x cells across Tables 2a, 2b, 2c, and 3 match recomputed unweighted mean and SD within 0.15 pp."
     },
     {
       "disc_id": "disc_de_m86_tab2d_vs_tab4",

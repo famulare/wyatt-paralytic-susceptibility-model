@@ -634,6 +634,393 @@
           ]
         ]
       ]
+    },
+    "reported-samples": {
+      "title": "Survey samples and households",
+      "intro": "Who took part in surveys and household investigations?",
+      "group": "Incidence and cases by age",
+      "topic": "ages",
+      "sections": [
+        [
+          "Age at assessment",
+          [
+            "age_survey",
+            "age_participants",
+            "age_child_entry",
+            "age_residents",
+            "age_pv3",
+            "age_prevaccination",
+            "age_vaccination_inquiry"
+          ]
+        ],
+        [
+          "Households",
+          [
+            "age_contacts",
+            "age_contact_followup",
+            "year_community_survey_households",
+            "year_contact_survey_families"
+          ]
+        ],
+        [
+          "Sex",
+          [
+            "sex_count_survey_participants",
+            "sex_participants",
+            "male_share_reference_population"
+          ]
+        ],
+        [
+          "Participation",
+          [
+            "questionnaire_return",
+            "survey_participation"
+          ]
+        ],
+        [
+          "Antibody surveys",
+          [
+            "period_count_antibody_survey_specimens",
+            "year_child_median_age_months"
+          ]
+        ],
+        [
+          "Population",
+          [
+            "year_regional_population_million_residents"
+          ]
+        ]
+      ],
+      "key": "Lines span the reported intervals. Arrows mark open ends.",
+      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+    },
+    "reported-coverage": {
+      "title": "Vaccination coverage",
+      "intro": "How many children were vaccinated, and what share of the population did they represent?",
+      "group": "Vaccination and surveillance",
+      "topic": "history",
+      "sections": [
+        [
+          "By age",
+          [
+            "age_survey_vaccinated",
+            "age_child_campaign_coverage",
+            "age_campaign",
+            "age_program"
+          ]
+        ],
+        [
+          "Campaigns",
+          [
+            "overall_child_opv_campaign",
+            "round_polio_child_coverage",
+            "type_coverage_children_campaign",
+            "year_campaign_opv_doses",
+            "year_count_supplementary_polio_rounds_area_annual",
+            "year_count_under5_targeted_response_round"
+          ]
+        ],
+        [
+          "Infants",
+          [
+            "year_share_opv3_infants_annual"
+          ]
+        ]
+      ],
+      "key": "Lines span the reported intervals. Arrows mark open ends.",
+      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+    },
+    "reported-records": {
+      "title": "Vaccination histories",
+      "intro": "What did participants report, and which histories could be checked?",
+      "group": "Vaccination and surveillance",
+      "topic": "history",
+      "sections": [
+        [
+          "Documentation",
+          [
+            "survey_history_known",
+            "card_available_participants"
+          ]
+        ],
+        [
+          "Reported doses",
+          [
+            "survey_polio_doses",
+            "vaccination_status_paralytic_multiyear",
+            "year_percent_opv_3plus_nonpolio_afp_6_35mo_annual"
+          ]
+        ]
+      ],
+      "key": "Select a dot to see the original label.",
+      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+    },
+    "reported-afp": {
+      "title": "Acute flaccid paralysis",
+      "intro": "Cases and reporting rates in surveillance for acute flaccid paralysis (AFP).",
+      "group": "Vaccination and surveillance",
+      "topic": "afp",
+      "sections": [
+        [
+          "Reports by age",
+          [
+            "age_afp_year",
+            "age_count_nonpolio_afp_year",
+            "afp_sex",
+            "male_afp_period",
+            "sex_nonpolio_afp_period"
+          ]
+        ],
+        [
+          "Age summaries",
+          [
+            "afp_mean_age_years_period",
+            "afp_median_age_years_period",
+            "afp_age_sd_years_period"
+          ]
+        ],
+        [
+          "Rates",
+          [
+            "annualized_nonpolio_afp_under15",
+            "year_rate_nonpolio_afp_u15_per_100000_year"
+          ]
+        ],
+        [
+          "Clinical signs",
+          [
+            "afp_asymmetry",
+            "afp_fever",
+            "afp_onset_fever",
+            "afp_fever_record",
+            "afp_sudden_onset",
+            "afp_hospitalization",
+            "afp_outbreak_fatality"
+          ]
+        ],
+        [
+          "Investigation",
+          [
+            "afp_investigation",
+            "afp_prior_reporting",
+            "afp_adequacy_partial_year",
+            "afp_investigation_delay",
+            "year_afp_with_specimens",
+            "year_share_afp_adequate_specimens_year"
+          ]
+        ]
+      ],
+      "key": "Lines span the reported intervals. Arrows mark open ends.",
+      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+    },
+    "reported-vapp": {
+      "title": "Vaccine-associated paralysis",
+      "intro": "Characteristics of reported vaccine-associated paralytic polio (VAPP) cases.",
+      "group": "Case characteristics and outcomes",
+      "topic": "recipients",
+      "sections": [
+        [
+          "Age",
+          [
+            "age_recipient_vapp_period",
+            "age_contact_vapp_period"
+          ]
+        ],
+        [
+          "Sex",
+          [
+            "sex_share_vapp_multiyear",
+            "recipient_sex",
+            "exposure_male_share_vapp_period"
+          ]
+        ],
+        [
+          "Recipients and contacts",
+          [
+            "contact_opv_history",
+            "contact_relationship",
+            "recipient_linked_dose",
+            "prior_opv_dose_share_contact_vapp_period",
+            "prior_opv_dose_share_vapp_period",
+            "vaccination_status_share_contact_vapp_period"
+          ]
+        ],
+        [
+          "Clinical presentation",
+          [
+            "vapp_limb_pattern"
+          ]
+        ]
+      ],
+      "key": "Lines span the reported intervals. Arrows mark open ends.",
+      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+    },
+    "reported-cases": {
+      "title": "Who was reported with polio?",
+      "intro": "Age, sex and other characteristics of people reported with polio.",
+      "group": "Case characteristics and outcomes",
+      "topic": "distribution",
+      "sections": [
+        [
+          "Age",
+          [
+            "age_clinical_year"
+          ]
+        ],
+        [
+          "Sex and residence",
+          [
+            "sex_share_confirmed_polio_period",
+            "urban_share_polio_period",
+            "sex_share_polio_partial"
+          ]
+        ],
+        [
+          "Virus type",
+          [
+            "type_share_cvdpv_period"
+          ]
+        ]
+      ],
+      "key": "Lines span the reported intervals. Arrows mark open ends.",
+      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+    },
+    "reported-outcomes": {
+      "title": "Deaths and recovery",
+      "intro": "Reported deaths, case fatality and outcomes after illness.",
+      "group": "Case characteristics and outcomes",
+      "topic": "fatal",
+      "sections": [
+        [
+          "Case fatality",
+          [
+            "age_clinical_fatality_year",
+            "cfr_known_outcome_period"
+          ]
+        ],
+        [
+          "Reported deaths",
+          [
+            "month_deaths_paralytic_month"
+          ]
+        ],
+        [
+          "Deaths and notifications",
+          [
+            "period_share_deaths_per_notifications"
+          ]
+        ]
+      ],
+      "key": "Lines span the reported intervals. Arrows mark open ends.",
+      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+    },
+    "reported-forms": {
+      "title": "Signs and diagnoses",
+      "intro": "Clinical findings and diagnoses recorded during illness or surveillance.",
+      "group": "Case characteristics and outcomes",
+      "topic": "illness",
+      "sections": [
+        [
+          "Clinical presentation",
+          [
+            "form_share_polio_notifications_year",
+            "paralysis_patterns_outbreak"
+          ]
+        ],
+        [
+          "Diagnoses in surveillance reports",
+          [
+            "pv1_diagnoses_partial_year",
+            "pv2_diagnoses_partial_year",
+            "pv3_diagnoses_partial_year",
+            "pid_excretors_sex_period"
+          ]
+        ]
+      ],
+      "key": "Select a dot to see the original label.",
+      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+    },
+    "reported-response": {
+      "title": "Antibody response",
+      "intro": "How did reported responses vary with age or the starting antibody level?",
+      "group": "Antibodies",
+      "topic": "changes",
+      "sections": [
+        [
+          "Geometric mean titer",
+          [
+            "age_gmt_pv1_children_postvaccination"
+          ]
+        ],
+        [
+          "Children assessed",
+          [
+            "pv1_baseline_assessed",
+            "pv2_baseline_assessed",
+            "pv3_baseline_assessed"
+          ]
+        ],
+        [
+          "Fourfold rise",
+          [
+            "pv1_baseline_rise",
+            "pv2_baseline_rise",
+            "pv3_baseline_rise"
+          ]
+        ],
+        [
+          "Share with a fourfold rise",
+          [
+            "pv1_rise",
+            "pv2_rise",
+            "pv3_rise"
+          ]
+        ]
+      ],
+      "key": "Lines span the reported intervals. Arrows mark open ends.",
+      "note": "Studies may cover the same people. Totals and subgroups can overlap."
+    },
+    "reported-time": {
+      "title": "Outbreaks and reporting periods",
+      "intro": "Counts and rates over the original reporting intervals.",
+      "group": "Reports over time",
+      "topic": "time",
+      "sections": [
+        [
+          "Duration",
+          [
+            "outbreak_duration_weeks"
+          ]
+        ],
+        [
+          "Mean annual rates",
+          [
+            "period_rate_paralytic_mean"
+          ]
+        ],
+        [
+          "Total cases reported",
+          [
+            "period_count_clinical_period",
+            "period_count_paralytic_period"
+          ]
+        ],
+        [
+          "Annual rates",
+          [
+            "year_clinical_polio_per_million"
+          ]
+        ],
+        [
+          "Annual reports",
+          [
+            "year_count_hospital_polio",
+            "year_count_localities_reporting_polio_year"
+          ]
+        ]
+      ],
+      "key": "Lines span the reported intervals. Arrows mark open ends.",
+      "note": "Studies may cover the same people. Totals and subgroups can overlap."
     }
   },
   "panels": {
@@ -1060,7 +1447,10 @@
     "year_rate_paralytic_year": {
       "title": "Paralytic polio",
       "x": "year",
-      "unit": "rate"
+      "unit": "rate",
+      "sourceUnits": [
+        "cases per 100,000 inhabitants"
+      ]
     },
     "age_rate_clinical_average": {
       "title": "Clinical polio",
@@ -1075,12 +1465,19 @@
     "period_rate_clinical_year": {
       "title": "Clinical polio",
       "x": "period",
-      "unit": "rate"
+      "unit": "rate",
+      "sourceUnits": [
+        "cases per 100,000 population"
+      ]
     },
     "year_rate_clinical_year": {
       "title": "Clinical polio",
       "x": "year",
-      "unit": "rate"
+      "unit": "rate",
+      "sourceUnits": [
+        "cases per 100,000 inhabitants",
+        "cases per 100,000 population"
+      ]
     },
     "year_rate_nonparalytic_year": {
       "title": "Nonparalytic polio",
@@ -1095,7 +1492,11 @@
     "year_rate_afp_year": {
       "title": "Acute flaccid paralysis",
       "x": "year",
-      "unit": "rate"
+      "unit": "rate",
+      "sourceUnits": [
+        "cases per 100,000 children <15",
+        "cases per 100,000 children under 15"
+      ]
     },
     "age_deaths_paralytic_epidemic": {
       "title": "Paralytic polio",
@@ -1158,7 +1559,11 @@
     "year_mortality_clinical_year": {
       "title": "Clinical polio",
       "x": "year",
-      "unit": "rate"
+      "unit": "rate",
+      "sourceUnits": [
+        "deaths per 100,000 inhabitants",
+        "deaths per 100,000 population"
+      ]
     },
     "year_cfr_paralytic_year": {
       "title": "Paralytic polio",
@@ -1233,17 +1638,29 @@
     "age_gmt_pv1_survey": {
       "title": "Type 1",
       "x": "age",
-      "unit": "titer"
+      "unit": "titer",
+      "sourceUnits": [
+        "reciprocal dilution",
+        "reciprocal titer"
+      ]
     },
     "age_gmt_pv2_survey": {
       "title": "Type 2",
       "x": "age",
-      "unit": "titer"
+      "unit": "titer",
+      "sourceUnits": [
+        "reciprocal dilution",
+        "reciprocal titer"
+      ]
     },
     "age_gmt_pv3_survey": {
       "title": "Type 3",
       "x": "age",
-      "unit": "titer"
+      "unit": "titer",
+      "sourceUnits": [
+        "reciprocal dilution",
+        "reciprocal titer"
+      ]
     },
     "type_gmt_pv_survey": {
       "title": "All types",
@@ -1260,7 +1677,11 @@
       "x": "period",
       "unit": "count",
       "quantity": "combined_clinical:cases_n",
-      "aggregation": "annual_average"
+      "aggregation": "annual_average",
+      "sourceUnits": [
+        "cases per year",
+        "count"
+      ]
     },
     "age_positive_pv3_10_survey": {
       "title": "Type 3 · 1:10",
@@ -1663,7 +2084,1300 @@
       "title": "Clinical polio",
       "x": "month",
       "unit": "monthly_mean",
-      "aggregation": "monthly_mean"
+      "aggregation": "monthly_mean",
+      "sourceUnits": [
+        "count"
+      ]
+    },
+    "age_contact_followup": {
+      "title": "Child contacts without clinical polio after baseline",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_vaccination_inquiry": {
+      "title": "Children assessed for polio vaccination status per survey",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_child_entry": {
+      "title": "Children enrolled at study entry",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_prevaccination": {
+      "title": "Children surveyed before polio vaccination",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_pv3": {
+      "title": "Children assessed for type 3 poliovirus antibodies per survey",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_campaign": {
+      "title": "Polio vaccine recipients per campaign round",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_program": {
+      "title": "Children vaccinated against polio over multiyear programs",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_contacts": {
+      "title": "Household contacts enumerated per polio investigation",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_survey": {
+      "title": "Polio survey participants per survey",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_count_nonpolio_afp_year": {
+      "title": "Annual non-polio acute flaccid paralysis cases by age",
+      "x": "age",
+      "unit": "count"
+    },
+    "age_gmt_pv1_children_postvaccination": {
+      "title": "Geometric mean poliovirus type 1 antibody titer in children after vaccination",
+      "x": "age",
+      "unit": "titer",
+      "sourceUnits": [
+        "reciprocal dilution",
+        "reciprocal titer"
+      ]
+    },
+    "age_contact_vapp_period": {
+      "title": "Age distribution of contact VAPP cases over reported periods",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_clinical_fatality_year": {
+      "title": "Annual clinical polio case fatality by age",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_child_campaign_coverage": {
+      "title": "Campaign vaccination coverage in resident children by age",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_survey_vaccinated": {
+      "title": "Reported vaccination among survey respondents by age at survey",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_afp_year": {
+      "title": "Age distribution of annual acute flaccid paralysis reports",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_participants": {
+      "title": "Age distribution of study participants at survey or enrolment",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_clinical_year": {
+      "title": "Age distribution of annual clinical polio notifications",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_recipient_vapp_period": {
+      "title": "Age distribution of recipient VAPP cases over reported periods",
+      "x": "age",
+      "unit": "percent"
+    },
+    "age_residents": {
+      "title": "Age distribution of residents at population assessment",
+      "x": "age",
+      "unit": "percent"
+    },
+    "pv1_diagnoses_partial_year": {
+      "title": "Japanese human poliovirus type 1 reports by diagnosis in six-month reporting windows",
+      "axisLabel": "Reported diagnosis",
+      "labels": [
+        "Acute viral hepatitis",
+        "Infectious gastroenteritis",
+        "Unknown or unrecorded",
+        "Other",
+        "RSV infection",
+        "Mumps"
+      ],
+      "short": [
+        "Hepat",
+        "Gastro",
+        "Unk",
+        "Other",
+        "RSV",
+        "Mumps"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "pv2_diagnoses_partial_year": {
+      "title": "Japanese human poliovirus type 2 reports by diagnosis in six-month reporting windows",
+      "axisLabel": "Reported diagnosis",
+      "labels": [
+        "Infectious gastroenteritis",
+        "Roseola",
+        "Acute encephalitis",
+        "Unknown or unrecorded",
+        "Other"
+      ],
+      "short": [
+        "Gastro",
+        "Roseol",
+        "Enceph",
+        "Unk",
+        "Other"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "pv3_diagnoses_partial_year": {
+      "title": "Japanese human poliovirus type 3 reports by diagnosis in six-month reporting windows",
+      "axisLabel": "Reported diagnosis",
+      "labels": [
+        "Pharyngoconjunctival fever",
+        "Infectious gastroenteritis",
+        "Roseola",
+        "Acute encephalitis",
+        "Other",
+        "Aseptic meningitis"
+      ],
+      "short": [
+        "PCF",
+        "Gastro",
+        "Roseol",
+        "Enceph",
+        "Other",
+        "Mening"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "paralysis_patterns_outbreak": {
+      "title": "Paralytic polio cases by reported anatomical pattern during outbreaks",
+      "axisLabel": "Paralysis pattern",
+      "labels": [
+        "Both legs",
+        "Left leg",
+        "Arms and legs",
+        "All limbs, abdomen and intercostals",
+        "Left arm and right leg",
+        "Right arm",
+        "Most of body",
+        "One leg"
+      ],
+      "short": [
+        "2legs",
+        "Lleg",
+        "ArmLeg",
+        "4L+AI",
+        "LA+RL",
+        "Rarm",
+        "Most",
+        "1leg"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "pid_excretors_sex_period": {
+      "title": "Poliovirus excretors with immunodeficiency by sex in multiyear series",
+      "axisLabel": "Sex",
+      "labels": [
+        "Male",
+        "Female"
+      ],
+      "short": [
+        "Male",
+        "Female"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "pv1_baseline_assessed": {
+      "title": "Poliovirus type 1 · Vaccinated children assessed by baseline titer",
+      "axisLabel": "Baseline antibody titer",
+      "labels": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "short": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "pv1_baseline_rise": {
+      "title": "Poliovirus type 1 · Vaccinated children with a ≥4-fold antibody rise after vaccination",
+      "axisLabel": "Baseline antibody titer",
+      "labels": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "short": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "pv2_baseline_assessed": {
+      "title": "Poliovirus type 2 · Vaccinated children assessed by baseline titer",
+      "axisLabel": "Baseline antibody titer",
+      "labels": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "short": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "pv2_baseline_rise": {
+      "title": "Poliovirus type 2 · Vaccinated children with a ≥4-fold antibody rise after vaccination",
+      "axisLabel": "Baseline antibody titer",
+      "labels": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "short": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "pv3_baseline_assessed": {
+      "title": "Poliovirus type 3 · Vaccinated children assessed by baseline titer",
+      "axisLabel": "Baseline antibody titer",
+      "labels": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "short": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "pv3_baseline_rise": {
+      "title": "Poliovirus type 3 · Vaccinated children with a ≥4-fold antibody rise after vaccination",
+      "axisLabel": "Baseline antibody titer",
+      "labels": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "short": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "survey_polio_doses": {
+      "title": "Survey participants by prior polio vaccine doses at assessment",
+      "axisLabel": "Polio vaccine doses",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "Vaccinated, doses unknown",
+        "History unknown"
+      ],
+      "short": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "Dose ?",
+        "Hist ?"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "survey_history_known": {
+      "title": "Survey participants by availability of vaccination history at assessment",
+      "axisLabel": "Vaccination history",
+      "labels": [
+        "Known",
+        "Unknown"
+      ],
+      "short": [
+        "Known",
+        "Unk."
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "sex_count_survey_participants": {
+      "title": "Survey participants by sex at assessment",
+      "axisLabel": "Sex",
+      "labels": [
+        "Female",
+        "Male"
+      ],
+      "short": [
+        "Female",
+        "Male"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "vaccination_status_paralytic_multiyear": {
+      "title": "Paralytic polio cases by vaccination status across years, route unspecified",
+      "axisLabel": "Reported vaccination status",
+      "labels": [
+        "Unvaccinated",
+        "Vaccinated"
+      ],
+      "short": [
+        "Unvacc",
+        "Vacc"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "contact_opv_history": {
+      "title": "Prior OPV doses in contact VAPP cases, multiyear series",
+      "axisLabel": "Doses received by contact",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3+"
+      ],
+      "short": [
+        "0",
+        "1",
+        "2",
+        "3+"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "recipient_linked_dose": {
+      "title": "Recipient VAPP cases by implicated OPV dose, multiyear series",
+      "axisLabel": "Implicated dose",
+      "labels": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth",
+        "Unknown"
+      ],
+      "short": [
+        "1st",
+        "2nd",
+        "3rd",
+        "4th",
+        "Unk"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "afp_fever": {
+      "title": "AFP cases by fever at paralysis onset, multiyear surveillance",
+      "axisLabel": "Fever at onset",
+      "labels": [
+        "Yes",
+        "No",
+        "Missing"
+      ],
+      "short": [
+        "Yes",
+        "No",
+        "Miss"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "contact_relationship": {
+      "title": "Contact cases by relationship to OPV recipient, multiyear series",
+      "axisLabel": "Relationship to recipient",
+      "labels": [
+        "Household",
+        "Nonhousehold",
+        "Other relative",
+        "Nursery playmate",
+        "No direct contact"
+      ],
+      "short": [
+        "HH",
+        "Non-HH",
+        "Rel.",
+        "Play",
+        "None"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "afp_investigation": {
+      "title": "AFP cases with known investigation delay, multiyear surveillance",
+      "axisLabel": "Time from notification to investigation",
+      "labels": [
+        "≤48 hours",
+        ">48 hours"
+      ],
+      "short": [
+        "≤48h",
+        ">48h"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "vapp_limb_pattern": {
+      "title": "Limb involvement in VAPP cases, multiyear series",
+      "axisLabel": "Reported pattern",
+      "labels": [
+        "One lower limb",
+        "Both lower limbs",
+        "One upper limb",
+        "Triplegia",
+        "Quadriplegia",
+        "Tetraparesis with bulbar syndrome",
+        "Other"
+      ],
+      "short": [
+        "1leg",
+        "2legs",
+        "1arm",
+        "3limb",
+        "4limb",
+        "4+Bulb",
+        "Other"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "afp_sex": {
+      "title": "AFP cases by sex, multiyear surveillance",
+      "axisLabel": "Sex",
+      "labels": [
+        "Female",
+        "Male"
+      ],
+      "short": [
+        "Female",
+        "Male"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "recipient_sex": {
+      "title": "OPV recipient VAPP cases by sex, multiyear series",
+      "axisLabel": "Sex",
+      "labels": [
+        "Female",
+        "Male"
+      ],
+      "short": [
+        "Female",
+        "Male"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "afp_asymmetry": {
+      "title": "AFP cases by asymmetric paralysis, multiyear surveillance",
+      "axisLabel": "Asymmetric paralysis",
+      "labels": [
+        "Yes",
+        "No",
+        "Missing"
+      ],
+      "short": [
+        "Yes",
+        "No",
+        "Miss"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "afp_hospitalization": {
+      "title": "AFP cases by hospitalization, multiyear surveillance",
+      "axisLabel": "Hospitalized",
+      "labels": [
+        "Yes",
+        "No",
+        "Missing"
+      ],
+      "short": [
+        "Yes",
+        "No",
+        "Miss"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "afp_prior_reporting": {
+      "title": "Prior notification of AFP cases identified in partial-year searches",
+      "axisLabel": "Prior notification",
+      "labels": [
+        "Previously reported",
+        "Previously unreported"
+      ],
+      "short": [
+        "Yes",
+        "No"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "afp_sudden_onset": {
+      "title": "AFP cases by sudden onset, multiyear surveillance",
+      "axisLabel": "Sudden onset of paralysis",
+      "labels": [
+        "Yes",
+        "No",
+        "Missing"
+      ],
+      "short": [
+        "Yes",
+        "No",
+        "Miss"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "afp_fever_record": {
+      "title": "Fever documentation in AFP cases, multiyear surveillance",
+      "axisLabel": "Fever status",
+      "labels": [
+        "Known",
+        "Unknown"
+      ],
+      "short": [
+        "Known",
+        "Unk"
+      ],
+      "x": "category",
+      "unit": "count"
+    },
+    "afp_mean_age_years_period": {
+      "title": "Mean age of AFP cases over each surveillance period",
+      "axisLabel": "AFP cohort",
+      "unitLabel": "years",
+      "labels": [
+        "Overall"
+      ],
+      "short": [
+        "All"
+      ],
+      "x": "category",
+      "unit": "reported",
+      "sourceUnits": [
+        "years"
+      ]
+    },
+    "afp_median_age_years_period": {
+      "title": "Median age of AFP cases over each surveillance period",
+      "axisLabel": "AFP cohort",
+      "unitLabel": "years",
+      "labels": [
+        "Overall"
+      ],
+      "short": [
+        "All"
+      ],
+      "x": "category",
+      "unit": "reported",
+      "sourceUnits": [
+        "years"
+      ]
+    },
+    "afp_age_sd_years_period": {
+      "title": "Standard deviation of AFP case age over each surveillance period",
+      "axisLabel": "AFP cohort",
+      "unitLabel": "years",
+      "labels": [
+        "Overall"
+      ],
+      "short": [
+        "All"
+      ],
+      "x": "category",
+      "unit": "reported",
+      "sourceUnits": [
+        "years"
+      ]
+    },
+    "outbreak_duration_weeks": {
+      "title": "Reported duration of each epidemic in weeks",
+      "axisLabel": "Epidemic",
+      "unitLabel": "weeks",
+      "labels": [
+        "Overall"
+      ],
+      "short": [
+        "All"
+      ],
+      "x": "category",
+      "unit": "reported",
+      "sourceUnits": [
+        "weeks"
+      ]
+    },
+    "annualized_nonpolio_afp_under15": {
+      "title": "Annualized non-polio AFP incidence in children under 15 over each surveillance period",
+      "axisLabel": "Surveillance population",
+      "unitLabel": "cases/100,000/year",
+      "labels": [
+        "Overall"
+      ],
+      "short": [
+        "All"
+      ],
+      "x": "category",
+      "unit": "reported",
+      "sourceUnits": [
+        "cases per 100,000 children under 15 per year"
+      ]
+    },
+    "cfr_known_outcome_period": {
+      "title": "Polio case fatality among cases with recorded outcomes over multiyear periods",
+      "axisLabel": "Outcome",
+      "labels": [
+        "Died"
+      ],
+      "short": [
+        "Died"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "urban_share_polio_period": {
+      "title": "Urban residence among polio cases over the reported period",
+      "axisLabel": "Residence",
+      "labels": [
+        "Urban"
+      ],
+      "short": [
+        "Urban"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "sex_share_confirmed_polio_period": {
+      "title": "Sex distribution of confirmed polio cases over multiyear periods",
+      "axisLabel": "Sex",
+      "labels": [
+        "Female",
+        "Male"
+      ],
+      "short": [
+        "Female",
+        "Male"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "form_share_polio_notifications_year": {
+      "title": "Clinical forms among annual polio notifications",
+      "axisLabel": "Clinical form",
+      "labels": [
+        "Nonparalytic",
+        "Unspecified"
+      ],
+      "short": [
+        "Nonpar",
+        "Unspec"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "card_available_participants": {
+      "title": "Vaccination card availability among all participants at study assessment",
+      "axisLabel": "Card status",
+      "labels": [
+        "Card available"
+      ],
+      "short": [
+        "Card"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "overall_child_opv_campaign": {
+      "title": "Oral polio vaccine coverage among eligible children during a campaign",
+      "axisLabel": "Campaign population",
+      "labels": [
+        "Overall"
+      ],
+      "short": [
+        "All"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "round_polio_child_coverage": {
+      "title": "Polio vaccination coverage among target children per campaign round",
+      "axisLabel": "Campaign round",
+      "labels": [
+        "Round 1",
+        "Round 2",
+        "Round 3",
+        "Round 4",
+        "Round 5"
+      ],
+      "short": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "type_coverage_children_campaign": {
+      "title": "Campaign vaccination coverage among target children by poliovirus type",
+      "axisLabel": "Poliovirus type",
+      "labels": [
+        "Type 1",
+        "Type 2",
+        "Type 3"
+      ],
+      "short": [
+        "PV1",
+        "PV2",
+        "PV3"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "pv1_rise": {
+      "title": "Vaccinated children with a ≥4-fold rise in type 1 antibody titer after vaccination",
+      "axisLabel": "Baseline titer",
+      "labels": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "short": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "pv2_rise": {
+      "title": "Vaccinated children with a ≥4-fold rise in type 2 antibody titer after vaccination",
+      "axisLabel": "Baseline titer",
+      "labels": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "short": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "pv3_rise": {
+      "title": "Vaccinated children with a ≥4-fold rise in type 3 antibody titer after vaccination",
+      "axisLabel": "Baseline titer",
+      "labels": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "short": [
+        "1:4",
+        "1:8",
+        "1:16",
+        "1:32",
+        "1:64",
+        "1:128",
+        "1:256",
+        "1:512"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "afp_onset_fever": {
+      "title": "Fever at paralysis onset among AFP cases with known fever status across surveillance years",
+      "axisLabel": "Fever at onset",
+      "labels": [
+        "Yes",
+        "No"
+      ],
+      "short": [
+        "Yes",
+        "No"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "afp_investigation_delay": {
+      "title": "Time to investigation among AFP cases with recorded intervals across surveillance years",
+      "axisLabel": "Time after notification",
+      "labels": [
+        "Within 48 hours",
+        "Over 48 hours"
+      ],
+      "short": [
+        "≤48 h",
+        ">48 h"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "afp_outbreak_fatality": {
+      "title": "Deaths among reported AFP cases during outbreaks",
+      "axisLabel": "Study population",
+      "labels": [
+        "Overall"
+      ],
+      "short": [
+        "All"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "survey_participation": {
+      "title": "Survey participation among people invited or mailed survey materials",
+      "axisLabel": "Study population",
+      "labels": [
+        "Overall"
+      ],
+      "short": [
+        "All"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "afp_adequacy_partial_year": {
+      "title": "AFP cases with adequate samples during partial-year reporting intervals",
+      "axisLabel": "Study population",
+      "labels": [
+        "Overall"
+      ],
+      "short": [
+        "All"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "questionnaire_return": {
+      "title": "Questionnaire returns among people sampled for each survey",
+      "axisLabel": "Study population",
+      "labels": [
+        "Overall"
+      ],
+      "short": [
+        "All"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "male_afp_period": {
+      "title": "Male share of AFP cases across surveillance years",
+      "axisLabel": "Sex",
+      "labels": [
+        "Male"
+      ],
+      "short": [
+        "Male"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "sex_nonpolio_afp_period": {
+      "title": "Sex distribution of non-polio AFP cases over reported periods",
+      "axisLabel": "Sex",
+      "labels": [
+        "Female",
+        "Male"
+      ],
+      "short": [
+        "Female",
+        "Male"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "sex_participants": {
+      "title": "Sex distribution of participants in survey and cohort samples at assessment",
+      "axisLabel": "Sex",
+      "labels": [
+        "Female",
+        "Male"
+      ],
+      "short": [
+        "Female",
+        "Male"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "exposure_male_share_vapp_period": {
+      "title": "Male share within recipient and contact VAPP cases over multiyear periods",
+      "axisLabel": "OPV exposure",
+      "labels": [
+        "Recipient",
+        "Contact"
+      ],
+      "short": [
+        "Recip.",
+        "Cont."
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "vaccination_status_share_contact_vapp_period": {
+      "title": "Polio vaccination status among contact VAPP cases over multiyear periods",
+      "axisLabel": "Personal vaccination history",
+      "labels": [
+        "Unvaccinated",
+        "Vaccination documented"
+      ],
+      "short": [
+        "None",
+        "Doc."
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "male_share_reference_population": {
+      "title": "Male share of the reference population for each study comparison",
+      "axisLabel": "Sex",
+      "labels": [
+        "Male"
+      ],
+      "short": [
+        "Male"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "prior_opv_dose_share_contact_vapp_period": {
+      "title": "Prior OPV doses among contact VAPP cases over multiyear periods",
+      "axisLabel": "OPV doses received",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3+"
+      ],
+      "short": [
+        "0",
+        "1",
+        "2",
+        "3+"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "prior_opv_dose_share_vapp_period": {
+      "title": "Prior OPV doses among all VAPP cases over multiyear periods",
+      "axisLabel": "OPV doses received",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "3+",
+        "Unknown"
+      ],
+      "short": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "3+",
+        "Unk."
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "period_count_clinical_period": {
+      "title": "Reported poliomyelitis cases over each full multiyear period",
+      "x": "period",
+      "unit": "count"
+    },
+    "period_count_antibody_survey_specimens": {
+      "title": "Human specimens in Japanese polio antibody surveys, four-year totals",
+      "x": "period",
+      "unit": "count"
+    },
+    "period_count_paralytic_period": {
+      "title": "Reported paralytic poliomyelitis cases over each full multiyear period",
+      "x": "period",
+      "unit": "count"
+    },
+    "year_count_hospital_polio": {
+      "title": "Annual hospital polio caseload in reporting populations",
+      "x": "year",
+      "unit": "count"
+    },
+    "year_count_localities_reporting_polio_year": {
+      "title": "Localities with reported polio cases by year",
+      "x": "year",
+      "unit": "count"
+    },
+    "year_count_supplementary_polio_rounds_area_annual": {
+      "title": "Annual supplementary polio vaccination campaigns in the reporting area",
+      "x": "year",
+      "unit": "count"
+    },
+    "year_count_under5_targeted_response_round": {
+      "title": "Children under five targeted per emergency polio vaccination round",
+      "x": "year",
+      "unit": "count"
+    },
+    "year_afp_with_specimens": {
+      "title": "Annual AFP cases with at least one specimen",
+      "x": "year",
+      "unit": "count"
+    },
+    "year_contact_survey_families": {
+      "title": "Families represented in polio contact investigations by survey year",
+      "x": "year",
+      "unit": "count"
+    },
+    "year_community_survey_households": {
+      "title": "Households surveyed in community polio studies by survey year",
+      "x": "year",
+      "unit": "count"
+    },
+    "year_campaign_opv_doses": {
+      "title": "Annual oral polio vaccine doses used in mass campaigns",
+      "x": "year",
+      "unit": "count"
+    },
+    "year_clinical_polio_per_million": {
+      "title": "Annual clinical polio incidence per million residents",
+      "unitLabel": "Cases per million",
+      "x": "year",
+      "unit": "reported",
+      "sourceUnits": [
+        "cases per million population per year",
+        "cases per million residents",
+        "clinical polio cases per million residents"
+      ]
+    },
+    "year_regional_population_million_residents": {
+      "title": "Provincial resident population estimates by year",
+      "unitLabel": "Million residents",
+      "x": "year",
+      "unit": "reported",
+      "sourceUnits": [
+        "million residents"
+      ]
+    },
+    "year_child_median_age_months": {
+      "title": "Median age of participating children by study year",
+      "unitLabel": "Months",
+      "x": "year",
+      "unit": "reported",
+      "sourceUnits": [
+        "months"
+      ]
+    },
+    "year_rate_nonpolio_afp_u15_per_100000_year": {
+      "title": "Annual non-polio acute flaccid paralysis rate in children under 15",
+      "unitLabel": "Cases per 100,000",
+      "x": "year",
+      "unit": "rate",
+      "sourceUnits": [
+        "cases per 100,000 children aged <15",
+        "cases per 100,000 children aged <15 years",
+        "cases per 100,000 children aged <15 years per year",
+        "cases per 100,000 children under 15",
+        "cases per 100,000 children under 15 per year",
+        "cases per 100,000 children under 15 years",
+        "cases per 100,000 persons under 15 per year",
+        "cases per 100,000 population aged under 15",
+        "cases per 100,000 population under 15 years"
+      ]
+    },
+    "year_percent_opv_3plus_nonpolio_afp_6_35mo_annual": {
+      "title": "Annual share of children aged 6–35 months with nonpolio AFP who received ≥3 OPV doses",
+      "x": "year",
+      "unit": "percent"
+    },
+    "year_share_afp_adequate_specimens_year": {
+      "title": "Annual share of AFP cases with adequate specimens",
+      "x": "year",
+      "unit": "percent"
+    },
+    "year_share_opv3_infants_annual": {
+      "title": "Annual three-dose OPV coverage among infants",
+      "x": "year",
+      "unit": "percent"
+    },
+    "sex_share_polio_partial": {
+      "title": "Clinical polio cases by sex in partial-year reports",
+      "axisLabel": "Sex",
+      "labels": [
+        "Male",
+        "Female"
+      ],
+      "short": [
+        "Male",
+        "Female"
+      ],
+      "x": "sex",
+      "unit": "percent"
+    },
+    "sex_share_vapp_multiyear": {
+      "title": "Sex of VAPP cases over multiyear periods",
+      "axisLabel": "Sex",
+      "labels": [
+        "Male",
+        "Female"
+      ],
+      "short": [
+        "Male",
+        "Female"
+      ],
+      "x": "sex",
+      "unit": "percent"
+    },
+    "type_share_cvdpv_period": {
+      "title": "Circulating vaccine-derived polio cases by type over multiyear periods",
+      "axisLabel": "Poliovirus type",
+      "labels": [
+        "Type 1",
+        "Type 2",
+        "Type 3"
+      ],
+      "short": [
+        "Type 1",
+        "Type 2",
+        "Type 3"
+      ],
+      "x": "category",
+      "unit": "percent"
+    },
+    "month_deaths_paralytic_month": {
+      "title": "Deaths from paralytic polio by month",
+      "x": "month",
+      "unit": "count"
+    },
+    "period_share_deaths_per_notifications": {
+      "title": "Polio deaths per 100 reported cases",
+      "x": "period",
+      "unit": "percent"
+    },
+    "period_rate_paralytic_mean": {
+      "title": "Mean annual paralytic polio cases per 100,000 residents",
+      "x": "period",
+      "unit": "rate",
+      "sourceUnits": [
+        "cases per 100,000 population per year"
+      ]
     }
   },
   "studies": {

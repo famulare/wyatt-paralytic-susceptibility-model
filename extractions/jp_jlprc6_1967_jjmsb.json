@@ -95,7 +95,7 @@
       "endemicity_class": "transitional",
       "population_total": 121235,
       "case_definition_summary": "Reported poliomyelitis cases during 16-day window between Commission Sabin1 vaccination (July 10-26) and national Sabin campaign (July 24-Sep 6)",
-      "ascertainment_note": "121,235 eligible children 3 mo-6 yr (79.8% vaccinated = 96,855; 24,380 unvaccinated [Table 4 prints typo 48,380]). Covered 43% of all prefecture preschool children.",
+      "ascertainment_note": "121,235 eligible children 3 mo-6 yr (79.8% vaccinated = 96,855; 24,380 unvaccinated in Tables 5 and 6 versus 48,380 in Table 4). Covered 43% of all prefecture preschool children.",
       "locator": "pp. 303-312 (PDF pp. 1-10), Figs. 3-5; Tables 2, 4-6",
       "visual_verified": "TRUE",
       "extra": {
@@ -262,7 +262,7 @@
       "obs_id": "jp_jlprc6_t4_hokkaido_vacc",
       "setting_id": "jp_hokkaido_1961_jlprc6_mopv1",
       "serotype_stratum": "PV1",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "age_label_raw": "3 mo-6 yr",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
@@ -283,7 +283,7 @@
       "obs_id": "jp_jlprc6_t4_hokkaido_unvacc",
       "setting_id": "jp_hokkaido_1961_jlprc6_mopv1",
       "serotype_stratum": "PV1",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "age_label_raw": "3 mo-6 yr",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
@@ -298,13 +298,13 @@
       "denominator_type": "resident_population",
       "is_primary_extract": "TRUE",
       "locator": "p. 311 (PDF p. 9), Table 4",
-      "notes": "20-day window; unvaccinated denominator = 66,780 - 41,006 = 25,774."
+      "notes": "Table 4 reports 4 cases among 25,774 unvaccinated children over 20 days. Tables 5 and 6 list 14,544 unvaccinated children."
     },
     {
       "obs_id": "jp_jlprc6_t4_fukuoka_vacc",
       "setting_id": "jp_fukuoka_1961_jlprc6_mopv1",
       "serotype_stratum": "PV1",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "age_label_raw": "3 mo-6 yr",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
@@ -325,7 +325,7 @@
       "obs_id": "jp_jlprc6_t4_fukuoka_unvacc",
       "setting_id": "jp_fukuoka_1961_jlprc6_mopv1",
       "serotype_stratum": "PV1",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "age_label_raw": "3 mo-6 yr",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
@@ -346,7 +346,7 @@
       "obs_id": "jp_jlprc6_t4_kumamoto_vacc",
       "setting_id": "jp_kumamoto_1961_jlprc6_mopv1",
       "serotype_stratum": "PV1",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "age_label_raw": "3 mo-6 yr",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
@@ -367,7 +367,7 @@
       "obs_id": "jp_jlprc6_t4_kumamoto_unvacc",
       "setting_id": "jp_kumamoto_1961_jlprc6_mopv1",
       "serotype_stratum": "PV1",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "age_label_raw": "3 mo-6 yr",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
@@ -378,21 +378,21 @@
       "is_canonical_partition": "TRUE",
       "value_provenance": "printed_verbatim",
       "cases_n": 6,
-      "denominator_value": 24380,
+      "denominator_value": 48380,
       "denominator_type": "resident_population",
       "is_primary_extract": "TRUE",
-      "locator": "p. 311 (PDF p. 9), Table 4; p. 312 (PDF p. 10), Table 5",
+      "locator": "p. 311 (PDF p. 9), Table 4; p. 312 (PDF p. 10), Tables 5-6",
       "extra": {
-        "table4_printed_denominator_typo": 48380,
+        "table4_printed_denominator": 48380,
         "table5_denominator": 24380
       },
-      "notes": "Uses verified Kumamoto unvaccinated N=24,380 (Table 5 & 121,235-96,855 & Table 4 total 89,214); Table 4 prints typo 48,380 (flagged in source_discrepancies)."
+      "notes": "Table 4 reports 6 cases among 48,380 unvaccinated children over 16 days. Tables 5 and 6 give 24,380. The reason is unclear."
     },
     {
       "obs_id": "jp_jlprc6_t4_pooled_vacc",
       "setting_id": "jp_three_pref_1961_jlprc6_pooled",
       "serotype_stratum": "PV1",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "age_label_raw": "3 mo-6 yr",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
@@ -418,7 +418,7 @@
       "obs_id": "jp_jlprc6_t4_pooled_unvacc",
       "setting_id": "jp_three_pref_1961_jlprc6_pooled",
       "serotype_stratum": "PV1",
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "age_label_raw": "3 mo-6 yr",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
@@ -437,7 +437,7 @@
       "extra": {
         "printed_denominator_label": "per 100,00 (missing zero)"
       },
-      "notes": "Pooled sum of 3 prefectures (4+3+6=13; 25,774+39,060+24,380=89,214; 14.57/100k)."
+      "notes": "Table 4 prints 13 cases among 89,214 children. The prefecture counts sum to 13 cases among 113,214 children. Using 24,380 from Tables 5 and 6 for Kumamoto yields 89,214."
     },
     {
       "obs_id": "jp_jlprc6_hokkaido_fig1_1960_12",
@@ -1887,7 +1887,7 @@
       "stratum_label": "Sabin mOPV1 vaccinated vs unvaccinated (20-day window)",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 0,
       "n_exposed_or_controls": 41006,
@@ -1896,7 +1896,7 @@
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
       "locator": "p. 311 (PDF p. 9), Table 4",
-      "notes": "20-day window before national mass vaccination; Salk history higher in vaccinated (75.3% vs 67.3% in Table 6)."
+      "notes": "20-day window before national mass vaccination; Table 6 reports prior Salk vaccination in 75.3% of 41,006 and 67.3% of 14,544. Table 4 uses 25,774 for the unvaccinated group."
     },
     {
       "exp_id": "jp_jlprc6_t4_ve_fukuoka",
@@ -1906,7 +1906,7 @@
       "stratum_label": "Sabin mOPV1 vaccinated vs unvaccinated (16-day window)",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 3,
       "n_exposed_or_controls": 154445,
@@ -1925,19 +1925,19 @@
       "stratum_label": "Sabin mOPV1 vaccinated vs unvaccinated (16-day window)",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 1,
       "n_exposed_or_controls": 96855,
       "cases_unexposed": 6,
-      "n_unexposed_or_controls": 24380,
+      "n_unexposed_or_controls": 48380,
       "value_provenance": "printed_verbatim",
       "is_primary_extract": "TRUE",
-      "locator": "p. 311 (PDF p. 9), Table 4; p. 312 (PDF p. 10), Table 5",
+      "locator": "p. 311 (PDF p. 9), Table 4; p. 312 (PDF p. 10), Tables 5-6",
       "extra": {
-        "table4_printed_n_unexposed_typo": 48380
+        "table4_printed_n_unexposed": 48380
       },
-      "notes": "Uses verified unvaccinated N=24,380 (Table 5 & 121,235-96,855 & Table 4 total 89,214); Salk history 77.7% vs 69.2% (Table 6)."
+      "notes": "Table 4 reports 1 of 96,855 vaccinated and 6 of 48,380 unvaccinated children. Tables 5 and 6 list 24,380 unvaccinated. Table 6 reports prior Salk vaccination in 77.7% of 96,855 and 69.2% of 24,380."
     },
     {
       "exp_id": "jp_jlprc6_t4_ve_pooled_total",
@@ -1947,7 +1947,7 @@
       "stratum_label": "Sabin mOPV1 vaccinated vs unvaccinated (3 prefectures pooled)",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 4,
       "n_exposed_or_controls": 292306,
@@ -1961,7 +1961,7 @@
         "rate_unexposed_per_100k": 14.57,
         "summary_p303_vacc_n": 292316
       },
-      "notes": "Pooled sum of 3 prefectures (not statistically significant per p. 312 text); non-primary to avoid double-counting prefecture arms."
+      "notes": "Table 4 prints 89,214 unvaccinated versus a prefecture sum of 113,214. The authors report that morbidity differences were not statistically significant (p. 312). The pooled row is non-primary to avoid double-counting."
     },
     {
       "exp_id": "jp_jlprc6_t4_days_0_4",
@@ -1971,7 +1971,7 @@
       "stratum_label": "0-4 days after Sabin mOPV1 (Fukuoka+Kumamoto pooled)",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 2,
       "n_exposed_or_controls": 251300,
@@ -1990,7 +1990,7 @@
       "stratum_label": "5-9 days after Sabin mOPV1 (Fukuoka+Kumamoto pooled)",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 1,
       "n_exposed_or_controls": 251300,
@@ -2009,7 +2009,7 @@
       "stratum_label": "10-16 days after Sabin mOPV1 (Fukuoka+Kumamoto pooled)",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 1,
       "n_exposed_or_controls": 251300,
@@ -2028,7 +2028,7 @@
       "stratum_label": "Salk IPV+ stratum: Sabin mOPV1+ vs mOPV1- (Fukuoka+Kumamoto)",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 1,
       "n_exposed_or_controls": 166813,
@@ -2047,7 +2047,7 @@
       "stratum_label": "Salk IPV- stratum: Sabin mOPV1+ vs mOPV1- (Fukuoka+Kumamoto)",
       "age_min_yr": 0.25,
       "age_max_yr": 7,
-      "clinical_endpoint": "paralytic_all",
+      "clinical_endpoint": "reported_polio_unspecified",
       "contrast_design": "cohort_denominator",
       "cases_exposed": 3,
       "n_exposed_or_controls": 84477,
@@ -2060,7 +2060,7 @@
         "expected_unexposed_n_if_sum_63440": 27100,
         "salk_sum_exposed_diff": 10
       },
-      "notes": "Prior Salk IPV- children (Fukuoka+Kumamoto pooled); printed n_unexposed=37,100 makes Salk+ + Salk- = 73,440 vs 63,440 (Table 6 confirms Salk+ approx 36,340, proving 37,100 is a +10,000 typo for 27,100; understates unvacc attack rate as 13.5 vs 18.5/100k if used raw)."
+      "notes": "Table 4 reports 5 cases among 37,100 unvaccinated children without prior Salk vaccination in Fukuoka and Kumamoto. The two history groups total 73,440 versus 63,440 in the pooled interval rows. The cause is unclear."
     }
   ],
   "source_discrepancies": [
@@ -2072,7 +2072,7 @@
       "discrepancy_type": "abstract_vs_body_conflict",
       "printed_value": "Summary p. 303: 292,316 vaccinated",
       "recomputed_or_alt_value": "Table 4 total & sum (41,006+154,445+96,855) = 292,306",
-      "resolution_status": "documented_source_erratum",
+      "resolution_status": "open_check_needed",
       "locator": "p. 303 (PDF p. 1) vs p. 311 (PDF p. 9), Table 4",
       "notes": "10-child difference between Abstract and Table 4."
     },
@@ -2081,12 +2081,12 @@
       "evidence_unit_id": "jp_national_1961_1965_sabin_jlprc",
       "target_table": "human_clinical_rates",
       "target_row_id": "jp_jlprc6_t4_kumamoto_unvacc",
-      "discrepancy_type": "typographical_error",
-      "printed_value": "Table 4 Kumamoto unvaccinated N = 48,380 (sum = 113,214)",
-      "recomputed_or_alt_value": "24,380 (matches Table 5, 121,235-96,855, Table 4 Total 89,214, and pooled 63,440)",
-      "resolution_status": "documented_source_erratum",
-      "locator": "p. 311 (PDF p. 9), Table 4 vs p. 312 (PDF p. 10), Table 5",
-      "notes": "Clear digit typo (+24,000) in Table 4 Kumamoto unvaccinated row; corrected to 24,380 in extraction with typo logged in extra."
+      "discrepancy_type": "row_sum_mismatch",
+      "printed_value": "Table 4 prints 48,380 unvaccinated in Kumamoto and 89,214 overall.",
+      "recomputed_or_alt_value": "Table 4 rows sum to 113,214. Tables 5 and 6 give 24,380 for Kumamoto, consistent with 121,235 minus 96,855 and the printed pooled counts of 89,214 and 63,440.",
+      "resolution_status": "open_check_needed",
+      "locator": "p. 311 (PDF p. 9), Table 4 vs p. 312 (PDF p. 10), Tables 5-6",
+      "notes": "Retained each printed Table 4 count. The paper does not explain the difference."
     },
     {
       "disc_id": "jp_jlprc6_disc_t4_rate_denom_label",
@@ -2119,22 +2119,22 @@
       "target_row_id": "jp_jlprc6_t4_salk_neg",
       "discrepancy_type": "row_sum_mismatch",
       "printed_value": "Salk+ unvacc (36,340) + Salk- unvacc (37,100) = 73,440; Salk+ vacc (166,813) + Salk- vacc (84,477) = 251,290",
-      "recomputed_or_alt_value": "Pooled unvacc = 63,440 (suggesting 27,100 typo for 37,100); pooled vacc = 251,300 (diff 10)",
-      "resolution_status": "documented_source_erratum",
+      "recomputed_or_alt_value": "Pooled interval denominators are 63,440 unvaccinated and 251,300 vaccinated. The history groups total 10,000 more and 10 fewer, respectively.",
+      "resolution_status": "open_check_needed",
       "locator": "p. 311 (PDF p. 9), Table 4 vs p. 312 (PDF p. 10), Table 6",
-      "notes": "Table 6 confirms Salk+ unvacc ≈ 0.499*39,060 + 0.692*24,380 = 36,362 (~36,340), so Salk- unvacc should be ~27,100, not 37,100."
+      "notes": "Subtracting 36,340 from 63,440 gives 27,100. This calculation does not establish which printed count is incorrect."
     },
     {
       "disc_id": "jp_jlprc6_disc_t5_hk_unvacc_n",
       "evidence_unit_id": "jp_national_1961_1965_sabin_jlprc",
       "target_table": "human_clinical_rates",
       "target_row_id": "jp_jlprc6_t4_hokkaido_unvacc",
-      "discrepancy_type": "text_vs_table_conflict",
+      "discrepancy_type": "row_sum_mismatch",
       "printed_value": "Table 4 Hokkaido unvacc N = 25,774 vs Table 5/6 Hokkaido '-' N = 14,544",
-      "recomputed_or_alt_value": "25,774 - 14,544 = 11,230 (likely non-replied / missing age subgroup)",
+      "recomputed_or_alt_value": "Hokkaido vaccinated and unvaccinated rows sum to 66,780 in Table 4 and 55,550 in Tables 5 and 6, a difference of 11,230.",
       "resolution_status": "open_check_needed",
       "locator": "p. 311 (PDF p. 9), Table 4 vs p. 312 (PDF p. 10), Tables 5-6",
-      "notes": "Table 2 reports 21.6% non-replied (~14,424) in Hokkaido; Table 5/6 age/Salk survey excludes missing-age/non-replied subset."
+      "notes": "The vaccinated count is 41,006 throughout. The tables do not explain why the unvaccinated counts differ."
     }
   ],
   "digitized_figure_points": [

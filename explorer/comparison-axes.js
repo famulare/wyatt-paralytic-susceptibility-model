@@ -193,5 +193,5 @@ function panelAxes(axis, series, width, rate) {
         : `<path d="M${x(a)},${b}H${limit === null ? x(a) + 12 : x(limit)}${limit === null ? "l-4,-4m4,4l-4,4" : ""}"/>`;
     return { x: cx, y: b, support };
   }
-  return { html, mark, unit: strip ? "One row per series" : unitNames[unit] + scale };
+  return { html, mark, unit: strip ? "One row per series" : (def?.unitLabel || unitNames[unit]) + scale };
 }

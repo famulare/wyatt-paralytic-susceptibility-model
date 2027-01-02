@@ -25,6 +25,18 @@ The screen below is the frozen baseline. We reviewed 4,288 candidates from five 
 
 The independent check held 1,061 of 14,755 proposed entries. A further review of 1,482 possible overlaps identified 100 repeated entries. The overlap review compared identical numeric sequences of the same unit within an evidence unit, excluding separate settings in one source. It considered identical labels, series of at least four values and short series with similar titles. It cannot identify every duplicate. The decisions also include proposed corrections to old values, which remain separate from the published supplement. A lead can have several verified readings and one or more outstanding issues.
 
+## Corrections to earlier extractions
+
+[Correction decisions](corrections.csv) records both readings for 39 proposals in 31 groups across 30 papers. The final column governs where it differs from an interim review. We corrected 29 groups and clarified two. The screen and migration ledgers preserve what the reviewers first saw.
+
+The decisions distinguish discrepancies within a paper from errors in transcription. For example, the Kumamoto denominators in Tables 4 and 5 differ. Each table keeps its own denominator. A death reported during follow-up without a specified cause remains separate from polio mortality. The Hunan observation with a legacy identifier ending in 1992_12 is January 1993 in the chart. Its fields and figure now show the corrected date.
+
+## Cross-study review
+
+[Comparison decisions](comparison-review.csv) covers 10,429 numeric series. The first pass screened 57 batches and proposed 3,917 placements. Independent readers checked those in 24 batches grouped by axis and unit. A further 18 batches searched for matches among earlier study-only figures with compatible axes. These were reviews of the structured readings. The separate correction pass used the original papers.
+
+The published comparisons include 768 supplement series with 2,233 observations. The remaining 9,661 stay accessible in their studies. A blank panel means no defensible shared placement was identified in this pass. Some series have no counterpart yet. Others rely on local categories, have uncertain timing or lack a common denominator. A new source can change the decision. Positions follow source order and the optional cohort links selections. The [explorer notes](../../explorer/README.md) describe the checks.
+
 ## Full screen
 
 The baseline is the 355 data-contributing sources at `6b2b309`. Their PDFs matched the hashes in the [register](../compendium-register.csv). The screen targets historical human clinical observations, including prose, demographic breakdowns, survey denominators, clinical follow-up, case counts, table footnotes, maps and figures. It does not cover all experimental, laboratory, genetic or molecular data. It does not cover unacquired publications, external supplements or the rest of the bibliography.
@@ -126,5 +138,5 @@ Run `uv run scripts/check_compendium.py` from the repository root to verify samp
 
 - **Kochs, 1962.** [Table 3](kochs-table3.csv), printed p. 613, gives quarterly polio notifications by area in West Germany for 1960. The final unlabelled row is marked Total. [Table 4](kochs-table4.csv), p. 614, gives monthly figures for West Berlin. All four quarterly columns and all 15 printed annual totals reconcile when summing numeric entries. The original dashes remain literal, including the end of 1961. The text gives six cases through October 7, 1961. The Berlin quarterly entries for 1960 sum to 58 and the monthly entries sum to 54. The discrepancy was already recorded. The added value is the surrounding series, including 1946–59.
 - **Schaap, 1984.** The paper's own extraction stores summaries of Tables II and III. Bijkerk 1979 Tables 6 and 7 already contain the household and school breakdowns. Fourteen apparent omissions were reclassified as duplicates. Use the earlier report for the observations and preserve both citations.
-- **Freyche, 1955.** Table VIII, printed p. 614, shows 1.3 for Switzerland in the last column. The scan and the arithmetic agree (764 / 579). The original extraction stored 1.5 and opened discrepancy fr55_d7. This is an extraction correction to make, not an error in the publication.
+- **Freyche, 1955.** Table VIII, printed p. 614, shows 1.3 for Switzerland in the last column. The scan and the arithmetic agree (764 / 579). The original extraction stored 1.5 and opened discrepancy fr55_d7. The correction pass restored 1.3 and retired fr55_d7.
 - **CDC, 1979 reports reprinted in 1997.** PDF pp. 10–12 give April 30 and May 5 onset dates for two suspected cases and a lower bound on July vaccination coverage. Preserve report dates and case status. Do not add suspected cases to a later cumulative count.

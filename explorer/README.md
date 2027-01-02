@@ -25,13 +25,21 @@ Try searching for **Bodian household**, opening the publication, and following t
 
 ## Across studies
 
-[Reported observations](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#reports) adds 3,766 within-study figures and 9,828 readouts or notes from the [clinical supplement](../data/CLINICAL_ADDITIONS.md). The 13,594 entries span 327 sources and 224 evidence units. There are 17,803 numeric values new to the structured extraction and 11,420 promoted from auxiliary material, plus 3,165 context entries. This section is separate from the original series gallery and comparison counts. Open a report in its study to see the source, navigate related observations and return to the study figure. A dot marks an individual reported value within its own group. Labels retain source categories. No cross-paper comparability is inferred.
+[Reported observations](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#reports) adds 3,766 within-study figures and 9,828 readouts or notes from the [clinical supplement](../data/CLINICAL_ADDITIONS.md). The 13,594 entries span 327 sources and 224 evidence units. There are 17,803 numeric values new to the structured extraction and 11,420 promoted from auxiliary material, plus 3,165 context entries. The original series gallery and reported observations remain separate inventories. Both feed the comparison pages. Open a report in its study to see the source, navigate related observations and return to the study figure. A dot marks an individual reported value within its own group. Labels retain source categories. Only reviewed placements link back to a shared axis.
 
-[Compare studies](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#compare) groups 20 pages by age, time, case characteristics and outcomes, and antibodies. Across 142 panels, 2,680 of the 4,699 study series contribute 21,357 observations from 147 studies. National reports and compilations may cover the same events. These are descriptive overlays. Each dot retains the value and point index of its study figure.
+[Compare studies](https://polio-evidence-explorer.mikefamulare.chatgpt.site/#compare) covers 30 pages and 244 panels with 23,885 observations from 167 studies in 235 publications. The overlays use 2,740 of the 4,700 original gallery series and 768 of the 10,429 numeric series in the clinical supplement. Of these 768, 362 have one observation. National reports and compilations may cover the same events. These are descriptive overlays. Each dot retains the value and point index of its study figure.
 
 Open a comparison from Measurements, All figures, a relevant topic or an included study figure. Tap a dot or choose a series. Nearby cycles through overlapping observations. The − and + buttons move through the selected series in source order. Study figure opens the exact point and Compare across studies returns to it.
 
 **Color by** defaults to Study. Each panel lists its contributing studies. Select a legend name to highlight all series from that study across the page. Select it again or choose Clear to reset. A dot selects only the linked sample. Single color restores the original cloud. The mode lasts until reload. New comparisons should add short study labels and stable colors in [comparison-pages.json](comparison-pages.json) or the original `studyInk` in [clouds.js](clouds.js). The mobile checks verify that the legend matches the plotted groups and colors are distinct within each panel.
+
+### Clinical supplement review
+
+The [placement register](../inventory/compendium/comparison-review.csv) covers every numeric supplement series. A blank panel keeps the series in the study view. The [source corrections](../inventory/compendium/corrections.csv) also split the Hunan onset figure across 1992 and 1993. A separate check against the supplement brought 59 formerly study-only series into comparisons, leaving 1,960 original gallery series in the study view alone.
+
+The compiler requires two distinct evidence units per panel across both inventories. The same publication can contribute more than one evidence unit. Each placement binds the original report, panel definition, ordered positions and selection group to a digest. Explicit source unit spellings allow identical scales. No values are converted by the browser. Source age groups use lower-inclusive, upper-exclusive intervals in years. Calendar periods have inclusive end years. Grouping for selection does not join or average observations. For example, 14 separate rows from West Berlin Table 4 share a selection while retaining their individual source links.
+
+### Earlier passes
 
 The first review covered 421 age series in nine batches. It considered annual rates per 100,000 in the combined clinical and paralytic series, plus survey percentages in the serology series with a named plotted field. Earlier hand-built comparisons and other figure classes remain separately accessible.
 
@@ -57,7 +65,7 @@ The review added 280 complete series to 26 new panels and existing comparisons. 
 
 The [paper review](../inventory/paper-review.csv) records 143 targeted series from 32 papers in 11 batches. PDF page numbers refer to the local copies. The locator names the printed figure or table. The action records the decision at this pass. The comparison register gives current membership.
 
-- Thrupp Figure 4 adds 75 observations from four US annual curves. A reviewed `digitized_age` series uses the original approximate x coordinates. Dots have no interval lines because the paper does not establish the band edges. This leaves 2,019 study-only series overall.
+- Thrupp Figure 4 adds 75 observations from four US annual curves. A reviewed `digitized_age` series uses the original approximate x coordinates. Dots have no interval lines because the paper does not establish the band edges. At that point 2,019 series remained in the study view alone.
 - Sampling began at one year in Dade County, six months in Guadalajara and two months in Venezuela. The three [age decisions](../schema/support_reviews.jsonl) apply to 13 records, including six related Venezuelan series in Tables 2 and 3. Printed labels and measured values are preserved.
 - Nicaragua’s two May 1960 counts cover May 1–14. Their final spans end at May 15 exclusive and remain flagged as partial. The study readout gives the reason for partial coverage.
 - Missing antibody thresholds, unclear denominators and discrepancies between counts and printed percentages remain visible in the review. No values were imputed or recomputed.

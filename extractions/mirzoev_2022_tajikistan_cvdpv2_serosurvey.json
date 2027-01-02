@@ -248,34 +248,34 @@
         "fig1a_bar_sum_verified": 36,
         "overlap_canonical_source": "oconnor_2022_tajikistan_cvdpv2"
       },
-      "notes": "Background outbreak citation (data as of July 13, 2021 / WHO POLIS June 1, 2022); overlaps O'Connor 2022 canonical Tajikistan clinical record (31 text / 32 figure bars), marked non-canonical and non-primary."
+      "notes": "National paralytic polio cases by onset date, separate from participant AFP reports; overlaps O'Connor 2022 canonical Tajikistan clinical record (31 text / 32 figure bars), marked non-canonical and non-primary."
     },
     {
       "obs_id": "mirzoev22_cohort_afp_zero",
       "setting_id": "tj_7dist_2021_nopv2_serosurvey",
       "parent_obs_id": "NA",
       "serotype_stratum": "cVDPV2",
-      "clinical_endpoint": "afp_confirmed_polio",
+      "clinical_endpoint": "afp_declared_all_causes",
       "vapp_exposure_class": "NA",
-      "age_label_raw": "2-66 mo (born >=Jan 1, 2016; serosurvey cohort)",
-      "age_min_yr": 0.17,
-      "age_max_yr": 5.5,
+      "age_label_raw": "study participants",
+      "age_min_yr": "NA",
+      "age_max_yr": "NA",
       "sex_stratum": "all",
-      "dose_stratum": "2_nopv2_sia_doses",
+      "dose_stratum": "NA",
       "row_granularity": "atomic_stratum",
       "partition_axis": "NA",
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 0,
-      "deaths_n": 0,
-      "denominator_value": 228,
-      "denominator_type": "surveyed_sample",
+      "deaths_n": "NA",
+      "denominator_value": "NA",
+      "denominator_type": "case_only_no_denom",
       "reported_rate_per_100k": "NA",
-      "reported_pct": 0.0,
+      "reported_pct": "NA",
       "case_share_pct": "NA",
       "is_primary_extract": "TRUE",
       "locator": "p.7 (e1813)",
-      "notes": "No cases of acute flaccid paralysis were reported among the 228 analysed serosurvey participants during follow-up (May 1-Jul 31, 2021)."
+      "notes": "No acute flaccid paralysis was reported among study participants. No AFP-specific denominator, observation interval or death count was given. cVDPV2 identifies the outbreak context only. The AFP statement is unrestricted by cause, age subgroup or dose."
     }
   ],
   "human_serology": [
@@ -1238,9 +1238,9 @@
       "discrepancy_type": "cross_paper_revision",
       "printed_value": "36 AFP cVDPV2 cases (onset Nov 1, 2020-Jul 31, 2021; Fig. 1A sum = 36)",
       "recomputed_or_alt_value": "O'Connor 2022 MMWR reports 31 cases in text (32 figure bars) as of Aug 13, 2021",
-      "resolution_status": "resolved_by_later_paper",
+      "resolution_status": "requires_secondary_source",
       "locator": "p.2 (e1808),p.3 (e1809) Fig.1A",
-      "notes": "Mirzoev 2022 pulls later WHO POLIS tally (accessed June 1, 2022); kept non-canonical here to avoid duplicating O'Connor 2022."
+      "notes": "The reference access date does not establish a later reporting cutoff. The national count remains non-canonical pending comparison with O'Connor 2022."
     },
     {
       "disc_id": "disc_mirzoev22_v2v3_denom_45",
@@ -1270,13 +1270,13 @@
       "disc_id": "disc_mirzoev22_cases_36_vs_31",
       "evidence_unit_id": "tj_national_2020_2021_cvdpv2",
       "target_table": "human_clinical_rates",
-      "target_row_id": "mirzoev22_cohort_afp_zero",
+      "target_row_id": "mirzoev22_tj_cvdpv2_36_overlap",
       "discrepancy_type": "cross_paper_revision",
-      "printed_value": "36 AFP cases (Mirzoev 2022, later cutoff)",
+      "printed_value": "36 national paralytic polio cases (p.2), shown as AFP cases in Fig. 1A",
       "recomputed_or_alt_value": "31 text / 32 figure bars (O'Connor 2022, Aug 2021 cutoff)",
       "resolution_status": "requires_secondary_source",
-      "locator": "p.1,p.3 Fig.1A vs O'Connor 2022",
-      "notes": "Cross-paper cutoff difference in Tajikistan 2020-21 cVDPV2 outbreak."
+      "locator": "p.2,p.3 Fig.1A vs O'Connor 2022",
+      "notes": "Same national comparison as disc_mirzoev22_vs_oconnor22_36_vs_31. The reason for the difference is unverified."
     }
   ],
   "digitized_figure_points": [

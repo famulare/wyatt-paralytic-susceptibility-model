@@ -33,7 +33,7 @@
         "bg_china_prior_ivdpv_2001_2013": "4 cases (all PV2 or PV3; citing Wang et al. 2017)",
         "bg_china_post_2016_switch_ivdpv2": "0 new iVDPV2 reported after 2016 tOPV-to-bOPV switch",
         "recombination_stats_rdp4": "Sabin 3 (5'UTR-2C nt 4115-4880) / Sabin 1 (2C-3'UTR nt 4918-5110), crossover ~nt 4880; RDP p=2.422e-172, GENECONV p=7.340e-171, BootScan p=5.898e-173",
-        "patient_outcome": "Died 7 mo after last stool (2019-01-07), approx Aug 2019 (~22 mo old)",
+        "patient_outcome": "Died seven months after last follow-up (2019-01-07). Exact date and cause unspecified.",
         "bucket4_figures": [
           {
             "figure_id": "Fig. 1",
@@ -82,7 +82,7 @@
       "serotype_stratum": "iVDPV3",
       "clinical_endpoint": "tentative_mild_signs",
       "vapp_exposure_class": "pid_immunodeficient",
-      "age_label_raw": "6-8 mo at admission (died ~22 mo)",
+      "age_label_raw": "6-8 mo at admission",
       "age_min_yr": 0.5,
       "age_max_yr": 0.67,
       "sex_stratum": "male",
@@ -92,12 +92,13 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 1,
-      "deaths_n": 0,
+      "deaths_n": "NA",
+      "extra": {"follow_up_deaths_all_causes": 1},
       "denominator_value": "NA",
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "TRUE",
       "locator": "pp.5-6 (Sec. 3.1-3.2)",
-      "notes": "Methods report bilateral lower limb hypotonia on admission without explicit classic asymmetric AFP or confirmed paralytic polio diagnosis; coded as tentative_mild_signs with is_canonical_partition=FALSE per QC11. Child died 7 mo after 2019-01-07 (~Aug 2019), cause of death not attributed to polio.",
+      "notes": "Methods report bilateral lower limb hypotonia on admission without explicit classic asymmetric AFP or confirmed paralytic polio diagnosis; coded as tentative_mild_signs with is_canonical_partition=FALSE per QC11. One all-cause death seven months after the last follow-up on 2019-01-07. Exact date and cause unspecified. No attribution to polio.",
       "obs_year_start": 2018,
       "obs_year_end": 2018
     }
@@ -185,7 +186,7 @@
       "onset_interval_days": "NA (bilateral lower limb hypotonia at 6-8 mo; 301-5 ~365 d post-bOPV1)",
       "isolated_serotype": "iVDPV3",
       "marker_or_seq_summary": "Sabin 3/Sabin 1 recombinant (2C crossover ~nt 4880); P1 subs 19->36 (0.72%-1.37%); VP1 NGS subs 11->17 (1.22%-1.89%)",
-      "residual_outcome": "died_~Aug_2019_7mo_post_last_stool",
+      "residual_outcome": "died_7mo_post_last_stool",
       "pid_or_cofactor": "SCID (low T and B cells by flow cytometry); persistent diarrhea, pneumonia, CMV infection",
       "is_primary_extract": "TRUE",
       "locator": "pp.5-6 (Sec. 3.1-3.2)",

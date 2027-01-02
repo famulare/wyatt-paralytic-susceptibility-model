@@ -87,8 +87,48 @@ function cloudFor(p) {
 function cloudLink(p, i) {
   return "#compare/" + cloudFor(p) + "/" + p.id + "/" + (i + 1);
 }
+// Mirror each reviewed report without changing the order of its source points.
+const reportRows = data.reports.filter(r => r.cloud).map(r => ({
+  k: r.study,
+  p: {
+    ...r, report: true,
+    points: r.values.map(([label, raw], i) => [i, r.cloud.bands?.[i][0] ?? i, Number(raw), label]),
+    ends: r.cloud.bands?.map(b => b[1]),
+  },
+}));
+
+// Preserve existing colors where possible. Only co-plotted studies need distinct inks.
+function assignStudyColors() {
+  const panels = new Map();
+  function add(k, p) {
+    if (!p.cloud) return;
+    const id = p.cloud.panel;
+    if (!panels.has(id)) panels.set(id, new Set());
+    panels.get(id).add(k);
+  }
+  for (const [k, s] of Object.entries(data.studies)) for (const p of s.plots || []) add(k, p);
+  for (const {k, p} of reportRows) add(k, p);
+  const assigned = new Set();
+  const palette = ["#1263b5", "#c24c0a", "#007955", "#a52872", "#7552b6", "#9b7600", "#0089a3", "#423840"];
+  for (const k of new Set([...Object.keys(studyInk), ...reportRows.map(r => r.k)])) {
+    const used = new Set();
+    for (const group of panels.values()) {
+      if (group.has(k)) for (const peer of group) if (assigned.has(peer)) used.add(ink(peer));
+    }
+    const [name, current] = studyInk[k] || [data.studies[k].info[0]];
+    let color = current && !used.has(current) ? current : palette.find(c => !used.has(c));
+    for (let i = 1; !color; i++) {
+      const candidate = `hsl(${(137 * i) % 360} 62% 36%)`;
+      if (!used.has(candidate)) color = candidate;
+    }
+    studyInk[k] = [name, color];
+    assigned.add(k);
+  }
+}
+assignStudyColors();
+
 function cloudRows(name) {
-  return figureRows().filter(({ p }) => cloudFor(p) === name);
+  return figureRows().concat(reportRows).filter(({ p }) => cloudFor(p) === name);
 }
 function cloudCounts(rows) {
   const n = new Set(rows.map((r) => r.k)).size;
@@ -111,6 +151,12 @@ function comparisonGroups() {
     ],
     ["Antibodies", ["antibodies", "survey-age", "survey-types", "titer-age"]],
   ];
+  for (const [name, page] of Object.entries(cloudPages)) {
+    if (!page.group) continue;
+    let group = groups.find(([title]) => title === page.group);
+    if (!group) groups.push(group = [page.group, []]);
+    group[1].push(name);
+  }
   return groups
     .map(
       ([title, names]) => `<h2>${title}</h2><div class="comparisonIndex">${cloudEntries(null, names)}</div>`,
@@ -140,7 +186,7 @@ function cloudPage(name) {
       ids
         .map(
           (id) =>
-            `<optgroup label="${section} · ${panelName(id)}">${options
+            `<optgroup label="${section} · ${esc(panelName(id))}">${options
               .filter((r) => r.p.cloud.panel === id)
               .map(({ p }) => `<option value="${p.id}">${esc(p.cloud.label)}</option>`)
               .join("")}</optgroup>`,
@@ -166,8 +212,8 @@ function cloudPage(name) {
       <div class="cloudGrid">${ids
         .map(
           (id) => `<article data-axis="${id}">
-      <h3>${panelName(id)}</h3><small>${cloudCounts(rows.filter((r) => r.p.cloud.panel === id))}</small>
-      <div class="axisUnit"></div><svg role="img" aria-label="${section}, ${panelName(id)} · ${esc(extraPanels[id]?.axisLabel ?? horizontalNames[extraPanels[id]?.x || "age"])}"></svg>
+      <h3>${esc(panelName(id))}</h3><small>${cloudCounts(rows.filter((r) => r.p.cloud.panel === id))}</small>
+      <div class="axisUnit"></div><svg role="img" aria-label="${section}, ${esc(panelName(id))} · ${esc(extraPanels[id]?.axisLabel ?? horizontalNames[extraPanels[id]?.x || "age"])}"></svg>
       ${studyLegend(rows, id)}</article>`,
         )
         .join("")}</div></section>`,
@@ -255,7 +301,7 @@ function mountCloud(name, id, index) {
     const def = extraPanels[axis];
     const prevName = !def || def.x === "age" ? "age" : "observation";
     const position = p.cloud.positions?.[m.i];
-    const pointLabel =
+    const pointLabel = p.report ? age :
       p.cloud.support === "digitized_age" ? "≈" + p.points[m.i][1].toFixed(1) + " years" :
       p.starts && p.x.endsWith("(months)")
         ? age + " mo"
@@ -272,8 +318,9 @@ function mountCloud(name, id, index) {
                   : def?.x === "dose"
                     ? "Doses · " + position
                     : (position ?? (age || p.points[m.i][1]));
-    const value =
-      def?.x === "strip"
+    const value = p.report
+      ? p.values[m.i][1] + (p.unit === "percent" ? "%" : p.unit === "count" ? "" : " " + p.unit)
+      : def?.x === "strip"
         ? "Individual age"
         : y +
           (def
@@ -285,11 +332,11 @@ function mountCloud(name, id, index) {
               : "%");
     const detail = rate ? panelName(axis) : section + " · " + panelName(axis);
     read.innerHTML = `<div><i class="readSwatch" style="--study:${ink(k)}"></i><strong>${esc(p.cloud.label)}</strong> · ${esc(source)} ${pub.year}</div>
-      <div>${detail} · ${esc(pointLabel)} · <b>${esc(value)}</b>${origin ? " · " + origin : ""}</div>
+      <div>${esc(detail)} · ${esc(pointLabel)} · <b>${esc(value)}</b>${origin ? " · " + origin : ""}</div>
       <div class="links"><button data-step="-1" aria-label="Previous ${prevName}" ${m.i ? "" : "disabled"}>−</button>
       <button data-step="1" aria-label="Next ${prevName}" ${m.i + 1 === p.points.length ? "disabled" : ""}>+</button>
       ${nearby.length > 1 && m === pinned ? `<button data-next>Nearby ${nearby.indexOf(m) + 1}/${nearby.length}</button>` : ""}
-      <a href="#study/${enc(k)}/${p.id}/${m.i + 1}">Study figure →</a><button data-clear>Clear</button></div>`;
+      <a href="${p.report ? reportLink(p) : "#study/" + enc(k) + "/" + p.id}/${m.i + 1}">Study figure →</a><button data-clear>Clear</button></div>`;
   }
   function pin(m, neighbors = []) {
     if (highlightedStudy) focusStudy(null);

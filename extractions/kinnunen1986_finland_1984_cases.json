@@ -42,7 +42,30 @@
           "north_finland": 3
         },
         "overlap_note": "Companion clinical case series to hovi_1986_finland_lancet; all 9 paralytic cases linked via person_cluster_id matching fi84_hovi_pt1..pt10 (excluding pt3 meningitis). Canonical outbreak totals preserved in hovi_1986_finland_lancet.",
-        "digitizable_figures": []
+        "digitizable_figures": [],
+        "csf_serum_nt_elevated_cases_detail": {
+          "sero_id": "fi84_kin_csf_nt_ratio_5",
+          "setting_id": "fi_national_1984_1985_kinnunen_cases",
+          "serotype_tested": "PV3",
+          "timing_relative_to_outbreak": "acute",
+          "n_event": 5,
+          "n_tested": 5,
+          "row_granularity": "atomic_stratum",
+          "value_provenance": "printed_verbatim",
+          "is_primary_extract": "TRUE",
+          "locator": "p.18 (PDF p.5), Results and Discussion; p.16 (PDF p.3), Diagnostic Criteria",
+          "notes": "All five paralytic patients with suitable specimens had an elevated CSF-to-serum antibody ratio. The fourfold serum rise criterion is separate.",
+          "age_label_raw": "paralytic cases tested (n=5)"
+        },
+        "follow_up_death": {
+          "obs_id": "fi84_kin_fatal_1",
+          "setting_id": "fi_national_1984_1985_kinnunen_cases",
+          "parent_obs_id": "fi84_kin_paralytic_9",
+          "case_number": 3,
+          "deaths_n": 1,
+          "locator": "pp.16-17 (PDF pp.3-4),Table I",
+          "notes": "Case 3 died Jan 1985 from ventricular fibrillation during induction of anaesthesia for tracheostomy repair. Duplicate of Hovi Patient 4. Polio attribution not established."
+        }
       },
       "notes": "Companion detailed clinical and diagnostic report of the 9 paralytic cases in Finland 1984-1985 WPV3 outbreak. All human_clinical_rates rows marked is_canonical_partition FALSE to preserve hovi_1986_finland_lancet canonical counts."
     }
@@ -85,11 +108,10 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 9,
-      "deaths_n": 1,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "FALSE",
       "locator": "pp.15-17 (PDF pp.2-4),Table I",
-      "notes": "Non-canonical companion duplicate of hovi_1986_finland_lancet fi84_hovi_paralytic_9. Includes 6M/3F, onset Aug 1984 - Jan 1985, 5 with moderate or severe residual symptoms, 1 death (Case 3 = Hovi Patient 4)."
+      "notes": "Non-canonical companion duplicate of hovi_1986_finland_lancet fi84_hovi_paralytic_9. Includes 6M/3F, onset Aug 1984 - Jan 1985, 5 with moderate or severe residual symptoms, 1 death during follow-up (Case 3 = Hovi Patient 4). The authors do not attribute the death to polio."
     },
     {
       "obs_id": "fi84_kin_meningitis_1",
@@ -106,33 +128,10 @@
       "is_canonical_partition": "FALSE",
       "value_provenance": "printed_verbatim",
       "cases_n": 1,
-      "deaths_n": 0,
       "denominator_type": "case_only_no_denom",
       "is_primary_extract": "FALSE",
       "locator": "pp.15,17 (PDF pp.2,4)",
-      "notes": "Non-canonical companion duplicate of hovi_1986_finland_lancet fi84_hovi_meningitis_1 (Patient 3)."
-    },
-    {
-      "obs_id": "fi84_kin_fatal_1",
-      "setting_id": "fi_national_1984_1985_kinnunen_cases",
-      "parent_obs_id": "fi84_kin_paralytic_9",
-      "serotype_stratum": "PV3",
-      "clinical_endpoint": "fatal",
-      "age_label_raw": "17 yr (Case 3)",
-      "age_min_yr": 17,
-      "age_max_yr": 17,
-      "sex_stratum": "male",
-      "row_granularity": "nested_subwindow",
-      "partition_axis": "clinical_endpoint",
-      "is_canonical_partition": "FALSE",
-      "value_provenance": "printed_verbatim",
-      "cases_n": 1,
-      "deaths_n": 1,
-      "denominator_value": 9,
-      "denominator_type": "clinical_cases_for_cfr",
-      "is_primary_extract": "FALSE",
-      "locator": "pp.16-17 (PDF pp.3-4),Table I",
-      "notes": "Non-canonical CFR row; Case 3 died Jan 1985 from ventricular fibrillation during induction of anaesthesia for tracheostomy repair. Duplicate of Hovi Patient 4."
+      "notes": "Non-canonical companion duplicate of hovi_1986_finland_lancet fi84_hovi_meningitis_1 (Patient 3). Survival status not reported here."
     },
     {
       "obs_id": "fi84_kin_probable_2",
@@ -225,25 +224,7 @@
       "notes": "Unique regional breakdown of the 9 paralytic cases (5 South + 1 Middle + 3 North = 9). Non-canonical."
     }
   ],
-  "human_serology": [
-    {
-      "sero_id": "fi84_kin_csf_nt_ratio_5",
-      "setting_id": "fi_national_1984_1985_kinnunen_cases",
-      "serotype_tested": "PV3",
-      "metric_type": "fourfold_rise_rate",
-      "timing_relative_to_outbreak": "acute",
-      "assay_method": "Paired serum/CSF microneutralization titer ratio (>=4-fold reduction)",
-      "n_event": 5,
-      "n_tested": 5,
-      "reported_pct": 100.0,
-      "row_granularity": "atomic_stratum",
-      "value_provenance": "printed_verbatim",
-      "is_primary_extract": "TRUE",
-      "locator": "pp.16-18 (PDF pp.3-5),Table I",
-      "notes": "Moved from virological_surveillance_and_shedding during W4QC: intrathecal neutralizing antibody ratio >=4-fold reduced (0/105 CSF virus isolations in Finland 1984-85 per Hovi 1986).",
-      "age_label_raw": "paralytic cases tested (n=5)"
-    }
-  ],
+  "human_serology": [],
   "virological_surveillance_and_shedding": [],
   "human_cofactors_and_ve": [],
   "case_line_lists": [

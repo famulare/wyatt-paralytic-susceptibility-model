@@ -43,7 +43,7 @@
             "figure_id": "Fig. 3",
             "page": "p. 113 (PDF p. 5)",
             "kind": "empirical_summary_graph",
-            "what_is_plotted": "Grouped bar chart of seroconversion percent for PV1, PV2, PV3 across 5 cohorts with exact integer labels printed atop every bar (MONOVAL. SUBURB 85/31/91 absent from tables; other cohorts overlap Cuadro 6 with minor rounding diffs).",
+            "what_is_plotted": "Grouped bar chart of seroconversion percent for PV1, PV2, PV3 across 5 cohorts with exact integer labels printed atop every bar (MONOVAL. METROPOLIT. 80/39/91 and MONOVAL. SUBURB 85/31/91 are separate from the combined Cuadro 6 row. Newborn and triple-negative PV1 labels differ from Cuadro 6).",
             "has_table_equivalent": false,
             "needs_pixel_calibration": false
           }
@@ -601,6 +601,7 @@
   "human_serology": [
     {
       "sero_id": "cr_5960_conv_mono_pv1",
+      "extra": {"reported_pct_provenance": "printed_verbatim"},
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV1",
@@ -626,6 +627,7 @@
     },
     {
       "sero_id": "cr_5960_conv_mono_pv2",
+      "extra": {"reported_pct_provenance": "printed_verbatim"},
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV2",
@@ -651,6 +653,7 @@
     },
     {
       "sero_id": "cr_5960_conv_mono_pv3",
+      "extra": {"reported_pct_provenance": "printed_verbatim"},
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV3",
@@ -663,13 +666,13 @@
       "age_max_yr": 11,
       "n_event": 125,
       "n_tested": 137,
-      "reported_pct": 91.2,
+      "reported_pct": 92,
       "gmt": "NA",
       "sampling_design_note": "Paired pre/post sera",
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Monovalent n=726 (137->12 neg); Table prints 92%, Fig 3 prints 91%",
+      "notes": "Full monovalent cohort (n=726). Cuadro 6 prints 92% for PV3. The event count is derived from 137 minus 12 remaining negative, giving 125/137 (91.2%). Fig. 3 reports metropolitan and suburban groups separately.",
       "row_granularity": "atomic_stratum",
       "subcohort_label": "national_monovalent_seroneg",
       "value_provenance": "arithmetic_sum_of_printed"
@@ -751,6 +754,7 @@
     },
     {
       "sero_id": "cr_5960_conv_tn_pv1",
+      "extra": {"reported_pct_provenance": "printed_verbatim"},
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV1",
@@ -769,13 +773,14 @@
       "is_primary_extract": "TRUE",
       "locator": "p.113,Cuadro 6",
       "visual_verified": "TRUE",
-      "notes": "Triple-negatives n=59 (59->18 neg)",
+      "notes": "Triple-negatives n=59 (59->18 neg). Cuadro 6 prints 70% and Fig. 3 prints 69%.",
       "row_granularity": "nested_subcohort",
       "subcohort_label": "triple_negative_subset",
       "value_provenance": "arithmetic_sum_of_printed"
     },
     {
       "sero_id": "cr_5960_conv_tn_pv2",
+      "extra": {"reported_pct_provenance": "printed_verbatim"},
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV2",
@@ -801,6 +806,7 @@
     },
     {
       "sero_id": "cr_5960_conv_tn_pv3",
+      "extra": {"reported_pct_provenance": "printed_verbatim"},
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV3",
@@ -826,6 +832,7 @@
     },
     {
       "sero_id": "cr_5960_conv_tri_pv1",
+      "extra": {"reported_pct_provenance": "printed_verbatim"},
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV1",
@@ -851,6 +858,7 @@
     },
     {
       "sero_id": "cr_5960_conv_tri_pv2",
+      "extra": {"reported_pct_provenance": "printed_verbatim"},
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV2",
@@ -876,6 +884,7 @@
     },
     {
       "sero_id": "cr_5960_conv_tri_pv3",
+      "extra": {"reported_pct_provenance": "printed_verbatim"},
       "setting_id": "cr_national_1959_1960_cox",
       "evidence_unit_id": "cr_national_1959_1960_cox",
       "serotype_tested": "PV3",
@@ -2437,10 +2446,10 @@
       "target_row_id": "cr_5960_conv_mono_pv3",
       "discrepancy_type": "pct_arithmetic_error",
       "printed_value": "92% (Cuadro 6)",
-      "recomputed_or_alt_value": "91.2% (125/137; Fig 3 prints 91%)",
-      "resolution_status": "documented_source_erratum",
-      "locator": "p.113,Cuadro 6,Fig 3",
-      "notes": "Rounding discrepancy"
+      "recomputed_or_alt_value": "91.2% (125/137)",
+      "resolution_status": "open_check_needed",
+      "locator": "p.113,Cuadro 6",
+      "notes": "The printed 92% differs from the rate calculated from the full monovalent row even after rounding to whole percent. The cause is unclear."
     },
     {
       "disc_id": "disc_cr59_metro_v_rate",

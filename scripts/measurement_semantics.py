@@ -654,8 +654,13 @@ def apply_review(cell, row, review, clinical):
         arithmetic = f"100000 * {decision} / {base}"
     elif decision in ("printed", "encoded_dash"):
         if provenance != "printed_verbatim" and not (
-            decision == "printed" and review["field"] == "cases_n"
-            and json.loads(row["extra_json"]).get("cases_provenance") == "printed_verbatim"
+            decision == "printed" and (
+                (review["field"] == "cases_n"
+                 and json.loads(row["extra_json"]).get("cases_provenance") == "printed_verbatim")
+                or (review["table"] == SERO and review["field"] == "reported_pct"
+                    and provenance == "arithmetic_sum_of_printed"
+                    and json.loads(row["extra_json"]).get("reported_pct_provenance") == "printed_verbatim")
+            )
         ):
             raise ValueError("Incompatible printed origin")
         origin = decision

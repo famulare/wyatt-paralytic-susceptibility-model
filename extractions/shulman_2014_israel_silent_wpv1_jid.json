@@ -187,10 +187,9 @@
       "metric_type": "seropositive_prevalence",
       "timing_relative_to_outbreak": "acute",
       "assay_method": "serum neutralization (against IPV Mahoney type 1 vaccine strain)",
-      "cutoff_titer": "1:8 (implied from text comparing low-titer subset >1:8)",
       "age_label_raw": "general population (Serosurvey #1)",
       "row_granularity": "atomic_stratum",
-      "subcohort_label": "Serosurvey #1 (launched wk 27 per text / wk 26 per Fig 1)",
+      "subcohort_label": "Serosurvey #1 (launched in epidemiological week 27)",
       "value_provenance": "printed_verbatim",
       "n_tested": 400,
       "sampling_design_note": "Population serosurvey cited to ICDC Hebrew report 2013 (ref 26, Bassal et al.); exact positive count not printed, only >98 pct.",
@@ -200,7 +199,7 @@
         "reported_pct_raw": ">98%",
         "assay_strain": "Mahoney (IPV type 1 vaccine strain)"
       },
-      "notes": "Reported as >98 pct neutralizing titers against Mahoney PV1 strain in n=400; exact numerator omitted rather than dropping the inequality bound.",
+      "notes": "The population serosurvey (n=400) reported >98% with type 1 antibodies [26]. No prevalence cutoff or exact positive count was given. The 1:8 comparison concerns the second survey.",
       "obs_year_start": 2013,
       "obs_year_end": 2013
     },
@@ -266,18 +265,6 @@
       "resolution_status": "documented_source_erratum",
       "locator": "p. 5 Fig 1 (S308)",
       "notes": "Digit transposition typo (#8089 instead of #8098) in Figure 1 timeline label at epi week 17."
-    },
-    {
-      "disc_id": "shulman_2014_disc_serosurvey1_week",
-      "evidence_unit_id": "il_national_2013_2014_silent_wpv1",
-      "target_table": "human_serology",
-      "target_row_id": "shulman_2014_sero_survey1_pv1_mahoney",
-      "discrepancy_type": "text_vs_table_conflict",
-      "printed_value": "Fig 1 (p. 5): Serosurvey #1 (n=400) placed at week 26",
-      "recomputed_or_alt_value": "Text (p. 8): Serosurvey (n=400) launched on week 27",
-      "resolution_status": "open_check_needed",
-      "locator": "p. 5 Fig 1 (S308) vs p. 8 text (S311)",
-      "notes": "One-week discrepancy between Figure 1 timeline tick and main text launch week for Serosurvey #1."
     },
     {
       "disc_id": "shulman_2014_disc_schedule_vs_anis",

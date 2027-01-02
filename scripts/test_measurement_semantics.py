@@ -183,8 +183,8 @@ class Semantics(unittest.TestCase):
 
     def test_origin_pass(self):
         reviews = ms.reviewed_origins(self.tables)
-        self.assertEqual(len(reviews), 20494)
-        self.assertEqual(len({key[:2] for key in reviews}), 15789)
+        self.assertEqual(len(reviews), 20490)
+        self.assertEqual(len({key[:2] for key in reviews}), 15788)
         for t, k, f in reviews:
             value = self.db.execute(
                 "SELECT origin FROM measurement_value WHERE source_table=? AND row_key=? AND field=?",
@@ -195,9 +195,15 @@ class Semantics(unittest.TestCase):
         self.assertEqual(self.cell(key, "cases_n")["origin"], "printed")
         rate = self.cell(key, "reported_rate_per_100k")
         self.assertEqual((rate["origin"], rate["published_value"]), ("converted", "1.63"))
-        self.assertEqual(self.cell("yek_rate1951_11", "reported_rate_per_100k")["origin"], ms.UN)
+        self.assertEqual(self.cell("yek_rate1951_11", "reported_rate_per_100k")["origin"], "converted")
         self.assertEqual(self.cell("BS72_Y1961_1_2", "case_share_pct")["origin"], "calculated")
         self.assertEqual(self.cell("nl92_o2001_t1_all_igm", "reported_pct")["origin"], "calculated")
+
+    def test_printed_percentages_with_calculated_counts(self):
+        for key, printed in [("cr_5960_conv_mono_pv3", 92), ("mn1958_conv_ch_pv1_16x", 70.3)]:
+            row = self.cell(key, "reported_pct")
+            self.assertEqual(row["origin"], "printed")
+            self.assertEqual(float(row["published_value"]), printed)
 
     def test_reject_invalid_review(self):
         import tempfile
