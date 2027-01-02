@@ -2,12 +2,47 @@
 
 import gzip
 import json
+import re
 from base64 import b64encode
 from collections import defaultdict
 from pathlib import Path
 
 from report_comparisons import reported_observations
 from graphics import compile_graphics
+
+
+def _tok(pattern):
+    return rf"(?:^|[^A-Za-z0-9])(?:{pattern})(?:[^A-Za-z0-9]|$)"
+
+
+def normalize_serotypes(values):
+    buckets = set()
+    joined = " ".join(v for v in values if v)
+    # Strip negated mentions such as "(no Type 2 administered)".
+    joined = re.sub(r"\bno\s+(?:type|pv)\s*[123]\b", "", joined, flags=re.I)
+    if re.search(_tok("nOPV2"), joined, re.I):
+        buckets.add("nOPV2")
+    if re.search(_tok(r"cVDPV\s*1"), joined, re.I):
+        buckets.add("cVDPV1")
+    if re.search(_tok(r"cVDPV\s*2"), joined, re.I):
+        buckets.add("cVDPV2")
+    if re.search(_tok(r"cVDPV\s*3"), joined, re.I):
+        buckets.add("cVDPV3")
+    if re.search(_tok(r"[ia]VDPV\s*1?|[ia]VDPV[23]"), joined, re.I):
+        buckets.add("iVDPV/aVDPV")
+    if re.search(_tok(r"Sabin[123]?|tOPV|bOPV|mOPV[123]?"), joined, re.I):
+        buckets.add("Sabin")
+    if re.search(_tok(r"Cox|Lederle|MEF[-_ ]?1"), joined, re.I):
+        buckets.add("Cox")
+    if re.search(_tok(r"CHAT|Koprowski|W[-_ ]?Fox"), joined, re.I):
+        buckets.add("CHAT")
+    if re.search(_tok(r"(?:W?PV|type\s*)1"), joined, re.I):
+        buckets.add("PV1")
+    if re.search(_tok(r"(?:W?PV|type\s*)2"), joined, re.I):
+        buckets.add("PV2")
+    if re.search(_tok(r"(?:W?PV|type\s*)3"), joined, re.I):
+        buckets.add("PV3")
+    return sorted(buckets) or ["Untyped/Mixed"]
 
 # The first field identifies the record. Empty projections are citation-only.
 FIELDS = {
@@ -57,11 +92,47 @@ def compile_catalog(db, data, *, audit=None):
         links[source] = {"places": {}, "topics": {}}
         papers[source].setdefault("studies", []).append(units[eu])
     assert all(p.get("studies") for p in papers.values())
-    for eu, source, setting, place, iso, start, end in db.execute(
-        "SELECT evidence_unit_id,source_id,setting_id,geography,country_iso3,year_start,year_end FROM study_settings ORDER BY setting_id"
+    setting_meta = defaultdict(dict)
+    eu_regimes = defaultdict(set)
+    eu_seros = defaultdict(list)
+    eu_endemic = defaultdict(set)
+    eu_eras = defaultdict(set)
+    for (
+        eu,
+        source,
+        setting,
+        place,
+        iso,
+        start,
+        end,
+        stype,
+        regime,
+        dom_sero,
+        endemic,
+        era,
+    ) in db.execute(
+        """SELECT evidence_unit_id,source_id,setting_id,geography,country_iso3,year_start,year_end,
+                  setting_type,viral_regime,dominant_serotypes,endemicity_class,routine_vaccine_era
+           FROM study_settings ORDER BY setting_id"""
     ):
-        link = studies[units[eu]]["links"][source]
+        slug = units[eu]
+        link = studies[slug]["links"][source]
         link["places"][setting] = [place, iso, start, end]
+        setting_meta[slug][setting] = [
+            regime or "",
+            dom_sero or "",
+            endemic or "",
+            stype or "",
+            era or "",
+        ]
+        if regime:
+            eu_regimes[slug].add(regime)
+        if dom_sero:
+            eu_seros[slug].append(dom_sero)
+        if endemic:
+            eu_endemic[slug].add(endemic)
+        if era:
+            eu_eras[slug].add(era)
     blocks = defaultdict(list)
     terms = defaultdict(set)
     fields = {}
@@ -130,6 +201,15 @@ def compile_catalog(db, data, *, audit=None):
             ]
         raw = json.dumps(blocks[slug], ensure_ascii=False, separators=(",", ":")).encode()
         study["block"] = b64encode(gzip.compress(raw, mtime=0)).decode() if blocks[slug] else ""
+        study["meta"] = {
+            "regimes": sorted(eu_regimes[slug]) or ["unknown"],
+            "serotypes": normalize_serotypes(eu_seros[slug]),
+            "endemicity": sorted(eu_endemic[slug]) or ["unknown"],
+            "dominant": "; ".join(dict.fromkeys(v for v in eu_seros[slug] if v))[:120],
+            "era": "; ".join(sorted(eu_eras[slug]))[:120],
+            "compilation": study["kind"] == "multi_study_synthesis",
+        }
+        study["settingMeta"] = setting_meta[slug]
     data.update(
         papers=papers,
         topics={k: {a: b for a, b in v.items() if a != "match"} for k, v in TOPICS.items()},

@@ -514,6 +514,109 @@ class Prototype(unittest.TestCase):
                 self.assertEqual(p["origin"], "printed_verbatim")
                 self.assertIn(p["panel"][-4:], p["base"])
 
+    def test_stage4_metadata_and_flagships(self):
+        import math
+        # Every study carries compact biological metadata matching evidence_units/study_settings.
+        for slug, st in self.data["studies"].items():
+            meta = st.get("meta")
+            self.assertIsInstance(meta, dict, slug)
+            self.assertTrue(meta["regimes"], slug)
+            self.assertTrue(meta["serotypes"], slug)
+            self.assertTrue(meta["endemicity"], slug)
+            self.assertEqual(meta["compilation"], st["kind"] == "multi_study_synthesis")
+            self.assertIsInstance(st.get("settingMeta"), dict, slug)
+            for sinfo in st["links"].values():
+                for sid in sinfo["places"]:
+                    self.assertIn(sid, st["settingMeta"])
+                    self.assertEqual(len(st["settingMeta"][sid]), 5)
+
+        pages = self.data["comparisons"]["pages"]
+        panels = self.data["comparisons"]["panels"]
+        items = self.data.get("flagshipComparisons", [])
+        self.assertTrue(items)
+        for pid in ("outbreak-par", "vapp-risk", "cofactors-ve"):
+            self.assertIn(pid, pages)
+            self.assertEqual(pages[pid]["group"], "Flagship analyses")
+            for _, panel_ids in pages[pid]["sections"]:
+                for panel_id in panel_ids:
+                    rows = [r for r in items if r["cloud"]["panel"] == panel_id]
+                    self.assertGreaterEqual(len({r["study"] for r in rows}), 2, panel_id)
+                    pdef = panels[panel_id]
+                    for r in rows:
+                        self.assertIn(r["source"], self.data["studies"][r["study"]]["links"])
+                        self.assertEqual(len(r["points"]), len(r["values"]))
+                        for i, pt in enumerate(r["points"]):
+                            y = pt[2]
+                            self.assertTrue(math.isfinite(y), (r["id"], y))
+                            if pdef["unit"] in ("rate", "per_million"):
+                                self.assertGreaterEqual(y, 0)
+                            if pdef["unit"] == "ratio":
+                                self.assertGreater(y, 0)
+                            if "bounds" in r:
+                                lo, hi = r["bounds"][i]
+                                if lo is not None:
+                                    self.assertTrue(math.isfinite(lo))
+                                if hi is not None:
+                                    self.assertTrue(math.isfinite(hi))
+                                if lo is not None and hi is not None:
+                                    self.assertLessEqual(lo, hi, (r["id"], i, lo, hi))
+        # VAPP denominator purity: four distinct denominator panels, never merged.
+        vapp_panels = [p for _, ps in pages["vapp-risk"]["sections"] for p in ps]
+        self.assertEqual(
+            vapp_panels,
+            [
+                "flagship_vapp_first_doses",
+                "flagship_vapp_doses_admin",
+                "flagship_vapp_doses_dist",
+                "flagship_vapp_recipients",
+            ],
+        )
+        # Flagship edge cases preserved verbatim.
+        ve_items = [r for r in items if r["cloud"]["panel"] == "flagship_ve_pct"]
+        oman = [r for r in ve_items if r["source"] == "sutter_1991_oman_lancet"]
+        self.assertTrue(any(pt[2] == -21.0 and r["bounds"][i] == [-389.0, 70.0] for r in oman for i, pt in enumerate(r["points"])))
+        ratio_items = [r for r in items if r["cloud"]["panel"] == "flagship_cofactor_ratios"]
+        romania = [r for r in ratio_items if r["source"] == "strebel_1995_romania_im_nejm"]
+        self.assertTrue(any(pt[2] == 0.5 and r["bounds"][i] == [0.0, 3.5] for r in romania for i, pt in enumerate(r["points"])))
+        # Chesterfield and St. Paul present in outbreak-par; Sabin/Cox/CHAT in vapp-risk.
+        par_studies = {r["study"] for r in items if r["cloud"]["page"] == "outbreak-par"}
+        self.assertTrue({"peart", "us_st_paul_1954_wpv3", "in_nicobar_1947_1948_wpv", "gl_west_1952_1953_wpv1"} <= par_studies)
+        vapp_cats = {cat for p in vapp_panels for cat in panels[p]["labels"]}
+        self.assertTrue(any(c.startswith("Sabin") for c in vapp_cats))
+        self.assertTrue(any(c.startswith("Cox-Lederle") for c in vapp_cats))
+        self.assertTrue(any(c.startswith("CHAT") for c in vapp_cats))
+        # Stage 4 dual-review S1/S2 regressions:
+        # 1. No WPV breakthrough, cVDPV2 emergence, or nonparalytic combined arms in vapp-risk.
+        vapp_items = [r for r in items if r["cloud"]["page"] == "vapp-risk"]
+        vapp_sources = {r["source"] for r in vapp_items}
+        self.assertNotIn("davlantes_2023_nopv2_mmwr", vapp_sources)
+        self.assertNotIn("es_echezuria_1976_venezuela", vapp_sources)
+        self.assertNotIn("es_ramos_alvarez_1961_mexico", vapp_sources)
+        self.assertNotIn("plotkin_1961_leopoldville_chat_part3", vapp_sources)
+        self.assertFalse(any("t1only_all" in lbl or "nonparalytic" in lbl.lower() for r in vapp_items for lbl, _ in r["values"]))
+        # 2. NULL exposure maps to "All / unstrat.", separate from "Community".
+        self.assertTrue(any("All / unstrat." in c for c in vapp_cats))
+        # 3. Poland CHAT_PV1 / W_Fox classified properly (not PV2).
+        from catalog import normalize_serotypes
+        pol_seros = normalize_serotypes(["CHAT_PV1; Fox_PV3 (no Type 2 administered)"])
+        self.assertIn("CHAT", pol_seros)
+        self.assertNotIn("PV2", pol_seros)
+        # 4. Jiangsu parent total deduplicated in favor of canonical Sabin3 child.
+        js = [r for r in vapp_items if r["study"] == "cn_jiangsu_1993_2020_vapp"]
+        self.assertEqual(sum(len(r["points"]) for r in js), 1)
+        # 5. One-sided CIs never labeled "[point estimate]".
+        for r in ratio_items:
+            for i, (lo, hi) in enumerate(r["bounds"]):
+                if (lo is None) != (hi is None):
+                    self.assertNotIn("[point estimate]", r["points"][i][3])
+        # 6. Flagship items link only to topics actually present in their study/source link.
+        for r in items:
+            if r["topic"]:
+                self.assertIn(r["topic"], self.data["studies"][r["study"]]["links"][r["source"]]["topics"], r["id"])
+        # 7. Exact formatting preserves 3+ decimal precision (e.g. 9.192).
+        from flagship import _fmt_exact
+        self.assertEqual(_fmt_exact(9.192), "9.192")
+
 
 if __name__ == "__main__":
     unittest.main()

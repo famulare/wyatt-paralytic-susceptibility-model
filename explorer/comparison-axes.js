@@ -13,11 +13,15 @@ const horizontalNames = {
   type: "Poliovirus type",
   form: "Clinical form",
   titer: "Reciprocal dilution",
+  endemicity: "Endemicity class",
+  category: "Category",
 };
 const unitNames = {
   monthly_mean: "Mean cases",
   count: "Count",
   rate: "Per 100,000",
+  per_million: "Per million",
+  ratio: "Ratio",
   percent: "Percent",
   titer: "Reciprocal titer",
   reported: "Reported value",
@@ -60,33 +64,55 @@ function panelAxes(axis, series, width, rate) {
   const positive = ys.filter((v) => v > 0);
   const left = unit === "percent" ? 38 : 49,
     end = width - 22;
+  const isRate = rate || unit === "rate";
+  const isPerM = unit === "per_million";
+  const isRatio = unit === "ratio";
+  const isLog =
+    !strip &&
+    unit !== "percent" &&
+    (unit === "titer" ||
+      isRate ||
+      def?.log10 ||
+      (positive.length > 0 && Math.max(...positive) / Math.min(...positive) >= 50));
   let ticks,
     y,
-    scale = "";
+    scale = "",
+    yTopPx = 20,
+    yBotPx = 234;
   if (strip) {
     ticks = series.map((_, j) => j + 1);
-    y = (j) => 12 + ((j - 0.5) * 222) / series.length;
+    y = (j) => 12 + ((j - 0.5) * 222) / Math.max(1, series.length);
   } else if (unit === "percent") {
-    ticks = [0, 20, 40, 60, 80, 100];
-    y = (v) => 234 - v * 2.16;
-  } else if (
-    unit === "titer" ||
-    rate ||
-    (positive.length && Math.max(...positive) / Math.min(...positive) >= 50)
-  ) {
+    const minPct = def?.allowNegative && Math.min(...ys, 0) < 0
+      ? Math.max(-100, Math.floor(Math.min(...ys) / 20) * 20)
+      : 0;
+    const stepPct = minPct < 0 ? 40 : 20;
+    ticks = [];
+    for (let v = minPct; v <= 100; v += stepPct) ticks.push(v);
+    if (!ticks.includes(0)) ticks.push(0);
+    if (!ticks.includes(100)) ticks.push(100);
+    ticks.sort((a, b) => a - b);
+    yTopPx = 18;
+    yBotPx = 234;
+    y = (v) => yBotPx - ((v - minPct) / (100 - minPct)) * (yBotPx - yTopPx);
+  } else if (isLog) {
     const log = unit === "titer" ? Math.log2 : Math.log10;
     const base = unit === "titer" ? 2 : 10;
-    const min = rate
-      ? Math.min(-2, positive.length ? Math.floor(log(Math.min(...positive))) : -2)
-      : Math.floor(log(Math.min(...positive)));
-    const max = rate
-      ? Math.max(4, positive.length ? Math.ceil(log(Math.max(...positive))) : 4)
-      : Math.max(min + 1, Math.ceil(log(Math.max(...positive))));
-    const zero = rate || ys.includes(0);
+    const defaultMin = isRate ? -2 : isPerM || isRatio ? -1 : unit === "titer" ? 2 : 0;
+    const defaultMax = isRate ? 4 : isPerM ? 2 : isRatio ? 1 : unit === "titer" ? 10 : 2;
+    const min = positive.length
+      ? (isRate || isPerM || isRatio ? Math.min(defaultMin, Math.floor(log(Math.min(...positive)))) : Math.floor(log(Math.min(...positive))))
+      : defaultMin;
+    const max = positive.length
+      ? (isRate || isPerM || isRatio ? Math.max(defaultMax, Math.ceil(log(Math.max(...positive)))) : Math.max(min + 1, Math.ceil(log(Math.max(...positive)))))
+      : defaultMax;
+    const zero = isRate || isPerM || (!isRatio && ys.includes(0));
     const bottom = zero ? 206 : 234;
+    yTopPx = 20;
+    yBotPx = bottom;
     y = (v) => (v === 0 ? 234 : bottom - ((log(v) - min) * (bottom - 20)) / (max - min));
     ticks = zero ? [0] : [];
-    for (let i = min; i <= max; i += Math.ceil((max - min) / 7)) ticks.push(base ** i);
+    for (let i = min; i <= max; i += Math.max(1, Math.ceil((max - min) / 7))) ticks.push(base ** i);
     scale = " · log" + (base === 2 ? "₂" : "₁₀") + (zero ? " · zero separate" : "");
   } else {
     const rough = Math.max(...ys, unit === "count" ? 4 : 0.001) / 4;
@@ -107,6 +133,9 @@ function panelAxes(axis, series, width, rate) {
         `<path d="M${left},${y(v)}H${end}" stroke="var(--grid)"/><text x="${left - 6}" y="${y(v) + 4}" text-anchor="end">${strip ? v : label(v)}${unit === "percent" ? "%" : ""}</text>`,
     )
     .join("");
+  if (def?.refLine !== undefined && !strip) {
+    html += `<path d="M${left},${y(def.refLine)}H${end}" stroke="var(--ink)" stroke-dasharray="4 3" opacity=".55"/>`;
+  }
   const positions = series.flatMap(({ p }) => p.cloud.positions || []);
   let min = 0,
     max,
@@ -143,8 +172,8 @@ function panelAxes(axis, series, width, rate) {
       kind === "window"
         ? series.flatMap(({ p }) => p.windows.spans.flat().map(windowYear))
         : positions.flatMap((v) => v.split("-").map(Number));
-    min = Math.min(...years);
-    max = Math.max(...years) + (kind === "period" ? 1 : 0);
+    min = years.length ? Math.min(...years) : 1950;
+    max = years.length ? Math.max(...years) + (kind === "period" ? 1 : 0) : 1960;
     if (max === min) {
       min--;
       max++;
@@ -175,6 +204,15 @@ function panelAxes(axis, series, width, rate) {
     html += `<text x="${x(v)}" y="${stagger ? (v % 2 === 0 ? 248 : 261) : 254}" text-anchor="middle">${esc(text)}</text>`;
   }
   html += `<text x="${(left + end) / 2}" y="276" text-anchor="middle">${esc(def?.axisLabel ?? horizontalNames[kind])}</text>`;
+  if (!series.length) {
+    html += `<text x="${(left + end) / 2}" y="124" text-anchor="middle" fill="var(--muted)">No matching observations</text>`;
+  }
+  const jitterOffset = (key, idx) => {
+    let h = 2166136261;
+    const s = String(key) + ":" + idx;
+    for (let k = 0; k < s.length; k++) h = Math.imul(h ^ s.charCodeAt(k), 16777619);
+    return (((h >>> 0) % 1001) / 1000 - 0.5) * 0.52;
+  };
   function mark(p, i, j) {
     const [, lo, v] = p.points[i],
       pos = p.cloud.positions?.[i];
@@ -190,12 +228,30 @@ function panelAxes(axis, series, width, rate) {
       const [start, stop] = pos.split("-").map(Number);
       a = start;
       limit = stop + 1;
-    } else a = offset ? def.labels.indexOf(pos) : Number(pos);
-    const cx = limit == null ? x(a) : x((a + limit) / 2);
-    const support =
+    } else {
+      a = offset ? def.labels.indexOf(pos) : Number(pos);
+      if (offset && p.cloud.jitter) a += jitterOffset(p.id, i);
+    }
+    const cx = Math.max(left + 3, Math.min(end - 3, limit == null ? x(a) : x((a + limit) / 2)));
+    let support =
       limit === undefined
         ? ""
-        : `<path d="M${x(a)},${b}H${limit === null ? x(a) + 12 : x(limit)}${limit === null ? "l-4,-4m4,4l-4,4" : ""}"/>`;
+        : `<path d="M${x(a)},${b}H${limit === null ? Math.min(end, x(a) + 12) : Math.min(end, x(limit))}${limit === null ? "l-4,-4m4,4l-4,4" : ""}"/>`;
+    const bounds = p.bounds?.[i];
+    if (bounds && !strip && (bounds[0] != null || bounds[1] != null)) {
+      const mapBound = (val) => {
+        if (val == null) return null;
+        if (isLog && val <= 0) return [yBotPx, true];
+        const rawY = y(val);
+        if (rawY > yBotPx) return [yBotPx, true];
+        if (rawY < yTopPx) return [yTopPx, true];
+        return [rawY, false];
+      };
+      const loM = mapBound(bounds[0]);
+      const hiM = mapBound(bounds[1]);
+      if (loM) support += `<path class="ciWhisker" d="M${cx},${b}V${loM[0]}${loM[1] ? "" : `m-2.5,0h5`}"/>`;
+      if (hiM) support += `<path class="ciWhisker" d="M${cx},${b}V${hiM[0]}${hiM[1] ? "" : `m-2.5,0h5`}"/>`;
+    }
     return { x: cx, y: b, support };
   }
   return { html, mark, unit: strip ? "One row per series" : (def?.unitLabel || unitNames[unit]) + scale };

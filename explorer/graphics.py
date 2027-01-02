@@ -12,6 +12,7 @@ from clouds import compile_clouds
 from figure_ages import compile_figure_ages
 from time_windows import compile_windows
 from comparisons import compile_comparisons
+from flagship import compile_flagship
 
 FIG = "digitized_figure_points"
 CLIN = "human_clinical_rates"
@@ -855,6 +856,7 @@ def compile_graphics(db, data, blocks, fields, *, audit=None):
     compile_figure_ages(charts, blocks, fields)
     compile_windows(charts)
     compile_comparisons(data, charts, blocks, fields, values)
+    compile_flagship(db, data)
     for k, plots in charts.items():
         study = data["studies"][k]
         study["plots"] = plots

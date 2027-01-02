@@ -90,7 +90,7 @@ function mountPlots(k, t, s) {
  <svg tabindex="0" role="slider" aria-label="${esc(caption)}" aria-valuemin="1" aria-valuemax="${p.points.length}"></svg>
  <div class="plotX">${p.marks === "forest" ? "Ratio · log₂" : p.starts ? "Age (years)" : unit(axis, p.xscale)}</div>
  <div class="readout"><button aria-label="Previous observation">−</button><output></output><button aria-label="Next observation">+</button></div>
- <div class="links"><button id="pointRecord">View record</button><a class="seriesLink" href="#study/${enc(k)}/${p.id}">Series link</a>
+ <div class="links"><button id="pointRecord">View record</button><button id="exportPlotCsv" type="button">Export CSV</button><a class="seriesLink" href="#study/${enc(k)}/${p.id}">Series link</a>
  ${p.cloud || pivot ? '<a class="toCloud">Compare across studies →</a>' : ""}
  ${p.tags.map(topicLink).join("")}</div><div id="sourceRow"></div><div class="byline">${paperLink(p.source)}</div>`;
     if (p.marks === "matrix") drawMatrix(box, p, k);
@@ -462,6 +462,45 @@ function drawStudy(box, p, k, initial = 0, onSelect, previewOnly = false) {
       el.textContent = "This browser could not open the study records.";
     }
   };
+  const expBtn = box.querySelector("#exportPlotCsv");
+  if (expBtn) expBtn.onclick = () => downloadCsv(`${k}_${p.id}.csv`, buildPlotCsv(k, p));
+}
+
+function buildPlotCsv(k, p) {
+  const headers = [
+    "study", "evidence_unit_id", "source_id", "setting_id", "viral_regime",
+    "dominant_serotypes", "endemicity_class", "plot_id", "title",
+    "x_label", "x_value", "x_end", "y_value", "y_ci_lo", "y_ci_hi",
+    "x_unit", "y_unit", "locator",
+  ];
+  const st = studies[k];
+  const sm = st?.settingMeta?.[p.setting] || [];
+  const regime = sm[0] || st?.meta?.regimes?.join(";") || "";
+  const dominant = sm[1] || st?.meta?.dominant || "";
+  const endemic = sm[2] || st?.meta?.endemicity?.join(";") || "";
+  if (p.marks === "matrix") {
+    const w = p.columns.length;
+    const rows = p.results.map((val, i) => [
+      k, st?.eu || "", p.source || "", p.setting || "", regime, dominant, endemic,
+      p.id || "", p.title || "", `${p.rows[Math.floor(i / w)]} / ${p.columns[i % w]}`,
+      i % w, "", val, "", "", p.x || "", p.y || "cell", p.locator || "",
+    ]);
+    return toCsv(headers, rows);
+  }
+  const rows = p.points.map((pt, i) => {
+    const b = p.bounds?.[i] || [];
+    const span = p.windows?.spans?.[i];
+    const xVal = span ? span[0] : (p.starts ? p.starts[i] : pt[1]);
+    const xEnd = span ? span[1] : (p.ends ? p.ends[i] : "");
+    const xUnit = span ? (p.windows.unit || p.x || "") : (p.starts ? "years" : (p.x || ""));
+    const yUnit = p.y || p.field || "value";
+    return [
+      k, st?.eu || "", p.source || "", p.setting || "", regime, dominant, endemic,
+      p.id || "", p.title || "", pt[3] ?? "", xVal ?? "", xEnd ?? "", pt[2],
+      b[0] ?? "", b[1] ?? "", xUnit, yUnit, p.locator || "",
+    ];
+  });
+  return toCsv(headers, rows);
 }
 
 function coveragePage() {
@@ -674,5 +713,7 @@ function drawMatrix(box, p, k, previewOnly = false) {
       cell.textContent = "Could not load the record.";
     }
   };
+  const expBtn = box.querySelector("#exportPlotCsv");
+  if (expBtn) expBtn.onclick = () => downloadCsv(`${k}_${p.id}.csv`, buildPlotCsv(k, p));
   select(active);
 }

@@ -667,6 +667,8 @@ Object.assign(globalThis, {
   sourceViews,
   seriesGallery,
   drawGallery,
+  buildPanelCsv,
+  buildPlotCsv,
   main,
 });
 document.documentElement.dataset.ready = "1";

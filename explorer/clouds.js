@@ -27,13 +27,182 @@ const studyInk = {
   nl_national_1924_1956_wpv: ["Netherlands", "#1263b5"],
   pl_national_1959_1961_chat_fox: ["Poland", "#008063"],
 };
-let colorByStudy = true;
+let colorMode = "study";
+const cloudFilters = { regime: "", serotype: "", endemicity: "", hideCompilations: false };
+
+const REGIME_INK = {
+  WPV: "#1263b5",
+  VAPP: "#c24c0a",
+  cVDPV: "#7552b6",
+  WPV_and_VAPP: "#a52872",
+  WPV_and_cVDPV: "#0089a3",
+  cVDPV_and_VAPP: "#9b7600",
+  WPV_cVDPV_and_VAPP: "#423840",
+  unknown_pre1949: "#666b73",
+  unknown: "#8a9099",
+};
+const SERO_INK = {
+  PV1: "#1263b5",
+  PV2: "#c24c0a",
+  PV3: "#007955",
+  Sabin: "#a52872",
+  Cox: "#9b7600",
+  CHAT: "#0089a3",
+  cVDPV1: "#6547aa",
+  cVDPV2: "#7552b6",
+  cVDPV3: "#bd501c",
+  "iVDPV/aVDPV": "#8c204f",
+  nOPV2: "#295958",
+  Multiple: "#423840",
+  "Untyped/Mixed": "#666b73",
+};
+const ENDEMIC_INK = {
+  virgin_soil: "#a52872",
+  hyperendemic: "#c24c0a",
+  transitional: "#9b7600",
+  controlled_ipv: "#1263b5",
+  controlled_opv: "#007955",
+  mixed_ipv_opv: "#0089a3",
+  post_elimination: "#7552b6",
+  Multiple: "#423840",
+  unknown: "#666b73",
+};
+let lastCloudPage = "";
+
+function _tokRe(pat) {
+  return new RegExp("(?:^|[^A-Za-z0-9])(?:" + pat + ")(?:[^A-Za-z0-9]|$)", "i");
+}
+function normalizeSeroList(raw) {
+  const s = String(raw || "").replace(/\bno\s+(?:type|pv)\s*[123]\b/gi, "");
+  if (!s.trim()) return [];
+  const b = [];
+  if (_tokRe("nOPV2").test(s)) b.push("nOPV2");
+  if (_tokRe("cVDPV\\s*1").test(s)) b.push("cVDPV1");
+  if (_tokRe("cVDPV\\s*2").test(s)) b.push("cVDPV2");
+  if (_tokRe("cVDPV\\s*3").test(s)) b.push("cVDPV3");
+  if (_tokRe("[ia]VDPV\\s*[123]?").test(s)) b.push("iVDPV/aVDPV");
+  if (_tokRe("Sabin[123]?|tOPV|bOPV|mOPV[123]?").test(s)) b.push("Sabin");
+  if (_tokRe("Cox|Lederle|MEF[-_ ]?1").test(s)) b.push("Cox");
+  if (_tokRe("CHAT|Koprowski|W[-_ ]?Fox").test(s)) b.push("CHAT");
+  if (_tokRe("(?:W?PV|type\\s*)1").test(s)) b.push("PV1");
+  if (_tokRe("(?:W?PV|type\\s*)2").test(s)) b.push("PV2");
+  if (_tokRe("(?:W?PV|type\\s*)3").test(s)) b.push("PV3");
+  return b.length ? b.sort() : ["Untyped/Mixed"];
+}
+function rowBioArrays(r) {
+  const st = studies[r.k];
+  const m = st?.meta || { regimes: ["unknown"], serotypes: ["Untyped/Mixed"], endemicity: ["unknown"] };
+  const sm = r.p?.setting ? st?.settingMeta?.[r.p.setting] : null;
+  if (!sm) return m;
+  return {
+    regimes: sm[0] ? [sm[0]] : m.regimes,
+    serotypes: sm[1] ? normalizeSeroList(sm[1]) : m.serotypes,
+    endemicity: sm[2] ? [sm[2]] : m.endemicity,
+    compilation: m.compilation,
+  };
+}
+function studyBioValue(k, mode, r) {
+  const m = r ? rowBioArrays(r) : studies[k]?.meta;
+  if (!m) return "unknown";
+  if (mode === "regime") {
+    const known = m.regimes.filter((v) => v && v !== "unknown");
+    const list = known.length ? known : m.regimes;
+    return list.length === 1 ? list[0] : list.join(" + ");
+  }
+  if (mode === "serotype") {
+    return m.serotypes.length === 1 ? m.serotypes[0] : m.serotypes.length > 1 ? "Multiple" : "Untyped/Mixed";
+  }
+  if (mode === "endemicity") {
+    const known = m.endemicity.filter((v) => v && v !== "unknown");
+    const list = known.length ? known : m.endemicity;
+    return list.length === 1 ? list[0] : list.length > 1 ? "Multiple" : "unknown";
+  }
+  return k;
+}
+function bioInk(mode, val) {
+  if (mode === "regime") return REGIME_INK[val] || "#423840";
+  if (mode === "serotype") return SERO_INK[val] || "#423840";
+  if (mode === "endemicity") return ENDEMIC_INK[val] || "#423840";
+  return "#285775";
+}
+function rowInk(r) {
+  if (colorMode === "study") return ink(r.k);
+  if (colorMode === "single") return "#285775";
+  return bioInk(colorMode, studyBioValue(r.k, colorMode, r));
+}
+function csvCell(v) {
+  if (v === null || v === undefined) return "";
+  let s = String(v);
+  // Neutralize formula-leading non-numeric text (e.g. "+5 anos") while leaving numbers untouched.
+  if (typeof v !== "number" && /^[=+@\t\r]/.test(s) && !/^[+-]?\d+(?:\.\d+)?(?:e[+-]?\d+)?$/i.test(s)) {
+    s = "'" + s;
+  }
+  return /[",\r\n]/.test(s) ? '"' + s.replaceAll('"', '""') + '"' : s;
+}
+function toCsv(headers, rows) {
+  return [headers.map(csvCell).join(","), ...rows.map((r) => r.map(csvCell).join(","))].join("\r\n") + "\r\n";
+}
+function downloadCsv(filename, text) {
+  const blob = new Blob([text], { type: "text/csv;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+function buildPanelCsv(name, axis, visibleRows) {
+  const headers = [
+    "page", "panel", "study", "evidence_unit_id", "source_id", "authors_year", "year",
+    "setting_id", "viral_regime", "dominant_serotypes", "endemicity_class", "unit_type",
+    "series_id", "series_label", "endpoint", "origin", "x_label", "x_lo", "x_hi",
+    "y_value", "y_ci_lo", "y_ci_hi", "y_unit", "locator",
+  ];
+  const def = extraPanels[axis];
+  const out = [];
+  for (const r of visibleRows) {
+    const p = r.p;
+    const st = studies[r.k];
+    const pub = papers[p.source] || {};
+    const sm = st?.settingMeta?.[p.setting] || [];
+    const regime = sm[0] || st?.meta?.regimes?.join(";") || "";
+    const dominant = sm[1] || st?.meta?.dominant || "";
+    const endemic = sm[2] || st?.meta?.endemicity?.join(";") || "";
+    p.points.forEach((pt, i) => {
+      const band = p.cloud.bands?.[i];
+      const pos = p.cloud.positions?.[i];
+      const xLo = band ? band[0] : (p.starts ? p.starts[i] : pt[1]);
+      const xHi = band ? band[1] : (p.ends ? p.ends[i] : "");
+      const xLab = p.flagship ? (pt[3] ?? pos ?? pt[1] ?? "") : (pos !== undefined ? pos : (pt[3] ?? pt[1] ?? ""));
+      const b = p.bounds?.[i] || [];
+      const ptOrigin = p.cloud.origins?.[i] || p.cloud.origin || "printed_verbatim";
+      const ptLoc = p.cloud.locators?.[i] || p.locator || "";
+      const ptEp = p.cloud.endpoints?.[i] || "";
+      out.push([
+        name, axis, r.k, st?.eu || "", p.source, pub.authors_year || "", pub.year || "",
+        p.setting || "", regime, dominant, endemic, st?.kind || "",
+        p.id, p.cloud.label, ptEp, ptOrigin, xLab, xLo ?? "", xHi ?? "",
+        pt[2], b[0] ?? "", b[1] ?? "", def?.unit || p.unit || "", ptLoc,
+      ]);
+    });
+  }
+  return toCsv(headers, out);
+}
 
 function ink(k) {
   return studyInk[k]?.[1] || "#285775";
 }
 function studyLegend(rows, id) {
-  const keys = [...new Set(rows.filter((r) => id === r.p.cloud.panel).map((r) => r.k))];
+  const panelRows = rows.filter((r) => id === r.p.cloud.panel);
+  if (colorMode === "regime" || colorMode === "serotype" || colorMode === "endemicity") {
+    const cats = [...new Set(panelRows.map((r) => studyBioValue(r.k, colorMode, r)))].sort();
+    return `<div class="studyKey bioKey" role="group" aria-label="Color key">${cats
+      .map((c) => `<span class="bioChip"><i class="readSwatch" style="--study:${esc(bioInk(colorMode, c))}"></i>${esc(pretty(c))}</span>`)
+      .join("")}</div>`;
+  }
+  const keys = [...new Set(panelRows.map((r) => r.k))];
   const label = (k) => studyInk[k]?.[0] || studies[k].info[0];
   const legend = `<div class="studyKey" role="group" aria-label="Highlight a study">${keys
     .sort((a, b) => label(a).localeCompare(label(b)))
@@ -88,14 +257,14 @@ function cloudLink(p, i) {
   return "#compare/" + cloudFor(p) + "/" + p.id + "/" + (i + 1);
 }
 // Mirror each reviewed report without changing the order of its source points.
-const reportRows = data.reports.concat(data.originalPlans, data.sourceComparisons).filter(r => r.cloud).map(r => ({
+const reportRows = data.reports.concat(data.originalPlans, data.sourceComparisons, data.flagshipComparisons || []).filter(r => r.cloud).map(r => ({
   k: r.study,
   p: {
     ...r, report: true,
     values: r.cloud.values ?? r.values,
     unit: r.cloud.unit ?? r.unit,
-    points: (r.cloud.values ?? r.values).map(([label, raw], i) => [i, r.cloud.bands?.[i][0] ?? i, Number(raw), label]),
-    ends: r.cloud.bands?.map(b => b[1]),
+    points: r.flagship ? r.points : (r.cloud.values ?? r.values).map(([label, raw], i) => [i, r.cloud.bands?.[i][0] ?? i, Number(raw), label]),
+    ends: r.flagship ? r.ends : r.cloud.bands?.map(b => b[1]),
   },
 }));
 
@@ -140,6 +309,7 @@ function cloudCounts(rows) {
 }
 let showSupplementalPages = false;
 function comparisonIndex() {
+  lastCloudPage = "";
   const nSupp = Object.values(cloudPages).filter((p) => p.supplemental).length;
   return (
     crumb("Across studies") +
@@ -158,6 +328,7 @@ document.addEventListener("change", (e) => {
 });
 function comparisonGroups() {
   const groups = [
+    ["Flagship analyses", []],
     ["Incidence and cases by age", ["incidence", "outbreak-age", "case-age", "case-share", "individual"]],
     ["Reports over time", ["annual", "notifications", "periods", "season", "intervals"]],
     [
@@ -174,6 +345,7 @@ function comparisonGroups() {
     group[1].push(name);
   }
   return groups
+    .filter(([, names]) => names.length)
     .map(
       ([title, names]) => `<h2>${esc(title)}</h2><div class="comparisonIndex">${cloudEntries(null, names)}</div>`,
     )
@@ -190,6 +362,13 @@ function cloudEntries(topic, names = Object.keys(cloudPages)) {
     .join("");
 }
 function cloudPage(name) {
+  if (name !== lastCloudPage) {
+    cloudFilters.regime = "";
+    cloudFilters.serotype = "";
+    cloudFilters.endemicity = "";
+    cloudFilters.hideCompilations = false;
+    lastCloudPage = name;
+  }
   const spec = cloudPages[name],
     rows = cloudRows(name);
   const jumps =
@@ -210,27 +389,44 @@ function cloudPage(name) {
         .join(""),
     )
     .join("");
+  const allRegimes = [...new Set(rows.flatMap((r) => rowBioArrays(r).regimes || []))].sort();
+  const allSeros = [...new Set(rows.flatMap((r) => rowBioArrays(r).serotypes || []))].sort();
+  const allEndemic = [...new Set(rows.flatMap((r) => rowBioArrays(r).endemicity || []))].sort();
+  const hasCompilations = rows.some((r) => studies[r.k]?.meta?.compilation);
+  const modes = [
+    ["study", "Study"],
+    ["regime", "Viral regime"],
+    ["serotype", "Serotype"],
+    ["endemicity", "Endemicity"],
+    ["single", "Single color"],
+  ];
   return (
     crumb('<a href="#compare">Across studies</a> &nbsp; / &nbsp; ' + topicLink(spec.topic)) +
-    `<div class="clouds${colorByStudy ? " byStudy" : ""}">
-    <div class="eyebrow">Across studies · ${cloudCounts(rows)}</div><h1>${esc(spec.title)}</h1>
+    `<div class="clouds${colorMode !== "single" ? " byStudy" : ""}${colorMode === "study" ? " studyLegendMode" : ""}">
+    <div class="eyebrow">Across studies · <span class="cloudTotalCount">${cloudCounts(rows)}</span></div><h1>${esc(spec.title)}</h1>
     <p class="intro">${esc(spec.intro)}</p>
     ${jumps.length > 2 ? `<div class="cloudJump">${jumps.map((title, n) => `<button data-jump="${n}">${esc(title)}</button>`).join("")}</div>` : ""}
     <div class="cloudTools">
     <div class="colorMode" role="group" aria-label="Color by">Color by
-    <button aria-pressed="${colorByStudy}" data-mode="study">Study</button>
-    <button aria-pressed="${!colorByStudy}" data-mode="single">Single color</button></div>
-    <select aria-label="Highlight a series"><option value="">Highlight a series…</option>${picker}</select></div>
-    <p class="cloudKey">Tap a dot for one series or a legend name for a study. ${esc(spec.key ?? "Lines show age ranges. Arrows mark open ends.")}${name === "incidence" ? " Rates use a log scale, with zero shown separately." : ""}</p>
+    ${modes.map(([m, label]) => `<button aria-pressed="${colorMode === m}" data-mode="${m}">${label}</button>`).join("")}</div>
+    <select class="seriesPicker" aria-label="Highlight a series"><option value="">Highlight a series…</option>${picker}</select></div>
+    <div class="cloudFilterBar" role="group" aria-label="Filter studies">
+      <select class="filterRegime" aria-label="Filter by viral regime"><option value="">All regimes</option>${allRegimes.map((v) => `<option value="${esc(v)}"${cloudFilters.regime === v ? " selected" : ""}>${esc(pretty(v))}</option>`).join("")}</select>
+      <select class="filterSerotype" aria-label="Filter by serotype"><option value="">All serotypes</option>${allSeros.map((v) => `<option value="${esc(v)}"${cloudFilters.serotype === v ? " selected" : ""}>${esc(v)}</option>`).join("")}</select>
+      <select class="filterEndemicity" aria-label="Filter by endemicity"><option value="">All endemicity</option>${allEndemic.map((v) => `<option value="${esc(v)}"${cloudFilters.endemicity === v ? " selected" : ""}>${esc(pretty(v))}</option>`).join("")}</select>
+      ${hasCompilations ? `<label class="compToggle"><input type="checkbox" class="filterCompilations"${cloudFilters.hideCompilations ? " checked" : ""}> Hide multi-study syntheses</label>` : ""}
+      <button type="button" class="clearFilters">Clear filters</button>
+    </div>
+    <p class="cloudKey">Tap a dot for one series or a legend name for a study. ${esc(spec.key ?? "Lines show age ranges. Arrows mark open ends.")}${name === "incidence" ? " Rates use a log scale, with zero shown separately." : ""} <span class="originLegend">${esc(spec.originLegend ?? "Solid: verbatim · Ring: calculated/converted · Dashed: approximate")}</span></p>
     ${spec.sections
       .map(
         ([section, ids]) => `<section><h2>${esc(section)}</h2>
       <div class="cloudGrid">${ids
         .map(
           (id) => `<article data-axis="${esc(id)}">
-      <h3>${esc(panelName(id))}</h3><small>${cloudCounts(rows.filter((r) => r.p.cloud.panel === id))}</small>
+      <div class="panelHead"><div><h3>${esc(panelName(id))}</h3><small class="panelCount">${cloudCounts(rows.filter((r) => r.p.cloud.panel === id))}</small></div><button type="button" class="exportCsv" data-export-panel="${esc(id)}">Export CSV</button></div>
       <div class="axisUnit"></div><svg role="img" aria-label="${esc(section)}, ${esc(panelName(id))} · ${esc(extraPanels[id]?.axisLabel ?? horizontalNames[extraPanels[id]?.x || "age"])}"></svg>
-      ${studyLegend(rows, id)}</article>`,
+      <div class="legendHost">${studyLegend(rows, id)}</div></article>`,
         )
         .join("")}</div></section>`,
       )
@@ -239,20 +435,79 @@ function cloudPage(name) {
     <div class="cloudRead" hidden></div></div>`
   );
 }
+function matchesCloudFilters(r) {
+  const m = rowBioArrays(r);
+  if (!m) return true;
+  if (cloudFilters.hideCompilations && m.compilation) return false;
+  if (cloudFilters.regime && !m.regimes.includes(cloudFilters.regime)) return false;
+  if (cloudFilters.serotype && !m.serotypes.includes(cloudFilters.serotype)) return false;
+  if (cloudFilters.endemicity && !m.endemicity.includes(cloudFilters.endemicity)) return false;
+  return true;
+}
 function mountCloud(name, id, index) {
   const host = main.querySelector(".clouds"),
-    rows = cloudRows(name).map(({ k, p }) => ({ k, p }));
-  const picker = host.querySelector("select"),
+    allRows = cloudRows(name).map(({ k, p }) => ({ k, p }));
+  let rows = allRows.filter(matchesCloudFilters);
+  const picker = host.querySelector(".seriesPicker"),
     read = host.querySelector(".cloudRead");
   const rate = name === "incidence",
     spec = cloudPages[name];
   const panels = [...host.querySelectorAll("article")];
+  const fRegime = host.querySelector(".filterRegime");
+  const fSero = host.querySelector(".filterSerotype");
+  const fEndemic = host.querySelector(".filterEndemicity");
+  const fComp = host.querySelector(".filterCompilations");
+  const fClear = host.querySelector(".clearFilters");
+  function syncPicker() {
+    const visibleIds = new Set(rows.map((r) => r.p.id));
+    for (const opt of picker.querySelectorAll("option[value]")) {
+      if (!opt.value) continue;
+      opt.hidden = !visibleIds.has(opt.value);
+      opt.disabled = !visibleIds.has(opt.value);
+    }
+  }
+  function syncFilters() {
+    rows = allRows.filter(matchesCloudFilters);
+    host.querySelector(".cloudTotalCount").textContent = cloudCounts(rows);
+    syncPicker();
+    if (highlightedStudy && !rows.some((r) => r.k === highlightedStudy)) {
+      highlightedStudy = null;
+      host.classList.remove("studyFocus");
+    }
+    pin(null);
+    draw();
+  }
+  fRegime.onchange = () => { cloudFilters.regime = fRegime.value; syncFilters(); };
+  fSero.onchange = () => { cloudFilters.serotype = fSero.value; syncFilters(); };
+  fEndemic.onchange = () => { cloudFilters.endemicity = fEndemic.value; syncFilters(); };
+  if (fComp) fComp.onchange = () => { cloudFilters.hideCompilations = fComp.checked; syncFilters(); };
+  fClear.onclick = () => {
+    cloudFilters.regime = ""; cloudFilters.serotype = ""; cloudFilters.endemicity = ""; cloudFilters.hideCompilations = false;
+    fRegime.value = ""; fSero.value = ""; fEndemic.value = ""; if (fComp) fComp.checked = false;
+    syncFilters();
+  };
+  for (const btn of host.querySelectorAll(".exportCsv")) {
+    btn.onclick = () => {
+      const axis = btn.dataset.exportPanel;
+      const visible = rows.filter((r) => r.p.cloud.panel === axis);
+      downloadCsv(`${name}_${axis}.csv`, buildPanelCsv(name, axis, visible));
+    };
+  }
   for (const b of host.querySelectorAll("[data-jump]"))
     b.onclick = () =>
       host
         .querySelectorAll(spec.sections.length === 1 ? "article" : "section")
         [Number(b.dataset.jump)].scrollIntoView();
   let highlightedStudy = null;
+  function bindStudyButtons() {
+    for (const button of host.querySelectorAll("[data-study]")) {
+      button.onclick = () => {
+        const next = highlightedStudy === button.dataset.study ? null : button.dataset.study;
+        pin(null);
+        focusStudy(next);
+      };
+    }
+  }
   function focusStudy(key) {
     if (key) {
       read.hidden = false;
@@ -264,24 +519,20 @@ function mountCloud(name, id, index) {
     for (const button of host.querySelectorAll("[data-study]"))
       button.setAttribute("aria-pressed", String(key === button.dataset.study));
     for (const r of rows) {
+      if (!r.g) continue;
       r.g.classList.toggle("emphasis", r.k === key);
       if (r.k === key) r.g.parentNode.append(r.g);
     }
   }
-  for (const button of host.querySelectorAll("[data-study]")) {
-    button.onclick = () => {
-      const next = highlightedStudy === button.dataset.study ? null : button.dataset.study;
-      pin(null);
-      focusStudy(next);
-    };
-  }
   const modes = host.querySelectorAll("[data-mode]");
   for (const button of modes) {
     button.onclick = () => {
-      colorByStudy = button.dataset.mode === "study";
-      host.classList.toggle("byStudy", colorByStudy);
+      colorMode = button.dataset.mode;
+      host.classList.toggle("byStudy", colorMode !== "single");
+      host.classList.toggle("studyLegendMode", colorMode === "study");
       for (const mode of modes) mode.setAttribute("aria-pressed", String(mode === button));
-      if (!colorByStudy) focusStudy(null);
+      if (colorMode !== "study") focusStudy(null);
+      draw();
     };
   }
   let pinned,
@@ -307,13 +558,15 @@ function mountCloud(name, id, index) {
       section = spec.sections.find(([, ids]) => ids.includes(axis))[0];
     const pub = papers[p.source];
     const source = pub.authors_year.split(",")[0].replace(/\s*\(\d{4}\)$/, "");
+    const originKey = p.cloud.origins?.[m.i] || p.cloud.origin;
     const origin = {
       mixed: "mixed sources",
       converted: "converted units",
       calculated: "calculated",
+      arithmetic_sum_of_printed: "sum of printed counts",
       author_estimated: "authors’ estimate",
       digitized_from_figure_approx: "approximate",
-    }[p.cloud.origin];
+    }[originKey];
     const def = extraPanels[axis];
     const prevName = !def || def.x === "age" ? "age" : "observation";
     const position = p.cloud.positions?.[m.i];
@@ -337,7 +590,7 @@ function mountCloud(name, id, index) {
     const value = p.view && p.unit === "percent" && p.cloud.origin === "calculated"
       ? Number(p.values[m.i][1]).toLocaleString("en", { maximumFractionDigits: 2 }) + "%"
       : p.report
-      ? p.values[m.i][1] + (p.unit === "percent" ? "%" : p.unit === "count" ? "" : " " + p.unit)
+      ? p.values[m.i][1] + (p.unit === "percent" ? "%" : (p.unit === "count" || p.unit === "ratio") ? "" : " " + p.unit)
       : def?.x === "strip"
         ? "Individual age"
         : y +
@@ -349,15 +602,17 @@ function mountCloud(name, id, index) {
               ? " per 100,000"
               : "%");
     const detail = rate ? panelName(axis) : section + " · " + panelName(axis);
-    const destination = p.view
-      ? `#study/${enc(k)}/clinical/${p.view}/${p.columns[m.i] + 1}/${p.layer}`
-      : (p.report ? reportLink(p) : "#study/" + enc(k) + "/" + p.id) + "/" + (m.i + 1);
-    read.innerHTML = `<div><i class="readSwatch" style="--study:${esc(ink(k))}"></i><strong>${esc(p.cloud.label)}</strong> · ${esc(source)} ${esc(pub.year)}</div>
+    const destination = p.flagship
+      ? `#study/${enc(k)}/rows/${enc(p.topic || "clinical")}/${enc(p.source)}`
+      : p.view
+        ? `#study/${enc(k)}/clinical/${p.view}/${p.columns[m.i] + 1}/${p.layer}`
+        : (p.report ? reportLink(p) : "#study/" + enc(k) + "/" + p.id) + "/" + (m.i + 1);
+    read.innerHTML = `<div><i class="readSwatch" style="--study:${esc(rowInk(m.r))}"></i><strong>${esc(p.cloud.label)}</strong> · ${esc(source)} ${esc(pub.year)}</div>
       <div>${esc(detail)} · ${esc(pointLabel)} · <b>${esc(value)}</b>${origin ? " · " + esc(origin) : ""}</div>
       <div class="links"><button data-step="-1" aria-label="Previous ${esc(prevName)}" ${m.i ? "" : "disabled"}>−</button>
       <button data-step="1" aria-label="Next ${esc(prevName)}" ${m.i + 1 === p.points.length ? "disabled" : ""}>+</button>
       ${nearby.length > 1 && m === pinned ? `<button data-next>Nearby ${nearby.indexOf(m) + 1}/${nearby.length}</button>` : ""}
-      <a href="${esc(destination)}">Study figure →</a><button data-clear>Clear</button></div>`;
+      <a href="${esc(destination)}">${p.flagship ? "Study records →" : "Study figure →"}</a><button data-clear>Clear</button></div>`;
   }
   function pin(m, neighbors = []) {
     if (highlightedStudy) focusStudy(null);
@@ -397,19 +652,30 @@ function mountCloud(name, id, index) {
       const axis = article.dataset.axis,
         svg = article.querySelector("svg");
       const series = rows.filter((r) => r.p.cloud.panel === axis);
+      article.querySelector(".panelCount").textContent = cloudCounts(series);
+      const legendHost = article.querySelector(".legendHost");
+      const wasOpen = legendHost.querySelector("details.longLegend")?.open;
+      legendHost.innerHTML = studyLegend(rows, axis);
+      if (wasOpen) {
+        const det = legendHost.querySelector("details.longLegend");
+        if (det) det.open = true;
+      }
       const axes = panelAxes(axis, series, svg.clientWidth, rate);
       article.querySelector(".axisUnit").textContent = axes.unit;
       let html = axes.html;
       const local = [];
       for (const [j, r] of series.entries()) {
         r.marks = [];
-        html += "<g>";
+        const seriesOrigin = r.p.cloud.origin || "printed_verbatim";
+        html += `<g data-origin="${esc(seriesOrigin)}">`;
         r.p.points.forEach((_, i) => {
           const { x, y, support } = axes.mark(r.p, i, j);
           const m = { r, i, x, y };
           local.push(m);
           r.marks.push(m);
-          html += support + `<circle cx="${x}" cy="${y}" r="3"/>`;
+          const ptOrigin = r.p.cloud.origins?.[i] || seriesOrigin;
+          const hasCi = r.p.hasCi ? r.p.hasCi[i] : true;
+          html += support + `<circle cx="${x}" cy="${y}" r="3" data-origin="${esc(ptOrigin)}" data-has-ci="${hasCi ? "true" : "false"}"/>`;
         });
         html += "</g>";
       }
@@ -418,7 +684,7 @@ function mountCloud(name, id, index) {
       svg.querySelectorAll("g").forEach((g, j) => {
         const r = series[j];
         r.g = g;
-        g.style.setProperty("--study", ink(r.k));
+        g.style.setProperty("--study", rowInk(r));
         g.dataset.studyKey = r.k;
         g.querySelectorAll("circle").forEach((el, i) => (r.marks[i].el = el));
       });
@@ -444,6 +710,7 @@ function mountCloud(name, id, index) {
         if (!highlightedStudy) display(pinned);
       };
     }
+    bindStudyButtons();
     if (highlightedStudy) focusStudy(highlightedStudy);
     if (last) pin(locate(last.r.p.id, last.i));
   }

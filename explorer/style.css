@@ -937,6 +937,25 @@ dd {
 .byStudy .cloudGrid g { color: var(--study); }
 .byStudy .cloudGrid g:not(.selected) circle { opacity: .74; }
 .byStudy .cloudGrid g:not(.selected) path { opacity: .35; }
+.cloudGrid g:not(.selected) path.ciWhisker { opacity: .5; stroke-width: 1.2; }
+.cloudGrid g:not(.selected) circle[data-origin="calculated"],
+.cloudGrid g:not(.selected) circle[data-origin="converted"],
+.cloudGrid g:not(.selected) circle[data-origin="arithmetic_sum_of_printed"],
+.cloudGrid g:not(.selected) circle[data-origin="mixed"] { fill: white; stroke: currentColor; stroke-width: 1.5; opacity: .9; }
+.cloudGrid g:not(.selected) circle[data-origin="digitized_from_figure_approx"],
+.cloudGrid g:not(.selected) circle[data-origin="author_estimated"] { fill: white; stroke: currentColor; stroke-width: 1.3; stroke-dasharray: 2 1.5; opacity: .9; }
+.cloudGrid g:not(.selected) circle[data-has-ci="false"] { fill: white; stroke: currentColor; stroke-width: 1.8; stroke-dasharray: 2 1.2; opacity: .92; r: 3.4px; }
+.cloudFilterBar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 10px 0 4px; font-size: 14px; }
+.cloudFilterBar select { width: auto; max-width: 100%; padding: 6px 10px; font-size: 14px; }
+.cloudFilterBar .compToggle { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); cursor: pointer; }
+.cloudFilterBar .clearFilters { font-size: 13px; text-decoration: underline; }
+.panelHead { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.exportCsv { font-size: 13px; padding: 4px 10px; border: 1px solid var(--rule); border-radius: 3px; white-space: nowrap; color: var(--link); }
+.exportCsv:hover { background: var(--paper); text-decoration: none; }
+.bioKey { gap: 4px 14px; }
+.bioChip { display: inline-flex; align-items: center; font-size: 13px; color: var(--ink); }
+.originLegend { display: inline-block; margin-left: 6px; color: var(--muted); font-size: 13px; }
+.clouds:not(.studyLegendMode) .longLegend { display: none; }
 .studyFocus .studyKey [aria-pressed="true"] { text-decoration: underline 2px; text-underline-offset: 4px; }
 .studyFocus .cloudGrid g:not(.emphasis) { opacity: .15; }
 .studyFocus .cloudGrid g.emphasis circle { opacity: 1; r: 4px; }

@@ -179,7 +179,7 @@ def check(page):
     expect(page.locator(".cloudRead")).to_contain_text("Portugal")
     page.locator(".cloudRead [data-clear]").tap()
     expect(page.locator(".emphasis")).to_have_count(0)
-    page.locator(".clouds select").select_option("series-1938a6744faefd")
+    page.locator(".clouds .seriesPicker").select_option("series-1938a6744faefd")
     page.locator('[data-mode="single"]').tap()
     expect(page.locator(".studyKey").first).to_be_hidden()
     expect(page.locator(".cloudGrid .selected")).to_have_count(6)
@@ -280,6 +280,57 @@ def check(page):
         page.goto(URL + "#study/" + study_key)
         expect(page.locator("#plotContent svg")).to_be_visible()
         assert page.evaluate("() => !/NaN|Infinity|undefined/.test(document.querySelector('#plotContent svg').innerHTML)")
+    # Stage 4: flagship pages render cleanly, color modes + filters + CSV export work.
+    for fid in ("outbreak-par", "vapp-risk", "cofactors-ve"):
+        page.goto(URL + "#compare/" + fid)
+        expect(page.locator("h1")).to_have_text(page.evaluate(f"cloudPages['{fid}'].title"))
+        assert page.evaluate("""name => {
+          const dots = [...document.querySelectorAll('.cloudGrid circle')];
+          return document.documentElement.scrollWidth <= innerWidth &&
+            dots.length === cloudRows(name).reduce((n,r)=>n+r.p.points.length,0) &&
+            dots.every(c => {
+              const cx = +c.getAttribute('cx'), cy = +c.getAttribute('cy');
+              return Number.isFinite(cx) && Number.isFinite(cy) && cy >= 0 && cy <= 234.001 && cx >= 0 && cx <= c.ownerSVGElement.clientWidth;
+            });
+        }""", fid), fid
+    # Color-by modes cycle across all 5 biological encodings.
+    for mode in ("regime", "serotype", "endemicity", "single", "study"):
+        page.locator(f'.colorMode button[data-mode="{mode}"]').tap()
+        expect(page.locator(f'.colorMode button[data-mode="{mode}"]')).to_have_attribute("aria-pressed", "true")
+    # Biological filter + hide syntheses toggle reduces dot count and restores on Clear.
+    page.goto(URL + "#compare/outbreak-par")
+    before_dots = page.locator(".cloudGrid circle").count()
+    page.locator(".filterRegime").select_option("WPV")
+    after_wpv = page.locator(".cloudGrid circle").count()
+    assert 0 < after_wpv <= before_dots
+    page.locator(".clearFilters").tap()
+    expect(page.locator(".cloudGrid circle")).to_have_count(before_dots)
+    # Filtered picker hides filtered-out series; empty panel shows finite SVG fallback.
+    page.locator(".filterSerotype").select_option("Cox")
+    empty_msg = page.locator("article[data-axis='flagship_outbreak_par_paralytic'] svg").text_content()
+    assert "No matching observations" in empty_msg, empty_msg
+    hidden_opts = page.evaluate("[...document.querySelectorAll('.seriesPicker option[value]')].filter(o => o.value && o.disabled).length")
+    assert hidden_opts > 0
+    page.locator(".clearFilters").tap()
+    # RFC-4180 CSV export helpers return valid header + biological metadata + rows (incl. matrix plot).
+    csv_check = page.evaluate("""() => {
+      const panelRows = cloudRows("vapp-risk").filter(r => r.p.cloud.panel === "flagship_vapp_doses_admin");
+      const text = buildPanelCsv("vapp-risk", "flagship_vapp_doses_admin", panelRows);
+      const lines = text.trim().split(/\\r?\\n/);
+      const firstKey = Object.keys(studies).find(k => studies[k].plots?.length);
+      const pText = buildPlotCsv(firstKey, studies[firstKey].plots[0]);
+      const mat = Object.entries(studies).flatMap(([k, s]) => (s.plots || []).filter(p => p.marks === "matrix").map(p => [k, p]))[0];
+      const mText = mat ? buildPlotCsv(mat[0], mat[1]) : "";
+      return {
+        headerOk: lines[0].includes("viral_regime") && lines[0].includes("endemicity_class") && lines[0].includes("endpoint") && lines[0].includes("y_ci_lo"),
+        rows: lines.length - 1,
+        plotOk: pText.trim().split(/\\r?\\n/).length >= 2,
+        matrixOk: !mat || mText.trim().split(/\\r?\\n/).length >= 2,
+        crlf: text.includes("\\r\\n"),
+      };
+    }""")
+    assert csv_check["headerOk"] and csv_check["rows"] > 0 and csv_check["plotOk"] and csv_check["matrixOk"] and csv_check["crlf"], csv_check
+
     # A sparse stack layer can skip columns. Follow its original column back.
     href, layer, column = page.evaluate("""() => {
       const p = data.sourceComparisons.find(s => s.columns[1] > 1);
@@ -313,7 +364,7 @@ def check(page):
     legend.locator("button").first.tap()
     expect(page.locator(".cloudRead")).to_be_visible()
     page.locator(".cloudRead [data-clear]").tap()
-    picker = page.locator(".clouds select")
+    picker = page.locator(".clouds .seriesPicker")
     picker.select_option(page.evaluate("cloudRows('annual').find(r=>!r.p.report && r.p.points.length>1).p.id"))
     page.locator('.cloudRead [data-step="1"]').tap()
     url = page.url
@@ -329,7 +380,7 @@ def check(page):
     ]:
         page.goto(URL + "#compare/" + name)
         option = page.evaluate("axis => figureRows().find(r=>r.p.cloud?.panel===axis).p.id", axis)
-        page.locator(".clouds select").select_option(option)
+        page.locator(".clouds .seriesPicker").select_option(option)
         expect(page.locator(".cloudRead")).to_contain_text(term)
         expect(page.locator(".cloudGrid .target")).to_have_count(1)
 
@@ -451,6 +502,9 @@ def check_desktop(page):
     expected_headings = {
         "#home": "What did polio studies measure?",
         "#compare": "Compare studies",
+        "#compare/outbreak-par": "Outbreak paralytic attack rates",
+        "#compare/vapp-risk": "VAPP risk per million doses or recipients",
+        "#compare/cofactors-ve": "Cofactors and vaccine effectiveness",
         "#compare/incidence": "Annual polio incidence by age",
         "#compare/titer-age": "Antibody titers by age",
         "#source-views": "Source figures and case records",
